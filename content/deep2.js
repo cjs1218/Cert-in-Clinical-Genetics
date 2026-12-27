@@ -8453,4 +8453,985 @@ RNIB, MACS, Contact, CLAPA.
 ## R
 - [Delas 2025: new variants](https://doi.org/10.3390/ijms26136454)
 - [GeneReviews: Peters plus syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1464/)
+
+@aniridia
+## K
+- Little or no iris, but the whole eye is affected. An underdeveloped fovea is the most reliable sign.
+- Cause: loss of one PAX6 copy. Dominant.
+- Sporadic baby: test PAX6 and WT1 dosage urgently (R38). Do kidney scans until WT1 loss is excluded.
+- WT1 loss gives a Wilms tumour risk of about half.
+- Later threats: glaucoma, cataract and a scarred cornea.
+- European guidelines for care were published in 2025 to 2026.
+## B
+About 1 in 40,000 to 100,000. Two thirds have an affected parent. One third are new. Of new cases, a deletion that includes WT1 is found in up to a third, though recent series give lower figures.
+## T
+PAX6 is the master switch for the eye. It also works in the brain, nose and pancreas.
+| PAX6 change | Effect |
+| Stop, frameshift, deletion | Half the protein: classic aniridia |
+| Missense | Milder or different: foveal, disc or Peters |
+| Distant switch (in ELP4) lost | Classic aniridia with a normal gene |
+| Both copies lost | No eyes, brain defects, usually lethal |
+### WAGR
+A gap at 11p13 takes PAX6 and WT1 together. If it also takes BDNF, obesity follows.
+| Letter | Meaning |
+| W | Wilms tumour |
+| A | Aniridia |
+| G | Genital and urinary defects |
+| R | Range of developmental delay |
+## H
+- Light-shy, wobbling eyes from about 6 weeks.
+- Any relative with odd pupils, poor sight, early cataract or glaucoma?
+- Has the baby had a kidney scan?
+- Belly swelling, blood in urine.
+- Sense of smell, hearing in noise.
+- Weight gain and appetite (BDNF).
+- Thirst (raised sugar).
+- Gritty, sore eyes in adults.
+## E
+| Site | Look for |
+| Iris | From a small rim to near normal |
+| Fovea | Poor reflex; OCT shows no pit |
+| Lens | Opacity, off-centre |
+| Cornea | Vessels creeping in from the edge |
+| Pressure, disc | Cupping, small disc |
+| Lids | Mild droop |
+| Genitals | Undescended testes, hypospadias; womb shape in girls |
+| Belly, blood pressure | Mass, high pressure |
+Examine both parents at the slit lamp. A mild iris defect or a flat fovea on OCT may be the only sign.
+## I
+- Sporadic: R38, with a rapid result for WT1. Include array or MLPA.
+- Familial: R36, or the known variant.
+- If clear: ask for the PAX6 switch region in ELP4, then FOXC1, PITX2, ITPR1 and TRIM44.
+- Kidney ultrasound at once in sporadic cases.
+- OCT, corneal thickness (thick corneas read falsely high pressures).
+- Glucose from the teens. Hearing test.
+### Reading the result
+| Result | Meaning |
+| PAX6 variant within the gene | WT1 is intact; stop kidney scans |
+| Deletion of PAX6 only | Check the edge does not touch WT1 |
+| Deletion of both | WAGR; start the Wilms plan |
+| Nothing found | Keep scanning until dosage and switch region are clear |
+## V
+Stop variants give full disease. Missense variants give better sight on average. Within one family, the iris may vary widely, but poor central sight is common in all.
+## X
+| Outcome | Figure, about |
+| Sight 6/60 or so | Most |
+| Wobbling eyes | 90% |
+| Cataract | 50 to 85% |
+| Glaucoma | About half, often from late childhood |
+| Cornea disease | Up to 80% with age |
+| Wilms tumour if WT1 is lost | 45 to 60% |
+| Kidney failure in WAGR | Up to half by adult life in older data |
+### Worked example: how safe is one clear scan?
+A sporadic baby has not yet had a DNA result. Say the chance of WT1 loss is 25%, and Wilms risk with loss is 50%. Risk of Wilms: 0.25 × 0.5 = about 12%. One clear scan does not remove this, because the tumour can grow in weeks. DNA dosage is what frees the child from scans.
+### Recurrence
+Affected parent: 1 in 2. Two clear parents: about 1 to 2%, for hidden mosaicism. Two affected parents: 1 in 4 for the lethal two-copy form.
+## D
+| Condition | Tells it apart |
+| Axenfeld-Rieger | Strands, teeth, good fovea |
+| Coloboma | Keyhole, not all round |
+| Gillespie (ITPR1) | Scalloped pupil, floppy, ataxia |
+| Albinism | Iris present but see-through |
+| ACTA2 disease | Large fixed pupils, vessels at risk |
+| Injury or surgery | One eye, history |
+ACTA2 must not be missed: check heart and brain vessels.
+## N
+Sight is poor but often stable in childhood. Loss in adult life comes from glaucoma and corneal scarring. Life span is normal without WAGR.
+## M
+| Need | Plan |
+| Kidneys (WT1 loss or unknown) | Ultrasound every 3 months to the 7th birthday |
+| Pressure | Every 6 to 12 months for life; more often if raised |
+| Glare | Tinted lenses, hats; avoid cosmetic iris implants |
+| Surface | Preservative-free drops |
+| Surgery | Only by an expert; each operation can worsen the cornea or cause scarring inside the eye |
+| School | Large print, sight teacher from infancy |
+| WAGR | Kidney function, blood pressure, weight, hearing, gonads |
+### New treatment under study
+A London trial placed donor cells on a collagen sheet in nine adults with severe corneal disease. The surface improved over 12 months. Sight did not change for certain. Larger trials are needed.
+## G
+- Autosomal dominant with full penetrance.
+- “We test the kidneys now because a neighbouring gene may be missing. If it is not, we can stop.”
+- An affected parent of a baby should not have the baby scanned if the family variant is within PAX6.
+- Do not present WAGR and aniridia as the same thing.
+- Speak of school, work and sport, not only sight charts.
+## P
+- Known variant: CVS or PGT-M.
+- Sight loss is a common reason to ask. Respect the affected parent’s view of their own life.
+- Parents’ chromosomes if the child has a deletion, as a balanced change may be present.
+- Newborn: eye check in week 1.
+## Q
+? A baby has no visible iris and healthy parents. What two things do you do this week?
+= Urgent R38 with WT1 dosage, and a kidney ultrasound.
+? PAX6 has a stop variant. Do kidney scans go on?
+= No. WT1 is intact.
+? PAX6 sequence and dosage are clear in a classic family. Where do you look?
+= The switch region in ELP4.
+? A child has fixed wide pupils and a patent duct. Which gene?
+= ACTA2.
+? What is the most reliable eye sign?
+= An underdeveloped fovea.
+## W
+- Belly mass or blood in urine: same-day scan.
+- Painful, red or suddenly cloudy eye: urgent eye review.
+- High blood pressure in a child with WAGR: kidney team.
+## S
+Aniridia Network, International WAGR Syndrome Association, RNIB.
+## R
+- [Romano 2026: European guidelines](https://doi.org/10.1111/aos.17587)
+- [Kaye 2026: corneal cell transplant trial](https://doi.org/10.1001/jamaophthalmol.2026.2701)
+- [GeneReviews: PAX6 aniridia syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1360/)
+- [GeneReviews: WAGR spectrum disorder](https://www.ncbi.nlm.nih.gov/books/NBK621298/)
+
+@bpes
+## K
+- Four signs: narrow eye openings, drooping lids, an upward skin fold from the lower lid, and inner corners set wide.
+- FOXL2, dominant. All who inherit it have the eyelid signs.
+- Some women also have early ovarian failure (type 1). Discuss early, not at the first missed period.
+- 13% of cases are not coding variants. Ask for dosage and the regions on each side of the gene.
+- Delay or small head points to a larger 3q deletion or another diagnosis.
+- Treat the drooping lid in time to save sight.
+## B
+About 1 in 50,000. About half are new.
+## T
+FOXL2 is a transcription factor. It works in the developing eyelids and in ovarian support cells through life. Loss lets follicles run out early.
+| Change | Share in 864 families |
+| Coding sequence variant | 87% |
+| Deletion of the gene | 8% |
+| Deletion beside the gene | 3% |
+| Translocation or other rearrangement | 2% |
+A run of 14 alanines in the protein is a weak point: 24% of harmful changes are expansions of it.
+### Not the same as the tumour
+One acquired FOXL2 variant (p.Cys134Trp) is found in most adult granulosa cell tumours of the ovary. It is not inherited, and BPES is not known to raise this risk.
+## H
+- Eyelids from birth. Photos of parents as babies.
+- Head tilted back, lazy eye, glasses, operations.
+- Periods: start, pattern, last. Any pregnancy?
+- Mother, aunts: infertility, menopause before 40.
+- Development, growth, heart.
+## E
+| Measure | In BPES |
+| Eye opening, side to side | 20 to 22 mm in adults (usual 25 to 30) |
+| Drooping | Both sides, poor lift |
+| Fold | Runs up from the lower lid |
+| Distance between inner corners | Wide; pupils usually normal |
+| Brows | High, arched, from effort |
+| Ears | Low or cupped in some |
+Everything else should be normal. If not, widen the search.
+## I
+- R43. Check it covers dosage and the regions beside FOXL2.
+- R28 microarray with delay, small head or other defects.
+- If clear and typical: chromosome test for a 3q23 rearrangement, or whole genome.
+- Girls and women: AMH, FSH, estradiol, pelvic scan from the mid teens. AMH may be hard to read before 25.
+- Eye tests: refraction, squint, vision in each eye.
+## V
+| Change | Tends towards |
+| Stop before the alanine run | Type 1 (ovarian failure) |
+| Alanine expansion of 10 | Type 2 (fertile) |
+| Missense | Either |
+| Whole gene deletion | Type 1 |
+These are averages. Ovarian failure is reported with expansions, so do not promise fertility.
+## X
+| Feature | How often, about |
+| Eyelid signs in carriers | 100% |
+| Lazy eye | 40 to 60% |
+| Need for glasses | Most |
+| Delay with FOXL2 variant alone | As in others |
+| Delay with large deletion | Most |
+### Worked example
+A woman of 22 with BPES and normal periods asks about her chances. In her family, two aunts had menopause at 29 and 33. Her variant is a stop near the start of the gene. Say 85% of women with such variants reach failure by 40. Among those, half still have periods at 22. Among the other 15%, all do.
+0.85 × 0.5 ÷ (0.85 × 0.5 + 0.15) = 74%. Normal periods today do not reassure. Offer fertility referral now. Inputs are for teaching.
+### Children
+1 in 2 for each child, boy or girl. In a type 1 family, an affected daughter carries the ovarian risk as well.
+### What if FOXL2 testing is fully clear?
+Look again at the face. A child with narrow eye openings but no upward fold probably has another condition. With delay, think of KAT6B, UBE3B and MED12, and use a broad test.
+## D
+| Condition | Tells it apart |
+| Ohdo type (KAT6B) | Delay, thyroid, knees, teeth |
+| Genitopatellar (KAT6B) | Missing kneecaps |
+| UBE3B (Kaufman) | Small head, low cholesterol |
+| Noonan | Height, heart |
+| 22q11.2 deletion | Heart, palate |
+| Simple ptosis | No fold, normal width |
+| Schwartz-Jampel | Stiff muscles |
+| Myasthenic syndromes | Changes through the day |
+| Fetal alcohol | Smooth lip groove, growth |
+## N
+Health and learning are normal. Sight is good if lazy eye is treated. Early ovarian failure affects bone, heart and mood if not treated.
+## M
+| Age | Plan |
+| First months | Eye clinic; look for the pupil being covered |
+| Under 3 | Early lid lift if the pupil is blocked |
+| 3 to 5 | Corner surgery, then lid lift, or both together |
+| School | Glasses, patching, support with questions about looks |
+| From about 12 to 14, girls | Honest talk about periods; hormone plan |
+| Late teens | Ovarian reserve, fertility clinic |
+| After failure | Hormone replacement to about 51; bone scan |
+R402 covers early ovarian failure without eyelid signs.
+### Fertility
+Egg freezing is most useful before AMH falls. Ovarian stimulation can fail if reserve is low. Donor eggs work well. A type 1 mother is rare, so in such families the change often comes through men.
+## G
+- “The eyelids tell us you have the variant. They do not tell us about the ovaries.”
+- Tell parents of girls early, and agree when to tell her. Late surprise does harm.
+- Boys: fertility is normal, but daughters may be affected.
+- New variant: about 1 to 3% for a sibling, as hidden mosaicism is reported.
+- Give written advice for the GP about bone health and hormones, so that care does not stop when eye clinic ends.
+- Surgery is a choice about sight and looks. Let the child have a say as they grow.
+## P
+- Known variant: CVS or PGT-M. Few ask, though some women combine PGT-M with egg freezing.
+- Newborn of an affected parent: look at the lids; DNA is seldom needed for diagnosis.
+- Women with donor egg pregnancies have more pre-eclampsia.
+## Q
+? Which sign separates BPES from simple ptosis?
+= The fold that runs up from the lower lid.
+? FOXL2 sequence is clear in a typical family. What next?
+= Dosage, and the regions beside the gene.
+? A child has the eyelid signs and delay. Which test?
+= Microarray for a 3q deletion, then KAT6B and others.
+? A man with BPES asks if his fertility is affected.
+= No, but his daughters may have early ovarian failure.
+? When should a girl with a stop variant see a fertility team?
+= In the late teens, before reserve falls.
+## W
+- Pupil covered in a baby: urgent eye referral.
+- No periods by 15, or missed periods for 3 months: hormone tests.
+- Do not use normal AMH once as proof of lasting fertility.
+## S
+Daisy Network, Contact, Changing Faces.
+## R
+- [Matton 2026: FOXL2 variants in 864 families](https://doi.org/10.1155/humu/8478740)
+- [GeneReviews: BPES](https://www.ncbi.nlm.nih.gov/books/NBK1441/)
+
+@inherited-cataract
+## K
+- Two-sided cataract in a well baby: single gene causes are common, most of them dominant.
+- One-sided cataract with a normal family: usually not genetic.
+- Look at both parents’ lenses. Mild opacities are often unknown to them.
+- Test for galactosaemia first. It is treatable.
+- Boys: check teeth (Nance-Horan), tone and urine (Lowe).
+- Dense cataract needs surgery in weeks, not months.
+## B
+About 3 in 10,000 children in the UK. Two thirds affect both eyes. Every newborn and 6 to 8 week check includes the red reflex.
+## T
+The lens has no blood supply and keeps its proteins for life. Clear lenses depend on neat proteins, water balance and small junctions between cells.
+| Group | Genes |
+| Crystallins | CRYAA, CRYAB, CRYBB2, CRYGC, CRYGD |
+| Junctions and channels | GJA8, GJA3, MIP |
+| Switches | PITX3, FOXE3, MAF, HSF4, PAX6 |
+| Frame | BFSP1, BFSP2, VIM |
+| Metabolic | GALT, GALK1, CYP27A1, FTL |
+| Syndrome | NHS, OCRL, CTDP1, RAB3GAP1 |
+### Not all crystallin genes are equal
+A 2026 ClinGen-style review scored 13 crystallin genes. Seven were definite: CRYAA, CRYAB, CRYBA1, CRYBB1, CRYBB2, CRYGC and CRYGD. Four had only limited support. Be careful with variants in CRYBA2, CRYBA4, CRYBB3 and CRYGB.
+## H
+- When seen, by whom? Old photos: red reflex in each eye.
+- Pregnancy: rash, travel, drugs, diabetes.
+- Birth weight, jaundice, feeding, vomiting.
+- Development, fits, tone.
+- Steroids, radiotherapy, injury.
+- Diarrhoea and tendon lumps (cerebrotendinous xanthomatosis).
+- Family: eye surgery before 50, extra teeth, kidney disease, stiff grip.
+- Related parents.
+## E
+| Look at | Clue |
+| Shape: central dot, layered, sutural, blue-dot | Layered (lamellar) is often dominant |
+| Oil drop look | Galactosaemia |
+| Snowflake | Diabetes |
+| Small cornea | GJA8, CRYAA, NHS |
+| Screwdriver teeth, extra incisor | Nance-Horan |
+| Floppy, no reflexes, boy | Lowe |
+| Facial shape | Down, Hallermann-Streiff |
+| Skin scale or patches | Conradi, RTS |
+| Mother’s lens | Fine dots along the seams: carrier of NHS or OCRL |
+## I
+### Baby with two-sided cataract, no family history
+- Galactose-1-phosphate uridyltransferase and galactokinase; urine reducing substances.
+- TORCH tests, with rubella.
+- Glucose, calcium, phosphate, liver, ferritin.
+- Urine amino acids and protein (boys).
+- R31.
+- R28 or R27 with other features.
+### Family with dominant cataract
+Go straight to R31. Tests for infection add nothing.
+### Older child or adult
+Cholestanol, ferritin (high with normal iron: FTL), DMPK repeat test, glucose.
+### Yield
+In 145 Chinese children with no family history, exome testing found a likely damaging variant in 35%. CRYAA was the most frequent. Yield is higher, at 50 to 75%, with two-sided disease or a family history.
+## V
+Gene does not predict lens shape well. The same CRYAA variant can cause a small cornea in one relative and simple cataract in another. Final sight depends more on age at surgery than on gene.
+### Clues that link gene and body
+| Gene | Extra finding |
+| GJA8, GJA3 | Small cornea, or cataract alone |
+| MAF | Coloboma; some variants cause deafness and small jaw |
+| FOXE3 | Missing lens, Peters anomaly |
+| CRYAB | Muscle or heart muscle disease in some |
+| MYH9 | Large platelets, deafness, kidney disease |
+| COL4A1 | Brain bleeds |
+So a report naming one of these genes should lead to a wider check.
+## X
+| Situation | Recurrence |
+| Dominant, parent affected | 1 in 2 |
+| Two-sided, isolated, parents’ lenses clear | About 5 to 10% |
+| One-sided, isolated | Under 1 to 2% |
+| Recessive or metabolic | 1 in 4 |
+| X-linked | 1 in 2 boys if mother is a carrier |
+### Worked example
+A baby has two-sided isolated cataract. Parents’ lenses are clear. Say 50% are new dominant, 20% recessive and 30% not genetic.
+0.50 × 0.01 + 0.20 × 0.25 + 0 = 5.5%. If the parents are first cousins and recessive causes rise to 60%: about 15%.
+## D
+White pupil has other causes that cannot wait:
+| Cause | Clue |
+| Retinoblastoma | White glow, squint; urgent |
+| Persistent fetal vessels | One small eye |
+| Coats disease | Boy, yellow glow |
+| Retinal detachment, retinopathy of prematurity | History |
+| Toxocara | Older child |
+## N
+Early surgery with good patching gives useful sight in many. Children with partial cataract may do well for years with glasses alone. One-sided disease does worse, as the brain favours the good eye. Glaucoma follows surgery in 15 to 30% of babies operated on early, and can appear years later.
+## M
+| Step | Plan |
+| Referral | Seen by an eye specialist within 2 weeks of a failed screen |
+| Dense, both eyes | Surgery at about 6 to 8 weeks |
+| Dense, one eye | By about 6 weeks |
+| Partial | Watch, dilate, glasses |
+| After | Contact lenses or glasses within days; patch |
+| Pressure | Checks for life |
+| Lens implant | Rarely under 1 to 2 years |
+| Galactosaemia | Stop lactose at once |
+| Lowe | Kidney team, bone health |
+| Cerebrotendinous xanthomatosis | Chenodeoxycholic acid |
+## G
+- Dominant: nearly all carriers have some opacity, but some never need surgery.
+- “A clear family history does not mean clear lenses.” Offer the parents a slit lamp check.
+- Newborns of an affected parent: eye check in days, then at 6 weeks and through childhood, as some start later.
+- Carrier mothers for Lowe or Nance-Horan: offer testing to sisters.
+- Prepare parents for the work after surgery. Lenses, drops and patching take hours each day for years, and shape final sight more than the operation. Ask who helps at home.
+- If no gene is found, offer a review in 2 to 3 years, and keep the eye checks for later children.
+- Give the family a letter for future midwives.
+## P
+- Cataract can be seen as a ring or white disc from about 14 weeks.
+- Two-sided on scan: look for other defects, infection tests, and offer amniocentesis with array and exome (R21 if criteria are met).
+- X-linked: fetal sexing, CVS or PGT-M.
+- Rubella vaccine before pregnancy.
+## Q
+? A jaundiced baby has cataracts and E. coli sepsis. Diagnosis?
+= Classic galactosaemia.
+? A boy has cataracts, small corneas and screwdriver-shaped teeth. Which gene?
+= NHS.
+? Several adults have cataracts and very high ferritin, with normal iron saturation. Which gene?
+= FTL. They do not need venesection.
+? Cataract, tendon lumps and long-term diarrhoea. What test?
+= Cholestanol.
+? What single step most often reveals a dominant cause?
+= Dilated examination of the parents.
+## W
+- White pupil at any age in a child: seen by an eye doctor within days.
+- Do not wait for genetic results before surgery.
+- Red, watering eye after surgery: pressure check today.
+## S
+Childhood Cataract Network, RNIB, Lowe Syndrome Trust, Galactosaemia Support Group.
+## R
+- [Ing 2026: which crystallin genes are proven](https://doi.org/10.1080/13816810.2026.2664227)
+- [Luo 2025: gene findings without family history](https://doi.org/10.1016/j.ajo.2025.08.032)
+
+@early-onset-glaucoma
+## K
+- Big, cloudy, watering, light-shy eyes in a baby: glaucoma until shown otherwise.
+- CYP1B1 (recessive) is the main cause in babies. MYOC (dominant) is the main known cause in teenagers and young adults.
+- Always look for a wider condition: iris, skin, kidneys, teeth, bones.
+- Surgery is first-line in babies.
+- MYOC p.Gln368Ter is common and mild in most. Other MYOC variants can blind by 30.
+- Most people with juvenile glaucoma have no gene found.
+## B
+| Type | Age | How common |
+| Congenital | Birth to 3 | 1 in 10,000 to 20,000; 1 in 2,500 in some related communities |
+| Juvenile open-angle | 4 to 40 | About 1 in 50,000 |
+| Adult | Over 40 | 2 in 100 |
+## T
+Fluid leaves the eye through a mesh at the edge of the iris.
+| Gene | What goes wrong |
+| CYP1B1 | Drain does not form well |
+| LTBP2 | Weak fibres; large cornea, small round lens |
+| TEK, ANGPT1 | Drain canal vessel missing |
+| MYOC | Faulty protein builds up inside the mesh |
+| FOXC1, PITX2, PAX6 | Front of eye misformed |
+| OPTN, TBK1 | Nerve cell loss at normal pressure |
+MYOC needs a harmful protein. Full loss of the gene does not cause glaucoma. So a stop variant early in the gene may mean nothing.
+## H
+- Baby: watering, rubbing, hiding from light, eyes admired as “big and beautiful”.
+- Older: often none until late. Halos, headache.
+- Steroids in any form.
+- Injury, inflammation, past cataract surgery.
+- Family: age at diagnosis, highest pressure, blindness, drops, operations.
+- Related parents.
+- Skin marks, fits, dental and hearing problems.
+## E
+| Check | Alarm |
+| Cornea width, newborn | Over 11 mm |
+| Cornea width, 1 year | Over 12 mm |
+| Haze, lines in the cornea | Stretch marks (Haab) |
+| Disc | Large cup; can shrink back after treatment in babies |
+| Short sight rising fast | Eye is stretching |
+Then look for: port-wine mark (Sturge-Weber), patches (NF1), odd pupils (Axenfeld-Rieger), missing thumbnails and kneecaps (nail-patella), white forelock, floppy boy with cataract (Lowe).
+## I
+- Pressure, gonioscopy, cornea size and eye length, under anaesthetic in babies.
+- R36, with dosage.
+- MYOC: ask for it in families with high pressure under 40. Check how the laboratory reports p.Gln368Ter.
+- R28 or R27 with other features.
+- Kidney function in NF1, Lowe or nail-patella as needed.
+### Yield
+| Group | Cause found, about |
+| Congenital, Middle East or Roma families | 50 to 90% |
+| Congenital, UK or northern Europe | 15 to 30% |
+| Juvenile, Spain (2025) | About 1 in 5, including congenital |
+| Juvenile, Nigeria (2025) | MYOC in up to 9% |
+In the Spanish study of 28 people, exome testing gave three more answers after CYP1B1 and MYOC were clear. All three people had syndromic features.
+## V
+| MYOC variant | Usual course |
+| p.Pro370Leu | Pressure over 40, teens; surgery early |
+| p.Tyr437His, p.Ile477Asn | 20s to 30s |
+| p.Gln368Ter | Adult; about 1 in 500 people carry it |
+CYP1B1: two null copies tend to start at birth and need more surgery.
+## X
+### p.Gln368Ter: clinic and population differ
+| Setting | Glaucoma by about 70 |
+| Relatives in glaucoma families | 50% or more |
+| Found by chance in population studies | 5 to 10% |
+A person with this variant and no family history has a modest risk. Do not quote the family figure.
+### Worked example: CYP1B1 in a sibling
+Parents of a child with two CYP1B1 variants ask about the next baby. Risk to inherit both: 1 in 4. Penetrance is about 80 to 90%, and higher in some groups. Risk of disease: about 20 to 23%. A sibling with two variants and a normal eye at birth needs checks for life.
+### No gene found, one child
+Sibling risk about 3 to 5%. It is higher for boys and with two-sided disease, or with related parents.
+## D
+| Looks like it | Clue |
+| Blocked tear duct | Sticky, not light-shy; normal cornea |
+| Birth injury | Vertical lines, one eye |
+| Large cornea (CHRDL1) | Clear, boys, stable |
+| Corneal dystrophy | Haze, normal size |
+| MPS | Haze later, coarse face |
+| Steroid use | Drops, creams, inhalers |
+## N
+Babies: control in 70 to 90% after one or more operations, though many lose sharp sight from corneal scars and lazy eye. Juvenile type: late diagnosis is the main cause of blindness.
+## M
+| Group | Plan |
+| Baby | Angle surgery within days of diagnosis |
+| Drops | Bridge only; never brimonidine under 2 (it can stop breathing) |
+| Beta blocker drops | Care with asthma and small babies |
+| Glasses, patching | From the start |
+| Juvenile | Drops, laser or angle surgery; drainage surgery if needed |
+| MYOC carriers | Pressure and disc check yearly from about 10 in high-pressure families, or 10 years before the earliest case |
+| p.Gln368Ter carriers | Yearly adult checks |
+| Relatives over 40 | Free NHS sight test in England with a parent, sibling or child affected |
+Warn MYOC carriers to tell doctors before any steroid.
+## G
+- CYP1B1: recessive, 1 in 4. In communities where cousin marriage is common, two generations may be affected, and this can look dominant.
+- MYOC: 1 in 2. Testing a child is fair in high-pressure families, as checks start in childhood.
+- TEK: dominant with wide range; a parent may have mild disease.
+- “A clear gene test helps. If we have found the family variant and you do not have it, you go back to usual risk.”
+- For teenagers, drops are easy to forget. Agree simple routines, and review often.
+- Driving: tell the DVLA if both eyes are affected.
+## P
+- Known variants: CVS or PGT-M.
+- Newborn at risk: eye check in the first week and monthly to 6 months, unless DNA is clear.
+- Review drops before pregnancy: prostaglandin and carbonic anhydrase types need advice. Pressure often falls in pregnancy.
+## Q
+? A baby of 3 months has large watering eyes and hates light. What do you do?
+= Same-day eye referral.
+? Why does an early stop variant in MYOC not always matter?
+= Disease comes from build-up of faulty protein, not from loss.
+? Which drop is dangerous in babies?
+= Brimonidine.
+? A healthy man of 50 has p.Gln368Ter found by chance. What do you advise?
+= Yearly eye pressure checks; risk is modest.
+? Which other body signs suggest LMX1B?
+= Poor nails, small kneecaps and protein in urine.
+## W
+- Cloudy cornea in a newborn: today.
+- Do not call watering with light avoidance a blocked duct.
+- Sudden pain, vomiting and red eye: emergency.
+## S
+Glaucoma UK, RNIB, Sturge Weber UK.
+## R
+- [Olawoye 2025: MYOC in Nigeria](https://doi.org/10.1016/j.ogla.2025.04.010)
+- [Laguna 2025: exome testing in Spain](https://pmc.ncbi.nlm.nih.gov/articles/PMC13002345/)
+
+@leber-congenital-amaurosis
+## K
+- Severe sight loss from birth, wobbling eyes, slow pupils and a flat electroretinogram.
+- The retina may look normal at first. Do not be reassured.
+- Over 25 genes. Mostly recessive.
+- Find the gene early: RPE65 disease has an NHS gene therapy, and other trials are open.
+- Exclude wider disease: kidneys, brain, peroxisomes, Batten.
+- Do not confuse with Leber hereditary optic neuropathy, which is mitochondrial and starts in young adults.
+## B
+About 1 in 50,000 to 80,000 births. It causes up to 1 in 5 cases of childhood blindness in special schools.
+## T
+| Job | Genes |
+| Vitamin A recycling | RPE65, LRAT, RDH12 |
+| Light signal | GUCY2D, AIPL1 |
+| Transport in the cilium | CEP290, LCA5, RPGRIP1, IQCB1 |
+| Build and switch | CRX, CRB1, NMNAT1 |
+| Others | IMPDH1, TULP1, SPATA7, KCNJ13 |
+The common CEP290 variant c.2991+1655A>G sits deep in an intron. It adds a false exon. Older tests can miss it.
+## H
+- Fixing and following by 8 weeks? Staring at lights, or hiding from them?
+- Pressing or poking the eyes.
+- Night better or worse than day.
+- Breathing pauses, floppy, delay.
+- Thirst, wetting, poor growth (kidney).
+- Hearing, weight gain (Alström), extra digits.
+- Related parents.
+## E
+| Sign | Clue |
+| Slow roving eyes | Severe loss from birth |
+| Sunken eyes | Eye pressing |
+| Pupils that widen at first in the dark, then narrow | Retinal disease |
+| High plus glasses | LCA; high minus suggests other types |
+| Early macular scar | NMNAT1, AIPL1, RDH12 |
+| Coin-like pigment, thick retina | CRB1 |
+| Extra finger, wobble | Joubert, Bardet-Biedl |
+## I
+- Electroretinogram: absent or tiny. This separates it from nerve and brain causes.
+- OCT: are cells still present?
+- R32. Ask that deep intronic CEP290 is covered.
+- Kidney: creatinine, urine concentration, ultrasound.
+- Very long chain fatty acids. MRI brain if delay, fits or wobble.
+- Hearing test.
+- R14 or R27 if the child has other features.
+## V
+| Gene | Course | Treatment status |
+| RPE65 | Night-blind, some day sight; falls in teens | Voretigene on the NHS (HST11) |
+| AIPL1 | Severe; cells gone by about 4 | UK treatment under a special licence; early |
+| GUCY2D | Very poor sight, but cells stay | Early trial results |
+| CEP290 | Very poor; central cells stay; may affect kidneys or brain | RNA drug and editing trials |
+| CRB1 | Variable, slow | None |
+| RDH12 | Macula lost early | Research |
+| CRX | Dominant or recessive | None |
+## X
+### Gene therapy: what do results show?
+| Study | Finding |
+| Voretigene, 18 real-life studies, 511 eyes (2026) | Better light sensitivity; small mean gain in sharpness at 1 year; patches of retinal atrophy in about 45% (range 27 to 64%) |
+| AIPL1, 4 UK children aged 1 to 3 (2025) | From light perception to about 6/48 in the treated eye after 3.5 years; the other eye became unmeasurable |
+| GUCY2D, 15 US patients (2026) | High dose raised light sensitivity, held for 3 years; no clear gain in sharpness |
+The last two had no control group apart from the other eye.
+### Worked example: a clear gene test
+A child with typical disease has a clear R32. Say 80% of such children have a cause that the test can find. Before testing: isolated recessive 90%, dominant new 5%, others 5%. A clear test does not change the pattern of inheritance, so sibling risk stays near 1 in 4 (about 23%). Do not lower it because the test is clear.
+### Risk for an affected person’s child
+Under 1 in 300 with an unrelated partner, unless the gene is CRX or IMPDH1.
+## D
+| Condition | Tells it apart |
+| Achromatopsia | Light-shy, better in dim light, stable |
+| Night blindness, stationary | Better sight, special ERG |
+| Albinism | Pale fundus, crossed nerve pattern |
+| Optic nerve hypoplasia | Small discs, normal ERG |
+| Brain cause | Normal ERG |
+| Delayed visual maturation | Normal ERG, improves by 6 months |
+| Zellweger | Floppy, liver, deaf |
+| CLN types | Lost skills |
+| Joubert | Molar tooth on MRI |
+## N
+Sight ranges from none to about 6/60. Some decline and some stay stable. Children with isolated disease can do well at school with braille and touch technology. Repeated eye pressing may lead to keratoconus. Delay in walking, play and speech can come from lack of sight alone, and improves with the right teaching. Delay that does not improve needs a wider search.
+## M
+| When | Plan |
+| At diagnosis | Sight teacher, health visitor for sight loss, benefits |
+| Same month | R32, then refer to a gene therapy centre by result |
+| RPE65 or AIPL1 | Refer now; living cells are the limit |
+| Yearly | Eye review, cataract, cornea; kidney tests for CEP290, IQCB1 and other cilium genes |
+| Sleep | Melatonin can help with body clock problems |
+| School | EHCP, cane skills, braille |
+NHS voretigene needs two harmful RPE65 variants and enough living retina.
+## G
+- Autosomal recessive in most, 1 in 4.
+- Name the gene before you discuss kidneys, brain or siblings.
+- “A normal-looking eye can still have a retina that does not work.”
+- Be fair about gene therapy: it may help light and movement more than reading. It is for certain genes only.
+- Link the family to other parents early.
+- Test a newborn sibling at once if a treatable gene is known.
+### If no gene is found
+Ask the laboratory three things: was deep intronic CEP290 covered, was dosage checked, and can the data be looked at again? Offer review each year or two while the child is young, as a gene found late may mean a missed window for treatment.
+## P
+- Known variants: CVS or PGT-M.
+- A cystic hindbrain on scan with CEP290 suggests a wider condition.
+- Voretigene: no harm to later pregnancy is known, but avoid conception near treatment as advised.
+## Q
+? What test separates retinal from brain causes of blindness in a baby?
+= Electroretinogram.
+? Which common variant do short-panel tests miss?
+= CEP290 c.2991+1655A>G, deep in an intron.
+? A child with CEP290 disease is thirsty and anaemic. What do you suspect?
+= Nephronophthisis.
+? A baby has AIPL1 disease. Why refer this week?
+= Cells are lost by about 4, and early treatment may help.
+? How does Leber hereditary optic neuropathy differ?
+= Mitochondrial, and it starts in teens or adults with central loss.
+## W
+- Fits, lost skills or a large liver: look for a wider disease now.
+- Red, painful eye after surgery: same day.
+- Raised creatinine: kidney referral.
+## S
+Retina UK, RNIB, Guide Dogs (children’s service).
+## R
+- [Michaelides 2025: AIPL1 gene therapy](https://doi.org/10.1016/S0140-6736%2824%2902812-5)
+- [Aleman 2026: GUCY2D gene therapy at 3 years](https://doi.org/10.1001/jamaophthalmol.2026.5778)
+- [Hussain 2026: voretigene in real life](https://doi.org/10.1016/j.ajo.2026.11.027)
+- [NICE HST11: voretigene](https://www.nice.org.uk/guidance/hst11)
+- [GeneReviews: Leber congenital amaurosis overview](https://www.ncbi.nlm.nih.gov/books/NBK531510/)
+
+@usher-syndrome
+## K
+- Deafness from birth plus retinitis pigmentosa that shows later.
+- Type 1: profoundly deaf, late walking, night blind by 10.
+- Type 2: moderate loss, normal balance, night blind in the teens.
+- A deaf child who walks after 18 months needs an eye test and R67.
+- Early implants on both sides matter, as lip reading and signing will fade with sight.
+- Recessive, 1 in 4.
+## B
+A 2025 study of gene databases estimated 1 in 29,000 people. Clinic studies give higher figures, near 1 in 6,000 to 25,000. About 1 in 100 people carry a harmful variant in an Usher gene, and 1 in 150 carry one in USH2A. Usher syndrome explains 3 to 6% of deaf children.
+## T
+| Type | Genes |
+| 1 | MYO7A (about half), CDH23, PCDH15, USH1C, USH1G |
+| 2 | USH2A (about 80%), ADGRV1, WHRN |
+| 3 | CLRN1 |
+These proteins tie together the hairs of the inner ear and hold the light-cell stalk in shape. Hair bundles need them to form, so deafness is present at birth. Light cells wear out more slowly.
+### Links to deafness or eye disease alone
+| Gene | Alone |
+| MYO7A, CDH23, PCDH15 | Deafness only, often with milder variants |
+| USH2A | Retinitis pigmentosa only (often with p.Cys759Phe) |
+## H
+- Newborn hearing screen. Age at sitting and walking.
+- Clumsy in the dark? Trips over low things? Slow at dusk?
+- Bumping into people at the sides.
+- Balance on a bike, in water with eyes shut.
+- Implants, hearing aids, signing.
+- School, tiredness, mood.
+- Driving.
+- Siblings; related parents; Finnish or Ashkenazi roots.
+## E
+| Area | Type 1 | Type 2 |
+| Hearing | Profound | Sloping: worse in high notes |
+| Balance | Absent: cannot stand on foam with eyes shut | Normal |
+| Speech | Needs implant or sign | Clear, with aids |
+| Field | Narrows from childhood | Narrows from teens |
+Look at the retina for bone-like pigment, thin vessels, pale disc, swollen macula and lens haze. All else is normal: other signs mean another diagnosis.
+## I
+- R67 for a deaf child; R32 when the eye leads. Both include Usher genes.
+- Electroretinogram: abnormal in type 1 by 2 to 3 years, before any sign.
+- Balance tests.
+- OCT, autofluorescence, visual fields.
+- ECG in any profoundly deaf child (Jervell and Lange-Nielsen).
+### Reading the result
+| Result | Meaning |
+| Two harmful variants in one gene, opposite copies | Diagnosis |
+| One only | Ask for dosage and deep intronic change; USH2A c.7595-2144A>G |
+| Variants in two genes | Usually two carriers’ worth of chance; true two-gene disease is doubtful |
+| USH2A p.Cys759Phe with a null | Often eye disease without deafness |
+## V
+Two null USH2A variants: earlier sight loss and deafness. Missense: later. MYO7A null: classic type 1. CLRN1: hearing and balance change over time.
+## X
+| Point | Type 1 | Type 2 |
+| Night blindness starts | By 10 | 12 to 25 |
+| Legally blind from field loss | 30s to 40s | 40s to 50s |
+| Walks | 18 months to 3 years | Usual age |
+### Worked example: when to suspect it
+Of 1,000 deaf babies, about 40 have Usher syndrome, and 15 of these are type 1. About 60 of the 1,000 have absent balance from any cause. Nearly all with type 1 do. So a deaf child with absent balance has a chance of about 15 in 60, or 1 in 4. Figures are for teaching.
+### Children of an affected person
+| Partner | Risk |
+| Hearing, unrelated | 1 × 1/150 × 1/2 = 1 in 300 (USH2A) |
+| Deaf, cause unknown | Test the partner |
+| Cousin | About 1 in 8 |
+## D
+| Condition | Tells it apart |
+| CEP78, CEP250 | Cone disease with deafness, adults |
+| PHARC (ABHD12) | Nerve disease, ataxia, cataract |
+| Refsum | Smell loss, high phytanic acid: treatable |
+| Alström | Obesity, heart, diabetes |
+| Heimler (PEX1, PEX6) | Enamel, nails |
+| MIDD (m.3243A>G) | Diabetes, mother’s line |
+| Wolfram | Diabetes, optic nerve |
+| GJB2 deafness plus RPGR eye disease | Two common conditions together |
+| Rubella | Pregnancy history, stable |
+## N
+Central sight often stays into middle age. Total blindness is rare before late life. Hearing in type 2 is stable or slowly worse. Loneliness and low mood are common, and good support changes outcome.
+## M
+| Need | Plan |
+| Hearing, type 1 | Two implants by about 12 months |
+| Hearing, type 2 | Aids from the first months; implant later if needed |
+| Language | Spoken, sign, or both; plan for hands-on sign later |
+| Eyes | Yearly; treat cataract and macular swelling |
+| Balance | Physiotherapy; safety in water and in the dark |
+| Movement | Cane training before it is needed |
+| Mind | Ask about mood at each visit |
+| Work and driving | Tell the DVLA; Access to Work |
+| Vitamin A | High dose not advised |
+### Implants help every type
+In a study of 33 people with a proven gene, all who had an implant gained from it, at any age and with any gene. The gain lasted 15 to 20 years.
+### Trials
+- MYO7A: a two-part gene therapy gave better sight in some adults in an early trial, by company report in December 2026. Not yet peer reviewed.
+- USH2A exon 13: an RNA drug (ultevursen) is in a phase 2b trial.
+None is approved. Encourage families to join a registry.
+## G
+- Autosomal recessive, 1 in 4. Siblings have the same type.
+- Before testing a deaf baby, say that the result may tell of future sight loss. Give parents time to choose.
+- “Your child is a deaf child first. We have years to prepare for the eyes.”
+- Tell the child in steps, before they notice night blindness. Use a deafblind specialist.
+- Use sign interpreters. Good light, plain background, and time.
+- Respect Deaf identity.
+## P
+- Known variants: CVS or PGT-M.
+- Many families do not want this. Offer facts, without a push.
+- Newborn sibling: DNA test plus hearing test in the first weeks.
+## Q
+? A deaf girl sat at 12 months and walked at 22 months. What test do you ask for?
+= R67, with an eye review and electroretinogram.
+? A man of 24 with hearing aids since 3 cannot see in cinemas. His balance is good. Which gene?
+= USH2A, type 2.
+? Which treatable disease must you exclude in night blindness with deafness and poor smell?
+= Refsum disease.
+? One USH2A variant is found in a typical case. What next?
+= Dosage and deep intronic testing.
+? Why implant early on both sides?
+= Lip reading and sign rely on sight that will narrow.
+## W
+- Flashes, sudden loss or red eye: same-day review.
+- Never swim alone or in the dark with poor balance.
+- Thoughts of self-harm: act the same day.
+## S
+Sense, Usher Kids UK, Deafblind UK, National Deaf Children’s Society, Retina UK.
+## R
+- [Redfield 2025: how common are Usher variants?](https://doi.org/10.1002/ajmg.c.32142)
+- [Krumpoeck 2026: long-term implant results](https://doi.org/10.1097/AUD.0000000000001822)
+- [GeneReviews: Usher syndrome type I](https://www.ncbi.nlm.nih.gov/books/NBK1265/)
+- [GeneReviews: Usher syndrome type II](https://www.ncbi.nlm.nih.gov/books/NBK1341/)
+
+@stargardt-disease-and-macular-dystrophy
+## K
+- Loss of central sight in a young person, with side vision kept.
+- ABCA4 disease is the commonest: recessive, with yellow flecks.
+- About 1 in 20 to 50 people carry an ABCA4 variant. So a parent and child can both be affected without dominant inheritance.
+- Best disease (BEST1): dominant, “egg yolk” at the macula.
+- Avoid high-dose vitamin A in ABCA4 disease.
+- Drugs that slow the damage have shown an effect in trials. None is approved in the UK.
+## B
+Stargardt disease: about 1 in 8,000 to 10,000, and higher in some gene database studies. Best disease: about 1 in 10,000 to 20,000.
+## T
+| Gene | Condition | Inheritance |
+| ABCA4 | Stargardt, cone-rod disease | Recessive |
+| BEST1 | Best; also a recessive form | Dominant or recessive |
+| PRPH2 | Pattern, adult vitelliform | Dominant |
+| ELOVL4 | Stargardt-like | Dominant |
+| PROM1 | Bull’s eye | Dominant |
+| RS1 | Retinoschisis | X-linked |
+| CDHR1, CRB1 | Macular type | Recessive |
+| m.3243A>G | With diabetes, deafness | Mitochondrial |
+| TIMP3 | Sorsby: new vessels at 40 | Dominant |
+ABCA4 pumps vitamin A waste out of light cells. When it fails, the waste (A2E) builds up in the layer below and kills it.
+## H
+- Reading, faces, colours, glare.
+- Slow to adapt indoors after sun.
+- Age at start. Under 10 is more severe.
+- Family: “macular degeneration”, at what age?
+- Diabetes and deafness on the mother’s side.
+- Fits, loss of skills, behaviour (CLN3).
+- Drugs: hydroxychloroquine, tamoxifen, pentosan.
+- Vitamin A or cod liver oil tablets.
+## E
+| Look for | Suggests |
+| Yellow fish-shaped flecks | ABCA4 |
+| Normal ring round the disc | ABCA4 |
+| Egg yolk, layered fluid, scar | BEST1 |
+| Butterfly shape | PRPH2 |
+| Spoke wheel | RS1 |
+| Bull’s eye | ABCA4, drugs, cone disease, CLN3 |
+Children may be told that the eyes look normal, or that they are pretending. Test colour and OCT before that.
+## I
+- Autofluorescence: dark flecks and spots. OCT: loss of outer layers.
+- Electroretinogram: groups 1 to 3 in ABCA4 (macula only, plus cones, plus rods).
+- Electro-oculogram: low in Best disease, even in carriers who see well.
+- R32. Ask for deep intronic ABCA4 variants, which explain many “one variant” cases.
+- m.3243A>G if there is diabetes or deafness.
+- Glucose and ECG if mitochondrial.
+- Test parents or children to show that two ABCA4 variants are on opposite copies.
+### One ABCA4 variant only
+Up to 1 in 20 to 50 healthy people have one. So one variant with the wrong picture is a chance finding. With the right picture, look for: intronic change, a second milder variant such as p.Asn1868Ile, or a deletion.
+## V
+| Pair in ABCA4 | Usual result |
+| Two severe | Cone-rod disease, start under 10 |
+| Severe and moderate | Classic, 10s to 20s |
+| Severe and mild (p.Gly1961Glu) | Later, bull’s eye |
+| Severe and p.Asn1868Ile | Late onset, fovea spared; not all are affected |
+## X
+### Risk to children of a person with ABCA4 disease
+Every child inherits one variant. If the partner is a carrier (say 1 in 30), half of the children will be affected.
+1/30 × 1/2 = 1 in 60 (1.7%). Many of these partner variants are mild, so true risk of early disease is lower.
+### Partner tested and clear
+If testing finds 90% of variants: left-over carrier chance = (1/30 × 0.1) ÷ (1/30 × 0.1 + 29/30) = 1 in 291. Risk falls to about 1 in 580.
+### Trials of tablets
+| Drug | Trial | Result |
+| Tinlarebant (less vitamin A carried to the eye) | 104 people aged 12 to 20, 2 years | Company data: patches grew 36% more slowly |
+| Gildeuretinol (altered vitamin A) | 50 people, 2 years | 15% slower than placebo; 22% with extra untreated cases counted |
+Neither proved better sight. Tinlarebant can slow dark adaptation. The FDA date for a tinlarebant decision was moved to May 2027.
+## D
+- Cone and cone-rod dystrophy.
+- Age-related macular degeneration.
+- Central serous disease.
+- Batten disease (CLN3): fast loss at 4 to 7, vacuoles in lymphocytes.
+- Drug damage.
+- Optic nerve disease: colour loss, normal macula.
+- Functional sight loss, only after full tests.
+## N
+Stargardt: most reach 6/60 in central sight. Speed depends on age at onset. People keep enough side vision to walk about. Best disease: most keep reading sight in at least one eye into mid-life. New vessels occur in 5 to 20%, and can be treated.
+## M
+| Need | Plan |
+| Light | Sunglasses, brimmed hat |
+| Diet | Usual food; no vitamin A tablets or high-dose cod liver oil |
+| Smoking | Stop |
+| Low vision | Clinic, magnifier, phone and screen settings |
+| School and work | Large print, extra exam time, Access to Work |
+| Driving | DVLA rules; many must stop |
+| Best, Sorsby | Home grid check; urgent injection if new vessels |
+| Registration | Offer early; it opens support |
+| Trials | Registry; ask about age limits and gene |
+## G
+- Say the inheritance clearly. “This looks as if it runs from parent to child, but it is still recessive, because the gene change is so common.”
+- Siblings: 1 in 4. Well adult siblings may want an eye check first.
+- Best disease: 1 in 2. A carrier may never lose sight. Eye tests can answer more than DNA about the present.
+- Recessive BEST1 disease: carriers are well, and angle-closure glaucoma is a risk.
+- Teenagers: speak about driving, study and dating. Ask about mood.
+- Some people see shapes or faces that are not there (Charles Bonnet syndrome). Ask, and explain that this comes from sight loss, not from mental illness.
+## P
+- Prenatal testing is rarely asked for.
+- Tinlarebant and similar drugs lower vitamin A in blood. Avoid in pregnancy, if ever used.
+- Usual pregnancy vitamins contain beta-carotene, which is safe.
+## Q
+? A father and son both have ABCA4 disease. How?
+= The mother is a carrier: pseudodominance.
+? A girl of 6 loses sight quickly and has new behaviour problems. What must you exclude?
+= CLN3 Batten disease.
+? Which vitamin should be avoided in high dose?
+= Vitamin A.
+? A man has an egg yolk macula and 6/6 sight. Which gene?
+= BEST1.
+? One ABCA4 variant is found in a man of 75 with macular disease. Is it the cause?
+= Probably not. Up to 1 in 20 people carry one.
+## W
+- New bend in straight lines, or sudden loss: eye clinic within days.
+- Loss of skills or fits: urgent neurology.
+- Pain and red eye in recessive BEST1 disease: pressure today.
+## S
+Macular Society, Retina UK, Stargardt’s Connected.
+## R
+- [Kay 2026: gildeuretinol trial](https://doi.org/10.1001/jamaophthalmol.2026.3662)
+- [GeneReviews: Best vitelliform macular dystrophy](https://www.ncbi.nlm.nih.gov/books/NBK1167/)
+
+@x-linked-retinoschisis
+## K
+- A boy with poor sight not fixed by glasses, and a spoke pattern at the macula.
+- RS1, X-linked. Carrier women see normally.
+- OCT shows splits in the retina. The electroretinogram shows a small b-wave.
+- The splits are not fluid leaks. Injections for macular swelling do not help.
+- Risks in childhood: bleeding and detachment.
+- An early gene therapy trial in 12 boys gave hope in 2026. It is not yet a treatment.
+## B
+About 1 in 5,000 to 25,000 males. It is commoner in Finland. It is the leading cause of juvenile macular disease in boys.
+## T
+Light cells release retinoschisin, which forms double rings of eight. These help to hold retinal layers and to balance salt and water. Without it, layers split, first at the macula. Signals between the light cells and the next cells fail, which explains the small b-wave.
+## H
+- Age at first concern. School sight test?
+- Squint, wobbling eyes or a white glow in a baby.
+- Sudden drop: bleeding or detachment.
+- Sport, falls, head knocks.
+- Brothers, mother’s brothers, mother’s father.
+- “Lazy eye that never got better” in male relatives.
+- Father’s family with early blindness in both sexes (points elsewhere).
+## E
+| Site | Sign |
+| Macula | Fine spokes, like a wheel; older men: flat scar |
+| Side retina, lower outer | Dome-shaped split, holes, in about half |
+| Vitreous | Veils, floating vessels, blood |
+| Glasses | Often plus |
+| Squint | Common |
+Examine brothers. Women who carry it nearly always look normal.
+## I
+- OCT: splits in several layers. In older men it may show thinning only.
+- Dark-adapted electroretinogram: a-wave near normal, b-wave smaller than the a-wave.
+- Autofluorescence: spokes.
+- R32, including RS1 dosage. Nearly all affected males have a variant found.
+- No need for dye tests. If done, there is no leak, unlike cystoid swelling.
+### When it is not typical
+Up to a third of men have a normal b-wave ratio. If the OCT fits, still test RS1.
+## V
+Missense variants in the discoidin part are most frequent. Loss-of-function variants tend towards a smaller b-wave and more side disease, but sight overlaps widely. Even twins with the same variant can differ. So do not predict from the variant.
+## X
+| Outcome | Figure, about |
+| Sight in childhood | 6/18 to 6/60 |
+| Side splits | 50% |
+| Bleeding into the eye | 5 to 40%, by series |
+| Detachment | 5 to 20% |
+| Legally blind by 60 | Up to a third or more |
+### Recurrence
+| Person | Risk |
+| Carrier mother | Sons 1 in 2 affected; daughters 1 in 2 carriers |
+| Affected father | All daughters carry; no sons affected |
+| Mother of a single affected boy | Carrier chance high: new variants are rare |
+### Worked example: sister of an affected boy
+Her mother is a proven carrier. The sister is a carrier with chance 1 in 2. She has two healthy sons with normal OCT.
+Joint chance if carrier: 1/2 × 1/2 × 1/2 = 1/8. If not: 1/2. Posterior: (1/8) ÷ (1/8 + 1/2) = 1 in 5. Risk for the next son: 1/5 × 1/2 = 1 in 10. A DNA test settles it.
+### Two trials in 2026
+| Trial | Result |
+| Gene therapy under the retina, 12 boys aged 5 to 18 in China | Splits closed in all 12 by 13 weeks. Sight rose by 11 letters, against 2 in the other eye, at 1 year. One macular hole. No change in cell function tests |
+| Acetazolamide tablets, 19 patients, randomised | No clear gain in retinal thickness, sharpness or daily sight |
+## D
+| Condition | Tells it apart |
+| Lazy eye | Normal OCT |
+| Cystoid macular swelling | Leak on dye test; responds to treatment |
+| Enhanced S-cone (NR2E3) | Night blind, both sexes, blue-cone ERG |
+| CRB1 maculopathy | Both sexes |
+| Goldmann-Favre | Pigment clumps, recessive |
+| Retinoblastoma | Mass, white pupil |
+| Injury | History, one eye |
+| Adult degenerative split | Older, far edge, normal macula |
+## N
+Sight falls in the first 5 to 10 years, then is fairly steady until the 50s, when the macula thins. Most work and live independently with aids. Some drive, though many cannot.
+## M
+| Area | Plan |
+| Eye checks | Every 6 to 12 months under 10; then yearly |
+| Glasses, patching | Yes: lazy eye adds to the loss |
+| Carbonic anhydrase drops or tablets | May thin the splits in a few people. A 2026 trial of tablets showed no overall gain. If tried, stop if there is no gain |
+| Surgery | Detachment, or blood that does not clear |
+| Laser to flat splits | Not advised: can cause detachment |
+| Sport | Eye protection; avoid boxing and head-knock sports |
+| School | Low vision support, front seat, large print |
+| Trials | Registry; avoid other eye procedures first if a trial is planned |
+## G
+- X-linked recessive. Explain with a drawing.
+- “Your daughters will all carry this, but should see well. Your sons cannot inherit it from you.”
+- Mothers may feel at fault. Say that nobody chooses their genes, and that most did not know.
+- Offer carrier tests to sisters when they can decide for themselves, often from 16.
+- Boys may hide their trouble at school. Ask how they manage the board, ball games and screens.
+- Test brothers by OCT and DNA, as early glasses and safety advice help.
+- Tell families that gene therapy is still in early trials, and beware of paid “treatments” abroad.
+## P
+- Fetal sexing from blood at about 9 weeks, then CVS if wanted. PGT-M is possible.
+- Few families choose these for this condition. Offer and respect.
+- Boys at risk: eye check in the first weeks and at 6 months.
+## Q
+? A boy of 7 has 6/24 in both eyes, and glasses do not help. OCT shows macular splits. Which gene?
+= RS1.
+? Which ERG finding is typical?
+= A b-wave smaller than the a-wave.
+? Why do injections for macular swelling fail?
+= The spaces are splits, not leaks.
+? An affected man asks about his grandsons. What do you say?
+= His daughters are carriers, so each of their sons has a 1 in 2 risk. His sons’ children are not at risk.
+? What did the 2026 acetazolamide trial show?
+= No clear benefit overall.
+## W
+- Sudden drop, floaters or shadow: same-day eye review.
+- White pupil or new squint in a baby: exclude retinoblastoma.
+- Head injury with new symptoms: dilated exam.
+## S
+Retina UK, Macular Society, RNIB.
+## R
+- [Liang 2026: gene therapy trial](https://doi.org/10.1056/NEJMoa2515953)
+- [Hensman 2026: acetazolamide trial](https://doi.org/10.1111/ceo.70146)
+- [GeneReviews: X-linked retinoschisis](https://www.ncbi.nlm.nih.gov/books/NBK1222/)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

@@ -1988,13 +1988,13 @@ E Nystagmus, slow pupils, sunken eyes, retinal appearance (often normal at first
 I Electroretinogram: flat or very reduced. • R32. • Kidney function, urine and ultrasound. • Very long chain fatty acids, and MRI if there are neurological signs. • Hearing test.
 D Achromatopsia, congenital stationary night blindness, albinism, optic nerve hypoplasia, Joubert, Senior-Loken and Alström syndromes, Zellweger spectrum, Batten disease, and cortical visual loss.
 N Sight ranges from light perception to about 6/60. Some genes are stable (GUCY2D) and others decline (AIPL1, RPE65). Development is usually normal in isolated disease with support. Keratoconus and cataract may follow.
-M RPE65 disease: refer for voretigene while retinal cells remain. • Trials for other genes. • Early vision and development services. • Discourage eye poking. • Yearly kidney checks for ciliopathy genes.
+M RPE65 disease: refer for voretigene while retinal cells remain. • AIPL1: UK treatment under a special licence helped young children, so refer at once. • Trials for other genes. • Early vision and development services. • Discourage eye poking. • Yearly kidney checks for ciliopathy genes.
 G Mostly autosomal recessive, 1 in 4. CRX, IMPDH1 and OTX2 can be dominant and new. Find the gene before quoting risk, as it also guides treatment and kidney checks.
 P Prenatal testing and PGT are possible with known variants.
 S Retina UK, LCA support through RNIB.
 
 @usher-syndrome
-B Usher proteins link hair cells and photoreceptors. It affects about 1 in 6,000 to 25,000 people and causes about half of all deafblindness in adults under 65. MYO7A is the commonest type 1 gene and USH2A the commonest type 2 gene.
+B Usher proteins link hair cells and photoreceptors. It affects about 1 in 6,000 to 29,000 people and causes about half of all deafblindness in adults under 65. MYO7A is the commonest type 1 gene and USH2A the commonest type 2 gene.
 H Newborn hearing result, age at walking, night vision, tripping, clumsiness in the dark, sport. • Siblings and related parents.
 E Balance (poor in type 1), hearing aids or implants, visual fields and retina. Other systems are normal.
 I R67 in every deaf child with late walking; R32 with retinal disease. • Electroretinogram, which changes before symptoms. • Vestibular tests. • Audiogram pattern: sloping in type 2.
@@ -2024,7 +2024,7 @@ E Spoke-wheel pattern at the fovea, side retinal splits, and vitreous veils. Car
 I OCT shows splits within the macula. • Electroretinogram: b-wave smaller than a-wave. • R32.
 D Amblyopia, cystoid macular oedema, Goldmann-Favre syndrome (NR2E3), CRB1 disease, retinitis pigmentosa, and retinal detachment.
 N Sight is often 6/18 to 6/60 in childhood, fairly stable in middle life, then falling after 50 from macular thinning. Bleeding or detachment occurs in about 5 to 20%, mostly before 10.
-M Correct refractive error and patch early. • Eye checks every 6 to 12 months under 10, then yearly. • Protective eyewear, and avoid contact sport with head blows. • Carbonic anhydrase inhibitors may help cysts. • Low vision and school support.
+M Correct refractive error and patch early. • Eye checks every 6 to 12 months under 10, then yearly. • Protective eyewear, and avoid contact sport with head blows. • Carbonic anhydrase inhibitors showed no overall benefit in a small 2026 trial. • Low vision and school support.
 G X-linked recessive. Sons of a carrier: 1 in 2. All daughters of an affected man are carriers, and his sons are clear. New variants are uncommon, so test mothers and offer carrier testing to sisters when older.
 P Fetal sexing is possible, but termination is rarely requested. Examine at-risk boys in infancy.
 S Retina UK, Macular Society.

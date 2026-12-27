@@ -357,6 +357,17 @@ optic fissure = the slit under the developing eye. It should close by week 7 of 
 posterior embryotoxon = a white line just inside the edge of the cornea. Common and harmless on its own.
 conformer; conformers = a smooth plastic shape placed in a small eye socket to help it grow.
 glaucoma = damage to the optic nerve, usually from high pressure in the eye.
+electro-oculogram = a test of the layer under the retina. It is abnormal in Best disease.
+OCT; optical coherence tomography = a quick light scan that shows the layers of the retina.
+fovea; foveal = the centre of the retina that gives sharp sight.
+foveal hypoplasia = a fovea that did not form its normal pit. Sharp sight is poor from birth.
+autofluorescence = a photograph that shows waste pigment in the cells under the retina.
+retinoschisis = splitting of the layers of the retina.
+gonioscopy = looking at the drain of the eye with a special contact lens.
+ptosis = drooping of the upper eyelid, on one or both sides.
+vestibular = to do with the balance part of the inner ear.
+crystallin; crystallins = the main proteins of the lens. They keep it clear.
+subretinal = placed under the retina, as in some gene therapies.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
