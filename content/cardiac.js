@@ -1,6 +1,6 @@
 addContent('cardiac', {
   refs: {
-    marfan: nbk('Marfan syndrome', 1335), lds: nbk('Loeys-Dietz syndrome', 1133), htad: nbk('heritable thoracic aortic disease', 1120), veds: gr('vascular Ehlers-Danlos syndrome'), lqt: nbk('long QT syndrome overview', 1129), arvc: nbk('ARVC overview', 1131), hcm: gr('hypertrophic cardiomyopathy overview', 'hypertrophic cardiomyopathy'), dcm: gr('dilated cardiomyopathy overview', 'dilated cardiomyopathy'), brug: gr('Brugada syndrome'), cpvt: gr('catecholaminergic polymorphic ventricular tachycardia')
+    ghent: ['Revised Ghent criteria for Marfan syndrome (2010)', 'https://doi.org/10.1136/jmg.2009.072785'], marfan: nbk('Marfan syndrome', 1335), lds: nbk('Loeys-Dietz syndrome', 1133), htad: nbk('heritable thoracic aortic disease', 1120), veds: gr('vascular Ehlers-Danlos syndrome'), lqt: nbk('long QT syndrome overview', 1129), arvc: nbk('ARVC overview', 1131), hcm: gr('hypertrophic cardiomyopathy overview', 'hypertrophic cardiomyopathy'), dcm: gr('dilated cardiomyopathy overview', 'dilated cardiomyopathy'), brug: gr('Brugada syndrome'), cpvt: gr('catecholaminergic polymorphic ventricular tachycardia')
   },
   topics: [
     { id: 'aorta', name: 'Aorta and connective tissue', genes: 'FBN1, TGFBR1, TGFBR2, COL3A1, ACTA2', codes: ['R125', 'R101'],
