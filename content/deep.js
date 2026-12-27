@@ -12295,11 +12295,13 @@ WT1 is a zinc finger protein that binds DNA. It guides early kidney and gonad ce
 - Urine protein to creatinine ratio.
 - Tumour tissue: loss of TRIM28 staining.
 ## V
-| Syndrome | Kidney | Gonads (46,XY) | Wilms risk |
-| Denys-Drash (exon 8 or 9) | Failure by 3 | Ambiguous | Over 70% |
-| Frasier (intron 9) | Failure in teens to 30s | Female, streak gonads | Low; gonadoblastoma 60% |
-| Truncating | Later, in some | Mild differences in boys | High, often both kidneys |
-| WAGR deletion | Failure in 40% or more by 20s | Undescended testes, hypospadias | About 50% |
+| Syndrome | Wilms risk | Kidney failure |
+| Denys-Drash (exon 8 or 9) | Over 70% | By 3 |
+| Frasier (intron 9) | Low | Teens to 30s |
+| Truncating | High, often both sides | Later, in some |
+| WAGR deletion | About 50% | 40% or more by 20s |
+### Gonads in 46,XY children
+Denys-Drash: ambiguous genitals. Frasier: female body with streak gonads, and gonadoblastoma in about 60%. Truncating variants: mild differences. WAGR: undescended testes and hypospadias.
 Girls (46,XX) with these variants usually have normal genitals, so kidney disease may be the only sign.
 ## X
 ### Wilms risk by group
@@ -12625,6 +12627,965 @@ Child Growth Foundation, Restricted Growth Association.
 - [Oktay 2026: growth hormone results](https://doi.org/10.1007/s00431-026-07135-7)
 - [Roelofsen 2026: SHOX duplications](https://doi.org/10.1093/ejendo/lvag068)
 - [GeneReviews: SHOX deficiency](https://www.ncbi.nlm.nih.gov/books/NBK1215/)
+@retinitis-pigmentosa
+## K
+- Rods fail first: night blindness, then tunnel vision, then central loss.
+- Over 80 genes and every pattern of inheritance. The family tree guides risk.
+- About 1 in 4 people have a syndrome. Always ask about hearing.
+- A few causes are treatable: find Refsum disease, vitamin E lack and RPE65.
+- RPGR gene therapy reached its trial goal for the first time in 2026, but is not yet licensed.
+## B
+About 1 in 3,000 to 4,000 people are affected. Inherited eye disease is a leading cause of sight registration in working-age adults in the UK. Around 60 to 70% now get a genetic answer.
+## T
+### Where genes act
+| Group | Examples |
+| Light signal | RHO, PDE6A, PDE6B |
+| Cell structure and transport | USH2A, RPGR, RP1, EYS |
+| RNA splicing | PRPF31, PRPF8, PRPF3 |
+| Vitamin A cycle | RPE65, RLBP1, LRAT |
+| Cilia in many organs | BBS genes, CEP290 |
+### Share by inheritance
+| Pattern | Share, about | Leading genes |
+| Recessive | 50 to 60% | USH2A, EYS |
+| Dominant | 15 to 25% | RHO, PRPF31, PRPH2 |
+| X-linked | 5 to 15% | RPGR (70 to 80%), RP2 |
+RPGR ORF15 is a long, repetitive stretch. Many standard tests read it badly.
+## H
+- Night vision: age when dark places became difficult. Compare with friends.
+- Bumping into people, missing steps, trouble with ball games.
+- Glare, colour, reading, driving.
+- Hearing at birth and now. Balance, late walking (Usher type 1).
+- Weight, extra digits, kidney disease, learning (Bardet-Biedl).
+- Smell, neuropathy, dry skin (Refsum). Diarrhoea (abetalipoproteinaemia).
+- Chloroquine, thioridazine; past eye infection or injury.
+- Pedigree: any male-to-male transmission? Women with patchy or late loss? Related parents?
+## E
+| Sign | How to look |
+| Bone spicules | Dark, branching specks in the mid-retina |
+| Narrow vessels, waxy pale disc | Ophthalmoscope |
+| Cataract | Cloud at the back of the lens |
+| Fields | Finger test from the side; ring of loss |
+| Hands and feet | Extra digits, scars, short fourth toe (Refsum) |
+| Skin, gait, reflexes | Scale; ataxia; absent ankle jerks |
+| Mother of an affected boy | Golden sheen or patchy change in the retina |
+## I
+- Eye clinic: electroretinogram, OCT, autofluorescence and fields.
+- R32 for retinal disorders. R33 when X-linked disease is likely, with special ORF15 testing.
+- Phytanic acid, vitamin E and lipids if signs fit.
+- Hearing test for all with USH2A, or any doubt.
+- Kidney function and ultrasound if Bardet-Biedl or Senior-Loken syndrome is possible.
+- Genome sequencing for unsolved cases: deep intronic USH2A, structural change.
+## V
+| Gene | Typical course |
+| RPGR | Onset 5 to 15; legal blindness often by 30 to 45 |
+| USH2A | Onset teens to 20s; hearing loss in some |
+| RHO p.Pro347Leu | Severe. Other RHO changes may affect only the lower retina |
+| PRPF31 | Skips people, because some have a strong normal copy |
+| PRPH2 | Very variable: macular pattern or RP in one family |
+| RP2 | Early central loss, short sight |
+## X
+### Isolated case with no gene found
+| Situation | Risk |
+| Sibling of an affected woman | About 1 in 5 to 1 in 4 if recessive |
+| Child of an affected person | About 1 to 2%, plus a small chance of dominant disease |
+| Isolated man | 10 to 15% are X-linked: test RPGR first |
+### X-linked family
+Affected man: all daughters carry it, no sons. Carrier woman: 1 in 2 for each child. About 1 in 4 to 1 in 3 carriers develop real visual problems.
+### Worked sum
+USH2A disease, unrelated partner. About 1 in 70 people carry a USH2A variant. Risk to a child is 1/70 × 1/2 = 1 in 140.
+## D
+- Usher syndrome, Bardet-Biedl syndrome, Refsum disease.
+- Leber congenital amaurosis: before 1 year.
+- Cone-rod dystrophy: colour and central sight first.
+- Choroideremia: X-linked, pale fundus.
+- Congenital stationary night blindness: does not progress.
+- Mitochondrial disease (NARP, Kearns-Sayre).
+- Cancer or autoimmune retinopathy: fast, adult.
+- Syphilis, rubella, drug toxicity, old detachment: often one-sided.
+## N
+Night blindness starts first, then rings of field loss over 10 to 30 years. Reading vision often lasts to mid-life. Total blindness is uncommon. Macular swelling and cataract are treatable causes of worsening. Many people see flickering lights. Visual images (Charles Bonnet syndrome) can occur and do not mean mental illness.
+## M
+### Clinic
+- Yearly review. Treat macular swelling and cataract.
+- Low vision service, orientation training, screen readers, and Certificate of Vision Impairment.
+- DVLA must be told if fields are affected.
+- Work and school support. Mood.
+- High-dose vitamin A: not advised. It harms in ABCA4 disease and pregnancy.
+### Gene-based treatment (December 2026)
+| Treatment | Status |
+| Voretigene for RPE65 | Available on the NHS for people with two variants and enough living retina |
+| Laru-zova for RPGR | The pivotal VISTA trial met its main goal: better sight in dim light at 12 months (company report, September 2026). Not licensed |
+| Bota-vec for RPGR | The phase 3 trial missed its main goal in 2025. The company applied for European approval in December 2026 |
+| Optogenetics (light sensors in other cells) | Small trials in very poor sight show modest gains |
+Results given by companies need peer review.
+## G
+- Give the inheritance only when the pedigree or gene supports it.
+- A clear RPGR result may be a testing gap. Ask how ORF15 was read.
+- Women carriers need their own eye checks.
+- PRPF31: warn that a well person can carry it.
+- Testing children without symptoms: weigh schooling and planning against loss of choice.
+- Update old families: new genes and treatments change advice.
+## P
+- PGT-M and prenatal testing are available for known variants, and rarely asked for.
+- X-linked: discuss fetal sexing and options.
+- Pregnancy: no clear effect on sight. Avoid high-dose vitamin A and acetazolamide without advice.
+## Q
+? A man of 22 has severe RP. His mother has mild night blindness. His brother is well. What test must not be missed?
+= RPGR with proper ORF15 coverage (R33). She may be a manifesting carrier.
+? A woman with RP has poor smell, dry scaly skin and weak ankles. What blood test?
+= Phytanic acid for Refsum disease, which responds to diet.
+? PRPF31 is found in a man. His affected uncle and well mother fit how?
+= She carries the variant without disease: incomplete penetrance.
+? A couple ask about gene therapy they saw on the news. What do you say?
+= Only RPE65 treatment is routine. RPGR treatments are in trials or under review. Find the gene first.
+? A person with RP sees faces and patterns that are not there. What is it?
+= Charles Bonnet syndrome. Reassure.
+## W
+- Rapid loss over weeks is not RP: refer urgently.
+- Always check hearing in a child with night blindness.
+- One-sided “RP” usually has another cause.
+## S
+Retina UK, RNIB, Usher Kids UK.
+## R
+- [Han 2026: optogenetic trial](https://doi.org/10.1016/j.ajo.2026.03.042)
+- [GeneReviews: retinitis pigmentosa overview](https://www.ncbi.nlm.nih.gov/books/NBK1417/)
+
+@severe-combined-immunodeficiency
+## K
+- A baby without working T cells. It is an emergency.
+- Low lymphocytes in an infant are the clue on a simple blood count.
+- No live vaccines: no BCG, no rotavirus.
+- Early transplant, before infection, gives over 90% survival.
+- Newborn screening runs in parts of England as an evaluation, not everywhere in the UK.
+## B
+About 1 in 45,000 to 60,000 births, and more often where parents are related. In a seven-year Spanish programme, 9 of 420,263 babies had SCID or no thymus: 1 in 46,753.
+## T
+### Four ways to lose T cells
+| Fault | Genes | Cells |
+| Growth signals | IL2RG (X-linked), JAK3 | T-, B+, NK- |
+| Growth signals | IL7R | T-, B+, NK+ |
+| Building the receptor | RAG1, RAG2, DCLRE1C | T-, B-, NK+ |
+| Toxic build-up | ADA | T-, B-, NK- |
+| Other | CD3 genes, CORO1A, PNP, AK2 | Varied |
+IL2RG makes the gamma chain shared by six interleukin receptors. That is why one gene stops both T and NK cells.
+TRECs are small DNA circles left when a T cell builds its receptor. New T cells contain them. A blood spot with few TRECs signals few new T cells.
+## H
+- Thrush that returns, diarrhoea, poor weight gain, pneumonia, persistent viruses.
+- Vaccines given: BCG scar with ulcer, rotavirus diarrhoea.
+- Rash from birth; blood transfusions.
+- Family: baby deaths, boys on the mother’s side, related parents.
+- Deafness or bony ribs (ADA); small head (LIG4, NHEJ1); deafness with AK2.
+## E
+| Sign | How to look |
+| Tonsils and lymph nodes | Absent or tiny |
+| Mouth and nappy area | Thrush |
+| Chest | Fast breathing, few crackles (Pneumocystis) |
+| Skin | Red peeling rash (Omenn syndrome, or mother’s cells) |
+| Growth and head | Plot |
+| BCG site | Ulcer, swollen node |
+## I
+- Full blood count today: under 2.8 × 10⁹ lymphocytes per litre needs subsets. A normal count does not exclude it, as mother’s T cells may be present.
+- Lymphocyte subsets with naive T cells, immunoglobulins, T cell response.
+- Virus PCR: CMV, EBV, adenovirus, HIV.
+- Chest X-ray: no thymus shadow.
+- ADA enzyme and R16. R15 panel. R235 if the gamma chain pattern fits. Mark requests urgent.
+- Maternal T cell engraftment test.
+- Radiosensitivity testing for T-, B-, NK+ disease.
+## V
+- Leaky variants (some function) give Omenn syndrome or later onset.
+- DCLRE1C, LIG4 and NHEJ1: sensitive to radiation and chemotherapy. Reduce doses.
+- IL2RG and JAK3: transplant works well, but warts and lasting low B and NK function can follow.
+- ADA: non-immune problems persist after transplant: hearing, behaviour, lungs.
+## X
+### Outcome
+| Situation | Survival, about |
+| Transplant before 3.5 months | 94% |
+| Older, no infection | 90% |
+| Older, active infection | 50 to 80% |
+| No treatment | Death by 1 to 2 years |
+In the Spanish programme, diagnosis was at a median of 9 days and definitive treatment at 3 months. Survival was 88%.
+### What screening finds
+Of 105 positive screens there: 9 severe cases, 53 with other low T cell states, and 33 false positives.
+### Family sums
+- IL2RG carrier mother: 1 in 4 for an affected child overall, 1 in 2 for sons.
+- Mother of one affected son with no family history: about 2 in 3 are carriers; the rest are new or mosaic.
+- Recessive types: 1 in 4.
+## D
+- 22q11.2 deletion and CHARGE syndrome: no thymus. Needs thymus transplant, not marrow.
+- FOXN1 disease: no thymus, no hair.
+- HIV infection.
+- Severe prematurity, heart surgery with thymus removal, lymph loss.
+- Trisomy 21: modestly low TRECs.
+- Ataxia-telangiectasia: can be found by screening.
+- Combined deficiencies: MHC class II, ZAP70, CD40 ligand.
+- Severe eczema or food allergy.
+## N
+Babies are well for the first weeks because of mother’s antibodies. Infection starts at 2 to 6 months. After treatment, most have normal schooling. Late concerns are low B cell function needing immunoglobulin, warts, growth, fertility after conditioning, and thyroid disease.
+## M
+### First 24 hours
+- Isolate. Phone a national centre: Newcastle or Great Ormond Street.
+- Stop live vaccines for the baby. Ask about household vaccines.
+- Only irradiated, CMV-negative blood.
+- Pause breastfeeding until the mother’s CMV status is known. Support expressing.
+- Start Pneumocystis prevention, antifungal, and immunoglobulin.
+### Cure
+- Matched sibling or other donor transplant.
+- Gene therapy: ADA (NHS provision by a specialist route), with trials for IL2RG and Artemis.
+- Enzyme replacement as a bridge in ADA.
+### Newborn screening in the UK
+TREC screening began in parts of England in September 2021. In 2025 the UK National Screening Committee proposed to extend the evaluation rather than adopt it nationally. NHS England reported that it was not cost effective alone. Spinal muscular atrophy screening evaluation started in October 2026 and may share the test. Check your area.
+## G
+- Tell families quickly which relatives are at risk: pregnant sisters of the mother first.
+- IL2RG: carrier testing by variant. Skewed X-inactivation in T cells supports carrier status.
+- Test a sibling who might donate before use.
+- After a death without a sample, test the parents, and use stored blood spots.
+- Plan the birth: cord blood tests, isolation, and no BCG.
+## P
+- CVS or PGT-M with a known variant.
+- Many couples choose testing to prepare for early transplant, not to end pregnancy.
+- Stem cell transplant before birth has been done in rare cases. It is not standard.
+## Q
+? A boy of 4 months has thrush, poor growth and lymphocytes of 0.9. What do you do first?
+= Isolate, stop live vaccines, call a national centre, and send lymphocyte subsets today.
+? T cells and NK cells are absent, but B cells are present, in a boy. Which gene?
+= IL2RG. JAK3 gives the same pattern in boys or girls.
+? A screened baby has no TRECs, a heart defect and low calcium. What do you think of?
+= 22q11.2 deletion with no thymus.
+? A mother carries an IL2RG variant and is 12 weeks pregnant. What do you offer?
+= Fetal sexing, CVS if she wishes, and a plan for the first day of life.
+? Why might a baby with SCID have a normal lymphocyte count?
+= Mother’s T cells crossed the placenta and grew. Check naive T cells.
+## W
+- Do not give BCG when there is a family history until immune tests are back.
+- Unirradiated blood can kill through graft-versus-host disease.
+- “Eczema” with a high eosinophil count and swollen nodes may be Omenn syndrome.
+## S
+Immunodeficiency UK, Bubble Foundation, Anthony Nolan.
+## R
+- [Argudo-Ramírez 2026: seven years of screening](https://doi.org/10.3389/fimmu.2026.1803232)
+- [Westwood 2026: UK screening evidence review](https://doi.org/10.3310/GJMW5701)
+- [GeneReviews: X-linked SCID](https://www.ncbi.nlm.nih.gov/books/NBK1410/)
+
+@familial-dementia-and-motor-neurone-disease
+## K
+- One C9orf72 expansion can cause dementia in one relative and motor neurone disease in another.
+- Order by first symptom: memory (PSEN1, APP), behaviour or language (C9orf72, GRN, MAPT), weakness (C9orf72, SOD1).
+- Ask for a C9orf72 repeat test by name.
+- Use the Huntington protocol for predictive tests.
+- Offer SOD1 testing in motor neurone disease, because tofersen targets it.
+## B
+Dementia affects about 1 million people in the UK. Under 1% have a dominant Alzheimer gene. In frontotemporal dementia, about 1 in 3 have a strong family history, and 10 to 20% carry a known variant. Motor neurone disease affects about 5,000 people in the UK at one time. About 10% report family history, but genes are also found in 5 to 10% of those who do not.
+## T
+### Proteins and genes
+| Gene | Mechanism | Disease |
+| PSEN1, PSEN2, APP | More sticky amyloid | Alzheimer disease |
+| GRN | Half the normal progranulin; TDP-43 clumps | Frontotemporal dementia |
+| MAPT | Tau clumps | Frontotemporal dementia, parkinsonism |
+| C9orf72 | GGGGCC repeat, over about 30, often thousands; toxic RNA and protein | Dementia, motor neurone disease or both |
+| SOD1 | Toxic misfolded enzyme | Motor neurone disease |
+| TARDBP, FUS | RNA-handling proteins in the wrong place | Motor neurone disease; FUS can start in teens |
+| VCP | Protein clearance | Dementia, muscle disease, Paget disease |
+## H
+- First symptom and who noticed it. Date it by life events.
+- Memory, words, faces, finding the way.
+- Lost empathy, impulsive acts, sweet foods, rituals.
+- Delusions or hallucinations: common first sign in C9orf72.
+- Weak grip, tripping, slurred speech, twitching, weight loss.
+- Falls, stiffness.
+- Relatives: “psychiatric illness”, “Parkinson’s”, early death, suicide.
+- Records and brain donation reports.
+## E
+| Part | Look for |
+| Thinking | Orientation, recall, naming, verbal fluency |
+| Frontal | Grasp, copying gestures, blunt remarks |
+| Tongue and limbs | Wasting and twitching at rest |
+| Reflexes | Brisk in a wasted limb: motor neurone disease |
+| Eye movements | Slow downward gaze |
+| Walking | Stiff, small steps |
+| Bones and shoulders | Paget disease and weakness: VCP |
+## I
+- Reversible causes: B12, thyroid, infection, alcohol, sleep, medicines, depression.
+- MRI. Uneven shrinkage suggests GRN. Front temporal poles suggest MAPT.
+- CSF or blood Alzheimer markers, in specialist clinics.
+- R458 for dementia. R460 for motor neurone disease. Confirm that the C9orf72 repeat is included.
+- Plasma progranulin when GRN is uncertain.
+- EMG, breathing tests, swallow.
+- Consider prion disease (PRNP) if decline is fast, and CADASIL if there are strokes.
+## V
+| Gene | Onset | Penetrance |
+| PSEN1 | 30 to 60, similar within a family | Nearly complete |
+| APP | 40 to 65; bleeding with duplication | High |
+| PSEN2 | 40 to 75 | About 95% |
+| C9orf72 | 20s to 90s | Less than once thought in unselected people |
+| GRN | 40 to 85 | About 90% by 70 to 75 |
+| MAPT | 25 to 65 | High |
+| SOD1 p.Ala5Val | About 50, death in 1 to 2 years | High |
+| SOD1 p.Asp91Ala | Slow; can be recessive | Varies |
+C9orf72 repeats are found in about 1 in 400 to 1,000 UK people, more often than disease would predict. So a chance finding carries lower risk than a finding in an affected family. Repeat length in blood does not predict onset.
+## X
+### Risk to first-degree relatives
+| Situation | Risk, about |
+| Dominant gene known | 1 in 2 to inherit |
+| One relative with late Alzheimer disease | About twice average: 20 to 30% lifetime |
+| One relative with motor neurone disease, no gene | 1 to 2% lifetime, against 0.3% |
+### Worked sum
+A well woman of 65 has a father with GRN dementia. If 60% of carriers are affected by 65, her chance of carrying is (0.5 × 0.4) ÷ (0.5 × 0.4 + 0.5) = 29%.
+## D
+- Late-onset Alzheimer disease, vascular and Lewy body dementia.
+- Huntington disease and its mimics.
+- Prion disease.
+- CADASIL, CSF1R leukoencephalopathy.
+- Niemann-Pick disease type C, metachromatic leukodystrophy, in the young.
+- Kennedy disease: slow, breast growth, tremor.
+- Hereditary spastic paraplegia, SMA type 4.
+- Multifocal motor neuropathy: treatable.
+- Primary psychiatric illness.
+## N
+Genetic Alzheimer disease lasts about 8 to 12 years. Frontotemporal dementia lasts about 6 to 10. Motor neurone disease has a median survival of 2 to 4 years, shorter with C9orf72. Brain and blood changes start 10 to 20 years before symptoms.
+## M
+### Now
+- Specialist clinic, named worker, carers’ support, power of attorney, driving, firearms, money safeguards.
+- Cholinesterase inhibitors help Alzheimer disease, not frontotemporal dementia.
+- Motor neurone disease: riluzole, breathing support, feeding tube, speech banking.
+### Gene-targeted drugs
+| Drug | Gene | Status, December 2026 |
+| Tofersen | SOD1 | UK licence July 2025. NICE’s first draft (November 2026) did not recommend it. Check the final decision |
+| Latozinemab | GRN | Phase 3 trial (2026): raised progranulin, but did not slow disease |
+| Antisense for C9orf72 | C9orf72 | Earlier trials failed |
+The latozinemab result is a lesson: correcting a blood marker is not the same as helping people.
+### Prevention trials
+DIAN-TU for Alzheimer genes, ATLAS for well SOD1 carriers, and GENFI for frontotemporal dementia families.
+## G
+- Predictive testing: 18 or over, at least two sessions, support person, time to change their mind, and follow-up.
+- Tell C9orf72 families that either disease can occur.
+- Do not test children.
+- APOE: not used to predict in NHS clinics. It may be tested before anti-amyloid treatment. This can reveal family risk, so consent matters.
+- Discuss insurance, work, and who else will learn the result.
+- Consider that a clinic patient may lack capacity. Test in best interests only if it helps them or relatives, by proper process.
+## P
+- PGT-M, including non-disclosure methods in some centres.
+- Prenatal testing and exclusion testing (R471): discuss that a later termination reveals or implies risk.
+- Pregnancy with motor neurone disease needs breathing review.
+## Q
+? A man of 55 has new gambling and paranoia. His mother died of motor neurone disease. Which test?
+= C9orf72 repeat testing, through R458 or R460.
+? An exome in a man with familial motor neurone disease is clear. Is C9orf72 excluded?
+= No. Repeats need a special assay.
+? A daughter of a PSEN1 carrier, 22, wants a test this week. What do you do?
+= See her soon, explore why now, and follow the predictive protocol. Do not rush the blood test.
+? Tofersen is mentioned by a patient with SOD1 disease. What is the UK position?
+= Licensed, but NICE’s first draft did not support NHS use. Check for a final decision and access routes.
+? A couple of 70 ask if their daughter needs tests because he has Alzheimer disease from 78. What do you say?
+= Late onset in one person is rarely due to a single gene. Her risk is about double average, and no gene test is needed.
+## W
+- Swallowing or breathing trouble in motor neurone disease: urgent review.
+- Rapid decline over weeks: think prion, autoimmune or infection.
+- Ask about suicidal thoughts and safety in predictive testing.
+## S
+Rare Dementia Support, Motor Neurone Disease Association, Alzheimer’s Society.
+## R
+- [Simmons 2026: latozinemab trial](https://doi.org/10.1002/alz.71947)
+- [GeneReviews: C9orf72 disease](https://www.ncbi.nlm.nih.gov/books/NBK268647/)
+- [GeneReviews: frontotemporal dementia from GRN](https://www.ncbi.nlm.nih.gov/books/NBK1371/)
+
+@x-linked-adrenoleukodystrophy
+## K
+- A boy with new behaviour or learning problems and dark skin needs very long chain fatty acids.
+- The variant does not predict the type of disease, even in brothers.
+- Brain disease in boys is treatable only if found on MRI before symptoms.
+- Adrenal failure can come first and can kill.
+- Over 80% of women who carry it have symptoms by 60. They are not “just carriers”.
+## B
+About 1 in 15,000 to 20,000 births, counting both sexes. It is the commonest peroxisomal disorder. Newborn screening runs in the United States, the Netherlands (boys) and pilots elsewhere. It is not part of UK screening.
+## T
+### The peroxisome door
+ABCD1 makes a gate that moves very long chain fatty acids into peroxisomes for breakdown. Without it, C26:0 builds up in the brain, cord and adrenal glands.
+Two processes follow. Slow nerve fibre loss in the cord affects nearly every adult male. Fast, inflamed loss of brain myelin strikes some. What triggers it is unknown, though head injury may play a part.
+Over 900 variants are listed at adrenoleukodystrophy.info.
+## H
+- School: attention, handwriting, hearing, vision, falls, change in personality.
+- Tiredness, vomiting, salt craving, tanned skin, collapse with illness.
+- Men: stiff legs, bladder, bowel, erection problems.
+- Women over 35: leg stiffness, urgency, pain, falls.
+- Mother’s side: Addison disease, “multiple sclerosis”, boys who died young, stiff legs.
+## E
+| Sign | How to check |
+| Skin | Dark creases, gums, scars, nipples |
+| Blood pressure | Low; drops on standing |
+| Vision and hearing | Follows objects? Understands speech in noise? |
+| Legs | Tone, reflexes, plantar response |
+| Vibration | Tuning fork at the toes |
+| Walking | Heel to toe, running |
+| Scalp hair in men | Thin, early balding |
+## I
+- Very long chain fatty acids: high C26:0 and ratios. Raised in all or nearly all males.
+- Women: normal in 15 to 20%. Test ABCD1. C26:0-lysophosphatidylcholine is more sensitive.
+- ABCD1 sequencing with dosage. A pseudogene family can confuse results. Use R109 (childhood) or R62 (adult) leukodystrophy panels.
+- Cortisol and ACTH at 9 am.
+- MRI brain. In boys, change usually starts in the back of the corpus callosum.
+### MRI advice (2026 international)
+Core screening scans: 3D T1, T2, 3D FLAIR and diffusion. Contrast is used in set situations, such as when a lesion is found. The Loes score (0 to 34) measures extent. Enhancement with contrast predicts fast progress.
+## V
+| Type | Who | Course |
+| Childhood cerebral | 35 to 40% of boys, 3 to 12 | Severe disability in 2 to 4 years |
+| Adult cerebral | 20% or more of men with cord disease | Fast, once inflamed |
+| Adrenomyeloneuropathy | Nearly all men, from 20 to 40 | Slow, over decades |
+| Adrenal only | 10% at one time; most progress | Lifelong hormones |
+| Women | Over 80% by 60 | Cord and nerve signs. Adrenal and brain disease are rare |
+Type does not run true in a family. Never predict a boy’s future from his uncle.
+## X
+### Family risk
+| Parent | Sons | Daughters |
+| Carrier mother | 1 in 2 affected | 1 in 2 carry |
+| Affected father | None | All carry |
+New variants: about 4 to 5%, plus mosaic parents (under 1%).
+### Lifetime figures for a male
+| Problem | Chance, about |
+| Adrenal failure | 80%, half before 10 |
+| Cerebral disease before 18 | 35 to 40% |
+| Cord disease | Nearly 100% if he lives to mid-life |
+### Newborn screening performance
+A Danish study of 61,431 babies used three steps: two fatty acid tests, then sequencing. It found all known males. After step two, 82% of positive boys truly had it.
+## D
+- ADHD, autism, hearing problem, depression.
+- Metachromatic leukodystrophy: neuropathy, gallbladder.
+- Krabbe and Alexander disease.
+- Multiple sclerosis.
+- Hereditary spastic paraplegia, B12 lack, cord compression.
+- Autoimmune Addison disease, X-linked adrenal hypoplasia.
+- Zellweger spectrum: raised fatty acids in infants with floppiness.
+- CADDS: deletion of ABCD1 and BCAP31, with severe newborn liver disease.
+## N
+Boys are well at first. Cerebral disease starts at 3 to 12, peaking at about 7. Without treatment, walking, sight and speech are lost in 6 months to 2 years. In 10 to 15%, lesions stop by themselves. Men develop stiff legs in the 20s to 40s, and many use a wheelchair 10 to 15 years later. Women progress more slowly.
+## M
+### Boys and men without brain disease
+| Check | Plan |
+| MRI brain | 12 to 18 months, again a year later, 6-monthly from 3 to 12, then yearly |
+| Cortisol and ACTH | Every 3 to 6 months from birth to 10, then yearly |
+| Neurology | Yearly in adults |
+Give a steroid emergency card, and injection training if replacement is needed.
+### Cerebral disease
+- Stem cell transplant early: Loes under about 9, with little or no symptoms. Late transplant can speed decline.
+- Gene therapy (elivaldogene) is an alternative in the United States only when no matched donor exists. Blood cancers have occurred in about 1 in 10 treated boys. It is not marketed in Europe.
+- Leriglitazone: in an early trial analysis, all 11 boys had slower lesion growth at 24 weeks, and five had stopped. It had no control group. Check present licence status.
+### Cord disease
+Baclofen, bladder care, physiotherapy, pain and sexual health support.
+### Do not use
+Lorenzo’s oil and low-fat diet: no proof that they prevent disease.
+## G
+- Test every at-risk boy and man now, whatever his health. Start with the mother’s brothers, sisters’ sons and brothers.
+- Test newborn boys at birth, by variant or fatty acids.
+- Adult women: offer testing and neurological review.
+- Girls: usually wait until they can choose.
+- Parents live between scans: give prompt results and support.
+- Do not call women “unaffected”.
+## P
+- PGT-M, CVS and fetal sexing.
+- Male baby at risk who is born: test within days. Check adrenal function early.
+- Women with adrenal failure (rare) need steroid cover in labour.
+## Q
+? A boy of 7 has failing school work and dark gums. Two tests today?
+= 9 am cortisol with ACTH, and very long chain fatty acids. Then urgent MRI.
+? His well brother, 4, has the variant and a clear MRI. What is the plan?
+= MRI every 6 months to 12, and adrenal tests every 3 to 6 months.
+? A woman of 50 has stiff legs and urgency, with normal fatty acids. Is ALD excluded?
+= No. Up to 1 in 5 carrier women have normal levels. Test ABCD1.
+? A man of 30 has “primary progressive MS” and Addison disease. What do you test?
+= Very long chain fatty acids and ABCD1.
+? Parents ask if his mild uncle means a mild future. What do you say?
+= No. Type cannot be predicted within a family.
+## W
+- Vomiting or drowsiness in an affected male: give hydrocortisone first.
+- Every boy with Addison disease and no antibodies needs this test.
+- A new MRI lesion is a phone call to the transplant centre, not a clinic letter.
+## S
+Alex, The Leukodystrophy Charity.
+## R
+- [Yska 2026: MRI recommendations](https://doi.org/10.1212/WNL.0000000000214657)
+- [Videbæk 2026: Danish newborn screening](https://doi.org/10.1016/j.ymgme.2026.110301)
+- [García-Cazorla 2025: leriglitazone](https://doi.org/10.1016/j.eclinm.2025.103265)
+- [GeneReviews: X-linked adrenoleukodystrophy](https://www.ncbi.nlm.nih.gov/books/NBK1315/)
+
+@dravet-syndrome
+## K
+- A healthy baby has long, one-sided seizures with fever at 4 to 8 months.
+- SCN1A loss of function in over 80 to 90%. Test early.
+- Avoid sodium channel blockers: they make seizures worse.
+- Vaccines may bring the first seizure forward. They do not cause the condition.
+- Discuss SUDEP openly.
+## B
+About 1 in 15,000 to 20,000 births. SCN1A disease is one of the commonest single-gene epilepsies. Many adults with learning disability and epilepsy remain undiagnosed.
+## T
+### Brakes without power
+SCN1A makes the NaV1.1 sodium channel, used mostly by calming (inhibitory) nerve cells. With half the channels, these cells fail to fire, and the brain is over-active. Drugs that block sodium channels weaken the brakes further.
+| Variant | Usual result |
+| Truncating, or whole-gene deletion | Dravet syndrome |
+| Missense in the pore | Dravet syndrome |
+| Milder missense | GEFS+: febrile seizures plus others in a family |
+| Gain of function | Very early severe epilepsy with movements (before 3 months), or hemiplegic migraine |
+In gain-of-function disease, sodium channel blockers may help. So the type of variant matters for treatment.
+## H
+- Age and length of the first seizure. Fever? Hot bath? Vaccine? Which side?
+- Development before and after.
+- Seizure types: jerks, stares, drops, long clusters.
+- Drugs tried. Which made it worse?
+- Sleep, appetite, behaviour, walking.
+- Family: febrile seizures past 6 years, epilepsy, migraine with weakness.
+- An adult: ask parents for infant history.
+## E
+- Often normal in the first year.
+- Later: unsteady walking, crouched knees, turned-out flat feet, tremor.
+- Skin and face: normal. Signs suggest another cause.
+- Head size: normal, or slightly small later.
+- Weakness of one side after a seizure: usually passes.
+## I
+- R27, or the epilepsy route agreed locally, with SCN1A dosage. Mark urgent, as it changes drugs.
+- MRI and EEG: often normal in the first year.
+- Glucose in blood and CSF if GLUT1 deficiency is possible.
+- Clear test with a typical history: ask about deep intronic (poison exon) variants and mosaicism.
+- ECG before some drugs; echocardiogram with fenfluramine.
+## V
+- Early onset, truncating variants and long status predict worse outcome, but overlap is wide.
+- An online calculator from UK and other data uses onset age and variant score to estimate Dravet against GEFS+ in the first year. It aids, and does not replace, clinical judgement.
+- Mosaic parents have milder or no signs.
+- Other genes with similar illness: PCDH19, GABRG2, GABRA1, STXBP1, HCN1, SCN1B (recessive), SCN2A, SCN8A.
+## X
+| Outcome | Figure, about |
+| New variant | 90% |
+| Mosaic parent found by deep testing | 5 to 10% |
+| Death before adult life | 10 to 20% |
+| Of deaths, from SUDEP | Half |
+| SUDEP rate | 9 per 1,000 person-years: about 1 in 110 each year |
+### Recurrence
+- Parents clear by standard test: quote a few per cent.
+- Parents clear by deep testing: about 1% or less.
+- Parent mosaic: up to 50%, by level.
+- Parent with GEFS+: 1 in 2 to inherit; Dravet in a minority.
+### Early score
+In one Japanese study, risk was high with onset before 7 months, five or more seizures, or a seizure over 10 minutes.
+## D
+- Simple febrile seizures: short, whole body, under 15 minutes, once.
+- GEFS+.
+- PCDH19 epilepsy: girls, clusters with fever.
+- GLUT1 deficiency: treat with diet.
+- Mitochondrial (POLG) disease: valproate is dangerous. Test before use if signs fit.
+- Lennox-Gastaut syndrome.
+- Encephalitis, FIRES.
+- Vaccine reaction label: revisit.
+## N
+Year 1: long febrile seizures. Years 1 to 5: many seizure types, slowed development. Later: fewer daytime seizures, more at night, with learning disability in nearly all, from mild to severe. Walking worsens in the teens. Adults may have slowness and stiffness like Parkinson disease.
+## M
+### Medicines
+| Use | Avoid as regular treatment |
+| Valproate, clobazam | Carbamazepine, oxcarbazepine |
+| Stiripentol with both | Lamotrigine |
+| Fenfluramine (NICE recommended) | Phenytoin |
+| Cannabidiol with clobazam (NICE recommended) | Vigabatrin, tiagabine |
+| Topiramate, ketogenic diet, bromide | Lacosamide, rufinamide: caution |
+Valproate has strict UK rules for people under 55 because of pregnancy and fertility harm. Fenfluramine needs heart scans.
+### Emergency plan
+Buccal midazolam. Written hospital plan that lists drugs to avoid.
+### Prevention
+- Vaccinate, with fever plan. Skipping vaccines is riskier.
+- Avoid overheating; cool clothing and shade.
+- Night monitor or shared room. Explain SUDEP.
+### Zorevunersen
+It is an antisense drug given into the spinal fluid, which raises NaV1.1 from the healthy copy. In early open-label studies of 81 children (NEJM, 2026), those on the highest dose had 59 to 91% fewer convulsive seizures over 20 months of follow-up. There was no comparison group. Raised CSF protein was common. The phase 3 trial is due to report in 2027. It is not licensed.
+## G
+- Tell parents that nothing they did caused it, vaccine included.
+- Offer deep sequencing of parents before giving recurrence risk.
+- Do not predict severity for a GEFS+ variant in pregnancy.
+- Adults with unexplained epilepsy and learning disability: test, as stopping a sodium channel blocker can help.
+- Siblings with febrile seizures need review.
+- Give the family a one-page letter for school, ambulance and hospital: diagnosis, rescue plan and drugs to avoid.
+- Offer contact with a family group early. Many parents carry years of blame about the vaccine.
+## P
+- Offer CVS or PGT-M even when parents are clear.
+- Women with SCN1A epilepsy: avoid valproate; plan early with neurology and take folic acid.
+- Fever in labour: treat promptly.
+## Q
+? A baby of 5 months has had two 30-minute left-sided seizures, one after a vaccine. What do you do?
+= Request SCN1A testing now, avoid sodium channel blockers, give a rescue plan, and continue vaccines with fever care.
+? Carbamazepine doubled his seizures. Why?
+= It blocks the few sodium channels left in calming cells.
+? Parents test clear on standard sequencing. What risk do you quote?
+= A few per cent, because of mosaicism. Offer deep testing and prenatal testing.
+? An SCN1A missense variant comes from a well father with childhood febrile seizures. What is this?
+= Probably GEFS+. The child’s illness could be milder, but watch closely.
+? A 10-week-old has severe seizures, joint contractures and constant movements with an SCN1A variant. What is different?
+= It may be gain of function. Sodium channel blockers may help. Get expert advice.
+## W
+- Status epilepticus over 5 minutes: treat by plan and call 999.
+- Never stop clobazam or valproate suddenly.
+- High fever with coma after status: watch for brain swelling and liver failure.
+## S
+Dravet Syndrome UK, SUDEP Action, Epilepsy Action.
+## R
+- [Laux 2026: zorevunersen](https://doi.org/10.1056/NEJMoa2506295)
+- [Cross 2026: stiripentol combinations, consensus](https://doi.org/10.1002/epi4.70245)
+- [GeneReviews: SCN1A seizure disorders](https://www.ncbi.nlm.nih.gov/books/NBK1318/)
+
+@holoprosencephaly
+## K
+- The front of the brain fails to split in two. The face often shows how severe it is.
+- Chromosomes first: up to half have trisomy 13 or another change.
+- Look at the parents’ faces and teeth. A mild sign can mean a dominant gene.
+- Diabetes before pregnancy is the main known risk factor that can be changed.
+- Quote recurrence only after chromosomes, gene tests and examination of parents.
+## B
+It occurs in about 1 in 250 early embryos, but 1 in 10,000 to 16,000 births. Most affected pregnancies are lost.
+## T
+### A signal from the midline
+In weeks 3 to 4, tissue under the brain releases SHH. This tells the forebrain and eyes to divide. Low signal leaves one ventricle and close-set features.
+| Gene | Share of non-chromosomal cases, about | Clue |
+| SHH | 5 to 10% | Families with very mixed signs |
+| ZIC2 | 5 to 9% | Typical face missing; mostly new |
+| SIX3 | 3% | Severe, eyes |
+| TGIF1 | 1% | Mild signs |
+| FGFR1, GLI2, PTCH1, DISP1, CDON, STAG2, SMC1A | Each rare | FGFR1: split hand; STAG2: X-linked in girls |
+Severity seems to come from one main variant plus smaller genetic or environmental effects. This explains why the same change can leave a parent well and cause severe disease in a child.
+## H
+- Diabetes, control at conception.
+- Alcohol, retinoids, statins, antiseizure drugs, early infection.
+- Losses, previous affected babies, relatedness.
+- Relatives: one front tooth, no sense of smell, cleft, short stature, delayed puberty, learning problems.
+- Child: thirst, urine volume, sleep, temperature swings, seizures, feeding.
+## E
+### Baby
+| Face | Usual brain type |
+| One eye, nose above it | Alobar |
+| Close eyes, flat single nostril | Alobar |
+| Midline cleft, close eyes | Alobar or semilobar |
+| Mild close-set eyes, single incisor | Lobar or normal brain |
+| Flat midface, narrow temples, upslanting eyes | ZIC2, any type |
+### Parents: mild signs
+| Sign | How to check |
+| Eye spacing | Measure inner and outer corners |
+| Upper front tooth | One central incisor, exactly in the middle |
+| Lip tie | Lift the upper lip: thin band missing |
+| Nose | Narrow bridge, flat tip; narrow opening |
+| Smell | Coffee, each nostril |
+| Head size and height | Plot |
+## I
+- MRI: alobar, semilobar, lobar, middle interhemispheric (syntelencephaly), or septo-preoptic.
+- Rapid trisomy test, then array.
+- R85 panel. R21 for a fetus with other anomalies.
+- Sodium, paired osmolality, cortisol, thyroid, glucose.
+- 7-dehydrocholesterol if toes 2 and 3 are joined.
+- Echocardiogram, kidney scan, eye examination.
+- HbA1c in the mother.
+## V
+- SHH: wide range, from cyclopia to nothing, in one family.
+- ZIC2: 70% or more have severe brain disease; about 70% are new; parents may be mosaic.
+- SIX3: severe; many inherited from a mildly affected parent.
+- STAG2: girls, with limb and vertebral anomalies.
+- Cohesin genes: overlap with Cornelia de Lange syndrome.
+## X
+### Recurrence
+| Finding | Risk to next pregnancy |
+| Trisomy 13, free | About 1% or age risk |
+| Parent with translocation | By the rearrangement |
+| No cause after full tests, parents normal | Around 5 to 6% on average; up to 13% in older series |
+| SHH, SIX3 or TGIF1 from a parent | 1 in 2 to inherit; severe disease in about 1 in 5, mild in about 1 in 3 of carriers |
+| ZIC2, parents clear | 1 to 2% or more, for mosaicism |
+| Smith-Lemli-Opitz syndrome | 1 in 4 |
+| Diabetes in the mother | About 1% of babies of diabetic mothers with poor control |
+### Worked sum
+Father carries SHH. Chance that a child has severe disease: 1/2 × 1/5, about 1 in 10. Mild signs: 1/2 × 1/3, about 1 in 6.
+## D
+- Hydranencephaly: midline and falx present.
+- Severe hydrocephalus, aqueduct stenosis.
+- Agenesis of the corpus callosum.
+- Septo-optic dysplasia.
+- Meckel-Gruber, Pallister-Hall, CHARGE and Smith-Lemli-Opitz syndromes.
+- Kallmann syndrome: mild FGFR1 family.
+- Isolated single central incisor.
+## N
+Alobar type: about half die in the first 4 to 5 months, and 20 to 30% live past a year. Semilobar and lobar types: over half live past a year, many for decades. Most have learning disability, stiffness, poor temperature control, seizures (about half) and diabetes insipidus (over 70% in severe types). Middle interhemispheric type is often milder.
+## M
+- Newborn: glucose, sodium, warmth, airway and feeding.
+- Desmopressin for diabetes insipidus, with careful sodium checks. Test cortisol and thyroid.
+- Shunt when head growth is fast.
+- Seizures, reflux, constipation, chest care, muscle tone.
+- Cleft repair, when it will help the child.
+- Palliative care from diagnosis if severe, alongside active treatment.
+- Families say children communicate through expression and sound. Avoid a flat statement of “no quality of life”.
+- Name one lead clinician, as hormones, brain, feeding and cleft teams all change treatment.
+## G
+- See both parents with their old photographs and dental history.
+- Explain variable signs by drawing a family with one gene and four different faces.
+- Test relatives at risk only for known variants.
+- An unaffected carrier can have a severely affected child.
+- Where no cause is found, say so, give an average risk and offer early scans.
+## P
+### Prevention
+Pre-pregnancy diabetes care, HbA1c under 48 where safe, high-dose folic acid in diabetes, avoid alcohol and retinoids.
+### Detection
+- Alobar type is visible at 11 to 14 weeks: “butterfly” sign is lost.
+- Lobar type may be missed even at 20 weeks. Fetal MRI helps.
+- Offer CVS or amniocentesis with array and R21 or R85.
+- PGT-M for known variants. A normal scan does not exclude a mild form.
+## Q
+? A 12-week scan shows a single ventricle and a proboscis. What is the first test?
+= CVS with rapid trisomy testing, then array.
+? Chromosomes are normal. The father has one central incisor. What does it suggest?
+= A dominant gene, such as SHH. Examine him and test R85.
+? They ask why he is well when his baby was so ill. How do you explain?
+= One gene change can cause anything from a single tooth to severe brain disease, because other factors matter.
+? A girl of 2 with lobar disease has sodium of 158 and wet nappies. What is happening?
+= Diabetes insipidus. She needs urgent fluids and desmopressin.
+? No cause is found and parents are normal. What recurrence do you quote?
+= About 5 to 6% on average, with early detailed scans offered.
+## W
+- Sodium can swing dangerously: check in any illness.
+- Never quote 1% before parents are examined.
+- Fever may be brain temperature control, but exclude infection.
+## S
+Families for HoPE, Contact, Antenatal Results and Choices.
+## R
+- [GeneReviews: holoprosencephaly overview](https://www.ncbi.nlm.nih.gov/books/NBK1530/)
+
+@dopa-responsive-dystonia
+## K
+- A child whose foot turns in as the day goes on needs a trial of levodopa.
+- GCH1, dominant. Girls are affected more than boys.
+- Small doses of levodopa work, quickly and for life.
+- It is often mislabelled as cerebral palsy with a normal MRI.
+- Severe recessive forms start in infancy and need more than levodopa.
+## B
+Known prevalence is about 0.5 to 1 per million, almost certainly too low. It accounts for about 5 to 10% of childhood dystonia. Women outnumber men by 2 to 4 to 1.
+## T
+### Missing cofactor
+GTP cyclohydrolase 1 (GCH1) starts the making of tetrahydrobiopterin (BH4). The enzyme that makes dopamine needs BH4. Cells are healthy but short of dopamine. This is why treatment lasts, unlike in Parkinson disease.
+| Gene | Inheritance | Picture |
+| GCH1, one copy | Dominant | Classic form |
+| GCH1, two copies | Recessive | Infant onset; may have raised phenylalanine |
+| SPR | Recessive | Delay, sleepiness, eye spasms; normal phenylalanine |
+| TH | Recessive | Mild classic form, or severe infant parkinsonism |
+| PTS, QDPR | Recessive | Found by raised phenylalanine on newborn screening |
+Exon deletions make up about 5 to 10% of GCH1 variants.
+## H
+- When did walking change? Morning compared with evening. After a nap?
+- Shoe wear, tiptoe walking, falls.
+- Did it follow long exercise?
+- Hand cramps, neck pull, tremor.
+- Eye rolling spells with stiffness (oculogyric crisis).
+- Sleep, mood, obsessive thoughts.
+- Family: “bad foot”, tremor, scoliosis, Parkinson disease, depression.
+- An old label of cerebral palsy without a birth problem.
+## E
+| Sign | How to look |
+| Foot | Turns in and points down after walking the corridor for several minutes |
+| Compare | Repeat after rest or a nap |
+| Reflexes | Brisk; big toe may rise (“striatal toe”) |
+| Power and feeling | Normal |
+| Spine | Inward curve, tilt |
+| Hands | Tremor, slow finger taps |
+| Eyes, thinking | Normal in the classic form |
+| Skin and liver | Exclude Wilson disease signs |
+## I
+### The trial
+Levodopa with carbidopa or benserazide. Start low, such as 1 mg/kg a day of levodopa in divided doses, and build up over weeks. Most respond by 4 to 5 mg/kg a day, often in days. Try for at least 4 weeks at a full dose before calling it negative. A paediatric neurologist should lead.
+### Other tests
+- R57 (childhood) or R56 (adult) with dosage.
+- MRI is normal.
+- Dopamine transporter scan: normal, unlike PRKN disease.
+- CSF pterins and neurotransmitters if the response is partial or the infant is severely affected.
+- Phenylalanine, copper studies, and CSF glucose when signs fit.
+## V
+- No clear match between GCH1 variant and severity.
+- Females: 80 to 100% penetrance. Males: 40 to 55%.
+- Mild signs (writer’s cramp, stiffness) raise true penetrance.
+- Adults may present with tremor and slowness like Parkinson disease. Some carriers do have true Parkinson disease, with an abnormal transporter scan.
+- TH p.Arg233His is a Dutch founder variant.
+## X
+### Family sums
+- To inherit: 1 in 2.
+- Daughter develops dystonia: 0.5 × 0.87, about 44%.
+- Son: 0.5 × 0.4, about 20%.
+- Well man of 40, whose sister and mother are affected: chance of carrying is (0.5 × 0.6) ÷ (0.5 × 0.6 + 0.5) = 38%.
+### Response
+About 80 to 90% have complete or near complete relief. People treated after 20 or 30 years can still walk normally again.
+## D
+- Spastic diplegia from preterm birth: MRI change, stable.
+- Hereditary spastic paraplegia: SPG4, SPG11 (which may partly respond to levodopa).
+- PRKN and other young Parkinson disease: transporter scan abnormal, movements follow levodopa.
+- TOR1A and THAP1 dystonia: no day pattern.
+- GLUT1 deficiency: worse with fasting and exercise.
+- Wilson disease: treatable; test all.
+- ATP1A3: sudden onset.
+- SGCE: jerks that ease with alcohol.
+- Cord tumour or tight filum: check signs.
+- Functional movement disorder: do not label before a trial.
+## N
+Onset averages 6 years, from infancy to over 50. Without treatment, dystonia spreads to all limbs by the mid-teens, then slows. With treatment, normal schooling, sport, work and pregnancy are usual. Long-term involuntary movements are rare and settle with a lower dose.
+## M
+- Lifelong low-dose levodopa. Adults often need 50 to 300 mg a day.
+- Dose later in the day if evenings are difficult.
+- Nausea: slow increase.
+- If a dose is missed, dystonia returns within a day or so, without harm.
+- Anticholinergics help some.
+- Severe BH4 defects: levodopa plus 5-hydroxytryptophan, sometimes BH4 or folinic acid. Avoid methotrexate and trimethoprim.
+- Physiotherapy, and orthopaedic review of fixed deformity. Do not operate on the foot before a trial.
+- Ask about mood and sleep.
+## G
+- Dominant with sex-influenced penetrance. Draw this clearly.
+- Skipped generations often pass through men.
+- Offer testing to relatives with foot, hand, neck or mood symptoms. Treatment is simple.
+- Well children: watch for signs. Test if parents want early warning, as it is treatable.
+- New variants are common, so no family history is no barrier.
+- Two carriers: 1 in 4 for the severe recessive form.
+## P
+- Continue levodopa in pregnancy: reported outcomes are good.
+- Dose may need to rise.
+- Breastfeeding: levodopa can lower milk supply.
+- Prenatal testing is not usually sought for the dominant form. It may be for severe TH, SPR or two-copy GCH1 disease.
+## Q
+? A girl of 8 walks to school well but limps home on her toes. MRI is normal. What do you do?
+= Examine her late in the day and start a levodopa trial. Request R57 with dosage.
+? A woman of 42 has lived with “cerebral palsy” since age 7. Her niece responds to levodopa. What do you offer?
+= A trial and testing. She can improve even now.
+? The gene panel is clear but levodopa works wonders. What might be missed?
+= A GCH1 exon deletion, a deep variant, or another gene such as TH or PRKN.
+? A man of 25 responds to levodopa but gets writhing after 6 months. What does it suggest?
+= PRKN or another early Parkinson disease. Do a transporter scan.
+? A baby of 6 months is floppy with upward eye spasms and normal phenylalanine. What do you test?
+= CSF neurotransmitters, and SPR and TH.
+## W
+- Every child with unexplained dystonia deserves a levodopa trial.
+- Do not accept “cerebral palsy” with a normal scan and no birth event.
+- Do not stop levodopa suddenly in severe forms.
+## S
+Dystonia UK.
+## R
+- [Prasuhn 2026: brain changes in well and affected carriers](https://doi.org/10.1002/mds.70332)
+- [GeneReviews: GCH1 dopa-responsive dystonia](https://www.ncbi.nlm.nih.gov/books/NBK1508/)
+
+@balanced-translocation-carrier
+## K
+- Carriers are well. The risk is to pregnancies.
+- Draw the four-way pairing to work out which imbalances can survive.
+- How the family was found is the best guide to risk.
+- Big imbalances cause miscarriage. Small ones may reach birth.
+- Discuss natural conception with testing and PGT-SR as equal options.
+## B
+About 1 in 500 people have a reciprocal translocation, and 1 in 1,000 have a Robertsonian one. In couples with three or more miscarriages, 2 to 5% include a carrier. In men with very low sperm counts, about 3 to 5% carry a rearrangement.
+## T
+### Types
+| Type | What happens | Count |
+| Reciprocal | Two chromosomes swap ends | 46 |
+| Robertsonian | Two of 13, 14, 15, 21, 22 join at the centre | 45 |
+| Insertion | A piece moves into another chromosome | 46 |
+### At meiosis
+The two swapped and two normal chromosomes line up as a cross.
+| Split | Result |
+| Alternate | Normal or balanced: healthy |
+| Adjacent-1 | One end extra, the other missing: commonest imbalance at birth |
+| Adjacent-2 | Centres unbalanced: rare |
+| 3:1 | One extra or missing chromosome: as in 11;22 |
+The common t(11;22)(q23;q11) arises again and again because of matching DNA hairpins.
+## H
+- Miscarriages: number, weeks, any chromosome results.
+- Stillbirths, babies with anomalies, children with delay, on both sides.
+- Time to conceive; sperm count.
+- How was the carrier found?
+- Relatives of childbearing age.
+- Hopes and limits: age, IVF, views on termination.
+## E
+Carriers look normal. A person with a “balanced” change and learning disability or anomalies may have a hidden loss, a broken gene or another diagnosis. Examine and test them fully.
+## I
+- Couple with recurrent miscarriage: tissue first (R318). R464 for parents when no tissue is available.
+- Family change known: R465. Infertility: R466.
+- Array on the affected child or tissue defines the extra and missing pieces.
+- Measure each imbalance as a share of the haploid genome.
+- Look up both pieces in DECIPHER, Unique leaflets and published cases.
+- Genome sequencing finds exact breakpoints, for a symptomatic carrier or a new finding before birth.
+- UPD testing (R263) when 14 or 15 is involved.
+## V
+| Feature | Effect |
+| Imbalance over about 2% missing or 4% extra | Rarely survives |
+| Small, gene-poor end pieces | More likely to reach birth |
+| Past liveborn unbalanced child | Higher risk |
+| Only miscarriages | Lower risk of affected livebirth |
+| Male carrier | Similar or slightly lower risk at birth, may have low sperm count |
+| Break within a gene | Rarely, disease in the carrier (for example DMD in an X;autosome female) |
+X;autosome carriers: women may have ovarian failure if the break is in Xq, and men are usually infertile.
+## X
+### Liveborn affected child, about
+| Situation | Risk |
+| Reciprocal, found by a liveborn unbalanced child | 10 to 30%, usually about 20% |
+| Reciprocal, found by miscarriages | 1 to 5% |
+| t(11;22), woman | 5 to 6% (Emanuel syndrome) |
+| t(11;22), man | About 2 to 5% |
+| Robertsonian 14;21, woman | 10 to 15% at amniocentesis |
+| Robertsonian 14;21, man | About 1 to 3% |
+| 13;14, either | Trisomy 13 under 1%; UPD14 under 0.5% |
+| 21;21 | 100% of continuing pregnancies |
+### New “balanced” change on prenatal test
+Serious anomaly in about 6 to 7% for reciprocal, and 3 to 4% for Robertsonian. A normal detailed scan, array and sequencing lower this.
+### Worked example
+t(4;9) with breaks near the ends. Adjacent-1 gives 4p loss (Wolf-Hirschhorn syndrome) with 9p gain, or the reverse. Both can survive, so a risk near 20% is realistic. Look for liveborn cases of each.
+### Chance of a healthy baby
+Even after several miscarriages, about 65 to 70% or more of carrier couples have a healthy child without IVF, given time.
+## D
+Other causes of repeated loss:
+- Chance trisomy with maternal age: the commonest.
+- Antiphospholipid syndrome.
+- Womb shape, fibroids.
+- Thyroid disease, diabetes, obesity, smoking.
+- Mosaicism in a parent.
+- Inversion or cryptic change not seen on karyotype.
+- Unexplained.
+Other causes of low sperm count: Klinefelter syndrome, Y microdeletion, CFTR.
+## N
+Carriers have normal health and life span. Each pregnancy may be normal, balanced, or unbalanced. Unbalanced pregnancies often end before 12 weeks. Some continue, with birth defects and delay. The risk stays the same for each pregnancy.
+## M
+- Early pregnancy unit access and kind care.
+- Early scan and named contact.
+- Offer clinic review, leaflet and family letter.
+- Treat other causes found.
+- Healthy weight, no smoking, folic acid.
+- Offer counselling after losses.
+### PGT-SR and natural conception
+| Point | PGT-SR | Natural, with testing if wanted |
+| Benefit | Fewer miscarriages and terminations per transfer | No IVF; similar chance of a baby over time |
+| Cost | Cycles, waiting, some have no embryo to transfer | More losses |
+| Limits | Cannot always tell balanced from normal; confirm by prenatal test | Prenatal testing carries a small risk |
+In a US clinic study of 255 carriers, live birth per transfer was 63%, against 66% in other IVF patients. This counts only people who had an embryo to transfer.
+NHS funding varies by area. Check criteria and centre experience.
+## G
+- Draw the pairing. This is a common exam station. State the assumed split.
+- Give a tailored figure with its source, not a rule of thumb alone.
+- Each child has about a 1 in 2 chance of carrying the balanced form, among healthy children.
+- Offer relatives testing as adults, or at childbearing age. Do not test well children.
+- Tell them to share exact karyotype wording (ISCN).
+- Relatives may hear about it after years of loss. Be ready for relief and grief.
+## P
+- CVS or amniocentesis with array and targeted chromosome analysis.
+- NIPT: does not reliably detect these imbalances. Some large ones show on genome-wide tests, by special request.
+- A balanced result, same as the parent: outlook as for anyone else.
+- UPD test if chromosome 14 or 15 is involved, even with a balanced result.
+- Detailed scan at 20 weeks.
+## Q
+? A couple have had four miscarriages. He carries t(3;11) with large segments. What do you tell them?
+= Liveborn risk is low, as large imbalances rarely survive. Miscarriage risk is higher. The chance of a healthy baby over time is good. PGT-SR is an option.
+? She has a child with 5p loss and 12q gain. She carries t(5;12). What is her risk?
+= High, about 20% or so, as this imbalance can survive. Offer prenatal testing or PGT-SR.
+? CVS shows the same balanced t(14;18) as the mother. What extra test do you consider?
+= UPD for chromosome 14.
+? A fetus has a new balanced translocation. Neither parent has it. What next?
+= Detailed scan, array and genome sequencing if available. Risk is about 6 to 7% before these results.
+? Her brother is 17 and well. Should he be tested now?
+= Not urgent. Offer it when he can decide for himself, before starting a family.
+## W
+- Do not reassure from a normal NIPT.
+- 21;21 or 13;13 in a parent is different: all continuing pregnancies are affected.
+- Always check the child’s array as well as the parent’s karyotype.
+## S
+Unique, Miscarriage Association, Tommy’s.
+## R
+- [Le 2025: IVF results in translocation carriers](https://doi.org/10.1016/j.fertnstert.2024.11.010)
+- [Unique: balanced translocation guides](https://rarechromo.org/)
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [head, ...parts] = x.trim().split(/\n## /), b = BOOK.find(e => e.id === head.slice(1).trim());
   if (!b) throw Error('No reference entry ' + head);

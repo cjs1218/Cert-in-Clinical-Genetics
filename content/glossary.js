@@ -277,6 +277,16 @@ pseudoautosomal; pseudoautosomal region = the tips of X and Y that match, so gen
 mesomelic = affecting the middle part of a limb: forearm or lower leg.
 nephrotic syndrome = the kidneys leak so much protein that the body swells.
 gonadoblastoma = a tumour that can form in an abnormal ovary or testis with Y chromosome material.
+electroretinogram = a test of how the retina responds to flashes of light.
+optogenetics = giving light-sensing proteins to cells that do not normally sense light.
+trec; trecs = small DNA circles left when a new T cell is made. Few of them suggests few T cells.
+myelin = the fatty coat around nerve fibres that speeds up signals.
+antisense drug; antisense oligonucleotide = a short piece of genetic code that changes how a gene message is read.
+sudep = sudden unexpected death in epilepsy, often during sleep.
+levodopa = a medicine that the brain turns into dopamine.
+dystonia = muscles that pull a body part into a twisted posture.
+adjacent-1 = a split of translocation chromosomes that leaves one end extra and another missing.
+robertsonian translocation = two chromosomes with tiny short arms joined together at the centre.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
