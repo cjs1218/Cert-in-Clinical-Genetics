@@ -18,6 +18,7 @@ Open `index.html` in a browser. There is nothing to install or build.
 | `content/reference.js` | The A to Z reference. Original text: do not copy from textbooks |
 | `content/euro.js` | European syllabus (ECMGG): 24 groups, the extra reference entries, and questions on them. One line per entry, format at the top of the file |
 | `content/deep.js` | In-depth chapters that replace the shorter ones; the format is explained at the top of the file |
+| `content/glossary.js` | Glossary. Terms get a dotted line in chapters, topics and papers |
 | `content/papers.js` | Key papers, with links to the chapters and topics that show them |
 | `content/chapters.js` | Full chapters for reference entries. Section letters are explained at the top of the file |
 | `content/genotes.js` | Links from reference entries to GeNotes pages |

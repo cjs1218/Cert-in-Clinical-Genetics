@@ -60,6 +60,7 @@ function home() {
       <li><a href="#topics"><b>All topics</b><span>${TOPICS.length} topics, ${SBA.length} questions, ${CASES.length} cases</span><i>${Math.round(mastery(SBA) * 100)}%</i></a></li>
       <li><a href="#reference"><b>Reference</b><span>${BOOK.length} conditions and clinic problems, each with a full chapter</span></a></li>
       <li><a href="#papers"><b>Key papers</b><span>${PAPERLIST.length} recent studies, with findings, limits and exam use</span></a></li>
+      <li><a href="#glossary"><b>Glossary</b><span>${GLOSSARY.length} technical words explained</span></a></li>
       <li><a href="#risk"><b>Pedigree risk sums</b><span>${RISK.length} types, with new numbers each time</span><i>${Math.round(riskMastery() * 100)}%</i></a></li>
       <li><a href="#curriculum"><b>Curriculum checklist</b><span>Find where each condition is covered</span></a></li>
       <li><a href="#europe"><b>European syllabus</b><span>All 24 groups of conditions for the ECMGG</span></a></li></ul></section>
@@ -275,6 +276,49 @@ function risk(id) {
   $('#hint').onclick = () => note(p.hint); $('#show').onclick = () => { log(0); work(''); };
 }
 
+/* ---------- Glossary ---------- */
+// Words with an everyday or second meaning are listed in the glossary but never underlined.
+const PLAIN = ['sensitivity', 'specificity', 'phase', 'segregation', 'liability', 'linkage', 'promoter', 'cis', 'trans'];
+const FORMS = new Map(), capsOnly = f => (f.match(/[A-Z]/g) || []).length > 1, cap = t => /[A-Z]/.test(t.split(' ')[0]) || /^[a-z]-/.test(t) ? t : t[0].toUpperCase() + t.slice(1);
+GLOSSARY.forEach(g => g.forms.forEach(f => FORMS.set(capsOnly(f) ? f : f.toLowerCase(), g)));
+const GLRE = new RegExp('(?<![\\p{L}\\p{N}-])(' + GLOSSARY.flatMap(g => g.forms).filter(f => !PLAIN.includes(f)).sort((a, b) => b.length - a.length).map(f => f.replace(/[.*+?^$()|[\]\\{}]/g, '\\$&')).join('|') + ')(?![\\p{L}\\p{N}-])', 'giu');
+// Underlines the first use of each term in a section. Headings, links, buttons and tappable titles are left alone.
+function dotTerms(root) {
+  const seen = new Map(), walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest('a,button,h1,h2,h3,summary,label,svg,.draft,.small,.gl') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT }), nodes = [];
+  while (walk.nextNode()) nodes.push(walk.currentNode);
+  for (const n of nodes) {
+    const box = n.parentElement.closest('details,section') || root; if (!seen.has(box)) seen.set(box, new Set());
+    const done = seen.get(box), t = n.data; let last = 0, out = null;
+    for (const m of t.matchAll(GLRE)) {
+      const g = FORMS.get(m[0]) || FORMS.get(m[0].toLowerCase());
+      if (!g || done.has(g.id) || (FORMS.get(m[0]) !== g && g.forms.some(f => capsOnly(f) && f.toLowerCase() === m[0].toLowerCase()))) continue;
+      done.add(g.id); out = out || document.createDocumentFragment(); out.append(t.slice(last, m.index));
+      const e = document.createElement('span'); e.className = 'gl'; e.tabIndex = 0; e.setAttribute('role', 'button'); e.setAttribute('aria-haspopup', 'dialog'); e.dataset.g = g.id; e.textContent = m[0];
+      out.append(e); last = m.index + m[0].length;
+    }
+    if (out) { out.append(t.slice(last)); n.replaceWith(out); }
+  }
+}
+const sheet = $('#gloss'); let glFrom = null;
+function closeTerm(back) { if (sheet.hidden) return; sheet.hidden = true; if (glFrom) glFrom.classList.remove('on'); if (back && glFrom && glFrom.isConnected) glFrom.focus({ preventScroll: true }); glFrom = null; }
+function openTerm(el) {
+  const g = GLOSSARY.find(x => x.id === el.dataset.g); if (!g) return; closeTerm(); glFrom = el; el.classList.add('on');
+  $('#gloss-t').textContent = cap(g.term); $('#gloss-d').textContent = g.text; sheet.hidden = false; $('#gloss-x').focus({ preventScroll: true });
+  const over = el.getBoundingClientRect().bottom - sheet.getBoundingClientRect().top + 24; if (over > 0) scrollBy(0, over);
+}
+document.addEventListener('click', e => { const g = e.target.closest('.gl'); if (g) return g === glFrom ? closeTerm(1) : openTerm(g); if (!e.target.closest('#gloss')) closeTerm(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeTerm(1); else if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('gl')) { e.preventDefault(); openTerm(e.target); } });
+$('#gloss-x').onclick = () => closeTerm(1);
+function glossaryPage() {
+  page(`<h1>Glossary</h1><p>${GLOSSARY.length} technical words, explained simply. In chapters and topics, tap any word with a dotted line to see its meaning.</p><p class="draft">Draft, waiting for clinician review. Written 27 December 2026.</p><label for="find"><b>Find a word</b></label><input type="text" id="find" autocomplete="off"><div id="found" aria-live="polite"></div>`);
+  const draw = () => {
+    const q = $('#find').value.trim().toLowerCase(), hit = g => g.forms.some(f => f.toLowerCase().includes(q));
+    const l = q ? [...GLOSSARY.filter(hit), ...GLOSSARY.filter(g => !hit(g) && g.text.toLowerCase().includes(q))] : GLOSSARY;
+    $('#found').innerHTML = l.length ? `<dl class="gls">${l.map(g => `<dt>${cap(g.term)}</dt><dd>${g.text}</dd>`).join('')}</dl>` : '<p>No word matches. Try fewer letters.</p>';
+  };
+  $('#find').oninput = draw; draw();
+}
+
 /* ---------- Key papers ---------- */
 const paperBox = x => `<details class="viva"><summary>${x.title}<span class="cite">${x.cite}</span></summary><dl><dt>Study</dt><dd>${x.design}</dd><dt>Found</dt><dd>${x.found}</dd><dt>Limits</dt><dd>${x.limits}</dd><dt>Use it</dt><dd>${x.use}</dd></dl><p><a href="https://doi.org/${x.doi}" target="_blank" rel="noopener">Read the paper</a></p></details>`;
 const paperSec = id => { const l = papersFor(id); return l.length ? `<section><h2>Recent key papers</h2>${l.map(paperBox).join('')}</section>` : ''; };
@@ -343,11 +387,11 @@ function about() {
 function route() {
   stopClock(); const h = location.hash.slice(1) || 'home', [a, ...r] = h.split('-'), id = r.join('-');
   if (h === 'main') return;
-  const V = { home, papers: papersPage, bayes: bayesPage, topics: topicsPage, curriculum, europe, exams, reference, ref: () => refPage(id), progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), paper: () => paper(id), risk: () => id ? risk(id) : riskList(),
+  const V = { home, glossary: glossaryPage, papers: papersPage, bayes: bayesPage, topics: topicsPage, curriculum, europe, exams, reference, ref: () => refPage(id), progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), paper: () => paper(id), risk: () => id ? risk(id) : riskList(),
     daily: () => runSBA(dailySet(), { title: 'Daily five', daily: 1 }), mistakes: () => runSBA(shuffle(due()).slice(0, 15), { title: 'Mistakes', empty: 'Nothing is due today. Missed questions come back the next day.' }),
     practice: () => runSBA(shuffle(id === 'all' ? SBA : areaOf(id.slice(3)) && id.startsWith('in-') ? inArea(id.slice(3)) : inTopic(id)), { title: id === 'all' ? 'All topics' : id.startsWith('in-') ? (areaOf(id.slice(3)) || {}).name : (topic(id) || {}).name || 'Practice', empty: 'There are no questions here yet.' }) };
-  (V[a] || home)(); scrollTo(0, 0);
-  const sec = ['risk', 'bayes'].includes(a) ? 'risk' : ['reference', 'ref', 'papers'].includes(a) ? 'reference' : ['exams', 'mock', 'saq', 'paper', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'europe', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
+  closeTerm(); (V[a] || home)(); if (['ref', 'topic', 'papers', 'bayes'].includes(a)) dotTerms(main); scrollTo(0, 0);
+  const sec = ['risk', 'bayes'].includes(a) ? 'risk' : ['reference', 'ref', 'papers', 'glossary'].includes(a) ? 'reference' : ['exams', 'mock', 'saq', 'paper', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'europe', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
   document.querySelectorAll('nav a').forEach(n => n.getAttribute('href') === '#' + sec ? n.setAttribute('aria-current', 'page') : n.removeAttribute('aria-current'));
 }
 addEventListener('hashchange', () => { route(); main.focus({ preventScroll: true }); }); route();

@@ -2,7 +2,7 @@
 const { RISK, parseAnswer, isRight, val } = require('../js/risk.js');
 const fs = require('fs'), path = require('path'), vm = require('vm'), dir = path.join(__dirname, '../content/');
 const files = [...fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8').matchAll(/content\/(\w+)\.js/g)].map(m => m[1]);
-const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM, BOOK, CODE_NAMES, EURO, PAPERS, PAPERLIST })');
+const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM, BOOK, CODE_NAMES, EURO, PAPERS, PAPERLIST, GLOSSARY })');
 const N = 3e6, R = Math.random; let bad = 0;
 const ok = (c, m) => { if (!c) { bad++; console.log('FAIL', m); } };
 // Each simulation returns [counted, hits] from first principles.
@@ -68,6 +68,9 @@ console.log(C.BOOK.length + ' reference entries');
 const full = C.BOOK.filter(b => b.full);
 for (const b of full) { const k = b.full.map(p => p[0]), need = b.kind === 'c' ? 'BHEIDNMGPS' : 'BHEDIGW'; ok(new Set(k).size === k.length && [...need].every(x => k.includes(x)), 'chapter sections ' + b.id); const cs = JSON.stringify(b.full).match(/\bR\d{2,3}\b/g) || []; ok(cs.every(c => C.CODE_NAMES[c] || UNLISTED.includes(c)), 'chapter codes ' + b.id + ' ' + cs.filter(c => !C.CODE_NAMES[c])); }
 ok(C.BOOK.every(b => b.full), 'every entry has a full chapter');
+{ const f = C.GLOSSARY.flatMap(g => g.forms), all = JSON.stringify([C.BOOK, C.TOPICS, C.PAPERLIST]).toLowerCase(), dup = f.filter((x, i) => f.indexOf(x) !== i);
+  ok(!dup.length, 'glossary duplicates ' + dup); ok(new Set(C.GLOSSARY.map(g => g.id)).size === C.GLOSSARY.length, 'glossary ids'); ok(C.GLOSSARY.every(g => g.text.length > 30 && /[.]$/.test(g.text)), 'glossary text');
+  console.log(C.GLOSSARY.length + ' glossary words; not used in chapters: ' + C.GLOSSARY.filter(g => !g.forms.some(x => all.includes(x.toLowerCase()))).map(g => g.term)); }
 for (const x of C.PAPERLIST) ok(x.links.every(l => l.startsWith('ref-') ? C.BOOK.some(b => 'ref-' + b.id === l) : C.TOPICS.some(t => 'topic-' + t.id === l)) && /^10\.\d{4}/.test(x.doi) && [x.design, x.found, x.limits, x.use].every(Boolean) && C.AREAS.some(a => a.id === x.area), 'paper ' + x.title);
 console.log(C.PAPERLIST.length + ' key papers');
 const deep = C.BOOK.filter(b => b.deep), words = b => b.full.map(p => p[1]).join(' ').replace(/<[^>]+>/g, ' ').split(/\s+/).length;
