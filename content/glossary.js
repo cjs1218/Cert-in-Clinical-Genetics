@@ -267,6 +267,16 @@ fibrofolliculoma; fibrofolliculomas = small benign white bumps around hair folli
 pleurodesis = a procedure that sticks the lung to the chest wall to stop it collapsing.
 ependymoma; ependymomas = a tumour of the lining of the brain spaces or spinal cord.
 vestibular schwannoma; vestibular schwannomas = a benign tumour on the hearing and balance nerve.
+signet ring cell; signet ring cells = a cancer cell filled with mucus that pushes its centre to the side.
+gastrectomy = surgery to remove all or part of the stomach.
+mesothelioma = a cancer of the lining of the chest or abdomen, often linked to asbestos.
+goitre = a swollen thyroid gland in the front of the neck.
+podocyte; podocytes = kidney cells that stop protein leaking into the urine.
+crosslink; crosslinks = a fault that ties the two DNA strands together, so they cannot separate.
+pseudoautosomal; pseudoautosomal region = the tips of X and Y that match, so genes there pass like ordinary genes.
+mesomelic = affecting the middle part of a limb: forearm or lower leg.
+nephrotic syndrome = the kidneys leak so much protein that the body swells.
+gonadoblastoma = a tumour that can form in an abnormal ovary or testis with Y chromosome material.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

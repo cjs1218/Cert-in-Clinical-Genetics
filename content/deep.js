@@ -11018,7 +11018,7 @@ Spots appear by 1 to 5 years and fade after puberty, save inside the mouth. Poly
 | Stomach, small and large bowel | From 8. If polyps: every 3 years. If clear: again at 18, then every 3 years. Earlier with symptoms |
 | Breast | Yearly MRI in the NHS very high risk programme from 30, then by programme rules |
 | Cervix | Attend routine screening. Report watery discharge or bleeding |
-| Pancreas | Through research or expert centres (for example EUROPAC) |
+| Pancreas | NICE NG85 advises offering surveillance in Peutz-Jeghers syndrome. Usually through EUROPAC |
 | Testes | Yearly examination to puberty |
 | Lung | No agreed screening. Strong stop-smoking advice |
 ### Polyps
@@ -11676,6 +11676,955 @@ Nerve Tumours UK, NF2 BioSolutions UK, RNID.
 - [Plotkin 2024: brigatinib trial](https://doi.org/10.1056/NEJMoa2400985)
 - [Plotkin 2022: updated criteria](https://doi.org/10.1016/j.gim.2022.05.007)
 - [GeneReviews: NF2-related schwannomatosis](https://www.ncbi.nlm.nih.gov/books/NBK1201/)
+@rad51c-rad51d-and-brip1
+## K
+- Moderate-risk ovarian cancer genes. All three raise ovarian cancer risk.
+- RAD51C and RAD51D also raise breast cancer risk. BRIP1 does not clearly do so.
+- Risk before 50 is low, so surgery is usually considered around 50, not at BRCA1 ages.
+- Use CanRisk, because family history changes the estimate.
+- Ovarian screening is not recommended.
+## B
+Each gene explains well under 1% of ovarian cancer on its own, and together they explain about 1 to 2%. In the general population, about 1 in 1,000 people or fewer carry a pathogenic variant in each of RAD51C and RAD51D, and about 1 in 700 to 1,000 carry one in BRIP1.
+## T
+### Repairing broken DNA
+Homologous recombination mends double-strand breaks without errors. BRCA2 loads RAD51 onto broken DNA. RAD51C and RAD51D are helper proteins that steady the RAD51 thread. BRIP1 is a helicase that binds BRCA1 and unwinds DNA at crosslinks.
+Tumours that lose the second copy cannot repair breaks well. They may respond to platinum drugs and PARP inhibitors.
+### Variants
+Most pathogenic variants are truncating, splice or whole-exon changes. UKCGG advises that usually only truncating RAD51C and RAD51D variants found in tumours are followed up. Missense variants are often uncertain. Laboratory maps that test every possible change are helping to sort them.
+## H
+- Ovarian, tube or peritoneal cancer: age and cell type. High-grade serous is typical.
+- Breast cancer: age, receptor type. RAD51C and RAD51D are linked to oestrogen receptor-negative and triple-negative disease.
+- Past surgery: ovaries, tubes, womb. Reasons.
+- Menopause, hormone treatment, pill use, children.
+- Bowel and womb cancer, to consider Lynch syndrome.
+- Anaemia, short stature or thumb anomalies in children (Fanconi anaemia).
+- Ancestry and family size. Few women in a family can hide the pattern.
+## E
+Usually not needed. Note scars, height and weight, since weight affects surgery and hormone choices. Persistent bloating, early fullness, pelvic pain or passing urine often needs CA125 and ultrasound, not genetic counselling alone.
+## I
+- R207: ovarian cancer without breast cancer. It covers all three genes and the mismatch repair genes.
+- R208: breast and ovarian cancer. It includes RAD51C and RAD51D.
+- R242 for a known family variant.
+- Dosage analysis is needed, as exon deletions occur.
+- Tumour testing may include homologous recombination scores.
+- CanRisk: enter gene, pedigree, hormone factors, height and weight, and polygenic score when available.
+## V
+| Gene | Ovarian risk to 80, about | Breast risk to 80, about |
+| RAD51C | 11% (range 6 to 21%) | 21% (15 to 29%) |
+| RAD51D | 13% (7 to 23%) | 20% (14 to 28%) |
+| BRIP1 | 6% | Near average |
+| BRCA1, for contrast | 40 to 60% | 65 to 80% |
+Family history matters. For a woman with RAD51D and two close relatives with ovarian cancer, risk by 80 may reach about 35 to 40%.
+## X
+### By age
+| Age | Ovarian risk, RAD51C or RAD51D |
+| By 50 | About 1% |
+| By 60 | About 4% |
+| By 80 | About 11 to 13% |
+Average lifetime ovarian risk is about 2%.
+### Fanconi anaemia
+Two RAD51C or BRIP1 variants cause it. RAD51D has not been firmly linked.
+- Carrier with an unrelated partner: partner’s chance about 1 in 1,000. Risk to a child is 1/1,000 × 1/4 = 1 in 4,000.
+- If partners are first cousins through the affected side: about 1 in 16 if the shared grandparents carried it, or 1 in 32 if that is not known.
+### After a clear predictive test
+A woman who does not carry the family’s RAD51C variant still has her other risks. If breast cancer is common in the family, run CanRisk again without the gene.
+## D
+- BRCA1 and BRCA2: earlier and higher risks.
+- PALB2: mainly breast; ovarian about 5%.
+- Lynch syndrome: endometrioid or clear cell ovarian cancer, womb and bowel.
+- STK11: sex cord tumours. DICER1: Sertoli-Leydig tumours. SMARCA4: small cell cancer in young women.
+- Chance and shared environment.
+- Women with a family history but no variant: assess by CanRisk.
+## N
+Ovarian cancer in carriers usually occurs after 50, at a similar age to the general population. Survival depends on stage and complete surgery. Many tumours start in the tubes. Breast cancer occurs at average or slightly younger ages.
+## M
+### Ovaries and tubes (UKCGG)
+| Gene | Risk-reducing salpingo-oophorectomy |
+| RAD51C, RAD51D | Consider from about 50 if lifetime risk is 5% or more |
+| BRIP1 | Consider from about 50 |
+| Strong family history | Individual assessment for earlier surgery, usually not before 45 |
+Aim to recontact women near 50 to discuss it. After surgery before the natural menopause, offer hormone replacement unless there is a reason not to. Tube removal first, with ovaries later, is being studied in the PROTECTOR trial and is not standard care.
+### Breast
+- RAD51C and RAD51D: screening by CanRisk category, under NICE and local pathways.
+- BRIP1: family history alone.
+- Risk-reducing mastectomy: only by individual risk, through a specialist team.
+- Preventive drugs: discuss by breast risk level.
+### Treatment
+A pathogenic variant may support PARP inhibitor use after ovarian cancer, by current licence and NHS criteria.
+### No ovarian screening
+Trials have not shown that CA125 and ultrasound save lives in this group. Teach symptoms instead.
+## G
+- Autosomal dominant with moderate penetrance: 1 in 2 to inherit.
+- Predictive testing from 18, though little changes before 30 to 40. Explain this so that women can choose timing.
+- Men can carry and pass on the variant. Their own cancer risk is not clearly raised.
+- Avoid the phrase “like BRCA”. It leads to surgery that is too early.
+- Offer written advice about when to come back, and put a recall in place.
+- Discuss combined pill use: it lowers ovarian risk and slightly raises breast risk while taken.
+## P
+- Pregnancy and breastfeeding lower ovarian cancer risk.
+- Offer partner testing for RAD51C or BRIP1 when the couple are related, or a child has signs of Fanconi anaemia.
+- Prenatal testing and PGT-M for adult cancer risk: discuss through the MDT, as BSGM advises for moderate-risk genes.
+## Q
+? A woman of 36 has a RAD51D variant and one aunt with ovarian cancer at 62. She asks for her ovaries to be removed now. What do you say?
+= Her risk before 50 is about 1%. Early menopause would harm bones and heart. Plan CanRisk, a review at 45 to 50, and symptom advice.
+? A woman has a BRIP1 variant and a sister with breast cancer at 41. How do you plan breast screening?
+= By family history, as BRIP1 does not clearly raise breast risk.
+? Her brother asks if testing is useful for him.
+= His own risk is not clearly raised, but it could inform his daughters. He may choose to test.
+? A couple who are first cousins both carry RAD51C variants. What risk do you discuss?
+= A 1 in 4 risk of Fanconi anaemia in each pregnancy.
+? Panel testing finds a RAD51C missense variant of uncertain significance. Do you offer ovary removal?
+= Not on the variant. Use family history, and ask the laboratory to review it later.
+## W
+- New bloating or pelvic pain needs tests at any age, whatever the gene result.
+- Do not remove ovaries without a plan for hormones, bones and heart.
+- A clear gene test does not cancel a strong family history.
+## S
+Ovacome, Target Ovarian Cancer, The Eve Appeal.
+## R
+- [Hanson 2023: UK consensus](https://doi.org/10.1136/jmg-2022-108898)
+- [Yang 2020: RAD51C and RAD51D risks](https://doi.org/10.1093/jnci/djaa030)
+
+@hereditary-diffuse-gastric-cancer
+## K
+- CDH1 causes most. CTNNA1 is rarer.
+- Two cancers: diffuse stomach cancer and lobular breast cancer.
+- Risk estimates have fallen a great deal. Counsel by family history.
+- Specialist yearly endoscopy is now a real option beside gastrectomy.
+- Tiny early foci are nearly universal, and most do not progress quickly.
+## B
+Hereditary cases make up 1 to 3% of stomach cancer. CDH1 variants are found in about 1 in 5,000 to 10,000 people or fewer. Founder families include Māori people in New Zealand, where the gene was found in 1998, and families from Newfoundland.
+## T
+### Losing grip
+CDH1 makes E-cadherin, which holds lining cells side by side. CTNNA1 makes alpha-catenin, which ties E-cadherin to the cell skeleton. When the second copy is silenced, single “signet ring” cells drop into the wall. The surface still looks normal, so scans and simple endoscopy miss it.
+### Variant classes
+Truncating variants are clearest. Missense variants are hard to interpret, and many reported ones are harmless. ClinGen has CDH1-specific rules. Use the current classification before any advice on surgery.
+## H
+- Every stomach cancer: age, and the pathology report. Ask if “diffuse”, “signet ring” or “linitis plastica”.
+- Breast cancer: lobular or ductal, age, both sides.
+- Cleft lip or palate.
+- Indigestion, weight loss, early fullness.
+- H. pylori, smoking, family from high-risk countries.
+- How the variant was found: family with stomach cancer, breast panel or chance.
+- Eating, mental health, plans for children and work.
+## E
+- Lip, palate and teeth: small clefts and repaired scars.
+- Weight and nutrition.
+- After gastrectomy: weight loss, pallor, nerve signs of B12 lack, bone pain.
+- Eyelids: a rare CDH1 disorder (blepharocheilodontic syndrome) has everted lower lids, clefts and small teeth.
+## C
+### Who to test (2020 international criteria, short form)
+- Two or more stomach cancers in the family, at any age, one proven diffuse.
+- Diffuse stomach cancer with lobular breast cancer in one family, one diagnosed under 70.
+- Two or more lobular breast cancers under 50 in the family.
+- One person with diffuse stomach cancer under 50, or at any age with Māori ancestry, cleft lip or palate.
+- Both diffuse stomach and lobular breast cancer under 70 in one person.
+- Lobular breast cancer on both sides under 70.
+Check the current R215 rules, as they may differ in detail.
+## I
+- R215 with dosage.
+- Pathology review by an expert: signet ring change is over-called and under-called.
+- Endoscopy by the Cambridge protocol: at least 30 minutes, high-quality view, biopsies of every pale area, and about 28 to 30 random biopsies.
+- H. pylori test and treat.
+- Breast MRI.
+- CT or PET does not find early foci.
+## V
+- CDH1 truncating variants near the end of the gene may be less linked to stomach cancer and more to breast cancer.
+- CTNNA1: lower and less certain risk. No proven breast cancer link.
+- The same variant can give very different family histories.
+## X
+### Lifetime risk of advanced stomach cancer
+| Source | Men | Women |
+| Early family studies | Up to 70% | Up to 56% |
+| Later broader studies | 30 to 40% | 25 to 33% |
+| 213 North American families, 2024 | 10% | 7% |
+| Same study, three affected first-degree relatives | About 38% overall | (men and women together) |
+Breast cancer in women: 37% in the 2024 study, with other estimates of 39 to 55%. The usual risk is about 11 to 14%.
+### What gastrectomy finds
+A 2026 review pooled 967 carriers from 21 studies. Of removed stomachs, 79% had tiny foci limited to the lining (pT1a), and 1.1% had a deeper cancer.
+### Endoscopy results
+| Study | Result |
+| Paris 2026, 20 people, mean 5 years | Six had pT1a foci. None developed deeper cancer |
+| Boston 2026, 40 under endoscopy | Two deeper cancers found at a treatable stage. No deaths |
+| US national study 2025, 104 under 40 | No advanced cancer at a median of 2.5 years |
+Numbers are small, and follow-up is short.
+## D
+- Diffuse stomach cancer by chance.
+- H. pylori and intestinal-type cancer.
+- GAPPS: hundreds of polyps in the upper stomach (APC promoter 1B).
+- Lynch syndrome, Li-Fraumeni syndrome, Peutz-Jeghers and juvenile polyposis.
+- PALB2, ATM and BRCA2: raised stomach cancer risk in some studies.
+- CTNNA1 also causes a macular eye pattern in some families.
+- Lobular breast cancer from BRCA2, ATM or CHEK2.
+## N
+Early foci can be present in the teens and lie still for many years. Average age at advanced cancer is about 40 to 50, but ranges from 14 to old age. Once it spreads through the wall, five-year survival is low. Deaths before 20 are very rare.
+## M
+### Stomach
+| Option | Points |
+| Gastrectomy | International guidelines still recommend considering it for CDH1 carriers in families with stomach cancer, usually between 20 and 30 |
+| Yearly expert endoscopy | For those who defer or decline, have CTNNA1, or have no family stomach cancer |
+| pT1a on biopsy | No longer an automatic reason for surgery, in some expert centres. Discuss at a specialist MDT |
+| Deeper cancer or a worrying lesion | Prompt surgery |
+The share of carriers who choose surgery has fallen over 25 years.
+### Life after gastrectomy
+Weight loss of 15 to 20%, small frequent meals, dumping (faintness after sugar), reflux, tiredness, lifelong B12, iron, calcium and vitamin D. Death from planned surgery is under 1 to 2% in expert hands. Some regret or low mood follows: arrange dietitian and psychology support before and after.
+### Breast
+Yearly MRI through the NHS very high risk programme from 30, then by programme rules. Discuss risk-reducing mastectomy.
+### Bowel
+No routine extra screening.
+## G
+- Autosomal dominant, 1 in 2, with incomplete penetrance.
+- Predictive testing from about 16 to 18, with time and a joint clinic. Do not rush.
+- Say where your risk figure comes from and which families it describes.
+- A person found on a breast panel with no stomach cancer in the family should hear lower, less certain figures.
+- Offer contact with someone who chose surgery and someone who chose endoscopy.
+- Family pressure can be strong. See people alone for part of the visit.
+## P
+- Pregnancy after gastrectomy can go well. Wait until weight is steady, often 1 to 2 years. Take B12, folate, iron and vitamin D.
+- Morning sickness may hide warning signs.
+- PGT-M is available.
+- Cleft lip: offer a detailed scan at 20 weeks.
+## Q
+? A well man of 24 has a CDH1 variant. His father and aunt died of diffuse stomach cancer. What are his options?
+= Gastrectomy or yearly expert endoscopy. His family history raises his risk. Offer both honestly, with an MDT, dietitian and psychologist.
+? Endoscopy finds one pT1a focus in a well woman of 30. Must she have surgery at once?
+= No. Discuss at a specialist centre. Small studies report safe surveillance after pT1a, but the evidence is limited.
+? A breast panel finds a CDH1 truncating variant in a woman with ductal cancer and no family stomach cancer. How does counselling differ?
+= Quote lower stomach risk, offer specialist endoscopy, and discuss breast risk. Avoid automatic gastrectomy.
+? A normal endoscopy was done in a local hospital with four biopsies. Is it enough?
+= No. It needs the Cambridge protocol in an expert centre.
+? A CDH1 missense variant of uncertain significance is found. What do you do?
+= Do not offer gastrectomy or predictive testing. Manage by family history and review the classification.
+## W
+- Weight loss or persistent vomiting: urgent endoscopy, even soon after a clear one.
+- Never plan gastrectomy on an uncertain variant.
+- B12 lack years later can damage nerves.
+## S
+No Stomach For Cancer, OG Cancer support groups, Breast Cancer Now.
+## R
+- [Corso 2026: gastrectomy over 25 years](https://doi.org/10.1136/jmg-2026-111804)
+- [Benusiglio 2026: endoscopic surveillance](https://doi.org/10.1136/jmg-2025-111222)
+- [Gallanis 2025: young adults and overtreatment](https://doi.org/10.1093/jnci/djaf002)
+- [Blair 2020: international guideline](https://doi.org/10.1016/S1470-2045%2820%2930219-9)
+- [GeneReviews: CDH1 and CTNNA1](https://www.ncbi.nlm.nih.gov/books/NBK1139/)
+
+@melanoma-pancreatic-cancer-syndrome
+## K
+- CDKN2A is the main gene for familial melanoma. It also raises pancreatic cancer risk.
+- Sun and skin type change melanoma risk as much as the gene does.
+- Smoking greatly raises pancreatic and throat cancer risk.
+- A missing gene or p14ARF variant adds nervous system tumours.
+- Relatives without the variant may still need skin advice.
+## B
+About 5 to 10% of people with melanoma have a family history. CDKN2A is found in about 2% of all melanoma, and in 20 to 40% of families with three or more cases. It explains well under 1% of pancreatic cancer in the UK. Founder variants exist in the Netherlands (p16-Leiden), Sweden, Italy and Scotland.
+## T
+### One gene, two brakes
+| Protein | Brake | If lost |
+| p16INK4a | Stops CDK4 and CDK6, so cells pause before copying DNA | Moles keep dividing |
+| p14ARF | Protects p53 by blocking MDM2 | Nerve sheath and brain tumours too |
+The two proteins share exon 2 but are read in different frames. One change can harm both. CDK4 variants stop p16 from binding, so they give the same picture.
+### Other melanoma genes
+BAP1, POT1, ACD, TERF2IP, TERT promoter, and MITF p.Glu318Lys (moderate risk). MC1R red hair variants add risk to all of these.
+## H
+- Number of melanomas, ages, thickness, site. Ask for reports.
+- Number of moles, biopsies.
+- Skin type, sunburn, childhood abroad, outdoor work, sunbeds.
+- Pancreatic cancer in relatives, with ages. New diabetes.
+- Smoking: every person, every visit.
+- Mouth, throat, lung and brain tumours.
+- Immune-suppressing drugs.
+## E
+| Look at | Detail |
+| Whole skin | Scalp, behind ears, between toes, soles, nails, genitals |
+| Moles | Count. Over 100, or several over 5 mm with uneven edge and colour |
+| Changing mole | Asymmetry, border, colour, diameter, evolution |
+| Hair, eyes and freckles | Red hair, pale skin |
+| Lymph nodes | Neck, armpit, groin |
+| Nerve lumps, café-au-lait patches | Suggest p14ARF loss or NF1 |
+## I
+- R254 for familial melanoma. R367 for inherited pancreatic cancer.
+- Ask for dosage: whole-gene deletion is easy to miss.
+- Review histology.
+- Dermoscopy and total body photographs.
+- Pancreas: MRI and endoscopic ultrasound in a surveillance programme.
+- HbA1c yearly in programmes: new diabetes can be an early sign.
+## V
+| Change | Tendency |
+| p16 only | Melanoma and pancreas |
+| p16-Leiden (19-base deletion) | High pancreatic risk; melanoma |
+| Whole gene or p14ARF | Add nerve sheath tumours, astrocytoma |
+| CDK4 | Melanoma; pancreas risk unclear |
+## X
+| Outcome | Chance, about |
+| Melanoma by 80, UK families | 50 to 60% |
+| Melanoma by 80, Australia | 70 to 90% |
+| Melanoma in carriers found in the population | 28% by 80 |
+| Second melanoma after the first | 40% or more over 10 to 15 years |
+| Pancreatic cancer | 15 to 20% by 75; higher in smokers |
+### Pancreatic surveillance
+In the Dutch programme for CDKN2A carriers, most cancers found could be removed, and five-year survival was about 30%, compared with about 5 to 10% in usual care. Selection and lead time explain part of this. No randomised trial exists.
+### Worked sum
+A man’s mother carries CDKN2A. He is 60 with no melanoma. If half of carriers have melanoma by 60, his chance of carrying is (0.5 × 0.5) ÷ (0.5 × 0.5 + 0.5) = 33%.
+## D
+- BAP1: pink moles, eye melanoma, mesothelioma.
+- POT1: melanoma, angiosarcoma, chronic leukaemia, glioma.
+- MITF p.Glu318Lys: melanoma and kidney cancer.
+- Xeroderma pigmentosum: severe sunburn, freckles under 2.
+- PTEN syndrome.
+- Li-Fraumeni syndrome.
+- BRCA2, PALB2, ATM, STK11 and PRSS1, for pancreatic cancer.
+- Many atypical moles with no gene found: common.
+## N
+First melanoma occurs at about 40, some 15 years earlier than usual. Tumours found under surveillance are thin, with good survival. Several melanomas over a lifetime are common. Pancreatic cancer occurs at about 55 to 65, mostly in smokers.
+## M
+### Skin
+- Specialist skin check every 6 months, with photographs. Every 3 months after a recent melanoma.
+- Self-check monthly, with a partner for the back.
+- Remove a changing mole quickly. Do not remove all moles as prevention, because most melanomas arise in new skin.
+- Shade, clothing and SPF 30 or more. No sunbeds. Check vitamin D.
+- Children in the family: strict sun care from birth. Skin checks from about 10 to 12.
+### Pancreas
+- NICE advises offering pancreatic surveillance to people with CDKN2A variants when a first-degree relative has had pancreatic cancer. For other carriers, discuss it with the surveillance programme, as many accept them.
+- Usually through EUROPAC, from about 40, with yearly MRI or endoscopic ultrasound.
+- Explain limits: false alarms, unneeded surgery and missed cancers.
+### Smoking
+The most useful change after sun care. Offer drug treatment and support.
+### Treatment
+Melanoma: usual pathways, including immunotherapy.
+## G
+- Autosomal dominant, 1 in 2, with incomplete penetrance.
+- Predictive testing at 18 or over. Teenagers: discuss, since advice on sun and smoking is the same either way.
+- Non-carriers in these families still have about twice the usual melanoma risk, through skin type and habits. Do not discharge them from sun safety.
+- Tell carriers about pancreas risk early and plainly. Many families know only about skin.
+- Check that a skin team, and not only genetics, holds the recall. Give a named contact for a changing mole.
+- Insurance: check the current UK code on genetic testing before giving advice.
+## P
+- Moles may darken or grow a little in pregnancy, but a changing mole needs the same urgent review.
+- After melanoma, timing of pregnancy depends on stage and treatment.
+- PGT-M: possible, rarely requested.
+## Q
+? A woman of 35 has had three melanomas. Her uncle had pancreatic cancer at 58. Which test?
+= R254, including CDKN2A dosage. R367 is relevant to pancreatic cancer.
+? Her sister tests negative for the family variant. Is she at average risk?
+= Lower than a carrier, but still raised through shared skin type. Give sun advice and GP checks.
+? A CDKN2A carrier of 43 smokes. Name the two most useful steps.
+= Stop smoking, and skin surveillance. Then discuss pancreatic surveillance.
+? A family has melanoma, astrocytoma and nerve sheath tumours. What do you suspect?
+= Loss of the whole CDKN2A region, including p14ARF. Ask for dosage.
+? A carrier of 60 has sudden new diabetes and weight loss. What do you do?
+= Urgent CT for pancreatic cancer.
+## W
+- A new, firm, growing lump can be nodular melanoma, even without colour change.
+- Weight loss, back pain or new diabetes: think pancreas.
+- Nail streaks and sole lesions are easily missed.
+## S
+Melanoma UK, Melanoma Focus, Pancreatic Cancer UK, EUROPAC.
+## R
+- [NICE NG85: pancreatic cancer](https://www.nice.org.uk/guidance/ng85)
+- [NICE NG14: melanoma](https://www.nice.org.uk/guidance/ng14)
+
+@bap1-tumour-predisposition
+## K
+- Four core cancers: eye melanoma, mesothelioma, skin melanoma and kidney cancer.
+- Pink or tan moles (BAP1-inactivated tumours) are the skin clue.
+- The often quoted 85% cancer risk is too high for many families.
+- A 2026 study with corrected methods gives lower eye and mesothelioma risks, but with very wide ranges.
+- Yearly dilated eye examination is the most useful check.
+## B
+It was first described in 2011. Known families number in the hundreds. Population data suggest about 1 in 20,000 or fewer carry a clear loss-of-function variant. It explains about 1 to 2% of uveal melanoma, and more in young people or with a family history.
+## T
+### Removing tags
+BAP1 removes ubiquitin tags from histones and other proteins. It controls DNA repair, cell death through calcium, and cell identity. Tumours lose the second copy, usually by loss of chromosome 3p.
+BAP1 loss is common as an acquired event in uveal melanoma, mesothelioma and clear cell kidney cancer. So loss of staining in a tumour alone does not prove an inherited cause.
+### Another condition
+New missense variants in the active site cause Kury-Isidor syndrome: developmental delay and growth problems. Tumour risk there is unclear.
+## H
+- Eye: melanoma, age, side. Vision change, flashes, shadow.
+- Mesothelioma: chest or abdomen, age, asbestos exposure of the person and household.
+- Skin: melanoma, basal cell cancer, moles removed.
+- Kidney cancer, age and type.
+- Breast, lung, meningioma, bile duct cancer.
+- Sun and sunbed use, smoking, welding.
+## E
+| Sign | How to look |
+| BAP1-inactivated moles | Skin-coloured to pink-brown domes, 2 to 10 mm, smooth, from the teens. May number 1 to over 50 |
+| Skin cancers | Full skin check |
+| Nails | Long red or white streak with a lifted tip in several nails (onychopapilloma): reported as a clue |
+| Eyes | Needs dilated slit lamp and retinal view |
+| Chest and belly | Fluid, mass |
+## C
+Consider testing when a person has two or more of the core tumours, or one core tumour with a close relative who has one (not only two common ones, such as skin melanoma and kidney cancer). Also consider it with a single uveal melanoma under about 40, several BAP1-inactivated moles, or mesothelioma that is peritoneal, young or familial. Check current R422 rules.
+## I
+- R422: sequence and dosage.
+- Ask pathologists to stain moles and tumours for BAP1.
+- Tumour sequencing: a likely germline BAP1 variant is discussed at MDT, not followed up by routine.
+- At diagnosis: eye examination, skin review, kidney MRI or ultrasound.
+- Missense variants need functional or family evidence.
+## V
+- Null variants carry clearer cancer risk than missense variants.
+- Missense variants may be linked with earlier disease in some reports, but data are sparse.
+- Mesothelioma in carriers is more often peritoneal, occurs younger, and has longer survival than sporadic disease.
+- Uveal melanoma in carriers is larger and more likely to spread.
+## X
+### Two sets of numbers
+| Cancer | Seen in known carriers | Corrected risk by 80, French study 2026 |
+| Uveal melanoma | 25 to 30% | 7% (1 to 38%) |
+| Mesothelioma | 20% | 9% (3 to 74%) |
+| Skin melanoma | 10 to 20% | 16% (3 to 74%) |
+| Kidney cancer | 10% | 49% (6 to 84%) |
+| Lung cancer | Uncertain | 10% (7 to 56%) |
+| Breast cancer | Uncertain | 59% (19 to 92%) |
+The French study had 26 families and 90 carriers. The ranges are so wide that these figures should not change practice alone. The breast result needs confirmation before adding screening.
+### How to say it
+“Many carriers develop a linked cancer, but we do not know the exact number. We offer checks for those where early finding may help.”
+## D
+- CDKN2A melanoma-pancreas syndrome.
+- POT1 and MITF disease.
+- VHL, FH, FLCN and MET, for kidney cancer.
+- Gorlin syndrome, for many basal cell cancers.
+- Lynch syndrome.
+- Sporadic uveal melanoma: pale eyes, over 60.
+- Mesothelioma after asbestos.
+- Spitz moles.
+## N
+Moles appear first, often in the teens or 20s. Uveal melanoma occurs at about 50, against 60 in general. Mesothelioma occurs at about 55, against 72. Many people have more than one cancer. Uveal melanoma spreads mainly to the liver, sometimes after many years.
+## M
+### Surveillance (European advice with UK experts, 2023)
+| Site | Plan |
+| Eyes | Yearly dilated examination by an ophthalmologist from about 16 to 18 |
+| Skin | Yearly review from about 18 to 20, with photographs |
+| Kidney | Yearly imaging from about 30, MRI preferred |
+| Mesothelioma | No proven screening. Ask about breathlessness, belly swelling and pain |
+| Breast | National programme and family history, until risk is clearer |
+Evidence that surveillance saves lives is limited. Say so.
+### Avoid
+Asbestos (including home renovation), welding without eye protection, sunbeds, smoking, and unneeded chest CT.
+### Treatment
+Remove changing moles, not all. Uveal melanoma: plaque, proton beam or eye removal in one of the national centres. Tebentafusp prolongs life in spread disease for people with HLA-A*02:01. Kidney: treat promptly, as BAP1 tumours can be high grade.
+## G
+- Autosomal dominant, 1 in 2.
+- Predictive testing from about 16, when eye checks begin.
+- Give the older and newer figures, and say why they differ.
+- Take an asbestos history, as compensation may apply even when a variant is found.
+- Think about work: builders, welders, plumbers and electricians.
+- Update families as numbers improve.
+## P
+- No known effect on pregnancy. Moles that change need review.
+- Uveal melanoma may present in pregnancy: any visual shadow needs an eye check.
+- PGT-M may be discussed at MDT.
+## Q
+? A man of 44 has uveal melanoma. His mother had peritoneal mesothelioma without asbestos exposure. What test?
+= R422 for BAP1.
+? A mesothelioma has lost BAP1 staining. Does this prove an inherited cause?
+= No. Acquired loss is common. Test the blood if age, site or family history fit.
+? A well carrier has read that her cancer risk is 85%. How do you answer?
+= That came from families chosen for many cancers. Newer estimates vary widely. Offer eye, skin and kidney checks.
+? A new study suggests a high breast cancer risk. Do you request yearly MRI?
+= Not from this result alone. Its range is very wide. Use family history and watch for confirmation.
+? A biopsy of a pink mole is reported as “atypical Spitz tumour with BAP1 loss”. What next?
+= Full skin and family history, look for others, and consider R422.
+## W
+- Flashes, shadow or blurred sight: same-week eye review.
+- Belly swelling: think of peritoneal mesothelioma.
+- Do not dismiss mesothelioma without asbestos as bad luck.
+## S
+OcuMel UK, Mesothelioma UK, Melanoma UK.
+## R
+- [Lamure 2026: corrected risk estimates](https://doi.org/10.1016/j.gim.2026.102780)
+- [Lalloo 2023: European guideline](https://doi.org/10.1038/s41431-023-01448-z)
+- [GeneReviews: BAP1 tumour predisposition](https://www.ncbi.nlm.nih.gov/books/NBK390611/)
+
+@dicer1-syndrome
+## K
+- A lung tumour in babies, goitre in girls, and ovarian tumours in teens point to DICER1.
+- Most carriers stay well: about 5% have cancer by 10 and 16% by 50.
+- Test at-risk babies at birth, because pleuropulmonary blastoma (PPB) starts early.
+- A lung cyst in a baby may be a tumour, not a harmless malformation.
+- Each tumour has a second, very specific change in the gene.
+## B
+Population data suggest that about 1 in 2,500 to 10,000 people carry a loss-of-function variant. About a quarter to two thirds of children with PPB have an inherited variant, by series. PPB is very rare: a handful of cases a year in the UK.
+## T
+### Cutting microRNAs
+DICER1 cuts long RNA hairpins into microRNAs, which fine-tune hundreds of genes. The inherited variant usually switches one copy off. The second hit is a missense change at one of a few metal-binding sites in the RNase IIIb domain, such as p.Asp1709 or p.Glu1813. This leaves an enzyme that cuts one side of the hairpin only. The cell then keeps fetal growth signals on.
+### Mosaic forms
+Mosaic hotspot variants cause more severe disease, often with several tumours in early childhood. GLOW syndrome (global delay, lung cysts, overgrowth, Wilms tumour) is one example.
+## H
+- Baby or toddler: breathing trouble, collapsed lung, “congenital lung cyst” found on scan.
+- Child: tummy lump, blood in urine, vision change, blocked nose, delay.
+- Girl: early goitre, voice change, facial hair, periods stopping, pelvic pain, vaginal bleeding.
+- Boy: goitre, testis lump.
+- Relatives with thyroid surgery when young, childhood cancer or lung cysts.
+- Past chemotherapy or radiotherapy, which raises thyroid risk.
+## E
+| System | Look for |
+| Neck | Several thyroid nodules |
+| Chest | Breath sounds, scars |
+| Belly | Kidney or pelvic mass |
+| Growth and head | Large head in many |
+| Skin and voice | Acne, hair, deep voice |
+| Eyes | White pupil (ciliary body tumour) |
+| Nose | Polyp in a child (chondromesenchymal hamartoma) |
+| Teeth and retina | Bulbous crowns and mild retinal change reported |
+## I
+- R364, with dosage and splice review.
+- Tumour DNA: a hotspot plus a second change suggests the syndrome, or a purely tumour event. Always test blood.
+- If blood is clear and disease is severe, test other tissues for mosaicism.
+- Chest X-ray at birth. A planned low-dose CT at 3 to 6 months finds small cysts.
+- Kidney and pelvic ultrasound; thyroid ultrasound from 8.
+## V
+Loss-of-function type and position do not predict the tumour. Germline missense variants outside the hotspots are often uncertain. Hotspot variants in the germline (new or mosaic) are severe.
+## X
+### Risk in relatives who carry the variant
+| Age | Any cancer, French study 2026 (170 relatives) |
+| 10 | 4.8% (2 to 9%) |
+| 50 | 15.8% (9 to 25%) |
+An earlier US study gave about 5% by 10 and 19% by 50.
+### Thyroid
+About a third of women and an eighth of men have goitre or thyroid surgery by 20. By 40 it is three quarters of women and one in six men. Thyroid cancer is less common, usually well behaved.
+### Yield of testing
+In the same French centre, 16% of 584 people tested because of suspicious tumours had an inherited variant. Another 5% had changes in the tumour only.
+### PPB types
+| Type | Age | Outlook |
+| I: cysts only | Birth to 2 | About 90% survive |
+| II: mixed | 2 to 4 | About 70% |
+| III: solid | 3 to 6 | About 50 to 60% |
+## D
+- Congenital lung malformation (CPAM): may look the same on a scan.
+- Birt-Hogg-Dubé syndrome: adult cysts.
+- PTEN syndrome: goitre with large head, skin and bowel signs.
+- FAP: cribriform thyroid cancer.
+- Hereditary Wilms tumour and WT1 disease.
+- Peutz-Jeghers syndrome: ovarian sex cord tumour with annular tubules.
+- Li-Fraumeni syndrome: rhabdomyosarcoma.
+- SMARCA4: small cell ovarian cancer.
+- DGCR8 disease: goitre and schwannomas.
+## N
+PPB is a disease of the first 7 years. Type I can shrink, or grow into type II or III. Cystic nephroma peaks before 4. Ovarian Sertoli-Leydig tumour peaks at 10 to 25. Goitre builds up through the teens. After 40, new problems are uncommon. The 2026 study added a rare brain tumour of infancy and testicular Sertoli cell tumour to the list, and schwannoma as a possible addition.
+## M
+### Core surveillance (European, with CanGene-CanVar)
+| Check | When |
+| Clinical review | Birth to 20, yearly |
+| Chest X-ray | Every 6 months from birth to 6 |
+| Kidney ultrasound | Every 6 months from birth to 6 |
+| Thyroid ultrasound | Every 3 years from 8 to 40 |
+Some programmes add a chest CT in the first year, and again at 2.5 to 3 years, and pelvic ultrasound in girls. Explain the options, radiation and sedation. Check the 2024 UKCGG guideline for present UK ages.
+### Lung cysts
+Discuss any cyst in a carrier with a specialist surgeon. Early removal of type I PPB can prevent type II and III.
+### Thyroid
+Follow usual nodule rules. Avoid overtreatment.
+### Teach
+Give a symptom card: cough and breathlessness in a toddler, tummy lump, voice change, periods stopping, eye or nose signs.
+## G
+- Autosomal dominant with moderate penetrance: 1 in 2. About 80% are inherited, often from a well parent.
+- Test babies at or soon after birth. A clear result avoids months of scans.
+- Test brothers and sisters under 7 promptly.
+- Adult carriers: reassure, offer thyroid checks to 40, and discuss children.
+- Avoid the phrase “cancer gene” without the numbers: most carriers never have cancer.
+## P
+- Offer a third trimester scan for large lung cysts. Plan birth in a unit with neonatal care if any are seen.
+- Prenatal testing is possible. Some prefer testing on cord blood.
+- Hormonal symptoms or a pelvic mass in pregnancy: think of a Sertoli-Leydig tumour.
+## Q
+? A baby has a lung cyst found at 20 weeks. Her mother had her thyroid removed at 17. What do you suspect?
+= DICER1. Test the baby and mother (R364), and ask surgeons to treat the cyst as possible PPB.
+? A girl of 15 has a deep voice and no periods, and a pelvic mass. Which tumour and gene?
+= Sertoli-Leydig tumour, DICER1.
+? A well carrier of 35 is pregnant. What do you plan?
+= Discuss prenatal or cord blood testing, a third trimester lung scan, and a newborn chest X-ray.
+? A boy of 9 tests positive after his sister’s PPB. Does he need chest X-rays?
+= No. PPB risk is very low after 7. Start thyroid ultrasound from 8 and give symptom advice.
+? A tumour shows only a DICER1 hotspot change. Is it inherited?
+= Not proven. Test blood. If clear, consider mosaicism when the picture is severe.
+## W
+- Breathlessness or a collapsed lung in a carrier under 7 is an emergency.
+- Do not label a baby’s lung cyst “benign” before asking about family history.
+- Rapid virilisation needs urgent scan and hormones.
+## S
+International PPB/DICER1 Registry, Children’s Cancer and Leukaemia Group.
+## R
+- [Golmard 2026: refined tumour risks](https://doi.org/10.1016/j.ejca.2026.117765)
+- [Bakhuizen 2021: European surveillance advice](https://doi.org/10.1007/s10689-021-00264-y)
+- [GeneReviews: DICER1 tumour predisposition](https://www.ncbi.nlm.nih.gov/books/NBK196157/)
+
+@wt1-disorders-and-wilms-tumour
+## K
+- Wilms tumour is the commonest kidney cancer of childhood. Over 1 in 10 children have a predisposition.
+- WT1 disorders join kidney disease, genital differences and tumour risk.
+- Position in WT1 matters: exon 8 or 9 missense, intron 9 splice and truncating variants differ.
+- WAGR is a deletion of WT1 and PAX6: check in every baby with aniridia.
+- Kidney ultrasound every 3 months to the 7th birthday, when risk is over about 1 to 5%.
+## B
+Wilms tumour affects 1 in 10,000 children, about 80 a year in the UK. Peak age is 3 to 4. About 5 to 10% have tumours in both kidneys. Survival is over 90% for local disease. WT1 disorders are rare. Aniridia affects about 1 in 60,000 to 90,000, and WAGR about 1 in 500,000.
+## T
+### WT1 builds kidneys and gonads
+WT1 is a zinc finger protein that binds DNA. It guides early kidney and gonad cells and, for life, keeps podocytes (the kidney’s filter cells) healthy.
+| Change | Effect |
+| Whole-gene deletion or truncation | Half dose: tumour risk and genital differences, later kidney disease |
+| Exon 8 or 9 missense | Faulty protein blocks the normal one: early kidney failure |
+| Intron 9 splice (KTS) | Loss of one protein form: slow kidney failure, streak gonads |
+### Other causes of Wilms tumour
+| Gene or change | Clue |
+| 11p15 gain of methylation or paternal UPD | Beckwith-Wiedemann features; one side larger |
+| TRIM28 | Often passed on by the mother; epithelial type |
+| REST, CTR9 | Families with only Wilms tumour |
+| DROSHA, DICER1, DIS3L2 (Perlman), GPC3 | RNA and overgrowth genes |
+| BRCA2, PALB2, TP53, BUB1B | DNA repair and chromosome errors |
+## H
+- Tummy swelling found at bath time, blood in urine, high blood pressure.
+- Birthweight, exomphalos, large tongue, low glucose.
+- Genital surgery, undescended testes, ambiguous genitals.
+- Swelling around the eyes, frothy urine (nephrotic syndrome).
+- Eyes: no iris, wobbling eyes, light sensitivity.
+- Development and behaviour.
+- Family: childhood kidney tumour, early kidney failure, miscarriages (rearrangement).
+## E
+| Look at | For |
+| Belly | Smooth firm mass. Feel gently and once |
+| Blood pressure | Every visit |
+| Genitals | Hypospadias, undescended testes, ambiguity |
+| Irises | Missing or partial |
+| Body symmetry, tongue, ears | Beckwith-Wiedemann syndrome |
+| Head and face | Overgrowth syndromes |
+| Ankles and eyelids | Swelling |
+## I
+- Suspected tumour: urgent ultrasound. In the UK, avoid open biopsy; follow SIOP protocols.
+- WT1: R195 for protein-losing kidney disease, or a tumour or sex development route by features.
+- Aniridia: PAX6 and WT1 dosage (R38). If WT1 is intact on dosage, Wilms surveillance is not needed.
+- Array for WAGR. 11p15 methylation (R50) for asymmetry or overgrowth.
+- Karyotype in girls with nephrotic syndrome and in any genital difference.
+- Urine protein to creatinine ratio.
+- Tumour tissue: loss of TRIM28 staining.
+## V
+| Syndrome | Kidney | Gonads (46,XY) | Wilms risk |
+| Denys-Drash (exon 8 or 9) | Failure by 3 | Ambiguous | Over 70% |
+| Frasier (intron 9) | Failure in teens to 30s | Female, streak gonads | Low; gonadoblastoma 60% |
+| Truncating | Later, in some | Mild differences in boys | High, often both kidneys |
+| WAGR deletion | Failure in 40% or more by 20s | Undescended testes, hypospadias | About 50% |
+Girls (46,XX) with these variants usually have normal genitals, so kidney disease may be the only sign.
+## X
+### Wilms risk by group
+| Condition | Risk, about |
+| WT1 truncating or exon 8 or 9 | 50% or more |
+| WAGR | 50% |
+| TRIM28 | 50% or more in reported families |
+| Beckwith-Wiedemann, IC1 gain | 20 to 25% |
+| Beckwith-Wiedemann, paternal UPD11 | 6 to 8% |
+| Beckwith-Wiedemann, IC2 loss | Under 1% |
+| Isolated aniridia with intact WT1 | Population risk |
+### Family sums
+- WT1 variant, new: under 1% for siblings.
+- Inherited: 1 in 2 to inherit, with incomplete penetrance.
+- Isolated one-sided Wilms tumour, no variant: sibling risk under 1%.
+- WAGR from a parent’s balanced rearrangement: much higher. Test parents.
+## D
+- Neuroblastoma: crosses the midline, ill child, raised catecholamines.
+- Cystic nephroma (DICER1), mesoblastic nephroma.
+- Beckwith-Wiedemann and Simpson-Golabi-Behmel syndromes.
+- Fanconi anaemia from BRCA2 or PALB2.
+- Nephrotic syndrome from NPHS1, NPHS2, PLCE1.
+- Other 46,XY gonadal dysgenesis: SRY, NR5A1, MAP3K1.
+- Isolated aniridia (PAX6).
+## N
+Children with WT1 variants have tumours at about 1 to 2, earlier than usual. A second tumour can occur years later in the other kidney. Kidney failure in Denys-Drash syndrome comes in infancy. WAGR brings learning disability, autism traits, weight gain (with BDNF loss), pancreatitis in some, glaucoma and later kidney failure. Survivors of treatment need heart, fertility and kidney follow-up.
+## M
+### Surveillance (SIOP-Europe, 2021, and UK practice)
+- Kidney ultrasound every 3 months from birth or diagnosis to the 7th birthday, by an experienced children’s sonographer.
+- Consider when Wilms risk is over about 1%; UK practice has used about 5%. Follow your unit’s agreed policy.
+- Teach parents about tummy swelling between scans.
+### Kidney
+- Urine protein and blood pressure every 3 to 6 months at first, then yearly for life.
+- Frasier and Denys-Drash kidney disease does not respond to steroids. Avoid repeated courses.
+- Remove both kidneys in Denys-Drash when failure is reached, then transplant. The disease does not return.
+### Gonads
+46,XY with streak or dysgenetic gonads: discuss early removal, because of gonadoblastoma. Use a specialist sex development team.
+### Tumour
+Chemotherapy, then surgery, sparing kidney when there is predisposition.
+## G
+- WT1 is dominant, mostly new. Tell adult survivors about 1 in 2 risk to children.
+- TRIM28: more penetrant when inherited from the mother. Test siblings quickly.
+- Offer testing to every child with tumours in both kidneys, onset under 2, family history, genital or kidney signs.
+- WAGR: involve eye, kidney, endocrine and learning teams from the start.
+- Do not scan children who do not need it: repeat scans cause worry.
+## P
+- With a known variant: CVS, PGT-M or a newborn plan.
+- Scan sex that differs from NIPT sex can point to WT1 disease.
+- Newborn at risk: kidney ultrasound, urine protein and genital examination in the first week.
+## Q
+? A baby has no irises. Array is awaited. What do you arrange now?
+= Kidney ultrasound every 3 months, until WT1 is shown to be intact.
+? A girl of 13 has steroid-resistant nephrotic syndrome and no puberty. What single test helps most today?
+= Karyotype. 46,XY suggests Frasier syndrome. Then test WT1.
+? A boy with hypospadias has kidney failure at 1. What tumour risk?
+= Denys-Drash syndrome: over 70% for Wilms tumour. Plan surveillance and kidney removal.
+? Two sisters had Wilms tumour. Their mother is well. Which gene is worth testing, besides WT1?
+= TRIM28, which is often passed on by mothers. REST and CTR9 also.
+? A child with isolated aniridia has a PAX6 point variant. Must he have scans?
+= No, if WT1 is intact.
+## W
+- A tummy mass in a child: same-day imaging. Do not press repeatedly.
+- Swollen eyes are not always allergy: dip the urine.
+- High blood pressure in a toddler needs a kidney scan.
+## S
+International WAGR Syndrome Association, Children’s Cancer and Leukaemia Group, Aniridia Network.
+## R
+- [Hol 2021: European Wilms surveillance](https://doi.org/10.1016/j.ejca.2021.05.014)
+- [GeneReviews: Wilms tumour predisposition](https://www.ncbi.nlm.nih.gov/books/NBK1294/)
+- [GeneReviews: WT1 disorder](https://www.ncbi.nlm.nih.gov/books/NBK556455/)
+
+@fanconi-anaemia
+## K
+- Cells cannot repair DNA crosslinks. The result is marrow failure, birth defects and cancer.
+- Up to a third look normal. Test every child or young adult with marrow failure.
+- The screening test is chromosome breakage, not a gene panel.
+- Test brothers and sisters before one is used as a donor.
+- Usual doses of chemotherapy or radiotherapy can kill.
+## B
+About 1 in 130,000 to 160,000 births. Carriers number about 1 in 180 to 200. It is commoner in Ashkenazi Jewish people (FANCC), Afrikaners and Spanish Roma (FANCA), and in communities with related parents.
+## T
+### The crosslink pathway
+Aldehydes, made by normal metabolism and alcohol, tie the two DNA strands together. A core group of eight FANC proteins senses the block and tags FANCD2 and FANCI. BRCA2, PALB2, BRIP1 and RAD51C then complete the repair.
+| Gene | Share, about | Note |
+| FANCA | 60 to 65% | Many deletions: dosage matters |
+| FANCC, FANCG | 10 to 15% each | Often truncating |
+| FANCB | 2% | X-linked; severe, with VACTERL-like defects |
+| BRCA2 (FANCD1), PALB2 (FANCN) | 2 to 4% | Solid tumours and leukaemia before 5 |
+| BRIP1 (FANCJ), RAD51C (FANCO), BRCA1 (FANCS) | Rare | Parents have cancer risk |
+| RAD51 (FANCR) | Very rare | New dominant variants |
+### Repair by chance
+In 15 to 25%, a blood stem cell corrects itself. The corrected cells take over, counts improve, and the blood test can look normal.
+## H
+- Tiredness, bruises, infections.
+- Growth, feeding, hearing, thumb or kidney surgery.
+- Severe reaction to chemotherapy.
+- Mouth sores that do not heal.
+- Late puberty, early menopause, low fertility.
+- Relatedness, brothers or sisters with leukaemia.
+- Parents and grandparents: breast, ovarian, pancreatic cancer.
+## E
+| Sign | How to look |
+| Height and head | Small; plot |
+| Thumbs | Absent, small, floppy, double, or simply low-set. Compare thumb muscle |
+| Forearms | Short; missing radius |
+| Skin | Café-au-lait and pale patches together |
+| Eyes | Small |
+| Ears | Small canals, hearing |
+| Hips and spine | Dislocation, vertebral change |
+| Genitals | Small or undescended testes |
+| Mouth | White or red patches, ulcers: every visit |
+In TAR syndrome the radius is missing but the thumb is present. In Fanconi anaemia, a missing radius comes with an abnormal thumb.
+## I
+### Order
+- Full blood count and film: large red cells, low platelets first.
+- Chromosome breakage with diepoxybutane or mitomycin C (R260; R258 for unexplained low counts).
+- If negative but suspicion is high: skin fibroblasts, because of mosaicism.
+- Gene test after a positive result (R229), with dosage.
+- Marrow with chromosomes: gain of 3q, loss of 7 and changes in RUNX1 warn of leukaemia.
+- Kidney ultrasound, echocardiogram, hearing, hormones, bone density.
+## V
+| Genotype | Tendency |
+| BRCA2 or PALB2, two severe variants | Cancer in 80 to 97% by 5 to 6 |
+| FANCC c.456+4A>T | Severe in Ashkenazi families, mild in Japanese |
+| FANCA with some protein | Later marrow failure |
+| FANCB, FANCI | More birth defects |
+| BRCA1 | Small head, delay, breast cancer; less marrow failure |
+A 2025 international study of 172 people with BRCA1, BRCA2 or PALB2 Fanconi anaemia linked variant severity to age at cancer. Severity also matched breast cancer risk in people with one BRCA1 or BRCA2 variant.
+## X
+| Outcome | Chance, about |
+| Birth defect seen | 65 to 75% |
+| Marrow failure by 40 | 50 to 90%, by study |
+| Leukaemia or myelodysplasia | 30% by 40 |
+| Solid cancer | 25 to 30% by 40 to 45, rising after |
+| Head and neck cancer | Several hundred times usual risk |
+### Family sums
+- Sibling: 1 in 4. A well sibling whose breakage test is normal has a 2 in 3 chance of being a carrier.
+- Child of an affected person, unrelated partner: 1/200 × 1/2 = 1 in 400.
+- BRCA2 carrier with unrelated partner: partner’s chance 1 in 300 to 400. Risk to a child is about 1 in 1,200 to 1,600.
+- FANCB: sons of a carrier 1 in 2.
+## D
+- VACTERL association: do a breakage test if limbs are involved, growth is poor or head is small.
+- TAR syndrome, Holt-Oram syndrome.
+- Diamond-Blackfan anaemia: red cells only, thumb with three bones.
+- Dyskeratosis congenita: nails, skin net, white mouth patches; short telomeres.
+- Shwachman-Diamond syndrome: pancreas, neutrophils.
+- Nijmegen breakage and Bloom syndromes: also breakage or exchange defects.
+- Baller-Gerold and Rothmund-Thomson syndromes.
+- Seckel syndrome.
+- Acquired aplastic anaemia; inherited thrombocytopenia.
+## N
+Counts often fall between 5 and 10. After a transplant, blood is cured, but skin and lining cells are not. Mouth, throat, oesophagus, vulval and anal cancers rise from the 20s. Transplant with graft-versus-host disease raises that risk. Median survival has improved from about 20 to over 35 to 40 years.
+## M
+### Blood
+- Count every 3 to 4 months, marrow yearly.
+- Transplant before leukaemia and before many transfusions, with low-dose fludarabine-based treatment and no or little radiation. Survival with a matched sibling donor is about 90%.
+- Androgens (danazol, oxymetholone) raise counts in about half. Watch liver and virilisation.
+- Gene therapy (RP-L102 for FANCA) corrected blood cells in trials without chemotherapy. The company withdrew its applications in Europe (July 2025) and the US (October 2025) for business reasons. It is not available as routine care.
+### Cancer checks
+| Site | Plan |
+| Mouth and throat | Every 6 months from about 10, by an expert with a camera |
+| Gynaecology | From about 13 for vulva; full checks from 18 or first sex |
+| Skin | Yearly |
+| Oesophagus | By symptoms or expert plan |
+| BRCA2 or PALB2 type | Brain, kidney and marrow checks from birth, by specialist plan |
+Surgery is the first choice for solid cancers. Radiation and platinum drugs need great caution.
+### Living
+HPV vaccine from 9. No smoking, vaping, alcohol or alcohol mouthwash. Limit X-rays and CT. Sun care. Thyroid, growth, glucose, iron and hearing checks.
+## G
+- Recessive in nearly all: 1 in 4. FANCB is X-linked.
+- Test all siblings now, by breakage or family variants. A sibling donor who is affected would be a disaster.
+- Name the gene group. For BRCA2, PALB2, BRCA1, BRIP1 and RAD51C, both parents need cancer advice.
+- FANCA, FANCC and FANCG carriers have no proven raised cancer risk.
+- Discuss relatedness kindly. Offer carrier tests to close relatives.
+## P
+- Prenatal testing by variant is best. Breakage tests on CVS or amniotic cells are possible.
+- Radial defect with heart, kidney or growth problems on scan: offer breakage testing as well as array and sequencing.
+- PGT-M with HLA matching has produced matched sibling donors: ethical review needed.
+- Pregnancy in affected women is possible, with falling counts and early birth. Plan with haematology.
+## Q
+? A girl of 7 has low platelets, large red cells and a small thumb. What test, and what must be avoided until it is back?
+= Chromosome breakage (R260 or R258). Avoid standard transplant conditioning.
+? Breakage in blood is normal but the signs strongly suggest Fanconi anaemia. What next?
+= Test skin fibroblasts. Blood may be mosaic from self-correction.
+? Her brother is a full tissue match and well. Can he donate?
+= Only after testing shows he is not affected.
+? A toddler has a brain tumour and Fanconi anaemia. Which gene, and what about the parents?
+= BRCA2 or PALB2. Both parents are carriers and need breast, ovarian, pancreatic and prostate advice.
+? A man of 28, well since transplant, has a mouth ulcer for 4 weeks. What do you do?
+= Urgent specialist biopsy. Mouth cancer risk stays high after transplant.
+## W
+- Any mouth ulcer beyond 2 to 3 weeks needs urgent review.
+- Never give full-dose crosslinking chemotherapy or radiotherapy without a negative test when signs fit.
+- Fever with low neutrophils is an emergency.
+## S
+Fanconi Hope, Fanconi Cancer Foundation, Anthony Nolan.
+## R
+- [Johnatty 2025: BRCA1, BRCA2 and PALB2 types](https://doi.org/10.1016/j.ajhg.2025.10.007)
+- [GeneReviews: Fanconi anaemia](https://www.ncbi.nlm.nih.gov/books/NBK1401/)
+
+@shox-deficiency
+## K
+- A common single-gene cause of short stature. Learning is normal.
+- Look at the forearms, wrists and sitting height, and measure the parents.
+- Most cases are deletions, including of switches beside the gene. Dosage testing is essential.
+- NICE recommends growth hormone for proven cases with growth failure.
+- Two faulty copies cause Langer mesomelic dysplasia.
+## B
+SHOX deficiency affects at least 1 in 1,000 to 2,000 people. It explains 2 to 15% of children called “idiopathic” short stature. Girls show more signs than boys. It also explains most of the short stature in Turner syndrome.
+## T
+### A gene on both sex chromosomes
+SHOX lies at the tips of Xp and Yp, in pseudoautosomal region 1. This region escapes X inactivation, so everyone needs two working copies. SHOX controls the growth plate in the middle segment of the limbs, and slows FGFR3 signals.
+| Cause | Share, about |
+| Whole-gene deletion | 50 to 60% |
+| Enhancer deletion, before or after the gene | 20 to 30% |
+| Small variants | 15 to 20% |
+| Duplication of part or enhancers | Uncertain meaning |
+### Jumping between X and Y
+In sperm, the tips of X and Y swap pieces. So a father’s SHOX deletion on Y can pass to a daughter on his X. Inheritance looks autosomal: “pseudoautosomal dominant”.
+## H
+- Growth: size at birth is usually near normal; slowing in early childhood.
+- Heights of parents, brothers and sisters, with wrist shape.
+- Wrist pain, trouble turning a key, stiffness in gymnasts and pianists.
+- Puberty timing, periods.
+- Family told they are “just short”.
+- Chronic illness, diet, medicines, to exclude other causes.
+## E
+| Sign | How to check |
+| Forearm short for upper arm | Compare the arm segments; arm span less than height |
+| Sitting height | High for total height: divide sitting height by height |
+| Wrist (Madelung) | Lower end of ulna sticks up like a step; the hand drops forward |
+| Forearm bow | Look from the side |
+| Elbow | Wide carrying angle, less rotation |
+| Calves | Look large and muscular |
+| Palate, neck, fourth hand bone | High; short neck; short |
+| Parents | Do all of the above |
+Signs may be few before 6 to 8. A normal young child is not excluded.
+## C
+### Rappold score
+Points are given for arm span to height ratio, sitting height ratio, body mass index above the middle, bowed forearm, short forearm, large calves and ulnar dislocation. A score over 7 of 24 supports testing. A score over 4 gives more yield but more negative tests. Use it as a guide.
+### Forms
+- Leri-Weill dyschondrosteosis: short stature, short middle limb segments, Madelung wrist.
+- Isolated short stature.
+- Langer mesomelic dysplasia: two copies.
+## I
+- R52, with dosage of the gene and its enhancers, then sequencing.
+- X-ray of left hand, wrist and forearm: slanted end of the radius, V-shaped row of wrist bones, a see-through strip on the ulnar side.
+- Karyotype in girls: Turner syndrome and Xp deletions. In boys: ring or rearranged Y.
+- Basic tests: blood count, thyroid, coeliac screen, IGF-1, bone age.
+- Array if there is delay or ichthyosis: larger Xp22 loss.
+## V
+- No clear link between type of variant and height. Enhancer deletions may be a little milder and respond well to growth hormone.
+- Signs vary widely in one family.
+- Oestrogen worsens the wrist, so girls are more affected after puberty.
+- Contiguous loss at Xp22.3 in males may add ichthyosis (STS), chondrodysplasia punctata (ARSL), learning disability (NLGN4X) and Kallmann syndrome (ANOS1).
+- Duplications: found in short people and in well people. A 2026 Dutch report described 25 children. Do not call it causal without family evidence.
+## X
+| Question | Figure, about |
+| Adult height | 1 to 3 SD below average; about 12 cm less than expected |
+| Madelung wrist in Leri-Weill, women | 75% |
+| Madelung wrist, men | 50% or less |
+| Height gain with growth hormone | About 7 cm in one trial |
+### Family sums
+- One affected parent: 1 in 2.
+- Both affected: 1 in 4 Langer dysplasia, 1 in 2 Leri-Weill, 1 in 4 clear.
+- Two short people often marry, so ask about both sides.
+### Growth hormone, real life
+A 2026 clinic study compared 10 girls with SHOX deficiency and 34 with Turner syndrome. Final heights were similar, at about 2.5 SD below average. Girls with SHOX deficiency reached puberty sooner, so they had only 2 years of treatment. Early referral matters.
+## D
+- Turner syndrome: karyotype in every short girl.
+- Hypochondroplasia (FGFR3): short upper segments, narrow lower spine.
+- Familial and constitutional short stature.
+- NPR2, ACAN and IHH variants: ACAN has advanced bone age and early joint disease.
+- Other mesomelic dysplasias: NPR2, ROR2 (Robinow), GDF5.
+- Madelung-like wrist from injury, gymnastics, infection or multiple osteochondromas.
+- Silver-Russell syndrome, Noonan syndrome.
+- Growth hormone lack, thyroid disease, coeliac disease.
+## N
+Growth falls away in the first years, then runs below the family range. Height is lost again at puberty, because growth plates close early. Wrist change appears at 8 to 14 and stops when growth ends. Pain occurs in some. Adults have normal life span, learning and fertility.
+## M
+### Growth hormone
+- [NICE TA188](https://www.nice.org.uk/guidance/ta188) recommends it for growth failure with SHOX deficiency confirmed by DNA test. Doses are 45 to 50 micrograms/kg a day.
+- A paediatric growth specialist starts it. Refer early, well before puberty.
+- Stop if growth speed rises by less than 50% in the first year, near final height, or if injections cannot be kept up.
+- In some, the team adds treatment to delay puberty. Evidence is small.
+- Watch for headache with visual change, hip pain, and spine curve.
+### Wrist
+- Splint and pain relief. Avoid heavy weight on a bent wrist, such as handstands, if painful.
+- Hand surgeon: early release of a tight ligament and growth plate, or later bone correction.
+### General
+Support for confidence and practical aids. Normal schooling. Healthy weight.
+## G
+- Say “pseudoautosomal dominant”: 1 in 2 for sons and daughters of either parent.
+- Examine and test both parents. Mild signs are often missed.
+- Offer testing to brothers and sisters who are still growing.
+- A Y-linked deletion can go to a daughter through crossover. Do not promise that only sons are at risk.
+- Discuss reproductive risk when both partners are short.
+- Report enhancer changes with the laboratory’s advice, as some are common variants.
+## P
+- Usually not requested for the single form.
+- Both parents affected: scan from about 16 weeks can show very short middle segments in Langer dysplasia. CVS or PGT-M are options.
+- A sex chromosome change on NIPT may reveal Xp loss: confirm by karyotype or array.
+- Birth: small pelvis may raise the chance of caesarean.
+## Q
+? A girl of 9 is short with muscular calves. Her mother is 148 cm with a lump on the wrist. What do you examine and test?
+= Arm span, sitting height, forearms and wrists of both. Request R52 and a karyotype.
+? A father has a SHOX deletion on his Y chromosome. Can his daughter inherit it?
+= Yes. Crossing over at the tips of X and Y can move it to his X.
+? SHOX sequencing is normal. Is the condition excluded?
+= No. Most cases are deletions, including enhancers. Check that dosage was done.
+? Both partners have Leri-Weill dyschondrosteosis. What risk do you discuss?
+= 1 in 4 for Langer mesomelic dysplasia in each pregnancy.
+? Why refer at 6 rather than 12?
+= Growth hormone works only while growth plates are open, and puberty often comes on time or early.
+## W
+- Every short girl needs a karyotype.
+- New severe headache on growth hormone: check for raised brain pressure.
+- Boys with short stature, dry scaly skin and no sense of smell: think of a larger Xp deletion.
+## S
+Child Growth Foundation, Restricted Growth Association.
+## R
+- [NICE TA188: growth hormone](https://www.nice.org.uk/guidance/ta188)
+- [Oktay 2026: growth hormone results](https://doi.org/10.1007/s00431-026-07135-7)
+- [Roelofsen 2026: SHOX duplications](https://doi.org/10.1093/ejendo/lvag068)
+- [GeneReviews: SHOX deficiency](https://www.ncbi.nlm.nih.gov/books/NBK1215/)
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [head, ...parts] = x.trim().split(/\n## /), b = BOOK.find(e => e.id === head.slice(1).trim());
   if (!b) throw Error('No reference entry ' + head);
