@@ -20,6 +20,7 @@ Open `index.html` in a browser. There is nothing to install or build.
 | `content/deep.js` | In-depth chapters that replace the shorter ones; the format is explained at the top of the file |
 | `content/glossary.js` | Glossary. Terms get a dotted line in chapters, topics and papers |
 | `content/links.js` | Other names for conditions, used to turn names in the differential diagnosis into links |
+| `content/consensus.js` | UK consensus statements, shown on their own page and in linked chapters |
 | `content/papers.js` | Key papers, with links to the chapters and topics that show them |
 | `content/chapters.js` | Full chapters for reference entries. Section letters are explained at the top of the file |
 | `content/genotes.js` | Links from reference entries to GeNotes pages |

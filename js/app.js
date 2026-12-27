@@ -60,6 +60,7 @@ function home() {
       <li><a href="#topics"><b>All topics</b><span>${TOPICS.length} topics, ${SBA.length} questions, ${CASES.length} cases</span><i>${Math.round(mastery(SBA) * 100)}%</i></a></li>
       <li><a href="#reference"><b>Reference</b><span>${BOOK.length} conditions and clinic problems, each with a full chapter</span></a></li>
       <li><a href="#papers"><b>Key papers</b><span>${PAPERLIST.length} recent studies, with findings, limits and exam use</span></a></li>
+      <li><a href="#consensus"><b>UK consensus statements</b><span>What UK cancer geneticists agreed, and what they did not</span></a></li>
       <li><a href="#glossary"><b>Glossary</b><span>${GLOSSARY.length} technical words explained</span></a></li>
       <li><a href="#risk"><b>Pedigree risk sums</b><span>${RISK.length} types, with new numbers each time</span><i>${Math.round(riskMastery() * 100)}%</i></a></li>
       <li><a href="#curriculum"><b>Curriculum checklist</b><span>Find where each condition is covered</span></a></li>
@@ -98,7 +99,7 @@ function topicPage(id) {
     <dl>${t.points.map(p => `<dt>${p[0]}</dt><dd>${p[1]}</dd>`).join('')}</dl>
     <div class="trap"><p><b>Exam trap:</b> ${t.trap}</p></div>
     ${noteList(id, true)}
-    ${paperSec('topic-' + id)}
+    ${consSec('topic-' + id)}${paperSec('topic-' + id)}
     <div class="row"><a class="btn pri" href="#practice-${id}">Practise ${plural(inTopic(id).length, 'question')}</a>${extra.map(e => `<a class="btn" href="#${e[0]}">${e[1]}</a>`).join('')}</div>
     ${noteList(id, false)}
     <div class="two">${t.codes.length ? `<section><h2>Tests on GeneRoute</h2><ul class="links">${t.codes.map(c => `<li><a href="${GR + c}" target="_blank" rel="noopener">${c}: criteria and genes</a></li>`).join('')}</ul></section>` : ''}
@@ -322,6 +323,12 @@ function glossaryPage() {
 /* ---------- Key papers ---------- */
 const paperBox = x => `<details class="viva"><summary>${x.title}<span class="cite">${x.cite}</span></summary><dl><dt>Study</dt><dd>${x.design}</dd><dt>Found</dt><dd>${x.found}</dd><dt>Limits</dt><dd>${x.limits}</dd><dt>Use it</dt><dd>${x.use}</dd></dl><p><a href="https://doi.org/${x.doi}" target="_blank" rel="noopener">Read the paper</a></p></details>`;
 const paperSec = id => { const l = papersFor(id); return l.length ? `<section><h2>Recent key papers</h2>${l.map(paperBox).join('')}</section>` : ''; };
+const BASIS = { paper: 'Summary from the paper itself.', abstract: 'Summary from the abstract only.', geneRoute: 'Summary from the abstract and the GeneRoute notes.', title: 'Text not yet read.' };
+const consBox = x => `<details class="viva"><summary>${x.title}<span class="cite">${x.cite}</span></summary><h3>Agreed</h3><ul>${x.agreed.map(y => `<li>${y}</li>`).join('')}</ul>${x.open.length ? `<h3>No agreement reached</h3><ul>${x.open.map(y => `<li>${y}</li>`).join('')}</ul>` : ''}<h3>How to use it</h3><p>${x.use}</p><p><a href="${x.url}" target="_blank" rel="noopener">Open the statement</a></p><p class="small">${BASIS[x.basis]}</p></details>`;
+const consSec = id => { const l = CONSENSUS.filter(x => x.links.includes(id)); return l.length ? `<section><h2>UK consensus statements</h2>${l.map(consBox).join('')}</section>` : ''; };
+function consensusPage() {
+  page(`<h1>UK consensus statements</h1><p>${CONSENSUS.length} statements on cancer genetics, mostly from UK Cancer Genetics Group meetings. Each shows what was agreed, and where experts could not agree. They fill gaps between the gene guidelines.</p><p class="draft">Draft, waiting for clinician review. Checked 27 December 2026. Each entry says whether it was written from the paper itself or only its abstract.</p>${CONSENSUS.map(consBox).join('')}<h2>More</h2><ul class="links"><li><a href="https://www.ukcgg.org/information-education/ukcgg-consensus-meetings/" target="_blank" rel="noopener">UKCGG consensus meetings</a></li><li><a href="https://www.cangene-canvaruk.org/canvig-uk-guidance" target="_blank" rel="noopener">CanVIG-UK: classifying variants in cancer genes</a></li></ul>`);
+}
 function papersPage() {
   page(`<h1>Key papers</h1><p>${PAPERLIST.length} studies and guidelines from peer-reviewed journals, 2020 to 2026. Each has what it found, its limits and how to use it in an answer.</p><p class="draft">Draft, waiting for clinician review. Summaries were written from the abstracts on 27 December 2026. Where a paper differs from UK guidance, follow the guidance.</p>${AREAS.filter(a => PAPERLIST.some(x => x.area === a.id)).map(a => `<h2>${a.name}</h2>${PAPERLIST.filter(x => x.area === a.id).map(paperBox).join('')}`).join('')}`);
 }
@@ -373,7 +380,7 @@ function refPage(id) {
   const dl = r => `<dl>${r.map(x => `<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join('')}</dl>`;
   page(`<article class="ref"><p class="crumb"><a href="#reference">Reference</a></p><h1>${b.name}</h1><p class="draft">Draft, waiting for clinician review. Written 27 December 2026.${b.compared ? ` Key figures compared with GeNotes on ${b.compared}.` : ''}${b.deep ? ' In-depth chapter.' : ''}</p>
     ${b.full ? `${b.kind === 'c' ? dl(rows.slice(0, 3)) : ''}<div class="jump" role="group" aria-label="Jump to a section">${b.full.map(p => `<button data-to="s-${p[0]}">${PARTS[p[0]]}</button>`).join('')}</div>${b.full.map(p => `<section id="s-${p[0]}"${p[0] === 'W' ? ' class="trap"' : ''}><h2 tabindex="-1">${PARTS[p[0]]}</h2>${partBody(p[1])}</section>`).join('')}` : dl(rows)}
-    ${paperSec('ref-' + b.id)}
+    ${consSec('ref-' + b.id)}${paperSec('ref-' + b.id)}
     ${b.upd.length ? `<section class="upd"><h2>Recent guidance</h2>${b.upd.map(u => `<p>${u[0]} <a href="${u[1]}" target="_blank" rel="noopener">${u[2]}</a></p>`).join('')}</section>` : ''}
     <div class="two">${b.codes.length ? `<section><h2>Tests</h2>${codeList(b.codes)}<p class="small">Codes match Test Directory v9.2, November 2026. GeneRoute shows the full criteria.</p></section>` : ''}
     <section><h2>Learn more</h2><ul class="links"><li><a href="#topic-${t.id}">Revise and practise: ${t.name}</a></li>${b.notes ? `<li><a href="https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/${b.notes}/" target="_blank" rel="noopener">GeNotes (NHS England)</a></li>` : ''}${b.gene ? `<li><a href="${gene(b)}" target="_blank" rel="noopener">Search GeneReviews</a></li>` : ''}${t.refs.filter(k => b.area === 'cancer' && /UKCGG/.test(REFS[k][0])).map(k => `<li>${src([k])}</li>`).join('')}</ul></section></div><p class="small">${report(b.name)}</p></article>`);
@@ -406,11 +413,11 @@ function about() {
 function route() {
   stopClock(); const h = location.hash.slice(1) || 'home', [a, ...r] = h.split('-'), id = r.join('-');
   if (h === 'main') return;
-  const V = { home, glossary: glossaryPage, papers: papersPage, bayes: bayesPage, topics: topicsPage, curriculum, europe, exams, reference, ref: () => refPage(id), progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), paper: () => paper(id), risk: () => id ? risk(id) : riskList(),
+  const V = { home, glossary: glossaryPage, papers: papersPage, consensus: consensusPage, bayes: bayesPage, topics: topicsPage, curriculum, europe, exams, reference, ref: () => refPage(id), progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), paper: () => paper(id), risk: () => id ? risk(id) : riskList(),
     daily: () => runSBA(dailySet(), { title: 'Daily five', daily: 1 }), mistakes: () => runSBA(shuffle(due()).slice(0, 15), { title: 'Mistakes', empty: 'Nothing is due today. Missed questions come back the next day.' }),
     practice: () => runSBA(shuffle(id === 'all' ? SBA : areaOf(id.slice(3)) && id.startsWith('in-') ? inArea(id.slice(3)) : inTopic(id)), { title: id === 'all' ? 'All topics' : id.startsWith('in-') ? (areaOf(id.slice(3)) || {}).name : (topic(id) || {}).name || 'Practice', empty: 'There are no questions here yet.' }) };
-  closeTerm(); (V[a] || home)(); if (a === 'ref') linkConditions(id); backLink(); if (['ref', 'topic', 'papers', 'bayes'].includes(a)) dotTerms(main); scrollTo(0, backTo); backTo = 0;
-  const sec = ['risk', 'bayes'].includes(a) ? 'risk' : ['reference', 'ref', 'papers', 'glossary'].includes(a) ? 'reference' : ['exams', 'mock', 'saq', 'paper', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'europe', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
+  closeTerm(); (V[a] || home)(); if (a === 'ref') linkConditions(id); backLink(); if (['ref', 'topic', 'papers', 'consensus', 'bayes'].includes(a)) dotTerms(main); scrollTo(0, backTo); backTo = 0;
+  const sec = ['risk', 'bayes'].includes(a) ? 'risk' : ['reference', 'ref', 'papers', 'consensus', 'glossary'].includes(a) ? 'reference' : ['exams', 'mock', 'saq', 'paper', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'europe', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
   document.querySelectorAll('nav a').forEach(n => n.getAttribute('href') === '#' + sec ? n.setAttribute('aria-current', 'page') : n.removeAttribute('aria-current'));
 }
 addEventListener('hashchange', () => { route(); main.focus({ preventScroll: true }); }); route();

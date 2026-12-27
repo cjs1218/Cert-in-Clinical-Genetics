@@ -51,7 +51,7 @@ BRAF V600E is common in sporadic MLH1-deficient bowel cancer and very rare in Ly
 ### Step 2: germline testing (R210)
 R210 covers the mismatch repair genes with dosage analysis. Routes include a mismatch repair deficient tumour that points to Lynch syndrome, a family that meets the modified Amsterdam criteria whatever the tumour result, and suspected CMMRD with a score of 3 or more.
 ### Step 3: no germline variant found
-Test the tumour for two acquired variants, or one plus loss of the other allele. Two acquired hits explain many of these “Lynch-like” cases, and relatives can then be managed on family history alone. If unexplained, consider a missed variant (inversion, deep intronic), mosaicism, or a base excision or polymerase gene disorder such as MUTYH or POLE.
+Test the tumour for two acquired variants, or one plus loss of the other allele. Two acquired hits explain many of these cases, and relatives can then be managed on family history alone. UKCGG prefers the term “unexplained mismatch repair deficiency” to “Lynch-like syndrome”. Its 2024 consensus says that further tumour testing and Lynch-type colonoscopy are not required when an inherited cause is unlikely. If suspicion is high, consider a missed variant (inversion, deep intronic), mosaicism, or a base excision or polymerase gene disorder such as MUTYH or POLE.
 ## V
 | Gene | Pattern |
 | MLH1 | Highest early colorectal risk; upper gut cancers |
