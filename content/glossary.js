@@ -320,6 +320,17 @@ founder effect = a variant that is common in a group because the group descends 
 aortic root = the first part of the main artery, where it leaves the heart. It widens in Marfan syndrome.
 molecular autopsy = gene testing after death to look for a cause.
 frog-leg posture; frog legs = legs flopped outwards at rest. It is a sign of low tone in a baby.
+azoospermia = no sperm in the semen. The cause may be in the testis or a blocked tube.
+antiphospholipid syndrome = an immune condition that causes clots and pregnancy loss. It can be treated with aspirin and heparin.
+premature ovarian insufficiency; ovarian insufficiency = the ovaries stop working normally before the age of 40.
+ICSI = one sperm is injected into an egg in the laboratory.
+cystic hygroma = a large, divided pocket of lymph fluid at the back of a fetus’s neck.
+triploidy = three full sets of chromosomes (69) instead of two. It nearly always ends in pregnancy loss.
+childhood dementia = a group of genetic conditions in which a child loses learned skills over time.
+cherry red spot = a red dot at the centre of a pale retina, seen in some storage diseases.
+downbeat nystagmus = eyes that drift up and jerk down again and again. It points to the lower cerebellum.
+Pierre Robin sequence = a small jaw pushes the tongue back, which can block the airway and leave a cleft palate.
+VACTERL = a group of birth defects seen together: spine, anus, heart, windpipe and gullet, kidneys and limbs.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

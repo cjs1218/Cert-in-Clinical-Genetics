@@ -4211,4 +4211,1143 @@ SMA UK, Muscular Dystrophy UK, PWSA UK, Together for Short Lives.
 ## R
 - [Cicala 2026: the floppy infant revisited](https://doi.org/10.1111/dmcn.70135)
 - [SMA newborn screening in England](https://www.gov.uk/government/publications/introduction-of-spinal-muscular-atrophy-sma-screening-in-england-frequently-asked-questions-faqs/introduction-of-spinal-muscular-atrophy-sma-screening-in-england-frequently-asked-questions-faqs)
+
+@approach-small-or-large-head
+## K
+- Plot head size over time, and measure both parents.
+- Rate of change matters more than one figure.
+- A head crossing centiles upwards needs urgent imaging.
+- Small at birth and small after birth have different causes.
+- Large head with normal development and a large-headed parent is usually harmless.
+- Large head with autism or skin signs: test PTEN.
+## B
+Small means more than 2 standard deviations (SD) below the mean, and severe means more than 3. By definition, about 2 in 100 healthy children are below 2 SD, and 2 in 100 are above. So the figure alone is not a disease. Severe microcephaly is found in about 1 in 1,000 or fewer.
+## T
+### Small
+| Process | Example genes |
+| Too few cell divisions before birth | ASPM, WDR62, CDK5RAP2, MCPH1 |
+| Faulty DNA repair | NBN, LIG4, ATR, BRCA2 (two copies) |
+| Early brain cell loss | Infection, Aicardi-Goutieres, SLC25A19 |
+| Poor growth after birth | MECP2, UBE3A, FOXG1, SLC2A1 |
+| Chromatin and transcription | ARID1B, CREBBP, DYRK1A |
+### Large
+| Process | Example genes |
+| Growth signal turned up | PTEN, PIK3CA, AKT3, MTOR |
+| Overgrowth | NSD1, NFIX, EZH2 |
+| Fluid | L1CAM, CCND2; tumour, bleed |
+| Stored material or swollen myelin | GCDH, ASPA, GFAP, MLC1, HEXA |
+| Bone | FGFR3, skull thickening disorders |
+## H
+- Head size at birth, and week of birth. Twin?
+- Pregnancy: rash, fever, travel (Zika), alcohol, radiotherapy, drugs.
+- Mother: PKU, diabetes. Ask every mother about childhood diet.
+- Lack of oxygen, meningitis.
+- Development, seizures, sleep.
+- Vomiting, morning headache, irritability, sunset eyes.
+- Loss of skills.
+- Skin lumps, cancers, polyps, large heads in the family (PTEN).
+- Related parents; losses.
+## E
+### Measuring
+Use a paper or steel tape. Go round the largest part, above the brows and ears. Repeat three times and take the largest. Correct for prematurity to age 2. Do the same for parents.
+### Look for
+| Sign | Suggests |
+| Ridges, odd shape | Early suture fusion |
+| Bulging soft spot, eyes look down | Raised pressure |
+| Sloping forehead | Primary microcephaly |
+| Short stature | Seckel, MOPD, Meier-Gorlin |
+| Freckles on penis, skin bumps | PTEN |
+| Capillary marks, joined toes | MCAP |
+| Brown patches | NF1, CMMRD, Nijmegen |
+| Tall, long face | Sotos |
+| Eye scars, cataract | Infection |
+| Movement disorder | GA1, Rett, GLUT1 |
+## I
+### Small
+- MRI if severe, falling away, or with seizures or delay. CT shows calcium if infection or Aicardi-Goutieres is likely.
+- CMV on the newborn blood spot. Zika or toxoplasma by history.
+- Mother’s phenylalanine.
+- R88 for severe microcephaly. R27 with delay or other features. R28 array for a chromosome pattern.
+- Chromosome breakage test if there are infections, sun damage or cancer. Avoid needless X-rays.
+- CSF glucose if small after birth with seizures: GLUT1.
+- Eye check.
+### Large
+- Ultrasound through the soft spot, or MRI. Same day if there are pressure signs.
+- Urine organic acids and acylcarnitines: GA1, Canavan.
+- R213 for PTEN by its criteria, or R27 with delay.
+- Skeletal survey if limbs are short.
+### If all is normal
+Large head, normal child, large-headed parent: no test. Plot for 6 to 12 months.
+## V
+| Pattern | Think of |
+| Small from birth, mild delay, friendly | ASPM, WDR62 |
+| Small, very short, bird-like face | Seckel, MOPD II (PCNT) |
+| Small, infections, fair hair | Nijmegen |
+| Normal at birth, slows by 6 to 18 months | Rett, Angelman |
+| Large, tall, learning problems | Sotos, Malan |
+| Very large (over 4 SD), autism | PTEN |
+| Large, regression | Canavan, Alexander, GM2 |
+| Large, bleeds under skull | GA1 |
+| Large, one-sided | PIK3CA |
+## X
+### How small predicts outcome
+| Head size | Learning disability, about |
+| 2 to 3 SD below | 1 in 10 |
+| More than 3 SD below | 1 in 2 or more |
+These apply to children sent to clinics, not to every small-headed child.
+### Yield
+A 2026 Turkish study used exome sequencing in 64 families with small heads from birth. A cause was found in 53%. Most (84%) of the variants were recessive, but most parents were related, so your yield may be lower.
+### Sibling risk
+| Situation | Risk |
+| ASPM or other recessive | 1 in 4 |
+| New dominant variant | About 1% |
+| No cause, small from birth, isolated | About 10 to 20% |
+| Maternal PKU, not controlled | Very high |
+| CMV | Low |
+### PTEN sum
+Take a child with autism and a head over 2.5 SD. In studies, about 1 to 5 in 100 such children carry a PTEN variant. So most do not, but the result changes care for child and parents.
+## D
+- Wrong measurement or wrong dates. The most common cause.
+- Prematurity: the head may look large as it catches up.
+- Benign large fluid spaces in infancy: large head, normal child, settles by 2.
+- Vitamin D lack, anaemia and thick skull bone.
+- Injury: a bleed under the skull. Follow safeguarding steps.
+- Small head from poor growth all over: weight falls first.
+## N
+Primary recessive microcephaly is stable. Many people talk, work with support and have few seizures. Children whose head growth stops later often have more disability. Benign large heads stay large and are harmless.
+## M
+| Need | Plan |
+| Raised pressure | Neurosurgery the same day |
+| Development | Early therapy and school plan |
+| Vision, hearing, seizures | Check early |
+| DNA repair disorders | Avoid X-rays; cancer plan |
+| PTEN | Thyroid scans, later breast and bowel plan |
+| GA1 | Emergency plan and diet |
+| Repeat measure | 3 to 6 monthly until clear |
+## G
+- “Small head” upsets families. Say “head size” and show the chart.
+- Explain that a large head runs in many healthy families.
+- If parents are related, do not stop at that. Look for infection and new variants too.
+- Do not blame alcohol without evidence. Ask in the same way for all.
+## P
+- Head size on scan may not fall until 24 to 28 weeks or later. A normal 20-week scan does not exclude it.
+- For a family with a known variant, offer CVS.
+- Unknown cause: serial scans and fetal MRI, with honest limits.
+- Rubella vaccine before pregnancy, CMV hygiene, PKU control.
+## Q
+? A boy of 9 months has gone from the 50th to the 98th centile. He vomits. What now?
+= Same-day imaging and neurosurgical advice.
+? A girl had a normal head size at birth. It slows from 8 months, and she loses hand use. Which gene?
+= MECP2.
+? A father has a large head and is well. The boy has a large head and normal development. What do you do?
+= Plot over time and reassure. No genetic test is needed, unless there are PTEN signs.
+? A small-headed child of related parents has frequent infections. What must be avoided?
+= X-rays and CT, until a DNA repair disorder is excluded.
+? A mother had PKU and stopped diet. Two children have small heads. Which test?
+= Her phenylalanine level.
+## W
+- Fast growth, vomiting, drowsiness: today.
+- Loss of skills: urgent metabolic review.
+- Do not label by one measurement.
+## S
+Unique, Microcephaly Support Group, Shine (hydrocephalus), PTEN UK and Ireland.
+## R
+- [Tüysüz 2026: primary microcephaly](https://doi.org/10.1111/cge.70182)
+- [GeneReviews: PTEN](https://www.ncbi.nlm.nih.gov/books/NBK1488/)
+
+@approach-loss-of-skills
+## K
+- Regression means losing skills that were clearly there. Get proof: videos, red book, nursery notes.
+- Look for treatable causes in the first days.
+- Copper, thyroid, B12, biotinidase, adrenal function and CSF glucose are cheap and vital.
+- A boy with new school or behaviour problems needs very long chain fatty acids and cortisol.
+- Most causes are recessive. Younger siblings may still be treatable.
+- Involve palliative and family support from the start.
+## B
+A 2023 review listed 170 genetic conditions that cause childhood dementia, 25 of them treatable. Those without treatment affect about 1 in 2,900 births. Each is very rare, so diagnosis is often late. Language loss at 18 to 24 months in autism is far commoner.
+## T
+| Part of cell | Example conditions |
+| Lysosome | MLD, Krabbe, Batten, Sanfilippo, GM2, Niemann-Pick C |
+| Peroxisome | Adrenoleukodystrophy |
+| Mitochondria | Leigh, POLG |
+| Metals | Wilson, Menkes, iron disorders (PANK2) |
+| Myelin and glia | Alexander, Canavan, vanishing white matter |
+| Gene control | Rett |
+| Repeats | Juvenile Huntington, DRPLA |
+| Transporters, vitamins | GLUT1, SLC19A3, biotinidase, cerebral folate |
+## H
+- What was the best level reached? Words, steps, toilet, writing.
+- What went first? Speech, sight, walking, behaviour, memory?
+- Smooth decline or steps after illness?
+- Seizures; jerks; falls; laughing falls (cataplexy: Niemann-Pick C).
+- Vision, hearing, swallowing, sleep.
+- School reports over years.
+- Dark skin patches, vomiting, tiredness (adrenal).
+- Nitrous oxide, drugs, mood, bullying.
+- Measles under 2, HIV risk.
+- Vegan or restricted diet.
+- Related parents, early deaths, psychiatric illness in relatives.
+## E
+| Sign | Think of |
+| Cherry red spot | Tay-Sachs, sialidosis, Niemann-Pick A |
+| Pale disc | Krabbe, MLD, ALD |
+| Rings in the cornea | Wilson |
+| Cataract | CTX, Lowe |
+| Cannot look up or down fast | Niemann-Pick C |
+| Pigment retina | Batten |
+| Large head | Canavan, Alexander, GM2 |
+| Coarse face, stiff joints | Sanfilippo, other MPS |
+| Kinky, sparse hair | Menkes |
+| Large spleen | Niemann-Pick C, Gaucher |
+| Stiff legs but no reflexes | MLD, Krabbe |
+| Bronze skin | ALD |
+| Hand wringing | Rett |
+## I
+### First week: treatable causes
+| Test | For |
+| Glucose, ammonia, lactate, gas | Metabolic crisis |
+| Copper, caeruloplasmin | Wilson, Menkes |
+| TSH, B12, homocysteine, folate | Hormone and vitamin causes |
+| Biotinidase | Biotin responsive |
+| VLCFA, cortisol, ACTH | ALD |
+| HIV, syphilis; measles antibody in CSF | Infection |
+| CSF glucose with blood glucose | GLUT1 |
+| CSF neurotransmitters, folate | Dopamine, cerebral folate |
+| Oxysterols or lyso-SM-509 | Niemann-Pick C |
+| NMDA receptor and other antibodies | Autoimmune |
+| Overnight EEG | Epilepsy in sleep |
+### Also
+White cell enzymes, PPT1 and TPP1, urine GAGs, amino acids and organic acids, transferrin, cholestanol.
+### Pictures and function
+MRI with contrast and spectroscopy. EEG, nerve conduction, electroretinogram, eye exam.
+### Genes
+R14 if acutely ill. R27 for wide testing. R109 for white matter disease, R231 for Batten disease, R98 for metabolic disease. HTT and other repeats need their own test, and pre-test talk.
+## V
+| Age at start | Main causes |
+| Under 1 | Tay-Sachs, Krabbe, Menkes, infantile Batten, Leigh, spasms |
+| 1 to 3 | Rett, MLD, Canavan, Alexander, GLUT1 |
+| 3 to 5 | CLN2, Sanfilippo, Niemann-Pick C, vanishing white matter |
+| 5 to 12 | ALD, CLN3, juvenile MLD, SSPE, PKAN |
+| Teens | Wilson, Lafora, juvenile Huntington, POLG, Niemann-Pick C |
+MRI pattern: back of brain white matter with an edge that takes up contrast suggests ALD. Front first suggests Alexander. Stripes suggest MLD. “Eye of the tiger” suggests PKAN.
+## X
+### How long to diagnosis?
+In published series, families often wait 2 years or more. Ask yourself at each visit: “Have I excluded what can be treated?”
+### Worked example: sibling
+A boy of 5 has late infantile MLD. His sister is 10 months and well.
+- Risk: 1 in 4.
+- Gene therapy works best before symptoms. So test this week.
+- If enzyme testing shows she is unaffected, her carrier chance is 2 in 3. A DNA test for the family variants answers both questions.
+### Working back from a rare finding
+Say a clinic sees 200 children sent for “regression”. If 5% have a true progressive disorder, that is 10 children. A sign found in 60% of these and 2% of the rest is seen in 6 and about 4 children. So with the sign, the chance is 6 in 10.
+## D
+Not true regression:
+- slow progress, while peers move on
+- frequent seizures or sleep epilepsy
+- side effects: topiramate, valproate, sedatives
+- low mood, trauma, abuse, bullying
+- autism with language loss
+- puberty with new challenges in a stable condition
+- hydrocephalus, shunt failure, tumour, sleep apnoea
+- Down syndrome regression disorder in teens.
+## N
+Depends on the cause. Many disorders shorten life. Some now have treatment that can halt disease if given early. Knowing the likely order of losses helps families plan talks, holidays, school and equipment.
+## M
+### Treatment that depends on speed
+| Condition | Treatment |
+| ALD (brain form) | Transplant or gene therapy, very early |
+| MLD | Gene-corrected stem cells before symptoms (NHS) |
+| Wilson | Chelation or zinc |
+| Niemann-Pick C | Miglustat; others by access |
+| CTX | Chenodeoxycholic acid |
+| GLUT1 | Ketogenic diet |
+| Biotinidase, SLC19A3 | Biotin, thiamine |
+| Cerebral folate | Folinic acid |
+| Autoimmune | Immune treatment |
+### For all
+Pain, seizures, dystonia, sleep, feeding, chest care. Communication aids before speech is lost. Key worker, hospice, respite, sibling support, benefits advice.
+## G
+- Say what you know today and when you will talk next.
+- “We do not know the cause yet. We are first looking for things that we can treat.”
+- Test siblings when treatment, trials or planning would change. Allow time if none of these applies.
+- Do not promise that a diagnosis will bring treatment.
+- Store DNA and skin cells if the child may die before an answer.
+- If juvenile Huntington disease is found, a parent (often the father) also has the variant. Plan this before you test.
+## P
+- With a known variant: CVS or PGT-M.
+- No diagnosis: urgent genome testing before the next pregnancy.
+- Fetal enzyme tests need a clear result in the affected child first.
+## Q
+? A boy of 7 has worse handwriting, poor attention and tanned skin. Which two tests today?
+= Cortisol with ACTH, and very long chain fatty acids.
+? A girl of 13 has falling grades, slurred speech and tremor. What must be excluded?
+= Wilson disease.
+? A child collapses when laughing and cannot look down quickly. Which disease?
+= Niemann-Pick C.
+? A child of 4 lost speech, but plays well and has a very active sleep EEG. What is likely?
+= Landau-Kleffner syndrome, or epilepsy active in sleep.
+? Stiff legs, absent reflexes and stripes on MRI. What test?
+= Arylsulfatase A with urine sulfatides, and ARSA.
+## W
+- Vomiting or collapse with bronze skin: adrenal crisis.
+- Headache with loss of skills: scan now.
+- “It’s only behaviour” in a child who was doing well: look again.
+## S
+Batten Disease Family Association, MPS Society, ALD Connect UK (Alex TLC), Together for Short Lives, Contact.
+## R
+- [Elvidge 2023: how common is childhood dementia?](https://doi.org/10.1093/brain/awad242)
+- [GeneReviews: leukodystrophy overview](https://www.ncbi.nlm.nih.gov/books/NBK184570/)
+
+@approach-adult-with-ataxia
+## K
+- Speed tells you most. Hours: stroke. Weeks: cancer-related, immune or infection. Years: degenerative or genetic.
+- Exclude treatable causes in everyone.
+- SCA27B (FGF14) is now one of the commonest genetic causes over 50, and is often sporadic.
+- Standard gene panels miss repeat expansions. Ask what the test covers.
+- CANVAS: ataxia, numb feet, poor balance reflex and an old dry cough.
+- Predictive testing of relatives follows the Huntington model.
+## B
+About 1 in 10,000 people have inherited ataxia. Many more have acquired ataxia, mostly from alcohol, stroke, multiple sclerosis and drugs.
+## T
+| Mechanism | Examples |
+| CAG repeat (polyglutamine) | SCA1, 2, 3, 6, 7, 17; DRPLA |
+| Other repeat | FXN (GAA), FGF14 (GAA), RFC1 (AAGGG), FMR1 (CGG), ATXN8OS, ATXN10 |
+| Channel | CACNA1A, KCNA1, KCNC3 |
+| Mitochondrial | POLG, SPG7, m.8993 |
+| DNA repair | ATM, APTX, SETX |
+| Metabolic | TTPA (vitamin E), CYP27A1, NPC1 |
+FGF14 is linked with 250 to 300 or more GAA repeats. 250 to 299 has reduced penetrance. RFC1 disease needs two expanded copies; carriers are common.
+## H
+- When could you last run, dance, or walk on a boat?
+- Attacks: minutes to hours, triggers (alcohol, exercise, coffee).
+- Dizziness, bouncing vision, double vision.
+- Cough for decades.
+- Numbness, bladder, erection, fainting on standing.
+- Alcohol, phenytoin, lithium, metronidazole, chemotherapy, nitrous oxide.
+- Diet, bowel disease, weight loss.
+- Cancer, autoimmune disease.
+- Family: walking sticks, “drunk” walk, tremor in grandfathers, early menopause, fragile X, early deaths.
+- Job and driving.
+## E
+| Test | Look for |
+| Speech | Slow, broken, uneven volume |
+| Eyes | Jerky follow, downbeat nystagmus, slow saccades |
+| Finger to nose, heel to shin | Overshoot, tremor at end |
+| Walk heel to toe | Early sign |
+| Stand, eyes closed | Worse: sensory loss |
+| Head impulse | Eyes slip off target: inner ear |
+| Reflexes, plantars | Absent with upgoing toes: Friedreich |
+| Lying and standing blood pressure | Fall: multiple system atrophy |
+| Tongue, face | Twitches: SCA36, SCA3 |
+| Skin, tendons, eyes | Red eye vessels; tendon lumps; cataract |
+## I
+### Everyone
+MRI. Blood count, B12, folate, thyroid, glucose, liver, vitamin E, copper and caeruloplasmin, coeliac antibodies, syphilis and HIV by risk, alpha-fetoprotein.
+### If weeks to months
+CSF, paraneoplastic antibodies, body imaging, CJD tests if fast.
+### If young or with other signs
+Cholestanol, VLCFA, oxysterols, lactate, coenzyme Q10.
+### Genetics: R54
+- Ask the laboratory: does it size SCA1, 2, 3, 6, 7, 17, FXN, RFC1 and FGF14?
+- Short-read genome sequencing detects many repeats, but sizes FGF14 poorly. Long PCR or long-read tests may be needed.
+- FMR1 in men over 50 with tremor, or with family clues.
+- SPG7 if there is stiffness. Look for the common p.Ala510Val.
+- Test HTT or PRNP only with full pre-test talk.
+### Other tests
+Nerve conduction (sensory loss: RFC1, FXN, POLG). Vestibular tests. Echo and HbA1c if Friedreich ataxia.
+## V
+| Clue | Gene |
+| Very slow eye jerks | ATXN2 |
+| Staring look, twitching face | ATXN3 |
+| Sight loss | ATXN7 |
+| Pure, after 50, downbeat | CACNA1A repeat (SCA6), FGF14 |
+| Attacks, worse with alcohol | FGF14; EA2 (acetazolamide helps) |
+| Cough, numb, inner ear loss | RFC1 |
+| Stiff legs, eye weakness | SPG7 |
+| Tremor, memory, bright middle cerebellar stalks | FMR1 premutation |
+| Under 25, absent reflexes, heart | FXN |
+| Red eyes, high AFP | ATM; or APTX, SETX |
+## X
+### Yield
+| Study | Finding |
+| US centre, 2014 to 2024: 510 tested | 40% had a genetic diagnosis; SCA27B was the most common, then SCA6 |
+| German study 2026: 107 unsolved, mostly sporadic | 13% had FGF14 expansion; 50% with the typical picture |
+In the US study, a family history made a genetic result about 3.5 times more likely. But many without one also had a result.
+### Worked example: sporadic does not mean low risk
+A man of 62 has slow, pure ataxia and no family history. Suppose the chance of FGF14 disease is 10%. Risk to a child of inheriting it = 0.10 × 1/2 = 5%. After a proper negative FGF14 test, this part falls close to zero. So test before you reassure.
+### Friedreich carriers
+Carrier rate about 1 in 85. A patient’s child: 1 × 1/85 × 1/2 = 1 in 170. A well sibling’s child: 2/3 × 1/85 × 1/4 = 1 in 510.
+### Repeat growth
+ATXN2, ATXN3, ATXN7 and DRPLA grow more from the father. FGF14 grows more from the mother and may shrink from the father. FXN disease is usually recessive, so does not show earlier onset down generations.
+## D
+### Treatable or urgent
+- Alcohol, B1 and B12 lack, vitamin E lack, copper lack.
+- Low thyroid.
+- Drugs.
+- Tumour, Chiari malformation, hydrocephalus.
+- Paraneoplastic, GAD antibodies, gluten ataxia.
+- Wilson disease, CTX, Niemann-Pick C, coenzyme Q10 lack.
+### Degenerative
+Multiple system atrophy (cerebellar type): fast, bladder and blood pressure signs, not usually inherited.
+### Fast dementia with ataxia
+CJD, including inherited prion disease.
+## N
+SCA6 and SCA27B progress slowly, with near normal life span. SCA1, 2, 3 and 7 are faster, with wheelchair use in 10 to 20 years. Multiple system atrophy leads to death in about 6 to 10 years. Friedreich ataxia varies with the shorter repeat.
+## M
+| Problem | Plan |
+| Balance | Intensive physiotherapy; keeps working in degenerative disease |
+| Speech, swallow | Therapist early |
+| Attacks | Acetazolamide or 4-aminopyridine by specialist |
+| Downbeat nystagmus, SCA27B | 4-aminopyridine may help |
+| Vitamin E lack | High-dose vitamin E |
+| CTX | Chenodeoxycholic acid |
+| Friedreich | Heart, diabetes, spine; ask centre about omaveloxolone access |
+| Safety | Falls, driving (tell DVLA), alcohol limits |
+| Mood | Ask; treat |
+Refer to a specialist ataxia centre.
+## G
+- Give the exact cause before stating risk.
+- Predictive tests for untreatable adult-onset disease: at least two visits, time, support person, no pressure, not in children.
+- FGF14 with 250 to 299 repeats: say “may or may not cause illness”.
+- RFC1: relatives’ risk is 1 in 4 for siblings. Children are at low risk, but about 1 in 15 to 20 people are carriers of an expansion, so give a figure of around 2 to 3%.
+- FMR1: daughters of men with FXTAS all carry the premutation. Offer advice on early menopause and fragile X.
+- Work, insurance and family secrets matter. Ask.
+## P
+- PGT-M is available for many SCAs and for Friedreich ataxia. Exclusion testing is possible for those who do not wish to know.
+- For attacks in EA2, plan drugs before pregnancy. Acetazolamide needs specialist advice.
+## Q
+? A woman of 66 has slow ataxia, numb feet and a cough for 25 years. Which gene?
+= RFC1. This is CANVAS.
+? Genome sequencing is reported negative. Is FGF14 excluded?
+= Not always. Ask whether the repeat was tested by a method that can size it.
+? A man of 70 has tremor and ataxia. His grandson has fragile X. What does he have?
+= FXTAS. All his daughters carry the premutation.
+? Ataxia over 6 weeks in a smoker who has lost weight. First thought?
+= Paraneoplastic disease. Antibodies and body imaging now.
+? Absent reflexes with upgoing toes at 19. Which two tests?
+= FXN repeat and vitamin E.
+## W
+- Hours to days: stroke or Wernicke. Give thiamine.
+- Headache and vomiting: scan.
+- Never call it “just age” or “just alcohol” without tests.
+## S
+Ataxia UK, Friedreich’s Ataxia support through Ataxia UK, MSA Trust.
+## R
+- [May 2026: ten years of ataxia testing](https://doi.org/10.1007/s12311-026-02118-8)
+- [Kraus 2026: FGF14 in sporadic ataxia](https://doi.org/10.1111/cge.70184)
+- [Ataxia UK guidelines](https://www.ataxia.org.uk/)
+- [GeneReviews: hereditary ataxia overview](https://www.ncbi.nlm.nih.gov/books/NBK1138/)
+
+@approach-raised-nuchal-translucency
+## K
+- Nuchal translucency (NT) is fluid behind the neck of a fetus at 11+2 to 14+1 weeks.
+- In the UK, 3.5 mm or more means referral to fetal medicine and an offer of invasive testing.
+- NIPT alone is not enough. About 4 in 10 genetic findings lie outside what it tests.
+- Next steps: rapid aneuploidy test, array, early and later scans, fetal heart scan.
+- Normal tests and scans: most babies do well. Say this.
+- The thicker the fluid, the higher the risk.
+## B
+About 1 in 100 fetuses is above the 99th centile, close to 3.5 mm. In a Dutch national programme, 230 of 129,704 pregnancies reached 3.5 mm at the first anomaly scan. This was lower than 1 in 100, as those with a high-risk NIPT had already gone for diagnosis.
+## T
+Fluid collects because of:
+- slow lymph drainage: Noonan spectrum, 45,X
+- poor heart function or heart defects
+- altered connective tissue: trisomies, skeletal dysplasia
+- pressure on the chest: hernia, narrow ribs
+- low fetal movement: SMA, akinesia, myopathy
+- anaemia or infection.
+### Cystic hygroma or raised NT?
+A cystic hygroma is larger, runs down the back and has a septum. Risk is higher, but the plan is the same.
+## H
+- How was the pregnancy dated? IVF, donor egg?
+- NIPT or combined test done? Which chromosomes?
+- Previous losses, affected babies, related parents.
+- Parents’ height, heart surgery, bruising, broad neck, learning (Noonan).
+- Diabetes, drugs, fever, rash.
+- Ancestry: haemoglobin Barts (South East Asia, Mediterranean).
+- What do the parents know, and what do they want to know?
+## E
+### The scan
+| Look for | Meaning |
+| Nasal bone, tricuspid flow, ductus flow | Aneuploidy, heart |
+| Heart: four chambers, outlets | Defect |
+| Bladder, belly wall, diaphragm | Defect |
+| Limbs, movement | Dysplasia, akinesia |
+| Skull, brain, face | Defect |
+| Fluid elsewhere | Hydrops |
+### How NT is measured
+Neutral head position, side view, crown-rump length 45 to 84 mm, callipers on the lines. Take the largest of good measures.
+### Parents
+Look at both parents’ faces, neck and chest. Offer an examination, not a comment.
+## I
+| Step | Test |
+| Now | CVS (or amniocentesis later) with rapid test: R401 |
+| If normal | Array: R22 |
+| 16 weeks | Early detailed scan |
+| 18 to 21 weeks | Detailed scan, neck fold |
+| 18 to 22 weeks | Fetal heart scan |
+| Extra anomalies, or by criteria | R21 fetal exome-type test |
+| Hydrops | Parvovirus, CMV, toxoplasma, blood group, haemoglobin |
+| Low movement | SMN1 |
+### R21
+Eligibility for isolated raised NT is limited. Criteria depend on size, persistence and other findings. Discuss with the fetal medicine and genetics team, as rules change.
+### If the parents decline invasive testing
+Respect this. Offer NIPT with clear limits, plus scans.
+## V
+| Finding with raised NT | Think of |
+| Heart defect, fluid, flat face | RASopathy (PTPN11, SOS1, RIT1, RAF1, LZTR1) |
+| Large septated hygroma, small | 45,X |
+| Short limbs, narrow chest | Skeletal dysplasia |
+| Fixed joints | Akinesia, SMA, RYR1 |
+| Extra digits, genital difference | Smith-Lemli-Opitz |
+| Diaphragm hernia | 12p tetrasomy, Fryns |
+| Outlet heart defect | 22q11.2 deletion |
+| Bright kidneys, brain defect | Ciliopathy |
+## X
+### Chance of a healthy baby, all tests aside
+| NT, mm | No major problem and alive, about |
+| 95th centile to 3.4 | 93% |
+| 3.5 to 4.4 | 70% |
+| 4.5 to 5.4 | 50% |
+| 5.5 to 6.4 | 30% |
+| 6.5 or more | 15% |
+These include babies with trisomy. The next table applies after normal chromosomes.
+### After normal chromosomes
+| NT, mm | Healthy, about |
+| 3.5 to 4.4 | 85 to 90% |
+| 4.5 to 5.4 | 75 to 80% |
+| 5.5 to 6.4 | 65% |
+| 6.5 or more | 35% |
+### After normal genetics and normal scans
+In a 12-year French study, 51 pregnancies went on after normal genetic tests and scans. Of these, 42 (82%) had a live birth with no known disease. For 6.5 mm or more it was 3 of 8. Numbers are small, and babies were seen at one specialist centre.
+### What NIPT would miss
+In the Dutch study, a problem was found in 34%. Of the genetic ones, 77% were aneuploidies, 14% single gene variants and 9% copy number changes. NIPT would not have covered 39%.
+### Worked example
+NT is 4.0 mm. Array is normal. The remaining chance of a problem is about 12%. If a RASopathy makes up 3 in 100 of the total and the RASopathy test finds 85% of these, a normal test lowers the chance to about 12 - 2.6 = 9.4%. Scans lower it further.
+## D
+- Amnion mistaken for skin; wrong angle.
+- Neck cord.
+- Wrong dates.
+- Twin with a shared placenta: early sign of transfusion syndrome.
+- Normal variation.
+## N
+Fluid often clears by 16 to 20 weeks. This is a good sign, but does not remove all risk. Persisting fluid, a thick neck fold or hydrops raises risk. Long-term studies of children with normal chromosomes, scans and birth checks show development close to that of other children.
+## M
+- Same-week appointment. One named midwife.
+- Explain in steps: today, in 3 days (rapid result), in 2 weeks (array), at 16, 20 and 22 weeks.
+- Give a written plan. Give the ARC number.
+- Continue, end or wait: all are the parents’ choice. Offer time.
+- Plan birth and a baby check: heart, face, growth, hearing, hips.
+- Consider baby review at 6 months if no scan answer and NT was very large.
+## G
+- “We have seen extra fluid. It is a sign to look closer, not a diagnosis.”
+- Use both figures: 12 in 100 have a problem and 88 do not.
+- Avoid “abnormal baby”. Use the baby’s name if the parents do.
+- Tell them that waiting is hard, and offer contact between visits.
+- Recurrence: trisomy, small rise (R445 NIPT for a previous history). RASopathy: check parents. Nothing found: close to background.
+- After loss: offer tissue tests and a follow-up visit.
+## P
+- CVS from 11 weeks: extra miscarriage risk under 1 in 200 in expert hands.
+- Amniocentesis from 15 weeks: similar or lower.
+- Placental mosaicism occurs in 1 to 2% of CVS.
+- Results may be uncertain. Agree beforehand what will be reported.
+## Q
+? NT is 3.8 mm and NIPT is low risk. A couple ask to stop there. What do you say?
+= NIPT misses about 4 in 10 genetic findings here. Offer CVS with array, plus scans. Respect their choice.
+? Array is normal and NT was 6 mm. The father is short with a pulmonary valve repair. What test?
+= RASopathy genes, and see the father.
+? Fluid has gone at 16 weeks. Can the plan stop?
+= No. Complete the detailed and heart scans.
+? NT is 4 mm in both of a pair of identical twins with one placenta. What else?
+= Early twin transfusion risk. Scan every 2 weeks from 16 weeks.
+? Parents ask for the chance of autism. What do you say?
+= Studies do not show a clear rise if chromosomes and scans are normal, but no test excludes it.
+## W
+- Hydrops: urgent. Think of anaemia, infection, heart rhythm.
+- Do not quote risk before the genetic result is known, except as a range.
+- Do not promise that a normal array excludes Noonan syndrome.
+## S
+Antenatal Results and Choices (ARC), Tommy’s.
+## R
+- [Lust 2026: NT where NIPT comes first](https://doi.org/10.1002/pd.70047)
+- [Birene 2026: outcomes over 12 years](https://doi.org/10.1002/pd.70224)
+
+@approach-recurrent-miscarriage
+## K
+- UK definition (RCOG 2023): three or more first trimester losses. They need not be in a row.
+- About half of early losses have a chance chromosome error. This rises with age.
+- Test the pregnancy tissue from the third loss onwards (R318).
+- Karyotype parents if the tissue shows an unbalanced change, or if there is no tissue (R464).
+- The main treatable cause is antiphospholipid syndrome.
+- Most couples go on to have a baby. Kind care itself helps.
+## B
+About 1 in 6 known pregnancies ends in miscarriage. About 1 in 100 couples have three or more. In Scotland, support and tests are graded from the first loss. England was reviewing a similar model in 2026 after a pilot in Birmingham.
+## T
+### Chromosomes in the pregnancy
+| Finding | Share of abnormal losses |
+| Single trisomy (16 is commonest) | About 60% |
+| 45,X | 10 to 20% |
+| Triploidy or tetraploidy | 15 to 20% |
+| Unbalanced rearrangement | 3 to 5% |
+Trisomy 16 and most others arise by chance. They do not point to a parental problem.
+### Parent carries a balanced change
+Found in 2 to 5% of couples, against about 1 in 500 people. Reciprocal is commoner than Robertsonian. The woman carries it about twice as often.
+### Single gene causes
+These are rare: recessive lethal disorders, X-linked dominant conditions lethal in boys (IKBKG), alpha thalassaemia, and NLRP7 or KHDC3L (repeated molar pregnancy).
+## H
+- Each loss: weeks by scan, heartbeat seen, sac only, bleeding, tissue tests.
+- Any after 10 weeks? Any with anomalies? These need a different plan.
+- Molar pregnancy.
+- Live children, with which partner?
+- Clots, lupus, thyroid, diabetes, PCOS.
+- Weight, smoking, alcohol, caffeine, cocaine.
+- Womb surgery.
+- Family: miscarriages, stillbirths, disability, early menopause.
+- Related parents.
+- How are you both coping? Ask partners too.
+## E
+Weight, blood pressure, thyroid. Pelvic scan. Look for skin signs only if suggested: whorled pigment lines (IKBKG) or lupus rash.
+## I
+### UK standard tests
+| Test | Notes |
+| Lupus anticoagulant, anticardiolipin | Twice, 12 weeks apart |
+| Thyroid function, TPO antibodies | Treat overt disease |
+| 3D pelvic ultrasound | Septum, scar tissue |
+| R318: tissue array or similar | Third and later losses; any second trimester loss |
+| R464: parents’ karyotype | No tissue, or tissue unbalanced |
+| HbA1c by risk | Diabetes |
+### Not advised for early losses
+- MTHFR.
+- Routine factor V Leiden, except in second trimester loss or research.
+- Natural killer cells, cytokine and HLA tests.
+- Routine PGT-A.
+### Tissue pitfalls
+A normal female result may be the mother’s own cells. The laboratory compares with her DNA. Array misses balanced changes and some triploidy, so check the method.
+### Newer method
+Optical genome mapping found hidden balanced changes in 1.2% of 586 Chinese couples with normal karyotypes. It is not routine in the UK.
+## V
+| Pattern | Think of |
+| Early losses, age over 38 | Chance trisomy |
+| Early losses at any age, disabled relative | Translocation |
+| Losses after 10 weeks, clots | Antiphospholipid syndrome |
+| Late losses, painless | Cervix, womb shape |
+| Male losses, skin lines in mother | IKBKG |
+| Hydrops, same picture twice | Recessive disease |
+| Repeated moles | NLRP7, KHDC3L |
+## X
+### Chance the next pregnancy continues
+| Past losses | Age 30, about | Age 40, about |
+| 1 | 85% | 65% |
+| 2 | 80% | 60% |
+| 3 | 75% | 50% |
+| 5 | 60% | 35% |
+Figures are rounded from Danish and UK cohorts, without a known cause.
+### Translocation carriers
+- Most conceptions that are unbalanced are lost early.
+- Risk of a live child with an unbalanced change: about 1 to 5% if found through miscarriage. It is higher, up to 20%, if found through an affected child.
+- Total chance of a live baby over time: about 65 to 80% with natural conception. PGT-SR may lower miscarriage. It has not clearly raised the number who end with a baby.
+### Worked example: do tissue results change odds?
+A woman of 41 has had three losses. The last showed trisomy 22. Her next loss, if any, is again most likely to be chance trisomy. If the tissue had been normal, look harder for womb, immune and thyroid causes.
+### Parental test after normal tissue?
+If tissue is balanced or normal, the chance that a parent has a balanced change falls, but is not zero. UK practice does not test parents at this point.
+## D
+- Biochemical pregnancies: counted by some, not by others.
+- Ectopic pregnancy and termination: do not count.
+- Second trimester loss: infection, cervix, placenta, fetal disease.
+- Stillbirth: separate plan with post-mortem and placental study.
+## N
+After three losses without a cause, about two in three to three in four women have a live baby in the next pregnancy with supportive care. Anxiety, low mood and post-traumatic stress are common in both partners. After miscarriage, risks of early birth are slightly higher, so tell the maternity team.
+## M
+| Cause or need | Plan |
+| Antiphospholipid syndrome | Low-dose aspirin and heparin from a positive test |
+| Bleeding with a past loss | Vaginal progesterone 400 mg twice a day to 16 weeks (NICE) |
+| Low thyroid | Levothyroxine; not for antibodies alone |
+| Septum | Discuss surgery; evidence is mixed |
+| Translocation | Genetic counselling; natural attempt with testing, or PGT-SR |
+| Weight, smoking | Support, without blame |
+| All | Early scans, a named clinic, open access |
+Do not offer doxycycline for womb lining inflammation. A 2026 UK trial of 438 women found the same live birth rate with doxycycline (52%) and placebo (50%).
+## G
+- “Nothing you did caused this.” Say it aloud: work, sex, lifting and stress do not cause miscarriage.
+- Use “baby” or “pregnancy” as the parents do. Avoid “products of conception” in front of them.
+- Explain why testing one parent’s chromosomes can affect siblings. Offer family testing if a change is found (R465).
+- Offer the certificate of baby loss (England) and support groups.
+- Ask about sensitive disposal and memory boxes.
+## P
+- Translocation: CVS or amniocentesis with karyotype or array; NIPT may not see small segments.
+- Previous trisomy: NIPT through R445.
+- Known recessive disease: CVS or PGT-M.
+- After three losses, avoid adding risk without a reason, but do offer choices.
+## Q
+? A woman of 32 has had three losses. No tissue was kept. Which genetic test?
+= R464, parental karyotypes.
+? Tissue from the third loss shows trisomy 16. Do you test the parents?
+= No. It is a chance event.
+? A report says 46,XX normal. What do you ask?
+= Whether maternal cells were excluded.
+? She asks for an MTHFR test. Is it useful?
+= No. It does not predict miscarriage. Take normal folic acid.
+? The father has t(11;22)(q23;q11). What is the main live-born risk?
+= Emanuel syndrome, usually from a carrier mother (about 6%) and less often from a father (about 2% or lower).
+## W
+- Clot history with losses: test for antiphospholipid syndrome before the next pregnancy.
+- Losses after 10 weeks or with anomalies: fetal medicine and genetics.
+- Ask about suicidal thoughts if mood is very low.
+## S
+Miscarriage Association, Tommy’s, Sands.
+## R
+- [RCOG Green-top Guideline 17 (2023)](https://doi.org/10.1111/1471-0528.17515)
+- [Odendaal 2026: doxycycline trial](https://doi.org/10.1093/humrep/deag133)
+- [Wang 2026: optical genome mapping](https://doi.org/10.1093/hmg/ddag091)
+- [Scottish miscarriage care framework](https://www.gov.scot/publications/delivery-framework-miscarriage-care-scotland/pages/10/)
+
+@approach-exposure-in-pregnancy
+## K
+- Never tell someone to stop a needed medicine without the specialist.
+- Most accidental exposures carry little or no added risk.
+- Get five facts: what, how much, when, why, and scan dates.
+- Compare with the background risk: 2 to 3 in 100 babies have a major anomaly.
+- Valproate is the most harmful common drug: about 1 in 10 have a major anomaly, and 3 to 4 in 10 have learning or behaviour problems.
+- Use UKTIS for clinicians and Bumps for women.
+## B
+Fewer than 5% of birth defects are due to medicines, infections and other exposures. They matter because they can be prevented. Up to half of pregnancies are unplanned, so plan medicines before conception.
+## T
+### Principles
+| Rule | Meaning |
+| Timing | Each organ has its own window |
+| Dose | Often a threshold |
+| Genes | Mother and baby differ in risk |
+| Pattern | Teratogens cause a set of features, not all defects |
+| Access | The drug must reach the baby |
+### Timing, counted from conception (add 2 weeks for dates by last period)
+| Time | Effect |
+| 0 to 2 weeks | Loss, or no effect |
+| 3 to 4 weeks | Neural tube closes; heart starts |
+| 4 to 8 weeks | Limbs, face, heart, ears |
+| 6 to 9 weeks | Palate |
+| 9 weeks to birth | Brain, kidneys, growth, genitals |
+## H
+- Name of drug (generic, patch, cream, herbal, bought online). Dose, first and last dates.
+- Reason. What happens if it stops?
+- Folic acid: dose and when started.
+- Alcohol: units per week, most in one day, by month. Ask everyone in the same way.
+- Smoking, vaping, cannabis, cocaine, opioids.
+- Fever, rash, travel, contact with small children, cats, raw meat.
+- X-rays: which part, when.
+- Work: solvents, lead, chemotherapy, radiation.
+- Diabetes, epilepsy, PKU, lupus, thyroid.
+- Family history and related parents. Background risks still apply.
+- Father’s medicines.
+## E
+Before birth: detailed scan aimed at the organs at risk. After birth: growth, head size, face, palate, heart, hands, nails, spine, genitals, tone. Later: development and behaviour, which scans cannot show.
+## I
+- UKTIS monograph; call for complex cases.
+- Early scan to fix dates.
+- Detailed scan at 18 to 20 weeks; fetal heart scan for lithium, diabetes, some epilepsy drugs.
+- Blood tests for infection: compare with the booking sample.
+- If defects do not fit the exposure: array and R21. Do not blame the drug by default.
+- Folate, HbA1c or phenylalanine as needed.
+## V
+| Exposure | Pattern |
+| Valproate | Spina bifida, cleft, hypospadias, limb, thin upper lip, autism, delay |
+| Topiramate | Cleft lip, small baby, possible learning effects |
+| Carbamazepine, phenytoin | Spina bifida (low risk); cleft, small nails |
+| Isotretinoin | Tiny ears, heart outlets, brain, thymus |
+| Warfarin (6 to 9 weeks after conception) | Flat nose, stippled bones; later brain bleeds |
+| Mycophenolate | Tiny ears, cleft, eye, heart |
+| Methotrexate | Skull, limbs, small jaw |
+| ACE inhibitors, ARBs | Kidneys, low fluid, skull |
+| Lithium | Heart (small rise) |
+| Carbimazole | Scalp defect, choanae, belly wall |
+| Thalidomide | Limbs, ears |
+| Misoprostol | Moebius, limb ends |
+| Alcohol | Smooth philtrum, thin lip, small eyes, brain |
+| Maternal diabetes | Heart, spine, sacrum, neural tube |
+| Maternal PKU | Small head, heart |
+| NSAIDs after 20 weeks | Low fluid; duct closure after 28 to 30 |
+## X
+### Epilepsy medicines, one drug alone
+| Drug | Major anomalies, about |
+| No drug | 2 to 3% |
+| Lamotrigine, levetiracetam | 2 to 3% |
+| Carbamazepine | 4 to 5%, rises with dose |
+| Topiramate | 4 to 5% |
+| Phenobarbital, phenytoin | 6 to 7% |
+| Valproate | 10 to 11%, up to 25% at high dose |
+### Combinations and growth (2026)
+- In a US registry, lamotrigine alone had 2.0% major anomalies. Lamotrigine with topiramate had about 4.5 times this risk (range 1.6 to 11). Other pairs were too few to judge.
+- In an international registry of 15,893 babies, two or more drugs raised the odds of a small baby by about 50%. Topiramate had the largest effect.
+### Fathers and valproate
+| Source | Finding |
+| One Nordic study (2023) | Possible small rise in brain development problems |
+| Pooled analysis (2026) | No clear rise: hazard ratio 1.05 (0.87 to 1.27) |
+| EMA review, June 2026 | Evidence inconsistent; keep precautions |
+| MHRA, UK | Men and partners use contraception during treatment and for 3 months after |
+Tell men not to stop suddenly. The risk, if any, is far lower than when the mother takes it.
+### Infections
+| Infection | Highest risk |
+| Rubella | Before 12 weeks: up to 90% affected |
+| CMV | First trimester: about 1 in 3 infected; of these, about 1 in 4 have lasting effects |
+| Toxoplasma | Late: more often passed on; early: more severe |
+| Varicella | Under 20 weeks: about 1 to 2% |
+| Parvovirus | 9 to 20 weeks: anaemia, hydrops |
+| Zika | Any time; brain and eyes |
+### X-rays
+Harm to organs starts at about 100 mGy. A chest X-ray gives under 0.01, and a CT of the belly about 10 to 25. So a single test is not a reason to end a pregnancy.
+### Worked example
+A woman took a course of trimethoprim at 5 weeks without extra folic acid. If neural tube defects rise from 1 in 1,000 to 2 in 1,000, then 998 in 1,000 are not affected. “Double the risk” is true, but the second figure helps more.
+## D
+Genetic conditions that look like exposure:
+| Exposure picture | Look-alike |
+| Isotretinoin | 22q11.2 deletion, CHARGE, Treacher Collins |
+| Warfarin | Chondrodysplasia punctata |
+| Thalidomide | Holt-Oram, Roberts, TAR |
+| Alcohol | Williams, 22q11.2, Cornelia de Lange (mild), Dubowitz |
+| Valproate | Baller-Gerold, other causes of radial defects |
+| CMV | Aicardi-Goutieres |
+## N
+The drug effect does not progress, but learning and behaviour needs may show later. Fetal alcohol spectrum disorder is lifelong. Early support, stable care and a clear diagnosis improve outcome.
+## M
+### Before pregnancy
+- Review all medicines. Aim for the fewest drugs and lowest effective dose.
+- Folic acid 400 micrograms. 5 mg for epilepsy drugs, diabetes, high BMI, previous neural tube defect, coeliac or sickle disease.
+- MHRA: valproate and topiramate need a pregnancy prevention programme. Two specialists must agree to start valproate under 55.
+- Isotretinoin, thalidomide and mycophenolate have their own rules.
+- Rubella and varicella immunity.
+### Pregnant and exposed
+- Epilepsy: keep taking it; urgent specialist call. Seizures can kill.
+- Warfarin: switch to heparin on specialist advice.
+- ACE inhibitor: change now.
+- Methotrexate: stop, high-dose folic acid, specialist scan.
+- Paracetamol: UK advice is that it stays the first choice for pain and fever, at the lowest dose for the shortest time.
+### After birth
+Baby check, report to UKTIS and the Yellow Card scheme, follow development.
+## G
+- Start with what is likely to be fine.
+- Give risk as “out of 100”, with and without exposure.
+- “You did not know” is a kind and true sentence.
+- A scan cannot exclude learning effects.
+- Ending a pregnancy is her choice. Make sure it is not based on a false figure.
+- Alcohol: be direct and kind. UK advice is not to drink in pregnancy.
+- Next pregnancy: no added risk if the exposure has gone. Note genetic links: some families show repeat valproate effects.
+## P
+- NT and combined screening are still valid.
+- Invasive testing does not show drug effects.
+- Consider fetal MRI for CMV, warfarin or alcohol with a brain finding.
+- Isotretinoin: avoid conception for 1 month after. Mycophenolate: 6 weeks after stopping for women; men are advised 90 days. Methotrexate: 6 months by UK product advice; specialists may use 3.
+## Q
+? She is 6 weeks pregnant and takes valproate. What do you say today?
+= Do not stop it. Take 5 mg folic acid and see the epilepsy team urgently.
+? A man on valproate wants a baby. What is UK advice?
+= Do not stop suddenly. See the specialist to discuss options. Use contraception until 3 months after any switch.
+? A baby has tiny ears and a heart outlet defect. The mother took no drugs. What do you test?
+= 22q11.2 deletion and CHD7, with genome testing.
+? A woman had a chest CT at 5 weeks. Should she end the pregnancy?
+= No. The dose to the womb is far below harmful levels.
+? Which epilepsy drugs have the lowest anomaly rates?
+= Lamotrigine and levetiracetam.
+## W
+- Seizures, clots, relapse and rejection harm babies too. Weigh both sides.
+- Rash or contact with rash: same-day advice.
+- Cocaine, opioids: do not stop opioids suddenly.
+## S
+Bumps (Best use of medicines in pregnancy), Epilepsy Society, OACS Charity, National FASD, Mothers for Mothers.
+## R
+- [UKTIS](https://uktis.org/)
+- [MHRA: valproate](https://www.gov.uk/guidance/valproate-use-by-women-and-girls)
+- [EMA June 2026: fathers and valproate](https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-8-11-june-2026)
+- [Christensen 2026: pooled analysis, fathers](https://doi.org/10.1136/jnnp-2026-338454)
+- [Ng 2026: epilepsy drug combinations](https://doi.org/10.1212/WNL.0000000000214984)
+- [Perucca 2026: fetal growth](https://doi.org/10.1016/S1474-4422%2826%2900216-4)
+
+@approach-infertility
+## K
+- Test before ICSI, not after. Treatment can pass the cause on.
+- No sperm: karyotype, Y microdeletion, and CFTR if the vas is absent.
+- Ovaries failing under 40: karyotype and FMR1.
+- Always examine the man. Small testes and absent vas are missed by scans of the partner.
+- A result may affect health, identity and relatives.
+- Most couples have no single genetic cause.
+## B
+About 1 in 7 couples have trouble conceiving. A male factor plays a part in about half. No sperm (azoospermia) is found in 1 in 100 men. Premature ovarian insufficiency affects at least 1 in 100 women under 40, and up to 3 in 100 in recent pooled data.
+## T
+### Men
+| Level | Causes |
+| Brain | ANOS1, FGFR1, CHD7, PROKR2 |
+| Testis | 47,XXY; 46,XX (SRY); Y microdeletion; TEX11; NR5A1 |
+| Meiosis | SYCP3, STAG3, MEI1, MSH4 |
+| Duct | CFTR; ADGRG2 (X-linked) |
+| Movement, shape | Cilia genes; DNAH1, AURKC, DPY19L2 |
+| Chromosome | Translocation, inversion |
+### Women
+| Level | Causes |
+| Brain | As for men |
+| Ovary | 45,X and mosaics; FMR1 premutation; BMP15; NR5A1; FOXL2; STAG3 |
+| Egg and early embryo | TUBB8, PATL2, ZP1, PADI6 |
+| Womb | MRKH: 17q12, 16p11.2, WNT4 |
+| Hormone receptor | AR (complete insensitivity) |
+### The Y regions
+| Deletion | Sperm in testis |
+| AZFa or AZFb (full) | Almost never; do not offer retrieval |
+| AZFc | About half have some sperm |
+| gr/gr (part of AZFc) | A risk factor only |
+## H
+- How long trying? Pregnancies with this or other partners?
+- Puberty: when, was treatment needed? Shaving, erections, periods.
+- Smell: can you smell coffee or smoke?
+- Testes: undescended, twisted, mumps, surgery.
+- Chest infections, sinus trouble, pancreatitis (CFTR, cilia).
+- Hot flushes, period gaps, thyroid or adrenal disease.
+- Steroids and testosterone from gyms. This is common and stops sperm.
+- Cancer treatment.
+- Family: infertility, miscarriage, early menopause, tremor, fragile X, kidney disease, related parents.
+## E
+| Man | Think of |
+| Tall, small firm testes, breast tissue | 47,XXY |
+| Normal height or short, small testes | 46,XX |
+| Cannot feel the vas | CFTR |
+| Little body hair, no smell | Kallmann |
+| Heart on the right | Cilia |
+Feel for the vas: a firm cord, like string, behind each testis. Check both sides.
+### Women
+| Woman | Think of |
+| Short, wide neck | Turner |
+| No periods, breasts normal, no pubic hair | AR |
+| No periods, no womb, normal hair | MRKH |
+| Extra hair, acne | Late CAH, PCOS |
+| Droopy, narrow eyes | BPES (FOXL2) |
+## I
+### Men
+| Finding | Test |
+| None, or under 5 to 10 million per ml | R466 karyotype |
+| Under 1 million, or retrieval planned | R411 Y microdeletion |
+| Absent vas | R184 CFTR, and test partner; kidney scan |
+| Low FSH and LH | R148, MRI, prolactin |
+| Odd shape or no movement | Specialist gene test; cilia tests |
+Semen test twice, 3 months apart. FSH, LH, testosterone.
+### Women
+| Finding | Test |
+| FSH high twice, under 40 | R402: karyotype, FMR1; add adrenal and thyroid antibodies |
+| No periods by 15 | Karyotype, scan, FSH |
+| Low FSH | R148 |
+| Repeated failed eggs or embryos | Research or specialist genes |
+### Newer evidence
+| Study | Finding in ovarian insufficiency |
+| Pooled review 2026: 1,740 women | Exome gave a clear cause in 21%: 33% if periods never began, 18% if they stopped |
+| Estonian study 2026: 51 women | 12%: 5 of 9 if periods never began, 1 of 42 if they stopped |
+Yield depends on who is tested and how strict the rules are. Offer more to women whose periods never began.
+## V
+- 47,XXY: sperm can be found by surgery in about 40 to 50%.
+- 47,XXY mosaic: may have sperm in semen.
+- CFTR with absent vas: often one severe variant with the 5T allele. The man may have no lung disease. Look for symptoms anyway.
+- One vas absent with one kidney missing: usually a duct formation problem, not CFTR.
+- FMR1 premutation: about 1 in 5 women develop ovarian insufficiency. Risk is highest at 70 to 100 repeats.
+## X
+### Risk to children
+| Cause | Risk |
+| Y microdeletion | All sons; daughters none |
+| 47,XXY after sperm retrieval | Most have normal chromosomes; small rise |
+| Robertsonian 13;14 | Low, about 1% |
+| Reciprocal translocation | Depends; miscarriage common |
+| CFTR: man with two variants, partner a carrier | 1 in 2 |
+| FMR1 premutation, woman | 1 in 2 pass on; may expand |
+### Worked example: absent vas
+A man has two CFTR variants. His partner has no family history. UK European carrier rate is 1 in 25.
+- Before her test: 1 × 1/25 × 1/2 = 1 in 50.
+- She tests negative on a kit that finds 90%. Her carrier chance falls to about 1 in 240.
+- Risk: 1/240 × 1/2 = 1 in 480.
+### Miscarriage or infertility in relatives
+A man with t(11;22) has no other signs. Each sibling has a 1 in 2 chance of carrying it. Offer R465.
+## D
+- Testosterone or anabolic steroid use.
+- Varicocele, infection, blocked tubes, endometriosis.
+- Chemotherapy, heat, drugs (sulfasalazine).
+- PCOS, thyroid, prolactin.
+- Timing and sexual difficulty.
+- Autoimmune ovarian failure.
+## N
+Men with 47,XXY need long-term checks: bones, metabolic health, testosterone, mood, clot risk. Women with ovarian insufficiency need hormones until about 51 for heart, bone and brain. About 5 to 10% conceive on their own. Links between some infertility genes and cancer are being studied. Do not state them as proven.
+## M
+| Situation | Options |
+| No sperm, testis cause | Surgery to find sperm, then ICSI; donor sperm |
+| Blocked or absent vas | Sperm from testis or epididymis, ICSI |
+| Low FSH and LH | Hormone injections restore fertility in many |
+| Ovarian failure | Donor egg, embryo donation, adoption, no children |
+| Translocation | Natural, PGT-SR |
+| Turner | Heart scan before any pregnancy; donor egg only if aorta is safe |
+| MRKH | Surrogacy; womb transplant through a specialist programme |
+| All | Psychological support, NHS funding rules, time limits |
+## G
+- See both partners, and offer time alone.
+- “This result explains the sperm count. It does not change who you are.”
+- Talk about language in 46,XX men, 46,XY women and AR. Plan the visit with a specialist team.
+- Donor conception: children can ask for donor details at 18. Advise early honesty.
+- Talk to relatives: brothers of a man with a recessive cause have a 1 in 4 chance; sisters of a woman with an FMR1 premutation should be offered testing.
+- Avoid “fault”. Avoid “sterile” unless certain.
+## P
+- ICSI has a slightly higher rate of sex chromosome and imprinting problems. The absolute risk is low.
+- PGT-M for CFTR, FMR1 (technically harder) and others.
+- Y microdeletion: discuss whether they wish to choose sex. UK law allows this only for serious conditions, and infertility alone does not usually qualify.
+- Pregnancy with a donor egg: higher blood pressure risk.
+## Q
+? A man has no sperm, normal testes and no vas. What must you do before ICSI?
+= Test CFTR in him and his partner, and scan his kidneys.
+? A Y test shows a full AZFb deletion. Do you offer sperm retrieval?
+= No. Sperm are almost never found.
+? A woman of 31 has FSH of 60. Her grandfather has tremor. Which test?
+= FMR1 premutation, with a karyotype.
+? A muscular man has no sperm and low FSH and LH. What do you ask?
+= Whether he uses testosterone or steroids.
+? A couple wants ICSI with an AZFc deletion. What do you tell them about sons?
+= All sons will have the deletion and are likely to have low sperm counts.
+## W
+- Lump in a testis: urgent urology.
+- Turner syndrome: no pregnancy before heart and aorta imaging.
+- Low mood after a result: follow up within days.
+## S
+Fertility Network UK, Daisy Network, Klinefelter’s Syndrome Association, Turner Syndrome Support Society, dsdfamilies.
+## R
+- [Zhou 2026: exome in ovarian insufficiency](https://doi.org/10.1186/s12884-026-09242-7)
+- [Valkna 2026: exome in ovarian insufficiency](https://doi.org/10.1093/hropen/hoag058)
+- [NICE: fertility problems](https://www.nice.org.uk/guidance/cg156)
+- [HFEA](https://www.hfea.gov.uk/)
+
+@approach-unusual-facial-features
+## K
+- Look first, name later. Get the overall impression, then go through it in order.
+- Compare with parents and siblings. Family likeness is the main reason for an unusual feature.
+- Pick the rarest, clearest sign as your “handle”.
+- Say what you see in neutral, standard words.
+- Computer face tools can suggest names. They do not make a diagnosis.
+- A wrong label does harm and is hard to remove.
+## B
+About 1 in 40 babies has a major anomaly. About 1 in 7 has one minor difference, which is usually harmless. Three or more minor differences raise the chance of a major one to about 20 to 25%, so look for hidden problems.
+## T
+### Four ways things go wrong
+| Word | Meaning | Example |
+| Malformation | Formed wrongly from the start | Cleft lip |
+| Disruption | Formed well, then damaged | Amniotic band |
+| Deformation | Pressed out of shape | Club foot from low fluid |
+| Dysplasia | Abnormal tissue | Achondroplasia |
+### How features group
+| Word | Meaning | Example |
+| Syndrome | Pattern with one cause | 22q11.2 deletion |
+| Sequence | One event leads to the next | Pierre Robin: small jaw, tongue back, cleft |
+| Association | Together more than by chance | VACTERL |
+| Field defect | One region of the embryo | Sacral agenesis |
+## H
+- “What made people think of genetics?”
+- Pregnancy: movement, fluid, drugs, alcohol, diabetes, fever.
+- Growth, feeding, sleep, hearing, sight.
+- Development and behaviour. Be specific.
+- Operations and infections.
+- Baby photographs, and one from each year.
+- Who does the child look like?
+- Tree over three generations, with ancestry and related parents.
+## E
+### Before touching
+Watch the child play. Note movement, interest, voice and mood. Look at the parents too.
+### From the top
+| Area | Check |
+| Skull | Size, shape, sutures |
+| Hair | Front and back hairline, whorls, texture |
+| Eyes | Spacing, slant, length, folds, lids, iris |
+| Brows | Thick, thin, meet in the middle |
+| Ears | Position, tilt, size, pits, tags |
+| Nose | Bridge, tip, nostrils |
+| Philtrum, lips | Smooth or deep; thin or full |
+| Mouth | Palate, uvula, teeth, tongue |
+| Jaw | Small (view from the side) |
+| Neck, chest | Web, nipples, breastbone |
+| Hands, feet | Creases, nails, joined or extra digits, thumb |
+| Skin | Patches, lines, texture |
+| Spine, genitals | Dimple, testes |
+### Measuring
+- Wide-set eyes: use the distance between pupils, or between inner and outer corners. Folds and a flat bridge can fool you.
+- Low-set ears: the top of the ear is below a line from the inner corner of the eye to the back of the head.
+- Hands: middle finger to total hand length.
+Plot on charts for the child’s age and ancestry, where these exist.
+## I
+### Search
+Put 3 to 5 good handles into GeneReviews, OMIM, DECIPHER or an HPO tool. Leave out soft signs such as “low-set ears” at first.
+### Test
+| Situation | Test |
+| Clear chromosome pattern or several defects | R28 |
+| Delay with features | R27 |
+| Known look: Down, Prader-Willi, 22q11.2 | Its own test |
+| Growth pattern | Methylation tests |
+| Uneven skin or body | Skin or cheek DNA |
+| Well adult, familial look | Often none |
+### Baseline
+Hearing, eyes, heart scan, kidney scan, when a syndrome is likely.
+### Second opinion
+Use a dysmorphology meeting, with consent for photographs. Fresh eyes help.
+## V
+| Best handle | First thoughts |
+| Up-slanting eyes, single crease, gap in toes | Down |
+| Long lower lid, arched brows, finger pads | Kabuki |
+| Meeting brows, long lashes, small hands | Cornelia de Lange |
+| Broad thumbs and great toes | Rubinstein-Taybi |
+| Full lips, stellate iris, friendly | Williams |
+| Wide-set eyes, low ears, broad neck | Noonan |
+| Long face, large ears, loose joints | Fragile X |
+| High forehead, down-slant, long chin | Sotos |
+| Uplifted ear lobes, wide eyes | Mowat-Wilson |
+| Small ears, coloboma, facial palsy | CHARGE |
+| Triangular face, small, asymmetry | Silver-Russell |
+| Nasal voice, narrow eyes, long fingers | 22q11.2 deletion |
+## X
+### How well do face tools work?
+A German clinic used Face2Gene in 226 people referred for delay or a possible syndrome. The right diagnosis was in the top 30 suggestions for 18.6%, or 21.2% with clinical features added. When the condition was in the tool’s library, it was in the top 30 for 69%. So a list without the diagnosis does not exclude it.
+### Worked example: from feature to diagnosis
+Broad, angled thumbs are very rare, say 1 in 10,000 children. About 9 in 10 people with Rubinstein-Taybi syndrome have broad thumbs. The syndrome affects 1 in 100,000. In a million children there are 10 with the syndrome, 9 of them with the sign, and about 100 others with the sign. So the sign alone gives about 9 in 109, or 8%. Add delay, small head and grimacing smile, and it becomes likely.
+### Recurrence with no diagnosis
+Range: under 1% (new variant) to 25% (recessive). For several defects with delay, about 5% is often used. State that it is an average.
+## D
+- Family likeness.
+- Ancestry: descriptions come mostly from white European groups.
+- Prematurity, long time in special care, moulding at birth.
+- Alcohol, valproate and other exposures.
+- Muscle weakness: open mouth, long face.
+- Storage disease: features coarsen with time.
+- Treatment effects: steroids, phenytoin.
+## N
+Faces change. Many syndromes are clearest at 2 to 10 years. Noonan and Sotos are subtle in adults. Review at different ages.
+## M
+- Build a problem list. Treat what you find; do not wait for a name.
+- Agree a review date: 1 to 2 years in young children, or when new signs appear.
+- Reanalyse sequence data every 2 years or so.
+- Once diagnosed: use a condition checklist, link to a support group, and write to all teams.
+- If a label is wrong: write to everyone to remove it.
+## G
+- Ask permission: “May I look at your face and hands? I do this for everyone.”
+- Say “distinctive features” or name the feature. Never use “funny looking”, “FLK”, “coarse” in front of families without explaining, or animal or fantasy words.
+- Show parents what is lovely as well as what is unusual.
+- Discuss first what a diagnosis would mean to them.
+- Photographs: written consent, purpose, storage, who will see, right to withdraw. Do not upload to online tools without specific consent and local approval.
+- Be careful in front of older children and with adults who share the features.
+## P
+- Scan can show profile, jaw, ears, lips and hands, but many faces look normal before birth.
+- Known variant: CVS or PGT-M.
+- After a loss: photographs, X-rays, clinical genetics exam and DNA are of great value even if full post-mortem is declined.
+## Q
+? A child has low-set ears, a flat nasal bridge and thin lips. Is this a good search?
+= No. These are common and soft. Look for a rarer handle.
+? A face tool ranks Noonan syndrome first at a low score. The child has no other signs. What do you do?
+= Treat it as a suggestion. Examine again, look at the parents and test only if it fits.
+? Small jaw, tongue back and a U-shaped cleft: what do you call it?
+= Pierre Robin sequence. Then look for a cause, such as Stickler syndrome.
+? A baby has missing finger ends with ring marks. Is this inherited?
+= Probably amniotic bands. Recurrence is very low.
+? Parents ask, “Does he look abnormal?” What do you reply?
+= “He has some distinctive features that help us look for a reason.” Name them and explain.
+## W
+- Several defects in a newborn: check heart, airway, glucose, calcium.
+- Coarsening with loss of skills: urgent metabolic tests.
+- Do not write a syndrome name in the notes with only a guess behind it. Write “possible” and why.
+## S
+Unique, SWAN UK, Changing Faces, Contact.
+## R
+- [Karaschinsky 2026: face analysis in clinic](https://doi.org/10.1002/ajmg.a.70365)
+- [Elements of Morphology](https://elementsofmorphology.nih.gov/)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
