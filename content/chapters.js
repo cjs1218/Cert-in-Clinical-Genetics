@@ -2543,6 +2543,1374 @@ M ACE inhibitor from diagnosis in X-linked boys and recessive disease over about
 G X-linked: affected father, all daughters and no sons; mother, 1 in 2 of each child. About 10 to 15% new. Recessive: 1 in 4. Dominant: 1 in 2, variable. Avoid calling women “carriers”: they are affected and need follow-up. Test relatives before kidney donation.
 P Stop ACE inhibitors when pregnant. Watch blood pressure and protein. Prenatal testing and PGT are available.
 S Alport UK, Kidney Care UK.
+
+@craniofrontonasal-syndrome
+B EFNB1 at Xq13 helps cells sort at boundaries in the developing skull. Females have a mix of cells with and without the protein, which disrupts sorting more than a complete lack. This is why girls are more severely affected.
+H Head shape, eye spacing, nails, shoulder movement, breast shape, hernias. • Relatives with wide-set eyes.
+E Wide-set eyes, broad or split nasal tip, uneven face, thick wiry or curly hair, long ridges and splits in the nails, sloping shoulders, webbed neck, broad big toes and one small breast.
+I R100 (or R99 with synostosis). • Skull CT in the craniofacial unit. • Chest X-ray, echocardiogram and diaphragm if symptoms. • Eye examination.
+D Frontonasal dysplasia (ALX genes), Saethre-Chotzen syndrome, Greig syndrome, TCF12 synostosis and 22q11.2 deletion.
+N Learning is normal or mildly reduced. Coronal synostosis affects most females. Diaphragmatic hernia, uterine anomalies and scoliosis occur in some. Mosaic males can look like affected females.
+M Craniofacial unit: skull surgery in infancy, and orbit surgery later in childhood. • Watch skull pressure and vision. • Shoulder physiotherapy, spine and breast review.
+G X-linked with reversed severity. Affected woman: 1 in 2 of each child, daughters severe and sons mild. Affected man: all daughters severely affected, no sons. Many cases are new, mostly on the father’s X.
+P Carrier fathers need clear advice, as they may look near normal. Prenatal testing and PGT are possible.
+S Headlines Craniofacial Support.
+
+@spondylocostal-dysostosis
+B Somites form in rhythm, driven by Notch signals. DLL3 is the commonest recessive gene. TBX6 loss plus a common reduced-function copy on the other chromosome causes a milder form, seen in about 7 to 10% of congenital scoliosis.
+H Breathing at birth, hernias, family short trunk, related parents. • Diabetes in pregnancy.
+E Short neck and trunk with normal limbs, protruding belly, scoliosis, chest movement, groin hernias in boys, anus and digits.
+I Whole-spine X-ray: “pebble beach” vertebrae in DLL3 disease. • R104, and array for 16p11.2. • Lung function, kidney scan, echocardiogram and spinal MRI.
+D VACTERL association, Alagille syndrome, Klippel-Feil anomaly, spondylothoracic dysostosis (MESP2: crab-like ribs), Casamassima-Morton-Nance syndrome and diabetic embryopathy.
+N DLL3: scoliosis is often mild and stable, with normal learning. Spondylothoracic disease has up to about a third to a half infant mortality from lung restriction. Survivors have restricted lungs for life.
+M Neonatal breathing support and chest infection prevention. • Spinal team review through growth, with growing rods in selected children. • Hernia repair. • Lung function yearly.
+G Mostly autosomal recessive, 1 in 4. TBX6: each child’s risk depends on both parents’ copies. HES7 and MESP2 recessive. Dominant TBX6 families exist. An isolated single vertebral defect has a low recurrence.
+P Disorganised spine and fused ribs may be seen from about 13 to 20 weeks. Prenatal testing by known variant.
+S Scoliosis Support and Research (UK), Contact.
+
+@apert-syndrome
+B Two neighbouring FGFR2 variants cause over 98%. They increase binding of growth factor. p.Ser252Trp gives more cleft palate; p.Pro253Arg gives more severe hands and feet. Birth prevalence is about 1 in 65,000 to 100,000.
+H Paternal age, breathing, feeding, snoring, sleep, hearing, vision, development.
+E Tall, short skull, flat midface, prominent eyes, high narrow palate, complete joining of fingers 2 to 4 with one nail, joined toes, stiff elbows and shoulders, later severe acne.
+I R23. • Skull, brain and neck imaging. • Sleep study. • Eye, hearing and heart checks. • Hand and foot X-rays.
+D Crouzon, Pfeiffer, Saethre-Chotzen and Carpenter (RAB23) syndromes, and TCF12 synostosis.
+N Learning ranges from normal to moderate disability; brain differences and raised pressure contribute. Sleep apnoea is common. About 5 to 10% have heart or kidney defects. Finger and neck bones fuse with age.
+M One of the four English craniofacial units from birth. • Skull vault surgery in the first year, midface advancement later. • Hand surgery from the first year to separate digits. • Protect eyes, treat sleep apnoea and glue ear. • Acne treatment, including isotretinoin with contraception.
+G Autosomal dominant. Nearly all new, on the father’s chromosome: under 1% recurrence. An affected person: 1 in 2.
+P Skull shape and mitten hands may be seen from about 20 weeks. NIPD (R306) or amniocentesis. Plan the birth for airway needs.
+S Headlines Craniofacial Support, Changing Faces.
+
+@crouzon-syndrome
+B Variants in FGFR2, mostly affecting cysteines in the IgIII loop, switch the receptor on. It affects about 1 in 25,000 to 60,000. FGFR3 p.Ala391Glu causes the form with acanthosis nigricans.
+H Head shape, headache, vision, snoring, hearing. • Parents’ photographs. • Skin darkening in childhood.
+E Shallow orbits with prominent eyes, small midface, beaked nose, underbite, normal hands and feet. Neck, armpits and skin folds for thick dark patches.
+I R99. • Skull and brain imaging. • Papilloedema check, sleep study and hearing test. • Neck X-ray for fused vertebrae. • Heart scan is not routine.
+D Pfeiffer syndrome (broad thumbs), Apert and Muenke syndromes, isolated coronal synostosis, and ERF-related synostosis (later onset).
+N Synostosis can progress after birth, so an early normal head shape does not exclude it. Raised skull pressure affects about half or more if untreated. Hydrocephalus and Chiari malformation affect a quarter or more. Learning is normal in most.
+M Craniofacial unit follow-up to adult life. • Skull expansion, then midface surgery. • Eye surface protection. • Hearing and airway care.
+G Autosomal dominant, 1 in 2, full penetrance but wide variation. About a third to a half are new, with a paternal age effect. Examine parents closely, as mild cases are missed.
+P Seldom seen on scan. NIPD (R307) for the FGFR3 form, or invasive testing by known variant. PGT is available.
+S Headlines Craniofacial Support.
+
+@muenke-syndrome
+B One variant, FGFR3 p.Pro250Arg, causes all cases. It accounts for about 8% of craniosynostosis and up to a quarter of coronal cases. Birth prevalence is about 1 in 30,000.
+H Head shape, hearing, seizures, behaviour, attention. • Parents’ head shape and hearing.
+E One- or two-sided flat forehead, mild wide-set eyes, ptosis, broad big toes, short fingers. Some have only a large head or no signs.
+I R99 in every child with coronal synostosis. • Hearing test: low to mid-frequency loss. • Hand and foot X-ray: thimble-shaped middle bones, cone epiphyses, fused wrist or ankle bones. • MRI if seizures.
+D Saethre-Chotzen syndrome, TCF12 synostosis, isolated coronal synostosis, and positional flattening.
+N Hearing loss affects 30 to 70% depending on age. Learning difficulty affects about a third, usually mild. Seizures occur in about 20%. Males tend to be less severely affected in the skull. Second operations are more often needed than in isolated synostosis.
+M Craniofacial unit care. • Hearing test yearly in childhood, even if the newborn screen was clear. • Development and behaviour support. • Eye review for squint.
+G Autosomal dominant, 1 in 2. Penetrance for synostosis is about 85% in females and 75% or less in males. Test both parents, since a well parent may carry it. New variants arise on the father’s copy.
+P NIPD or invasive testing is possible, but severity cannot be predicted.
+S Headlines Craniofacial Support.
+
+@pfeiffer-syndrome
+B FGFR2 causes about 95%, and FGFR1 p.Pro252Arg the rest, with milder disease. Incidence is about 1 in 100,000. Types 2 and 3 are linked to variants such as p.Trp290Cys, p.Tyr340Cys and p.Ser351Cys.
+H Breathing, feeding, vision, hearing, development. • Family broad thumbs or toes.
+E Thumbs and big toes: broad and turned away from the other digits. Partial webbing, eye bulging, midface, elbows (fused in severe types), skull shape and tailbone.
+I R99. • Airway assessment, including the windpipe, which can be a solid cartilage sleeve. • Skull, brain and neck imaging. • Eye and hearing checks.
+D Crouzon, Apert, Muenke, Jackson-Weiss, Saethre-Chotzen and Rubinstein-Taybi syndromes.
+N Type 1: normal or near-normal learning and life span. Types 2 and 3: high infant mortality from airway and brain complications, though intensive care has improved survival, and learning varies widely.
+M Neonatal airway plan and early tracheostomy if needed. • Shunt for hydrocephalus, skull expansion, midface surgery. • Urgent eye cover if lids do not close. • Hearing care and hand surgery.
+G Type 1: autosomal dominant, 1 in 2. Types 2 and 3: nearly always new, under 1% recurrence, linked to older fathers.
+P Cloverleaf skull and bulging eyes may be seen on scan. Plan birth where airway help is at hand. Prenatal testing by known variant.
+S Headlines Craniofacial Support.
+
+@saethre-chotzen-syndrome
+B TWIST1 holds sutures open. Loss of one copy by variant or 7p21 deletion causes the syndrome. Birth prevalence is about 1 in 25,000 to 50,000. TCF12 encodes its partner protein and gives a similar, milder picture.
+H Head shape, eyelids, hearing, headache. • Parents’ faces, fingers and hairlines. • Breast cancer in older female relatives has been suggested but not proven.
+E Uneven face, low front hairline, ptosis, deviated nose, small ears with a prominent fold, webbing between fingers 2 and 3, broad big toe that may be split or bent outwards.
+I R99, including copy number. • Array if there is delay. • Hearing, eye and neck checks. • Skull imaging in the craniofacial unit.
+D Muenke syndrome, TCF12, isolated coronal synostosis, Robinow-Sorauf type, EFNB1 disease and Baller-Gerold syndrome.
+N Learning is normal unless there is a large deletion. Raised skull pressure can return after surgery in up to about 40%, so long follow-up matters. Some people have no synostosis.
+M Skull surgery in the first year. • Yearly pressure and eye checks in childhood. • Lid surgery if vision is blocked. • Hearing and dental care. • Breast screening as for the general population unless guidance changes.
+G Autosomal dominant, 1 in 2, near full penetrance for some sign. Often inherited from a parent with subtle signs, so test parents. TCF12: over half of carriers have no signs.
+P Prenatal testing is possible but rarely asked for.
+S Headlines Craniofacial Support.
+
+@van-der-woude-syndrome
+B IRF6 controls growth of the skin and mouth lining. Van der Woude syndrome accounts for about 2% of all clefts, making it the commonest single-gene cause. It affects about 1 in 35,000 to 100,000. GRHL3 causes a few families.
+H Lip pits removed in childhood, clefts, missing teeth. • Webs behind the knees. • Relatives with clefts of any kind.
+E Paired lower lip pits or small mounds, which may be faint. Lip, palate and uvula. Knees, genitals, toenails (pyramid of skin on the big toe) and digits.
+I R27 or targeted IRF6 testing through the genetics laboratory. • Dental X-ray. • Hearing test with cleft palate.
+D Isolated cleft, popliteal pterygium syndrome, Kabuki syndrome (lip pits in a few), branchio-oculo-facial syndrome (TFAP2A), and oral-facial-digital syndrome.
+N Learning and life span are normal. About 85% have lip pits, about half a cleft, and 10 to 20% or more missing teeth. Healing after cleft surgery may be poorer.
+M Cleft team from birth. • Remove pits for appearance or leakage. • Speech, hearing and dental care.
+G Autosomal dominant, 1 in 2, with about 90% or more penetrance. Risk of a cleft is therefore about 1 in 4. Cleft lip and cleft palate can both occur in one family: a strong clue. Examine the lips of all relatives.
+P Detailed scan for cleft lip. Cleft palate alone is usually missed. Folic acid as for other cleft families.
+S CLAPA.
+
+@cleidocranial-dysplasia
+B RUNX2 is the master switch for bone-forming cells. Loss of one copy delays bone made directly in membrane. Prevalence is about 1 in 1,000,000 by reports, but is likely much higher. Variants are found in 60 to 70% or more.
+H Late closure of the soft spot, retained baby teeth, many dental operations, sinus and ear infections, fractures.
+E Shoulders that meet in front, sloping narrow chest, broad forehead with a groove, wide-set eyes, short stature, soft spot and extra teeth.
+I X-ray of skull (Wormian bones), chest, pelvis (wide pubic gap) and hands. • Dental panoramic X-ray. • R104 with copy number. • Bone density in teenagers, and hearing test.
+D Pyknodysostosis (dense bones), hypophosphatasia, Crane-Heise syndrome, CDAGS syndrome, isolated parietal foramina (MSX2, ALX4) and Yunis-Varon syndrome.
+N Normal life span and learning. Average height is about 3 to 6 cm or more below family. Teeth are the main lifelong problem. Osteoporosis and scoliosis occur in some.
+M Dental team from about 5, with planned removal of baby and extra teeth and guided eruption. • Hearing and sinus care. • Helmet for high-risk play if the skull gap is large. • Calcium, vitamin D and bone treatment as needed. • Anaesthetic review of jaw and spine.
+G Autosomal dominant, 1 in 2, with full penetrance and variable signs. About a third to a half are new. X-ray parents’ chests if unsure.
+P Short collarbones may be seen on scan. Women may have a narrow pelvis, so caesarean birth is more common.
+S Contact, Gene People.
+
+@extra-teeth
+B Extra teeth occur in about 1 to 4% of people, mostly a single tooth at the front of the upper jaw. Several extra teeth without an obvious cause are uncommon and need a wider look.
+H Number and place, late eruption, previous removals. • Family bowel cancer, polyps, jaw lumps, collarbone or skull problems.
+E Mouth, collarbones, forehead, hair, nose shape, fingers and skin. Jaw or skull lumps (osteomas) and skin cysts suggest familial adenomatous polyposis.
+I Dental panoramic X-ray. • R104 if cleidocranial dysplasia is likely. • R414 or bowel examination if there are polyposis signs. • No gene test for a single extra tooth.
+D Cleidocranial dysplasia, familial adenomatous polyposis, trichorhinophalangeal syndrome (TRPS1), Nance-Horan syndrome in boys with cataract, oral-facial-digital syndrome, and IL11RA craniosynostosis.
+N Extra teeth can block or crowd others and form cysts. Outlook depends on any syndrome.
+M Watch or remove, by the dental team. • Treat the wider condition.
+G Isolated: some families show dominant inheritance with skipped generations, without a gene test. Syndromes: by gene, mostly 1 in 2.
+P Not relevant before birth.
+S British Dental Association patient information, Polyposis UK if relevant.
+
+@dentinogenesis-imperfecta
+B DSPP makes the main non-collagen proteins of dentine. It causes types II and III and dentine dysplasia type II. Type I is part of osteogenesis imperfecta. Isolated disease affects about 1 in 6,000 to 8,000.
+H Tooth colour since eruption, chipping, wear, abscesses. • Fractures, hearing loss, joint laxity, height. • Relatives with crowns or dentures when young.
+E Amber or blue-grey teeth, worn enamel. Sclerae, height, spine, joints and hearing.
+I Dental X-ray: bulb-shaped crowns, short roots and closed pulp chambers. • R102 if bone signs. • DSPP through R27 or R67, depending on the picture. • Hearing test.
+D Osteogenesis imperfecta, amelogenesis imperfecta, tetracycline staining, porphyria, dentine dysplasia type I (SMOC2, VPS4B) and Ehlers-Danlos syndrome.
+N Baby teeth are usually worse than adult teeth. Without care, teeth can wear to the gum. Some DSPP variants add progressive high-frequency deafness. Life span is normal.
+M Full cover of back teeth soon after eruption, in baby and adult teeth. • Good hygiene, fluoride. • Implants after growth. • Avoid bleaching and heavy bite forces.
+G Autosomal dominant, 1 in 2, with near full penetrance. New variants are uncommon, so ask about the parents’ teeth. If osteogenesis imperfecta is the cause, counsel for that.
+P No prenatal concern in isolated disease. Dental care is safe in pregnancy.
+S Brittle Bone Society if osteogenesis imperfecta.
+
+@tooth-eruption-root-and-early-loss-disorders
+B Three causes should be known. PTH1R loss stops eruption. ALPL (hypophosphatasia) weakens the layer that holds roots. CTSC (Papillon-Lefèvre) impairs neutrophil enzymes, so gums break down.
+H Age when each tooth came or fell, with or without root. • Fractures, foot pain, seizures in infancy, skin of palms and soles, infections. • Failed brace treatment.
+E Open bite at the back, loose teeth, gums, palms, soles, limbs and height.
+I Dental X-ray. • Alkaline phosphatase by age and sex, with vitamin B6 (raised in hypophosphatasia). • R104. • R166 for thick palms. • Blood count for neutropenia.
+D Rickets, cleidocranial dysplasia, neutropenia, leukocyte adhesion deficiency, Chédiak-Higashi syndrome, Langerhans cell disease, periodontal Ehlers-Danlos syndrome (C1R, C1S) and Singleton-Merten syndrome.
+N PTH1R: all teeth behind the first affected one fail. Hypophosphatasia ranges from lethal at birth to tooth loss only. Papillon-Lefèvre: baby teeth lost by 4 to 5 and adult teeth by the mid teens without care.
+M PTH1R: no braces; build-ups or implants. • Hypophosphatasia: asfotase alfa for paediatric-onset disease under specialist criteria; avoid bisphosphonates. • Papillon-Lefèvre: antibiotics, hygiene, planned extractions and retinoids.
+G PTH1R: autosomal dominant, 1 in 2, variable. ALPL: severe forms recessive (1 in 4), mild forms often dominant with low penetrance. CTSC: recessive, 1 in 4.
+P Severe hypophosphatasia: under-mineralised bones on scan. Some babies with bowed limbs have mild disease, so test before giving a poor outlook.
+S Soft Bones UK.
+
+@klippel-feil-anomaly
+B Neck vertebrae fail to separate at weeks 3 to 8. It affects about 1 in 40,000, and more on scans done for other reasons. GDF6 and GDF3 (dominant) and MEOX1 and RIPPLY2 (recessive) explain a few families.
+H Neck pain, tingling, weakness, headache, hearing, mirror movements. • Alcohol in pregnancy. • Urinary infections.
+E Neck length, hairline, movement (all three signs in under half), high shoulder blade (Sprengel), scoliosis, face, ears, palate, hands and reflexes.
+I Neck X-ray in flexion and extension. • MRI of cord and skull base. • Kidney scan, hearing test and echocardiogram. • R104 if several levels, familial or syndromic.
+D Goldenhar spectrum, Wildervanck syndrome (deafness and Duane eye movement), MURCS association, 22q11.2 deletion, Noonan syndrome, fibrodysplasia ossificans progressiva (big toes), NOG disorders and fetal alcohol spectrum disorder.
+N Many have no symptoms. Discs next to fused levels wear early. Neurological injury from minor trauma is a risk with fusion near the skull or unstable gaps. Kidney anomalies affect about a third; deafness about 30%.
+M Advise on contact sport, diving and trampolines by scan findings. • Anaesthetic alert. • Surgery for instability or cord pressure. • Hearing, kidney and spine follow-up.
+G Isolated: low, about 1% or less. Dominant GDF6 and GDF3 have low penetrance. Recessive types: 1 in 4. Examine and, if symptoms, X-ray relatives.
+P Plan anaesthesia before birth in affected women.
+S Klippel-Feil Syndrome Alliance, Contact.
+
+@osteopetrosis
+B Bone-clearing cells (osteoclasts) are absent or cannot make acid. Severe recessive disease affects about 1 in 250,000 births, and TCIRG1 causes about half. Adult CLCN7 disease (Albers-Schönberg) affects about 1 in 20,000.
+H Infant: poor vision, fits (low calcium), stuffy nose, bruising, infections. • Adult: fractures, jaw infection, back pain, hearing. • Related parents.
+E Head size, eye movements, optic discs, liver and spleen, pallor, facial nerve, teeth and limb shape.
+I X-rays: dense bone, “bone within bone”, sandwich vertebrae. • Blood count, film, calcium, PTH, CK-BB. • R104. • Visual evoked potentials. • MRI of brain. • Blood gas for CA2.
+D Pyknodysostosis (CTSK), sclerosteosis, Camurati-Engelmann disease, osteopoikilosis, melorheostosis, vitamin D excess, fluoride and leukaemia.
+N Severe type: death by 10 without transplant, mostly from marrow failure. Blindness can occur in the first months. OSTM1 and some CLCN7 disease adds fatal brain degeneration. Adult type: 20 to 40% never have symptoms.
+M Severe: urgent referral for transplant, ideally before 3 months to save sight. • Not for OSTM1 or TNFSF11 disease. • Watch for high calcium after transplant. • Adult: expert fracture care, dental hygiene, no jaw surgery unless needed, hearing and vision checks.
+G Severe: recessive, 1 in 4. Adult CLCN7: dominant, 1 in 2, about 60 to 80% penetrance. IKBKG type is X-linked with immune deficiency.
+P Prenatal testing with known variants allows transplant planning. X-ray and scan are unreliable before birth.
+S Osteopetrosis Support Trust.
+
+@thanatophoric-dysplasia
+B This is the commonest lethal skeletal dysplasia, at about 1 in 20,000 to 50,000 births. FGFR3 variants strongly activate the receptor. Type 1 has several variants (p.Arg248Cys is commonest). Type 2 is always p.Lys650Glu.
+H Scan dates and findings, excess fluid, paternal age. • Parents’ height is normal.
+E Very short limbs with skin folds, trident hands, narrow bell-shaped chest, large head, low nasal bridge and bulging eyes.
+I X-ray: curved “telephone receiver” femurs (type 1), straight femurs with cloverleaf skull (type 2), very flat vertebrae. • R25, or R21 or R309 before birth.
+D Homozygous achondroplasia, achondrogenesis, SADDAN, campomelic dysplasia, osteogenesis imperfecta type II, short rib dysplasias and severe hypophosphatasia.
+N Most die within hours or days from small lungs and brainstem compression. A few have survived for years with ventilation, with profound disability. SADDAN (p.Lys650Met) allows longer survival.
+M Shared birth plan centred on comfort. • Avoid caesarean for fetal reasons unless parents choose active care. • Head drainage may be needed for delivery in rare cases. • Bereavement support, photographs and post-mortem X-rays.
+G Autosomal dominant, always new. Recurrence under 1%. Germline mosaicism is theoretically possible, so offer testing in a later pregnancy for reassurance.
+P Femurs are short from 12 to 14 weeks, with small chest and temporal lobe folds. NIPD (R309) is reliable when the scan fits.
+S Antenatal Results and Choices.
+
+@campomelic-dysplasia
+B SOX9 is needed for cartilage and testis formation. Variants and deletions within the gene cause severe disease; rearrangements up to 1 Mb upstream cause milder disease or isolated Robin sequence. Incidence is about 1 in 40,000 to 80,000 births or rarer.
+H Scan of bowed legs, NIPT or karyotype sex that differs from the genitals, breathing at birth. • Parents with short stature, bent legs or cleft.
+E Bent shins and thighs with dimples, large head, flat face, small jaw, cleft palate, narrow chest, dislocated hips, talipes and genitals.
+I X-rays: small shoulder blades, 11 ribs, missing pedicles in the chest spine, narrow iliac wings. • Karyotype. • R104 or R21, with array. • R146 if sex differs. • Airway endoscopy.
+D Osteogenesis imperfecta, hypophosphatasia, Stüve-Wiedemann syndrome, Cumming syndrome, diastrophic dysplasia and thanatophoric dysplasia. About 10% have straight limbs.
+N Most die in the first year from soft airways and small lungs. Survivors have normal or mildly reduced learning, scoliosis that worsens, deafness and short stature. About three quarters of 46,XY babies have female or unclear genitals.
+M Airway support, often tracheostomy. • Neck spine check before anaesthesia. • Remove dysgenetic gonads in 46,XY, because of tumour risk. • Spine, hip, hearing and cleft care.
+G Autosomal dominant, usually new. Recurrence about 2 to 5%, allowing for mosaicism. Examine and X-ray parents if mild signs. Balanced translocations near SOX9 can be passed on.
+P Bowed femurs and tibias, small chest and sex mismatch at 18 to 20 weeks. Offer testing in later pregnancies.
+S Contact, Antenatal Results and Choices.
+
+@other-bent-bone-disorders
+B Bent long bones before birth have over 40 causes. Most common are osteogenesis imperfecta, thanatophoric and campomelic dysplasia, and hypophosphatasia. Stüve-Wiedemann syndrome (LIFR) is commoner in Gulf Arab families.
+H Scan findings, fractures, fever, choking, sweating. • Related parents, early tooth loss or stress fractures in parents.
+E Which bones, symmetry, dimples, contractures, tongue without papillae, tears, blue sclerae, skull softness and chest size.
+I Full X-ray survey. • Alkaline phosphatase, calcium, phosphate, vitamin B6. • Parents’ alkaline phosphatase. • R104 or R102.
+D Campomelic and thanatophoric dysplasia, Antley-Bixler syndrome (POR), kyphomelic dysplasia, Schwartz-Jampel syndrome, rickets and pressure in the womb.
+N Stüve-Wiedemann: many die in infancy from fever and aspiration, but survivors improve after 2 with worsening bowing. Severe hypophosphatasia: lethal without enzyme treatment. Isolated mild bowing often straightens.
+M Hypophosphatasia: asfotase alfa as an emergency. • Stüve-Wiedemann: temperature control, tube feeding, eye lubrication, and anaesthetic care for high temperature. • Orthopaedic care after 5.
+G LIFR and severe ALPL: autosomal recessive, 1 in 4. Dominant ALPL disease can cause bowing before birth with good outcome. Osteogenesis imperfecta: by gene.
+P Refer to fetal medicine with skeletal dysplasia expertise. Rapid sequencing (R21) helps, as outlook differs so much.
+S Soft Bones UK, Brittle Bone Society.
+
+@chondrodysplasia-punctata-brachytelephalangic
+B ARSL (once ARSE) at Xp22.3 is an enzyme blocked by warfarin, which explains the shared picture. It affects about 1 in 500,000 males. Similar findings follow maternal vitamin K lack or autoimmune disease.
+H Mother’s lupus, severe vomiting, bowel disease, warfarin or phenytoin. • Breathing through the nose, feeding, hearing. • Affected males on the mother’s side.
+E Very flat nose with groove at the sides, short finger ends, short stature, breathing sounds, reflexes and tone.
+I X-ray in the first months: stippling fades by 2 to 3 years. • R104. • Array for Xp22.3 deletion. • Neck MRI. • Maternal antibodies (anti-Ro, La, RNP). • Very long chain fatty acids and sterols to exclude other types.
+D Warfarin embryopathy, rhizomelic type (PEX7), Conradi-Hünermann syndrome, X-linked EBP or NSDHL disease, Keutel syndrome (MGP) and trisomies.
+N Mostly mild, with improving looks and normal life span. A minority have severe airway narrowing or cord compression. Learning is normal unless there is a larger Xp deletion, which can add ichthyosis, ADHD and Kallmann syndrome.
+M Nasal airway support and ENT review. • Neck stability care and anaesthetic alert. • Hearing checks. • Spine and growth review.
+G X-linked recessive. Test the mother: sons 1 in 2. If the mother’s illness or drug is the cause, recurrence depends on exposure.
+P Flat midface (Binder profile) and stippling on scan. Check the mother for lupus, vitamin K problems and drugs.
+S Contact.
+
+@conradi-hunermann-syndrome
+B EBP makes a step in cholesterol synthesis. In females, X-inactivation produces a patchwork. Incidence is about 1 in 100,000 to 400,000.
+H Newborn red scaly skin, eyes, uneven legs, hair. • Mother with patchy hair loss, short stature, cataract or miscarriages.
+E Scale along Blaschko lines, later pitted follicles and whorls of pale or dark skin. Patchy scarring hair loss. Limb lengths, spine, eyes and extra fingers.
+I X-rays before 1 year for uneven stippling. • Plasma sterols: raised 8-dehydrocholesterol and 8(9)-cholestenol. • EBP testing (R104 or R165). • Eye examination.
+D CHILD syndrome (NSDHL: one-sided), incontinentia pigmenti, rhizomelic and brachytelephalangic types, warfarin embryopathy and maternal lupus.
+N Skin improves in the first year. Cataract affects about two thirds, often in one sector. Scoliosis can be severe. Learning and life span are normal in females. Severity varies greatly within a family, often milder in mothers.
+M Emollients and infection care in the newborn. • Early cataract surgery if needed. • Leg length and spine care with surgery. • Joint and hip review.
+G X-linked dominant. Affected mother: 1/3 affected daughters, 1/3 clear daughters and 1/3 clear sons at birth. New variants are common, and germline mosaicism is reported. Affected boys are usually mosaic or 47,XXY; mild variants cause a separate disorder with learning disability in males.
+P Raised miscarriage of males. Uneven limbs and stippling may be seen. Prenatal testing by known variant.
+S Contact, Ichthyosis Support Group.
+
+@type-ii-and-xi-collagen-disorders
+B Type II collagen builds cartilage, the vitreous and inner ear. Glycine substitutions in COL2A1 spoil the triple helix, giving short trunk dysplasias. Null variants halve the amount, giving Stickler syndrome. COL11A2 is not in the eye, so sight is spared.
+H Birth length, cleft, breathing, sight, hearing, hip and back pain, walking. • Retinal detachment and early joint replacement in relatives.
+E Short trunk and neck, barrel chest, flat face, cleft or bifid uvula, normal hands (in SEDC), waddling gait, reflexes, joint range and eyes.
+I X-rays: pear-shaped vertebrae, late ossification of hips and pubis. • R104, or R45 for Stickler. • Neck in flexion and extension, or MRI. • Eye and hearing tests.
+D Morquio syndrome, pseudoachondroplasia (COMP), TRPV4 disorders, multiple epiphyseal dysplasia, X-linked SED (TRAPPC2: boys, no eye disease), Larsen syndrome.
+N Range by severity: achondrogenesis type 2 and hypochondrogenesis (lethal), SEDC (adult height about 90 to 130 cm), Kniest dysplasia (stiff joints, short trunk), Strudwick type, Stickler and early arthritis. Learning is normal.
+M Neck instability: check before any anaesthetic and at walking. Fuse if unstable. • Retina: yearly review, and preventive treatment discussed. • Hips, knees and spine surgery. • Hearing and cleft care. • Avoid contact sport.
+G Autosomal dominant, 1 in 2. New severe variants: about 1 to 5% through mosaicism; a mosaic parent may be mildly short. Fibrochondrogenesis (COL11A1) and OSMED (COL11A2) can be recessive, 1 in 4.
+P Short limbs and trunk with swelling in lethal types from 12 to 16 weeks. Use R21 before birth, as FGFR3 tests will be clear.
+S Little People UK, Stickler Syndrome UK, Restricted Growth Association.
+
+@filamin-a-bone-disorders
+B FLNA at Xq28 links the cell skeleton to its membrane. Gain of function clusters in certain domains and causes bone disease. Loss of function causes periventricular heterotopia with heart valve and vessel disease.
+H Hearing, cleft, breathing, bowel and urinary problems, joint stiffness. • Boys lost before or after birth. • Pattern on the mother’s side.
+E Bony ridge over the eyes, wide-set eyes, broad nasal root, small jaw, few teeth, short broad thumbs and big toes (OPD1), overlapping fingers (OPD2), contractures, bowed legs.
+I X-rays: dense skull base, wavy ribs, bowed bones. • R104. • Hearing test. • Kidney scan, echocardiogram and airway review.
+D Larsen syndrome (FLNB), craniometaphyseal dysplasia, frontometaphyseal type 2 (MAP3K7), Antley-Bixler syndrome, trisomy 18 and Yunis-Varon syndrome.
+N OPD1: mild, normal life span. OPD2: boys often die in infancy from small chest. Frontometaphyseal dysplasia: progressive contractures and airway narrowing. Melnick-Needles: women with short stature and lung restriction; males die before or soon after birth.
+M Hearing aids or ear surgery. • Watch airway and difficult intubation. • Kidney drainage if blocked. • Spine and hand care. • Overnight breathing support in Melnick-Needles.
+G X-linked. Affected mother: 1 in 2 of each child, with sons more severely affected. Affected man with OPD1: all daughters. Melnick-Needles: 1/3 affected daughters among live births.
+P OPD2 and Melnick-Needles males: small chest, bent limbs, exomphalos. Prenatal testing by known variant.
+S Contact, Unique.
+
+@larsen-syndrome-flnb
+B Missense variants in FLNB disturb cartilage cells and joints. Incidence is about 1 in 100,000. Loss of both copies causes spondylocarpotarsal synostosis, a different condition.
+H Dislocations at birth, breathing noises, cleft, hearing, weakness or loss of walking. • Relatives with club foot, short stature or dislocated joints.
+E Prominent forehead, flat midface, wide-set eyes, broad finger tips, stiff or dislocated large joints, talipes, spine, reflexes.
+I X-ray of the neck early, plus MRI if curved or unstable. • Hands and feet: extra carpal bones, double heel bone. • R104. • Hearing and airway tests.
+D CHST3 (recessive, no extra finger width), B4GALT7 and other linker disorders common on Réunion, Desbuquois dysplasia (CANT1), arthrogryposis, Ehlers-Danlos syndromes, and otopalatodigital syndrome.
+N Learning and life span are normal in most. Neck kyphosis affects about half and can cause paralysis or death. Early arthritis is common. Atelosteogenesis I and III, from other FLNB variants, are often lethal.
+M Neck surgery before damage occurs. • Anaesthetic alert for neck and soft airway. • Serial casts and staged joint surgery. • Hearing and cleft care. • No forced neck movement.
+G Autosomal dominant, 1 in 2, full penetrance. Germline and somatic mosaicism explain some affected siblings with well parents, so quote about 1 to 5%. CHST3: 1 in 4.
+P Hyperextended knees, dislocations and talipes on scan. Support the baby’s neck at birth.
+S STEPS, Contact.
+
+@multiple-synostoses-and-nog-disorders
+B Noggin blocks bone growth signals where joints should form. Loss of one copy leaves joints fused. The same gene causes isolated stapes fixation, fused finger joints, tarsal-carpal fusion and brachydactyly type B2.
+H Stiff fingers since birth with no swelling, progressive deafness, foot pain, neck stiffness, long sight.
+E Smooth skin over finger joints with no creases, limited bending, short ends of fingers, slim nose with narrow nostrils, elbow and neck movement, broad thumbs.
+I X-rays of hands, feet, elbows and spine. • Audiogram showing conductive loss. • R104, or R67 if deafness leads. • Eye refraction.
+D Diastrophic dysplasia, Apert syndrome, arthrogryposis, juvenile arthritis, Klippel-Feil anomaly, fibrodysplasia ossificans progressiva, spondylocarpotarsal synostosis and otosclerosis.
+N Joint fusion progresses through childhood. Hearing loss usually starts in childhood. Learning and life span are normal. Function is often better than X-rays suggest.
+M Stapes surgery usually improves hearing, though bone may regrow. • Hearing aids as an alternative. • Footwear and foot surgery if painful. • Surgery to move fused finger joints rarely helps. • Neck advice.
+G Autosomal dominant, 1 in 2, with high penetrance and variable signs. New variants occur. Relatives thought to have “otosclerosis” may be affected.
+P Not usually requested.
+S National Deaf Children’s Society, RNID.
+
+@multiple-osteochondromas
+B EXT1 and EXT2 build heparan sulfate chains. A second hit in growth plate cells creates cartilage-capped outgrowths. It affects about 1 in 50,000. EXT1 disease (about 60 to 70%) tends to be more severe.
+H Age at first lump, pain, tingling, vessel problems, clicking joints, leg length. • Relatives with lumps or bone cancer. • New pain or growth after skeletal maturity.
+E Lumps near knees, ankles, shoulders, wrists, ribs and shoulder blades. Forearm and ankle alignment, knock knees, height, nerves and pulses.
+I X-ray of symptomatic areas. • R390 with copy number. • MRI for cap thickness (over 2 cm in an adult is worrying) and for spine if neurological signs.
+D Langer-Giedion syndrome (8q24 deletion with TRPS1), Potocki-Shaffer syndrome (11p11.2 deletion), metachondromatosis (PTPN11), Ollier disease and Maffucci syndrome (IDH1: not inherited).
+N Lumps appear by 5 in about half and by 12 in nearly all, and stop growing at maturity. Short stature is mild. Chronic pain is common. Chondrosarcoma risk is about 2 to 5%, mostly between 20 and 40, in pelvis, shoulder and spine.
+M Remove for pain, nerve or vessel pressure, or deformity. • Guided growth for limbs. • Consider one baseline MRI of the spine in childhood, and of the trunk after growth, by local practice. • Teach warning signs for life. • Any growth in an adult: urgent sarcoma referral.
+G Autosomal dominant, 1 in 2. Penetrance about 95%, near 100% in males. About 10% are new. No variant is found in 10 to 15%, often from mosaicism.
+P Pelvic lumps may affect birth. Prenatal testing is possible but rarely requested.
+S HME Support Group UK, Bone Cancer Research Trust.
+
+@proteus-syndrome
+B One mosaic variant, AKT1 p.Glu17Lys, drives overgrowth in some cells only. Fewer than 1 in 1 million people are affected. Many people told in the past that they had Proteus syndrome have a PIK3CA or PTEN condition.
+H Near normal at birth, then uneven, distorting growth from 6 to 18 months. • Clots, breathlessness, ovarian cysts, seizures.
+E Deep grooved “brain-like” thickening on the sole or palm, bone overgrowth, fatty excess and loss, linear naevi, vascular marks, spine and long narrow face.
+I Clinical criteria: mosaic, progressive and sporadic, plus specific signs. • R110 on fresh affected tissue, as blood is negative. • Skeletal X-rays, MRI, lung CT if breathless, D-dimer.
+D PIK3CA overgrowth (present at birth, less distorting), PTEN disease including mosaic second hit, NF1, Klippel-Trenaunay syndrome and hemihyperplasia.
+N Growth slows after adolescence. About a quarter die by 22, mostly from lung clots, often after surgery. Bullous lung disease and tumours (ovarian cystadenoma, meningioma, parotid) occur. Learning is normal in most.
+M Clot prevention for surgery, and urgent tests for chest pain or leg swelling. • Orthopaedic surgery to slow growth. • Skin and foot care. • Miransertib through trials or special access. • Psychological support. • National specialist clinic.
+G Not inherited: no increased risk to siblings or children. PTEN must be excluded, because that is 1 in 2.
+P No prenatal testing is needed. Pregnancy adds clot risk.
+S Proteus Syndrome Foundation UK.
+
+@missing-teeth-and-oligodontia
+B Missing one or a few teeth affects about 5 to 6% of people. Six or more missing (oligodontia) affects about 1 in 700. WNT10A is the commonest gene. MSX1 and PAX9 affect mainly premolars or molars.
+H Baby and adult teeth missing, late eruption, sweating, hair, nails, dry eyes, clefts. • Bowel polyps or cancer. • Chemotherapy or radiotherapy in childhood.
+E Tooth number and shape (cone or peg), hair, brows, skin, nails, palate, lips for pits, and hands.
+I Dental panoramic X-ray from about 9 to 10. • R163 for ectodermal signs. • R211 criteria for AXIN2 when there are polyps or bowel cancer. • Array if there is delay.
+D Hypohidrotic ectodermal dysplasia, Van der Woude syndrome, incontinentia pigmenti, Axenfeld-Rieger, Down, Ellis-van Creveld and Witkop (MSX1: nails) syndromes.
+N Stable: teeth do not appear later. Jaw bone thins where teeth are missing. AXIN2 families have raised polyp and bowel cancer risk, though figures come from few families.
+M Joint dental and orthodontic care: spacing, bridges, dentures, then implants after growth. • AXIN2: discuss bowel surveillance with a polyposis specialist. • Cooling advice if sweating is reduced.
+G Mostly autosomal dominant with variable signs: 1 in 2 to inherit. Two WNT10A variants cause more severe disease. EDA variants can cause missing teeth alone in males and carrier females.
+P Not usually relevant. Avoid leaving EDA disease unrecognised, as sons may overheat.
+S Ectodermal Dysplasia Society.
+
+@amelogenesis-imperfecta
+B Enamel is made once, so faults are permanent. Over 20 genes are known. It affects about 1 in 700 to 14,000 depending on the population. Patterns: thin (hypoplastic), soft (hypocalcified) or poorly matured.
+H All teeth in both sets, sensitivity, sight, seizures, kidney stones, nails, hearing. • Family pattern. • Exclude fluoride and early illness.
+E Colour, thickness, chipping, open bite, gum overgrowth. X-linked: vertical stripes in girls. Hair, nails, skin, eyes and height.
+I Dental X-ray. • R340. • Kidney ultrasound for FAM20A (enamel-renal syndrome). • Eye test with light sensitivity (CNNM4). • EEG if seizures (ROGDI).
+D Fluorosis, molar-incisor hypomineralisation, dentinogenesis imperfecta, coeliac disease, tricho-dento-osseous syndrome (DLX3), Heimler syndrome (PEX1, PEX6), junctional epidermolysis bullosa carriers and autoimmune polyglandular disease type 1.
+N Sensitivity, wear and appearance affect eating and confidence. The condition itself does not progress, but damage builds up.
+M Early referral to specialist children’s dentistry. • Sealants, composite, crowns, desensitising. • Orthodontic plan. • Address school teasing. • FAM20A: kidney team, with calcium and kidney function checks.
+G ENAM, FAM83H and DLX3: usually dominant, 1 in 2. MMP20, WDR72, FAM20A and CNNM4: recessive, 1 in 4. AMELX: X-linked; all daughters of an affected man.
+P Not relevant. Reassure that care has improved.
+S Amelogenesis imperfecta groups through Contact.
+
+@sturge-weber-syndrome
+B A mosaic GNAQ p.Arg183Gln variant in vessel cells affects face, brain covering and eye. GNA11 is a rare cause. It affects about 1 in 20,000 to 50,000. A facial birthmark alone, without high-risk pattern, is much commoner (about 1 in 300).
+H Seizures, usually before 1 year, often one-sided. • Headache, weakness after seizures, development, eye enlargement or watering.
+E Port-wine mark on the forehead (including any part of the upper lid or midline) carries most risk. Eye size, visual fields, limb strength, gum overgrowth and other birthmarks.
+I MRI with contrast after about 3 months if well, or at once if seizures; early scans can be falsely clear. • Eye pressure in the first weeks. • EEG. • Tissue testing (R327) in unclear cases.
+D Isolated port-wine mark, CM-AVM (RASA1), PIK3CA overgrowth, PHACE syndrome (haemangioma), Klippel-Trenaunay syndrome, and occipital calcification with coeliac disease.
+N Seizures affect about 75 to 90% of those with brain involvement. Onset before 1 and two-sided disease predict disability. Glaucoma affects 30 to 70%, with peaks in infancy and young adults. Growth hormone lack and low thyroid function are recognised.
+M Seizure rescue plan and early drug treatment. • Low-dose aspirin is used in some centres. • Refer for epilepsy surgery early if drugs fail. • Eye checks every few months, then yearly for life. • Pulsed dye laser. • Migraine and school support.
+G Not inherited. No raised risk to siblings or children. Explain that nothing in pregnancy caused it.
+P No prenatal testing. Pregnancy is usually uneventful.
+S Sturge-Weber UK.
+
+@klippel-trenaunay-syndrome
+B This slow-flow vascular condition is now part of the PIK3CA overgrowth spectrum. Incidence is about 1 in 20,000 to 100,000. Fast-flow lesions with a large limb suggest Parkes Weber syndrome instead.
+H Birthmark, swelling, pain, bleeding from skin or bowel, clots, infections, growth difference.
+E Map stain with sharp edges, side veins (lateral marginal vein), limb length and girth, feet, thrill or warmth (should be absent), blebs and pelvic signs.
+I Doppler ultrasound for flow and deep veins. • MRI with vein imaging. • Blood count, D-dimer, fibrinogen. • R110 on tissue; R326 if other vascular genes are likely. • Leg length X-ray.
+D Parkes Weber syndrome (RASA1), CLOVES, Proteus syndrome, Maffucci syndrome, venous malformation (TEK), lymphoedema, and Beckwith-Wiedemann spectrum.
+N Most live normal life spans. Clots affect about 10 to 40%, with lung clots after surgery. Pain, ulcers, cellulitis and bleeding are the main burdens. Wilms tumour risk is not clearly raised.
+M Compression garments and skin care. • Vascular anomalies team: laser, sclerotherapy, vein closure if deep veins work. • Clot prevention for surgery, flights and pregnancy. • Leg length treatment. • Sirolimus or alpelisib in severe disease.
+G Not inherited: no raised recurrence. A family history of small patches suggests RASA1 or EPHB4 instead.
+P Limb overgrowth may be seen on scan. In affected women, plan clot prevention and check for pelvic vessels before birth.
+S Klippel-Trenaunay support through the Birthmark Support Group.
+
+@glomuvenous-malformations
+B Loss of both GLMN copies in vessel wall cells leaves abnormal round “glomus” cells. One copy is lost in all cells, and a second change occurs locally. They make up about 5% of venous lesions seen in clinics.
+H Lumps from birth or puberty, new ones over time, pain with touch or cold. • Relatives with blue lumps.
+E Blue to purple raised, cobbled lesions on limbs, firm and only partly emptying, not swelling when low. Tender to press.
+I Usually clinical. • MRI for depth: limited to skin and fat. • Biopsy: glomus cells. • R326.
+D Venous malformation (TEK: soft, empties, sporadic), blue rubber bleb naevus (bowel bleeding, TEK double variants), NF1 glomus tumours under nails, Maffucci syndrome and haemangioma.
+N Benign. Lesions grow slowly and do not affect life span. Clotting is normal, unlike in large venous malformations.
+M No treatment if painless. • Surgery for small painful areas; sclerotherapy and laser help some. • Avoid tight compression. • Reassure about bowel and brain: they are not involved.
+G Autosomal dominant, 1 in 2 to inherit. Penetrance rises to about 93% by 20. Number and size vary widely in a family. One common founder variant is c.157_161del.
+P No special concerns.
+S Birthmark Support Group.
+
+@capillary-and-arteriovenous-malformation
+B RASA1 (type 1) and EPHB4 (type 2) control vessel growth through RAS. Together prevalence is at least 1 in 20,000 or commoner. A second hit in tissue explains scattered lesions.
+H Pink patches from birth or childhood, nosebleeds, headache, seizures, weakness, heart failure as a baby, limb growth. • Relatives with patches or brain bleeds.
+E Small round or oval pink-brown patches, often with a pale halo. Feel for warmth, listen for bruits. Lips and chest for telangiectases (EPHB4). Limb size, heart and neurology.
+I R326. • MRI of brain, with spine by local protocol, when a variant is confirmed. • Doppler of warm patches. • Echocardiogram if signs of high output.
+D Hereditary haemorrhagic telangiectasia, NF1 patches, Sturge-Weber syndrome, Klippel-Trenaunay syndrome, PTEN disease, and hereditary benign telangiectasia.
+N About 98% have patches. Fast-flow lesions affect about a third in type 1 and a fifth in type 2, mostly in brain, spine or limb, and usually present before 5. Parkes Weber syndrome affects about 8 to 12%.
+M Neurovascular team for brain or spine lesions. • Limb and heart follow-up. • Laser for patches gives mixed results. • Do not treat as HHT, though EPHB4 overlap may need lung review if signs.
+G Autosomal dominant, 1 in 2, penetrance about 90 to 95%. About a third are new. Test relatives with patches, and children early, because brain lesions show in infancy.
+P Severe EPHB4 disease can cause fetal swelling or vein of Galen malformation. Image affected women before pregnancy or by individual risk.
+S Butterfly AVM Charity.
+
+@primary-lymphoedema
+B Lymph vessels fail to form or work. It affects about 1 in 6,000 to 100,000 people by type. A gene is found in about 20 to 40%, depending on careful grouping. UK expertise is led from St George’s, London.
+H Age at onset, legs or arms or genitals, infections, warts, chest or belly fluid, development. • Family swelling, leukaemia, fetal swelling. • Travel to tropical areas.
+E Pattern of swelling, toe skin fold (Stemmer sign), veins, upslanting toenails, double lashes, ptosis, neck, face, head size and stature.
+I R136. • Karyotype in girls. • Lymph scan (lymphoscintigraphy). • Vein ultrasound. • Blood count with monocytes (GATA2). • Albumin and immunoglobulins. • Eye examination and head size (KIF11).
+D Turner, Noonan and Prader-Willi syndromes, PIK3CA overgrowth, Hennekam syndrome (CCBE1, FAT4), lipoedema, vein disease, heart or kidney failure, and cancer.
+N Milroy disease: swelling of both feet from birth, stable. FOXC2: from puberty, varicose veins in all, cleft and heart defects in some. GATA2 (Emberger): deafness, warts, low monocytes, myelodysplasia. PIEZO1: fetal swelling that often clears.
+M Compression, exercise, skin care and weight control for life. • Treat cellulitis promptly, and give preventive antibiotics if repeated. • Avoid blood pressure cuffs and needles in affected limbs where possible. • GATA2: haematology.
+G FLT4 and FOXC2: 1 in 2, with about 85 to 90% or higher penetrance. PIEZO1, CCBE1: recessive, 1 in 4. Unexplained: low but uncertain risk.
+P Raised nuchal translucency, foot swelling or fluid collections may be seen. Swelling may worsen in pregnancy.
+S Lymphoedema Support Network.
+
+@congenital-and-other-naevi
+B A mosaic RAS pathway variant arises in one skin cell before birth. NRAS causes about 70 to 80% of large pigmented naevi and BRAF a few. Large naevi (over 20 cm adult size) affect about 1 in 20,000 births; small ones about 1 in 100.
+H Number at birth, new satellites, lumps, itching, seizures, headache, development.
+E Size, colour, hair, satellites, nodules, head size and neurology. For sebaceous naevus: scalp plaque, eye growths, limb size and bowing.
+I MRI of brain and spine by 6 months if two or more naevi at birth of any size. • Skin photographs. • R327 on naevus tissue where it changes care. • Phosphate in large epidermal or sebaceous naevi (rickets).
+D Dysplastic naevi, café-au-lait patch, congenital dermal melanocytosis, CHILD syndrome, Proteus syndrome, inflammatory linear naevus, and phacomatosis pigmentovascularis (GNAQ, GNA11).
+N Melanoma lifetime risk is about 1 to 2% overall and up to 10 to 15% in the largest naevi with abnormal brain MRI, often in early childhood. Brain involvement affects learning and seizures in some. Naevi often lighten with age.
+M Specialist clinic (Great Ormond Street) for large or multiple naevi. • Surgery is for appearance or worry, and does not remove melanoma risk. • Urgent review of new hard lumps. • Sun care. • Psychological support.
+G Not inherited: recurrence is not clearly raised, and children are not at increased risk. Rare keratinocytic naevi (KRT1, KRT10) can involve the gonads, giving a child with generalised ichthyosis. Biopsy those types to advise.
+P Nothing to test before birth.
+S Caring Matters Now.
+
+@ichthyosis-vulgaris
+B FLG makes filaggrin, which binds the outer skin and holds water. About 1 in 10 Europeans carry one loss-of-function variant. Disease affects about 1 in 100 to 250.
+H Dry skin from a few months old, better in summer, eczema, asthma, hay fever, food allergy.
+E Fine white scale on shins and trunk, clear elbow and knee folds, many palm lines, rough bumps on upper arms.
+I Clinical diagnosis. • Testing (R165) is only for unclear or severe cases. • In adults with new onset, look for lymphoma, HIV, thyroid disease or drugs.
+D X-linked ichthyosis (boys, larger brown scale), eczema alone, recessive ichthyosis, Refsum disease (adult, retina, smell loss), and acquired ichthyosis.
+N Improves with age and warm climates. FLG variants triple the risk of eczema, or more, and raise asthma risk in people with eczema. Life span is normal.
+M Regular moisturiser, bath oil, urea or lactic acid creams (not on inflamed skin). • Treat eczema. • Avoid harsh soaps. • Humid air helps.
+G Semi-dominant: one copy gives mild or no signs, two copies obvious disease. Affected parent with two copies: every child has at least one. No genetic clinic follow-up needed.
+P No concerns.
+S Ichthyosis Support Group.
+
+@x-linked-ichthyosis
+B Steroid sulfatase deficiency lets cholesterol sulfate build up, so scale does not shed. About 90% have a whole STS deletion. It affects about 1 in 2,000 to 6,000 males, and is often found by chance on arrays.
+H Scale from the first months, mother’s long labour, testes, attention, autism, smell. • Maternal uncles and grandfather with the same skin.
+E Brown, stuck-on scale on neck, trunk and lower legs. Palms, soles and folds are spared. Testes, eyes (harmless corneal dots) and height.
+I R28 microarray, which shows size of deletion. • R165 if array is clear. • Raised cholesterol sulfate or low enzyme.
+D Ichthyosis vulgaris, recessive ichthyosis, Refsum disease, multiple sulfatase deficiency (neurological disease), and Xp22.3 contiguous deletion.
+N Lifelong, mild and worse in cold weather. Undescended testes affect up to about 5 to 20%. ADHD affects about 30 to 40% in clinic studies and autism more than average. Atrial arrhythmia is raised in adult males with the deletion.
+M Moisturisers and keratolytics. • Check testes in infancy. • ADHD and autism support. • Teach adults to report palpitations. • Larger deletions: check smell, puberty and stature.
+G X-linked recessive. Sons of a carrier: 1 in 2. All daughters of an affected man are carriers and are usually well. When found by chance, give a short, calm explanation; no invasive action is needed.
+P Low estriol on older screening tests. Labour may fail to start: tell the maternity team. Prenatal testing is not usually appropriate for the simple deletion.
+S Ichthyosis Support Group.
+
+@autosomal-recessive-congenital-ichthyosis
+B Lipids that waterproof the skin are faulty. TGM1 causes about a third. Others include ALOX12B, ALOXE3, NIPAL4, CYP4F22 and ABCA12. Incidence is about 1 in 100,000 to 200,000.
+H Collodion membrane at birth, eyelids turned out, overheating, itch, hearing (blocked ears), growth. • Related parents.
+E Scale size and colour, redness, palms, nails, hair, eyelids, lips, ears and joints. Check liver, eyes and tone for syndromes.
+I R165. • Fluid balance and sodium in newborns. • Blood film for fat droplets (Chanarin-Dorfman). • Hair microscopy (Netherton). • Vitamin D.
+D Netherton syndrome (SPINK5: bamboo hair, very high IgE), Sjögren-Larsson syndrome, trichothiodystrophy, Gaucher disease type 2, X-linked types, and keratinopathic ichthyosis (KRT1, KRT10: blisters, dominant).
+N About 10% of collodion babies clear almost completely. Others have lifelong lamellar scale or red scaly skin. Harlequin ichthyosis had high newborn mortality; more than half now survive with intensive care and retinoids.
+M Humidified incubator, bland ointment, infection watch, no unproven creams (absorption is high; avoid salicylic acid in babies). • Eye lubrication. • Pain relief. • Oral retinoids in severe disease. • Cooling, ear cleaning, nutrition and vitamin D.
+G Autosomal recessive, 1 in 4. Siblings usually have a similar type. Risk to an affected person’s child is low, about 1 in 200 to 400, unless the partner is related.
+P Harlequin type may show open mouth, flat nose and bulging eyes late in pregnancy. DNA testing and PGT with known variants. Oral retinoids cause birth defects.
+S Ichthyosis Support Group.
+
+@sjogren-larsson-syndrome
+B Fatty aldehyde dehydrogenase deficiency lets fatty alcohols and aldehydes damage skin and myelin. It is rare (under 1 in 100,000), but commoner in northern Sweden because of a founder variant.
+H Preterm birth, dry itchy skin from birth, late walking, stiff legs, slow speech, light sensitivity, seizures. • Related parents.
+E Fine dark scale on neck, belly and folds (no redness), spastic legs with brisk reflexes, contractures, slow slurred speech and short sight.
+I R165 or R61. • Enzyme activity in fibroblasts. • MRI: white matter change; spectroscopy shows a lipid peak. • OCT: shiny dots round the fovea and thinning. • EEG if seizures.
+D Cerebral palsy with dry skin, ELOVL4 disease, multiple sulfatase deficiency, ARCI with separate delay, Refsum disease, and trichothiodystrophy.
+N Skin signs come first, stiffness by 2 to 3. Most never walk alone or use aids. Learning disability is mild to moderate and stable. Life span may be near normal.
+M Bathing, moisturisers, and oral retinoids for some. • Zileuton may ease itch in specialist use. • Botulinum toxin, baclofen and orthopaedic care. • Sight, speech and school support. • Seizure control.
+G Autosomal recessive, 1 in 4. Test newborn siblings with scaly skin. Carriers are well.
+P DNA testing with known variants; older methods used enzyme tests. PGT is possible.
+S Ichthyosis Support Group, Contact.
+
+@epidermolysis-bullosa-simplex
+B Keratins 5 and 14 give basal skin cells strength. Faults make cells split within the lowest layer. It makes up about 70% of epidermolysis bullosa. UK prevalence is about 1 in 30,000 or commoner, with many mild cases undiagnosed.
+H Blisters with friction and heat, age at onset, feet, sport, mouth, nails. • Family blisters passed off as “sweaty feet”. • Muscle weakness later (PLEC).
+E Site of blisters, clusters like a ring (severe type), thick palms and soles, mottled pigment, nails, scarring (little or none) and strength.
+I R164 first. • Skin biopsy with antigen mapping if urgent or unclear. • CK if PLEC is possible. • Heart check for KLHL24.
+D Dystrophic and junctional types, friction blisters, bullous impetigo, incontinentia pigmenti, epidermolytic ichthyosis, Kindler syndrome and autoimmune blistering.
+N Localised type: starts when walking, normal life span. Severe type: widespread in infancy, improving with age, with thick soles. PLEC: muscular dystrophy or pyloric atresia. KLHL24: dilated cardiomyopathy in young adults.
+M Lance and drain blisters, leaving the roof. • Soft, cool shoes, silver-lined socks, cornflour, foot care. • Padding for babies. • Botulinum toxin for foot sweating in some. • KLHL24: yearly echocardiogram.
+G Mostly autosomal dominant, 1 in 2, full penetrance. New variants are common in severe cases. Recessive KRT14, PLEC and others: 1 in 4. The variant type helps predict severity.
+P Prenatal testing is possible, more often sought for severe types. Handle the newborn gently, with no adhesive tapes.
+S DEBRA UK.
+
+@junctional-epidermolysis-bullosa
+B Laminin-332, type XVII collagen or integrins fail to anchor skin layers. It makes up about 5% of epidermolysis bullosa. LAMB3 p.Arg635Ter is a common variant.
+H Erosions at birth, hoarse cry, noisy breathing, vomiting (pyloric atresia), urinary problems, poor growth. • Infant deaths. • Related parents.
+E Raw areas with red moist tissue round mouth and nails, missing nails, pitted enamel, thin scars and hair loss.
+I Skin biopsy of a fresh blister for quick antigen mapping, plus R164 the same day. • Airway review. • Abdominal X-ray for pyloric atresia.
+D Severe dystrophic and simplex types, newborn herpes, staphylococcal scalded skin, aplasia cutis, and Shabbir (LOC) syndrome (LAMA3).
+N Severe type (two null laminin variants): most die by 6 to 12 months, from failure to thrive, airway blockage or infection. Intermediate type: survival to adult life, with hair loss, tooth problems and squamous cancer risk later. COL17A1 patients may have patches of normal skin.
+M National EB nursing team from birth. • Non-stick dressings, no tapes, pain control. • Severe type: agree comfort-focused care, as tracheostomy and gastrostomy do not usually change outcome. • Intermediate: dental, eye, nutrition and yearly skin cancer checks as adults.
+G Autosomal recessive, 1 in 4. Confirm both parents carry a variant; one-parent isodisomy is reported and carries low recurrence. Carriers may have enamel pits.
+P CVS or amniocentesis with known variants, and PGT. Pyloric atresia may give excess fluid and a large stomach.
+S DEBRA UK, Child Bereavement UK.
+
+@dystrophic-epidermolysis-bullosa
+B Type VII collagen forms anchoring fibrils under the skin. Loss causes deep, scarring blisters. It makes up about 25% of epidermolysis bullosa. Glycine substitutions in the triple helix usually act dominantly.
+H Skin loss at birth (often on legs), mouth pain, swallowing, constipation, itch, sight, hand use. • Parents’ nails and knees.
+E Scars with milia, nail loss, joined fingers, mouth opening, tongue tie, eyes, teeth, nutrition, and any non-healing or raised wound.
+I R164. • Biopsy mapping in newborns. • Blood count, iron, zinc, vitamin D, kidney function, bone density. • Echocardiogram in severe disease.
+D Other types of epidermolysis bullosa, Kindler syndrome (FERMT1: sun-sensitive), aplasia cutis, bullous lupus and acquired epidermolysis bullosa.
+N Dominant: mild blisters on knees, elbows and hands, normal life span. Severe recessive: fused hands, gullet narrowing, anaemia, cardiomyopathy and kidney disease. Squamous cancer affects over half to 70% by 35 to 45 and is the main cause of death.
+M EB centre with dressings, pain and itch care. • Gastrostomy and gullet dilatation. • Hand surgery and splints. • Full skin check every 3 to 6 months from about 10 in severe disease, with low threshold for biopsy. • Birch bark extract is an NHS option from 6 months. See Recent guidance for gene therapy.
+G Recessive: 1 in 4. Dominant: 1 in 2. A child with mild isolated disease could be either: test parents before giving a figure. A new dominant variant has low recurrence; a hidden recessive pair has 1 in 4.
+P CVS or amniocentesis, and PGT. Dominant disease rarely needs caesarean; protect the skin at birth.
+S DEBRA UK.
+
+@hidrotic-ectodermal-dysplasia-clouston
+B GJB6 makes connexin 30, a channel between skin cells. Four missense variants cause most cases, with p.Gly11Arg common in families of French-Canadian descent. It is rare elsewhere.
+H Nail thickening from childhood, sparse hair, sore palms and soles. Sweating and teeth are normal. • Family nail problems, often treated as fungus.
+E Milky nails that become thick and short, loss of skin fold at the nail base, thin hair, brows and lashes, thick palms and soles, dark skin over joints and clubbed finger ends.
+I R163. • Nail clippings to exclude fungus. • Eye review for squint or cataract. • Hearing test only if concerns.
+D Pachyonychia congenita (KRT6A, KRT16: painful soles), hypohidrotic ectodermal dysplasia, psoriasis, fungal infection, and TP63 conditions.
+N Normal life span and learning. Hair loss may become complete after puberty. Nail infections can destroy nails. Skin cancer in thick areas has been reported rarely.
+M Nail trimming and infection care, sometimes nail removal. • Keratolytics for palms and soles. • Wigs. • Report non-healing areas.
+G Autosomal dominant, 1 in 2, full penetrance with variable severity. New variants occur. The connexin 30 variants that cause deafness are different.
+P No special care.
+S Ectodermal Dysplasia Society, Alopecia UK.
+
+@hutchinson-gilford-progeria
+B A silent-looking change, LMNA c.1824C>T, creates a splice site and a sticky protein, progerin, that damages the cell nucleus. Incidence is about 1 in 4 to 8 million births, with a paternal age effect.
+H Normal at birth, poor growth from the first year, hair loss, stiff joints, headaches, chest pain, transient weakness.
+E Large head for face, visible scalp veins, beaked nose, small jaw, thin tight skin, loss of fat, small collarbones, bent joints and horse-riding stance. Blood pressure and murmurs.
+I LMNA testing (R158 or R27). • X-rays: loss of finger ends and collarbones. • ECG, echocardiogram, carotid ultrasound, brain MRI and lipids.
+D Mandibuloacral dysplasia (LMNA, ZMPSTE24), atypical LMNA progeria, Wiedemann-Rautenstrauch syndrome (POLR3A), Cockayne syndrome, Nestor-Guillermo syndrome (BANF1), and restrictive dermopathy.
+N Average survival is about 14 to 15 years untreated, with death from heart attack or stroke. Learning is normal. Cancer risk and cataract are not raised, unlike Werner syndrome.
+M Lonafarnib, which adds about 2.5 to 4 years on average. • Low-dose aspirin, blood pressure control, good hydration. • High-calorie small meals. • Physiotherapy, foot padding, hip review. • Nitroglycerin and emergency plan. • School adaptation and family support.
+G Autosomal dominant but always new in classic disease. Recurrence under 1%, allowing for germline mosaicism, which is reported. Related disorders can be recessive.
+P Offer prenatal testing after one affected child for reassurance.
+S Progeria Research Foundation, Progeria UK groups.
+
+@psoriasis
+B Psoriasis affects about 2% of UK people. Heritability is about 60 to 90%. HLA-C*06:02 accounts for much of early-onset risk. Over 80 common risk regions act on IL-23 and IL-17 pathways, which biologic drugs target.
+H Onset age, triggers (throat infection, stress, lithium, beta blockers), joint stiffness, bowel and eye inflammation, family. • Sudden pustules with fever.
+E Plaques on elbows, knees and scalp, nail pits, swollen fingers, spine, waist and blood pressure.
+I Clinical diagnosis. • R332 for generalised pustular disease, very early or severe disease (IL36RN, CARD14, AP1S3). • Joint screening questionnaire yearly. • HLA typing is not used in care.
+D Eczema, fungal infection, pityriasis rubra pilaris (CARD14), lichen planus, syphilis, cutaneous lymphoma, and DIRA (IL1RN).
+N Lifelong and fluctuating. About 20 to 30% develop arthritis. Heart disease, diabetes and depression are commoner. Generalised pustular disease can be life-threatening.
+M Creams, light treatment, methotrexate and biologics by NICE criteria. • Spesolimab is an NHS option for some adults with generalised pustular flares. • Heart risk checks and weight. • Mental health support.
+G Multifactorial. One affected parent: about 10 to 20%. Both: about 40 to 60%. Sibling: about 6 to 15%. Identical twins: about 35 to 70%. IL36RN: two copies, 1 in 4 to siblings, with incomplete penetrance.
+P Often improves in pregnancy and flares afterwards. Methotrexate and acitretin must be avoided, with acitretin for 3 years before.
+S Psoriasis Association.
+
+@mrkh-and-murcs-association
+B The Müllerian ducts fail to form the uterus and upper vagina. It affects about 1 in 4,500 to 5,000 women. Type 1 is isolated. Type 2 (including MURCS) adds kidney, spine, hearing or heart anomalies.
+H No periods by 15 to 16 with normal breast growth. • Cyclical pain (a small functioning uterine remnant). • Family kidney or uterine anomalies, diabetes.
+E Normal breasts and pubic hair, short vaginal dimple, neck movement, spine, hands. Sensitive examination by an experienced clinician only when needed.
+I Pelvic MRI, kidney scan, testosterone, FSH, LH. • Karyotype to separate from androgen insensitivity. • Array for 17q12 and 22q11.2 changes. • R146 if hormones are atypical.
+D Complete androgen insensitivity (sparse hair, 46,XY), imperforate hymen, vaginal septum, 17-alpha-hydroxylase deficiency and WNT4 disease (raised androgens).
+N Ovaries work normally and life span is normal. The main effects are infertility and distress at diagnosis.
+M Psychology and peer support from diagnosis. • Dilators when the woman is ready; surgery is seldom first choice. • Check kidneys, spine and hearing. • Treat painful remnants.
+G Most are sporadic, with about 1 to 5% of relatives affected. 17q12 deletion: 1 in 2, variable. Daughters born through surrogacy have rarely been affected.
+P Genetic motherhood through IVF and surrogacy. Uterus transplant is available in UK research.
+S MRKH Connect, Living MRKH.
+
+@hypospadias
+B The urethral folds fail to close at weeks 8 to 14. It affects about 1 in 250 to 300 boys. Low birthweight, placental problems and family history are the main known risks.
+H Growth in pregnancy, hormones or drugs, fertility treatment. • Family hypospadias, infertility, aunts without periods.
+E Position of the opening, curvature, foreskin, testes both sides, scrotum shape, and other anomalies.
+I None if mild with both testes down. • If severe, or with an undescended testis: karyotype, 17-hydroxyprogesterone, hormones, R146 or R314. • Kidney scan if severe or syndromic.
+D Congenital adrenal hyperplasia in a 46,XX baby (exclude first), partial androgen insensitivity, 5-alpha-reductase deficiency, 45,X/46,XY, WT1 disease, Smith-Lemli-Opitz, Opitz G/BBB (MID1) and Mowat-Wilson syndromes.
+N Mild forms need little treatment. Severe forms may need several operations and carry fertility and sexual concerns later.
+M Delay circumcision. • Surgery usually between 6 and 18 months, after discussion of timing and choice. • Follow through puberty in severe cases.
+G Isolated: brother about 1 in 10 (7 to 14%), son about 1 in 10. Higher with severe disease or more affected relatives. Single-gene causes follow their own pattern.
+P Severe types may be seen on scan. Check NIPT or karyotype sex if genitals are unclear.
+S Hypospadias UK, dsdfamilies.
+
+@persistent-mullerian-duct-syndrome
+B Fetal testes make anti-Müllerian hormone, which removes the uterus and tubes. Loss of AMH or its receptor AMHR2 leaves them in place in otherwise typical males. A few hundred cases are known.
+H Undescended testes, hernia, unexpected uterus at surgery, infertility. • Affected brothers; related parents.
+E Normal penis. One or both testes absent from the scrotum; sometimes both on one side.
+I 46,XY karyotype. • AMH before puberty: very low (AMH) or normal (AMHR2). • R146. • Ultrasound or MRI.
+D Ovotesticular DSD, 45,X/46,XY, congenital adrenal hyperplasia in 46,XX, and dysgenetic testes.
+N Normal male puberty. Fertility is reduced by late surgery or duct damage. Germ cell cancer risk is raised if testes stay in the abdomen, and rare cancers of the uterine remnant occur.
+M Keep the vas, which runs in the uterine wall. • Move testes down early. • Discuss leaving, splitting or stripping the remnant. • Testis checks for life.
+G Autosomal recessive, sex-limited: 1 in 4 of 46,XY siblings. Test brothers. 46,XX siblings with two variants are usually well; early ovarian ageing is possible but unproven.
+P No reliable scan sign. Testing is seldom requested.
+S dsdfamilies.
+
+@gonadal-dysgenesis
+B The gonads fail to form fully. In 46,XY, causes include SRY (10 to 15%), MAP3K1, NR5A1, DHH and duplications of NR0B1. 45,X/46,XY causes a mixed picture. In 46,XX, FSHR, BMP15 and mitochondrial genes (Perrault syndrome) are causes.
+H Genital appearance, height, periods, fertility, hearing, nerve problems. • Relatives with early menopause, infertility or DSD.
+E Breast stage, height, genitals, Turner signs, gonads, kidneys, adrenal pigment and neurology.
+I Karyotype of many cells, FSH, LH, AMH, testosterone, adrenal tests. • Pelvic imaging. • R146 with copy number, or R314. • Urine protein for WT1.
+D Androgen insensitivity, 5-alpha-reductase deficiency, Turner syndrome, MRKH, and 17-alpha-hydroxylase deficiency.
+N Complete 46,XY (Swyer syndrome): typical female appearance, uterus, no puberty. Gonad tumour risk is about 15 to 35% or more, sometimes in childhood. Partial forms vary.
+M Remove streak gonads with Y material soon after diagnosis in complete disease. • Oestrogen, then progestogen. • Bone health. • Psychology and honest disclosure. • Multidisciplinary DSD team.
+G SRY: usually new, though mosaic fathers occur. MAP3K1: dominant, sex-limited. NR5A1: 1 in 2 with very variable effect, including adrenal failure or early menopause. DHH: recessive.
+P Swyer syndrome: pregnancy is possible with donor eggs. Discuss when NIPT and scan differ.
+S dsdfamilies, DSD Teens.
+
+@46-xx-testicular-dsd-sry-translocation
+B In about 80 to 90%, SRY has moved from Y to X during the father’s meiosis. The rest include SOX9 or SOX3 duplications, NR2F2 and NR5A1 p.Arg92 variants. It affects about 1 in 20,000 males.
+H Infertility, small testes, breast growth, low libido. • Unclear genitals (more often without SRY).
+E Male genitals, small testes, gynaecomastia, height near female average.
+I Karyotype, FISH or array for SRY. • Testosterone low, FSH and LH high. • No sperm. • R146 or R466 route.
+D Klinefelter syndrome, 45,X/46,XY, congenital adrenal hyperplasia with full virilisation (46,XX, no testes: do not miss), and ovotesticular DSD.
+N Learning is normal. Testosterone falls after puberty. Infertility is permanent because AZF regions are absent.
+M Testosterone from puberty or when low, with bone checks. • Breast surgery if wanted. • Fertility counselling: no sperm retrieval. • Psychological support.
+G SRY-positive: new, very low recurrence. SRY-negative: can be familial, dominant (SOX9 duplication) or recessive (RSPO1, WNT4), so test relatives.
+P Found when male genitals are seen with 46,XX. Check SRY and 17-hydroxyprogesterone.
+S dsdfamilies.
+
+@disorders-of-androgen-synthesis
+B Enzyme faults lower testosterone or its active form. SRD5A2 converts testosterone to DHT. HSD17B3 makes testosterone in the testis. LHCGR responds to LH. CYP17A1, HSD3B2 and POR also affect the adrenal.
+H Genitals at birth, voice change or growth of the penis at puberty in someone raised as a girl. • Related parents; founder groups in the Dominican Republic, Gaza, Turkey and Papua New Guinea.
+E Gonads in groin or labia, genital stage, breast growth, blood pressure (high in CYP17A1), skeleton (POR).
+I 46,XY, hormones in minipuberty or after hCG. • High testosterone to DHT ratio (SRD5A2); low testosterone to androstenedione ratio (HSD17B3). • Urine steroid profile. • R146.
+D Partial androgen insensitivity, gonadal dysgenesis, severe hypospadias, and Leydig cell failure.
+N SRD5A2: over half of those raised as girls change to living as male after puberty. HSD17B3: about 40 to 60%. Tumour risk is lower than in dysgenesis.
+M Specialist DSD team. • Keep gonads while gender and choices are explored, where safe. • DHT cream or testosterone by choice. • CYP17A1: steroid replacement. • Psychology.
+G Autosomal recessive: 1 in 4 of 46,XY siblings. 46,XX siblings are usually well, except with adrenal enzymes. Test at-risk newborns.
+P Tell families early that a baby’s genital appearance may not show chromosomal sex.
+S dsdfamilies.
+
+@seckel-syndrome
+B Faults in centrosomes and the DNA damage response limit cell number from early fetal life. Genes include ATR, RBBP8, CENPJ, CEP152 and CEP63. PCNT causes MOPD II, a related and commoner condition.
+H Very low birthweight, feeding, development, bruising, strokes. • Related parents.
+E Head smaller than height would suggest, receding forehead and chin, beaked nose, large eyes, curved little fingers and missing earlobes.
+I R88 or R453. • Chromosome breakage and blood count. • MRI with vessel imaging in MOPD II. • Skeletal X-ray. • Glucose and lipids (insulin resistance).
+D MOPD I (RNU4ATAC) and II, Meier-Gorlin syndrome (small ears, absent kneecaps), Nijmegen and LIG4 syndromes, Fanconi anaemia, Bloom syndrome and primary microcephaly.
+N Adult height is about 100 to 130 cm. Learning disability is moderate to severe in Seckel syndrome but mild in MOPD II, where strokes and aneurysms are the main danger. Marrow failure is rare in proven cases.
+M Feeding and development support. • MOPD II: brain vessel imaging at diagnosis and every 12 to 18 months, plus blood pressure and glucose. • Limit X-rays if DNA repair is affected. • Dental care.
+G Autosomal recessive, 1 in 4. Variants near the same genes cause primary microcephaly without short stature.
+P Severe growth restriction with small head from the second trimester. Test known variants.
+S Contact, Walking With Giants Foundation.
+
+@aarskog-syndrome
+B FGD1 guides skeletal growth through CDC42. About 1 in 25,000 to 100,000 males are affected. Only about 20 to 25% with the clinical label have a variant, so the diagnosis is often made too freely.
+H Short stature from 1 to 3 years, hernias, attention, teeth, joint pain. • Similar men on the mother’s side.
+E Widow’s peak, wide-set eyes, droopy lids, long philtrum, crease under the lower lip, short broad hands with webbing, fingers bent at the middle joint and overextended, scrotal fold, broad feet.
+I R27. • Hand and neck X-ray. • Eye examination and dental review.
+D Noonan syndrome, Robinow syndrome, Teebi hypertelorism (SPECC1L), Opitz G/BBB syndrome, fetal alcohol spectrum disorder and SHOX deficiency.
+N Final height is usually about 160 to 170 cm with late puberty. Learning is usually normal, with ADHD in some. The face becomes less typical with age.
+M Surgery for hernia and testes. • Eye and dental care. • Growth review; growth hormone may help modestly. • Learning support.
+G X-linked. Sons of a carrier: 1 in 2. All daughters of an affected man carry it. Carriers may be short with a widow’s peak. Mostly inherited, so test mothers.
+P Not usually requested.
+S Child Growth Foundation, Unique.
+
+@acth-resistance
+B The adrenal cannot respond to ACTH. MC2R and MRAP cause about 45%. NNT and TXNRD2 add oxidative stress. AAAS causes triple A syndrome. MCM4 is found in Irish Travellers.
+H Low glucose, fits, infections, darkening skin, tall growth. • No tears, swallowing trouble, unsteadiness (AAAS). • Unexplained infant deaths; related parents.
+E Pigment, height (often tall in MC2R), blood pressure, tears, reflexes, tongue, thick palms.
+I Morning cortisol, ACTH, renin, sodium, potassium. • Synacthen test. • R150. • Schirmer tear test and barium swallow for triple A.
+D Congenital adrenal hyperplasia, X-linked adrenoleukodystrophy (test very long chain fatty acids in every boy), NR0B1, autoimmune Addison disease, and pituitary failure.
+N Excellent with treatment. Delayed diagnosis causes brain injury or death. Triple A adds slowly progressive nerve disease. NNT and MRAP disease may later add mineralocorticoid lack or testicular problems.
+M Hydrocortisone, sick-day rules, injection kit and steroid card. • Artificial tears and gullet treatment in triple A. • Yearly renin. • Heart checks in NNT disease.
+G Autosomal recessive, 1 in 4. Test siblings at once, including well ones, as onset may be late.
+P Low maternal oestriol may be seen. Check the newborn’s cortisol and glucose.
+S Addison’s Disease Self-Help Group, Contact.
+
+@x-linked-adrenal-hypoplasia
+B NR0B1 (DAX1) is needed for the fetal adrenal and hypothalamus. Two thirds have a variant and a third a deletion. Incidence is about 1 in 70,000 to 140,000 males or rarer. Duplication of the same gene causes 46,XY gonadal dysgenesis.
+H Vomiting and collapse at about 3 weeks, or later in childhood. • Absent puberty, infertility. • Unexplained deaths of boys on the mother’s side.
+E Pigment, dehydration, blood pressure, testes, muscle strength and development.
+I Low sodium, high potassium, high ACTH and renin, low 17-hydroxyprogesterone. • R150 and array. • CK, triglycerides (falsely high with glycerol kinase deficiency) and ammonia (OTC).
+D Congenital adrenal hyperplasia, adrenoleukodystrophy, IMAGe syndrome (CDKN1C), MIRAGE syndrome (SAMD9), adrenal haemorrhage and pseudohypoaldosteronism.
+N Good with treatment. Puberty may start early then stop. Sperm production fails even with gonadotrophins in most. Contiguous deletion adds muscular dystrophy and learning disability.
+M Glucocorticoid, mineralocorticoid and salt in infancy. • Emergency plan. • Testosterone at puberty. • Fertility advice.
+G X-linked. Sons of a carrier: 1 in 2. Test the mother and at-risk males at once, even well adults. Carriers may have late puberty.
+P Low oestriol on screening. Prenatal testing or immediate newborn testing.
+S Addison’s Disease Self-Help Group.
+
+@pseudohypoparathyroidism-and-albright-osteodystrophy
+B GNAS signals through Gs-alpha. In kidney, thyroid and pituitary mainly the maternal copy works. Maternal loss causes type 1a. Methylation loss causes type 1b, often through a maternal STX16 deletion. Prevalence is about 1 in 100,000.
+H Cramps, fits, weight gain in infancy, learning, thyroid treatment. • Relatives with short fingers but normal calcium.
+E Height, weight, face, fists (dimple instead of the fourth knuckle), hard lumps under the skin, teeth and tone.
+I Low calcium, high phosphate, high PTH with normal vitamin D and kidneys. • TSH, IGF-1. • Hand X-ray. • R293: GNAS sequencing, methylation and STX16.
+D Hypoparathyroidism, vitamin D or magnesium lack, acrodysostosis (PRKAR1A, PDE4D), 2q37 deletion, Turner syndrome, and progressive osseous heteroplasia.
+N TSH resistance often comes first, and low calcium at about 3 to 8 years. Learning disability affects 40 to 70% in type 1a. Growth stops early. Type 1b usually has normal looks.
+M Calcitriol or alfacalcidol with calcium; aim to lower PTH towards normal. • Thyroxine. • Growth hormone if lacking. • Weight, sleep apnoea and learning support. • Avoid trauma to skin; remove painful lumps.
+G GNAS variant: 1 in 2. From mother: type 1a. From father: body features only, or progressive bone in muscle. Type 1b: STX16 deletion from mother 1 in 2; sporadic methylation change has low recurrence.
+P Check calcium closely in pregnancy. Test the newborn of an affected mother.
+S Parathyroid UK, Contact.
+
+@monogenic-obesity
+B Genes in the leptin to melanocortin pathway control appetite. MC4R is commonest, found in about 1 in 300 people and up to 5% of severe early obesity. LEP, LEPR, POMC and PCSK1 disease is rare.
+H Weight from infancy, food seeking, infections, puberty, diarrhoea in infancy (PCSK1), low glucose. • Related parents.
+E Height (tall in MC4R), head size, hair colour, development, digits, eyes, blood pressure and skin.
+I R149 for severe obesity starting before 5. • Leptin, insulin, cortisol, thyroid. • Array for 16p11.2 (SH2B1). • Methylation if Prader-Willi signs.
+D Prader-Willi, Bardet-Biedl, Alström, Cohen and Smith-Magenis syndromes, pseudohypoparathyroidism, SIM1 and BDNF disorders, Cushing syndrome and hypothalamic tumour.
+N MC4R: less marked hunger with age, normal puberty. LEP: responds dramatically to replacement. LEPR: high adult disability. Family blame is common and unfair.
+M Metreleptin for LEP deficiency. • Setmelanotide for LEPR, POMC and PCSK1 disease under NICE criteria. • GLP-1 drugs may help MC4R. • Steroid replacement in POMC disease. • Tell school and social care that the cause is biological.
+G MC4R: 1 in 2, codominant with incomplete penetrance. Others: 1 in 4. Test siblings.
+P Plan for gestational diabetes. Test at-risk newborns with recessive disease.
+S Obesity UK, GOOS study, Cambridge.
+
+@hypopituitarism
+B The pituitary fails to form or loses hormones. Inborn disease affects about 1 in 4,000 to 10,000. A gene is found in about 10 to 15%, more in families. PROP1 is the commonest in many populations.
+H Newborn low glucose, jaundice, breech or difficult birth, growth, thirst, puberty, sight. • Relatives; related parents.
+E Growth chart, midface, single front tooth, cleft, eyes, small penis, undescended testes, neck movement (LHX3) and digits.
+I Cortisol, free T4 with TSH, IGF-1, prolactin, LH, FSH, sodium. • Stimulation tests. • MRI: small gland, thin stalk, bright spot in the wrong place. • R159.
+D Septo-optic dysplasia, tumour, head injury, radiation, Kallmann syndrome, GH1 deficiency, GLI2 (extra digits), PITX2 and OTX2 disease, and ROBO1.
+N Hormones may be lost over years, so keep checking. PROP1 can cause a temporary enlarged gland and late cortisol lack. Outlook is good with treatment.
+M Hydrocortisone first, then thyroxine. • Growth hormone. • Sex steroids at puberty. • Desmopressin for thirst. • Emergency steroid plan.
+G PROP1, LHX3, POU1F1: usually recessive, 1 in 4. GLI2, OTX2: dominant with low penetrance. SOX3: X-linked. Unexplained isolated: low, about 2 to 3%.
+P Adjust hydrocortisone and thyroxine in pregnancy. Watch the newborn’s glucose.
+S The Pituitary Foundation, Child Growth Foundation.
+
+@kallmann-syndrome
+B GnRH neurones migrate with smell nerves. Failure causes low gonadotrophins with absent smell. It affects about 1 in 8,000 to 10,000 males and 1 in 40,000 females. Over 40 genes explain about half; more than one gene may contribute.
+H No puberty by 14 (boys) or 13 (girls), smell since birth, undescended testes, cleft, missing teeth, hearing. • Family delayed puberty.
+E Testis volume, penis size, breast stage, arm span, mirror movements, digits, palate, ears, eyes and colour vision.
+I Low LH, FSH and sex hormones; other pituitary tests normal. • Smell test. • MRI of olfactory bulbs and pituitary. • Kidney scan. • R148. • Bone density and hearing.
+D Constitutional delay, pituitary tumour, Klinefelter syndrome, CHARGE, X-linked adrenal hypoplasia, eating disorder and chronic illness.
+N Needs treatment to enter puberty. About 10 to 20% recover hormone function later, so pause treatment at times. Life span is normal.
+M Testosterone or oestrogen, built up slowly. • Gonadotrophins or pump GnRH for fertility. • Bone, mood and psychosexual support. • CHD7: check heart, hearing and semicircular canals.
+G ANOS1: X-linked, sons of a carrier 1 in 2. FGFR1, CHD7: 1 in 2, variable penetrance. PROKR2, TACR3, GNRHR: often recessive. Successful treatment means the variant may be passed on.
+P Fertility treatment works for most. Give babies a check for testes and penis size, as early treatment may help.
+S Kallmann Syndrome support group UK, The Pituitary Foundation.
+
+@congenital-hypothyroidism
+B About 1 in 2,000 to 3,000 UK babies are affected. Failure of the gland to form or move accounts for most, and faults in hormone making for the rest (TPO, DUOX2, TG, SLC5A5, SLC26A4, IYD).
+H Screening result, jaundice, feeding, constipation, sleepiness, deafness, breathing, chorea. • Mother’s thyroid disease, drugs, iodine. • Related parents.
+E Soft spot, tongue, goitre, hernia, tone, growth, heart, palate and hair.
+I Venous TSH and free T4 at once. • Thyroid ultrasound or isotope scan, without delaying treatment. • R145. • Hearing test. • Array if other anomalies.
+D Temporary hypothyroidism (iodine, maternal antibodies, prematurity), central hypothyroidism (low TSH, missed by UK screening), Pendred syndrome, NKX2-1 disorder, Bamforth-Lazarus syndrome (FOXE1) and Down syndrome.
+N Normal development if treated in the first 2 weeks. DUOX2 disease may be temporary. Undertreatment in the first 3 years affects IQ.
+M Thyroxine 10 to 15 micrograms per kg daily, as advised by the specialist team. • Frequent blood tests, then every 3 to 6 months. • Trial off treatment at about 3 if the cause is unclear. • Hearing and learning review.
+G Gland absent or misplaced: about 2% or less. Hormone-making defect: 1 in 4. PAX8, NKX2-1, TSHR: dominant with variable effect.
+P A fetal goitre may be seen on scan. Women with hypothyroidism need a dose increase from early pregnancy.
+S British Thyroid Foundation.
+
+@berardinelli-seip-lipodystrophy
+B AGPAT2 and BSCL2 (seipin) are needed to form fat. Without fat, energy is stored in liver and muscle. It affects about 1 in 1 to 10 million. CAV1 and CAVIN1 are rare causes, CAVIN1 with muscle disease.
+H Voracious appetite, large belly, rapid growth, sweating, learning. • Related parents.
+E Muscular build, no fat in cheeks or buttocks, large liver, dark skin folds, umbilical bulge, large hands and feet, muscle mounding on tapping.
+I Very low leptin, high triglycerides and insulin, liver tests. • R158. • Echocardiogram, kidney scan, liver scan. • CK.
+D Familial partial lipodystrophy (LMNA, PPARG), insulin receptor disease, progeroid syndromes, HIV or autoimmune lipodystrophy, and cachexia.
+N Diabetes in the teens, fatty liver to cirrhosis, pancreatitis, cardiomyopathy and kidney disease. BSCL2 is more severe, with learning disability in most. Average life span is reduced.
+M National severe insulin resistance service (Cambridge). • Low-fat diet, medium-chain fats in infancy. • Metreleptin under NICE criteria. • Insulin, metformin. • Yearly heart, liver, kidney and eye checks.
+G Autosomal recessive, 1 in 4. Partial lipodystrophy is usually dominant: 1 in 2.
+P Women have reduced fertility; pregnancies need specialist diabetes and lipid care. Prenatal testing by known variants.
+S Lipodystrophy UK.
+
+@surfactant-disorders
+B Surfactant keeps air sacs open. ABCA3 is the commonest gene. SFTPB loss is uniformly severe. SFTPC and NKX2-1 variants cause disease from infancy to adult life. Together they are rare, at a few per million births.
+H Term baby with unexplained breathing failure, siblings who died, related parents. • Later cough, poor growth, chorea, thyroid disease.
+E Breathing effort, oxygen level, clubbing, crackles, growth, tone and movements.
+I Chest X-ray and CT: diffuse haze. • R462, or R14 if ventilated. • Thyroid tests. • Echocardiogram. • Lung biopsy only if genes are unclear.
+D Prematurity, infection, pulmonary hypertension, alveolar capillary dysplasia (FOXF1), primary ciliary dyskinesia, aspiration, pulmonary alveolar proteinosis, and FLNA lung disease.
+N SFTPB and two null ABCA3 variants: death within about 3 to 6 months without transplant. Milder ABCA3: chronic lung disease. NKX2-1: chorea often improves, lungs may not; adult lung cancer risk is raised.
+M Ventilation with honest discussion of outlook. • Steroids, azithromycin or hydroxychloroquine have limited evidence. • Lung transplant referral. • Palliative care.
+G SFTPB, ABCA3: 1 in 4. SFTPC: 1 in 2, about half new, variable. NKX2-1: 1 in 2. A single ABCA3 variant raises the risk of breathing distress in preterm babies.
+P Prenatal testing with known variants, and birth planned with neonatal intensive care or comfort care.
+S Children’s Interstitial Lung Disease Foundation, Action for Pulmonary Fibrosis.
+
+@familial-pulmonary-fibrosis
+B Up to 20% of pulmonary fibrosis is familial. Telomere genes explain about a quarter of families, and surfactant genes a few per cent. A common MUC5B promoter variant raises risk about 5 times.
+H Age, smoking, dusts, birds, drugs. • Early greying (before 30), low blood counts, liver disease, osteoporosis. • Relatives with any of these.
+E Clubbing, crackles, hair, nails, mouth patches, skin pigment, spleen.
+I High-resolution CT, lung function. • R421. • Blood count, liver tests. • Telomere length. • Connective tissue disease antibodies.
+D Idiopathic fibrosis, hypersensitivity pneumonitis, rheumatoid lung, sarcoidosis, Hermansky-Pudlak syndrome, and drug effects.
+N Telomere disease presents at about 50 to 60 and declines quickly. Later generations may be younger as telomeres shorten. Surfactant A2 variants add lung cancer risk.
+M Antifibrotic drugs by NICE criteria, oxygen, rehabilitation. • No smoking. • Care with immune suppression in telomere disease. • Transplant with blood and liver assessment. • Vaccines.
+G Autosomal dominant with reduced penetrance, 1 in 2 to inherit. Predictive testing is possible in adults, with limited proven benefit beyond smoking and exposure advice. Short telomeres can be inherited without the variant.
+P RTEL1 or PARN from both parents can cause severe childhood telomere disease.
+S Action for Pulmonary Fibrosis.
+
+@asthma
+B Asthma affects about 1 in 12 UK adults and 1 in 11 children. Heritability is about 60 to 70%. The 17q21 region matters most in childhood onset. Filaggrin variants add risk when there is eczema.
+H Pattern, triggers, eczema, smoking, work. • Wet cough daily, newborn breathing trouble, sinus or ear disease, poor growth, bowel symptoms: think again.
+E Often normal. Clubbing, chest shape, nasal polyps and heart position suggest another cause.
+I Lung function, exhaled nitric oxide and eosinophils by national guidance. • No genetic test. • If atypical: sweat test, immune tests, ciliary tests, alpha-1 antitrypsin.
+D Cystic fibrosis, primary ciliary dyskinesia, immune deficiency, vascular ring, inhaled object, heart failure, vocal cord problems, and Loeys-Dietz syndrome (with allergy).
+N Many children improve by the teens, with return in adults in some. Deaths are mostly preventable.
+M Usual asthma care with an inhaled steroid-based plan. • No smoking. • Pharmacogenetic testing is not in routine use.
+G One affected parent: about 25%. Both: about 50%. Risk is higher if the mother is affected. Children of smokers have more risk.
+P Continue inhalers in pregnancy: poor control is the greater danger.
+S Asthma + Lung UK.
+
+@heritable-pulmonary-arterial-hypertension
+B BMPR2 variants are found in about 70 to 80% of familial and 10 to 20% of “idiopathic” disease. Others include ACVRL1, ENG, SMAD9, CAV1, KCNK3, TBX4, SOX17 and GDF2. EIF2AK4 causes veno-occlusive disease.
+H Breathlessness, fainting on exertion, chest pain. • Appetite suppressants, stimulants. • Nosebleeds, congenital heart disease, knee problems (TBX4). • Sudden deaths, especially after birth.
+E Loud second heart sound, raised neck vein, ankle swelling, clubbing (EIF2AK4), telangiectases, small kneecaps and toe gap.
+I Echocardiogram, then right heart catheter. • CT, lung perfusion scan, HIV and antibody tests. • R188. • Low gas transfer suggests EIF2AK4.
+D Clots, lung disease, left heart disease, scleroderma, portal hypertension, HHT, congenital heart disease.
+N Average onset is in the 30s to 40s, earlier with BMPR2. Survival has improved with drug combinations but remains reduced. EIF2AK4 disease does badly and can worsen with vasodilators.
+M National pulmonary hypertension centres. • Combination drugs, sotatercept by current guidance, transplant. • Avoid pregnancy, high altitude and dehydration. • EIF2AK4: early transplant referral.
+G BMPR2: 1 in 2 to inherit; lifetime risk about 42% in women and 14% in men. Offer testing to adults, then yearly review with echocardiogram in carriers. EIF2AK4: recessive, 1 in 4.
+P Pregnancy carries high maternal mortality: offer effective contraception and specialist advice. Well carriers need assessment before pregnancy. PGT is available.
+S PHA UK.
+
+@biliary-atresia
+B Bile ducts scar and close in the first weeks. UK incidence is about 1 in 15,000 to 19,000. About 10% have the laterality type with several spleens. Genes explain few cases.
+H Jaundice beyond 2 weeks, pale stools, dark urine, bruising. • Drugs in pregnancy, prematurity.
+E Colour of stool (look yourself), liver, spleen, heart murmur, position of organs.
+I Split bilirubin the same day. • Ultrasound, GGT, clotting. • Biopsy or cholangiogram. • R171 if Alagille or other cause is possible. • R139 with laterality defects. • Alpha-1 antitrypsin level.
+D Alagille syndrome, alpha-1 antitrypsin deficiency, cystic fibrosis, choledochal cyst, PFIC, infection, galactosaemia and panhypopituitarism.
+N Fatal by about 2 without surgery. Bile flow returns in about half to 60% after Kasai. About half keep their own liver at 5 years. It is the commonest reason for liver transplant in children.
+M Refer the same day to King’s College London, Birmingham or Leeds. • Vitamin K. • Kasai, then vitamins, nutrition and antibiotics for cholangitis. • Transplant.
+G Isolated: recurrence under 1%. Laterality type: consider PKD1L1 (1 in 4) or other laterality genes.
+P Rarely seen on scan as a cyst. No prenatal test.
+S Children’s Liver Disease Foundation.
+
+@crigler-najjar-syndrome
+B UGT1A1 joins bilirubin to glucuronic acid. Type 1 has none, and type 2 has under 10% activity. Incidence is about 1 in a million.
+H Jaundice from the first days, lasting beyond weeks, drowsiness, arching. • Related parents.
+E Jaundice only. Tone, hearing, eye movements and reflexes for brain injury.
+I Unconjugated bilirubin: over 340 µmol/l in type 1, about 100 to 340 in type 2. • Normal blood film and liver enzymes. • Phenobarbital trial lowers type 2 by over 25 to 30%. • UGT1A1 testing within R171.
+D Haemolysis, breast milk jaundice, hypothyroidism, Gilbert syndrome with G6PD deficiency or spherocytosis.
+N Type 1: brain damage risk for life, worse with illness. Phototherapy loses effect in the teens as skin thickens. Type 2: usually normal life.
+M Type 1: phototherapy 10 to 12 hours daily, calcium phosphate, rapid care of illness, liver transplant. Gene therapy is in trials. • Type 2: phenobarbital if needed. • Avoid drugs that displace bilirubin, such as sulfonamides and ceftriaxone.
+G Autosomal recessive, 1 in 4. Parents may have Gilbert syndrome, which also affects risk of jaundice in other children.
+P Prenatal testing with known variants. Plan phototherapy from birth.
+S Children’s Liver Disease Foundation.
+
+@gilbert-syndrome
+B An extra TA in the UGT1A1 promoter (*28) lowers enzyme to about 30%. About 1 in 10 white people have two copies. A coding variant (*6) is common in East Asia.
+H Yellow eyes with fasting, stress or illness. • Drug plans (irinotecan, atazanavir). • Exclude dark urine, itch and weight loss.
+E Normal apart from mild jaundice. No large spleen.
+I Unconjugated bilirubin, usually under 80 µmol/l, with normal liver enzymes, blood count and reticulocytes. • Genotype (R176) only if it changes care.
+D Haemolysis, Crigler-Najjar type 2, hepatitis, heart failure, Rotor and Dubin-Johnson syndromes (conjugated).
+N Harmless, and linked to lower heart disease risk. Gallstones are slightly more common. With spherocytosis or thalassaemia, jaundice is worse.
+M Reassure in writing. • No diet, no follow-up. • Record it for prescribers: lower irinotecan starting dose in people with two copies.
+G Autosomal recessive trait. Relatives do not need testing.
+P May lengthen newborn jaundice. Otherwise no effect.
+S British Liver Trust.
+
+@progressive-familial-intrahepatic-cholestasis
+B Transporters that move bile into ducts are faulty: ATP8B1 (type 1), ABCB11 (type 2), ABCB4 (type 3) and others such as TJP2, NR1H4 and MYO5B. Incidence is about 1 in 50,000 to 100,000.
+H Itch, sleep loss, jaundice, growth, diarrhoea, deafness (type 1). • Mother’s itching in pregnancy. • Related parents.
+E Scratch marks, short stature, liver and spleen, rickets, bruising and clubbing.
+I Bile acids very high. • GGT low or normal in types 1 and 2, high in type 3. • R171. • Vitamins, clotting, alpha-fetoprotein, ultrasound. • Biopsy with BSEP stain.
+D Biliary atresia, Alagille syndrome, bile acid synthesis defects (no itch), cystic fibrosis, ARC syndrome (VPS33B), and benign recurrent cholestasis.
+N Type 2 progresses fastest, with about 5 to 15% liver cancer risk in childhood. Many need transplant by the teens. Milder variants cause episodes only.
+M Vitamins and nutrition. • IBAT inhibitor (odevixibat is a NICE option), rifampicin. • Bile diversion. • Transplant: cures liver disease, but type 1 diarrhoea can worsen. • AFP and ultrasound every 6 months in type 2.
+G Autosomal recessive, 1 in 4. Carriers may have pregnancy cholestasis, gallstones or drug-induced jaundice, notably with ABCB4. Avoid the combined pill in carriers with symptoms.
+P Monitor bile acids in carrier mothers. Prenatal testing by known variants.
+S Children’s Liver Disease Foundation, PFIC Network.
+
+@bile-acid-synthesis-disorders
+B Enzymes that make bile acids from cholesterol are missing. HSD3B7 is commonest in infants. CYP27A1 causes cerebrotendinous xanthomatosis (CTX), often missed for decades. CYP7B1 can cause infant liver failure or spastic paraplegia type 5.
+H Infant: jaundice without itch, bleeding from vitamin K lack. • CTX: infant jaundice, chronic diarrhoea, cataract before 20, then unsteadiness, memory or psychiatric change. • Related parents.
+E Liver and spleen, rickets. CTX: Achilles lumps, cataract, spasticity, ataxia, neuropathy.
+I Low or normal GGT and normal routine bile acids. • Urine bile acids by mass spectrometry. • Cholestanol for CTX. • R171, or neurology panels. • MRI: dentate nuclei change.
+D PFIC, biliary atresia, vitamin E lack, familial hypercholesterolaemia, spinocerebellar ataxia, and sitosterolaemia (ABCG5, ABCG8).
+N Without treatment: liver failure or progressive neurological disease. Early treatment reverses liver disease and prevents most CTX disability.
+M Cholic acid (synthesis defects) or chenodeoxycholic acid (CTX) for life. • Vitamins. • Statin added in some with CTX. • Cataract surgery, bone and heart care.
+G Autosomal recessive, 1 in 4. Test siblings at once, as treatment is preventive.
+P Discuss continued bile acid treatment with the specialist team. Test newborn siblings early.
+S Metabolic Support UK, CTX Alliance.
+
+@hirschsprung-disease
+B Nerve cells fail to reach the end of the bowel by week 12. It affects about 1 in 5,000 births, four boys to one girl. RET variants are found in about half of familial and 15 to 35% of isolated cases. A common RET enhancer variant adds risk.
+H First stool after 48 hours, green vomit, constipation from birth, fever with bloating. • Family bowel surgery, thyroid cancer. • Length of affected bowel.
+E Swollen belly, tight rectum, pigment and hearing (Waardenburg), face (Mowat-Wilson, Down), breathing in sleep, growth.
+I Suction rectal biopsy. • R218 for RET in long segment, familial or cysteine codon concern. • Array or R27 if syndromic.
+D Cystic fibrosis (meconium ileus), hypothyroidism, small left colon, visceral myopathy (ACTG2), MEN2B, and simple constipation.
+N Most have good function after surgery, though soiling or constipation lasts in many. Enterocolitis affects about a third and can be fatal.
+M Washouts then pull-through surgery. • Urgent care for fever and swelling. • RET codon 609, 611, 618 or 620 variants cause both this and MEN2A: manage thyroid risk. • Long-term bowel support.
+G Isolated: about 4% for siblings. Short segment, male index: about 5% for brothers and 1% for sisters. Long segment, female index: up to about 33% for brothers. RET variant: 1 in 2 with reduced, sex-dependent penetrance.
+P Not usually seen on scan. Observe at-risk newborns for stool.
+S Children’s bowel charity ERIC, Contact.
+
+@intestinal-malrotation
+B The bowel turns and fixes in weeks 5 to 12. Incomplete rotation affects up to 1 in 500 at autopsy, but causes illness in about 1 in 6,000 births.
+H Green vomit, sudden pain, collapse, slow growth. • Heart disease, breathing problems, bowel wall defects.
+E Belly, circulation, heart, organ position, other anomalies.
+I Upper GI contrast study at once. • Ultrasound of vessels. • Echocardiogram and spleen scan if organs are misplaced. • R139 for laterality. • Array or R27 with other anomalies.
+D Duodenal atresia, pyloric stenosis (milk vomit, not green), sepsis, Hirschsprung disease, and FLNA, CCBE1, FOXF1 and Cornelia de Lange disorders.
+N Twisting can destroy the bowel within hours, mostly in the first month, but risk remains for life. Outcome is excellent if caught early.
+M Emergency surgery (Ladd procedure). • Short bowel care if bowel is lost. • Planned surgery debated for chance findings with heterotaxy. • Vaccines and antibiotics if no spleen.
+G Isolated: about 1 to 2% or less. Some dominant families are known. Laterality disorders: up to 5 to 10% or 1 in 4 if a recessive gene is found.
+P Seldom found on scan unless there is atresia, diaphragm hernia or heterotaxy.
+S Contact, CHARGE or heterotaxy groups when relevant.
+
+@pyloric-stenosis
+B The outlet muscle of the stomach thickens after birth. It affects about 2 to 3 per 1,000 babies, four to five boys for each girl. Early erythromycin raises risk.
+H Forceful, non-green vomiting after feeds at 2 to 8 weeks, hungry baby, few wet nappies. • Parent treated as a baby.
+E Weight loss, dehydration, visible stomach waves, olive-sized lump.
+I Ultrasound of the pylorus. • Blood gas: low chloride, high bicarbonate, low potassium. • No genetic test in isolated cases.
+D Reflux, overfeeding, cow’s milk allergy, malrotation (green), raised skull pressure, adrenal crisis (high potassium), and metabolic disease.
+N Cured by surgery with no lasting effect.
+M Correct fluids and salts first. • Pyloromyotomy. • Feed within hours.
+G Multifactorial with a sex threshold. Affected father: sons 5%, daughters 2 to 3%. Affected mother: sons 15 to 20%, daughters 7%. Brothers of an affected boy: about 4%; of an affected girl: about 9%. The less often affected sex carries more risk genes.
+P Not detectable before birth. Tell parents the signs to watch for.
+S Contact.
+
+@lactose-intolerance
+B Most humans stop making lactase after childhood. A regulatory variant (−13910C>T) keeps it on in most northern Europeans. About 5 to 10% of white British adults, and most people of East Asian or West African descent, are non-persistent.
+H Bloating and diarrhoea after milk, age at onset, recent gut infection. • Watery diarrhoea from the first feed in a newborn.
+E Normal. Weight loss or anaemia suggests another cause.
+I Two-week lactose-free trial, then reintroduce. • Hydrogen breath test. • Genotyping is not needed.
+D Coeliac disease, irritable bowel syndrome, cow’s milk protein allergy, inflammatory bowel disease, giardia, and congenital lactase deficiency (LCT, Finnish).
+N Harmless. Many tolerate a glass of milk or yoghurt. Secondary intolerance settles in weeks.
+M Reduce, not remove, lactose. • Lactase drops or lactose-free milk. • Keep up calcium and vitamin D. • Congenital type: lactose-free formula at once.
+G Persistence is dominant. Two parents who tolerate milk can have an intolerant child, and it does not raise doubts about parentage. Congenital disease: recessive, 1 in 4.
+P No effect.
+S Guts UK.
+
+@sugar-malabsorption
+B SLC5A1 carries glucose and galactose into cells. SI (sucrase-isomaltase) digests sucrose and starch. SI deficiency is common in Greenland and Alaska Inuit, and probably missed elsewhere.
+H Diarrhoea timing with feeds: first days (SLC5A1) or at weaning or with fruit and medicine syrups (SI). • Improves with fasting. • Related parents.
+E Dehydration, sore nappy area, growth. Otherwise normal.
+I Acid stool with sugars. • Trial of fructose-based formula. • High sodium in blood; glucose in urine. • R331. • Breath test for SI.
+D Congenital lactase deficiency, microvillus inclusion disease, infection, cow’s milk allergy, coeliac disease, irritable bowel syndrome.
+N SLC5A1: fatal without diet, normal life with it; kidney stones in some. SI: symptoms ease with age.
+M SLC5A1: fructose formula, then low glucose and galactose diet for life. Standard rehydration drinks make it worse. • SI: low sucrose and starch, sacrosidase enzyme where available.
+G Autosomal recessive, 1 in 4. SI carriers may have mild irritable bowel symptoms. Test new siblings before the first feed or watch closely.
+P Plan feeding from birth. Polyhydramnios is not typical.
+S Contact, Metabolic Support UK.
+
+@inherited-diarrhoeas-of-infancy
+B Faults in cell surface (MYO5B, STX3), adhesion (EPCAM), transport (SLC26A3, SLC9A3), hormones (NEUROG3) or immunity cause lasting diarrhoea. Each affects well under 1 in 100,000.
+H Excess fluid in pregnancy, onset in first days, water-like stool mistaken for urine, effect of fasting, infections, hair, face. • Related parents.
+E Dehydration, no meconium, choanal atresia, eyes (tufting disease), woolly hair and face (TTC37), skin, liver.
+I Stool sodium and chloride (over 90 mmol/l in SLC26A3). • Blood gas: alkalosis (SLC26A3) or acidosis. • R331. • Biopsy with electron microscopy. • Immune tests and R15.
+D Infection, cow’s milk allergy, short bowel, Hirschsprung disease, IPEX, cystic fibrosis, congenital glycosylation disorder (MPI), and abetalipoproteinaemia.
+N SLC26A3: good outlook with salt, but kidney damage if untreated. Microvillus inclusion disease: lifelong intravenous feeding. EPCAM: some wean off.
+M Intravenous nutrition by an intestinal failure team. • Salt and potassium replacement. • Liver and line infection care. • Transplant in selected children.
+G Mostly autosomal recessive, 1 in 4. GUCY2C: dominant.
+P Fluid-filled bowel loops and excess fluid on scan. Prenatal testing with known variants.
+S Short Bowel Survivor and Friends, PINNT.
+
+@hereditary-pancreatitis
+B PRSS1 variants (p.Arg122His, p.Asn29Ile) make trypsin resist shut-down. SPINK1, CTRC, CFTR, CPA1 and CEL raise risk. PRSS1 disease affects about 1 in 300,000 or more.
+H Attacks of upper belly pain from about 10, age at first attack, alcohol, smoking, gallstones, drugs. • Chest or sinus disease, infertility. • Family pancreatitis, diabetes, cancer.
+E Often normal between attacks. Weight, jaundice.
+I Calcium, triglycerides, ultrasound or MRCP. • Stool elastase, HbA1c, vitamins, bone density. • R175. • Sweat test.
+D Gallstones, high triglycerides (LPL), hyperparathyroidism, annular pancreas or divisum, autoimmune pancreatitis, cystic fibrosis and trauma.
+N PRSS1: chronic pancreatitis by 20s to 30s, enzyme failure in about 40 to 50% and diabetes in half or more by 50. Pancreatic cancer lifetime risk is about 10 to 40%, higher and earlier in smokers.
+M Never smoke or drink alcohol. • Enzymes, pain team, diabetes care. • Pancreatic surveillance through EUROPAC from 40 in PRSS1 disease. • Total removal with islet transplant for selected people.
+G PRSS1: 1 in 2, about 80% penetrance. SPINK1 and CFTR: risk factors; many carriers are well, so predictive testing is not useful. Testing well children for PRSS1 is optional and needs discussion.
+P Prenatal testing is rarely requested. PGT is possible for PRSS1.
+S EUROPAC, Guts UK, Pancreatic Cancer UK.
+
+@inflammatory-bowel-disease
+B Crohn disease and ulcerative colitis affect about 1 in 120 to 200 UK people. Heritability is about 50 to 75% for Crohn disease and lower for colitis. Very early onset (under 6) has a single-gene cause in about 5 to 10%, more if under 2.
+H Age, stool blood, perianal disease, infections, skin, joints, eczema, bleeding. • Male infections in the family; related parents.
+E Growth, mouth, perianal abscess, skin, nodes, liver, hair, eyes and joints.
+I Calprotectin, endoscopy. • Under 2, or under 6 with severe or unusual disease: immunoglobulins, lymphocytes, neutrophil burst test, R15. • Male with severe virus illness: XIAP.
+D Chronic granulomatous disease, IL10 receptor disease, XIAP, IPEX, Wiskott-Aldrich syndrome, TTC7A disease, Hirschsprung enterocolitis, infection, allergy, and Hermansky-Pudlak syndrome.
+N Lifelong and variable. Colitis raises bowel cancer risk after 8 to 10 years. IL10R disease is severe but curable by transplant.
+M Usual gastroenterology care. • Transplant in IL10R, XIAP and some others. • Check TPMT and NUDT15 before thiopurines. • Avoid anti-TNF without expert advice in CGD.
+G Crohn: child about 5% with one parent, up to 30% with both; sibling about 5 to 10%. Colitis: about 2 to 5%. Single-gene types: by gene.
+P Conceive in remission. Continue most drugs, but not methotrexate.
+S Crohn’s & Colitis UK, CICRA.
+
+@severe-congenital-and-cyclic-neutropenia
+B ELANE variants cause about half of severe disease and nearly all cyclic disease. HAX1 (Kostmann disease), G6PC3, SRP54, JAGN1 and VPS45 are others. Incidence is about 1 in 200,000.
+H Fevers, cord infection, boils, gum disease, mouth ulcers in a cycle. • Seizures or delay (HAX1). • Race: a benign low count linked to the Duffy-null type is common in people of African or Middle Eastern descent.
+E Mouth, teeth, skin, nodes, growth, heart murmur and visible veins (G6PC3), pancreas signs.
+I Repeat counts twice weekly for 6 weeks. • Marrow: arrest at promyelocytes. • Neutrophil antibodies. • R313 or R15. • CSF3R tumour variants over time.
+D Autoimmune neutropenia of infancy, virus, drugs, Shwachman-Diamond, Cohen, WHIM (CXCR4), GATA2 and X-linked neutropenia (WAS gain of function), glycogen storage disease 1b, B12 lack.
+N Severe disease: without G-CSF most died in early childhood. Leukaemia risk is about 15 to 20% after 10 to 15 years, highest with high G-CSF needs. Cyclic disease has little leukaemia risk.
+M G-CSF to lowest effective dose. • Fever plan. • Dental care. • Yearly marrow in severe disease. • Transplant if poor response or marrow change.
+G ELANE: 1 in 2; parents may be mosaic and well. HAX1, G6PC3, JAGN1: 1 in 4. Sibling donors must be tested first.
+P G-CSF can continue in pregnancy with advice. Test cord blood.
+S Contact, Immunodeficiency UK.
+
+@shwachman-diamond-syndrome
+B SBDS helps assemble ribosomes. Most variants come from swapping with a nearby pseudogene (c.183_184delinsCT, c.258+2T>C). Incidence is about 1 in 75,000 to 170,000.
+H Loose fatty stools in infancy, infections, short stature, learning, eczema. • Siblings.
+E Height, chest shape, liver, skin, hips, development and teeth.
+I Neutrophils, often up and down. • Pancreatic isoamylase, trypsinogen, elastase. • Sweat test. • Skeletal X-rays. • R91. • Marrow with cytogenetics.
+D Cystic fibrosis, Pearson syndrome, cartilage-hair hypoplasia, Johanson-Blizzard syndrome (UBR1), Fanconi anaemia, Diamond-Blackfan anaemia, and coeliac disease.
+N Fat absorption improves by about 4 in half. Marrow failure or myeloid cancer affects about 15 to 35% by 30 to 40. TP53 changes in blood predict progression. Learning and attention problems are common.
+M Enzymes and fat-soluble vitamins. • Blood count every 3 to 6 months, marrow every 1 to 3 years. • G-CSF when needed. • Early transplant discussion. • Bone, growth, dental and learning support.
+G Autosomal recessive, 1 in 4. One parent may not carry a variant in about 10%, because new conversion events occur. EFL1, DNAJC21: recessive. SRP54: dominant.
+P Prenatal testing with known variants; pseudogene makes testing specialised.
+S Shwachman-Diamond Syndrome Support UK.
+
+@x-linked-agammaglobulinaemia-bruton
+B BTK drives B cell growth. Without it there are almost no B cells or antibodies. It affects about 1 in 200,000 males, and causes 85% of inborn agammaglobulinaemia.
+H Infections from 6 to 9 months once maternal antibody fades: ears, chest, joints, meningitis, giardia. • Long virus illness (enterovirus). • Affected maternal uncles.
+E Absent tonsils and nodes, growth, chest crackles, clubbing, joints and neurology.
+I IgG, IgA, IgM very low. • B cells under 1 to 2%. • R233. • Chest CT and lung function. • Vaccine responses absent.
+D Transient low antibodies of infancy, CVID, SCID, X-linked hyper-IgM, myelodysplasia, and recessive agammaglobulinaemia (IGHM, CD79A).
+N Good life span with early antibody replacement. Lung damage is the main long-term problem. Chronic enterovirus brain infection is rare but serious. Stomach and bowel cancers are slightly raised.
+M Immunoglobulin for life, by vein or under the skin. • Early antibiotics. • Yearly lung review. • No live vaccines. • Test for infection by PCR, not antibodies.
+G X-linked. Sons of a carrier 1 in 2. About a third to a half have no family history. Carriers are well. Test maternal sisters.
+P Test male newborns by B cell count and variant. Avoid live rotavirus and BCG until clear.
+S Immunodeficiency UK.
+
+@chronic-granulomatous-disease
+B Neutrophils cannot make the oxidative burst that kills some bacteria and fungi. CYBB on Xp21.1 causes about 65 to 70%. NCF1 has a pseudogene and is the commonest recessive gene. Incidence is about 1 in 200,000 to 250,000.
+H Deep abscess, lymph node, bone or liver infection, bowel inflammation, reactions to BCG, gardening or building dust. • Carrier mother’s mouth ulcers or sun rash.
+E Nodes, liver, spleen, scars, perianal disease, growth and chest.
+I DHR flow test, which also shows carriers as two groups. • R15. • Cultures: Staphylococcus aureus, Burkholderia, Serratia, Aspergillus. • Chest CT.
+D Other neutrophil defects, Crohn disease, tuberculosis, hyper-IgE syndrome (STAT3), sarcoidosis, and myeloperoxidase deficiency (harmless).
+N Survival into the 40s or beyond is usual with prevention; residual oxidase activity predicts better outcome. Transplant success is about 90%.
+M Co-trimoxazole and itraconazole for life. • Avoid mulch, compost, dusty barns. • No BCG. • Early transplant discussion. • Treat colitis with specialist advice.
+G CYBB: sons of a carrier 1 in 2. Large deletions can add McLeod syndrome (XK), Duchenne muscular dystrophy or retinitis pigmentosa. Recessive types: 1 in 4. Carriers with under 20% working cells may have infections.
+P Prenatal testing by variant. No BCG for at-risk babies.
+S CGD Society.
+
+@wiskott-aldrich-syndrome
+B WAS protein shapes the skeleton of blood cells. Loss gives the classic syndrome; partial loss gives X-linked low platelets; gain of function gives X-linked neutropenia. Incidence is about 1 in 100,000 to 250,000 males.
+H Bleeding from birth, bloody stools, eczema, ear and chest infections, autoimmune disease. • Affected males on mother’s side labelled as immune platelet disease.
+E Bruises, petechiae, eczema, nodes, spleen, joints.
+I Platelets under 70 with small volume. • Low IgM, high IgA and IgE, falling T cells. • R20. • WAS protein by flow.
+D Immune thrombocytopenia (normal or large platelets), hyper-IgE syndromes (DOCK8), WIPF1 deficiency, TAR syndrome, and leukaemia.
+N Classic disease: death in the first two decades without transplant, from bleeding, infection or lymphoma. Transplant before 5 from a matched donor gives over 90% survival.
+M Transplant early, or gene therapy for those without a donor under current rules. • Antibiotics, immunoglobulin, irradiated blood. • Avoid live vaccines and aspirin. • Spleen removal is generally avoided.
+G X-linked. Sons of a carrier 1 in 2. Carriers are well with skewed X-inactivation. Check platelets and variant in brothers.
+P Prenatal testing by variant. Avoid instrument delivery and scalp monitoring for at-risk boys.
+S Immunodeficiency UK.
+
+@familial-mediterranean-fever
+B MEFV variants in exon 10 (p.Met694Val, p.Val726Ala, p.Met680Ile) make pyrin over-active. Carriers are up to 1 in 3 to 1 in 7 in Armenian, Turkish, Arab, North African and Jewish groups.
+H Attacks of 12 to 72 hours, fever with belly, chest, ankle or scrotal pain, from childhood. • Appendix removed with no cause. • Family kidney failure.
+E Between attacks normal. In attacks: tender rigid belly, red skin patch over the shin or ankle.
+I Raised CRP and serum amyloid A in attacks. • Urine protein between attacks. • R413. • A clear response to colchicine supports it.
+D Appendicitis, porphyria, TRAPS, mevalonate kinase deficiency, hereditary angioedema, endometriosis, and PFAPA.
+N Without treatment, amyloid kidney failure was common, most with p.Met694Val. With colchicine, life span is normal.
+M Daily colchicine for life, including in pregnancy. • IL-1 blocker if attacks continue. • Yearly urine protein. • Avoid clarithromycin with colchicine. • National Amyloidosis Centre advice.
+G Autosomal recessive, 1 in 4. In high-carrier families, parent and child may both be affected. About a quarter of people with typical disease have only one variant. p.Glu148Gln is common and usually harmless.
+P Colchicine is considered safe in pregnancy and for fathers. No routine amniocentesis.
+S FMF and AID Global Association, UK Kidney Association patient pages.
+
+@cryopyrin-disorders-caps
+B NLRP3 gain of function makes too much IL-1 beta. Prevalence is about 1 to 3 per million. Severe newborn disease (CINCA, also called NOMID) is usually new, and up to a third or more of variant-negative cases are mosaic.
+H Rash most days from infancy, worse with cold or evening, fever, joint pain, red eyes, headaches, hearing loss. • Relatives with the same rash.
+E Hive-like rash without itch, conjunctivitis, clubbing, knee overgrowth, large head, discs and hearing.
+I CRP and serum amyloid A raised. • R413; ask about mosaic detection. • Hearing test, eye examination, urine protein. • Lumbar puncture and MRI in severe disease.
+D Urticaria, Schnitzler syndrome, NLRP12 and NLRC4 disorders, systemic juvenile arthritis, congenital infection, and PLCG2 disease.
+N Mild type: normal life span. Muckle-Wells: deafness in most and amyloid in about a quarter untreated. CINCA: brain, sight and joint damage without treatment.
+M Anakinra or canakinumab through the National Amyloidosis Centre. • Hearing and eye checks yearly. • Avoid cold. • Vaccines before treatment.
+G Familial forms: 1 in 2. Mosaic parents or adults with late onset are known. Severity can vary.
+P Anakinra has the most experience in pregnancy. Test newborns with rash.
+S CAPS and autoinflammatory groups, National Amyloidosis Centre.
+
+@traps
+B TNFRSF1A variants, mostly affecting cysteines, misfold the TNF receptor. It affects about 1 in a million, first described in an Irish family (“Hibernian fever”).
+H Attacks over 7 days, every 5 to 6 weeks, from about 3 years. Moving muscle pain, belly pain, red eyes. • Family amyloid.
+E Tender red patch that moves down a limb, eyelid swelling, nodes, chest rub.
+I CRP and serum amyloid A. • R413. • Urine protein.
+D Familial Mediterranean fever, mevalonate kinase deficiency, infection, lymphoma, adult Still disease.
+N Attacks may merge into constant symptoms. Amyloid in about 10 to 15%, more with cysteine variants. Low-penetrance p.Arg121Gln is found in 1 to 2% or more of healthy people and often settles.
+M Steroids for attacks. • Canakinumab or anakinra. • Avoid infliximab, which can worsen it. • Colchicine is weak. • Yearly urine protein.
+G Autosomal dominant, 1 in 2; about 85% or higher penetrance for structural variants. Do not over-diagnose with p.Arg121Gln.
+P Plan drugs with the specialist team.
+S National Amyloidosis Centre patient resources.
+
+@blau-syndrome
+B Gain-of-function variants in the NACHT domain of NOD2 (such as p.Arg334Gln) cause granulomas. It affects under 1 in a million. Early-onset sarcoidosis is the same condition when new.
+H Rash in the first year, boggy joint swelling by 2 to 4, painful or blurred eyes, fever. • Relatives with uveitis or arthritis.
+E Fine bumpy tan rash, swollen tendon sheaths, bent fingers, eyes, blood pressure.
+I Biopsy: granulomas without caseation. • R413. • Slit lamp and OCT. • Kidney and liver tests, echocardiogram and vessel imaging if indicated.
+D Juvenile arthritis (JIA uveitis is usually silent), sarcoidosis, chronic granulomatous disease, tuberculosis and Behçet disease.
+N Uveitis affects about 80% and causes severe sight loss in a quarter or more. Joints stay flexible for years, then stiffen. Vessel, kidney and liver disease can occur.
+M Eye review every 3 months. • Steroids, methotrexate, adalimumab or infliximab. • Physiotherapy. • Blood pressure checks.
+G Autosomal dominant, 1 in 2, full penetrance; about half new, with mosaicism reported. Crohn-linked NOD2 variants are loss of function and different.
+P Methotrexate must be stopped before conception.
+S Versus Arthritis, Olivia’s Vision.
+
+@interferonopathies-aicardi-goutieres
+B Cells mistake their own DNA or RNA for a virus and make type I interferon. Nine or more genes cause Aicardi-Goutières syndrome. Related diseases include SAVI (STING1) and Singleton-Merten syndrome (IFIH1).
+H Irritability, fevers without infection, feeding, loss of skills at about 4 months, chilblains. • Related parents. • Relatives with lupus or chilblains (TREX1).
+E Small head, stiff limbs, dystonia, poor visual attention, purple toes and ears, liver and spleen, glaucoma.
+I CT for calcium; MRI for white matter and front temporal cysts. • Interferon signature. • CSF cells and neopterin. • CMV and other infection tests. • R413, R14 or R109. • Platelets and liver tests.
+D CMV and other congenital infection, Cockayne syndrome, mitochondrial disease, COL4A1 disease, Krabbe disease, RNASET2 disease and lupus.
+N Early-onset disease is severe, with about a quarter to a third dying in childhood. RNASEH2B can be milder. ADAR: sudden striatal damage after infection, or spastic paraplegia. SAMHD1: brain vessel disease.
+M JAK inhibitors through specialists reduce skin signs and fevers. • Movement, feeding and seizure care. • Eye pressure, thyroid, liver checks. • Brain vessel imaging in SAMHD1.
+G Mostly recessive, 1 in 4. IFIH1 and some TREX1 and ADAR: dominant, with well carriers of IFIH1. Severity varies between siblings.
+P Scans may show calcium and small head late. DNA testing with known variants.
+S AGS Awareness, Contact.
+
+@hereditary-angioedema
+B Low or faulty C1 inhibitor (SERPING1) lets bradykinin build up. Type 1 (85%) has a low level; type 2 a normal level with poor function. It affects about 1 in 50,000. Types with normal C1 inhibitor involve F12, PLG and others.
+H Swelling lasting 2 to 5 days, belly pain with vomiting, no hives, triggers (injury, stress, oestrogen, ACE inhibitors). • Family deaths from choking. • Rash like rings before attacks.
+E Between attacks normal. In attacks: airway first.
+I C4 low even between attacks. • C1 inhibitor level and function. • R341, or R368. • C1q low in acquired disease.
+D Allergy, ACE inhibitor swelling, acquired C1 inhibitor deficiency (lymphoma), appendicitis, and idiopathic angioedema.
+N Onset at about 8 to 12, worse at puberty. Untreated throat attacks had a mortality up to 30%. With treatment, near normal life.
+M Home icatibant or C1 inhibitor and an emergency card. • Cover for dental work and surgery. • Prevention: berotralstat, lanadelumab or C1 inhibitor by NICE criteria. • Avoid oestrogen and ACE inhibitors.
+G Autosomal dominant, 1 in 2, high penetrance. 20 to 25% are new. Test children; repeat biochemical tests after 1 year unless DNA is used. F12: mainly women, low penetrance.
+P Attacks may increase. Use C1 inhibitor in pregnancy and have it ready for birth.
+S HAE UK.
+
+@autoimmune-disease
+B Common autoimmune disease is polygenic, with HLA the main risk. Rare single-gene disorders of tolerance include IPEX (FOXP3), APS1 (AIRE), ALPS (FAS), CTLA4 and LRBA deficiency, and STAT3 gain of function.
+H Number of diseases, ages, infections, diarrhoea, eczema, candida, cramps, lumps. • Males lost in infancy (IPEX). • Finnish, Sardinian or Iranian Jewish descent (APS1).
+E Growth, skin, nails, mouth candida, enamel, nodes, spleen, vitiligo, hair loss.
+I Autoantibodies, calcium, cortisol, thyroid, glucose. • Double-negative T cells (ALPS). • Interferon antibodies (APS1). • R155, R157 or R19 by picture.
+D Chance clustering, neonatal diabetes (INS, KCNJ11), Down and Turner syndromes, coeliac disease.
+N IPEX: fatal in infancy without transplant. APS1: candida, then hypoparathyroidism, then adrenal failure, with later ovarian failure. ALPS: improves with age, lymphoma risk about 10%.
+M Replace hormones; screen APS1 yearly for new disease. • Sirolimus for ALPS and IPEX; abatacept for CTLA4 and LRBA. • Transplant for IPEX. • Avoid spleen removal in ALPS.
+G Type 1 diabetes: sibling 5 to 8%, child of affected father 6%, of mother 2 to 4%, identical twin 30 to 50%. FOXP3: sons of a carrier 1 in 2. APS1: 1 in 4. FAS: 1 in 2, reduced penetrance.
+P Maternal anti-Ro antibodies: 1 to 2% risk of fetal heart block, 15 to 20% after one affected child.
+S Immunodeficiency UK, Addison’s Disease Self-Help Group.
+
+@juvenile-arthritis-and-rare-childhood-rheumatic-disease
+B Juvenile idiopathic arthritis affects about 1 in 1,000 UK children. Risk comes from HLA and many small effects. Rare single-gene look-alikes start early, run in families or fail usual treatment.
+H Morning stiffness, limp, eyes, fever, rash, infections, strokes. • Related parents. • Family lupus, psoriasis, uveitis.
+E Joints for warm swelling, or cool, stiff, bony swelling (not inflammatory), skin livedo, eyes, nodes and blood pressure.
+I ANA, CRP, blood count, ferritin. • Slit lamp. • Joint X-ray. • R413. • Complement (C1q, C4). • ADA2 enzyme.
+D Non-inflammatory mimics: progressive pseudorheumatoid dysplasia (CCN6), CACP syndrome (PRG4), MONA (MMP2), MPS I. Also leukaemia, infection, CAPS, Blau syndrome and DIRA.
+N About half enter remission. Uveitis affects 10 to 20% and is silent, most in young ANA-positive girls. ADA2 deficiency: strokes stop with anti-TNF.
+M Methotrexate, biologics, joint injection. • Eye checks every 3 to 4 months at first. • ADA2: anti-TNF, avoid aspirin or clot-dissolving drugs. • Skeletal mimics: stop immune suppression.
+G JIA: sibling risk about 1% or less. Recessive disorders: 1 in 4. Test well siblings for ADA2.
+P Not relevant for common types.
+S Versus Arthritis, JIA@NRAS.
+
+@hereditary-spherocytosis
+B Red cell membrane proteins are weak, so cells become spheres and are trapped in the spleen. It affects about 1 in 2,000 to 5,000 northern Europeans. ANK1 causes about half.
+H Newborn jaundice, tiredness, gallstones, sudden pallor after a viral illness. • Relatives with spleen or gallbladder removal.
+E Jaundice, pallor, spleen, growth.
+I Film with spherocytes, raised MCHC and reticulocytes, negative direct antiglobulin test. • EMA binding. • R92 if atypical, transfused or severe. • Ultrasound for stones.
+D Autoimmune haemolysis, ABO disease of the newborn, G6PD deficiency, elliptocytosis (SPTA1, EPB41), stomatocytosis (PIEZO1: avoid spleen removal), and congenital dyserythropoietic anaemia.
+N Mild in 20 to 30%, moderate in 60%, severe in 10%. Parvovirus stops red cell production for 1 to 2 weeks.
+M Folic acid in moderate or severe disease. • Explain parvovirus. • Spleen removal after 6 for severe disease, with vaccines and penicillin. • Gallstone care. • Newborn: watch bilirubin.
+G 75% dominant, 1 in 2. The rest are new or recessive (SPTA1). Check blood films of parents and siblings. Severity is often similar in a family.
+P Extra folic acid. Test cord blood and watch for jaundice.
+S British Society for Haematology patient links, Contact.
+
+@g6pd-deficiency
+B G6PD protects red cells from oxidation. It affects about 400 million people worldwide, as it protects against malaria. The African type (A−) is milder than the Mediterranean type. Rare variants cause constant haemolysis.
+H Dark urine and pallor 1 to 3 days after fava beans, infection, mothballs or drugs. • Newborn jaundice. • Mediterranean, African, Middle Eastern or Asian descent.
+E Jaundice, pallor, dark urine, usually no large spleen.
+I Enzyme test, repeated 6 to 8 weeks after an attack. • Film: bite cells, Heinz bodies. • Women: enzyme may look normal, so DNA helps. • R92 for chronic haemolysis.
+D Spherocytosis, sickle cell disease, autoimmune haemolysis, unstable haemoglobin, haemolytic uraemic syndrome and pyruvate kinase deficiency.
+N Most have no symptoms for life. Attacks are self-limiting but may need transfusion. Severe newborn jaundice can cause brain injury.
+M Written list of drugs to avoid: rasburicase, primaquine, tafenoquine, dapsone, methylene blue, nitrofurantoin, some quinolones. • No fava beans. • Early review of newborn jaundice.
+G X-linked. Sons of a carrier 1 in 2. All daughters of an affected man are carriers. In high-frequency groups, women may have two copies.
+P Avoid nitrofurantoin near birth. Tell the neonatal team.
+S G6PD Deficiency UK groups.
+
+@pyruvate-kinase-deficiency
+B Red cells depend on this enzyme for energy. PKLR variants shorten their life. It affects about 1 in 20,000 to 300,000, more in Amish and Roma groups. High 2,3-BPG helps oxygen release, so anaemia is better tolerated than expected.
+H Newborn jaundice needing exchange transfusion, tiredness, gallstones, iron treatment given wrongly. • Related parents.
+E Pallor, jaundice, spleen, forehead bossing, leg ulcers.
+I Enzyme activity (interpret with reticulocytes and recent transfusion). • R92. • Ferritin and liver MRI for iron. • Exclude KLF1 disease.
+D G6PD deficiency, spherocytosis, congenital dyserythropoietic anaemia, thalassaemia, glucose-6-phosphate isomerase and other enzyme defects.
+N Ranges from fetal swelling to mild anaemia. Iron overload occurs even without transfusion. After spleen removal, reticulocytes rise sharply and clots are more common.
+M Folic acid; transfuse by symptoms. • Chelation. • Spleen removal after 5 in severe cases. • Mitapivat depends on current licence and guidance; it does not work with two non-missense variants. • Bone and gallstone checks.
+G Autosomal recessive, 1 in 4. Siblings often have similar severity.
+P Anaemia may worsen in pregnancy. Fetal Doppler if a previous baby was severely affected.
+S Contact, UK rare anaemia networks.
+
+@diamond-blackfan-anaemia
+B Ribosome faults stop red cell production through p53. RPS19 causes about 25%; over 20 other ribosomal genes, GATA1 and TSR2 follow. Incidence is about 5 to 7 per million births.
+H Pallor at 2 to 3 months, poor feeding, small size. • Mild lifelong anaemia or thumb anomaly in a parent. • Miscarriages and hydrops.
+E Thumbs (three bones, flat thenar), cleft, wide-set eyes, webbed neck, heart, height, kidneys.
+I Large red cells, low reticulocytes, normal white cells and platelets. • eADA before transfusion. • R91 with copy number. • Marrow. • Echocardiogram and kidney scan. • Parvovirus test.
+D Transient erythroblastopenia of childhood, Fanconi anaemia, Pearson syndrome, parvovirus, 22q11.2 deletion, Treacher Collins syndrome, and CECR1 (ADA2) deficiency.
+N About 20% reach remission by 25. About 40% stay on steroids and 40% on transfusion. Cancer risk is about 5 times higher: bowel, osteosarcoma, myelodysplasia, leukaemia.
+M Transfuse in the first year; start steroids after 1. • Chelation. • Transplant from a tested sibling. • Growth, hormone and heart checks. • Bowel cancer screening from about 20 is suggested internationally.
+G Autosomal dominant, 1 in 2, variable penetrance; 55% new. GATA1 and TSR2: X-linked. Test parents’ blood count, eADA and variant, even if well.
+P Affected women risk pre-eclampsia, loss and anaemia. Scan for hydrops by Doppler.
+S DBA UK.
+
+@inherited-thrombophilia
+B Factor V Leiden and the prothrombin variant are common and weak. Deficiency of antithrombin, protein C or protein S is rare and stronger. Lifetime clot risk with one Leiden copy is about 10%; two copies raise risk about 10 to 18 times.
+H Age, site and trigger of clot, pill, pregnancy, cancer, surgery. • First-degree relatives with clots under 50. • Newborn skin necrosis or eye bleeding (protein C).
+E Leg changes, unusual sites, skin necrosis on warfarin.
+I Test only if it changes care: usually unprovoked clot plus strong family history, after stopping treatment. • Not in the acute phase or on some anticoagulants. • Antiphospholipid tests. • R97 when criteria are met.
+D Antiphospholipid syndrome, cancer, myeloproliferative disease (JAK2), PNH, homocystinuria, nephrotic syndrome, and pregnancy-related falls in protein S.
+N Most Leiden carriers never clot. Antithrombin deficiency: about half have a clot by 40 to 50. Two faulty protein C copies: life-threatening disease at birth.
+M Anticoagulation by clot history. • Avoid combined oestrogen pill with family history plus a strong defect. • Cover for surgery. • Protein C concentrate for newborn disease.
+G Autosomal dominant with low penetrance, 1 in 2. Do not test children or whole families for Leiden. MTHFR testing has no value.
+P Heparin in pregnancy and for 6 weeks after for high-risk groups. Leiden is not a proven cause of early miscarriage.
+S Thrombosis UK.
+
+@von-willebrand-disease
+B This factor sticks platelets to vessel walls and protects factor VIII. Low levels occur in up to 1%, but clinical disease in about 1 in 1,000 to 10,000. Type 1: partly low. Type 2: faulty (2A, 2B, 2M, 2N). Type 3: absent.
+H Nosebleeds over 10 minutes, heavy periods, dental and childbirth bleeding. Use a bleeding score. • Family pattern.
+E Bruises. Telangiectases suggest HHT.
+I VWF antigen and activity, factor VIII, blood group, platelets. • Repeat, as stress, oestrogen and pregnancy raise levels. • Multimers, RIPA for 2B. • R121.
+D Mild haemophilia, platelet disorders, haemophilia A carrier, platelet-type disease (GP1BA), and acquired disease with aortic stenosis or blood disease.
+N Mostly mild. Levels rise with age. Type 3: joint and muscle bleeds.
+M Haemophilia centre registration and card. • Tranexamic acid. • Desmopressin trial in type 1. • VWF concentrate for surgery and types 2 and 3. • Hormonal treatment for periods; iron.
+G Types 1, 2A, 2B and 2M: 1 in 2, variable in type 1. Types 3 and 2N: 1 in 4. Low VWF with group O is a risk factor, not a disease to trace.
+P Levels rise in type 1 and fall fast after birth, so watch for late haemorrhage. Type 2B: platelets may fall. Avoid ventouse if baby could have type 3.
+S The Haemophilia Society.
+
+@glanzmann-thrombasthenia
+B Platelets lack the fibrinogen receptor (αIIbβ3). It affects about 1 in 1 million, more in Iraqi Jewish, South Indian, French Manouche and some Irish Traveller families.
+H Bruising, nosebleeds, gum bleeding, very heavy first period. • Related parents. • Previous platelet transfusions.
+E Purpura, pallor, gums. No large spleen.
+I Normal platelet count and film. • Aggregation fails with ADP, collagen and thrombin but works with ristocetin. • Flow cytometry for CD41 and CD61. • R90.
+D Bernard-Soulier syndrome, von Willebrand disease, leukocyte adhesion deficiency type III (FERMT3), drugs, and dominant variants with large platelets.
+N Bleeding eases with age, but childbirth and surgery remain dangerous. Life span is good with specialist care.
+M Tranexamic acid, nasal and dental care. • HLA-matched platelets only when needed, to avoid antibodies. • Recombinant factor VIIa. • Hormonal control of periods. • Transplant in rare severe cases.
+G Autosomal recessive, 1 in 4. Carriers are well.
+P Check for antibodies to fetal platelets: they can cause fetal brain bleeding. Plan birth in a centre with haematology cover.
+S The Haemophilia Society.
+
+@bernard-soulier-syndrome
+B Platelets lack the GPIb-IX-V complex, the receptor for von Willebrand factor. It affects about 1 in 1 million. One-copy variants cause mild large-platelet thrombocytopenia, common in Italy.
+H Nosebleeds, bruising, heavy periods, treated for immune platelet disease without success. • Related parents.
+E Purpura. Look for 22q11.2 signs, as one copy of GP1BB is lost there.
+I Low count with giant platelets; machines may undercount. • No clumping with ristocetin, not corrected by plasma. • Flow for CD42. • R90. • Array if there are other signs.
+D Immune thrombocytopenia, MYH9 disease (deafness, kidneys, cataract), grey platelet syndrome (NBEAL2), type 2B or platelet-type von Willebrand disease, and GATA1 disease.
+N Lifelong moderate bleeding, worst at birth, periods and surgery.
+M Tranexamic acid, desmopressin in some. • Matched platelets. • Factor VIIa. • Avoid spleen removal and steroids. • Medical alert.
+G Autosomal recessive, 1 in 4. With 22q11.2 deletion, a single variant on the other copy is enough.
+P Risk of maternal haemorrhage and of antibodies harming the fetus. Joint care.
+S The Haemophilia Society.
+
+@abo-blood-group
+B ABO adds a sugar to the H antigen. A and B are codominant, and O has no working enzyme, usually from one deleted base. UK: O 48%, A 38%, B 10%, AB 3%.
+H Transfusion, transplant, newborn jaundice, or a question about parentage.
+E Not relevant.
+I Red cell and plasma typing. • DNA only for rare subtypes. • FUT1 and FUT2 for Bombay type and secretor status.
+D Apparent mismatch in a family: laboratory or sample error, weak A types, cis-AB, Bombay type, chimerism, transplant, and leukaemia.
+N Group O: lower clot risk, slightly more bleeding, and more severe cholera. Non-O: more clots, stomach and pancreatic cancer. Effects are small.
+M Match for blood and organs. • Universal red cell donor: O negative. Universal plasma donor: AB.
+G Genotype AO × BO: a child can be A, B, AB or O, each 1 in 4. O × AB: A or B only. ABO is on 9q34, historically linked to nail-patella syndrome (LMX1B), an early example of linkage. Never announce non-parentage from blood groups alone.
+P Group O mother with A or B baby: usually mild jaundice, possible in a first pregnancy.
+S NHS Blood and Transplant.
+
+@rhesus-and-other-red-cell-groups
+B About 15% of white British people are RhD-negative, mostly from deletion of RHD. A fetus with an antigen the mother lacks can trigger antibodies. Anti-D, anti-c and anti-K matter most.
+H Previous affected baby, transfusions, bleeds or procedures without anti-D, father’s group.
+E Fetal scan; newborn pallor, jaundice, swelling, liver and spleen.
+I Antibody level every 4 weeks to 28, then 2-weekly. • Fetal RHD, RHCE and KEL typing from maternal blood. • Brain artery Doppler: over 1.5 MoM suggests anaemia. • RHD variants: some “weak D” types do not need anti-D.
+D Parvovirus, alpha thalassaemia, haemorrhage, G6PD deficiency, spherocytosis, ABO disease, and non-immune hydrops.
+N Usually worse with each pregnancy. With transfusion in the womb, survival is over 90 to 95%. Anti-K causes anaemia with little jaundice.
+M Routine anti-D at 28 weeks (or 28 and 34) and after birth or bleeds, for women carrying an RhD-positive baby. • Fetal transfusion. • Newborn phototherapy, exchange and top-up transfusion. • K-negative blood for women who may conceive.
+G Father with two D copies: all babies at risk. One copy: 1 in 2. RHD copy testing answers this. Kell: about 9% of people carry K, nearly all with one copy.
+P Fetal typing from about 11 weeks avoids unneeded anti-D. PGT is an option after severe disease.
+S NHS Blood and Transplant, Contact.
+
+@kidney-agenesis-and-urinary-tract-anomalies
+B These anomalies affect about 1 in 200 to 500 births and cause about half of childhood kidney failure. A gene or copy number change is found in about 10 to 20%, led by HNF1B and PAX2.
+H Fluid level on scan, infections, diabetes in the mother, ACE inhibitor use. • Family missing kidney, uterine anomaly, deafness, early diabetes.
+E Ears, eyes, neck, digits, spine, genitals, blood pressure, growth and belly muscles.
+I Ultrasound, kidney function, urine protein. • R199 for familial cases, R27 if syndromic. • Eye examination, hearing test. • Glucose, magnesium and urate. • Scan first-degree relatives.
+D Branchio-oto-renal, renal coloboma, HNF1B, Fraser, VACTERL, Townes-Brocks, Kallmann, 22q11.2 and prune belly syndromes, and Turner syndrome.
+N One healthy kidney: near normal life with a small rise in high blood pressure and protein loss. No kidneys: lung underdevelopment, usually fatal at birth. Dysplastic cystic kidney often shrinks away.
+M Yearly blood pressure and urine for single kidney. • Treat blockage and infection. • Plan dialysis or transplant if needed. • Girls with a missing kidney: check uterus after puberty.
+G Bilateral agenesis: about 3 to 4%, or 1 in 2 to pass on with reduced penetrance in families (GREB1L). Single kidney: about 1 to 5% in siblings. One in ten relatives have a silent anomaly.
+P Low fluid from 16 weeks. Offer array and MRI. Amnioinfusion is research only.
+S Kidney Care UK, Potters support groups.
+
+@branchio-oto-renal-syndrome
+B EYA1 (about 40%) and SIX1 (a few per cent) guide ears, neck arches and kidneys. Prevalence is about 1 in 40,000, and it causes about 2% of childhood deafness.
+H Hearing (type and change), neck discharge, ear surgery, kidney scan, tears.
+E Pits in front of the ear, cupped ears, tags, neck sinuses along the front of the muscle, palate and face.
+I R67, with copy number, as deletions are common. • Audiogram. • CT: small cochlea, wide aqueduct. • Kidney ultrasound and function.
+D CHARGE, Townes-Brocks (SALL1), Treacher Collins, renal coloboma, 22q11.2 deletion, branchio-oculo-facial (TFAP2A) syndromes, and simple ear pits (about 1 in 100 people).
+N Deafness in over 90%: mixed in half, may worsen. Kidney anomalies in about two thirds or fewer; kidney failure in about 6%. Learning is normal.
+M Hearing aids, implant, ear surgery with caution. • Remove neck sinuses that get infected. • Yearly kidney check if anomalies. • Avoid ear-toxic drugs.
+G Autosomal dominant, 1 in 2, near full penetrance, very variable. About 10% new. A mildly affected parent can have a baby with no kidneys: offer scans.
+P Detailed kidney and fluid scan at 20 weeks in every pregnancy.
+S National Deaf Children’s Society, Kidney Care UK.
+
+@hnf1b-disease
+B HNF1B switches on genes in kidney, pancreas, liver and genital tract. About half have the 17q12 deletion. It is the commonest gene found in fetal bright kidneys and childhood kidney dysplasia.
+H Fetal kidney scan, diabetes at 10 to 40, gout, cramps, liver tests, uterine anomaly, autism or psychosis. • Family pattern may be hidden.
+E Kidneys, growth, genitals, development, slim build.
+I R193, R141 or R202, with copy number, or array. • Magnesium, urate, liver enzymes, HbA1c, elastase. • Ultrasound of kidneys, pancreas and uterus.
+D Polycystic kidney disease, nephronophthisis, other MODY, Gitelman syndrome, ADTKD (UMOD) and MRKH syndrome.
+N Kidney function ranges from normal to failure before birth; average loss is slow. Diabetes in about half, usually needing insulin. Deletion: more neurodevelopmental problems but slower kidney decline than point variants. Chromophobe kidney cancer is reported rarely.
+M Yearly kidney function, glucose, magnesium, urate and liver tests. • Insulin early if needed. • Magnesium supplements. • Transplant with low-steroid plan. • Development support.
+G Autosomal dominant, 1 in 2, about half new. Severity cannot be predicted. Scan and test parents.
+P Bright kidneys with normal fluid usually do well; low fluid is a poor sign. Offer array. Check mothers for diabetes.
+S Kidney Care UK, Unique (17q12).
+
+@polycystic-kidney-disease-recessive
+B PKHD1 makes fibrocystin in kidney and bile duct cilia. It affects about 1 in 20,000 to 25,000 births; carriers are about 1 in 70. Two truncating variants usually cause severe newborn disease.
+H Low fluid, breathing at birth, blood pressure, feeding, vomiting blood, infections of bile ducts. • Sibling deaths; related parents.
+E Large flanks, breathing, flattened face and talipes, blood pressure, liver, spleen.
+I Ultrasound: large bright kidneys with small cysts; liver texture. • Scan both parents to exclude dominant disease. • R193 or R21. • Kidney and liver function, platelets.
+D HNF1B disease, early dominant disease (including two PKD1 variants), Meckel and Bardet-Biedl syndromes, nephronophthisis, tuberous sclerosis with PKD1 deletion, and glomerulocystic disease.
+N About 20 to 30% die soon after birth from small lungs. Of survivors, about 85 to 90% are alive at 5 and about half need kidney replacement by 10 to 20. Portal hypertension increases with age.
+M Ventilation, nutrition and strict blood pressure control. • Consider removing a kidney to help feeding. • Yearly spleen, platelets and varices check. • Vaccines; treat cholangitis fast. • Kidney, liver or joint transplant.
+G Autosomal recessive, 1 in 4. Severity differs between siblings in about a fifth. Carriers may have mild liver cysts or bright kidneys.
+P Scans may be normal until 20 weeks or later, so offer DNA testing. PGT is available.
+S PKD Charity.
+
+@nephronophthisis
+B Over 25 genes at the cilium base are involved. NPHP1 deletion causes about 20 to 25%. It is the commonest genetic cause of kidney failure in the first three decades, and adult onset is now recognised.
+H Drinking at night, bed-wetting after being dry, tiredness, growth, sight, balance, infections, liver. • Related parents.
+E Growth, pallor, normal blood pressure, eyes, gait, digits, chest shape, liver.
+I Creatinine, low urine concentration, little protein or blood. • Ultrasound: normal or small bright kidneys, few cysts at the junction. • R193 or R202, with copy number. • Eye and liver review. • MRI if neurological signs.
+D ADTKD, HNF1B disease, recessive polycystic disease, reflux, cystinosis, oxalosis, Alport syndrome and sarcoidosis.
+N Infantile (INVS, NPHP3): failure by 3. Juvenile: about 13. Adolescent and adult: 15 to 30 or later. About 15 to 20% have disease outside the kidney.
+M Salt and water access; do not restrict. • Anaemia, bone and growth hormone care. • Pre-emptive transplant. • Eye and liver review yearly.
+G Autosomal recessive, 1 in 4. Test siblings’ creatinine and variants. Exclude disease before a sibling donates.
+P Prenatal testing with known variants; severe infantile types show large bright kidneys and low fluid.
+S Kidney Care UK, Ciliopathy Alliance.
+
+@autosomal-dominant-tubulointerstitial-kidney-disease
+B Misfolded uromodulin (UMOD) or mucin-1 frameshift protein (MUC1) builds up in tubule cells. It causes about 1 to 2% or more of kidney failure. REN and HNF1B are rarer, and SEC61A1 very rare.
+H Gout in teens or young women, anaemia in childhood (REN), kidney failure in relatives “of unknown cause”.
+E Usually normal. Joints for gout, blood pressure.
+I Creatinine up with bland urine. • Urate with low fractional excretion. • Ultrasound normal or small. • R202. • MUC1: special assay, as standard sequencing misses the repeat insertion. • HNF1B copy number.
+D Nephronophthisis, high blood pressure, drug or toxin damage, reflux, Alport syndrome, and autosomal dominant polycystic disease.
+N Kidney failure between 17 and 75, on average about 45 to 55, varying even within a family. REN: low blood pressure, high potassium and childhood anaemia.
+M Usual kidney care. • Allopurinol for gout. • Avoid NSAIDs. • REN: normal or higher salt intake, fludrocortisone, erythropoietin. • Transplant is curative.
+G Autosomal dominant, 1 in 2, near full penetrance. Predictive testing in adults, especially potential donors. Counsel on uncertain timing.
+P Kidney function sets pregnancy risk.
+S Kidney Care UK, UK rare kidney disease registry (RaDaR).
+
+@nephrocalcinosis-and-kidney-stones
+B A single-gene cause is found in about 15 to 20% of children and up to 10% of adults with stones. Key ones are primary hyperoxaluria (AGXT, GRHPR, HOGA1), cystinuria (SLC3A1, SLC7A9), Dent disease (CLCN5) and distal renal tubular acidosis.
+H Age at first stone, number, both sides, stone type, vitamin D use, prematurity, diuretics. • Kidney failure, deafness, eye problems. • Related parents.
+E Growth, rickets, teeth, blood pressure, eyes.
+I Stone analysis. • Urine calcium, oxalate, citrate, cystine, low molecular weight protein. • Blood calcium, PTH, vitamin D, gas, urate. • R256.
+D Hyperparathyroidism, medullary sponge kidney, sarcoidosis, vitamin D excess (CYP24A1), Bartter syndrome, FAM20A disease and enteric oxalate.
+N AGXT: half reach kidney failure by the 20s to 30s, then oxalate deposits in heart, bone and eyes. Dent disease: kidney failure in most men at 30 to 50. Cystinuria: lifelong recurring stones.
+M Fluids over 2 to 3 litres per m² a day. • Hyperoxaluria: vitamin B6 trial, RNA interference drug (lumasiran, NICE option), liver transplant in some. • Cystinuria: alkali, tiopronin. • Dent: thiazide with care. • CYP24A1: no vitamin D.
+G AGXT, CLDN16, CYP24A1: 1 in 4. CLCN5: sons of a carrier 1 in 2. SLC7A9: carriers may form stones. Test siblings in hyperoxaluria at once.
+P Prenatal testing for hyperoxaluria is available. CYP24A1: high calcium in pregnancy.
+S Cystinuria UK, Metabolic Support UK.
+
+@steroid-resistant-nephrotic-syndrome
+B Podocytes hold the kidney filter. Over 60 genes are known. A gene is found in about 60 to 80% with onset under 3 months, 30% in childhood and about 10 to 20% of adults with FSGS.
+H Age, premature birth with large placenta, seizures, deafness, genital problems, steroid response. • Finnish or related parents. • Family kidney failure.
+E Swelling, blood pressure, genitals (WT1), nails and kneecaps (LMX1B), eyes (LAMB2: tiny pupils), head size, diaphragm.
+I Albumin, urine protein, lipids, infection tests. • R195 before second-line immune suppression. • Karyotype in girls with WT1. • CoQ10 genes: lactate, hearing.
+D Minimal change disease, congenital infection, lupus, Alport syndrome (COL4A), mitochondrial disease, Dent disease and Galloway-Mowat syndrome.
+N NPHS1: failure in early childhood. NPHS2: usually by 10. INF2, TRPC6, ACTN4: adult, slow. Genetic disease rarely returns after transplant (under 5 to 10%), against about 30 to 50% of others.
+M Stop steroids and strong immune drugs in proven genetic disease. • ACE inhibitor, fluids, clot and infection prevention. • CoQ10 for COQ genes. • WT1: Wilms and gonad surveillance. • Transplant.
+G NPHS1, NPHS2, PLCE1: 1 in 4. INF2, TRPC6, ACTN4, WT1: dominant, 1 in 2 or new. NPHS2 p.Arg229Gln causes disease only with certain partner variants. Test related donors.
+P Raised AFP in NPHS1 pregnancies. Prenatal testing with known variants.
+S Nephrotic Syndrome Trust, Kidney Care UK.
+
+@bartter-syndrome
+B Salt transport fails in the thick loop of the kidney, like a permanent loop diuretic. It affects about 1 in 1 million. Types: 1 (SLC12A1), 2 (KCNJ1), 3 (CLCNKB), 4 (BSND), 5 (MAGED2, temporary).
+H Severe excess fluid, prematurity, large urine output, vomiting, salt craving, growth, hearing. • Related parents.
+E Dehydration, growth, triangular face, tone, hearing, normal blood pressure.
+I Low potassium and chloride, high bicarbonate, high renin and aldosterone. • Urine chloride high, urine calcium high. • Ultrasound for calcium. • R198. • Type 2: potassium may be high at first.
+D Gitelman syndrome, pyloric stenosis or vomiting (low urine chloride), diuretic use, congenital chloride diarrhoea, cystic fibrosis, and pseudohypoaldosteronism.
+N Good growth and life span with treatment. Kidney calcium and slow decline in some. Type 3 varies and may look like Gitelman syndrome. Type 5 settles in weeks to months.
+M Salt, potassium chloride. • Indometacin or other NSAID with stomach protection. • Illness plan with early drip. • Cochlear implant in type 4. • Avoid ACE inhibitors as routine. • QT check.
+G Types 1 to 4: 1 in 4. MAGED2: X-linked, sons of a carrier 1 in 2, with high risk of prematurity. Gain-of-function CASR: dominant.
+P Polyhydramnios from 24 weeks. Prenatal testing by variant. Fluid drainage or indometacin by fetal medicine.
+S Kidney Care UK, UK RaDaR registry.
+
+@gitelman-syndrome
+B The thiazide-sensitive transporter NCC (SLC12A3) is lost. It affects about 1 in 40,000, and about 1 in 100 people are carriers. It is one of the commonest inherited kidney salt disorders.
+H Tiredness, cramps, tingling, thirst, salt craving, fainting, joint pain. • Often found by a chance low potassium.
+E Low to normal blood pressure, reflexes, joints (calcium crystal disease).
+I Low potassium and magnesium, high bicarbonate, low urine calcium, high urine chloride. • R198. • ECG for QT.
+D Diuretic or laxative use, vomiting, Bartter type 3, HNF1B disease, primary aldosteronism (high blood pressure), and EAST syndrome (KCNJ10: epilepsy, ataxia, deafness).
+N Normal life span. Symptoms affect quality of life in many. Rare serious heart rhythm problems, usually with very low potassium or QT-prolonging drugs.
+M Free salt intake. • Magnesium in small frequent doses, potassium chloride. • Amiloride, eplerenone or NSAID if needed. • Avoid QT-prolonging drugs; anaesthetic plan. • Extra care with vomiting.
+G Autosomal recessive, 1 in 4. Because carriers are common, a child of an affected person has about a 1 in 200 risk. In about 10 to 15%, only one variant is found.
+P Needs rise in pregnancy; monitor salts closely. Babies usually do well.
+S Kidney Care UK.
+
+@renal-tubular-acidosis
+B Distal type: collecting duct cannot secrete acid (ATP6V1B1, ATP6V0A4, SLC4A1). Proximal type: bicarbonate is lost (SLC4A4, or as part of Fanconi syndrome). CA2 deficiency causes both.
+H Vomiting, thirst, poor growth, weakness, stones, hearing, sight. • Related parents; South-east Asian descent (SLC4A1 recessive with ovalocytosis).
+E Growth, rickets, hydration, hearing, eyes (band keratopathy in SLC4A4), teeth.
+I Low bicarbonate, normal anion gap, low potassium. • Urine pH above 5.5 in distal type. • Ultrasound for calcium. • R198. • Hearing test. • Wide vestibular aqueduct on scan.
+D Diarrhoea, cystinosis, Sjögren syndrome, drugs (topiramate, ifosfamide), Lowe and Dent disease, mitochondrial disease and pseudohypoaldosteronism.
+N Treated early, growth is normal. Kidney function may fall slowly in adults. Deafness in ATP6V1B1 starts in infancy, and may come later in ATP6V0A4; it is not prevented by alkali.
+M Sodium or potassium citrate several times a day for life; aim for normal bicarbonate and urine calcium. • Hearing aids or implant. • Yearly kidney scan and growth.
+G ATP6V genes: 1 in 4. SLC4A1: dominant in Europe, 1 in 2, about 20% or more new. SLC4A4, CA2: 1 in 4.
+P Alkali needs rise in pregnancy. Check newborn’s gas at 1 to 2 weeks.
+S Kidney Care UK, RaDaR.
+
+@cystinosis
+B Cystine cannot leave lysosomes. A 57 kb deletion covers about half to 75% of northern European alleles. It affects about 1 in 100,000 to 200,000. Kidney tubules fail first.
+H Thirst, vomiting, poor growth from 6 to 12 months, light sensitivity from 3 to 4. • Fair hair compared with family.
+E Growth, rickets, dehydration, thyroid, muscle and swallowing in adults, eyes with slit lamp.
+I Urine glucose, phosphate, amino acids; low potassium, bicarbonate, phosphate. • White cell cystine. • R334, with copy number. • Eye crystals, present by 16 months.
+D Other Fanconi causes: tyrosinaemia, galactosaemia, Lowe syndrome (OCRL), Dent disease, mitochondrial disease, Wilson disease, Fanconi-Bickel syndrome (SLC2A2). Diabetes insipidus.
+N Untreated: kidney failure by about 10. With early cysteamine: into the 20s or later. Later problems: thyroid, diabetes, muscle weakness, swallowing, male infertility and brain changes. Juvenile and eye-only types are milder.
+M Cysteamine every 6 hours, or slow release every 12, to white cell targets. • Eye drops many times daily. • Salt, water, phosphate, alkali, indometacin. • Growth hormone. • Transplant: kidney does not relapse, but keep cysteamine.
+G Autosomal recessive, 1 in 4. Test newborn siblings at once: treatment in the first weeks preserves the kidneys.
+P Prenatal testing by DNA. Women have had healthy babies; stop cysteamine before conception with advice.
+S Cystinosis Foundation UK, Metabolic Support UK.
+
+@atypical-haemolytic-uraemic-syndrome
+B Uncontrolled complement damages small vessels. A variant is found in about 50 to 60%; CFH leads. Hybrid genes and CFHR1 to CFHR3 deletion with anti-factor H antibodies also matter. UK incidence is about 0.4 per million a year.
+H Pallor, low urine, trigger (infection, pregnancy, transplant), bloody diarrhoea. • Relatives with kidney failure or this disease. • Under 1 year.
+E Blood pressure, purpura, swelling, neurology.
+I Film with fragments, low platelets, high LDH, creatinine. • ADAMTS13 before plasma. • Stool for Shiga toxin. • C3, C4, factor H antibodies. • R201. • B12 and homocysteine (cobalamin C).
+D TTP, STEC-HUS, malignant high blood pressure, HELLP, lupus, scleroderma, cobalamin C disease, pneumococcal disease, drugs, and DGKE disease (does not respond to complement blockers).
+N Before eculizumab, half had kidney failure or died within a year. Now most recover if treated early. CD46 disease relapses but does well. CFH has highest relapse and transplant risk.
+M Eculizumab or ravulizumab within 24 to 48 hours through the National aHUS Service. • Meningococcal vaccines and antibiotics. • Supervised stopping in selected people. • Complement blocker cover for transplant.
+G Dominant with about 50% penetrance: 1 in 2 to inherit. DGKE and MMACHC: 1 in 4. Some carry more than one variant. Test relatives considering donation; screening well relatives is a choice.
+P Risk is highest after birth. Plan monitoring and access to complement blocker.
+S aHUSUK, aHUS Alliance.
+
+@wolfram-syndrome
+B Wolframin protects cells from protein stress. UK prevalence is about 1 in 770,000. CISD2 causes a type with bowel bleeding and without diabetes insipidus.
+H Insulin-treated diabetes without antibodies, then fading vision, thirst, deafness, bladder problems, unsteadiness, low mood. • Related parents.
+E Pale discs, colour vision, hearing, gait, reflexes, bladder.
+I R41 or R141. • OCT. • Paired sodium and osmolality. • Audiogram, MRI (small brainstem), urinary tract scan. • Diabetes antibodies negative.
+D Type 1 diabetes with other disease, LHON, OPA1 atrophy, mitochondrial disease (m.3243A>G), thiamine-responsive anaemia with diabetes and deafness (SLC19A2), Friedreich ataxia, and Alström syndrome.
+N Diabetes about 6, optic atrophy 11, diabetes insipidus 14, deafness 16. Median survival is about 30 to 40, with death often from central breathing failure. Milder variants live longer.
+M National service in Birmingham (children and adults). • Insulin, desmopressin, bladder care, hearing aids. • Sleep and breathing study. • Mental health support, including suicide risk. • Trials.
+G Autosomal recessive, 1 in 4. Test siblings, including those with “type 1 diabetes”. Dominant WFS1: low-tone deafness, or severe newborn-onset disease. Carriers may have a small rise in diabetes.
+P Prenatal testing with known variants. Desmopressin can continue in pregnancy.
+S Wolfram Syndrome UK.
+
+@congenital-hyperinsulinism
+B Beta cells release insulin when glucose is low. ABCC8 and KCNJ11 cause most diazoxide-resistant disease. It affects about 1 in 28,000 to 50,000, and 1 in 2,500 where parents are related. Focal disease needs a paternal variant plus loss of maternal 11p15 in some cells.
+H Birthweight, glucose need, seizures, symptoms after protein (GLUD1) or exercise (SLC16A1), mother’s diabetes. • Family diabetes (HNF4A) or low glucose.
+E Size, liver, midline, genitals, signs of Beckwith-Wiedemann, Kabuki, Sotos or Turner syndrome.
+I At glucose under 3: insulin, C-peptide, ketones, fatty acids, cortisol, growth hormone, ammonia. • Need over 8 mg/kg/min glucose. • R144, urgent, with parents. • F-DOPA PET if focal is possible.
+D Infant of diabetic mother, stress at birth, pituitary or adrenal failure, fatty acid and glycogen disorders, congenital glycosylation disorder (PMM2, MPI), and insulinoma (MEN1) later.
+N Brain injury affects a quarter to a half, linked to delay in treatment. Focal disease is cured by surgery. Near-total removal leads to diabetes, often by the teens. Milder types ease with age.
+M High-strength glucose and glucagon as emergency. • Diazoxide with chlorothiazide; echocardiogram first. • Octreotide. • National centres: Great Ormond Street and Manchester with Liverpool. • Emergency glucose plan. • Development follow-up.
+G Two variants: 1 in 4. Focal: under 1%. Dominant ABCC8, GCK, GLUD1: 1 in 2 or new. HNF4A: 1 in 2, with diabetes later (MODY).
+P Large baby on scan. Test at-risk newborn’s glucose from birth. PGT or prenatal testing with known variants.
+S Children’s Hyperinsulinism Charity.
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [id, ...rows] = x.trim().split('\n').filter(Boolean), b = BOOK.find(e => e.id === id.slice(1));
   if (!b) throw Error('No reference entry ' + id);

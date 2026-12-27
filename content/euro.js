@@ -468,6 +468,7 @@ addUpd('erythropoietic-protoporphyria', NICE('Afamelanotide is not recommended f
 addUpd('berardinelli-seip-lipodystrophy', NICE('Metreleptin is recommended from age 2 in generalised lipodystrophy.', 'HST14', 'February 2021'));
 const EB = NICE('Birch bark extract is recommended for partial thickness wounds in dystrophic and junctional disease from 6 months of age.', 'HST28', 'September 2023');
 addUpd('junctional-epidermolysis-bullosa', EB);
+addUpd('psoriasis', NICE('Spesolimab is an option for generalised pustular psoriasis flares in adults who meet set severity scores.', 'TA1070', 'June 2025'));
 addUpd('dystrophic-epidermolysis-bullosa', EB, ['NICE draft guidance did not support beremagene geperpavec gene therapy. A final decision was due in late 2026, so check the page.', 'https://www.nice.org.uk/guidance/indevelopment/gid-ta10868', 'NICE draft, June 2026']);
 addUpd('tyrosinaemia-type-1', ['Newborn screening is now offered to all babies in England.', 'https://nationalscreening.blog.gov.uk/2025/10/14/tyrosinaemia-screening-implemented-in-england/', 'UK National Screening Committee, October 2025']);
 
