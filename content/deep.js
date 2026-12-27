@@ -1481,6 +1481,948 @@ Marfan Trust, Marfan Association UK.
 - [Pitcher 2022: ARBs and beta blockers](https://doi.org/10.1016/S0140-6736(22)01534-3)
 - [GeneReviews: FBN1-related Marfan syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1335/)
 - [GeNotes: Marfan syndrome](https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/marfan-syndrome/)
+@spinal-muscular-atrophy
+## K
+- Recessive loss of SMN1 on 5q13. SMN2, a near-identical copy, sets how severe the disease is.
+- About 95% of patients lack both copies of SMN1 exon 7. The rest have one deletion and one small variant.
+- A treatment emergency: motor neurones lost before treatment do not come back.
+- Carrier tests count SMN1 copies and miss 2+0 carriers.
+- Newborn screening for SMA started as an evaluation in England in October 2026.
+## B
+Birth incidence is about 1 in 10,000. Carrier frequency is about 1 in 40 to 60 and varies with ancestry. Before treatment, it was the leading single-gene cause of death in infancy. “SMA” here means the 5q form. Several rarer conditions share the name but have other genes.
+## T
+### Two genes
+The region holds an inverted duplication, so most people have SMN1 and one or more copies of SMN2. The two genes differ by very few bases. One of them, c.840C>T in exon 7 of SMN2, does not change an amino acid but weakens splicing. Exon 7 is left out of most SMN2 messages, giving a short, unstable protein. About 10% of the message is full length.
+SMN protein helps to build the machinery that splices RNA. Motor neurones are especially sensitive to low levels, most of all before and soon after birth.
+### How variants arise
+Similar sequences misalign, causing deletion or conversion of SMN1 to SMN2. The region is unstable, so about 2% of patients have one new variant.
+### How treatments work
+| Treatment | Action | Route |
+| Onasemnogene abeparvovec | AAV9 virus delivers a working SMN1 copy | One infusion |
+| Nusinersen | Antisense drug keeps exon 7 in SMN2 RNA | Repeated lumbar punctures |
+| Risdiplam | Small molecule with the same splicing effect | Daily by mouth |
+## H
+- Fetal movement, feeding, breathing pattern, choking and chest infections.
+- Age at first weakness, best skill reached and any skill lost.
+- Older child: falls, trouble with stairs, hand tremor.
+- Earlier infant deaths, consanguinity and carrier test results in the family.
+## E
+The baby is alert, with frog-leg posture, a bell-shaped chest and belly breathing. Reflexes are absent and the tongue flickers. Face and eye movements are spared at first. In older children, look for proximal weakness, fine hand tremor, scoliosis and hip dislocation.
+Contractures or fractures at birth suggest a different condition.
+## I
+- R70 is the diagnostic test. R472 is rapid testing when treatment depends on the result. Speak to the laboratory the same day.
+- The report should give SMN1 and SMN2 copy numbers.
+- One SMN1 copy with typical signs: sequence the remaining copy.
+- Creatine kinase is normal or mildly raised. Nerve studies are not needed if the picture is typical.
+- Genome sequencing may miss SMN1 loss because the genes are so alike. Ask for the specific test.
+- Test for antibodies to AAV9 and check liver function, platelets and troponin before gene therapy.
+## V
+| Type | Onset | Best skill untreated | Common SMN2 copies |
+| 0 | Before birth | None; breathing failure at birth | 1 |
+| 1 | Under 6 months | Never sits | 2 |
+| 2 | 6 to 18 months | Sits, never walks alone | 3 |
+| 3 | After 18 months | Walks | 3 to 4 |
+| 4 | Adult | Walks | 4 or more |
+Copy number is a guide, not a rule. Siblings can differ. The SMN2 variant c.859G>C improves splicing and gives milder disease than the count suggests.
+## X
+### Residual risk after a normal carrier test
+Take a carrier frequency of 1 in 50. The test misses about 5% of carriers (2+0 arrangement or a small variant).
+Posterior risk = (1/50 × 0.05) ÷ (1/50 × 0.05 + 49/50) = about 1 in 980.
+If the partner is a known carrier, the risk to a child is 1/980 × 1/4, or about 1 in 3,900. The missed share is higher in people of African ancestry, because the 2+0 arrangement is commoner.
+### Results of early treatment
+| Study | Babies | Outcome |
+| SPR1NT, two SMN2 copies | 14 treated by 6 weeks | All sat alone by 18 months; none needed permanent ventilation |
+| SPR1NT, three SMN2 copies | 15 treated by 6 weeks | All stood and 14 walked by 24 months |
+| RAINBOWFISH, risdiplam | 26 treated by 6 weeks | 81% sat and 42% walked at 12 months |
+These were small, single-group studies compared with natural history.
+## D
+| Condition | Clue |
+| Congenital myotonic dystrophy | Weak face, talipes, affected mother |
+| Prader-Willi syndrome | Poor suck, reflexes often present, distinctive face |
+| SMARD1 (IGHMBP2) | Early diaphragm failure, weak feet first |
+| X-linked infantile SMA (UBA1) | Boy with contractures and fractures |
+| Pompe disease | Large heart, high creatine kinase |
+| Congenital myasthenia | Variable weakness, droopy lids |
+| Spinal cord injury | Sensory level, bladder change |
+## N
+Without treatment, most babies with type 1 died or needed permanent ventilation before 2. Children with type 2 often live into adult life with scoliosis and breathing support. Type 3 varies from loss of walking in childhood to lifelong walking.
+Treatment has created new patterns. A child with “type 1” may now sit or walk, so describe current function as well as original type. Swallowing and speech problems can persist, and long-term outcomes are still being learned.
+## M
+### Access to treatment in England
+- Intravenous gene therapy: NICE HST15 for type 1 disease within age limits, and HST24 for babies up to 12 months without symptoms who have up to three SMN2 copies.
+- Nusinersen and risdiplam: NICE moved both from managed access to routine use in 2026 (TA1162), for set groups of patients. Check the current criteria.
+- Decisions are made by specialist neuromuscular centres.
+### Safety of gene therapy
+Steroids are given to limit the immune reaction. Watch for liver injury, low platelets, heart strain and thrombotic microangiopathy. Antibodies to AAV9 mean that it cannot be repeated.
+### Supportive care
+- Cough assist, night ventilation, vaccines and early treatment of infection.
+- Safe swallowing, feeding support and avoiding long fasts.
+- Spine and hip surveillance, physiotherapy, standing aids and powered mobility.
+- Palliative care alongside active treatment in severe disease.
+## G
+- Autosomal recessive, 1 in 4 for full siblings.
+- Test both parents. If one has two SMN1 copies, consider 2+0 arrangement, a small variant, a new variant or non-paternity. Testing grandparents may solve it.
+- Healthy siblings of a new patient: discuss urgent testing, because treatment before symptoms works best.
+- Partner testing uses R252. Give the residual risk.
+- A sibling with the same genotype and no symptoms still needs specialist review.
+### Newborn screening
+Screening looks for loss of both copies of exon 7. It misses the 5% or so with a small variant, so a normal screen does not exclude SMA in a weak baby. Scotland began routine screening in March 2026.
+## P
+- CVS or amniocentesis, NIPD by variant testing (R311) and PGT-M, when both parents’ variants are known.
+- If an affected pregnancy continues, plan testing at birth and treatment within days.
+- Discuss how treatment changes the outlook, including what is not known.
+## Q
+? A floppy baby of 6 weeks has no reflexes, but the genome result is not due for 3 weeks. What do you do?
+= Do not wait. Ring the laboratory for urgent SMN1 and SMN2 copy number testing, and the neuromuscular centre the same day.
+? A mother of a child with SMA has two SMN1 copies. Is she a non-carrier?
+= Not necessarily. She may be a 2+0 carrier or have a small variant on one copy. Test her parents. If one has three copies and the other has one, 2+0 is likely. A new variant in the child is another possibility.
+? Why does a base change in SMN2 that does not alter an amino acid matter so much?
+= It disrupts a splicing signal, so exon 7 is skipped and little working protein is made. It is also the target of two drugs.
+? Is a baby with four SMN2 copies found on screening to be treated?
+= This is a specialist decision. Onset may be late, but early treatment protects motor neurones. Families need balanced advice, and practice is changing.
+? What can you tell parents about long-term results of gene therapy?
+= Early results are very good, above all before symptoms. The trials were small, follow-up is limited, and nobody yet knows how long the effect lasts.
+## W
+- Never delay testing in a floppy baby with absent reflexes.
+- An older sibling may have been treated for “developmental delay”. Examine all the children.
+- Severe chest infection can be the first sign.
+## S
+SMA UK, Muscular Dystrophy UK.
+## R
+- [SPR1NT, two SMN2 copies (2022)](https://doi.org/10.1038/s41591-022-01866-4)
+- [SPR1NT, three SMN2 copies (2022)](https://doi.org/10.1038/s41591-022-01867-3)
+- [RAINBOWFISH: risdiplam before symptoms (2025)](https://doi.org/10.1056/NEJMoa2410120)
+- [NICE TA1162: nusinersen and risdiplam](https://www.nice.org.uk/guidance/ta1162)
+- [NICE HST24: gene therapy before symptoms](https://www.nice.org.uk/guidance/hst24)
+- [GeneReviews: spinal muscular atrophy](https://www.ncbi.nlm.nih.gov/books/NBK1352/)
+
+@22q11-2-deletion-syndrome
+## K
+- The commonest microdeletion syndrome, at about 1 in 2,000 to 4,000 births.
+- Think of it with a conotruncal heart defect, palate problems, low calcium, infections, delay or psychosis.
+- Most deletions are 3 Mb and new. About 10% are inherited, often from a mildly affected parent.
+- About 1 in 4 adults develop a psychotic illness.
+- Calcium can fall at any age, especially with surgery, illness, puberty and pregnancy.
+## B
+DiGeorge syndrome, velocardiofacial syndrome, Shprintzen syndrome and conotruncal anomaly face syndrome describe the same deletion, seen by different specialists. The current name is 22q11.2 deletion syndrome. It is found in all populations, but facial signs are missed more often in Black and Asian children.
+## T
+### How the deletion arises
+The region has blocks of repeated sequence, called LCR22 A to H. When they misalign in egg or sperm formation, the piece between them is lost or duplicated.
+| Deletion | Size | Share |
+| A to D | 3 Mb | About 85% |
+| A to B | 1.5 Mb | 5 to 10% |
+| Nested, such as B to D or C to D | Smaller | About 5% |
+Deletions beyond D (distal 22q11.2) are a separate condition.
+### Which genes matter
+- TBX1 (A to B): heart outflow, thymus, parathyroid and palate development.
+- DGCR8 (A to B): makes microRNA and may affect brain development.
+- CRKL (C to D): kidney and heart.
+- Loss of one copy can reveal a recessive variant on the other. Examples are GP1BB (Bernard-Soulier syndrome), SNAP29 (CEDNIK syndrome) and PRODH.
+TBX1 lies in the A to B region, so a central nested deletion can miss it and standard FISH probes can miss that deletion.
+## H
+- Pregnancy: heart defect, polyhydramnios.
+- Baby: feeding trouble, milk through the nose, seizures from low calcium, infections.
+- Child: late speech, nasal voice, learning, attention, anxiety, constipation, leg pains.
+- Teenager or adult: anxiety, withdrawal, unusual beliefs, epilepsy, tremor or stiffness.
+- Parents: heart murmur, cleft or nasal speech, mental illness, learning difficulty.
+## E
+Long face, narrow eye openings, hooded lids, tubular nose with a groove at the tip, small mouth and small, overfolded ears. Long slender fingers. Look at the palate, uvula and spine, and listen to the heart and the voice.
+## I
+### Diagnosis
+- Microarray, or genome sequencing with copy number calling. Both show size and position.
+- Test parents, even if they seem well.
+### At diagnosis
+| System | Test |
+| Heart | Echocardiogram, with arch and vessels |
+| Calcium | Ionised or adjusted calcium, magnesium, parathyroid hormone |
+| Immune | Blood count, T cell subsets, immunoglobulins, vaccine responses |
+| Thyroid | TSH and free T4 |
+| Kidney | Ultrasound |
+| Ears and palate | Hearing test, speech and palate assessment |
+| Spine | Examination; neck X-ray from about 4 |
+| Eyes and teeth | Routine review |
+## V
+Severity does not follow deletion size closely. Members of one family, and even identical twins, can differ. Deletions of A to B and A to D look much alike. Central deletions tend to have fewer heart defects and are inherited more often.
+Schizophrenia risk is influenced by common variants elsewhere in the genome.
+## X
+| Feature | Approximate frequency |
+| Congenital heart defect | 65 to 75% |
+| Palate or speech problem | About two thirds |
+| Immune problem, usually mild | About 75% |
+| Low calcium at some time | 50 to 65% |
+| Learning or developmental difficulty | 70 to 90% |
+| Kidney or urinary tract anomaly | 15 to 30% |
+| Scoliosis | About half |
+| Psychotic illness in adults | About 25% |
+| Absent thymus with severe immune deficiency | Under 1% |
+Typical heart defects are tetralogy of Fallot, interrupted aortic arch type B, truncus arteriosus, ventricular septal defect and vascular ring.
+## D
+- CHARGE syndrome: coloboma, choanal atresia and semicircular canal defects.
+- Diabetic or retinoid embryopathy.
+- TBX1 variants: similar heart and calcium problems.
+- 10p deletion (GATA3): low parathyroid hormone, deafness and kidney disease.
+- Smith-Lemli-Opitz and Kabuki syndromes.
+- 22q11.2 duplication, which is milder and very variable.
+## N
+Early deaths come mainly from heart defects. Speech is late, but most children go on to talk in sentences. IQ averages about 70, and verbal scores are often higher than reasoning scores in childhood. Maths and planning are hard. Skills can seem to slip compared with peers in the teens.
+Anxiety and attention disorders are common in childhood. Psychosis usually starts from the late teens to the 20s. A falling verbal score may come first. Adults have more obesity, type 2 diabetes, thyroid disease and early Parkinson disease. Life expectancy is reduced.
+## M
+### Children
+- Coordinated review in one clinic if possible.
+- Until immune function is known: irradiated, CMV-negative blood, and no live vaccines.
+- Speech therapy from the first year. Assess the palate before adenoid removal, as this can worsen nasal speech.
+- Calcium around surgery and illness. Vitamin D for most.
+- Early years and school support, with written plans.
+### Teenagers and adults
+- Yearly calcium, thyroid function, blood count, weight and blood sugar.
+- Ask about mood, anxiety and psychosis at each visit. Treat psychosis in the standard way, but start low and watch for seizures, low calcium and movement side effects.
+- Adult congenital heart follow-up.
+- Transition planning, benefits, work, relationships and contraception.
+- Tremor, stiffness or slowness: ask about medicines first, then refer to neurology for possible early Parkinson disease.
+### Absent thymus
+Babies with almost no T cells need protective isolation and urgent referral for thymus tissue transplant or immune treatment.
+## G
+- Autosomal dominant. About 90% are new.
+- An affected parent has a 1 in 2 risk in each pregnancy. Severity cannot be predicted.
+- Clear parents: recurrence is about 1% or less, from germline mosaicism.
+- A parent may first learn of their own diagnosis through their child. Offer them the full set of health checks, not only a test.
+### Talking about psychosis
+Families often want this information early and prefer to hear it from a professional. Say that most people do not develop it, that it can be treated, and that cannabis and poor sleep raise risk. Explain early warning signs and who to call.
+## P
+- Offer invasive testing with array for any conotruncal defect.
+- Some non-invasive screens include 22q11.2. Positive results need confirming, and negative results do not exclude it.
+- PGT-M is an option for an affected parent.
+- An affected mother needs calcium, thyroid, heart and mental health review through pregnancy and after birth.
+- Plan the birth where newborn heart care and calcium checks are available.
+## Q
+? A baby with truncus arteriosus has a seizure on day 2. What is the first blood test?
+= Calcium, with magnesium and parathyroid hormone. Treat low calcium at once and request a microarray.
+? FISH for 22q11.2 is normal in a child with a typical picture. Is it excluded?
+= No. FISH may miss nested deletions without the probe site. Request a microarray, and consider TBX1 sequencing or CHARGE syndrome.
+? A well mother is found to carry her son’s deletion. What does she need?
+= Her own review: heart scan, calcium, thyroid, blood count, mental health and learning history, with advice on a 1 in 2 risk in each pregnancy.
+? Why avoid routine adenoid removal?
+= The adenoids may help to close a short or weak palate. Removing them can cause severe nasal speech.
+? A child with the deletion has very large platelets and bruises badly. What could explain this?
+= The deletion removes one copy of GP1BB. A variant on the other copy causes Bernard-Soulier syndrome.
+## W
+- Check calcium in any acutely unwell person with the deletion, at any age.
+- New anxiety or withdrawal in a teenager may be early psychosis.
+- Use irradiated blood until T cell numbers are known.
+## S
+Max Appeal, 22Crew.
+## R
+- [Óskarsdóttir 2023: recommendations for children](https://doi.org/10.1016/j.gim.2022.11.006)
+- [Boot 2023: recommendations for adults](https://doi.org/10.1016/j.gim.2022.11.012)
+- [GeneReviews: 22q11.2 deletion syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1523/)
+
+@tuberous-sclerosis
+## K
+- TSC1 or TSC2 variants release mTOR. Benign growths form in brain, skin, kidney, heart and lung.
+- Diagnosis: two major signs, one major with two minor, or a pathogenic variant.
+- Two thirds are new. Mosaicism is common, so parents need a careful examination.
+- Infantile spasms need vigabatrin at once.
+- Lifelong surveillance prevents kidney bleeding, hydrocephalus and lung failure.
+## B
+Birth incidence is about 1 in 6,000 to 10,000. The condition is fully penetrant but very variable. Some adults are found only after their child is diagnosed. TSC2 causes about 70% of cases with a known variant and is over-represented among new cases.
+## T
+### Mechanism
+Hamartin (TSC1, 9q34) and tuberin (TSC2, 16p13.3) form a complex with TBC1D7. The complex switches off RHEB, which would otherwise activate mTORC1. Without it, cells grow, make protein and divide when they should not. Growths such as angiomyolipoma show loss of the second copy. This explains why mTOR inhibitors shrink several lesions.
+### Finding the variant
+- Sequencing and dosage analysis find a variant in 85 to 90% of people with definite disease.
+- Most of the rest have mosaic or deep intronic variants. Deep sequencing, or testing DNA from a skin lesion, can find them.
+- A deletion across TSC2 and the neighbouring PKD1 gene causes severe polycystic kidneys in infancy.
+## H
+- Heart tumours on a pregnancy scan.
+- Seizures, with a clear description. Spasms are brief, come in clusters and are often mistaken for colic or reflux.
+- Development, autism, attention, sleep and behaviour.
+- Flank pain, blood in urine, high blood pressure.
+- Breathlessness or pneumothorax in women.
+- Relatives with epilepsy, facial spots, kidney tumours or learning disability.
+## E
+- Whole skin under Wood lamp for pale patches.
+- Face for angiofibromas and a forehead plaque; lower back for a shagreen patch; nails of hands and feet for fibromas.
+- Teeth for pits and gums for fibromas.
+- Eyes with dilated pupils.
+- Blood pressure, abdomen, neurological examination.
+Examine both parents in the same way, including nails and teeth.
+## C
+### Major signs
+- Three or more pale patches, at least 5 mm across
+- Three or more facial angiofibromas, or a fibrous forehead plaque
+- Two or more nail fibromas
+- Shagreen patch
+- Multiple retinal hamartomas
+- Multiple cortical tubers or radial migration lines
+- Two or more subependymal nodules
+- Subependymal giant cell astrocytoma (SEGA)
+- Cardiac rhabdomyoma
+- Lymphangioleiomyomatosis (LAM)
+- Two or more angiomyolipomas
+### Minor signs
+- Confetti skin lesions
+- More than three dental enamel pits
+- Two or more fibromas in the mouth
+- Retinal pale patch
+- Multiple kidney cysts
+- Hamartomas outside the kidney
+- Sclerotic bone lesions
+### Making the diagnosis
+| Level | Needs |
+| Definite | Two major, or one major with two or more minor signs, or a pathogenic TSC1 or TSC2 variant |
+| Possible | One major, or two or more minor signs |
+LAM with angiomyolipoma alone does not count as two major signs. Another sign is needed. The 2021 update added sclerotic bone lesions and renamed cortical changes.
+## I
+- R228: TSC1 and TSC2 sequencing, dosage and deep sequencing for mosaicism.
+- MRI brain, EEG in infants (repeat even without seizures), echocardiogram under 3, ECG at any age, kidney MRI and kidney function.
+- Women from 18: chest CT and lung function.
+- Development and behaviour assessment.
+## V
+- TSC2: earlier seizures, more learning disability, more kidney disease.
+- TSC1: milder on average, and more often familial.
+- Mosaic disease: fewer or patchy signs. Kidney or lung disease can still be serious.
+- Some TSC2 missense variants cause very mild disease, which can hide in a family.
+## X
+| Feature | Frequency | Usual age |
+| Pale patches | About 90% | From birth |
+| Facial angiofibromas | About 75% | From 2 to 5 |
+| Nail fibromas | 20 to 80% | Teens onwards |
+| Seizures | 80 to 90% | Often first year |
+| Learning disability | About half | Childhood |
+| Autism | 40 to 50% | Childhood |
+| SEGA | 5 to 15% | Mostly under 25 |
+| Angiomyolipoma | 50 to 80% | Rises through childhood |
+| LAM on CT in women | Up to 80% by 40 | Adult |
+| Cardiac rhabdomyoma | About half of infants | Fetal life, then shrinks |
+## D
+- Isolated cardiac rhabdomyoma, especially a single one.
+- Multiple endocrine neoplasia type 1: angiofibromas with high calcium.
+- Birt-Hogg-Dubé syndrome: adult facial bumps, lung cysts and kidney tumours.
+- Autosomal dominant polycystic kidney disease.
+- Vitiligo and pale birth marks.
+- Focal cortical dysplasia, sometimes from acquired mTOR pathway variants.
+- Sporadic LAM.
+## N
+Spasms and early uncontrolled seizures are linked with worse learning. Rhabdomyomas usually shrink but can block flow or cause arrhythmia. SEGA can cause sudden hydrocephalus. Angiomyolipomas over 3 to 4 cm have fragile vessels and may bleed. Kidney disease is a leading cause of death in adults, and LAM is another in women.
+Neuropsychiatric problems, grouped as TAND, affect about 9 in 10 people at some point. Families often rate these as the hardest part.
+## M
+### Seizures
+- Vigabatrin is first choice for infantile spasms. Monitor vision.
+- Regular EEG in the first two years can find changes before seizures. Early vigabatrin lowers the risk of spasms, but trials disagree on whether it improves development.
+- Everolimus as an add-on: in EXIST-3, seizures at least halved in 28% on low exposure and 40% on high exposure, against 15% on placebo.
+- Refer early for epilepsy surgery if drugs fail.
+### Surveillance
+| Target | Test |
+| Brain | MRI every 1 to 3 years to 25 |
+| Kidney | MRI every 1 to 3 years; blood pressure and kidney function yearly |
+| Lung | CT in women from 18, repeated by findings |
+| Heart | Echocardiogram every 1 to 3 years while a rhabdomyoma remains; ECG every 3 to 5 years |
+| Skin, teeth and eyes | Yearly skin and eye review; dental review every 6 months |
+| TAND | Checklist yearly, with full assessment at key ages |
+### Treating growths
+- SEGA: surgery if causing symptoms, or everolimus.
+- Growing angiomyolipoma over 3 cm: everolimus first. Embolise if it bleeds. Avoid removing the kidney.
+- LAM: sirolimus for falling lung function. Avoid oestrogen.
+- Face: topical sirolimus.
+mTOR inhibitors cause mouth ulcers, raised lipids and infection. Pause them around surgery and avoid live vaccines.
+## G
+- Autosomal dominant, 1 in 2 for an affected parent. Severity cannot be predicted.
+- Parents clear on testing and full examination: recurrence 1 to 2%, from germline mosaicism.
+- Mosaic parent: below 1 in 2, but an affected child has the variant in every cell and may be more severe.
+- If no variant is found in the child, examine parents and consider brain and kidney imaging before quoting a low risk.
+## P
+- Rhabdomyomas on scan: several make tuberous sclerosis very likely; a single one carries about a 50% chance. Offer genetic testing and fetal brain MRI. A normal MRI does not exclude it.
+- PGT-M and prenatal testing with a known variant. Neither predicts learning outcome.
+- Pregnancy can worsen LAM and angiomyolipoma. Stop mTOR inhibitors on specialist advice.
+## Q
+? A baby of 5 months has clusters of nodding and pale patches. What do you do today?
+= Treat as infantile spasms. Arrange a same-day EEG and paediatric neurology review, and start vigabatrin without waiting for genetics.
+? A child’s TSC2 variant is absent in both parents’ blood. The father has two nail fibromas. What does this mean?
+= He is probably mosaic. Test DNA from a fibroma and scan his kidneys. His risk to future children is real but below 1 in 2.
+? Why is everolimus logical in this disease?
+= Loss of the hamartin and tuberin complex leaves mTORC1 active. Everolimus inhibits it.
+? A newborn has large polycystic kidneys and pale patches. Which variant do you suspect?
+= A contiguous deletion of TSC2 and PKD1.
+? A woman of 34 has LAM and two angiomyolipomas. Does she have tuberous sclerosis?
+= Not on these alone. Look for skin, eye, dental and brain signs and offer testing. Sporadic LAM can also cause angiomyolipoma.
+## W
+- “Colic” with clusters of jerks may be spasms.
+- New headache or vomiting under 25 needs urgent brain imaging for SEGA.
+- Flank pain with collapse is a bleeding angiomyolipoma until excluded.
+## S
+Tuberous Sclerosis Association, LAM Action.
+## R
+- [Northrup 2021: international criteria and surveillance](https://doi.org/10.1016/j.pediatrneurol.2021.07.011)
+- [EXIST-3: everolimus for seizures (2016)](https://doi.org/10.1016/S0140-6736%2816%2931419-2)
+- [GeneReviews: tuberous sclerosis complex](https://www.ncbi.nlm.nih.gov/books/NBK1220/)
+
+@prader-willi-syndrome
+## K
+- Loss of genes at 15q11-q13 that work only from the father’s copy.
+- Two stages: a floppy baby who feeds poorly, then a child with constant hunger.
+- Methylation testing finds over 99%. It does not show the cause.
+- The cause sets the recurrence risk, from under 1% to nearly 100%.
+- Food security, growth hormone and mental health care change outcomes.
+## B
+Birth incidence is about 1 in 15,000 to 25,000, equal in boys and girls. It was the first human disorder linked to imprinting and to uniparental disomy. It is the commonest syndromic cause of life-threatening obesity.
+## T
+### The imprinted region
+The mother’s copy of this region is methylated at the imprinting centre near SNRPN. Her copies of SNRPN, NDN, MAGEL2 and the SNORD116 cluster are silent. Only the father’s copies work. UBE3A next door is the opposite: in nerve cells, only the mother’s copy works, and its loss causes Angelman syndrome.
+Small deletions of SNORD116 alone cause most of the features, so this cluster is central. The main effect is on the hypothalamus.
+### Causes
+| Cause | Share | How it arises |
+| Paternal deletion | 60 to 70% | New deletion between repeat blocks BP1 or BP2 and BP3 |
+| Maternal UPD 15 | 25 to 35% | Trisomy 15 rescue; linked with higher maternal age |
+| Imprinting defect | 1 to 3% | Wrong mark on the father’s copy; about 15% have an imprinting centre deletion |
+| Translocation | Under 1% | Rearranged paternal 15 |
+## H
+- Pregnancy: less movement, extra fluid, breech.
+- Baby: floppy, weak cry, tube feeding, undescended testes.
+- Child: when food interest changed, food seeking or stealing, sleepiness, tantrums, need for routine, skin picking.
+- Adult: weight, diabetes, sleep, mood, unusual beliefs, bowel symptoms.
+## E
+Narrow forehead, almond-shaped eyes, thin upper lip with down-turned mouth, small hands and feet, and a straight outer edge to the hand. Fair hair and skin with a deletion, because OCA2 is lost. Look for scoliosis, small genitals, and central weight gain. The face can be subtle in newborns.
+## C
+### When to test
+| Age | Prompt |
+| Birth to 2 | Floppiness with poor suck |
+| 2 to 6 | Early floppiness, with global delay |
+| 6 to 12 | Early floppiness and poor suck, delay, and excess eating with central weight gain |
+| 13 and over | Learning disability, excess eating with central weight gain, and low sex hormones or typical behaviour |
+## I
+- R48: methylation at 15q11.2. An abnormal result confirms the diagnosis.
+- Next, find the cause: dosage analysis or array for deletion, then UPD studies with parents’ DNA, then imprinting centre analysis.
+- Parents’ chromosomes if there is a rearrangement.
+- Rapid genome sequencing may miss UPD and methylation faults. Send methylation as well in a floppy newborn.
+### After diagnosis
+Sleep study, thyroid function, growth factors, spine, hips, vision, and testes. From school age, add glucose and sex hormones.
+## V
+| Deletion | UPD |
+| Fairer colouring, typical face | Fewer facial signs, often diagnosed later |
+| Lower verbal scores, better with puzzles | Higher verbal scores |
+| More skin picking | More autism features |
+| Psychosis in a minority | Psychosis in over half of adults |
+Larger deletions from BP1 tend to cause more learning and behaviour difficulty than those from BP2.
+## X
+### Recurrence by cause
+| Cause | Risk to siblings |
+| New deletion | Under 1% |
+| UPD, parents’ chromosomes normal | Under 1% |
+| Mother carries a 15;15 translocation | Close to 100% of live births affected, by UPD |
+| Imprinting defect, no imprinting centre deletion | Under 1% |
+| Imprinting centre deletion carried by the father | 1 in 2 |
+| Unbalanced translocation | Depends on the rearrangement |
+### Children of affected people
+Pregnancy is rare but has occurred in women. A woman with a deletion has a 1 in 2 risk of a child with Angelman syndrome, because she passes on a missing maternal copy.
+## D
+- Newborn: congenital myotonic dystrophy, SMA, congenital myopathy, Zellweger spectrum disorder and hypoxia.
+- Temple syndrome (maternal UPD 14): small, floppy, early puberty.
+- Schaaf-Yang syndrome (MAGEL2 on the father’s copy): contractures and autism.
+- Obesity with delay: Bardet-Biedl, Cohen, Alström and fragile X syndromes, 1p36 deletion and SIM1 deletion.
+- Craniopharyngioma or other hypothalamic damage.
+## N
+### Eating stages
+Poor feeding in infancy is followed by normal growth. Weight then rises before appetite does, from about 2. Constant hunger with food seeking follows, on average at about 8, and may ease in some adults.
+IQ averages 60 to 70. Deaths come from breathing failure, heart disease, infection, choking, clots and stomach rupture. High pain threshold, poor temperature control and absent vomiting hide illness.
+## M
+### By age
+- Baby: feeding support with tube feeds if needed, physiotherapy and early referral to endocrinology.
+- Growth hormone: improves muscle, height and body fat. Do a sleep study before and soon after starting, and look for large tonsils. Avoid in severe obesity or untreated sleep apnoea.
+- Child: calorie limits (often about two thirds of usual needs), locked food, set meals and shared rules at school. Families need support, not blame.
+- Teenager and adult: sex hormones, bone density, diabetes checks, scoliosis and mental health.
+### Medicines for hunger
+Diazoxide choline was licensed in the United States in 2025 for excess eating in this condition. Check UK status before discussing it as an option. Oxytocin-type and other drugs have had mixed trial results.
+### Anaesthetics
+Plan ahead. Risks include weak breathing, sleep apnoea, thick saliva, poor temperature control and hidden food intake before surgery. Monitor overnight.
+### Emergency advice
+- Vomiting, belly pain or bloating after a binge may be stomach rupture. Arrange urgent surgical review.
+- Consider adrenal insufficiency in severe illness.
+- Sedatives and opioids can cause delayed breathing problems.
+## G
+- Give a risk only after finding the cause.
+- Explain imprinting with a simple drawing: two copies, one silent.
+- Explain that testing the cause also guides care, because mental health risk differs between deletion and UPD.
+- Neither parent caused this. UPD and deletions happen by chance.
+- Offer parents’ chromosomes when a translocation is possible, and test the father if there is an imprinting centre deletion.
+## P
+- CVS or amniocentesis with methylation testing. Confirm CVS methylation results with care.
+- Trisomy 15 mosaicism on CVS should prompt UPD testing on amniotic fluid.
+- Offer testing for a floppy, still fetus with extra fluid.
+- NIPT does not reliably detect it.
+## Q
+? Methylation is abnormal but the array is normal. What are the options?
+= Maternal UPD 15 or an imprinting defect. Compare the child’s DNA with the parents’ to find UPD. If absent, look for an imprinting centre deletion.
+? Why are older mothers over-represented?
+= Maternal UPD starts with an egg carrying two copies of chromosome 15, which is commoner with age. Loss of the father’s copy then rescues the trisomy.
+? A father carries an imprinting centre deletion and is well. How?
+= He inherited it from his mother, where the silent genes would be silent anyway. When he passes it on, his copy cannot be reset to the paternal pattern, so the child is affected.
+? A 26-year-old with UPD becomes confused and hears voices over a week. What do you think of?
+= Acute psychosis, which is common with UPD. First exclude infection, medicines, low sodium and other physical illness.
+? Why is weight not a good reason to delay testing?
+= In babies the clue is floppiness. Diagnosis before weight gain allows prevention and early growth hormone.
+## W
+- Every unexplained floppy newborn needs methylation testing.
+- Little pain or no vomiting does not mean mild illness.
+- A normal array does not exclude it.
+- Sudden refusal of food in someone who is always hungry is a warning sign of serious illness.
+## S
+Prader-Willi Syndrome Association UK.
+## R
+- [GeneReviews: Prader-Willi syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1330/)
+- [GeNotes: Prader-Willi syndrome](https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/prader-willi-syndrome/)
+
+@angelman-syndrome
+## K
+- Loss of the mother’s UBE3A copy in nerve cells. The father’s copy is normally silent there.
+- Severe delay, little or no speech, unsteady gait, seizures and a happy, excitable manner.
+- Methylation testing finds about 80%. UBE3A sequencing adds about 10%.
+- Recurrence runs from under 1% to 1 in 2, depending on the cause.
+- Treatments that wake the father’s copy are in trials.
+## B
+Birth incidence is about 1 in 12,000 to 24,000. It affects all populations and both sexes equally. Many adults have never been diagnosed, or carry labels such as “cerebral palsy with autism”.
+## T
+### Imprinting in nerve cells
+UBE3A tags proteins for breakdown at synapses. In most tissues both copies work. In nerve cells the father’s copy is switched off by a long antisense RNA, UBE3A-ATS, that is made only from his chromosome. If the mother’s copy is lost, nerve cells have none.
+This gives a treatment idea. Blocking UBE3A-ATS can turn the father’s copy back on.
+### Causes
+| Cause | Share | Methylation test |
+| Maternal deletion of 15q11-q13 | About 70% | Abnormal |
+| UBE3A variant on the mother’s copy | About 10% | Normal |
+| Imprinting defect | 3 to 5% | Abnormal |
+| Paternal UPD 15 | 2 to 5% | Abnormal |
+| Not found | About 10% | Normal |
+Some imprinting defects are mosaic. These children may have some speech, a high appetite and milder disease, and methylation results can be only partly abnormal.
+## H
+- Normal pregnancy and birth. Feeding problems and delay from about 6 months.
+- No loss of skills. Regression points elsewhere.
+- Seizure types, sleep pattern, communication methods.
+- Love of water, shiny things and people. Frequent laughter and hand flapping.
+- Mother’s relatives: any child with severe delay and epilepsy.
+## E
+Head growth slows, often reaching a small size by 2. Flat back of the head, wide mouth, spaced teeth, tongue thrust and prominent chin. Jerky movements and tremor. Walks with a wide base, raised arms and flexed elbows. Fair hair, skin and eyes with a deletion. Look for squint and scoliosis.
+## C
+### Clinical pattern
+| Always present | Usual (over 80%) | Associated |
+| Severe delay | Small or slowing head growth | Flat back of head |
+| Speech absent or few words | Seizures, usually before 3 | Fair colouring |
+| Movement or balance disorder | Typical EEG | Tongue thrust, wide mouth |
+| Happy, excitable behaviour | | Sleep problems, love of water |
+## I
+- R47: methylation at 15q11.2. If abnormal, find the cause with dosage or array, UPD studies and imprinting centre analysis.
+- If normal and the picture fits, sequence UBE3A, usually through R27. Check parental origin: only a variant on the mother’s copy is relevant.
+- EEG: high-voltage slow waves of 2 to 3 per second, mostly frontal, and spikes on eye closure. It can support the diagnosis before seizures start.
+- MRI is normal or shows mild change.
+- An array shows a deletion but not whose copy is lost. Methylation tells Angelman from Prader-Willi syndrome.
+## V
+| Cause | Severity |
+| Deletion | Most severe: more seizures, smaller head, less movement and speech |
+| UBE3A variant | Intermediate |
+| UPD and imprinting defect | Mildest: better growth, movement and understanding; more obesity |
+Loss of the GABRB3 receptor gene in deletions may explain harder epilepsy.
+## X
+### Recurrence by cause
+| Cause | Risk to siblings |
+| New deletion | Under 1% |
+| Paternal UPD, normal parental chromosomes | Under 1% |
+| UBE3A variant carried by the mother | 1 in 2 |
+| UBE3A variant not found in the mother | Low, but germline mosaicism is well described |
+| Imprinting centre deletion in the mother | 1 in 2 |
+| Imprinting defect with no deletion | Under 1% |
+| Chromosome rearrangement | Depends on the rearrangement |
+| Cause not found | Uncertain; may be up to 1 in 2 |
+### Worked example
+A mother carries a UBE3A variant. She is well because she inherited it from her father. Each of her children has a 1 in 2 risk. Her sisters may also carry it, with a 1 in 2 risk to their children. Her brothers may carry it, but their own children would be well. Their daughters could then have affected children.
+## D
+| Condition | Clue |
+| Rett syndrome (MECP2) | Regression and hand stereotypies |
+| Pitt-Hopkins (TCF4) | Breath-holding or fast breathing, distinctive face |
+| Christianson (SLC9A6) | X-linked, thin, regression later |
+| Mowat-Wilson (ZEB2) | Uplifted ear lobes, Hirschsprung disease, heart defects |
+| Phelan-McDermid (SHANK3) | Low tone, high pain threshold |
+| MECP2 duplication | Boy with infections and stiffness |
+| GLUT1 deficiency | Seizures worse when fasting |
+| Kleefstra (EHMT1) | Flat midface, heart defects |
+## N
+Most children walk between 2 and 6. A few never do. Understanding is better than speech. Seizures start between 1 and 3 in most and can be hard to control in early childhood. They often ease later but may return in adults, sometimes as long spells of shaking (non-epileptic myoclonus).
+Sleep improves with age. Adults become less active, with scoliosis, tight joints, reflux, constipation and anxiety. Life expectancy is close to normal, but adults need lifelong care. Drowning and seizures are avoidable causes of death.
+## M
+- Seizures: clobazam, levetiracetam, valproate and ketogenic or low glycaemic diet are often used. Avoid carbamazepine, vigabatrin and phenytoin, which can worsen some seizure types. Watch for non-convulsive status: a quiet, unresponsive child who has lost skills.
+- Follow valproate safety rules in anyone who could become pregnant or father a child.
+- Sleep: routine, safe bedroom, melatonin.
+- Communication: start picture systems and devices early. Do not wait for speech.
+- Movement: physiotherapy, ankle supports, spine checks.
+- Reflux, constipation, drooling, teeth and squint.
+- Water safety and wandering plans.
+- Adults: regular review of seizures, bones, weight, mood and carers’ needs, with a hospital passport.
+### Treatments in trials
+Rugonersen, an antisense drug given into the spinal fluid, blocks UBE3A-ATS. A phase 1 study of 61 children aged 1 to 12 found acceptable safety, partial correction of the EEG and signs of better function than expected (Hipp 2025). There was no placebo group. Larger controlled trials are needed before it can be offered as care.
+## G
+- Give a risk only when the cause is known.
+- Test the mother if the child has a UBE3A variant or imprinting centre deletion. Then trace her side of the family.
+- If the mother tests clear, mention germline mosaicism and offer prenatal testing.
+- If no cause is found, review the diagnosis with a wider genome test before counselling.
+## P
+- Methylation or variant testing by CVS or amniocentesis, chosen for the family’s cause.
+- PGT-M is possible for a known UBE3A variant or imprinting centre deletion.
+- The condition is not usually suspected on scan.
+## Q
+? Array shows a 15q11-q13 deletion in a child with seizures and no speech. Is this Angelman syndrome?
+= Probably, but confirm that the mother’s copy is missing with methylation testing. The same deletion on the father’s copy causes Prader-Willi syndrome.
+? Methylation is normal in a typical child. What next?
+= UBE3A sequencing with parental samples. If clear, look for Rett, Pitt-Hopkins and other look-alikes with genome sequencing.
+? Why is a mother with a UBE3A variant well?
+= Her variant came from her father, so it is on the copy that is silent in her nerve cells. Her working copy came from her mother.
+? A child stops smiling and seems vacant for two days. What must you consider?
+= Non-convulsive status epilepticus. Arrange an urgent EEG.
+? How do antisense drugs aim to help?
+= They break down the antisense RNA that silences the father’s UBE3A copy, so that nerve cells can make the protein.
+## W
+- Regression suggests another diagnosis.
+- A normal methylation test does not exclude it.
+- Do not quote under 1% until UBE3A and imprinting centre faults are excluded.
+## S
+AngelmanUK, ASSERT.
+## R
+- [Hipp 2025: rugonersen phase 1 trial](https://doi.org/10.1038/s41591-025-03784-7)
+- [GeneReviews: Angelman syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1144/)
+- [GeNotes: Angelman syndrome](https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/angelman-syndrome/)
+
+@noonan-syndrome
+## K
+- A RASopathy: variants that keep RAS-MAPK growth signals switched on.
+- Short stature, typical face, pulmonary stenosis or thick heart muscle, bruising and undescended testes.
+- PTPN11 causes about half. The gene helps to predict heart and blood problems.
+- Bleeding can be serious even if routine clotting tests are normal.
+- Consider it in raised nuchal translucency with normal chromosomes.
+## B
+Prevalence is about 1 in 1,000 to 2,500. It is one of the commonest causes of congenital heart disease after trisomy 21. Many adults are found only after their child is diagnosed. It overlaps with cardiofaciocutaneous syndrome, Costello syndrome, Noonan syndrome with multiple lentigines, and neurofibromatosis type 1.
+## T
+### The pathway
+Growth factors activate RAS, which signals through RAF, MEK and ERK. SHP2, made by PTPN11, helps to activate RAS. In Noonan syndrome, variants disturb SHP2’s self-inhibition or affect other steps. The result is a mild, constant rise in signal. Stronger changes in the same genes occur as acquired variants in cancer and would not usually be survivable from conception.
+### Genes
+| Gene | Share | Pattern |
+| PTPN11 | About 50% | Pulmonary stenosis, short stature, bruising, leukaemia with some variants |
+| SOS1 | 10 to 13% | Skin and hair signs, near normal height and learning |
+| RAF1 | About 5% | Thick heart muscle in about 80%, arrhythmia |
+| RIT1 | About 5% | Thick heart muscle, fetal swelling, less short stature |
+| KRAS, NRAS, SOS2, others | A few each | Variable; KRAS often more severe |
+| LZTR1 | Up to 8% | Dominant or recessive |
+| SHOC2 | About 2% | Loose growing (anagen) hair, darker skin, thick heart muscle |
+A PTPN11 variant that reduces phosphatase activity causes Noonan syndrome with multiple lentigines, with thick heart muscle and deafness.
+## H
+- Pregnancy: neck swelling, fluid collections, polyhydramnios.
+- Baby: poor feeding, vomiting, slow growth, swelling of hands and feet.
+- Child: height, bruising, nosebleeds, bleeding after teeth or surgery, delay, coordination, hearing.
+- Teenager and adult: late puberty, fertility in men, leg swelling, joint pain.
+- Parents: height, heart murmur, bleeding, childhood photographs.
+## E
+- Face: wide-set, down-slanting eyes, droopy lids, low-set thick ears turned back, deep groove above the lip. It is most typical in infancy and mid-childhood and fades in adults.
+- Neck: short or webbed, low hairline.
+- Chest: carinatum above and excavatum below, wide-spaced nipples.
+- Elbows: wide carrying angle. Testes, spine, skin, hair and leg swelling.
+- Heart murmur. Plot growth on Noonan charts as well as standard ones.
+## C
+### Van der Burgt criteria
+| Feature | Major | Minor |
+| Face | Typical | Suggestive |
+| Heart | Pulmonary stenosis, thick heart muscle or typical ECG | Other defect |
+| Height | Below 3rd centile | Below 10th centile |
+| Chest | Carinatum and excavatum | Broad |
+| Family | First-degree relative with definite disease | First-degree relative with suggestive signs |
+| Other | Learning disability, undescended testes and lymphatic disease together | One of these |
+Definite disease needs a typical face with one other major or two minor signs, or a suggestive face with two major or three minor signs. Gene testing now carries more weight in practice.
+## I
+- R27 for a child, or R21 for a fetus with a likely genetic cause.
+- Echocardiogram and ECG at diagnosis. A left axis with pulmonary stenosis is typical.
+- Full blood count, clotting screen, factor XI, von Willebrand factor and platelet function, before any surgery.
+- Kidney ultrasound, hearing, eyes, thyroid function and development.
+- Check the array in a child with atypical signs, and chromosomes in a girl to exclude Turner syndrome.
+## V
+- Heart muscle disease that starts before 6 months, with RAF1 or RIT1, carries the highest risk.
+- PTPN11 p.Thr73Ile and changes at codon 61 are linked with juvenile myelomonocytic leukaemia or a similar passing blood disorder.
+- LZTR1: test both parents. Two variants cause recessive disease with severe heart muscle thickening. Loss-of-function variants on one copy raise the risk of schwannomatosis.
+## X
+| Feature | Frequency |
+| Any heart disease | 50 to 80% |
+| Pulmonary stenosis | 50 to 60% |
+| Thick heart muscle | About 20% |
+| Short stature | 50 to 70% |
+| Bleeding tendency | 50 to 90% on tests; fewer have serious bleeds |
+| Undescended testes in boys | 60 to 80% |
+| Learning support needed | 10 to 40% |
+| Lymphatic problems | About 20% |
+| Hearing loss | 10 to 40% |
+Average adult height is about 162 cm in men and 153 cm in women without treatment. Overall childhood cancer risk is raised about 3 to 8 times from a very low starting point.
+## D
+| Condition | Clue |
+| Turner syndrome | Girls only; aortic, not pulmonary, valve disease |
+| Cardiofaciocutaneous syndrome | Sparse curly hair, absent eyebrows, more learning disability |
+| Costello syndrome (HRAS) | Coarse face, loose skin, high cancer risk |
+| Neurofibromatosis type 1 | Many café-au-lait patches |
+| Aarskog syndrome | Shawl scrotum, X-linked |
+| Fetal alcohol spectrum disorder | Smooth groove above the lip, small head |
+| Watson and Baraitser-Winter syndromes | Overlapping face |
+## N
+Feeding problems usually settle by 2. Growth slows in childhood and puberty is late, with some catch-up into the 20s. Thick heart muscle may improve, stay stable or progress. Early heart failure in infancy has a high mortality. Most people have normal intelligence, though attention, social understanding and mood need support.
+Adults need continued follow-up, because heart valves, lymphatic swelling and bone pain can appear late. Male fertility is often reduced.
+## M
+### Heart
+Valve ballooning works less well than usual, because the valve is thick. Surgery is often needed. Thick heart muscle needs beta blockade, exercise advice and expert centres.
+MEK inhibitors, such as trametinib, have reversed severe heart muscle disease in case reports, mostly in infants. In 2026, two boys of 10 also improved. Results are not always good. Two babies with the RAF1 variant p.Ser257Leu improved at first but died, with disease of the lung vessels; in one, this followed dose reduction and stopping. There are no controlled trials, good outcomes are more likely to be published, and use is unlicensed and specialist only.
+### Blood
+Plan surgery with haematology. Avoid aspirin and related drugs. Know that tests may not predict bleeding.
+### Growth and puberty
+Growth hormone can raise adult height. Check the heart first and during treatment. Refer boys with undescended testes early and treat late puberty.
+### Other
+- Feeding support, speech therapy, vision and hearing checks yearly in childhood.
+- Neurology review for headache or change in nerves, because of Chiari malformation and vessel disease.
+- Compression and specialist care for lymphatic disease.
+- Examine for a large spleen and ask about bruising in young children.
+## G
+- Autosomal dominant, 1 in 2 for an affected parent. LZTR1 can be recessive, 1 in 4.
+- 30 to 75% have an affected parent. Examine both, and test them for the child’s variant.
+- New variants come mostly from the father’s sperm and rise with his age, because the variant gives sperm stem cells an advantage.
+- Clear parents: recurrence about 1%.
+- Severity varies within a family.
+## P
+- Nuchal translucency of 3.5 mm or more with a normal array: the chance of a RASopathy rises if swelling persists or there are effusions, heart defects or polyhydramnios.
+- Repeat the heart scan in the third trimester, as heart muscle can thicken late.
+- An affected mother needs a heart and bleeding plan for birth, including advice about epidurals.
+- PGT-M and prenatal testing with a known variant.
+## Q
+? A fetus has a large cystic neck swelling and a normal array. What do you offer next?
+= Fetal genome or exome testing (R21), detailed heart scan and follow-up scans for effusions, and examination of both parents. Turner syndrome has been excluded by the array.
+? A child with Noonan syndrome needs squint surgery. The clotting screen is normal. Is that enough?
+= No. Ask about bleeding and check factor XI, von Willebrand factor and platelet function, with a haematology plan.
+? A baby has a RAF1 variant. What do you tell the cardiologist?
+= There is a high risk of early, progressive thickening of heart muscle. Arrange urgent and frequent scans.
+? Why is LZTR1 difficult for recurrence risk?
+= Some variants act dominantly and others recessively. Test both parents and look at the variant type before giving a figure.
+? A tired toddler with Noonan syndrome has a large spleen and high monocytes. What do you suspect?
+= Juvenile myelomonocytic leukaemia, or a similar disorder that can settle by itself. Refer urgently to haematology.
+## W
+- In a girl, think of both Turner and Noonan syndromes.
+- A normal first echocardiogram does not rule out later heart muscle disease.
+- Ask about bleeding before every operation.
+## S
+Noonan Syndrome Association.
+## R
+- [Andelfinger 2019: MEK inhibition in two infants](https://doi.org/10.1016/j.jacc.2019.01.066)
+- [Mussa 2021: limits of MEK inhibition with RAF1](https://doi.org/10.3390/genes13010006)
+- [Al Hadithi 2026: trametinib in two older children](https://doi.org/10.1017/S1047951126123889)
+- [Nilsson 2026: death after stopping trametinib](https://doi.org/10.1002/ccr3.72831)
+- [GeneReviews: Noonan syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1124/)
+- [GeNotes: RASopathies](https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/rasopathies/)
+
+@palb2
+## K
+- PALB2 joins BRCA1 to BRCA2 in homologous recombination.
+- Breast cancer risk by 80 is about 53%, and family history changes this a great deal.
+- Ovarian, pancreatic and male breast cancer risks are raised but much lower.
+- Carriers join the NHS very high risk breast programme from 25.
+- Two pathogenic variants cause Fanconi anaemia type N, with cancer in early childhood.
+## B
+The name means “partner and localiser of BRCA2”. The gene lies on 16p12.2. About 1 in 700 to 1,000 people carry a loss-of-function variant. It accounts for about 1% of familial breast cancer. PALB2 was once called a moderate-risk gene. Its absolute risk overlaps that of BRCA2, so UK care now treats it as high risk for breast cancer.
+## T
+### Mechanism
+PALB2’s first part, a coiled coil, binds BRCA1. Its last part, seven WD40 repeats, binds BRCA2. It carries BRCA2 and RAD51 to resected DNA at a break. Without it, cells cannot do accurate repair by homologous recombination. Tumours can therefore respond to platinum drugs and PARP inhibitors.
+### Variants
+- Most established pathogenic variants are truncating. Large deletions occur, so dosage analysis is needed.
+- Very few missense variants are proven pathogenic. One example affects the coiled coil and breaks the link with BRCA1. Do not act on a missense variant of uncertain significance.
+- Stops near the end of the gene can still be pathogenic, because the WD40 structure needs its last few amino acids.
+- Founder variants include c.1592del in Finland and c.3113G>A in several populations.
+## H
+- Breast cancer on both sides, with age, receptor status and second cancers.
+- Ovarian, pancreatic and male breast cancer.
+- Childhood cancer or Fanconi anaemia in relatives.
+- Consanguinity, and the partner’s family history when children are planned.
+- Factors for CanRisk: height, weight, periods, children, hormone use, alcohol and breast density.
+## E
+Not usually needed. Refer breast symptoms urgently. In a child with possible Fanconi anaemia, check growth, head size, thumbs and skin.
+## I
+- R208 for breast and ovarian presentations, and R207 for ovarian cancer.
+- R430 and pancreatic routes may include PALB2. Check the current panel.
+- Predictive testing (R242) for a known family variant.
+- Tumour-only findings need a blood test before relatives are tested.
+## V
+There is no clear link between variant position and risk among truncating variants. Family history is the main modifier. In the largest study, relative risk fell with age, being highest in younger women.
+| Family history | Breast cancer risk by 80 |
+| Average for carriers | 53% |
+| No affected relatives | About 35 to 50% in different models |
+| Two affected first-degree relatives | About 70% or more |
+Use CanRisk for a personal figure. Do not quote the average alone.
+## X
+Yang and colleagues studied 524 families from 21 countries.
+| Cancer | Relative risk (95% CI) | Risk by 80 |
+| Female breast | 7.18 (5.82 to 8.85) | 53% (44 to 63%) |
+| Ovarian | 2.91 (1.40 to 6.04) | 5% (2 to 10%) |
+| Pancreatic | 2.37 (1.24 to 4.50) | 2 to 3% |
+| Male breast | 7.34 (1.28 to 42.18) | 1% (0.2 to 5%) |
+There was no evidence of raised prostate or bowel cancer risk. Estimates from family clinics and population studies were similar after adjustment, which strengthens the breast figure.
+### Comparing the high-risk breast genes
+| Gene | Breast by 80 | Ovarian by 80 | Usual tumour |
+| BRCA1 | 72% | 44% | Triple negative |
+| BRCA2 | 69% | 17% | Receptor positive |
+| PALB2 | 53% | 5% | Mixed; more triple negative than average |
+## D
+BRCA1, BRCA2, RAD51C and RAD51D (mainly ovarian), ATM and CHEK2 (moderate risk), TP53, PTEN, CDH1 and STK11, and familial risk from many common variants. For pancreatic cancer, think of BRCA2, ATM, CDKN2A, STK11 and Lynch syndrome.
+## N
+Breast cancer can occur young, but incidence builds from the 40s. Some studies found worse survival after breast cancer in carriers than in non-carriers, though numbers were small. Second breast cancer risk is raised, mainly in women whose first cancer was oestrogen receptor negative. Treatment follows tumour type, with PARP inhibitors used in selected settings.
+## M
+### Breast (UK)
+- NHS very high risk programme: yearly MRI from 25 to 39, MRI with mammography from 40 to 50, then mammography with or without MRI to 70. Carriers do not need a CanRisk threshold to join.
+- Discuss risk-reducing mastectomy with a personal risk figure, including 10-year risk. UKCGG sets no fixed lifetime threshold for PALB2.
+- Preventive drugs can be discussed under NICE familial breast cancer guidance for women at high risk. Evidence specific to PALB2 is lacking.
+### Ovary
+- No screening.
+- Consider salpingo-oophorectomy at about 50 if lifetime ovarian risk is 5% or more. Many carriers sit near that line, so family history matters.
+### Pancreas
+Research surveillance through EUROPAC if there is a family history on the same side. Advise all carriers not to smoke.
+### If cancer develops
+Tell the oncology team about the variant. It may affect the choice of surgery, platinum treatment and trial entry. Discuss surgery on the other breast using age, prognosis and the risk of a second cancer, not the variant alone.
+### Men
+Breast awareness. No PALB2-specific prostate programme.
+## G
+- Autosomal dominant, 1 in 2. New variants are rare.
+- A relative who tests negative has lost the PALB2 risk, but may still carry some familial risk. Use CanRisk for a personal estimate.
+- Predictive testing is for adults, usually from about 25, when screening starts.
+### Partner testing
+If both parents carry PALB2 variants, each child has a 1 in 4 risk of Fanconi anaemia type N. The population chance that an unrelated partner carries one is about 1 in 800, so the risk without testing is about 1/800 × 1/4 = 1 in 3,200. Discuss testing if they are related, share a founder background or have relevant family history.
+### Fanconi anaemia type N
+Children develop Wilms tumour, medulloblastoma and leukaemia, usually in the first years. Bone marrow failure may not come first. Usual chemotherapy and radiotherapy doses can be lethal.
+## P
+PGT-M may be considered. Explain that the main concern is adult breast cancer risk, unless the partner is also a carrier. Plan MRI and mammography around pregnancy and breastfeeding, and do not delay review of a lump.
+## Q
+? A woman of 32 carries PALB2 and has no family history. She has read that her risk is 53%. What do you say?
+= That is an average across families. Her personal risk may be lower. Use CanRisk, show 10-year and lifetime figures, and explain that she still qualifies for MRI.
+? A panel reports a PALB2 missense variant of uncertain significance in a woman with breast cancer. Should her sister be tested?
+= No. Few missense variants are proven harmful. Manage both on family history and review the classification later.
+? How does ovarian advice differ from BRCA2?
+= Ovarian risk is about 5%, not 17%. Surgery is considered later, at about 50, and only if lifetime risk reaches 5%.
+? A child of 2 has a medulloblastoma, and her brother had a Wilms tumour. Which genes do you think of first?
+= BRCA2 and PALB2 (Fanconi anaemia D1 and N). Arrange urgent breakage testing before chemotherapy.
+? Why might a tumour with PALB2 loss respond to a PARP inhibitor?
+= It cannot repair double-strand breaks by homologous recombination. PARP inhibition adds more breaks, which kills the cell.
+## W
+- Do not treat every PALB2 missense variant as pathogenic.
+- Do not apply BRCA1 or BRCA2 ovarian surgery ages.
+- Ask about childhood cancer in the family.
+## S
+Breast Cancer Now, Prevent Breast Cancer, Fanconi Hope.
+## R
+- [Yang 2020: cancer risks in 524 families](https://doi.org/10.1200/JCO.19.01907)
+- [Breast Cancer Association Consortium 2021: risk genes in 113,000 women](https://doi.org/10.1056/NEJMoa1913948)
+- [UKCGG PALB2 guideline](https://www.ukcgg.org/media/12665/ukcgg_palb2_guideline_v2_31032023.pdf)
+
+@atm-and-chek2
+## K
+- Moderate-risk breast cancer genes: truncating variants raise risk about 2 to 2.5 times.
+- Family history and other factors matter as much as the variant. Use CanRisk.
+- Exceptions: ATM c.7271T>G and two CHEK2 variants carry high risk.
+- A negative predictive test does not return a relative to population risk.
+- Two ATM variants cause ataxia-telangiectasia.
+## B
+About 1 in 200 to 300 people carry a truncating ATM variant. CHEK2 c.1100del is carried by about 1 in 100 to 200 people in northern Europe and is rare elsewhere. These variants are found often on breast panels, so advice on them is a common clinic task.
+## T
+### One pathway
+ATM is a kinase that senses double-strand breaks. It phosphorylates many targets, including CHEK2 and p53. CHEK2 passes on the signal to stop the cell cycle and allow repair. Both genes support homologous recombination but are not essential for it. Their tumours therefore respond less reliably to PARP inhibitors than BRCA tumours do.
+### Variants to know
+| Variant | Meaning |
+| ATM truncating variants | Moderate breast risk; carrier of ataxia-telangiectasia |
+| ATM c.7271T>G | High breast risk, similar to BRCA2 in some studies |
+| CHEK2 c.1100del | The standard moderate-risk founder variant |
+| CHEK2 c.470T>C (p.Ile157Thr) | Common, with very low added risk; not acted on by itself |
+| Other CHEK2 missense variants | Often low or uncertain risk |
+CHEK2 has several pseudogenes for its later exons. These can cause false results, so laboratories need a specific method.
+## H
+- Breast cancer in first and second-degree relatives, with ages.
+- Prostate and pancreatic cancer.
+- A child with ataxia, telangiectasia or leukaemia (ATM).
+- CanRisk factors, including breast density and hormone use.
+- Consanguinity.
+## E
+Not usually needed for carriers. In a child with suspected ataxia-telangiectasia, look for unsteady gait, difficulty starting eye movements, and dilated vessels on the eyes and ears.
+## I
+- R208 includes both genes.
+- Ask what the exact variant is before giving any risk.
+- Predictive testing (R242) is offered for moderate-risk variants when the result would change care. Follow UKCGG advice.
+- Suspected ataxia-telangiectasia: raised alpha-fetoprotein (after the first year), low immunoglobulins, chromosome breakage or repair testing (R294), then ATM testing (R295).
+## V
+- ATM: a truncating variant doubles breast risk. c.7271T>G acts more strongly, probably by a dominant negative effect.
+- CHEK2: two copies of c.1100del, or two different truncating variants, give a much higher risk, with early and second breast cancers.
+- Tumours in both groups are mostly oestrogen receptor positive. Triple negative cancer makes another gene more likely.
+## X
+| Cancer | ATM | CHEK2 truncating |
+| Female breast, by 80 | About 21 to 24%; about 50% for c.7271T>G | About 20 to 50%, depending on family history |
+| Breast, odds ratio | About 2.1 to 2.2 | About 2.4 to 2.5 |
+| Pancreas | Raised about 4 to 6 times; about 5 to 14% lifetime | No clear increase |
+| Prostate | Raised about 2.5 to 4 times, often aggressive | Raised about 2 to 3 times |
+| Male breast | Slightly raised | Raised about 3 times; up to 1% |
+| Ovary | Little or no increase | No clear increase |
+| Bowel | No clear increase | Studies conflict |
+A CHEK2 carrier with two affected first-degree relatives may reach the high-risk group. A carrier with no family history may stay in the moderate or near-population group.
+### Why a negative test is not fully reassuring
+Suppose a family has three cases of breast cancer and CHEK2 c.1100del. The variant explains only part of the clustering. A sister without it still shares other common variants and exposures. Her risk may be moderate. This differs from BRCA1, where a true negative result takes away most of the family risk.
+## D
+- BRCA1, BRCA2 and PALB2, which can also be present. Finding CHEK2 does not end the search in a striking family.
+- TP53 if cancers are very early or include sarcoma.
+- Familial breast cancer from many common variants.
+- For ATM: other causes of ataxia with raised alpha-fetoprotein, such as AOA2 (SETX).
+## N
+Most carriers never develop breast cancer. Incidence rises through the 40s and 50s. CHEK2 carriers with breast cancer have a raised risk of a second breast cancer, and some studies show worse survival with c.1100del. In men, prostate cancer with ATM variants may be more aggressive.
+## M
+### Breast (UK)
+| CanRisk result | Screening |
+| Moderate: lifetime 17 to 29% | Yearly mammography from 40 to 49, then the national programme |
+| High: lifetime 30% or more | Yearly mammography from 40 to 59 |
+| 10-year risk at least 8% at 30 to 39, or 12% at 40 to 49 | Very high risk programme with MRI, from 30 or 40 |
+| ATM c.7271T>G, or two CHEK2 variants | Very high risk programme from 30, no score needed |
+- Mothers of children with ataxia-telangiectasia should have at least moderate-risk screening.
+- Discuss risk-reducing mastectomy only if lifetime risk is 30% or more, after full counselling.
+- Preventive drugs follow NICE risk groups. The predominance of receptor-positive cancers makes them a logical choice.
+### Radiotherapy
+ATM carriers can have standard breast radiotherapy when it is needed. People with ataxia-telangiectasia are highly sensitive and must not have usual doses.
+### Other sites
+- Pancreas: EUROPAC if there is a family history.
+- Prostate: PSA can be considered from 50.
+- Bowel: by family history only.
+- Cancer treatment: international CHEK2 guidance (2023) recommends no targeted treatment on the basis of the variant alone.
+- No ovarian surgery on the basis of these genes alone.
+## G
+- Autosomal dominant with low to moderate penetrance. Children have a 1 in 2 chance of inheriting the variant.
+- Offer predictive testing with a clear explanation of limits. Relatives who test negative still need a family history risk assessment.
+- Avoid language such as “the breast cancer gene”. Use personal figures.
+### Ataxia-telangiectasia risk
+An ATM carrier’s unrelated partner has about a 1 in 250 chance of being a carrier. Risk to a child = 1/250 × 1/4 = 1 in 1,000. Discuss partner testing if they are related, share a founder background, or want it. Results can include uncertain variants, which may cause worry in pregnancy.
+### Two CHEK2 variants
+This is not a childhood syndrome. Adults have a high breast cancer risk and need individual advice.
+## P
+- PGT is not usually offered for moderate-risk breast variants. It is available for ataxia-telangiectasia.
+- Prenatal diagnosis is for couples who both carry ATM variants.
+## Q
+? A woman of 38 has CHEK2 c.1100del, and her mother had breast cancer at 45. What screening does she need?
+= Enter full details in CanRisk. Lifetime and 10-year risk decide between moderate, high and very high risk screening. The variant alone does not.
+? Her sister tests negative for the variant. What do you tell her?
+= Her risk is lower than her sister’s but may still be raised because of the family history. Calculate it with CanRisk.
+? A panel shows CHEK2 p.Ile157Thr. How do you act?
+= Do not change care on this alone. The added risk is very small. Manage on family history.
+? A mother is found to carry ATM after her son is diagnosed with ataxia-telangiectasia. What does she need?
+= Breast screening at moderate-risk level or above by assessment, advice on pancreatic and prostate risk in the family, and discussion of a 1 in 4 risk in each pregnancy.
+? A CHEK2 variant is found in a family with ovarian cancer and triple negative breast cancer. Are you satisfied?
+= No. CHEK2 does not explain this pattern. Check that BRCA1, BRCA2, PALB2, RAD51C and RAD51D were fully tested, including dosage.
+## W
+- Always check the exact variant and its class.
+- Do not offer ovarian surgery for ATM or CHEK2 alone.
+- A baby or toddler with new unsteadiness and infections may have ataxia-telangiectasia.
+## S
+Breast Cancer Now, A-T Society.
+## R
+- [UKCGG ATM guideline, 2025](https://www.ukcgg.org/media/12728/ukcgg_atm_guideline_version-1_feb-2025.pdf)
+- [UKCGG CHEK2 guideline, 2025](https://www.ukcgg.org/media/12726/ukcgg_chek2_guideline_version-2_feb-2025.pdf)
+- [Breast Cancer Association Consortium 2021: risk genes in 113,000 women](https://doi.org/10.1056/NEJMoa1913948)
+- [Hanson 2023: managing CHEK2 carriers](https://doi.org/10.1016/j.gim.2023.100870)
+- [NICE CG164: familial breast cancer](https://www.nice.org.uk/guidance/cg164)
+- [GeNotes: ATM-associated cancer risk](https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/atm-associated-cancer-risk/)
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [head, ...parts] = x.trim().split(/\n## /), b = BOOK.find(e => e.id === head.slice(1).trim());
   if (!b) throw Error('No reference entry ' + head);
