@@ -48,10 +48,18 @@ All new colorectal and endometrial cancers should have IHC or MSI testing at dia
 | PMS2 only | PMS2, sometimes MLH1 | Germline test of both |
 | None | Lynch unlikely, not excluded | MSI if suspicion is high. Missense variants can leave a non-working protein that still stains |
 BRAF V600E is common in sporadic MLH1-deficient bowel cancer and very rare in Lynch syndrome. It is not useful in endometrial cancer, so go straight to methylation.
+### Other deficient tumours (UK consensus 2026)
+| Tumour | Next step |
+| Stomach | MLH1 methylation first, as for bowel and womb |
+| Urinary tract, small bowel, pancreas, adrenal cortex, glioma | Germline test straight away. About 10% or more have Lynch syndrome |
+| Sebaceous carcinoma | Germline test, even without tumour testing |
+| Single sebaceous adenoma | Not routine. Consider with several, early onset, a site away from the eye or family history |
+| Any other type | Only if personal or family history qualifies |
+In one large study, Lynch syndrome explained 38% of highly unstable urothelial cancers, 19% of bowel, 15% of stomach, 14% of pancreatic, 12% of small bowel and 11% of adrenocortical cancers. Use IHC for glioma, as MSI testing can miss it. The consensus is not the Test Directory, so check current R210 criteria.
 ### Step 2: germline testing (R210)
 R210 covers the mismatch repair genes with dosage analysis. Routes include a mismatch repair deficient tumour that points to Lynch syndrome, a family that meets the modified Amsterdam criteria whatever the tumour result, and suspected CMMRD with a score of 3 or more.
 ### Step 3: no germline variant found
-Test the tumour for two acquired variants, or one plus loss of the other allele. Two acquired hits explain many of these cases, and relatives can then be managed on family history alone. UKCGG prefers the term “unexplained mismatch repair deficiency” to “Lynch-like syndrome”. Its 2024 consensus says that further tumour testing and Lynch-type colonoscopy are not required when an inherited cause is unlikely. If suspicion is high, consider a missed variant (inversion, deep intronic), mosaicism, or a base excision or polymerase gene disorder such as MUTYH or POLE.
+Test the tumour for two acquired variants, or one plus loss of the other allele. Two acquired hits explain many of these cases, and relatives can then be managed on family history alone. UKCGG prefers the term “unexplained mismatch repair deficiency” to “Lynch-like syndrome”. Its 2024 consensus says that further tumour testing and Lynch-type colonoscopy are not mandatory when an inherited cause is unlikely. The 2026 consensus reserves tumour sequencing mainly for bowel cancer under 50 or with a strong family history, and only when it would change bowel screening. If suspicion is high, consider a missed variant (inversion, deep intronic), mosaicism, or a base excision or polymerase gene disorder such as MUTYH or POLE.
 ## V
 | Gene | Pattern |
 | MLH1 | Highest early colorectal risk; upper gut cancers |
@@ -118,10 +126,12 @@ CaPP3 (Burn 2026) randomised 1,879 carriers to 100, 300 or 600 mg. The 100 mg do
 ### CMMRD
 Suspect it with café-au-lait patches and a childhood cancer, especially high-grade glioma, T-cell lymphoblastic lymphoma, or bowel cancer or adenomas in the teens. Standard tumour IHC may show loss in normal tissue as well. European care includes brain MRI every 6 months from 2 to 20 and yearly colonoscopy from 6. Checkpoint inhibitors are used because tumours carry many variants, and temozolomide may not work.
 ## P
-Discuss family plans before surgery. PGT-M is licensed for Lynch syndrome genes. Aspirin should be reviewed when planning pregnancy. Colonoscopy is usually timed around pregnancy.
+Discuss family plans before surgery. PGT-M is licensed for Lynch syndrome genes. Prenatal diagnosis is for couples who plan to end an affected pregnancy, not as a predictive test for the child (BSGM 2023). Aspirin should be reviewed when planning pregnancy. Colonoscopy is usually timed around pregnancy.
 ## Q
 ? A bowel cancer at 71 shows loss of MLH1 and PMS2, with BRAF V600E. What do you tell the referrer?
 = This is almost certainly sporadic, caused by acquired MLH1 methylation. Germline testing is not needed on this result. Check that the family history is not striking, as BRAF is very strong evidence but not absolute.
+? A bladder cancer shows mismatch repair deficiency. Do you test MLH1 methylation first?
+= No. Go straight to germline testing. Lynch syndrome is common in deficient urothelial cancer, usually through MSH2 or MSH6.
 ? Why does MSH6 loss usually occur with MSH2 loss, but not the reverse?
 = MSH6 is stable only when bound to MSH2. MSH2 can also pair with MSH3, so it stays stable without MSH6.
 ? A woman aged 38 has a PMS2 variant and asks for hysterectomy now. How do you advise her?
@@ -4602,6 +4612,1028 @@ Childhood Eye Cancer Trust (CHECT).
 ## R
 - [Kamihara 2025: predisposition and surveillance](https://doi.org/10.1158/1078-0432.CCR-24-3271)
 - [GeneReviews: retinoblastoma](https://www.ncbi.nlm.nih.gov/books/NBK1452/)
+@hereditary-hearing-loss
+## K
+- About 1 to 2 per 1,000 babies have permanent hearing loss. At least half have a genetic cause.
+- Most genetic deafness is non-syndromic (70%) and recessive (80%). GJB2 is the commonest gene.
+- Always do an ECG and an eye assessment. They find two dangerous or hidden syndromes.
+- Test for congenital CMV within 21 days of birth.
+- Deafness is an identity for many people. Ask how the family sees it.
+## B
+Newborn screening in the UK uses otoacoustic emissions, then brainstem responses. It misses mild and later-onset loss, so a passed screen does not exclude genetic deafness. Over 120 genes are linked to non-syndromic loss and over 400 syndromes include it. By 80, about half of people have hearing loss, from genes and environment together.
+## T
+### How the ear fails
+| Step | Example genes | Effect |
+| Potassium recycling and gap junctions | GJB2, GJB6 | Sound sensors lose their battery |
+| Hair bundle | MYO7A, CDH23, STRC | Movement is not sensed |
+| Synapse | OTOF | Signal does not reach the nerve |
+| Endolymph balance | SLC26A4, KCNQ1 | Wrong salt mix in the inner ear |
+| Support membrane | TECTA, COL11A2 | Vibration is not passed on |
+| Mitochondria | MT-RNR1, m.3243A>G | Hair cells lose energy or are poisoned |
+### Points for the laboratory
+- GJB2: c.35delG in people of European ancestry, c.235delC in East Asian, and c.71G>A (p.Trp24Ter) in South Asian and Roma populations. A large deletion near GJB6 can be the second variant.
+- STRC has a pseudogene and is often deleted, so dosage and specific methods are needed. It is a common cause of mild to moderate loss.
+- Naming: DFNA is dominant, DFNB recessive, DFNX X-linked.
+## H
+- Newborn screen, age noticed, one or both ears, change over time.
+- Pregnancy infection, prematurity, jaundice, meningitis, intensive care and gentamicin.
+- Late walking (after 18 months) or poor balance: vestibular loss, think of Usher syndrome type 1.
+- Night blindness, fainting or fits, neck swelling, blood in urine, eye colour.
+- Language used at home, communication wishes.
+- Family tree over three generations, including deaf partners and relatedness.
+## E
+### What to look for and how
+| Sign | How to check | Suggests |
+| Ear pits | Small holes in front of the upper ear | Branchio-oto-renal syndrome |
+| Neck pits or cysts | Look along the front edge of the neck muscle, lower third | Branchio-oto-renal syndrome |
+| White forelock, pale skin patches | Part the hair; ask about dye | Waardenburg syndrome |
+| Bright blue or two-coloured eyes | Good light | Waardenburg syndrome |
+| Dystopia canthorum | Inner eye corners set wide apart, pupils normally spaced | Waardenburg syndrome type 1 |
+| Flat midface, cleft palate, short sight | Profile, palate, glasses | Stickler syndrome |
+| Goitre | Watch and feel while the person swallows | Pendred syndrome |
+| Poor balance | Stand on one leg, walk in the dark | Vestibular loss |
+Look at parents too. Examine digits, nails, skin and facial shape.
+## I
+### First steps
+- Audiogram for the child, parents and siblings.
+- ECG with QT interval in severe or profound loss.
+- Specialist eye examination, including refraction.
+- CMV: urine or saliva by 21 days. Later, use the stored newborn blood spot.
+- Urine dipstick. Kidney ultrasound with ear pits, neck signs or several anomalies.
+- MRI or CT of the inner ear: enlarged vestibular aqueduct, absent nerve, malformation.
+### Genetic tests
+- R67 for monogenic hearing loss.
+- R65 for MT-RNR1 when aminoglycosides are planned or have been given.
+- Array or genome sequencing with delay or several anomalies.
+## V
+| Picture | Think of |
+| Stable, moderate to profound from birth | GJB2 |
+| Fluctuating, drops after a head knock, large aqueduct | SLC26A4 |
+| Passes emissions, fails brainstem test | OTOF (auditory neuropathy) |
+| Low tones first, dominant | WFS1, DIAPH1 |
+| High tones first, dominant, from the 20s | KCNQ4 |
+| Middle tones (“cookie bite”) | TECTA |
+| Balance loss in middle age | COCH |
+| Mild to moderate child, normal otherwise | STRC |
+Two truncating GJB2 variants usually cause severe loss. Two mild variants (such as p.Met34Thr or p.Val37Ile) often cause mild loss, and many carriers never notice.
+## X
+### Risk to the next child when testing is negative
+| Situation | Chance of deafness, about |
+| One deaf child, hearing parents, no cause found | 10% after good testing; older figures up to 18% |
+| Two deaf children, hearing parents | 25% |
+| Related parents, one deaf child | Up to 25% |
+| One deaf parent, one hearing parent, cause unknown | About 7 to 10% |
+| Two deaf parents, cause unknown | About 10%, but very uneven: some couples 100%, others near 0 |
+### Worked example
+A woman is deaf from two GJB2 variants. Her hearing partner is untested and of UK European ancestry (carrier chance about 1 in 40). Risk to a child = 1 × 1/40 × 1/2 = 1 in 80. If her partner is also deaf from GJB2, all their children will be deaf. If he is deaf from OTOF, their children will hear, because each is a carrier of two different conditions.
+## D
+- Congenital CMV, the commonest non-genetic cause. It can be delayed and progressive.
+- Glue ear and other middle ear disease.
+- Meningitis, prematurity, severe jaundice, drugs and noise.
+- Usher syndrome, Pendred syndrome, Waardenburg syndrome, Stickler syndrome, Alport syndrome and CHARGE syndrome.
+- Jervell and Lange-Nielsen syndrome.
+- Mitochondrial deafness.
+- NF2-related schwannomatosis in a young person with one-sided loss.
+## N
+GJB2 loss is usually stable, though about 1 in 5 progress. SLC26A4 loss falls in steps, and by adulthood most have severe loss. Dominant loss often starts in the teens to 40s. Late diagnosis harms language and learning, whatever language the family uses. With early support, deaf children can match their peers.
+## M
+### Communication and devices
+- Hearing aids early, within weeks of diagnosis if the family wishes.
+- Cochlear implant assessment for severe to profound loss. Results are good in GJB2, SLC26A4 and OTOF, and poorer with an absent nerve.
+- British Sign Language and spoken language are both valid. Children do well with full access to at least one.
+### Prevention
+- Before gentamicin, ask about maternal relatives with deafness after antibiotics.
+- UK guidance (CERSI-PGx, 2026): avoid aminoglycosides with m.1555A>G, m.1494C>T or m.1095T>C at any detectable level. About 1 in 330 people carry one. If the result is not ready and infection is severe, do not delay treatment.
+- Advise children with an enlarged aqueduct about head injury and contact sport.
+### Gene therapy for OTOF
+In a 2026 study in eight Chinese centres, 42 people with OTOF deafness had one injection into the inner ear. Hearing recovered to some degree in 90%. Average thresholds improved from over 96 to about 37 dB at 2.5 years in those followed longest. Children did better than adults. There was no control group. It is not routine NHS care.
+## G
+- Use the molecular result. Avoid generic figures if the gene is known.
+- Deaf couples may hope for hearing or deaf children, or have no preference. Do not assume.
+- Use a registered interpreter, not a relative.
+- Avoid words such as “risk”, “defect” and “normal” if the family does not use them. “Chance” is neutral.
+- Offer testing to siblings where it affects care, such as Usher or Jervell and Lange-Nielsen syndrome.
+- Carriers of recessive genes hear normally.
+## P
+- Prenatal testing and PGT are legal within UK rules, but seldom requested.
+- Plan early audiology for the next baby, even after a clear newborn screen.
+- Take CMV samples at birth if a baby fails the screen.
+## Q
+? A child with profound deafness walked at 22 months. What do you test?
+= Vestibular loss suggests Usher syndrome type 1. Arrange eye assessment and R67. Early implant matters, because sight will fail later.
+? Why does a baby with OTOF deafness pass the first screen?
+= Emissions come from outer hair cells, which work. The fault is at the synapse. Brainstem testing finds it.
+? Which cheap test must never be missed in severe deafness?
+= An ECG, for the long QT interval of Jervell and Lange-Nielsen syndrome.
+? One GJB2 variant is found in a deaf child. Is this the diagnosis?
+= Not by itself. Look for a second variant, including the GJB6 region deletion. Otherwise it may be chance carriage, seen in about 1 in 40.
+? A baby in intensive care has m.1555A>G. What does this mean for the family?
+= Avoid aminoglycosides. The mother, her other children and maternal relatives should have the same advice.
+## W
+- Fainting in a deaf child is a heart problem until excluded.
+- CMV testing after 21 days needs the blood spot.
+- One-sided loss needs imaging.
+## S
+National Deaf Children’s Society, RNID, British Deaf Association.
+## R
+- [CERSI-PGx 2026: UK guideline on MT-RNR1 testing](https://doi.org/10.1002/bcp.70712)
+- [Jiang 2026: OTOF gene therapy to 2.5 years](https://doi.org/10.1038/s41586-026-10393-y)
+- [GeneReviews: genetic hearing loss overview](https://www.ncbi.nlm.nih.gov/books/NBK1434/)
+
+@sickle-cell-disease
+## K
+- Caused by HbS (HBB p.Glu7Val) with a second HbS or another interacting variant.
+- HbSS and HbS with beta-zero thalassaemia are usually the most severe.
+- Fever, chest signs, stroke signs and a large painful spleen are emergencies.
+- Test both parents for all haemoglobin variants, not only HbS.
+- NICE recommends exa-cel gene editing, within managed access, for some people from age 5.
+## B
+About 17,000 people in England live with sickle cell disease, and around 300 affected babies are born each year. It is commonest in people of African and Caribbean origin, but also occurs in Middle Eastern, Indian, Mediterranean and other groups. Carriers are partly protected from severe malaria, which explains the distribution. Inquiries have found poor care and racism in services, so good advocacy matters.
+## T
+### From one base to a blocked vessel
+An A to T change in codon 7 of HBB swaps glutamic acid for valine. When oxygen falls, HbS molecules stick together in long fibres. Red cells become rigid, block small vessels and break down. Free haemoglobin uses up nitric oxide, and inflammation follows.
+### Why babies are well at first
+Fetal haemoglobin (HbF) has gamma chains and does not sickle. Symptoms begin as HbF falls, from about 3 to 6 months. BCL11A switches gamma chains off. Turning BCL11A down raises HbF, which is the basis of one gene editing treatment.
+### Genotypes
+| Genotype | Usual severity |
+| HbSS | Severe |
+| HbS/beta-zero thalassaemia | Severe |
+| HbSC | Moderate; more eye disease |
+| HbS/beta-plus thalassaemia | Mild to moderate |
+| HbS/D-Punjab, HbS/O-Arab | Severe to moderate |
+| HbS/HPFH | Mild or none |
+| HbAS (carrier) | Well |
+## H
+- Newborn screen, crises each year, hospital and home care, transfusions, chest syndrome, stroke.
+- Priapism: ask directly. Leg ulcers, hip pain, vision, breathlessness.
+- Usual pain plan, and what helps.
+- School, work, mood and experience of care.
+- Ancestry of both sides, kept open: anyone can carry a variant.
+- Family plans and partner testing.
+## E
+- Colour of the inner eyelids and whites of the eyes, for anaemia and jaundice.
+- Spleen: feel from the right lower abdomen towards the left ribs. Teach parents to do this and to know the usual size.
+- Hands and feet for painful swelling in infants (dactylitis).
+- Oxygen level against the person’s own baseline.
+- Hips: pain on inward rotation suggests avascular necrosis.
+- Ankles for ulcers. Brief neurological check.
+## I
+- Haemoglobin analysis by HPLC or electrophoresis, confirmed by a second method.
+- Blood count and film. Low MCV suggests thalassaemia as well.
+- Ferritin, kidney function, urine albumin, liver tests.
+- R93 for diagnosis when protein tests are unclear. R361 for carriers and partners.
+- Transcranial Doppler yearly from 2 to 16 in HbSS and HbS/beta-zero thalassaemia.
+- Yearly eye checks from the teens, echocardiogram in adults, extended red cell group before transfusion.
+A sickle solubility test is not enough. It cannot tell carriers from affected people and misses other variants.
+## V
+### What changes severity
+- HbF level: higher is milder. BCL11A and HBS1L-MYB variants affect it, as does the beta-globin background. The Arab-Indian and Senegal types tend to have more HbF.
+- Alpha thalassaemia: less haemolysis and fewer strokes, but more pain and hip disease.
+- APOL1 variants: more kidney disease.
+## X
+### Chances for couples
+| Parents | Risk of significant disease in each child |
+| HbAS and HbAS | 1 in 4 |
+| HbAS and HbAC | 1 in 4 (HbSC) |
+| HbAS and beta thalassaemia carrier | 1 in 4 |
+| HbAS and HbAA | None; 1 in 2 carriers |
+| HbSS and HbAS | 1 in 2 |
+| HbAS and alpha thalassaemia carrier | None for sickle cell disease |
+### Complications
+| Problem | Figure |
+| Stroke by 20 in HbSS without prevention | About 11% |
+| Stroke reduction with transfusion for abnormal Doppler | About 90% |
+| Avascular necrosis in adults | 10 to 30% |
+| Priapism in men and boys | Up to about 40% |
+### Gene editing result
+In the CLIMB study, 29 of 30 people with enough follow-up had no severe crisis for at least 12 months. The study had no control group and needed high-dose busulfan.
+## D
+- Beta thalassaemia and other haemoglobin disorders.
+- Osteomyelitis: may look the same as a bone crisis. Salmonella is a typical cause.
+- Pneumonia, which overlaps with chest syndrome.
+- Hereditary spherocytosis, G6PD deficiency and pyruvate kinase deficiency.
+- Juvenile arthritis, leukaemia or injury, for bone pain.
+## N
+Dactylitis is often the first sign. The spleen may trap blood suddenly, then shrinks and fails by about 5, leaving a risk of severe pneumococcal infection. Pain crises peak in young adults. Organ damage builds up silently. With screening and penicillin, almost all UK children reach adulthood. Adult life expectancy is still shortened by about 20 years or more.
+## M
+### Prevention
+- Penicillin twice daily from 3 months, vaccines including pneumococcal and meningococcal, malaria tablets for travel.
+- Folic acid is often given. Keep warm and well hydrated.
+- Hydroxycarbamide offered from about 9 months in severe genotypes. It lowers crises, chest syndrome and deaths. Discuss sperm storage and contraception.
+- Regular transfusion for abnormal Doppler or after stroke, with iron removal.
+### Emergencies
+| Problem | Action |
+| Pain crisis | Pain relief within 30 minutes; reassess; fluids and oxygen if needed |
+| Fever over 38.5°C | Antibiotics at once |
+| Chest syndrome | Oxygen, antibiotics, early transfusion or exchange |
+| Stroke | Urgent exchange transfusion |
+| Splenic sequestration | Careful transfusion |
+| Priapism over 2 hours | Emergency urology |
+### Cure
+Transplant from a matched sibling cures over 90%. NICE TA1044 recommends exa-cel, within managed access, for severe disease with repeated crises when a transplant would suit but there is no matched related donor. In October 2026 it was widened from 12 to 5 years and over.
+Voxelotor was withdrawn worldwide in 2024. Check current NICE advice on other drugs.
+## G
+- Autosomal recessive. Carriers have a trait, not a disease. Say this clearly.
+- Carriers: usually well. Rare problems include blood in urine, renal medullary carcinoma, and collapse with extreme exertion or dehydration. Tell anaesthetists.
+- Offer testing to siblings, relatives and partners.
+- If a baby’s result does not fit the parents’ results, first check samples and variants. Consider beta thalassaemia, and handle possible non-paternity with care.
+- Avoid basing tests on appearance. Ask everyone about family origins.
+## P
+- NHS screening is offered to all or by family origin questions, ideally by 10 weeks. Test the baby’s father if the mother is a carrier.
+- CVS from 11 weeks, amniocentesis from 15, or PGT-M with or without tissue matching.
+- Pregnancy with sickle cell disease is high risk: aspirin, scans, clot prevention and joint care. Hydroxycarbamide is usually stopped.
+- Newborn blood spot screening finds affected babies.
+## Q
+? A pregnant woman is HbAS. Her partner has a “normal sickle test”. Is that enough?
+= No. He may carry HbC, beta thalassaemia, HbD or HbO. He needs a full haemoglobin analysis and blood count.
+? Why does a higher HbF protect?
+= Gamma chains dilute HbS and block fibre growth, so red cells stay flexible.
+? A boy of 3 is pale, sleepy and has a large spleen. What is happening?
+= Acute splenic sequestration. He needs emergency resuscitation and careful transfusion.
+? How does exa-cel raise HbF?
+= The person’s own stem cells are edited at the BCL11A enhancer. This lowers BCL11A in red cell precursors, so gamma chains return. The sickle variant itself is not corrected.
+? What must be discussed before gene editing?
+= Chemotherapy, infertility and fertility storage, long hospital stay, uncertain long-term risk and that children can still inherit HbS.
+## W
+- Never judge pain by how a person looks. Follow their plan.
+- New weakness, headache or speech change is a stroke until excluded.
+- Do not give a carrier a disease label.
+## S
+Sickle Cell Society, UK Thalassaemia Society.
+## R
+- [NICE TA1044: exa-cel](https://www.nice.org.uk/guidance/ta1044)
+- [Frangoul 2024: exa-cel in severe sickle cell disease](https://doi.org/10.1056/NEJMoa2309676)
+- [GeneReviews: sickle cell disease](https://www.ncbi.nlm.nih.gov/books/NBK1377/)
+
+@smith-magenis-syndrome
+## K
+- 17p11.2 deletion including RAI1 (about 90%), or a RAI1 variant.
+- A reversed melatonin rhythm causes severe sleep disturbance.
+- Self-injury, self-hugging and page-licking are characteristic.
+- Sleep care for the child is also care for the parents.
+- Recurrence is under 1% when parents are clear.
+## B
+Prevalence is about 1 in 15,000 to 25,000, but it is under-diagnosed. Infants are placid and sleep a lot, so early signs are missed. Many children are first labelled with autism, attention disorder or Down syndrome. Array testing has made earlier diagnosis common.
+## T
+### The region
+Low copy repeats on 17p11.2 misalign and delete about 3.7 Mb in around 70% of deletion cases. Larger and smaller deletions make up the rest. The reciprocal duplication causes Potocki-Lupski syndrome.
+Deletions that extend towards 17p12 can include PMP22, giving pressure palsies (HNPP). Deletions that include FLCN remove one copy of the Birt-Hogg-Dube gene, so kidney tumour surveillance may be needed in adulthood.
+### RAI1
+RAI1 is a chromatin reader that sets the level of many genes, including the clock gene CLOCK and BDNF, which affects appetite. One copy is not enough. This explains the sleep pattern, overeating and learning difficulty. Most RAI1 variants are truncating and new.
+## H
+- Baby: sleepy, weak suck, little crying or babble, few demands.
+- From about 18 months: tantrums, head banging, biting.
+- Sleep diary: bedtime, night waking, early rising (often 4 to 5 am), daytime naps.
+- Self-injury: nail pulling, skin picking, putting objects into ears, nose or other openings.
+- Pain response, falls, ear infections, constipation.
+- Need for adult attention, and love of routine.
+- Family coping, siblings and safety at night.
+## E
+### Signs and how to find them
+| Sign | How to check |
+| Broad, square face, heavy brows | Front view; coarser with age |
+| Flat midface | Side view: the cheeks sit behind the brow and chin |
+| Tented upper lip | The upper lip turns out in an M or cupid’s bow shape at rest |
+| Forward jaw in older children | Side view |
+| Hoarse, deep voice | Listen to speech or crying |
+| Short, broad hands | Compare finger length with palm length |
+| Self-hugging (“spasmodic upper body squeeze”) | Watch when excited: arms cross and squeeze the body, or hands clasp and squeeze |
+| Lick and flip | Give a book: licks finger and flips pages repeatedly |
+| Reduced reflexes and pain response | Tendon reflexes; look for unnoticed injuries |
+| Scoliosis | Bend forward and look along the back |
+Look at nails and skin for injury. Use a calm approach and allow time.
+## I
+- R28 array finds the deletion. R27 finds RAI1 variants.
+- Parents’ testing, including FISH or karyotype for a rearrangement.
+- At diagnosis: echocardiogram, kidney ultrasound, eye and hearing tests, spine, thyroid function, lipids, immunoglobulins and vaccine responses.
+- Sleep study if snoring. EEG if seizures are suspected.
+- Check the deletion’s genes: FLCN and PMP22 change follow-up.
+## V
+| Feature | Deletion | RAI1 variant |
+| Heart defect | 25 to 40% | Rare |
+| Kidney anomaly | About 20 to 35% | Rare |
+| Hearing loss | Common | Less common |
+| Short stature | Common | Usually normal height |
+| Obesity | Common | More common, over half |
+| Learning disability | Mild to severe | Often milder |
+| Sleep and behaviour | Typical | Typical |
+## X
+| Feature | Frequency |
+| Learning disability | Nearly all |
+| Sleep disturbance | 75 to 100% |
+| Self-injury after 2 | 70 to 95% |
+| Speech delay | Over 90% |
+| Middle ear disease | About 75% |
+| Eye problems (squint, short sight, iris change) | 60 to 80% |
+| Raised cholesterol | Over 50% |
+| Scoliosis | 40 to 70% |
+| Seizures | 10 to 30%, more with EEG change |
+### Recurrence
+| Situation | Risk |
+| New deletion or variant, parents clear | Under 1% |
+| Parent carries a balanced rearrangement | Raised; depends on the change |
+| Mosaic parent | Up to 1 in 2 |
+| Child of an affected person | 1 in 2 |
+## D
+- Down syndrome in the newborn, from low tone and face.
+- Prader-Willi syndrome: weak suck, then overeating; skin picking, but not the same sleep pattern.
+- Kleefstra syndrome (9q34).
+- Williams syndrome and 22q11.2 deletion.
+- Fragile X syndrome and autism.
+- 2q37 deletion, for short fingers and behaviour.
+- Potocki-Lupski syndrome.
+## N
+Behaviour is hardest from about 2 to the teens, and may flare with puberty. Many adults become calmer but still need daily support. Sleep improves little without treatment. Weight rises from about 8. Life expectancy is probably near normal without major organ disease. Strengths include long-term memory, humour, computer skills and warmth towards others.
+## M
+### Sleep
+Most affected people make melatonin in the day and little at night.
+- Good light in the morning, dark evenings, fixed times, and a safe, plain bedroom.
+- Evening melatonin. Some centres add a morning beta blocker to lower daytime melatonin, after checking for asthma and heart problems.
+- Tasimelteon is licensed for this condition in the United States. It is not routine NHS care.
+- Treat snoring, reflux, pain and constipation.
+Paediatric sleep recommendations were published in 2026 (Wiater).
+### Behaviour
+- Functional assessment: what happens before and after each episode?
+- Give planned attention often, before it is demanded.
+- Visual timetables, warnings of change, and short calm instructions.
+- Medicines have mixed results. Start low, one at a time.
+### Physical care
+Yearly hearing, eyes, thyroid, lipids, weight, spine and urine checks. Dental care. Vaccines, with immune review if infections are frequent. If FLCN is deleted, plan adult kidney MRI and advise about pneumothorax.
+### Family
+Respite care, night support, benefits and education plans. Parents have high rates of exhaustion and depression. Ask them directly.
+## G
+- Autosomal dominant in effect, almost always new.
+- Offer parents’ tests. Explain the small chance from germline mosaicism.
+- Tell the wider family that their own risk is not raised if parents are clear.
+- Discuss FLCN and PMP22 when they lie within the deletion, as these were not the question asked.
+## P
+- Array on CVS or amniocentesis for reassurance in a later pregnancy.
+- There is no typical scan picture. Heart defects, slow growth and reduced movement have been reported.
+- Private NIPT may include 17p11.2, with a low positive predictive value.
+## Q
+? A girl of 4 with delay wakes at 2 am and 4 am, naps at noon and hugs herself when happy. What do you test?
+= Array for a 17p11.2 deletion, then RAI1 if normal.
+? Why give light in the morning and melatonin at night?
+= To shift a body clock that makes melatonin during the day.
+? The deletion includes FLCN. What do you tell the family?
+= It adds the risks of Birt-Hogg-Dube syndrome: lung cysts, pneumothorax and kidney tumours in adult life. Plan surveillance with a specialist.
+? How does the facial appearance change?
+= In babies it can resemble Down syndrome. With age, the brow becomes heavier and the jaw more prominent.
+? A teenager stops using her left foot properly. What could the deletion explain?
+= Loss of PMP22 can cause pressure palsies. Examine and arrange nerve studies, but look for spinal causes too.
+## W
+- Low pain response can hide fractures, appendicitis and ear disease.
+- Check openings for foreign objects if there is discharge or pain.
+- Ask if night-time restraint or locks are being used, and help the family find safe options.
+## S
+Smith-Magenis Syndrome Foundation UK, Unique.
+## R
+- [Wiater 2026: sleep recommendations](https://doi.org/10.1007/s11325-026-03640-z)
+- [GeneReviews: Smith-Magenis syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1310/)
+
+@joubert-syndrome
+## K
+- A primary ciliopathy defined by the molar tooth sign on brain MRI.
+- Low tone, ataxia, abnormal eye movements and breathing in infancy.
+- Over 40 genes. Almost all are recessive; OFD1 is X-linked.
+- Retina, kidney and liver disease can appear later, so follow up for life.
+- The gene helps to predict which organs to watch.
+## B
+Prevalence is about 1 in 80,000 to 100,000, and higher in some populations through founder variants, such as TMEM216 in Ashkenazi Jewish people. Older names (COACH, Dekaban-Arima, Varadi-Papp, cerebello-oculo-renal syndrome) describe subgroups and are best replaced by the gene name and organs involved.
+## T
+### The cilium
+Primary cilia are small antennae on most cells. They receive signals such as Hedgehog and Wnt. Joubert proteins mostly sit in the transition zone at the base, which acts as a gate. When the gate leaks, signals fail in the developing brain, retina, kidney and liver.
+### One pathway, many diseases
+The same genes can cause a range of disease. Loss of both copies tends to cause Meckel-Gruber syndrome, which is lethal. Milder variants cause Joubert syndrome or isolated organ disease.
+| Gene | Share, about | Notes |
+| CPLANE1 | 8 to 10% | Sometimes with extra digits |
+| CC2D2A | 8 to 11% | Liver and brain anomalies |
+| AHI1 | 7 to 10% | Retinal disease |
+| CEP290 | 7 to 10% | Retina and kidney |
+| TMEM67 | 6 to 20% | Liver fibrosis, coloboma |
+| INPP5E, KIAA0586, MKS1, others | A few each | KIAA0586 often milder |
+| OFD1 | Rare | X-linked; extra digits |
+About 60 to 90% have a genetic diagnosis, by method. CEP290 has a deep intronic variant (c.2991+1655A>G) that exome tests can miss.
+## H
+- Pregnancy scans, consanguinity.
+- Newborn: panting, pauses in breathing, feeding.
+- Eyes: jerky or wandering movements, head thrusts, poor sight.
+- Milestones, speech, seizures, sleep and behaviour.
+- Thirst, bed-wetting, tiredness (kidney). Bruising, dark stools (liver).
+- Affected siblings or fetal losses with encephalocele or large kidneys.
+## E
+### Signs and how to check
+| Sign | How to check |
+| Oculomotor apraxia | Ask the child to look at a toy to the side. The head thrusts past the target, then the eyes catch up |
+| Nystagmus | Watch the eyes at rest and following |
+| Low tone and ataxia | Pull to sit; watch sitting balance, reach and gait |
+| Fast breathing or pauses | Count over a full minute, awake and asleep |
+| Tongue bumps, notches or extra frenula | Look under the tongue and lips |
+| Extra digits | Little finger side is common; a central extra finger or Y-shaped bone suggests OFD1 or CPLANE1 |
+| Coloboma | Keyhole pupil, but the retina needs a dilated view |
+| Back of head lump | Encephalocele or skin defect |
+| Large liver or spleen | Feel the abdomen |
+Face: high rounded brows, broad forehead, droopy lids and open mouth. These are variable.
+## C
+### Diagnosis
+| Feature | Needed? |
+| Molar tooth sign on MRI | Yes: thick, long upper cerebellar stalks, deep space between them and small vermis |
+| Low tone in infancy, later ataxia | Yes |
+| Developmental delay or learning disability | Usually |
+| Breathing pattern or eye movement problem | Supportive |
+On an axial MRI slice through the midbrain, the picture looks like a molar tooth with roots pointing backwards.
+## I
+- Brain MRI with thin axial slices.
+- R84 covers cerebellar anomalies. R27 or R14 may be used in a complex or unwell child.
+- At diagnosis: eye examination and electroretinogram, kidney function, urine concentration, blood pressure, liver tests, abdominal ultrasound, sleep study and swallow assessment.
+- Hearing test, heart scan if signs, limb X-ray for extra digits.
+## V
+| Gene | Retina | Kidney | Liver | Other |
+| CEP290 | Often | Often | Sometimes | |
+| AHI1 | Often | Sometimes | Rare | |
+| TMEM67 | Rare | Often | Very often | Coloboma |
+| CC2D2A | Sometimes | Sometimes | Often | Encephalocele |
+| RPGRIP1L | Rare | Often | Often | |
+| NPHP1 | Often | Very often | Rare | Mild brain signs |
+| CPLANE1 | Rare | Rare | Rare | Extra digits |
+Siblings with the same variants can have different organs involved. Do not stop checks because a sibling is clear.
+## X
+| Feature | Frequency |
+| Abnormal eye movements | 70 to 80% |
+| Early breathing disturbance | 40 to 50% |
+| Retinal dystrophy | About 30% |
+| Kidney disease | 25 to 30% |
+| Liver fibrosis | 15 to 20% |
+| Coloboma | About 15 to 20% |
+| Extra digits | 15 to 20% |
+| Encephalocele | About 8% |
+| Seizures | About 10% |
+### Recurrence
+Recessive: 1 in 4 for each child. A well sibling has a 2 in 3 chance of being a carrier. If OFD1: a carrier mother has a 1 in 2 chance of an affected son. Risk to an affected person’s child is well under 1%, unless partners are related.
+## D
+- Dandy-Walker malformation: large fluid space, no molar tooth sign.
+- Cerebellar hypoplasia and pontocerebellar hypoplasia.
+- Isolated oculomotor apraxia (COGAN type).
+- Leber congenital amaurosis and Senior-Loken syndrome.
+- Bardet-Biedl syndrome and Meckel-Gruber syndrome.
+- PMM2-CDG: small cerebellum, inverted nipples, fat pads.
+- Congenital myopathy or muscular dystrophy with brain signs.
+## N
+Breathing problems usually improve by the end of the first year. Children sit at about 19 months and walk at about 4 to 5 on average; some never walk. Speech is slowed by poor mouth control, and understanding is often better. Learning ranges from normal to severe disability.
+Kidney failure tends to arrive from the teens to 20s, but may start earlier. Main causes of death are breathing failure in infancy and kidney failure later.
+## M
+### Infancy
+Apnoea monitoring, sleep study, caution with sedatives and opioids, feeding support.
+### Yearly checks
+| System | Test |
+| Kidney | Blood pressure, creatinine, urine concentration and protein, ultrasound |
+| Liver | Liver tests, platelets, spleen size, ultrasound |
+| Eye | Sight, retina, eye movements |
+| Growth, spine, sleep, behaviour | Clinical review |
+Avoid anti-inflammatory painkillers and other kidney-toxic drugs. Refer early to a kidney team.
+### Therapy
+Physiotherapy, speech therapy and communication aids, vision support and education plans. Anaesthetists need warning about apnoea.
+## G
+- Use trio testing to confirm that the variants lie on different copies.
+- Discuss that MRI cannot predict learning.
+- Offer sibling testing if there is delay or organ signs.
+- A search for Meckel-like losses in the family helps to interpret variants.
+## P
+- With a known genotype, CVS is the most reliable test. PGT-M is available.
+- Scan clues: small or absent vermis, wide fourth ventricle, encephalocele, extra digits, bright kidneys.
+- Fetal MRI may show the molar tooth sign from about 22 weeks. A normal scan before 20 weeks does not exclude it.
+## Q
+? A floppy baby pants at 120 breaths a minute, then stops breathing. The lungs are clear. What next?
+= Think of Joubert syndrome. Arrange MRI with thin axial cuts, and monitor for apnoea.
+? A scan report says “Dandy-Walker variant”. Why look again?
+= The term is vague. Check for the molar tooth sign, as the risk may be 1 in 4 and organs need follow-up.
+? Exome testing finds one CEP290 variant. What next?
+= Look for the deep intronic variant and copy number changes. Genome sequencing or a targeted test may help.
+? A boy of 12 with Joubert syndrome is tired, thirsty and wets the bed. What does this suggest?
+= Nephronophthisis. The kidneys cannot concentrate urine. Check creatinine and blood count.
+? Which gene makes you look hardest at the liver?
+= TMEM67.
+## W
+- Thirst or new bed-wetting may be kidney failure.
+- Give sedatives only with monitoring.
+- Do not accept a cerebellar scan report without asking about the molar tooth sign.
+## S
+Joubert Syndrome UK, Ciliopathy Alliance.
+## R
+- [GeneReviews: Joubert syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1325/)
+
+@bardet-biedl-syndrome
+## K
+- Recessive ciliopathy: retinal dystrophy, obesity, extra digits, kidney disease, learning difficulty and low sex hormones.
+- Signs build up with age. Extra digits at birth may be the only early clue.
+- Kidney disease is the main threat to life.
+- NHS England funds national clinics in London and Birmingham.
+- Setmelanotide acts on the hunger pathway, within NICE criteria.
+## B
+Prevalence is about 1 in 100,000 to 160,000 in Europe and North America. It reaches about 1 in 18,000 in Newfoundland and 1 in 13,500 in some Bedouin groups. Diagnosis is often delayed to about 9, when sight fails, although extra digits and weight gain were present long before.
+## T
+### Cilia and the BBSome
+Eight BBS proteins form the BBSome, a carrier that moves receptors in and out of cilia. A second group, the chaperonin-like proteins (BBS6, BBS10, BBS12), helps to build it.
+- Eye: opsin cannot reach the outer segment, so rods and then cones die.
+- Brain: leptin and melanocortin signals fail in the hypothalamus, giving constant hunger.
+- Kidney: abnormal development and concentrating ability.
+### Genes
+| Gene | Share in Europe | Note |
+| BBS1 | About 25% | p.Met390Arg is common; milder |
+| BBS10 | About 20% | c.271dup common; more kidney disease and obesity |
+| BBS2, BBS9, BBS12, MKKS, others | A few each | |
+| Not found | 10 to 20% | |
+Reports of three variants across two genes exist, but standard recessive counselling still applies.
+## H
+- Birth: extra digits, large kidneys, genital anomaly, birthweight (often normal).
+- Weight from the first year; hunger and food seeking.
+- Night vision: bumping into things at dusk, fear of the dark. Then loss of side vision.
+- Thirst and frequent urine.
+- Speech, learning, clumsiness, smell and behaviour.
+- Puberty, periods, erections and fertility.
+- Relatedness, siblings with extra digits.
+## E
+### Signs and how to check
+| Sign | How to check |
+| Extra digits | Little finger or little toe side. Look for small scars, as they are often removed at birth. All four limbs may be affected |
+| Short, broad digits; joined toes | Compare with parents |
+| Obesity | Mostly central; plot BMI and waist |
+| Night blindness | Ask about dusk; test side vision by bringing a finger in from each side |
+| Small penis, undescended testes | Stretch length against a chart; may be hidden in fat |
+| Blocked vagina or urogenital sinus | Specialist examination if no periods or a lower abdominal lump |
+| Teeth | Crowded, small or missing |
+| Blood pressure | Correct cuff size |
+Gait may be unsteady. Smell can be tested with coffee or a smell kit.
+## C
+### Beales criteria
+| Primary | Secondary |
+| Rod-cone dystrophy | Speech delay |
+| Extra digits | Squint, cataract or astigmatism |
+| Obesity | Short or joined digits |
+| Learning difficulty | Thirst and large urine volume |
+| Low sex hormones (male) or genital anomaly (female) | Ataxia, clumsiness or spasticity |
+| Kidney anomaly | Diabetes, dental crowding, heart defect, liver fibrosis, loss of smell |
+Four primary signs, or three primary with two secondary, make the diagnosis. A child may not meet them yet. Gene testing now allows earlier diagnosis.
+## I
+- R107. A retinal or obesity panel may also find it.
+- Electroretinogram: abnormal by about 5 to 6, before the retina looks unusual.
+- Kidney function, urine albumin and concentration, blood pressure, ultrasound.
+- HbA1c, lipids, liver tests, thyroid function, sex hormones from puberty.
+- Echocardiogram. Pelvic ultrasound in girls.
+- Sleep study if snoring.
+## V
+- BBS1 p.Met390Arg, both copies: later sight loss, less kidney disease, fewer missing signs.
+- BBS10 and BBS12: higher risk of early kidney disease and obesity.
+- Truncating variants tend to cause more severe disease.
+- Siblings can differ, for example one with and one without extra digits.
+## X
+| Feature | Frequency |
+| Rod-cone dystrophy | Over 90% |
+| Obesity | 70 to 90% |
+| Extra digits | 60 to 80% |
+| Learning difficulty | 50 to 60% |
+| Low male sex hormones | Most men |
+| Structural or functional kidney disease | About half |
+| Kidney failure | 5 to 10% |
+| Type 2 diabetes | 15 to 45% of adults |
+| Loss of smell | Up to 60% |
+### Recurrence sums
+- Siblings: 1 in 4.
+- Child of an affected person with an unrelated partner. If all BBS genes together give a disease frequency of 1 in 125,000, the carrier rate for any one gene is low, below about 1 in 250. Risk = 1 × 1/250 × 1/2 = about 1 in 500 or less.
+- If the partner is a first cousin: one of the affected person’s two variants came from the side they share. The cousin carries it with a chance of about 1 in 4. Risk = 1 × 1/4 × 1/2 = about 1 in 8. Offer the cousin a test.
+## D
+| Condition | Difference |
+| Alström syndrome (ALMS1) | Early cone loss, deafness, heart muscle disease; no extra digits |
+| Prader-Willi syndrome | Floppy infant, normal retina |
+| McKusick-Kaufman syndrome (MKKS) | Extra digits and vaginal blockage without eye disease; may prove to be Bardet-Biedl syndrome later |
+| Cohen syndrome | Typical face, low neutrophils |
+| Senior-Loken syndrome | Retina and kidney only |
+| Joubert syndrome | Molar tooth sign |
+| Meckel-Gruber syndrome | Lethal, encephalocele |
+## N
+Weight rises in the first years. Night blindness begins at about 7 to 8, and most people are registered as severely sight impaired by 15 to 20. Kidney disease may be present before 5 or emerge in adult life. If kidney function is good at 5, severe childhood failure is less likely. Fatty liver, diabetes and high blood pressure add to heart risk. Transplant results are good.
+## M
+### Yearly review
+Blood pressure, kidney function, urine, HbA1c, lipids, liver tests, weight, vision and mood, ideally in the national clinic.
+### Weight
+- Family-based support, food structure and activity suited to low vision. Avoid blame: hunger is driven by biology.
+- Setmelanotide activates MC4R below the block. NICE (HST31) recommends it for obesity and excess hunger in genetically confirmed disease when started between 6 and 17, with continuation into adult life if it works.
+- In a comparison of 29 trial participants with 58 matched people from a registry, 59% met the weight target at 1 year, against 7%. This was not a randomised comparison, and the maker funded it. Skin darkening and nausea are common.
+### Sight and learning
+Teach mobility, touch typing and assistive technology before sight is lost. Give school a plan for low vision. Driving advice early.
+### Other
+Testosterone or oestrogen when needed, dental care, transplant planning, and avoiding kidney-toxic drugs.
+## G
+- Autosomal recessive.
+- Test well siblings only if signs or donation make it useful, or when they can choose. A sibling with extra digits alone should be offered testing.
+- Kidney donor relatives need testing.
+- Explain hunger as a symptom. This helps families and schools.
+## P
+- Scan: extra digits with large bright kidneys. Offer panel testing.
+- CVS or PGT-M with known variants.
+- Women can conceive. Check womb and vaginal anatomy, kidney function and glucose. Most men are infertile, but some have fathered children.
+## Q
+? A baby has six toes on both feet and bright kidneys. Parents are cousins. What do you offer?
+= Ciliopathy testing including Bardet-Biedl genes, kidney follow-up and planned eye checks.
+? Why does setmelanotide help here but not in common obesity to the same degree?
+= The ciliary fault lies above MC4R. The drug acts directly on that receptor and bypasses the block.
+? A girl of 13 with sight loss and obesity has a painful lower abdominal lump. What do you suspect?
+= Blood trapped behind a blocked vagina. She needs urgent gynaecology review and gene testing.
+? The electroretinogram is flat at 6, but the retina looks normal. Does that fit?
+= Yes. Function falls before visible change.
+? A man with this condition wants children. What do you advise?
+= Fertility is often low, but not always absent. Offer hormone and sperm testing, and partner carrier testing if related.
+## W
+- Extra digits with fast weight gain need review, even if vision is normal.
+- Check blood pressure in children with the right cuff.
+- Avoid labelling hunger as poor parenting.
+## S
+BBS UK.
+## R
+- [Argente 2026: setmelanotide against a matched registry](https://doi.org/10.1002/oby.70125)
+- [NICE HST31: setmelanotide](https://www.nice.org.uk/guidance/hst31)
+- [GeneReviews: Bardet-Biedl syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1363/)
+
+@fabry-disease
+## K
+- X-linked deficiency of alpha-galactosidase A (GLA). Women can be severely affected.
+- Clues: burning hands and feet since childhood, little sweating, angiokeratomas, protein in urine, thick heart, stroke.
+- Test enzyme in men and the gene in women.
+- Many GLA variants are harmless. Confirm with lyso-Gb3 and clinical signs.
+- One diagnosis usually finds several relatives.
+## B
+Classic disease affects about 1 in 40,000 to 60,000 men. Later-onset disease is far commoner: newborn screening finds GLA variants in 1 in 1,000 to 9,000 babies, many of uncertain meaning. The average delay from first symptom to diagnosis has been over 10 years. It should be looked for in unexplained thick heart muscle, kidney disease and stroke in the young.
+## T
+### Mechanism
+The enzyme breaks down globotriaosylceramide (Gb3) in lysosomes. Without it, Gb3 and lyso-Gb3 collect in vessel lining, kidney podocytes, heart muscle and nerve cells. Damage starts before birth, and inflammation and scarring follow.
+### Variants
+- Over 1,000 variants, mostly private to one family. Many are missense.
+- p.Asn215Ser (N215S) causes later-onset heart disease and is the commonest in the UK.
+- c.640-801G>A is a splice variant common in Taiwan, with heart disease.
+- p.Asp313Tyr, p.Ala143Thr and p.Glu66Gln are examples now considered benign or doubtful.
+- Some missense enzymes fold poorly but can be rescued by migalastat (“amenable”).
+### Women
+Each cell uses one X. Enzyme does not pass well between cells, so affected cells stay affected. Skewed inactivation explains part of the range.
+## H
+- Childhood: burning pain in hands and feet, worse with fever, heat, cold or exercise.
+- Little sweating, heat intolerance, belly pain, bloating and diarrhoea.
+- Hearing loss, tinnitus, vertigo.
+- Palpitations, breathlessness, chest pain. Stroke or TIA under 55.
+- Foamy urine, kidney disease.
+- Mood, fatigue, work and past labels (“growing pains”, “functional”).
+- Family: kidney failure, thick heart, stroke, pacemakers. No father-to-son passage.
+## E
+### Signs and how to check
+| Sign | How to check |
+| Angiokeratomas | Dark red to purple spots, 1 to 5 mm, that do not fully fade on pressing. Look between the navel and knees, groin, scrotum, buttocks, and inside the lips |
+| Whorled cornea (cornea verticillata) | Slit lamp: cream spiral lines. No effect on sight. Seen in most affected women too |
+| Reduced sweating | Dry skin after exercise; ask about overheating |
+| Small fibre pain | Normal reflexes and strength, but altered pinprick and temperature sense |
+| Heart | Heaving beat, murmur, slow pulse |
+| Kidney | Blood pressure, ankle swelling, urine dipstick |
+Amiodarone and hydroxychloroquine can cause the same corneal pattern.
+## I
+| Person | First test |
+| Man | Alpha-galactosidase A activity; then GLA if low |
+| Woman | GLA sequencing and dosage (R335). Enzyme is normal in up to a third or more |
+- Lyso-Gb3: high in classic men; mildly raised or normal in women and later-onset disease.
+- Kidney: eGFR, urine albumin. Biopsy may show “zebra bodies”.
+- Heart: ECG (short PR early, later heart block), echocardiogram, MRI with low T1 and scar in the lower lateral wall.
+- Brain MRI, hearing test, eye examination.
+- A variant of uncertain significance needs biochemical or tissue proof before treatment.
+## V
+| Type | Enzyme in men | Picture |
+| Classic | Under 1 to 3% | Childhood pain, skin, eye, kidney, heart, brain |
+| Later-onset | About 2 to 30% | Heart, or kidney, from 40 to 70; no early pain |
+| Women | Any level | From no signs to classic; usually about 10 years later than men |
+Known family phenotype is a better guide than the enzyme level alone.
+## X
+### Untreated classic disease in men
+| Problem | Typical timing |
+| Pain, gut symptoms | 3 to 10 years |
+| Angiokeratomas, corneal change | Teens |
+| Protein in urine | Teens to 20s |
+| Kidney failure | 40s |
+| Thick heart, arrhythmia | 30s to 50s |
+| Stroke | From the 20s; average about 40 |
+Life expectancy is shortened by about 20 years in men and 10 to 15 in women without treatment.
+### Who to test
+Fabry disease is found in about 0.5 to 1% of people with unexplained thick heart muscle, 0.2 to 0.3% of men on dialysis and up to 1% of young strokes. Yield is low, but the result is treatable and has family impact.
+### Family sums
+An affected man: all daughters inherit it, no sons. A carrier woman: 1 in 2 for each child. If a woman’s father was affected, she is certain to carry it, and no test is needed to know that.
+## D
+- Hypertrophic cardiomyopathy from sarcomere genes, and amyloidosis.
+- Multiple sclerosis: white matter lesions can look alike.
+- Rheumatic disease, juvenile arthritis, growing pains and erythromelalgia.
+- Diabetes and other small fibre neuropathy.
+- Irritable bowel syndrome.
+- Hereditary haemorrhagic telangiectasia, for red spots.
+- CADASIL, for stroke.
+- Fucosidosis and other rare lysosomal disease with angiokeratomas.
+## N
+Children may miss school because of pain. Pain can ease in adult life as nerves die. Kidney damage is silent until late. Heart disease (scar, heart block, arrhythmia and failure) is the leading cause of death. Early treatment protects better than late treatment, because scarring cannot be reversed.
+## M
+### Disease-specific treatment
+| Drug | Route | Notes |
+| Agalsidase alfa or beta | Infusion every 2 weeks | Antibodies are common in classic men |
+| Pegunigalsidase alfa | Infusion | Longer-lasting enzyme; NICE TA915 |
+| Migalastat | Tablet on alternate days | Only for amenable variants |
+UK centres start treatment by set criteria: usually at diagnosis in classic men, and when organ signs appear in women and later-onset disease. An Italian expert panel (2026) advises treating boys with classic disease before symptoms. European experts (2025) argue for earlier treatment in high-risk women. These are opinions, not trial results.
+### Supportive care
+- ACE inhibitor or ARB for urine albumin. Control blood pressure.
+- Pain: avoid triggers; carbamazepine, gabapentin or similar. Avoid anti-inflammatory drugs in kidney disease.
+- Stroke prevention, heart rhythm monitoring, pacemaker or defibrillator.
+- Hearing aids, bowel care, psychological support.
+- Transplant works well. The disease does not return in the new kidney, but heart and brain remain at risk.
+### Monitoring
+Yearly in one of the NHS specialist lysosomal centres.
+## G
+- X-linked. Avoid “carrier” for women, as many are affected.
+- Draw at least four generations. On average, about five more relatives are found.
+- Test boys at risk early. For girls, discuss timing, symptoms and choice.
+- A relative who wants to donate a kidney must be tested first.
+- Insurance and work: discuss before testing well adults.
+- Beware of over-diagnosis from a doubtful variant.
+## P
+- Prenatal testing and PGT-M are available for a known variant.
+- Enzyme replacement is usually continued. Stop migalastat and ACE inhibitors.
+- Watch blood pressure and protein in the urine.
+- Test newborn boys of affected women, so that monitoring can start.
+## Q
+? A man of 52 has a thick heart, short PR interval and creatinine of 160. Which quick test could change his family’s lives?
+= Alpha-galactosidase A in blood. If low, sequence GLA and trace relatives.
+? His sister’s enzyme level is normal. Can she be reassured?
+= No. Women may have normal levels. She needs GLA testing for the family variant.
+? A panel finds GLA p.Asp313Tyr in a woman with headaches. Does she have Fabry disease?
+= No. This variant is considered benign. Do not start treatment or cascade testing.
+? Why can a woman be severely affected?
+= X inactivation makes some of her cells enzyme-free, and healthy cells do not rescue them well.
+? A boy of 8 has burning feet in PE lessons and does not sweat. His maternal uncle is on dialysis. What do you do?
+= Test alpha-galactosidase A now, and refer to a specialist centre.
+## W
+- Do not rule out women on enzyme level.
+- Do not treat a variant without evidence of disease.
+- New palpitations or fainting need urgent heart review.
+## S
+MPS Society (Fabry support), Fabry International Network.
+## R
+- [Brand 2025: management of women](https://doi.org/10.1186/s13023-024-03500-7)
+- [Spada 2026: early treatment in children](https://doi.org/10.1016/j.ymgme.2026.110322)
+- [NICE TA915: pegunigalsidase alfa](https://www.nice.org.uk/guidance/ta915)
+- [GeneReviews: Fabry disease](https://www.ncbi.nlm.nih.gov/books/NBK1292/)
+
+@urea-cycle-disorders
+## K
+- Failure to turn ammonia into urea. High ammonia damages the brain within hours.
+- Check ammonia in any unexplained drowsy or encephalopathic person, at any age.
+- OTC deficiency is the commonest, and X-linked. The others are recessive.
+- Stop protein, give glucose, start scavengers and call a metabolic centre at once.
+- Plan every illness, operation, birth and postnatal period.
+## B
+Together they affect about 1 in 35,000 births. OTC deficiency makes up about half. UK newborn screening does not include them. Partial forms can appear for the first time in adults, after a high protein diet, steroids, chemotherapy, valproate, surgery or childbirth.
+## T
+### The cycle
+| Step | Enzyme (gene) | Disorder |
+| Activator | NAGS | NAGS deficiency |
+| 1, mitochondria | CPS1 | CPS1 deficiency |
+| 2, mitochondria | OTC | OTC deficiency |
+| 3, cell fluid | ASS1 | Citrullinaemia type 1 |
+| 4 | ASL | Argininosuccinic aciduria |
+| 5 | ARG1 | Arginase deficiency |
+| Transport | SLC25A15 | HHH syndrome |
+| Transport | SLC25A13 | Citrin deficiency |
+Early blocks raise ammonia most. Ammonia combines with glutamate to make glutamine in brain cells, which draws in water and causes swelling.
+### OTC
+The gene lies on Xp11.4 and works mainly in the liver. Severe variants cause newborn disease in boys. Women are mosaics: some liver cells work and others do not, so severity depends on the pattern in the liver, which a blood test cannot show. About 10 to 20% of proven families have no coding variant found; deletions and regulatory variants explain some.
+## H
+- Newborn: well for 24 to 48 hours, then sleepy, poor feeding, vomiting, fast breathing, seizures.
+- Child: vomiting, confusion, unsteadiness or behaviour change with infection; dislike of meat and milk.
+- Adult: migraine-like attacks, psychiatric symptoms, confusion after surgery or birth.
+- Drugs: valproate, steroids, L-asparaginase, parenteral nutrition.
+- Family: baby boys who died in the first week, women with protein dislike or postnatal psychosis.
+## E
+| Look for | Meaning |
+| Breathing rate and depth | Fast, deep breathing with an alkaline blood gas is an early clue |
+| Level of consciousness | Falls quickly with rising ammonia |
+| Tone, reflexes, fontanelle | Raised pressure in the brain |
+| Liver size | Often enlarged in ASL deficiency |
+| Hair | Dry, brittle hair with nodes in ASL deficiency (trichorrhexis nodosa): feel for rough, broken ends |
+| Legs | Stiffness and toe walking in arginase deficiency |
+A normal examination between attacks is common.
+## I
+### Urgent
+- Ammonia: free-flowing blood, no tight tourniquet, on ice, to the laboratory within 15 minutes. Tell the laboratory first.
+- Blood gas, glucose, lactate, liver tests and clotting.
+- Plasma amino acids, urine orotic acid and organic acids, acylcarnitines.
+### Reading the pattern
+| Citrulline | Other | Points to |
+| Low | Orotic acid high | OTC deficiency |
+| Low | Orotic acid low or normal | CPS1 or NAGS deficiency |
+| Very high | | Citrullinaemia (ASS1) |
+| Raised | Argininosuccinate present | ASL deficiency |
+| Normal or mildly raised | Arginine very high | Arginase deficiency |
+| | Ornithine and homocitrulline high | HHH syndrome |
+### Genetic tests
+R98 for a likely inborn error of metabolism. R14 for an acutely unwell child. Do not wait for DNA before treating.
+### Ammonia levels
+Normal is under about 50 µmol/l, and under 100 in a newborn. Over 100 (150 in a newborn) needs repeat and action. Over 200 is an emergency.
+## V
+- Null variants: newborn collapse. Residual activity: later and variable.
+- OTC p.Arg277Trp and some other missense variants cause late-onset disease in men, who may be well until a trigger.
+- ASL deficiency causes liver disease, high blood pressure and learning problems even with good ammonia control, because ASL is also needed to make nitric oxide.
+- NAGS deficiency responds to carglumic acid.
+## X
+### Risk to a woman whose son had severe OTC deficiency
+For a lethal X-linked condition with equal new variant rates, two thirds of mothers of an affected boy would be carriers. In OTC deficiency, new variants arise more often in sperm, so the mother of an affected boy is a carrier more often than this. Most severely affected girls have a new variant. Do not rely on the simple “one third new” rule. Test the mother’s DNA.
+### Chances for a carrier woman
+| Child | Chance |
+| Affected son | 1/4 of all children |
+| Carrier daughter | 1/4 of all children |
+| Unaffected child | 1/2 of all children |
+About 15 to 20% of carrier women develop symptoms. A carrier test in blood does not predict who.
+### Outcome
+Coma lasting over 3 days, or a peak ammonia over about 500 to 1,000 µmol/l, is linked with death or severe disability in many. Each hour counts.
+## D
+- Organic acidaemias: acidosis, ketones, low blood count.
+- Fatty acid oxidation disorders: low glucose, few ketones, enlarged liver.
+- Liver failure, tyrosinaemia and galactosaemia.
+- Transient hyperammonaemia of the newborn: preterm baby with lung disease.
+- Hyperinsulinism with high ammonia (GLUD1).
+- Valproate, or infection with urease-producing bacteria.
+- Sepsis, encephalitis and drug overdose.
+- A poor sample: repeat, but do not delay care.
+## N
+Newborn-onset disease has high mortality, and most survivors without transplant have disability. Later-onset disease has better survival, but any crisis can be fatal. Even carriers may have subtle problems with attention and planning. Liver transplant stops ammonia crises and allows a normal diet, though earlier brain damage remains.
+## M
+### Emergency plan
+- Stop all protein, for no more than 24 to 48 hours.
+- Glucose 10% with electrolytes at a high rate, with insulin if glucose rises.
+- Sodium benzoate and sodium phenylbutyrate or phenylacetate.
+- Arginine, except in arginase deficiency; citrulline for OTC or CPS1 deficiency when stable.
+- Carglumic acid while the cause is unknown.
+- Haemofiltration or dialysis early if ammonia is over about 400 to 500 or rising.
+- Avoid steroids and valproate.
+### Long term
+- Low-protein diet with a specialist dietitian, essential amino acids and growth checks.
+- Scavenger drugs, arginine or citrulline.
+- Written emergency regimen (British Inherited Metabolic Disease Group) with open access to hospital.
+- Vaccinate. Plan surgery with glucose infusion.
+- Early liver transplant for severe newborn-onset disease.
+### Personal gene editing
+In 2025, a baby with severe CPS1 deficiency received a base editor made for his own variant, packed in lipid particles, at about 7 and 8 months. In the next 7 weeks he tolerated more protein and half the drug dose, without serious side effects. This is one child with short follow-up, but it shows what may become possible.
+## G
+- OTC deficiency: X-linked. Offer carrier testing to the mother, her sisters and daughters by DNA. Without a known variant, an allopurinol test or pedigree sums may be used, but both can mislead.
+- Others: recessive, 1 in 4.
+- Warn at-risk men and women about triggers, even if well.
+- Give relatives an emergency letter while results are awaited.
+## P
+- CVS with a known variant. PGT-M for families who want to avoid recurrence.
+- For an at-risk baby, plan birth in a centre with metabolic care. Start glucose and monitor ammonia from the first hours, before symptoms.
+- Carrier or affected women: the danger is day 3 to 14 after birth, as the womb shrinks and protein breaks down. Give a written plan and check ammonia if she is confused or vomiting.
+## Q
+? A 3-day-old boy is drowsy with a respiratory rate of 80, pH 7.52 and normal glucose. What single test?
+= Ammonia. Respiratory alkalosis in a sick newborn points to a urea cycle disorder.
+? Ammonia is 900. The transport team is 3 hours away. What do you start?
+= Stop protein, give 10% glucose, sodium benzoate, phenylbutyrate and arginine, and prepare for haemofiltration.
+? A woman becomes confused 5 days after birth. Her brother died as a baby. What must you exclude?
+= High ammonia from OTC deficiency, before assuming postnatal psychosis.
+? Her OTC carrier test in blood is positive. Can you tell her how likely she is to have a crisis?
+= Not precisely. Only about 15 to 20% have symptoms, and the liver pattern cannot be read from blood. She still needs an emergency plan.
+? Why is citrulline low in OTC deficiency and high in ASS1 deficiency?
+= OTC makes citrulline, and ASS1 uses it.
+## W
+- Do not blame a “sleepy baby” on feeding problems without checking ammonia.
+- Never give valproate to someone with unexplained high ammonia.
+- A normal ammonia between attacks does not exclude it.
+## S
+Metabolic Support UK.
+## R
+- [Musunuru 2025: patient-specific gene editing](https://doi.org/10.1056/NEJMoa2504747)
+- [GeneReviews: urea cycle disorders overview](https://www.ncbi.nlm.nih.gov/books/NBK1217/)
+
+@phenylketonuria
+## K
+- Recessive deficiency of phenylalanine hydroxylase (PAH). Found by newborn screening on day 5.
+- Diet started within about 10 days prevents severe learning disability.
+- Rule out BH4 disorders in every baby with high phenylalanine.
+- Treatment is for life.
+- Women need strict control before conception. High levels harm any fetus, whatever its genotype.
+## B
+UK incidence is about 1 in 10,000, with a carrier rate of about 1 in 50. It is commoner in Ireland and Turkey, and rarer in Finland and Japan. PKU was the first condition in national newborn screening, from 1969 in the UK. It is the classic example of a genetic disease prevented by changing the environment.
+## T
+### Mechanism
+PAH in the liver turns phenylalanine into tyrosine, using BH4 (tetrahydrobiopterin) as a helper. When it fails, phenylalanine builds up and crosses into the brain. It blocks entry of other amino acids, lowers dopamine and serotonin, and damages myelin.
+### Variants
+Over 1,000 variants, mostly missense that make the enzyme unstable. p.Arg408Trp is the commonest in Europe and severe. Most people have two different variants. Large deletions account for about 3%.
+### High phenylalanine from other genes
+| Gene | Problem | Treatment |
+| PTS, GCH1, QDPR, PCBD1 | BH4 made or recycled poorly | BH4, dopamine and serotonin precursors |
+| DNAJC12 | Chaperone for PAH and related enzymes | BH4 and precursors |
+These affect 1 to 2%. Diet alone does not prevent brain damage, because the brain cannot make dopamine and serotonin.
+## H
+- Screening result and age at first treatment.
+- Diet, protein allowance, supplements and blood spot results.
+- School, attention, mood, anxiety, tremor.
+- Adults: when did they stop diet, and why? Do they have insurance, work or cost problems?
+- Women: contraception and pregnancy plans, asked at every visit.
+- Born abroad with delay: was newborn screening done?
+## E
+Treated people look typical. In untreated or late-treated disease, look for the signs below.
+| Sign | How to check |
+| Fair hair, skin and eyes for the family | Compare with parents. High phenylalanine blocks melanin |
+| Small head | Plot head circumference |
+| Musty or “mousy” smell | Clothes, sweat or urine |
+| Eczema | Skin folds |
+| Brisk reflexes, tremor | Tendon taps; hold hands outstretched |
+In a child of a mother with PKU, look for a small head, heart murmur, slow growth and a face similar to fetal alcohol syndrome.
+## I
+- Newborn blood spot: raised phenylalanine, with tyrosine normal or low.
+- Confirm in blood the same or next working day.
+- Pterins in urine or blood spot, and DHPR enzyme activity, in all.
+- R283 for PAH testing. It guides likely severity and BH4 response.
+- BH4 (sapropterin) response test.
+- Long term: blood spots, growth, nutrition bloods, bone density when indicated.
+## V
+| Class | Untreated phenylalanine (µmol/l) | Meaning |
+| Classic PKU | Over 1,200 | Little enzyme |
+| Moderate and mild PKU | 360 to 1,200 | Some enzyme; may respond to BH4 |
+| Mild high phenylalanine | 120 to 360 | Usually no treatment |
+Severity follows the milder of the two variants. Prediction is right in most, but not all. Two null variants make BH4 response very unlikely.
+## X
+### Risk sums
+- Full sibling: 1 in 4.
+- Child of a person with PKU and an untested partner: 1 × 1/50 × 1/2 = 1 in 100.
+- Child of a carrier sibling (2/3) and an untested partner: 2/3 × 1/50 × 1/4 = 1 in 300.
+### Maternal PKU without control
+| Outcome | Mother’s level over 1,200 µmol/l | General population |
+| Learning disability in the child | Over 90% | 2 to 3% |
+| Small head | Over 70% | Under 3% |
+| Heart defect | About 12% | Under 1% |
+| Low birthweight | About 40% | Under 10% |
+Harm rises steadily above 360 µmol/l.
+### The trap
+A mother with PKU and a father who is not a carrier has no chance of a child with PKU, yet has a very high chance of a harmed child if her levels are high. The risk comes from the environment in the womb.
+## D
+- BH4 disorders and DNAJC12 deficiency.
+- Preterm baby or parenteral nutrition: brief rise in many amino acids.
+- Tyrosinaemia and other liver disease: tyrosine is raised too.
+- Transient high phenylalanine.
+- For the child of an untreated mother: fetal alcohol spectrum disorder, congenital infection and primary microcephaly.
+## N
+Untreated, children seem well at first, then lose skills by 6 months and develop severe learning disability, seizures and behaviour problems. With early diet, IQ is in the normal range, on average a few points below siblings. Attention, planning and mood vary with phenylalanine levels. Some adults off diet have tremor, stiff legs, low mood or poor concentration, which can improve with treatment. Low vitamin B12 occurs when people stop both supplements and animal protein.
+## M
+### Diet
+Limit natural protein, add phenylalanine-free amino acids, use low-protein foods, and test blood at home. Start at once when the level is over 360 µmol/l and rising, or persistently.
+### Targets
+| Group | Phenylalanine (µmol/l) |
+| Up to 12 years | 120 to 360 |
+| 12 years and over | 120 to 600 |
+| Before and during pregnancy | 120 to 360 (UK practice often aims for 100 to 300) |
+The first revision of the European guidelines (2025) contains 87 statements. Check it for new detail.
+### Medicines
+| Drug | How it works | Notes |
+| Sapropterin | Synthetic BH4 that stabilises PAH | Helps about 20 to 30%; NHS use follows NICE TA729 |
+| Sepiapterin | BH4 precursor that enters cells better | In a randomised trial, phenylalanine fell by 63% over 6 weeks in responders, against a 1% rise on placebo |
+| Pegvaliase | Injected plant enzyme that breaks phenylalanine down | For adults in some countries; severe allergic reactions occur |
+Check current NHS access for sepiapterin and pegvaliase.
+- Avoid aspartame in food, drinks and medicines.
+- Offer psychological support and transition planning.
+## G
+- Autosomal recessive.
+- Test newborn siblings early, before day 5 if possible, and continue feeding normally until the result.
+- Partner testing is available, but newborn screening already finds affected babies.
+- Late-diagnosed adults may have been missed by screening or born elsewhere. Treatment can still help behaviour.
+- Explain that genes and diet both matter: a good public example that “genetic” does not mean “untreatable”.
+## P
+### Before conception
+Aim for target levels for at least 2 to 3 months. Use reliable contraception until then. Check nutrition and take folic acid.
+### During pregnancy
+Blood tests two or three times a week. Phenylalanine tolerance rises after about 20 weeks, so protein allowance increases. Watch for vomiting, which raises levels.
+### If levels were high
+Offer urgent dietary control, a detailed scan and fetal heart scan. Harm is dose and timing related. Control by about 10 weeks gives much better outcomes than later.
+Sapropterin can be considered if diet alone is not enough. A father’s PKU does not harm the pregnancy.
+## Q
+? A woman of 24 with PKU, off diet since 15, is 7 weeks pregnant. What do you do?
+= Contact the metabolic team today, start diet at once, test levels, and arrange detailed and heart scans. Explain that fast control still helps.
+? Her baby has a small head and heart defect but a normal newborn screen. Why?
+= High maternal phenylalanine caused the harm. The baby is only a carrier.
+? A screened baby on good diet develops seizures and stiffness. What was missed?
+= A BH4 disorder. Check pterins and DHPR, and treat with BH4 and neurotransmitter precursors.
+? Why test tyrosine as well as phenylalanine?
+= In PKU, phenylalanine is high and tyrosine is not. If both are high, think of liver disease, immaturity or tyrosinaemia.
+? Two people with PKU plan a baby. What do you tell them?
+= The baby will almost certainly have PKU, which is treatable from birth. The mother’s control before and during pregnancy is the urgent issue.
+## W
+- Ask every woman with PKU about pregnancy plans.
+- Unexplained small head in several siblings: test the mother’s phenylalanine.
+- Tell pharmacists about aspartame.
+## S
+NSPKU (National Society for Phenylketonuria).
+## R
+- [van Wegberg 2025: European guidelines, first revision](https://doi.org/10.1016/j.ymgme.2025.109125)
+- [Muntau 2024: sepiapterin trial](https://doi.org/10.1016/S0140-6736%2824%2901556-3)
+- [NICE TA729: sapropterin](https://www.nice.org.uk/guidance/ta729)
+- [GeneReviews: PAH deficiency](https://www.ncbi.nlm.nih.gov/books/NBK1504/)
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [head, ...parts] = x.trim().split(/\n## /), b = BOOK.find(e => e.id === head.slice(1).trim());
   if (!b) throw Error('No reference entry ' + head);

@@ -195,6 +195,20 @@ protrusio acetabuli = The hip socket bulges into the pelvis. It is seen on X-ray
 arachnodactyly = Long, slender fingers and toes.
 scoliosis = A sideways curve and twist of the spine. A rib hump may show when the person bends forward.
 kyphosis; thoracolumbar kyphosis = An outward curve of the spine, seen from the side.
+auditory neuropathy = hearing loss where the ear’s sound sensors work but the signal does not reach the brain properly.
+aminoglycoside; aminoglycosides = a group of antibiotics, such as gentamicin, that can damage hearing.
+dystopia canthorum = inner eye corners set further apart than usual, with the pupils normally spaced.
+primary cilium; primary cilia; ciliopathy; ciliopathies = cilia are tiny antennae on cells. A ciliopathy is a disease caused when they do not work.
+molar tooth sign = a brain scan pattern, like a back tooth, that defines Joubert syndrome.
+nephronophthisis = kidney disease with scarring and small cysts. Thirst and passing a lot of urine come first.
+oculomotor apraxia = difficulty starting quick sideways eye movements. The head thrusts to help the eyes.
+BBSome = a group of proteins that carries cargo in and out of cilia.
+angiokeratoma; angiokeratomas = small dark red raised spots made of widened blood vessels.
+hyperammonaemia = too much ammonia in the blood. It harms the brain quickly.
+orotic acid = a chemical that builds up in urine in OTC deficiency.
+sequestration = sudden trapping of blood in an organ, usually the spleen.
+dactylitis = painful swelling of the fingers or toes.
+priapism = a painful erection that does not settle.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

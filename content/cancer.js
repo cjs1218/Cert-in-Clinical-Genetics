@@ -157,6 +157,19 @@ const TOPICS = [
 ];
 
 const SBA = [
+  // From the UK consensus papers
+  { id: 'tst-c1', t: 'testing', q: 'Tumour testing of a lung cancer reports four variants, each likely pathogenic at 45% allele fraction. Which one should have germline follow-up whatever the tumour type?', o: [
+    ['PALB2', 'It is in the top UK tier, with BRCA1, BRCA2, MLH1, MSH2, MSH6, RAD51C, RAD51D and BRIP1.'],
+    ['TP53', 'Usually acquired, even at a high fraction. Follow up only with strong clinical suspicion.'],
+    ['APC', 'Usually acquired. A polyposis history would change this.'],
+    ['RB1', 'Usually acquired in adult cancers.'],
+    ['PTEN', 'Usually acquired. Large head and skin signs would change this.']], r: ['ngtd'] },
+  { id: 'lyn-c1', t: 'lynch', q: 'A pancreatic cancer is mismatch repair deficient. What is the next step in the 2026 UK consensus?', o: [
+    ['Germline mismatch repair gene testing', 'Lynch syndrome is found in about 14%, above the 10% line.'],
+    ['MLH1 promoter methylation testing', 'This comes first for bowel, womb and stomach cancers.'],
+    ['BRAF V600E testing', 'This is a stand-in for methylation in bowel cancer only.'],
+    ['Tumour sequencing for two acquired variants', 'This is considered only after a clear germline test, and rarely outside bowel cancer.'],
+    ['No further testing', 'This would miss treatable families.']], r: ['ngtd'] },
   // Breast and ovarian
   { id: 'brca-1', t: 'brca', q: 'A 44-year-old woman has ER-positive breast cancer. Her sister had breast cancer at 42. Nobody else is affected. What is the best next step?', o: [
     ['Offer her R208 panel testing', 'She was diagnosed under 45 and has a first-degree relative diagnosed under 45, which meets R208.'],
