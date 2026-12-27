@@ -7678,6 +7678,1038 @@ Alport UK, Kidney Care UK, RNID.
 ## R
 - [Torra 2024: European Alport guideline](https://doi.org/10.1093/ndt/gfae265)
 - [GeneReviews: Alport syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1207/)
+@alpha-thalassaemia
+## K
+- Normally four alpha genes. Disease depends on how many work.
+- What matters for couples is whether two deletions sit on one chromosome (cis) or on both (trans).
+- Four lost: Hb Barts hydrops. It threatens the mother as well as the baby.
+- Carriers have small red cells with normal HbA2 and iron.
+- Fetal transfusion now allows some affected babies to survive.
+## B
+Alpha thalassaemia is one of the commonest single gene changes in the world. The single deletion is found in up to a third or more of people in parts of Africa, South Asia and the Pacific. The dangerous double deletion (--) is found mainly in families from Southeast Asia, southern China, Cyprus, Greece, Turkey, Sardinia and nearby areas. Carriers are partly protected against malaria.
+## T
+### The genes
+HBA1 and HBA2 lie next to each other near the tip of 16p. HBA2 makes more globin, so losing it matters more. A control region upstream (HS-40) switches both on. Rare deletions of this region silence alpha genes that look normal.
+| Genotype | Name | Effect |
+| αα/αα | Normal | None |
+| -α/αα | Silent carrier | Normal or slightly small cells |
+| -α/-α | Trait, trans | Small cells, well |
+| --/αα | Trait, cis (α0) | Small cells, well; risk for children |
+| --/-α | HbH disease | Moderate anaemia |
+| --/-- | Hb Barts hydrops | Usually lethal without fetal treatment |
+### Common variants
+- -α3.7 and -α4.2: single gene deletions.
+- --SEA, --MED, --FIL, --THAI: double deletions.
+- Hb Constant Spring (HBA2 stop-loss) and other non-deletion variants: often more harmful than losing the gene.
+### Why the baby swells
+With no alpha chains, gamma chains form Hb Barts (γ4). It holds oxygen so tightly that tissues receive almost none. The heart fails and fluid collects.
+## H
+- Family origins on both sides, without assuming from appearance.
+- Stillbirth, hydrops, or severe pre-eclampsia in the mother or relatives.
+- Long-term iron tablets with no benefit.
+- Jaundice, gallstones, or drops in haemoglobin with infection or drugs.
+- Learning disability in a boy with HbH disease.
+- Sudden new small red cells in an older adult.
+## E
+| Person | Look for |
+| Carrier | Nothing |
+| HbH disease | Pale, jaundiced, large spleen, mild facial bone change |
+| Affected fetus | Large heart and placenta, fluid in belly, chest and skin, limb or genital defects |
+| Boy with HbH and delay (ATRX) | Small head, wide-set eyes, tented upper lip, genital difference |
+## I
+- Blood count: MCH under 25 pg suggests loss of two genes; 25 to 27 pg may be one or two.
+- HbA2 normal or low; iron normal.
+- HbH inclusions on a stained film: helpful if present, but absence does not exclude.
+- DNA: test for common deletions, then dosage (MLPA), then sequencing. R93 for disease, R361 for carriers.
+- Test both partners when both have low MCH.
+Beta thalassaemia trait can hide alpha thalassaemia. If a beta carrier’s partner is from a high-risk group, think about both.
+## V
+- Deletional HbH disease: haemoglobin about 80 to 100 g/l, few transfusions.
+- Non-deletional HbH (--/αCSα): lower haemoglobin, bigger spleen, more iron, more transfusions. Hydrops has been reported.
+- Alpha loss makes beta thalassaemia milder. Extra alpha genes make it worse.
+## X
+### Couples
+| Partners | Outcome for each child |
+| --/αα and --/αα | 1 in 4 Hb Barts hydrops |
+| --/αα and -α/αα | 1 in 4 HbH disease |
+| --/αα and -α/-α | 1 in 2 HbH disease |
+| -α/-α and -α/-α | All like the parents; no severe disease |
+| --/αα and αα/αα | 1 in 2 carriers |
+| HbH (--/-α) and --/αα | 1 in 4 Hb Barts and 1 in 4 HbH |
+### Worked example
+A woman has HbH disease (--/-α). Her partner has -α/αα. She passes -- or -α. He passes -α or αα. Children: --/-α (HbH) 1 in 4; --/αα 1 in 4; -α/-α 1 in 4; -α/αα 1 in 4. No child can have Hb Barts, because he has no -- chromosome.
+## D
+- Iron deficiency: low ferritin, raised red cell width.
+- Beta thalassaemia trait: raised HbA2, or normal in some forms.
+- ATR-X syndrome: X-linked learning disability with HbH.
+- ATR-16 syndrome: 16p13.3 deletion with learning disability and alpha thalassaemia.
+- Acquired HbH from ATRX variants in myelodysplasia.
+- For fetal hydrops: red cell antibodies, parvovirus, heart defects, chromosome changes, G6PD or other red cell disease, and lysosomal disease.
+## N
+HbH disease varies. Haemoglobin can fall quickly with fever, oxidant drugs or pregnancy. Gallstones, leg ulcers and slow iron loading occur in adults, even without transfusion.
+Hb Barts hydrops usually shows between 13 and 28 weeks. Without treatment, most babies die before or soon after birth. The mother may develop severe pre-eclampsia, a large placenta, difficult birth and heavy bleeding.
+## M
+### Carriers
+No treatment. Give a written result. Avoid iron unless ferritin is low.
+### HbH disease
+- Folic acid, vaccination and prompt fever care.
+- Avoid oxidant drugs, as in G6PD deficiency.
+- Transfuse in crises, or regularly if growth or heart suffers.
+- Check ferritin yearly, and liver iron by MRI from about 10 to 15.
+- Spleen removal only for clear reasons: clots follow.
+- Mitapivat, a tablet, reduced transfusions in some adults with alpha or beta thalassaemia in a 2026 trial. Check UK access.
+### Hb Barts
+Refer the same day to a fetal medicine centre with transfusion experience. Repeated transfusions into the cord vein, started early, allow birth near term. Survivors need lifelong transfusion or a stem cell transplant.
+In a 2026 US phase 1 trial, six fetuses had their mother’s stem cells before birth, alongside transfusions. It was safe, but too few donor cells remained to treat the disease. The study also showed good early outcomes for most babies who had fetal transfusions.
+## G
+- Draw both chromosomes. Most confusion comes from cis and trans.
+- “You carry alpha thalassaemia” is not enough. State the genotype.
+- Black African and Caribbean families nearly always have trans or single deletions, so hydrops risk is very low. Confirm by DNA if the partner’s origin or MCH raises doubt.
+- Offer relatives testing when -- is found.
+## P
+- NHS screening uses MCH under 25 pg with a high-risk family origin to trigger urgent partner testing.
+- CVS from 11 weeks. PGT-M is available.
+- If invasive testing is declined: scans of heart size, placenta and blood flow speed in the brain artery from 12 to 13 weeks, every 2 to 3 weeks.
+- Offer all three options fairly: end the pregnancy, continue with fetal transfusion, or continue without. Explain the mother’s risks.
+## Q
+? Both partners have MCH 23 pg, normal HbA2 and family from Hong Kong. She is 9 weeks pregnant. What do you do?
+= Urgent alpha globin DNA in both. If both are --SEA/αα, the risk of Hb Barts is 1 in 4. Offer CVS.
+? A couple of Nigerian origin both have -α/-α. What is their risk of hydrops?
+= None from these genotypes. Every child will be -α/-α.
+? Why is Hb Barts so harmful when haemoglobin may look adequate?
+= It does not release oxygen to the tissues.
+? A 70-year-old man develops new HbH. What do you suspect?
+= Myelodysplasia with an acquired ATRX change.
+? The fetus has hydrops. Why must you check the mother closely?
+= She may develop severe pre-eclampsia (mirror syndrome) and heavy bleeding.
+## W
+- Do not wait for iron treatment before partner testing.
+- New headache or swelling in a mother with fetal hydrops is an emergency.
+- Small red cells do not always mean iron deficiency.
+## S
+UK Thalassaemia Society.
+## R
+- [MacKenzie 2026: fetal stem cell transplant trial](https://doi.org/10.1182/bloodadvances.2026019655)
+- [Cappellini 2026: mitapivat trial](https://doi.org/10.1016/S0140-6736%2826%2900874-3)
+- [GeneReviews: alpha thalassaemia](https://www.ncbi.nlm.nih.gov/books/NBK1435/)
+
+@haemophilia-a-and-b
+## K
+- X-linked lack of factor VIII (A) or factor IX (B).
+- Severity follows factor level: severe under 1%, moderate 1 to 5%, mild over 5 to 40%.
+- About 45% of severe haemophilia A is caused by the F8 intron 22 inversion.
+- Women who carry a variant can bleed. Measure their level.
+- Treat a head injury first, then scan.
+## B
+Haemophilia A affects about 1 in 5,000 male births and B about 1 in 25,000 to 30,000. About a third of new severe cases have no family history. In the 1970s and 1980s, infected blood products gave many people HIV and hepatitis C. The UK Infected Blood Inquiry reported in 2024. This history shapes trust, so ask about it with care.
+## T
+### Genes
+F8 (Xq28) and F9 (Xq27.1) make clotting factors that work as a pair to activate factor X.
+| Variant | Where | Note |
+| F8 intron 22 inversion | 40 to 45% of severe A | Arises almost only in sperm |
+| F8 intron 1 inversion | 1 to 5% of severe A | |
+| F8 nonsense, large deletion | Severe A | More antibodies |
+| F8 missense | Mostly mild or moderate A | Few antibodies, more with some sites |
+| F9 missense | Most of B | |
+| F9 promoter (Leiden) | B | Improves after puberty, as hormones switch the gene on |
+### Inhibitors
+These are antibodies that block infused factor. They affect about 25 to 35% with severe A, usually in the first 50 treatment days, and 3 to 5% with severe B. In B, they can come with severe allergy and kidney problems.
+## H
+- Bleeding: heel prick, vaccines, circumcision, crawling, teeth, surgery.
+- Joints: tingling, pain, swelling. Which joint bleeds most?
+- Treatment, missed doses, inhibitors, viral infection.
+- Mother and sisters: heavy periods, bleeding after birth or dental work, low iron.
+- Maternal tree: brothers, uncles, grandfather, and boys who died young.
+- Factor levels of every female relative tested.
+## E
+- Bruises: raised, over shins and trunk; think about patterns and safeguarding.
+- Joints: warmth, swelling, range, muscle wasting. Knees, ankles and elbows are most affected.
+- Hip held bent: a bleed into the iliopsoas muscle. Check thigh numbness.
+- Calf or forearm swelling with pain on stretching: compartment syndrome.
+- Drowsiness, vomiting or headache: bleed in the brain.
+## I
+- APTT prolonged, PT and platelets normal. A normal APTT does not exclude mild disease.
+- Factor VIII, factor IX and von Willebrand factor levels.
+- R117 for F8, R118 for F9. In severe A, inversion tests come first, then sequencing and dosage.
+- Inhibitor screen regularly.
+- Exclude type 2N von Willebrand disease in mild A, above all in women or when inheritance looks recessive (R121).
+- In newborns, factor IX is naturally low. Repeat mild B at 6 months.
+## V
+Null variants bleed most and make more antibodies. About 10% of people with severe levels bleed less than expected. Mild haemophilia A levels may rise with age, stress and pregnancy. Factor IX does not rise much in pregnancy.
+## X
+### Family risks
+| Person | Risk |
+| Daughter of an affected man | Certain carrier |
+| Son of an affected man | None, if the mother is not a carrier |
+| Child of a carrier | 1 in 4 affected boy, 1 in 4 carrier girl |
+| Mother of an isolated boy with the inversion | Carrier in over 90 to 95% |
+| Mother of an isolated boy, point variant | Carrier in about 80%, by gene and type |
+### Bayes example
+Anna’s brother has haemophilia. Her mother is a proven carrier. Anna has three healthy sons and no test. Prior risk 1/2. If she is a carrier, three healthy sons have a chance of 1/2 × 1/2 × 1/2 = 1/8. Joint: carrier 1/2 × 1/8 = 1/16; not carrier 1/2 × 1 = 8/16. Posterior = 1/9. The risk that her next child is an affected boy is 1/9 × 1/4 = 1 in 36.
+### Levels in carriers
+About a third of carriers have a level under 40%. They have mild haemophilia, not “just” carrier status. A clear factor level does not exclude being a carrier. DNA does.
+## D
+- Von Willebrand disease: nose, gum and period bleeding, usually dominant.
+- Factor XI deficiency, common in Ashkenazi Jewish people.
+- Combined factor V and VIII deficiency (LMAN1, MCFD2): recessive.
+- Severe platelet disorders.
+- Vitamin K deficiency and liver disease.
+- Acquired haemophilia: older adults, after birth, or with cancer.
+- Non-accidental injury. Both can be present.
+## N
+Without prevention, severe disease causes 20 to 40 bleeds a year, and joint damage by the teens. With regular prevention from about 1 year, most children have few bleeds, and life expectancy is near normal. Ageing brings heart disease, cancer, joint replacement and the results of past infection.
+## M
+### General
+Care through a UK comprehensive care centre. Carry a bleeding card. Give vaccines under the skin, or by the centre’s plan. Avoid aspirin and NSAIDs without advice. Encourage swimming, cycling and strong muscles.
+### Prevention in the NHS
+| Option | Who |
+| Factor VIII or IX, standard or longer acting | Severe A or B |
+| Efanesoctocog alfa (NICE TA1051) | Severe A, from 2 years |
+| Emicizumab, injection every 1 to 4 weeks | Severe A, with or without inhibitors |
+| Marstacimab, weekly injection (NICE TA1073) | Severe B from 12 without factor antibodies. Not recommended by NICE for A |
+| Etranacogene dezaparvovec gene therapy (NICE TA989) | Adults with moderately severe or severe B, within managed access |
+Positions change often. Check NICE and NHS England.
+### Gene therapy facts
+Ten men treated for severe haemophilia B in an early UK and US study were followed for 13 years. Factor IX stayed at about 2 to 5%, bleeds fell from 14 to 1.5 a year, and no late harm was found. The common side effect is raised liver enzymes, which may need steroids. Antibodies to the virus prevent a second dose. For haemophilia A, factor VIII levels fall over the years after treatment. Gene therapy does not change the variant in sperm, so daughters are still carriers.
+### Bleeds
+- Give treatment within 2 hours for a joint bleed. Rest, ice and physiotherapy.
+- Head, neck, belly or hip bleed: raise the level at once, then image.
+- Mild A: desmopressin may be enough, if a test dose worked.
+- With inhibitors: bypassing agents under expert advice. High doses of activated prothrombin complex with emicizumab can cause clots.
+## G
+- X-linked. Avoid the phrase “carrier” if she also bleeds.
+- Offer girls a factor level early, before surgery, sport or periods. Genetic carrier testing can wait until she can choose.
+- An affected man’s grandsons are at risk through his daughters.
+- Mothers often feel guilt. New variants usually start in the maternal grandfather’s sperm.
+- Mosaicism is recognised. Offer prenatal testing even if a mother’s blood is clear.
+## P
+### Plan
+- Factor level at booking, in the third trimester and before any procedure. Aim for over 50%.
+- Free fetal DNA sexing (R251) from about 9 weeks. If male: CVS from 11 weeks, amniocentesis later (even at 34 to 36 weeks to plan birth), or no test. PGT-M is available.
+- Birth of an at-risk boy: no ventouse, scalp electrode, scalp blood test or difficult forceps. Mode of birth is decided jointly.
+- Cord blood for factor level. Hold intramuscular vitamin K; give by mouth until clear.
+- Mother: factor VIII falls quickly after birth. Watch for bleeding for 6 weeks. Tranexamic acid helps.
+## Q
+? A boy with severe haemophilia A is the first in his family. The inversion is found. Is his mother likely to be a carrier?
+= Yes, in over 90%. It usually arose in her father’s sperm.
+? A carrier has factor VIII of 28% and needs her tonsils out. What is her diagnosis?
+= Mild haemophilia. She needs a treatment plan before surgery.
+? A toddler with haemophilia falls downstairs and seems fine. What is the order of care?
+= Give factor first, then assess and scan.
+? A man has had successful gene therapy. Are his daughters carriers?
+= Yes. Treatment goes to the liver, not sperm.
+? A brother and sister both have factor VIII of 15%, and their parents are well. What else could it be?
+= Type 2N von Willebrand disease. Test von Willebrand factor binding.
+## W
+- Back or groin pain with a bent hip may be a hidden bleed.
+- New failure of treatment: test for an inhibitor.
+- Safeguarding and a bleeding disorder can both be true.
+## S
+The Haemophilia Society, Haemophilia Scotland.
+## R
+- [Reiss 2025: 13 years after gene therapy](https://doi.org/10.1056/NEJMoa2414783)
+- [NICE TA989: etranacogene](https://www.nice.org.uk/guidance/ta989)
+- [NICE TA1073: marstacimab](https://www.nice.org.uk/guidance/ta1073)
+- [GeneReviews: haemophilia A](https://www.ncbi.nlm.nih.gov/books/NBK1404/)
+
+@loeys-dietz-syndrome
+## K
+- Dominant disorder of the TGF-beta pathway. Six genes.
+- Clues: wide-set eyes, split uvula or cleft palate, and twisted arteries.
+- Aneurysms occur throughout the body and tear at smaller sizes than in Marfan syndrome.
+- Image from head to pelvis, not only the aortic root.
+- No lens dislocation. Allergies are common.
+## B
+It was described in 2005. Prevalence is not known, but it is probably under 1 in 50,000. It is often labelled as Marfan or Ehlers-Danlos syndrome. Knowing the gene changes the size at which surgery is offered.
+## T
+### Genes
+| Gene | Share, about | Main picture |
+| TGFBR1 (type 1) | 20 to 25% | Severe; skull, palate and vessels |
+| TGFBR2 (type 2) | 55 to 60% | Severe; the same |
+| SMAD3 (type 3) | 5 to 10% | Aneurysms with early osteoarthritis |
+| TGFB2 (type 4) | 5 to 10% | Milder; mitral valve |
+| TGFB3 (type 5) | 1 to 5% | Milder; cleft and long limbs |
+| SMAD2 (type 6) | 1 to 5% | Artery dissection, variable |
+### The paradox
+Variants weaken the receptor or signal, yet aorta tissue shows increased TGF-beta activity. The body seems to over-correct. The result is disorganised elastic fibres.
+TGFBR1 loss-of-function variants cause a different condition: multiple self-healing squamous epithelioma, without aneurysm.
+## H
+- Dissection, aneurysm, stroke or sudden death, with age and artery.
+- Cleft, craniosynostosis, clubfoot, neck problems, hip dislocation.
+- Asthma, eczema, food allergy, gut inflammation, reflux.
+- Joint pain and early arthritis (SMAD3).
+- Hernias, easy bruising, wide scars, collapsed lung.
+- Pregnancies: artery or uterine rupture.
+- Migraines.
+## E
+| Sign | How to check |
+| Wide-set eyes | Compare the gap between inner corners with one eye width |
+| Uvula | Open wide, say “ah”: broad, with a line down the middle, or split |
+| Cleft palate | Look and feel the back of the hard palate |
+| Blue sclerae | Natural light |
+| Skull shape | View from above |
+| Skin | Thin, velvety, visible veins, wide scars |
+| Clubfoot, bent fingers | Hands and feet |
+| Chest and spine | Pectus, scoliosis, slip of one vertebra on another |
+| Joints | Laxity or stiffness |
+| Pulses and bruits | Neck, groin, belly |
+Height may be tall but is often normal. The Marfan wrist and thumb signs may be positive.
+## C
+### Approach
+There is no point score as in Marfan syndrome. Diagnosis needs a disease-causing variant in one of the six genes, plus an aneurysm or dissection, or a family history, or typical signs. A variant alone in a well child still calls for care and imaging.
+## I
+- R125 panel. Consider dosage.
+- MRI or CT angiogram from head to pelvis at diagnosis.
+- Echocardiogram of root and valves.
+- Neck X-rays in flexion and extension before anaesthesia or contact activity.
+- Bone density with fractures. Allergy and gut review by symptoms.
+- Eye examination: squint and short sight, but no lens dislocation.
+## V
+- Strong skull and face signs in TGFBR1 or TGFBR2 disease tend to go with more severe vessel disease.
+- Women with TGFBR2, small body size, wide-set eyes and very twisted arteries may dissect at smaller diameters.
+- SMAD3: dissection can occur with little enlargement. Knee, hip, hand and spine arthritis may start in the teens to 30s.
+- TGFB2 and TGFB3: later onset; gene-carrying parents may have no signs.
+- Variation within families is wide.
+## X
+| Finding | Frequency in TGFBR1 or TGFBR2 disease |
+| Aortic root aneurysm | Over 80% |
+| Twisted arteries | Over 80% |
+| Aneurysm away from the root | Over half |
+| Split or broad uvula, cleft | Most |
+| Clubfoot | About 40% |
+| Neck instability or anomaly | Up to half |
+| New variant | About 75% |
+### When surgery is considered
+| Situation | Aortic root size, about |
+| TGFBR1 or TGFBR2 with high-risk features | 4.0 cm |
+| TGFBR1, TGFBR2 or SMAD3 | 4.0 to 4.5 cm |
+| TGFB2 | 4.5 cm |
+| TGFB3 | About 5.0 cm, lower with risk factors |
+| Marfan syndrome, for comparison | 5.0 cm; 4.5 with risk factors |
+High-risk features include family dissection, fast growth, female sex with small body size, and severe signs outside the aorta. Follow the aortic team, as guidelines differ. Dissection below these sizes is reported, so symptoms always count.
+### Survival
+The first series gave a mean age at death of 26 to 37 years. This was a severely affected group. Early diagnosis and surgery have improved it greatly.
+## D
+| Condition | Difference |
+| Marfan syndrome | Lens dislocation, long limbs; normal uvula |
+| Vascular Ehlers-Danlos syndrome | Bowel and uterine rupture; no cleft |
+| Shprintzen-Goldberg syndrome (SKI) | Learning disability, craniosynostosis; aneurysm less common |
+| Arterial tortuosity syndrome (SLC2A10) | Recessive, childhood, very twisted vessels |
+| ACTA2 disease | Livedo, wide fixed pupils, early stroke or coronary disease |
+| Stickler syndrome | Cleft with vitreous and retinal disease |
+| Beals syndrome (FBN2) | Contractures, crumpled ears |
+## N
+Severe forms show in infancy with cleft, clubfoot, craniosynostosis and a wide aorta. Milder forms are found after a dissection, often in the 40s. After root surgery, new aneurysms may form elsewhere, so follow-up never stops.
+## M
+### Medicines
+ARB or beta blocker, up to the highest dose tolerated. Trials were done mainly in Marfan syndrome. Keep blood pressure low to normal.
+### Imaging
+Echocardiogram every 6 to 12 months. Head to pelvis angiogram yearly to every 2 years, by gene and findings.
+### Surgery
+Root replacement, sparing the valve where possible. Tissue is less fragile than in vascular Ehlers-Danlos syndrome, and planned surgery is safe in expert hands.
+### Everyday care
+- Avoid contact sport, heavy straining and competition. Encourage moderate exercise.
+- Avoid stimulant decongestants, triptans where alternatives exist, and fluoroquinolones.
+- Allergy, gut, bone and joint care. Neck check before anaesthesia.
+- Emergency card. Sudden pain needs CT angiography.
+- Antibiotic cover for dental work only if a valve or graft qualifies.
+## G
+- Autosomal dominant, 1 in 2. Penetrance is high for TGFBR genes and lower for TGFB2, TGFB3 and SMAD2.
+- Test children early, because imaging and medicines start in childhood.
+- Test and image both parents of a new case.
+- If no variant is found but the picture is typical, image first-degree relatives.
+- Uncertain variants are common on aortic panels. Do not use them to clear relatives.
+## P
+- Plan before conception: full artery imaging, change from ARB to a beta blocker, and discuss surgery if the root is over about 4 cm.
+- Joint cardiac and obstetric care. Scans every 4 to 8 weeks, and close watch for 6 weeks or more after birth.
+- Early reports showed high rates of artery and uterine rupture. In a 2026 US review of 54 pregnancies in 24 women, there were no deaths, dissections or uterine ruptures in pregnancy or the next year. Only 4 women knew their diagnosis. Survivor bias is possible, so high-risk care is still right.
+- CVS and PGT-M are available. Fetal scans may show clubfoot or a wide aorta.
+## Q
+? A tall girl of 9 has a root aneurysm, a split uvula and normal lenses. Which gene test, and what other imaging?
+= R125 panel, thinking of TGFBR1 and TGFBR2. MRI or CT angiogram from head to pelvis.
+? A father of 45 has aortic dissection and had both knees replaced at 42. Which gene?
+= SMAD3.
+? Why not wait for 5 cm before surgery?
+= The aorta can tear at smaller sizes, above all in TGFBR1 and TGFBR2 disease.
+? She needs an operation on her clubfoot. What must be checked first?
+= Neck stability, aorta size and allergies.
+? A woman with TGFBR2 disease takes losartan and wants a baby. What do you do?
+= Refer to a joint clinic. Image all arteries, switch from losartan before conception, and discuss risk, PGT-M and timing.
+## W
+- A normal echocardiogram does not clear the rest of the arteries.
+- Head, neck, chest, back or belly pain is a dissection until excluded.
+- ARBs harm the fetus.
+## S
+Loeys-Dietz Syndrome Foundation, Marfan Trust, Aortic Dissection Awareness UK and Ireland.
+## R
+- [Youssef 2026: pregnancy in Loeys-Dietz syndrome](https://doi.org/10.3390/medsci14010079)
+- [GeneReviews: Loeys-Dietz syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1133/)
+
+@dilated-cardiomyopathy
+## K
+- Enlarged, weak left ventricle not explained by blood pressure, valves or coronary disease.
+- A gene is found in about 20 to 40%. TTN is commonest.
+- LMNA, FLNC, RBM20 and some others cause dangerous rhythms early.
+- Offer testing even without a family history.
+- A TTN truncating variant found by chance is not a diagnosis.
+## B
+Prevalence is probably about 1 in 250 to 500. It is the commonest reason for heart transplant. Genes and environment add together: people with a TTN variant are more likely to develop heart failure with alcohol, chemotherapy, pregnancy or viral infection. So “alcoholic” or “postpartum” cardiomyopathy should not stop a genetic work-up.
+## T
+### Groups of genes
+| Group | Genes | Clue |
+| Sarcomere | TTN, MYH7, TNNT2, TNNC1, TPM1 | Children and young adults; TTN any age |
+| Nuclear envelope | LMNA, EMD | Heart block, muscle disease |
+| Desmosome and links | DSP, FLNC, DES | Scar and arrhythmia |
+| RNA splicing | RBM20 | Early arrhythmia |
+| Sarcoplasmic reticulum | PLN | Low-voltage ECG; Dutch founder |
+| Protein care | BAG3 | Fast heart failure |
+| Dystrophin | DMD | Boys and female carriers |
+| Ion channel | SCN5A | Many ectopic beats; may respond to sodium channel drugs |
+### Evidence
+In 2026, the ClinGen expert panel re-examined 68 genes. Thirty-five gene and inheritance pairs now have high evidence, up from 19. Twelve of these are recessive, which matters in children and related parents. Results depend on using an up-to-date panel.
+### TTN
+Truncating variants matter mostly in the A-band and in exons used in nearly all heart transcripts (high “percent spliced in”). About 1 in 200 to 500 healthy people carry one.
+## H
+- Breathlessness, ankle swelling, tiredness, palpitations, fainting.
+- Alcohol, drugs, chemotherapy, pregnancy, infection, thyroid, iron.
+- Muscle weakness, cramps, contractures, high CK.
+- Deafness, diabetes, short stature (mitochondrial).
+- Skin and hair since birth: woolly hair, thick palms (DSP).
+- Three generations: sudden death under 50, pacemakers, transplant, “heart attack” when young, heart failure around birth.
+## E
+| Sign | How to check |
+| Heart failure | Neck vein height, lung bases, ankles, displaced beat, third sound |
+| Rhythm | Slow pulse suggests LMNA; irregular beats |
+| Muscle | Rise from the floor, shoulder strength, calves |
+| Contractures | Elbows, ankles, neck (EMD, LMNA) |
+| Hair and skin | Woolly hair, hard skin on palms and soles |
+| Fat loss | Thin limbs with full face and neck (LMNA) |
+## I
+### Tests
+- ECG: low voltage (PLN, DSP), long PR or block (LMNA), T-wave inversion.
+- Echocardiogram and MRI with contrast. A ring-like scar suggests DSP or FLNC.
+- 24-hour or longer rhythm monitor.
+- CK, ferritin, thyroid, HIV, glucose, calcium.
+- Coronary imaging in adults with risk.
+- R132 in adults, R135 in children or syndromes. Test the most clearly affected person.
+### Reading the result
+Pathogenic or likely pathogenic variants can be used for relatives. Uncertain variants cannot. A clear test leaves a family risk, so screen relatives by ECG and echocardiogram.
+## V
+| Gene | What it means for care |
+| LMNA | Block, atrial fibrillation and lethal rhythms, often before weakness. Early defibrillator |
+| FLNC (truncating) | Scar, sudden death with mild weakness |
+| RBM20 | Early atrial and ventricular arrhythmia |
+| PLN p.Arg14del | Arrhythmia and heart failure |
+| DSP | Bouts like myocarditis, scar |
+| TTN | Often recovers with drugs; relapse if stopped |
+| DMD | Muscle disease may be mild or absent |
+## X
+### How often genes are found
+| Group | Yield |
+| Family disease | 30 to 40% |
+| No known family history | 10 to 25% |
+| Around pregnancy | About 15% |
+| After chemotherapy or alcohol excess | About 8 to 14% |
+### Risk in relatives who carry the variant
+A London study followed 130 well relatives with a disease-causing variant for a median of about 80 months. New disease appeared in about 12 per 100 people each year. Rates were higher in men (16 against 9) and with LMNA (18). Serious events were uncommon (3%). This is a specialist centre group, so general risk may be lower.
+### Family sum
+Your patient’s father died of proven LMNA cardiomyopathy. She is 45, with a normal ECG and scan. Suppose 80% of carriers show signs by 45. Prior 1/2. Carrier and clear: 1/2 × 0.2 = 0.1. Not carrier: 1/2 × 1 = 0.5. Posterior = 0.1 ÷ 0.6 = 1 in 6. A gene test settles it. The 80% is for illustration.
+## D
+- Coronary, valve and high blood pressure disease.
+- Myocarditis and sarcoidosis (block with scar can mimic LMNA).
+- Haemochromatosis and iron overload.
+- Tachycardia-induced weakness, which recovers.
+- Takotsubo syndrome.
+- Late stage of hypertrophic or arrhythmogenic cardiomyopathy.
+- Duchenne and Becker muscular dystrophy, limb girdle disease, mitochondrial disease.
+- In children: carnitine deficiency, Barth syndrome, Alström syndrome and Danon disease.
+## N
+Early disease may be silent. With modern drugs, about a third to a half improve. Stopping treatment after recovery leads to relapse in about 40% within 6 months (TRED-HF trial). LMNA disease progresses in most: by 60, nearly all carriers have block, arrhythmia or heart failure.
+## M
+### Treatment
+- Four drug groups: ACE inhibitor or ARNI, beta blocker, mineralocorticoid antagonist and SGLT2 inhibitor.
+- Defibrillator: by usual low function rules, or earlier in high-risk genes, using scar, rhythm, sex and function. An LMNA risk calculator is available.
+- Pacing in LMNA disease should usually include a defibrillator.
+- Limit alcohol. Vaccinate. Exercise advice by gene: competitive endurance sport may worsen LMNA and desmosomal disease.
+- Assessment for transplant or heart pump.
+### Relatives
+| Situation | Plan |
+| Family variant known | Predictive test. Carriers: ECG, echocardiogram, monitor every 1 to 3 years, more often in LMNA |
+| Relative tests clear | Discharge |
+| No variant found | First-degree relatives every 3 to 5 years; 1 to 3 years from 10 to 20 |
+## G
+- Mostly dominant. Also recessive, X-linked (DMD, EMD, TAZ) and mitochondrial.
+- Predictive testing of children: age depends on gene. LMNA and RBM20 justify testing from about 10 or earlier.
+- Counsel before testing: insurance, work (driving, armed forces), sport and anxiety.
+- Post-mortem tissue should be stored after sudden death.
+- Explain that a gene shows risk, not certainty.
+## P
+- Before pregnancy: assess function, and stop ACE inhibitors, ARNI, ARB, mineralocorticoid antagonists and SGLT2 inhibitors. Beta blockers can continue.
+- Function under 30% or past severe peripartum disease: pregnancy is usually advised against.
+- Offer testing in peripartum cardiomyopathy.
+- PGT-M is available for some genes.
+## Q
+? A man of 38 has first-degree heart block, atrial fibrillation and mild ventricular weakness. His mother had a pacemaker at 40. Which gene, and why act early?
+= LMNA. Sudden death can happen before severe weakness. Discuss a defibrillator, not only a pacemaker.
+? A healthy woman’s genome shows a TTN truncating variant. What do you say?
+= Most such people stay well. Check exon, family history, ECG and echocardiogram, and advise on alcohol and pregnancy.
+? A teenager had “myocarditis” twice and has woolly hair. What do you test?
+= DSP.
+? His cardiomyopathy recovered on drugs. Can he stop?
+= Not routinely. Many relapse.
+? The panel is clear. Can his children be discharged?
+= No. They need clinical screening.
+## W
+- Fainting or non-sustained ventricular tachycardia in a carrier needs urgent review.
+- Do not screen relatives with an uncertain variant.
+- Alcohol or pregnancy does not exclude a gene.
+## S
+Cardiomyopathy UK, British Heart Foundation, Pumping Marvellous.
+## R
+- [Jordan 2026: updated gene evidence](https://doi.org/10.1161/CIRCULATIONAHA.126.080302)
+- [Cannie 2025: disease in well relatives](https://doi.org/10.1016/j.jchf.2025.102588)
+- [Verdonschot 2026: genetic counselling in practice](https://doi.org/10.1093/eurheartj/ehag159)
+- [GeneReviews: dilated cardiomyopathy overview](https://www.ncbi.nlm.nih.gov/books/NBK1309/)
+
+@hereditary-spastic-paraplegia
+## K
+- Slowly progressive stiffness and weakness of both legs, from loss of long motor axons.
+- “Pure” means legs and bladder only. “Complicated” adds other signs.
+- SPAST (SPG4) is the commonest dominant cause.
+- Always exclude treatable causes: cord compression, B12 or copper lack, dopa-responsive dystonia.
+- Severity cannot be predicted from a relative.
+## B
+Prevalence is about 2 to 7 per 100,000. Over 80 genes are linked. A gene is found in about half of dominant families and about 15 to 30% of isolated cases. Many people have been told they have cerebral palsy or multiple sclerosis.
+## T
+### Why the legs
+The nerve fibres to the legs are the longest in the cord, up to a metre. They need constant transport and membrane repair, so they fail first.
+| Pathway | Genes |
+| Microtubule cutting and shape of the endoplasmic reticulum | SPAST, ATL1, REEP1 |
+| Transport along the axon | KIF5A, KIF1A |
+| Lysosome and autophagy | SPG11, ZFYVE26 (SPG15), AP4 genes |
+| Mitochondria | SPG7, HSPD1 |
+| Lipid handling | CYP7B1 (SPG5), DDHD2 |
+| Myelin and cell contact (X-linked) | PLP1, L1CAM |
+SPAST disease is mostly from too little protein. About 20% are exon deletions or duplications, so dosage tests are essential.
+## H
+- Age at walking, running and first trips. Scuffed shoe tips.
+- Cramps, stiffness at night, falls, urgency, sexual difficulty.
+- Learning, memory, seizures, vision, hearing, hand use, swallowing.
+- Birth history. Progression argues against cerebral palsy.
+- Diet, gut surgery, nitrous oxide use, zinc (which lowers copper).
+- Daily variation: better in the morning suggests dopa-responsive dystonia.
+- Relatives who “walk like grandad”.
+## E
+| Sign | How to check |
+| Spastic gait | Stiff, narrow, toes scrape, hips swing |
+| Tone | Quick knee lift from the bed: heel jumps up |
+| Reflexes | Brisk knees and ankles, clonus, upgoing plantars |
+| Power | Weak hip flexion, knee flexion and ankle lift; tone is often out of proportion to weakness |
+| Vibration | Reduced at the toes |
+| Arms | Strong. Reflexes may be brisk |
+| Feet | High arches |
+| Extra signs | Eye movements, optic discs, muscle wasting, ataxia, cognition |
+Ask each parent to hop, heel walk and lie down for reflexes. Mild signs are common in people who feel well.
+## I
+- MRI brain and whole spine.
+- B12, folate, copper, caeruloplasmin, vitamin E, HIV, HTLV-1, syphilis.
+- Very long chain fatty acids: adrenomyeloneuropathy affects men and carrier women.
+- Plasma amino acids and ammonia (arginase deficiency), cholestanol, and a levodopa trial in young people.
+- R60 in adults, R61 in children, with dosage.
+- Nerve conduction, eye examination and memory testing in complicated forms.
+### Scan clues
+Thin corpus callosum with “ears of the lynx” sign: SPG11 or SPG15. White matter change: PLP1 or SPG5. Small cerebellum: SPG7.
+## V
+| Type | Inheritance | Picture |
+| SPG4 (SPAST) | Dominant | Pure; onset infancy to 70s |
+| SPG3A (ATL1) | Dominant | Starts before 10; slow; can look like cerebral palsy |
+| SPG31 (REEP1) | Dominant | Pure, two peaks of onset |
+| SPG10 (KIF5A) | Dominant | With neuropathy |
+| SPG7 | Recessive; some dominant reports | Ataxia, eye movement problems, optic atrophy, 30s to 50s |
+| SPG11 | Recessive | Teens; learning decline, neuropathy, parkinsonism |
+| SPG5 (CYP7B1) | Recessive | Loss of position sense |
+| SPG47, 50, 51, 52 (AP4) | Recessive | Delay, small head, seizures |
+| SPG2 (PLP1) | X-linked | Boys, nystagmus |
+| SPG1 (L1CAM) | X-linked | Hydrocephalus, adducted thumbs |
+## X
+### SPAST counselling
+| Question | Figure |
+| Child’s chance of inheriting | 1 in 2 |
+| Signs in carriers by old age | About 80 to 90% |
+| Needs a wheelchair after long disease | About 10 to 20% |
+| New variant | Uncommon, but recognised |
+### Worked example
+A well man of 50 has a mother with SPG4. His examination is normal. Suppose 70% of carriers have signs by 50. Carrier and clear: 1/2 × 0.3 = 0.15. Not carrier: 0.5. Posterior = 0.15 ÷ 0.65 = 23%. His child’s risk of inheriting is about 12%. Test him if he wishes. The 70% is for illustration.
+### No gene found
+| Pattern | Advice |
+| Affected parent and child | 1 in 2 |
+| Affected brothers and sisters, parents clear | 1 in 4 for further siblings |
+| Isolated | Low but not zero; examine parents |
+## D
+- Cord compression, tumour, tethered cord and vascular malformation.
+- Multiple sclerosis: relapses, scan lesions.
+- Primary lateral sclerosis and motor neurone disease: faster, arms and speech.
+- Cerebral palsy: not progressive, matching birth history or scan.
+- Dopa-responsive dystonia.
+- Adrenomyeloneuropathy, which needs adrenal tests.
+- Arginase deficiency and cerebrotendinous xanthomatosis: treatable.
+- Vitamin B12, copper and E lack.
+- Friedreich ataxia of late onset.
+## N
+Early childhood onset is often static or very slow. Later onset tends to progress faster. Bladder urgency affects about half. Life span is normal in pure disease. SPG11 leads to wheelchair use about 15 years after onset.
+## M
+- Physiotherapy: daily stretching, strength, balance, treadmill or water exercise.
+- Baclofen or tizanidine, low and slow. Too much may remove the stiffness that helps standing.
+- Botulinum toxin with stretching. Intrathecal baclofen in severe cases.
+- Bladder: bladder scan first, then drugs, or catheter if emptying is poor.
+- Splints, sticks, functional electrical stimulation, vitamin D, falls and bone care.
+- Pain, mood, fatigue, work and driving advice.
+French guidance on pure disease was published in 2025. No drug changes the course. Gene therapy for SPG4 has worked in mice, but not yet in people. Gene-specific trials, such as for AP4 disease, are at an early stage.
+## G
+- Name the gene and mode before giving risks.
+- Predictive testing in adults should follow a careful, unhurried process, similar to other late-onset diseases.
+- Do not test well children for untreatable adult disease.
+- A clear panel does not exclude an inherited cause.
+- Tell families honestly that a child could be better or worse than the parent.
+## P
+- CVS or PGT-M is possible, but seldom chosen in pure disease.
+- Complicated childhood types and L1CAM: prenatal testing is more often requested. Scan for large ventricles and thumbs held in the palm, in boys.
+- Stiffness may increase in pregnancy. Plan for spinal anaesthesia; it is usually safe with care.
+- Baclofen: do not stop suddenly. Seek specialist advice.
+## Q
+? A woman of 35 with stiff legs has a father who “always walked oddly”. Her panel by sequencing is clear. What must you check?
+= That SPAST dosage was done. Exon deletions cause about a fifth of SPG4.
+? A boy labelled with cerebral palsy has a normal birth history and scan, and is slowly worse. Which gene is likely?
+= ATL1 or SPAST. Exclude dopa-responsive dystonia with a levodopa trial.
+? A man of 40 has spastic legs and tiredness with dark skin. What blood tests?
+= Very long chain fatty acids, cortisol and ACTH for adrenomyeloneuropathy.
+? A teenager has falling school grades, stiff legs and a thin corpus callosum. Which gene?
+= SPG11.
+? Can he be told that his daughter will be mild like him?
+= No. Severity varies widely within SPG4 families.
+## W
+- New bladder loss, numb saddle area or fast change: urgent spine MRI.
+- Do not miss copper or B12 lack.
+- Suddenly stopping baclofen can cause seizures and fever.
+## S
+HSP Support Group UK, The Maddi Foundation (SPG15).
+## R
+- [Mania-Paris 2025: French guidelines](https://doi.org/10.1016/j.neurol.2025.05.001)
+- [GeneReviews: hereditary spastic paraplegia overview](https://www.ncbi.nlm.nih.gov/books/NBK1509/)
+
+@spinocerebellar-ataxias
+## K
+- Dominant ataxias. The commonest are CAG repeat diseases.
+- Anticipation: larger repeats and earlier onset in children, above all through fathers.
+- SCA27B (FGF14 GAA repeat) is a common cause of ataxia after 50.
+- Sequencing panels miss repeats. Ask for repeat tests by name.
+- Use a Huntington-style process for predictive testing in adults.
+## B
+About 1 to 5 per 100,000 people have a dominant ataxia. SCA3 is commonest worldwide, SCA6 and SCA2 are common in the UK, and SCA2 in Cuba. Numbers are given in order of discovery and do not group by cause.
+## T
+### Repeat types
+| Type | Gene and repeat | Normal; disease, about |
+| SCA1 | ATXN1 CAG | Up to 35; 39 or more |
+| SCA2 | ATXN2 CAG | Up to 31; 35 or more |
+| SCA3 | ATXN3 CAG | Up to 44; 60 or more |
+| SCA6 | CACNA1A CAG | Up to 18; 20 or more |
+| SCA7 | ATXN7 CAG | Up to 27; 37 or more |
+| SCA17 | TBP CAG or CAA | Up to 40; 49 or more |
+| DRPLA | ATN1 CAG | Up to 35; 48 or more |
+| SCA27B | FGF14 GAA, in an intron | Under 200; 300 or more, 250 to 299 reduced penetrance |
+Laboratories use slightly different cut-offs. CAG in a coding region makes a long glutamine tract, which is toxic. ATXN2 repeats of about 27 to 33 raise the risk of motor neurone disease.
+### FGF14 detail
+A 2025 study used long-read sequencing. Interruptions in the repeat matter: the length of the pure GAA stretch fitted age at onset better, with a dividing line near 200 pure repeats. Some long but interrupted repeats are harmless. Report wording needs care.
+### Non-repeat types
+SCA5 (SPTBN2), SCA13 (KCNC3), SCA14 (PRKCG), SCA28 (AFG3L2), SCA27A (FGF14 variants). Often slower, some with childhood onset.
+## H
+- First sign: walking, speech, hands, double vision or dizziness.
+- Speed: days to weeks suggests an acquired cause; years suggests a gene or MSA.
+- Spells lasting minutes to hours, triggered by alcohol, coffee or exercise (SCA27B, episodic ataxia).
+- Vision loss, stiffness, restless legs, cramps, neuropathy, memory, swallowing.
+- Alcohol, phenytoin, lithium, coeliac disease, cancer, immune disease.
+- Relatives with “drunken walk”, late falls, or early death.
+## E
+### Signs and how to check
+| Sign | How to check |
+| Gait | Walk heel to toe; stand with feet together |
+| Limb ataxia | Finger to nose; heel to shin; fast alternating hand taps |
+| Speech | “British constitution”: slurred or broken rhythm |
+| Eye movements | Follow a finger, then jump between two targets |
+| Downbeat nystagmus | Look down and to the side (SCA6, SCA27B) |
+| Very slow saccades | Eyes crawl between targets (SCA2) |
+| Lid retraction, bulging look | SCA3 |
+| Macula and colour vision | SCA7 |
+| Reflexes | Brisk in SCA1, SCA3 and SCA7; lost in SCA2 |
+Score with the SARA scale to follow change.
+## I
+- MRI brain: cerebellum alone, or with brainstem (SCA1, 2, 3, 7).
+- Bloods: B12, vitamin E, thyroid, coeliac, copper, HIV, syphilis, alpha-fetoprotein in the young, paraneoplastic and GAD antibodies.
+- R54 in adults, R55 in children. Confirm the report lists SCA1, 2, 3, 6, 7, 17 and FGF14, plus FXN and RFC1 where relevant.
+- Eye examination, nerve conduction, sleep study by signs.
+- FMR1 in men over 50 with tremor.
+## V
+| Type | Pattern |
+| SCA1 | 30s; brisk reflexes; faster course; breathing and swallowing problems |
+| SCA2 | 30s; slow eyes, neuropathy; sometimes parkinsonism |
+| SCA3 | 30s to 40s; stiffness, lid retraction, restless legs |
+| SCA6 | 50s; pure, slow, normal life span |
+| SCA7 | Any age; vision loss; severe infant form |
+| SCA17 | Chorea and dementia; looks like Huntington disease |
+| SCA27B | About 60; spells, downbeat nystagmus; slow |
+| DRPLA | Seizures in the young; chorea and dementia in adults |
+## X
+### Repeats and age
+Repeat length explains about 50 to 70% of the variation in onset age. It does not give a date. Never promise one.
+### Anticipation
+| Type | Typical change when passed on |
+| SCA7 | Largest, above all from fathers |
+| SCA1, SCA2, SCA3, DRPLA | Moderate, more from fathers |
+| SCA6 | Little or none |
+| SCA27B | Grows from mothers, often shrinks from fathers |
+### Isolated late-onset ataxia
+SCA27B explains up to about 30% in some European series, and RFC1 (CANVAS) up to about 20% in those with neuropathy. A clear family history is often absent, so “sporadic” does not mean non-genetic.
+### Risk to a child
+1 in 2 for fully penetrant repeats. For SCA27B, 1 in 2 of inheriting, but size and lifetime risk vary.
+## D
+- Multiple system atrophy: faster, with early bladder and blood pressure failure.
+- Friedreich ataxia and SPG7: recessive.
+- CANVAS (RFC1): cough, sensory loss, balance organ failure.
+- FXTAS (FMR1).
+- Episodic ataxia types 1 and 2.
+- Alcohol, drugs, coeliac disease, paraneoplastic, anti-GAD.
+- Mitochondrial disease (POLG, MERRF).
+- Huntington disease, for SCA17 and DRPLA.
+- Prion disease (PRNP), when rapid.
+## N
+SCA1, 2 and 3 lead to walking aids after about 10 years, wheelchair after 10 to 20, and death from chest infection or choking after 15 to 30. SCA6 and SCA27B are slow, with near-normal life span. Mood problems, tiredness and social withdrawal are common and treatable.
+## M
+### Care
+- Intensive balance training improves function in studies. Continue at home.
+- Speech and swallowing review. Home adaptations, bone health and falls plan.
+- Treat stiffness, cramps, restless legs, low mood, bladder and sleep problems.
+- Vocal cord palsy and sleep apnoea in SCA1 and SCA3: ask about noisy breathing at night.
+- Avoid alcohol and drugs that harm the cerebellum.
+- Driving: tell the licensing agency.
+### Drugs
+| Drug | Position |
+| 4-aminopyridine | Helps some with SCA27B and episodic ataxia type 2; specialist use |
+| Acetazolamide | Episodic ataxia type 2 |
+| Riluzole | Mixed trial results |
+| Troriluzole | Refused by the US regulator in 2025. A new application was accepted in October 2026, with a decision due in early 2027. Not licensed in the UK |
+| Antisense drugs | Early trials in SCA1 and SCA3 |
+## G
+- Autosomal dominant. Explain anticipation without alarming: it is a trend, not a rule.
+- Predictive testing: adults only, with time between visits, a support person, and planned follow-up.
+- Discuss insurance, work, driving and family before testing.
+- A symptomatic person needs a diagnostic test, with counselling about what it means for relatives.
+- Borderline repeats: get expert laboratory advice.
+## P
+- PGT-M, including exclusion testing that hides the parent’s status, and CVS are available.
+- Use prenatal testing only when the couple would act on the result.
+- Warn that SCA7 can present in infancy when passed on by a father, even before he is ill.
+## Q
+? A man of 62 has spells of unsteadiness after wine, and downbeat nystagmus. His gene panel is clear. What test is missing?
+= FGF14 GAA repeat for SCA27B.
+? A baby has heart failure, blindness and low tone. The father, 28, has mild colour vision loss. What links them?
+= SCA7 with a large expansion from the father.
+? Why does a normal exome not exclude SCA?
+= Standard sequencing measures long repeats poorly. They need specific tests.
+? A woman of 24 at risk of SCA2 asks for a test today before a wedding. What do you do?
+= Explore why now, explain the process, offer an early appointment and support. Do not test on the day.
+? The eyes move very slowly and reflexes are absent. Which type?
+= SCA2.
+## W
+- Ataxia that worsens over days to weeks is urgent: think stroke, infection, immune disease or cancer.
+- Choking and night breathing problems need early action.
+- Check vitamin E and coeliac tests: they are treatable.
+## S
+Ataxia UK.
+## R
+- [Laß 2025: FGF14 repeat length and interruptions](https://doi.org/10.1093/brain/awaf183)
+- [GeneReviews: hereditary ataxia overview](https://www.ncbi.nlm.nih.gov/books/NBK1138/)
+
+@kabuki-syndrome
+## K
+- KMT2D (type 1, most) or KDM6A (type 2, X-linked).
+- Long eye openings with the outer lower lid turned out, arched brows, large ears.
+- Fetal finger pads that persist are a helpful sign.
+- Look for heart, kidney, immune, hearing and glucose problems.
+- A methylation signature can settle uncertain variants.
+## B
+Incidence is about 1 in 32,000, from Japanese data, and is probably higher. It is found in all populations. The name comes from the likeness of the eyes to the make-up of Kabuki theatre. Some families dislike this, so explain it only if asked.
+## T
+### Opening chromatin
+KMT2D adds a mark (H3K4 methylation) that opens chromatin. KDM6A removes a closing mark (H3K27). Losing either leaves genes too tightly packed during development. This is why both cause a similar picture, and why drugs that open chromatin are being studied.
+| Gene | Share | Inheritance |
+| KMT2D | About 70 to 75% | Dominant, mostly new |
+| KDM6A | About 3 to 8% | X-linked; escapes X inactivation in females |
+| Not found | About 20% | Mosaic, non-coding or another diagnosis |
+### The methylation signature
+A 2026 study of 110 people with KMT2D variants built a new blood signature. It found 97% of disease-causing variants, with no false positives in the test groups. Changes in exon 48 and the early zinc finger regions were usually harmful. Missense changes in exons 31 to 39 were usually not Kabuki syndrome. Variants in exons 38 and 39 cause a different condition (branchial arch defects, choanal atresia, hearing loss and thyroid disease).
+## H
+- Pregnancy: high fluid. Birth: poor suck, low glucose, low tone.
+- Feeding tube, reflux, slow growth, later weight gain.
+- Ear, chest and sinus infections. Autoimmune anaemia or low platelets.
+- Heart or kidney surgery, hip dislocation, seizures.
+- Speech, motor skills, anxiety, sensory issues, friendly manner.
+- Early breast development in girls.
+## E
+| Sign | How to look |
+| Long eye openings | Front view; the outer third of the lower lid turns out |
+| Arched brows, thin or broken at the side | Front view |
+| Long, thick lashes | Side |
+| Nose | Broad, flat tip, short middle strip |
+| Ears | Large, prominent, cupped; pits in front |
+| Mouth | High palate, cleft, lower lip pits; missing or odd-shaped teeth |
+| Finger pads | Look at the tips from the side: a soft raised cushion |
+| Little fingers | Short, curved |
+| Joints and spine | Loose; dislocated hips or kneecaps; scoliosis |
+| Growth | Short, with small head in some |
+The face is clearest from about 3 to 12 years. In babies, look for eyes, ears and pads.
+## C
+### 2019 international consensus
+Definite diagnosis at any age: infant low tone, delay or learning disability, plus one or both of
+- a pathogenic variant in KMT2D or KDM6A;
+- a typical face (long eye openings with outer lower lid eversion, and two or more of arched brows, flat nasal tip, large ears, finger pads).
+Probable and possible levels use fewer or supportive signs.
+## I
+- R27. Include dosage, as small deletions occur.
+- Methylation test for uncertain variants or typical signs with a clear test.
+- Echocardiogram, kidney ultrasound, hearing, eyes, hips and spine.
+- Glucose in newborns; calcium; thyroid.
+- Immunoglobulins and vaccine responses; full blood count yearly.
+- Growth hormone tests if growth is slow. EEG if seizures.
+## V
+| Feature | KMT2D | KDM6A |
+| Face | More typical | Milder |
+| Growth | Short after birth | Short, often small at birth |
+| Low glucose from high insulin | Uncommon | More common |
+| Kidney anomaly | More common | Less |
+| Sex difference | None | Boys usually more severe |
+Truncating KMT2D variants give a more typical face than missense variants.
+## X
+| Problem | Frequency, about |
+| Learning disability, mostly mild to moderate | Over 90% |
+| Heart defect | 70%, mainly coarctation and septal defects |
+| Kidney or urinary anomaly | 25 to 40% |
+| Hearing loss | 40%, mostly from glue ear |
+| Low immunoglobulins | 40 to 50% or more |
+| Cleft or high palate | Over half |
+| Seizures | 10 to 40% |
+| Autoimmune disease | 10 to 15% |
+### Recurrence
+| Finding | Risk |
+| New KMT2D variant | Under 1% |
+| Parent affected or mosaic | Up to 1 in 2 |
+| KDM6A, mother carries it | 1 in 2 for each child; signs vary in girls |
+## D
+- CHARGE syndrome: coloboma, choanal atresia, balance organs.
+- 22q11.2 deletion: outflow heart defects, low calcium.
+- KMT2D exon 38 or 39 disorder.
+- Branchio-oto-renal syndrome: ear pits, neck cysts.
+- IRF6 disorders (van der Woude syndrome): lip pits with normal development.
+- Hardikar syndrome (MED12): liver, cleft, retina.
+- Koolen-de Vries, Wiedemann-Steiner (KMT2A) and Weaver syndromes.
+- Beckwith-Wiedemann syndrome, for newborn low glucose.
+## N
+Infancy is dominated by feeding, heart and infection problems. Walking comes at about 20 months on average, and first words at about 2. Speech becomes a relative strength for many, while visual and motor tasks are harder. Weight rises in adolescence. Most adults need some support, and a few live independently. Life span appears near normal if heart and immune problems are treated.
+## M
+### Care plan
+- Feeding support, reflux care, gastrostomy in some.
+- Newborn glucose checks. Diazoxide often works for high insulin.
+- Heart, kidney, cleft, hip and spine teams.
+- Infections: vaccine responses, antibiotics or immunoglobulin.
+- Report bruising, pallor or jaundice: autoimmune blood disease.
+- Speech, occupational and physical therapy. Education plan.
+- Weight and activity plan before the teens. Anxiety support.
+- Dental and orthodontic care.
+### Growth hormone
+It increases height in some children. Check spine, glucose, heart and sleep breathing first.
+### Research
+Ketogenic diet and drugs that change chromatin helped mice. Human studies are small. Do not advise them outside trials.
+## G
+- KMT2D: dominant, nearly always new. Examine parents and offer testing.
+- KDM6A: X-linked. Mothers may be mildly affected.
+- Affected adults have a 1 in 2 chance of passing it on. Provide clear, accessible information.
+- With no variant, quote a low recurrence risk (about 1%) after careful review, and reanalyse later.
+## P
+- CVS or PGT-M with a known variant.
+- Scan clues are not specific: high fluid, coarctation, kidney anomaly, single umbilical artery. Fetal sequencing may find it.
+- Plan feeding, glucose and heart checks at birth.
+## Q
+? A baby has coarctation, low glucose, long eye openings and soft pads on the fingertips. What test?
+= R27, looking at KMT2D and KDM6A.
+? The report shows a KMT2D missense variant of uncertain significance in exon 34. How do you resolve it?
+= Check parents, examine again and ask for a methylation signature. Changes in this region are often not Kabuki syndrome.
+? A child with known Kabuki syndrome has sudden bruises. What blood test, and why?
+= Blood count, for autoimmune low platelets.
+? Why can two genes that do opposite chemistry cause the same syndrome?
+= One adds an opening mark, the other removes a closing mark. Both open chromatin.
+? A mildly affected mother has a severely affected son. Which gene?
+= KDM6A, on the X.
+## W
+- Recurrent chest infections need immune tests, not only antibiotics.
+- Check for coarctation: femoral pulses and leg blood pressure.
+- Low glucose may continue after the newborn period.
+## S
+Kabuki UK, Kabuki Syndrome Network, Unique.
+## R
+- [Wang 2026: methylation signature](https://doi.org/10.1016/j.ajhg.2026.04.010)
+- [Adam 2019: international diagnostic criteria](https://doi.org/10.1136/jmedgenet-2018-105625)
+- [GeneReviews: Kabuki syndrome](https://www.ncbi.nlm.nih.gov/books/NBK62111/)
+
+@cornelia-de-lange-syndrome
+## K
+- Cohesin disorder. NIPBL is the main gene.
+- Joined arched brows, long lashes, short upturned nose, smooth philtrum, thin down-turned lips.
+- Small stature, small hands or limb defects, reflux and learning disability.
+- A clear blood test does not exclude it. Mosaic NIPBL is common: test cheek cells or skin.
+- Distress is pain until proved otherwise. Think of reflux and bowel twist.
+## B
+Birth prevalence is about 1 in 10,000 to 30,000. Mild forms are under-diagnosed. The 2018 international consensus describes a spectrum: classic, non-classic, and other cohesin disorders with few typical signs. Diagnosis should use signs and gene together.
+## T
+### Cohesin
+Cohesin is a ring that holds sister chromosomes together and makes loops in DNA. The loops bring switches close to genes. Development is affected because many genes run slightly too high or too low, not because chromosomes break.
+| Gene | Share, about | Inheritance |
+| NIPBL | 60 to 70% | Dominant |
+| SMC1A | 5% | X-linked |
+| HDAC8 | 4% | X-linked |
+| SMC3 | 1 to 2% | Dominant |
+| RAD21 | Under 1% | Dominant |
+| BRD4, ANKRD11, MAU2 | Rare | Dominant |
+Fifteen to 20% of people with a classic picture have mosaic NIPBL. The blood level may be zero because healthy blood stem cells take over.
+## H
+- Pregnancy: slow growth, limb defects on scan, low PAPP-A.
+- Feeding, vomiting, arching, night waking, chest infections.
+- Hearing, sight, drooping lids.
+- Speech, self-injury, sensory needs, anxiety, sleep.
+- Seizures. Green vomiting or belly pain at any age.
+- Puberty, periods, heavy bleeding.
+- Mild signs in parents.
+## E
+### Signs and how to look
+| Sign | How to look |
+| Brows joined in the middle, thick, arched | Front view. Families may pluck them |
+| Short nose, ridge dips in, upturned tip | Side view |
+| Long, smooth philtrum; thin upper lip; corners down | Mouth at rest |
+| Long lashes | Side view |
+| Small head | Plot with standard and condition charts |
+| Small hands and feet, short first metacarpal | Thumb sits close to the wrist |
+| Curved little finger | Palm view |
+| Missing fingers or forearm | Usually worse on one side |
+| Elbow | Limited straightening |
+| Hair on back and arms | Good light |
+| Second and third toes joined | Feet |
+## C
+### 2018 consensus score
+| Cardinal signs (2 points each) | Suggestive signs (1 point each) |
+| Joined brows or thick brows | Delay or learning disability |
+| Short nose, concave ridge, upturned tip | Growth restriction before birth |
+| Long or smooth philtrum | Short after birth |
+| Thin upper lip or down-turned mouth | Small head |
+| Missing fingers or absent hand | Small hands or feet |
+| Congenital diaphragmatic hernia | Short fifth finger; excess hair |
+### Reading the score
+| Score | Meaning |
+| 11 or more, with 3 cardinal signs | Classic, whatever the gene result |
+| 9 or 10, with 2 cardinal signs | Non-classic |
+| 4 to 8, with 1 cardinal sign | Test for the genes |
+| Under 4 | Not enough to test for this alone |
+## I
+- R27 with dosage. If clear and signs are typical, ask for deep sequencing of cheek cells, skin or bladder cells.
+- Array to exclude 3q duplication and other copy changes.
+- Echocardiogram, kidney ultrasound, hearing, eyes.
+- Reflux studies and endoscopy with low threshold.
+- Contrast study for malrotation, or at least a clear family plan. Discuss with surgeons.
+- X-ray of limbs. EEG if seizures.
+## V
+| Gene | Picture |
+| NIPBL, truncating | Classic, more severe; limb defects |
+| NIPBL, missense | Milder |
+| SMC1A, missense | Fuller brows, less typical; mild to moderate disability |
+| SMC1A, truncating in girls | Severe early epilepsy, Rett-like |
+| SMC3 | Subtle face, heart defects |
+| RAD21 | Mild; gut nerve disease in rare recessive cases |
+| HDAC8 | Wide-set eyes, large soft spot, hooded lids, happy manner |
+| BRD4, ANKRD11 | Overlap; ANKRD11 usually causes KBG syndrome |
+## X
+| Problem | Frequency, about |
+| Reflux disease | 60 to 90% |
+| Hearing loss | 80% |
+| Limb deficiency, classic form | 25% |
+| Heart defect | 25% |
+| Seizures | 20 to 25% |
+| Kidney or urinary anomaly | 40% |
+| Malrotation | Up to 10% |
+| Self-injury | Over half |
+| Low platelets | Up to 20% |
+### Recurrence
+| Finding | Next child |
+| Dominant gene, parents clear | About 1 to 1.5%, from germline mosaicism |
+| X-linked, mother carries | 1 in 2 for each child |
+| X-linked, mother clear | About 1% or less |
+| Affected parent | 1 in 2 |
+The figure is higher than for most new variants, because parental mosaicism is well documented.
+## D
+- Fetal alcohol spectrum disorder: smooth philtrum, no joined brows.
+- Rubinstein-Taybi syndrome: broad thumbs, beaked nose.
+- Coffin-Siris syndrome: small fifth nails, sparse scalp hair.
+- KBG syndrome: large front teeth, triangular face.
+- CHOPS syndrome (AFF4): obesity, lung disease.
+- Roberts syndrome (ESCO2): recessive, four-limb defects.
+- 3q26 to q27 duplication.
+- Wiedemann-Steiner syndrome: hairy elbows.
+- Fryns syndrome, for diaphragmatic hernia with coarse face.
+## N
+Babies are small and feed slowly. Growth stays below usual centiles. Classic disease brings moderate to profound disability, and many speak few words. Milder disease may allow mainstream school. Anxiety, mood change and slowing may appear in the teens and adult life. Early ageing signs are described. Main causes of death are chest infection, diaphragmatic hernia, heart disease and bowel obstruction.
+## M
+### Gut
+- Treat reflux in all symptomatic people: positioning, proton pump inhibitor, then specialist review. Surgery in some.
+- Endoscopy for Barrett change in adulthood.
+- Teach carers: green vomit, sudden swelling or severe pain means hospital now, for possible volvulus.
+### Growth and nutrition
+Use condition-specific growth charts. Gastrostomy helps some.
+### Senses and communication
+Hearing aids, glue ear care, eyelid surgery if vision is blocked, glasses. Start signs, symbols or devices early.
+### Behaviour
+| Look for | Then |
+| Pain: reflux, teeth, ears, constipation, periods | Treat, then review behaviour |
+| Anxiety and change | Visual plans, slow transitions |
+| Sleep | Pain, breathing, routine, melatonin |
+### Other
+Seizure care, platelets, heart, kidney, thyroid as needed, dental care, difficult airway plan for anaesthesia, puberty and gynaecology advice.
+## G
+- Test both parents. Examine them for mild signs.
+- Mosaic result in a child: recurrence in siblings is very low, as the change arose after conception.
+- HDAC8 and SMC1A: test mothers, and explain skewed X inactivation.
+- Affected adults may have children. Offer accessible advice.
+- If all tests are clear but the picture is classic, keep the clinical diagnosis.
+## P
+- CVS or PGT-M with a known variant. Offer them after one affected child, even if parents are clear.
+- Scan signs: thick nuchal fluid, slow growth from mid-pregnancy, limb defects, small jaw, typical profile with long lashes, diaphragmatic hernia.
+- Low PAPP-A supports, but does not diagnose.
+- Many cases are missed before birth, including those with limb defects.
+## Q
+? A girl has a classic face and limb defects, but blood exome is clear. What next?
+= Deep sequencing of cheek cells or skin for mosaic NIPBL. The clinical diagnosis stands.
+? A man of 24 starts hitting his head and refuses food. What do you check first?
+= Pain: reflux, teeth, ears, constipation and bowel twist, before calling it behaviour.
+? The parents are clear for the NIPBL variant. Why quote more than 1 in 1,000?
+= Germline mosaicism is documented, so quote about 1 to 1.5% and offer prenatal testing.
+? A girl has severe epilepsy and few typical signs. Which cohesin gene?
+= SMC1A, truncating variant.
+? A baby scores 11, but no variant is found in any tissue. Can you make the diagnosis?
+= Yes. Classic disease is a clinical diagnosis.
+## W
+- Green vomit is an emergency.
+- Do not sedate for behaviour before looking for pain.
+- Prepare for a difficult airway and small body size at anaesthesia.
+## S
+Cornelia de Lange Syndrome Foundation UK and Ireland, Unique.
+## R
+- [Kline 2018: international consensus](https://doi.org/10.1038/s41576-018-0031-0)
+- [GeneReviews: Cornelia de Lange syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1104/)
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [head, ...parts] = x.trim().split(/\n## /), b = BOOK.find(e => e.id === head.slice(1).trim());
   if (!b) throw Error('No reference entry ' + head);

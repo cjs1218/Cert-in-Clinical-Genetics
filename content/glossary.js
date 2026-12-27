@@ -231,6 +231,17 @@ supravalvular aortic stenosis; SVAS = narrowing of the main artery just above th
 orchidometer = a string of beads of known size, used to measure testes.
 basement membrane = a thin supporting sheet under cells, such as the kidney filter.
 anterior lenticonus = a cone-shaped bulge at the front of the lens of the eye, typical of Alport syndrome.
+cis and trans = cis means two changes on the same chromosome. Trans means one on each.
+iliopsoas = the deep muscle that bends the hip. A bleed here causes hip or belly pain.
+hypertelorism = eyes set wider apart than usual, measured between the pupils.
+uvula = the small piece of tissue that hangs at the back of the throat.
+clonus = rapid repeated jerks when a muscle is stretched, a sign of brain or cord disease.
+saccade; saccades = quick eye jumps from one point to another.
+cohesin = a protein ring that holds chromosomes together and loops DNA.
+volvulus = a twisted bowel that cuts off its blood supply. It is an emergency.
+malrotation = the bowel did not turn into its usual position before birth.
+philtrum = the groove between the nose and upper lip.
+defibrillator = a device that shocks the heart out of a dangerous rhythm.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
