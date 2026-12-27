@@ -8710,6 +8710,983 @@ Cornelia de Lange Syndrome Foundation UK and Ireland, Unique.
 ## R
 - [Kline 2018: international consensus](https://doi.org/10.1038/s41576-018-0031-0)
 - [GeneReviews: Cornelia de Lange syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1104/)
+@brugada-syndrome
+## K
+- Defined by the ECG: a coved (type 1) ST rise of 2 mm or more in V1 to V3, spontaneous or with a drug test.
+- SCN5A is found in only about 20%. Much of the risk is polygenic.
+- Fever, sodium channel blocking drugs and heavy alcohol can trigger arrest.
+- Most people without symptoms have a low yearly risk.
+- A clear SCN5A test does not clear a relative.
+## B
+Prevalence is about 1 in 2,000 to 5,000 in Europe, and up to 1 in 200 to 500 in parts of Southeast Asia. There it was known by local names for sudden night-time death. About 8 to 10 times as many men as women have symptoms, although variants are inherited equally. It explains a share of sudden deaths with a normal heart at post-mortem.
+## T
+### Sodium channel
+SCN5A makes the main heart sodium channel. Loss of function slows conduction, above all in the right ventricular outflow tract. The same gene causes long QT type 3 (gain of function), conduction disease and some cardiomyopathy. One family variant can show several of these.
+### Only one accepted gene
+Over 20 genes have been reported. Expert review accepts SCN5A alone as definitive. Do not act on variants in others.
+### Common variants
+A 2024 study of people from Japan and Europe found shared common risk regions, mostly near SCN5A, SCN10A and HEY2. High polygenic scores can cause the ECG pattern without a rare variant. Low scores help to explain why some SCN5A carriers are clear. Scores are not in routine NHS use.
+## H
+- Fainting: at rest, after meals, at night, or with fever? Warning signs?
+- Noisy, gasping breaths at night, or bed-wetting in an adult.
+- Palpitations, atrial fibrillation under 40.
+- Drugs: flecainide, some antidepressants, lithium, cocaine, propofol infusion.
+- Alcohol, large evening meals.
+- Family: sudden death in sleep, cot death, drowning, epilepsy with normal tests.
+## E
+Examination is usually normal. Check temperature in anyone unwell. Look for a scar from a loop recorder or defibrillator, and for pectus, which can alter the ECG.
+### Reading the ECG
+| Pattern | What it means |
+| Type 1: coved, 2 mm or more, falls into an inverted T wave | Diagnostic when other causes are excluded |
+| Type 2: saddle-back | Not diagnostic; repeat with high leads or drug test |
+| Long PR, wide QRS | Suggests SCN5A |
+Move V1 and V2 up to the second and third intercostal spaces. This finds more cases.
+## C
+### Shanghai score idea
+Points are given for ECG pattern, symptoms, family history and gene result. A type 1 pattern seen only with a drug now needs another feature, such as arrhythmic fainting, a family history of Brugada syndrome or sudden death, or documented arrhythmia. This avoids labelling healthy people.
+## I
+- 12-lead ECG with high leads, repeated, and during fever.
+- Ajmaline test in a specialist unit when suspicion is reasonable. False positives occur in about 2 to 5% of healthy people, and more with other heart disease.
+- Echocardiogram or MRI to exclude structural disease.
+- Potassium, calcium, troponin if acute.
+- R128 for SCN5A.
+- Loop recorder for unclear fainting.
+## V
+- Truncating or severe loss-of-function SCN5A variants: longer PR and QRS, more fainting, more conduction disease with age.
+- Missense variants are common in healthy people. Functional tests help to classify them.
+- In large families, some affected members lack the family variant. So the variant is a risk factor, not the whole cause.
+## X
+### Yearly risk of a serious arrhythmia
+| Group | Risk a year, about |
+| Past cardiac arrest | 7 to 10% |
+| Arrhythmic fainting | 2% |
+| Spontaneous type 1, no symptoms | 0.5 to 1% |
+| Drug-induced only, no symptoms | 0.1 to 0.3% |
+### Ablation trial (2025)
+An Italian centre randomised 40 people with a defibrillator and past arrest or shocks. After about 4 years, 96% (25 of 26) had no recurrence after treatment of the heart’s outer surface, against 50% (7 of 14) with a defibrillator alone. One person had fluid around the heart. A third had major defibrillator problems. It was small, stopped early and from one centre.
+## D
+- Early repolarisation and athlete’s heart.
+- Right bundle branch block.
+- Arrhythmogenic cardiomyopathy.
+- Acute right heart strain: pulmonary embolism.
+- Pericarditis, myocarditis and heart attack.
+- High potassium or calcium, low temperature.
+- Pattern caused only by a drug or fever that disappears after treatment.
+- Epilepsy, for night-time events.
+## N
+Mean age at first serious event is about 40, but it ranges from infancy to old age. In children, fever is the main trigger. After arrest, recurrence is common without treatment. Many people live their whole lives with no event. Atrial fibrillation occurs in 10 to 20%, and a defibrillator may wrongly shock for it.
+## M
+### Everyone
+- Treat fever at once with paracetamol or ibuprofen. Get an ECG if temperature stays high or if unwell.
+- Check drugs at brugadadrugs.org. Carry a card.
+- Avoid cocaine, cannabis, heavy alcohol and very large late meals.
+- Normal exercise is generally allowed. Avoid overheating.
+- Teach family to do CPR.
+### Higher risk
+| Situation | Treatment |
+| Arrest or sustained arrhythmia | Defibrillator |
+| Type 1 pattern with arrhythmic fainting | Defibrillator usually advised |
+| Repeated shocks, or no defibrillator possible | Quinidine, or ablation in an expert centre |
+| Storm | Isoprenaline infusion, treat fever |
+## G
+- Traditionally called autosomal dominant, 1 in 2. In truth, risk is a mix of rare and common variants.
+- First-degree relatives: ECG with high leads. Discuss an ajmaline test from about 16.
+- If a disease-causing SCN5A variant is found: relatives with it need care for fever and drugs, and ECG follow-up for conduction disease. Relatives without it still need an ECG.
+- Discuss driving rules after fainting.
+- Balance: a drug-induced pattern alone in a well person may bring worry and few benefits.
+## P
+- Most pregnancies are uneventful. Treat fever and check drugs. Bupivacaine in large doses needs caution.
+- Newborns at risk: ECG, and a fever plan, including after vaccines.
+- PGT-M is seldom requested, as penetrance is low.
+## Q
+? A man of 35 dies in his sleep. His brother’s ECG is normal. What next?
+= Repeat with high leads and consider ajmaline. Test the dead man’s stored tissue (R138), including SCN5A.
+? The family has an SCN5A variant. A sister does not carry it but has a type 1 ECG. How?
+= Common variants or other factors can cause the pattern. She needs care despite the clear test.
+? A child of a man with Brugada syndrome has a fever of 39°C. What advice?
+= Give an antipyretic now, and go for an ECG if it does not settle or the child is unwell.
+? A healthy volunteer has a type 1 pattern only after ajmaline. Is it Brugada syndrome?
+= Not by itself. Another feature is needed.
+? Why do some patients faint on flecainide?
+= It blocks sodium channels further, and can reveal the condition.
+## W
+- Night-time “seizures” with a normal EEG need an ECG.
+- Do not start flecainide for atrial fibrillation in a young person without looking at V1 to V3.
+- Fever is an emergency trigger, not a detail.
+## S
+Arrhythmia Alliance, Cardiac Risk in the Young, SADS UK.
+## R
+- [Pappone 2025: ablation trial](https://doi.org/10.1093/europace/euaf097)
+- [Ishikawa 2024: shared common variants](https://doi.org/10.1093/eurheartj/ehae251)
+- [GeneReviews: Brugada syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1517/)
+
+@cpvt
+## K
+- Fainting or arrest with exercise or emotion in a child with a normal heart and resting ECG.
+- RYR2 (dominant) causes most. CASQ2 and TRDN are recessive.
+- The exercise test is the key test.
+- Beta blocker for life: nadolol where possible. Missed doses are dangerous.
+- Treat carriers, even if they are well.
+## B
+Prevalence is about 1 in 10,000. It is among the most lethal inherited rhythm disorders in the young. Diagnosis is delayed by about 2 years on average, often under a label of epilepsy or simple faints. It accounts for about 10 to 15% of unexplained sudden deaths in the young in some series.
+## T
+### Calcium leak
+RYR2 is the channel that releases calcium from stores inside heart cells. Under adrenaline, a faulty channel leaks. The extra calcium triggers late electrical beats, which can start ventricular tachycardia.
+| Gene | Share | Inheritance |
+| RYR2 | 60 to 65% | Dominant; many new |
+| CASQ2 | 3 to 5% | Recessive; some dominant reports |
+| TRDN | Rare | Recessive; muscle weakness in some |
+| TECRL | Rare | Recessive; overlap with long QT |
+| CALM1, CALM2, CALM3 | Rare | Dominant, mostly new; very severe |
+### RYR2 variants
+Disease-causing changes cluster in certain regions and are gain-of-function missense. Rare missense changes are found in about 3% of healthy people, so location, inheritance and exercise test matter. Loss-of-function RYR2 variants cause a separate condition (calcium release deficiency syndrome) with a normal exercise test.
+## H
+- What exactly was the person doing? Running, swimming, argument, shock, video game.
+- Before: palpitations, or none. After: quick recovery.
+- “Seizures” that happen only with exertion.
+- Learning difficulty (seen with some RYR2 variants).
+- Family: drowning, sudden death under 40, road crash without cause, fainting.
+- Tablets: taken every day? Any stimulant or asthma drugs?
+## E
+Usually normal. A slow resting pulse for age is a soft clue. Check muscle strength in TRDN disease. Look for neurological signs to weigh up epilepsy.
+## C
+### Diagnosis
+CPVT is diagnosed with a normal heart and resting ECG, plus one of:
+- bidirectional or polymorphic ventricular tachycardia on exercise or adrenaline;
+- a pathogenic variant in a CPVT gene, by careful classification.
+Ectopics on exercise alone, in a relative of a proven case, make it likely.
+## I
+- Exercise test: single ectopics at a heart rate of about 110 to 130, then pairs, then runs. They vanish on rest. Bidirectional tachycardia (beats that flip direction) is typical.
+- Holter monitor over several days, or a loop recorder.
+- Echocardiogram, with MRI in adults.
+- R129 gene panel. Include CALM genes.
+- Adrenaline test only in expert units, when exercise is not possible.
+- Post-mortem gene testing (R138) after sudden death.
+## V
+- RYR2 variants near the end of the protein (C-terminal) may carry higher rhythm risk.
+- CASQ2, with two variants, tends to start earlier and to be severe.
+- CALM variants: arrest in infancy, long QT or CPVT picture, poor response to beta blockers.
+- Exon 3 deletion of RYR2: CPVT with left ventricular non-compaction.
+## X
+| Outcome | Figure, about |
+| Mean age at first symptom | 7 to 12 years |
+| Cardiac arrest without treatment | 30% |
+| Events on beta blocker, over 8 years | 25 to 30% |
+| Fatal or near-fatal events on beta blocker, over 8 years | 6 to 11% |
+| RYR2 carriers with exercise changes | 60 to 80% |
+| New variant in RYR2 cases | 20 to 50%, by series |
+### Family sums
+RYR2: 1 in 2 from an affected parent. CASQ2: 1 in 4 for siblings.
+A well sibling with a normal exercise test at 14: this lowers the chance of carrying RYR2 but does not exclude it. If 70% of carriers show changes by 14, the risk is (0.5 × 0.3) ÷ (0.5 × 0.3 + 0.5) = 23%. Use the gene test instead.
+## D
+- Long QT syndrome: check QTc at rest and in recovery. Type 1 also has exercise triggers.
+- Andersen-Tawil syndrome (KCNJ2): bidirectional beats at rest, U waves, periodic paralysis, small jaw.
+- Arrhythmogenic cardiomyopathy.
+- Coronary artery anomaly and hypertrophic cardiomyopathy, for collapse on exertion.
+- Digoxin poisoning.
+- Epilepsy and simple faints.
+- Calcium release deficiency syndrome.
+## N
+Without treatment, up to half have died by 35 in early series. With good treatment, most do well. Risk is higher with onset in childhood, past arrest, missed doses and continued complex ectopics on exercise. Girls and boys are affected equally, though boys may present earlier.
+## M
+### Medicines
+| Step | Treatment |
+| 1 | Nadolol, or propranolol if not available, at the highest tolerated dose |
+| 2 | Add flecainide if ectopics continue. Many centres now start it early |
+| 3 | Left cardiac sympathetic denervation (keyhole nerve surgery) |
+| 4 | Defibrillator, mainly after arrest despite treatment |
+Beta-1 selective drugs such as bisoprolol and atenolol protect less well.
+### Defibrillators
+A shock causes pain and adrenaline, which can start a storm. Never fit one without strong medicines. Programme long delays and high rate limits.
+### Daily life
+- No competitive or strenuous sport, and no unsupervised swimming. Light activity by plan.
+- Avoid adrenaline-like drugs. In anaphylaxis, use adrenaline if life is at risk.
+- School and home plan, CPR training and access to a defibrillator.
+- Repeat exercise test yearly and after each dose change.
+### Research
+Drugs that block CaMKII (such as CRD-4730) are in phase 2 trials. Gene therapy is at an early stage. Neither is standard care.
+## G
+- Test all first-degree relatives in early childhood, even without symptoms.
+- Carriers of a pathogenic RYR2 variant should start a beta blocker, whatever the exercise test shows.
+- Parents of a new case may be mosaic. Offer testing to siblings.
+- Do not use an uncertain RYR2 variant to clear or treat relatives. Seek expert review.
+- Support after sudden death: arrange family clinic, psychology and coroner contact.
+## P
+- Continue the beta blocker. Watch fetal growth and newborn sugar and heart rate.
+- Plan a calm birth with epidural, monitoring and cardiac team.
+- Risk is highest after birth if doses are missed.
+- CVS and PGT-M are available. Test the baby at birth and start treatment early.
+## Q
+? A boy of 9 collapses each time he races. EEG and resting ECG are normal. What test comes next?
+= An exercise test, then R129.
+? His sister, 6, carries the RYR2 variant but her exercise test is clear. What do you do?
+= Start nadolol and give the same activity and safety advice.
+? A teenager has repeated shocks from her defibrillator after forgetting tablets. Why is this dangerous?
+= Pain and fear raise adrenaline and cause more arrhythmia. Give a beta blocker, sedation and expert care.
+? An exome in a well man finds a rare RYR2 missense change. What do you say?
+= Such changes are common. Check history, exercise test, region and family before calling it disease.
+? The beats alternate direction at rest and she has weak spells. Which gene?
+= KCNJ2, Andersen-Tawil syndrome.
+## W
+- Collapse on exertion is a heart problem until excluded.
+- Never stop the beta blocker suddenly.
+- Switching from nadolol to bisoprolol is not a neutral change.
+## S
+SADS UK, Arrhythmia Alliance, Cardiac Risk in the Young.
+## R
+- [Wangüemert-Pérez 2026: long-term exercise testing on treatment](https://doi.org/10.1111/jce.70429)
+- [GeneReviews: CPVT](https://www.ncbi.nlm.nih.gov/books/NBK1289/)
+
+@arrhythmogenic-cardiomyopathy
+## K
+- Heart muscle is replaced by scar and fat. Rhythm problems come before weakness.
+- Usually a desmosome gene: PKP2, DSP, DSG2, DSC2 or JUP.
+- Endurance exercise makes it start earlier and progress faster.
+- It can affect the right, left or both ventricles.
+- Penetrance is incomplete. One gene result does not equal disease.
+## B
+Prevalence is about 1 in 1,000 to 5,000. It is an important cause of sudden death in athletes. The older name, arrhythmogenic right ventricular cardiomyopathy, describes the classic form. The wider name recognises left-sided disease, often from DSP or FLNC.
+## T
+### Desmosomes
+These are rivets that hold heart cells and skin cells together. Weak rivets come apart under strain. Cells die, inflammation follows, and scar and fat fill the gaps. The PKP2 protein also controls electrical links and calcium.
+| Gene | Share, about | Clue |
+| PKP2 | 20 to 45% | Classic right-sided |
+| DSP | 3 to 15% | Left-sided, bouts of chest pain and high troponin, skin and hair |
+| DSG2 | 3 to 20% | Both sides, heart failure |
+| DSC2 | 1 to 8% | Mild or variable |
+| JUP | Rare | Naxos disease (recessive) |
+| PLN, TMEM43, DES, FLNC, LMNA | Few per cent each | Overlap with dilated cardiomyopathy |
+TMEM43 p.Ser358Leu is a founder variant from Newfoundland. It causes early death in men.
+Truncating PKP2 variants are found in about 1 in 1,000 people or fewer. Missense variants are common in healthy people and hard to interpret.
+## H
+- Palpitations, fainting, or arrest during sport.
+- Type of sport, hours a week, years. Endurance matters most.
+- “Myocarditis”, chest pain with normal coronaries.
+- Breathlessness, ankle swelling (late).
+- Family sudden death, transplant, defibrillators.
+- Woolly hair and thick palms from infancy.
+## E
+| Sign | How to check |
+| Palms and soles | Thick, hard skin, above all at pressure points |
+| Hair | Tight, woolly from birth, unlike relatives |
+| Right heart failure | Raised neck veins, swollen ankles, large liver |
+| Rhythm | Frequent extra beats |
+Most people have no signs.
+## C
+### How criteria work
+The 2010 Task Force criteria, and the 2024 European update, combine six areas: imaging, tissue change on MRI or biopsy, repolarisation, depolarisation, arrhythmia, and family or gene. The update adds rules for left-sided and two-sided disease, and gives more weight to scar on MRI. Diagnosis of the left-sided form usually needs a gene result as well as scar.
+### Useful major findings
+- Regional right ventricular akinesia or bulging with a large or weak ventricle.
+- T-wave inversion in V1 to V3 or beyond after puberty.
+- Ventricular tachycardia with a left bundle branch block shape and a superior axis (negative in leads II, III and aVF).
+- Pathogenic variant, or a first-degree relative who meets criteria.
+## I
+- ECG, signal-averaged ECG where used, and 24-hour monitor (over 500 ectopics is a minor criterion).
+- MRI with contrast: right ventricle size and motion, scar pattern. A ring of scar in the left ventricle suggests DSP or FLNC.
+- Echocardiogram, exercise test.
+- R133 for the right-sided form, R132 for left-sided or mixed.
+- Biopsy only in unclear cases, such as sarcoidosis.
+- Post-mortem tissue (R138).
+## V
+- PKP2: right-sided, exercise-sensitive.
+- DSP truncating: left-sided scar; inflammation may be mistaken for myocarditis.
+- PLN p.Arg14del: low voltage, heart failure.
+- Two or more disease-causing variants: earlier, more severe.
+- Men have more arrhythmia than women with the same genotype. Exercise explains part of this.
+## X
+| Question | Figure, about |
+| Gene found in cases that meet criteria | 50 to 60% |
+| Relatives with the variant who develop signs | 30 to 50% in follow-up |
+| Death rate with modern care | Under 1% a year |
+| Arrhythmia after diagnosis, no past event | 5 to 10% a year in early years |
+An online calculator (arvcrisk.com) gives 5-year risk of ventricular arrhythmia. It uses age, sex, recent fainting, non-sustained tachycardia, ectopic count, T-wave inversion and right ventricular function. It works best for PKP2 and less well for DSP.
+## D
+- Right ventricular outflow tract tachycardia: normal heart and good outlook.
+- Cardiac sarcoidosis: heart block, lymph nodes, older onset.
+- Myocarditis.
+- Athlete’s heart: balanced enlargement, no scar.
+- Brugada syndrome.
+- Dilated cardiomyopathy.
+- Congenital heart disease that loads the right side, such as partial abnormal pulmonary veins.
+- Pulmonary hypertension.
+## N
+Four phases are described: hidden, electrical, structural, and heart failure. The first arrhythmia is usually between 20 and 50. It is rare before puberty, except with recessive or double variants. Sudden death may come in the hidden phase, above all in young athletes.
+## M
+### Exercise
+Stop competitive and endurance sport. Low to moderate activity, such as walking or gentle cycling, is advised. Carriers without signs should also avoid high-dose endurance exercise.
+### Rhythm
+- Beta blocker. Then flecainide with a beta blocker, sotalol or amiodarone.
+- Ablation, often from the outer surface too, to reduce shocks.
+- Defibrillator: after arrest or sustained tachycardia; otherwise by risk score and shared decision.
+### Heart failure
+Usual drugs, clot prevention, and transplant in a few.
+### Gene therapy
+Several PKP2 gene therapies are in early human trials after good results in mice. Outcomes are not yet known. They are not a reason to delay standard care.
+## G
+- Autosomal dominant with reduced, age-related penetrance. 1 in 2 to inherit.
+- Naxos (JUP) and Carvajal (DSP) syndromes are recessive.
+- Test relatives only for pathogenic or likely pathogenic variants.
+- Carriers: ECG, echocardiogram or MRI, and monitor every 1 to 3 years from about 10 to 12.
+- Relatives without the family variant can be discharged, if classification is secure.
+- No variant: screen first-degree relatives every 3 to 5 years.
+- Sports advice may change a career. Offer time and psychology.
+## P
+- Usually well tolerated. Risk is higher with poor function.
+- Continue beta blocker. Avoid amiodarone if possible.
+- PGT-M is available, but few request it.
+## Q
+? A cyclist of 24 collapses in a race. ECG shows T-wave inversion V1 to V4. MRI shows a bulging right ventricle. What gene leads?
+= PKP2. He must stop endurance sport and needs a defibrillator discussion.
+? A girl of 16 has had “myocarditis” three times. Her hair is woolly. What is likely?
+= DSP cardiomyopathy.
+? A PKP2 missense variant of uncertain significance is found. Can you test his sister?
+= Not for prediction. Screen her with ECG, imaging and monitor.
+? His brother carries the truncating variant and has normal tests. What advice?
+= Avoid endurance and competitive sport, have regular checks and report symptoms.
+? What makes sarcoidosis more likely?
+= High-grade heart block, lymph nodes, older age and no family history.
+## W
+- Fainting in an athlete needs urgent assessment.
+- Repeat myocarditis is a genetic question.
+- A normal echocardiogram does not exclude early disease.
+## S
+Cardiomyopathy UK, Cardiac Risk in the Young.
+## R
+- [Iezzi 2025: review of guidelines](https://doi.org/10.1093/ehjqcco/qcaf029)
+- [Corrado 2024: European diagnostic criteria](https://doi.org/10.1016/j.ijcard.2023.131447)
+- [GeneReviews: arrhythmogenic right ventricular cardiomyopathy](https://www.ncbi.nlm.nih.gov/books/NBK1131/)
+
+@facioscapulohumeral-dystrophy
+## K
+- Uneven weakness of face, shoulders and upper arms, then shins, belly and hips.
+- Cause: DUX4 switched on in muscle.
+- FSHD1 is a short D4Z4 repeat (1 to 10 units) on a permissive 4qA chromosome.
+- FSHD2 needs a SMCHD1 (or similar) variant and a permissive chromosome.
+- Sequencing panels miss FSHD1. Ask for the repeat test.
+## B
+Prevalence is about 1 in 8,000 to 20,000. It is one of the commonest muscular dystrophies. Mild cases are often missed. About 1 in 5 people who carry it have no complaints, though many of these have signs on examination.
+## T
+### One region, two routes
+Normally 11 to 100 D4Z4 units keep the end of chromosome 4q tightly packed and silent.
+| Type | What opens the region | Also needed |
+| FSHD1 (95%) | 1 to 10 units | 4qA end, which lets DUX4 message survive |
+| FSHD2 (5%) | SMCHD1, rarely DNMT3B or LRIF1 variant | 4qA, usually with 8 to 20 units |
+DUX4 is a gene for the early embryo. In muscle, bursts of it are toxic.
+### Testing traps
+- Chromosome 10q has a nearly identical repeat that is harmless.
+- A short repeat on 4qB does not cause disease.
+- Repeats of 7 to 10 units are found in 1 to 2% of healthy people. Interpret with the signs.
+- Mosaicism can hide the change.
+## H
+- Whistle, straw, balloons; sleeping with eyes partly open.
+- Reaching a high shelf, washing hair, throwing.
+- Tripping, foot slap, back arching, pain, fatigue.
+- Sudden drop in one arm’s strength.
+- Child: hearing, vision, delay, seizures.
+- Family with “funny shoulders” or a fixed smile.
+## E
+### Signs and how to check
+| Sign | How to check |
+| Eye closure | Squeeze shut: lashes stay visible |
+| Lower face | Puff cheeks, purse lips: air escapes |
+| Winged shoulder blade | Push arms forward against a wall; look from behind. Uneven |
+| High-riding shoulder blade | Lift arms sideways: the inner corner rises like a step |
+| Upper arm | Thin biceps and triceps, with fuller deltoid and forearm (“Popeye”) |
+| Beevor sign | Lying down, lift head: the navel moves up |
+| Shin weakness | Walk on heels |
+| Spine | Marked inward curve; stoop when walking |
+Uneven weakness is the rule. Eye movement, swallowing and heart are usually spared.
+## I
+- CK normal to 5 times raised.
+- R74: D4Z4 size and haplotype first. R345 for extended tests, including SMCHD1.
+- EMG and biopsy are rarely needed. Biopsy may show inflammation and mislead.
+- Muscle MRI in unclear cases.
+- Lung function in sitting and lying if weak trunk, wheelchair use or symptoms.
+- Hearing and dilated retinal examination in childhood-onset or 1 to 3 units.
+## V
+| Repeat units | Typical picture |
+| 1 to 3 | Often starts under 10; severe; hearing loss, retinal vessel disease |
+| 4 to 6 | Teens to 20s |
+| 7 to 10 | Milder, later, more people without signs |
+Size predicts groups, not individuals. SMCHD1 variants with a short repeat (9 to 10) cause more severe disease.
+## X
+| Question | Figure, about |
+| Signs by 20 | 90% of men, 70% of women in older series |
+| Wheelchair, some or all of the time | 20% |
+| New variant | 10 to 30% |
+| Of new cases, with mosaicism in patient or parent | Up to half |
+| Breathing support | 1 to 3% |
+| Chance for a child, FSHD1 parent | 1 in 2 |
+### FSHD2 risk
+The SMCHD1 variant and the permissive 4qA are inherited separately. A child of an affected parent may have a 1 in 2 chance of SMCHD1, but disease also needs a permissive 4qA of suitable length from either parent. Since many people have 4qA, risk for an individual may be about 1 in 4 to 1 in 2. The laboratory can refine this by testing both parents.
+## D
+- Limb girdle dystrophies, above all CAPN3 (winging without face).
+- Scapuloperoneal syndromes (MYH7, VCP, TRPV4).
+- Myotonic dystrophy: grip release, long face, droopy lids.
+- Late-onset Pompe disease: breathing first; treatable.
+- Myositis, inclusion body myositis.
+- Mitochondrial myopathy: eye movements.
+- Long thoracic nerve palsy, for one-sided winging.
+- Moebius syndrome, in infants.
+## N
+Onset is usually in the teens to 30s. Decline is slow, with long stable periods and sudden steps in one muscle. Pain and fatigue may be the worst symptoms. Life span is near normal. Childhood-onset disease often leads to wheelchair use and needs hearing and eye checks.
+## M
+### Now
+- Aerobic exercise and strength training are safe and reduce fatigue.
+- Ankle splints, core support, wheelchair for distance.
+- Shoulder blade fixation helps some with a strong deltoid.
+- Eye drops, and taping at night.
+- Pain plan, cognitive therapy, dietetic advice.
+- Hearing aids for children; retinal laser if vessels leak.
+- Heart checks only with symptoms. Lung function by risk.
+### Trials
+| Drug | Result |
+| Losmapimod | Phase 3 trial of 260 people: no benefit over 48 weeks (published 2026) |
+| Creatine, in children | Small trial: no clear benefit in motor function |
+| Delpacibart braxlosiran (del-brax) | Blocks DUX4. Early trials lowered a DUX4 blood marker and CK. Phase 3 results are expected in 2029 |
+| Steroids, salbutamol | No lasting benefit |
+UK patients can join the national FSHD registry for trials.
+## G
+- FSHD1: dominant, 1 in 2. Severity in a child cannot be predicted, even within one family.
+- Examine both parents. A “well” parent may be affected or mosaic.
+- A mosaic parent’s risk depends on germline share. Offer prenatal testing.
+- Predictive testing: adults, with preparation. Children only for clear benefit.
+- Explain a borderline repeat (8 to 10) with care.
+## P
+- CVS needs a specialist laboratory and plenty of DNA. Long-read or mapping methods are changing this.
+- PGT-M uses linked markers.
+- Weakness may worsen in pregnancy, and one in four or so do not fully recover. Plan lifting and shoulder care.
+- Forceps birth and low birthweight are a little more common.
+## Q
+? A man of 25 has uneven winging, cannot whistle and has foot drop. An exome is clear. Why?
+= Standard sequencing cannot measure D4Z4. Ask for R74.
+? The report says 8 units on 4qB. Does he have FSHD1?
+= No. The 4qB end is not permissive. Look for another cause.
+? A girl of 6 has severe facial weakness and 2 units. What two screening tests matter?
+= Hearing, and dilated retinal examination.
+? Her parents are clear in blood. What is the recurrence risk?
+= Low but not negligible, as mosaicism is common. Offer testing of a larger number of cells and prenatal testing.
+? Losmapimod looked promising. What happened?
+= The phase 3 trial showed no benefit. This shows why controlled trials are needed.
+## W
+- Orthopnoea or morning headache: check breathing at night.
+- A child with sudden visual loss may have Coats-like disease.
+- Do not start steroids because a biopsy shows inflammation.
+## S
+Muscular Dystrophy UK, FSHD Society.
+## R
+- [Voermans 2026: losmapimod trial](https://doi.org/10.1177/22143602261419558)
+- [GeneReviews: FSHD](https://www.ncbi.nlm.nih.gov/books/NBK1443/)
+
+@limb-girdle-muscular-dystrophies
+## K
+- Weak hips and shoulders, high CK, face mostly spared.
+- Over 30 genes. Names: R for recessive, D for dominant, then a number. These type names (R1, R9) are not Test Directory codes: the test is R82.
+- Know which types harm the heart and lungs.
+- Exclude Pompe disease, dystrophin and immune myositis: they need different treatment.
+- Ribitol for FKRP disease (R9) is the first drug approved for any limb girdle dystrophy, in the United States in November 2026.
+## B
+Together they affect about 1 in 20,000 to 40,000. In northern Europe, FKRP (R9), CAPN3 (R1), ANO5 (R12) and DYSF (R2) are commonest. The Newcastle national service gives expert UK diagnosis. In 2025, an international expert group gave a stepwise approach to genetic testing.
+## T
+### Where the proteins work
+| Place | Genes |
+| Muscle membrane complex | SGCA, SGCB, SGCG, SGCD (R3 to R6) |
+| Sugar coating of alpha-dystroglycan | FKRP (R9), POMT1, POMGNT1, FKTN, ISPD |
+| Membrane repair | DYSF (R2), ANO5 (R12) |
+| Enzyme | CAPN3 (R1, some D4) |
+| Protein handling and nucleus | DNAJB6 (D1), TNPO3 (D2) |
+| Sarcomere | TTN (R10), TCAP (R7) |
+### FKRP and ribitol
+FKRP adds ribitol-phosphate to alpha-dystroglycan. This sugar chain anchors muscle to its surroundings. Extra ribitol pushes a weak enzyme to work better. p.Leu276Ile is the common, milder European variant.
+## H
+- Age at first trouble; running, stairs, standing from the floor, lifting arms.
+- Tiptoe walking or calf pain (CAPN3, DYSF, ANO5).
+- Dark urine after exercise.
+- Breathlessness lying flat, morning headache, palpitations.
+- Statins. Relatedness. Family origin.
+- Trouble with past anaesthetics.
+## E
+| Sign | How to check |
+| Gowers sign | Rise from the floor without hands |
+| Hip pattern | Test hip flexion, extension and side lift separately |
+| Winged shoulder blades | Push on a wall; even on both sides in CAPN3 |
+| Calves | Large: FKRP, sarcoglycan. Wasted: DYSF, ANO5 |
+| Tiptoe | Cannot stand on tiptoe: DYSF, ANO5 |
+| Contractures | Achilles, elbows (CAPN3) |
+| Face and eyes | Normal; if weak, think again |
+| Breathing | Count aloud in one breath; watch the belly move inward |
+## I
+### Steps
+- CK: very high (over 10 to 50 times) in DYSF, ANO5, CAPN3, sarcoglycan and FKRP.
+- Blood spot for acid alpha-glucosidase (Pompe disease). Anti-HMGCR and other antibodies.
+- R82 panel with dosage. Check DMD in boys, men and women with raised CK.
+- Muscle MRI shows typical patterns. Biopsy with protein staining if genes are uncertain.
+- RNA from muscle can settle splice variants.
+- ECG, echocardiogram, lung function sitting and lying, at diagnosis.
+## V
+| Type | Onset | Heart | Lungs |
+| R1 CAPN3 | 8 to 15 | No | Late |
+| R2 DYSF | 15 to 25 | Rare | Rare |
+| R3 to R6 sarcoglycan | 3 to 15 | Yes | Yes |
+| R9 FKRP | Childhood to 40s | Yes, about half | Yes, even while walking |
+| R12 ANO5 | 20 to 50, mostly men | Uncommon | No |
+| D1 DNAJB6 | 20 to 60 | No | Rare |
+FKRP p.Leu276Ile on both copies: milder. One copy with a severe variant: earlier onset.
+## X
+### Risks
+| Situation | Risk |
+| Sibling, recessive | 1 in 4 |
+| Child of affected person, unrelated partner | Usually under 1 in 300 |
+| Child, first cousin partner untested | About 1 in 8 at most |
+| Dominant type | 1 in 2 |
+### Ribitol trial (FORTIFY, 2026)
+112 people with FKRP disease were randomised, two to ribitol for each one on placebo. At 12 months, in the 73 with full data, treated people walked 100 metres faster by 0.27 metres a second, and lung capacity was 4.9 points better. CK fell. Arm scores did not change. Diarrhoea was the main side effect. The trial continues to 36 months. It was run by the maker.
+## D
+- Becker muscular dystrophy and dystrophin carriers.
+- FSHD: uneven, face.
+- Pompe disease: breathing early.
+- Immune necrotising myopathy: faster, often after statins, treatable.
+- Myotonic dystrophy type 2: pain, stiffness, cataract.
+- SMA type 3: tremor, twitching, absent reflexes.
+- LMNA disease: elbow contractures and heart block.
+- Collagen VI disease: contractures with loose fingers.
+- Metabolic myopathy: episodes with exercise.
+## N
+Progress is slow in most. Sarcoglycan disease can look like Duchenne. Walking is lost at about 20 to 30 years after onset in CAPN3 and DYSF, and at variable ages in FKRP. In FKRP, heart failure or night breathing failure can appear while walking is still good. ANO5 may show only as high CK for years.
+## M
+### By type
+| Need | Who |
+| ECG and echocardiogram yearly or two-yearly | FKRP, sarcoglycan, LMNA, unknown type |
+| Lung function yearly | FKRP, sarcoglycan, wheelchair users |
+| Avoid steroids | DYSF: a trial showed harm |
+| Heart failure drugs early | FKRP, sarcoglycan |
+### All
+Physiotherapy, gentle to moderate exercise, splints, vitamin D, falls plan, aids, driving and work advice, vaccines, mood support. Give an anaesthetic alert: avoid suxamethonium.
+### New treatment
+- Ribitol (BBP-418): approved by the US regulator on 23 November 2026 for FKRP disease in people of 30 kg or more. Check UK licence and NHS access.
+- Gene therapy for sarcoglycan disease is in trials. Deaths from liver failure in people given a related viral vector led to US safety holds. Discuss trial risk openly.
+## G
+- State the gene, not only “limb girdle”.
+- For recessive types, offer partner testing when related, or from the same small community.
+- Test siblings by CK and gene if they have symptoms, or for FKRP where the heart could be affected or treatment is possible.
+- One variant in a recessive gene is not a diagnosis: carriers are common. Look for the second by dosage and RNA.
+- CAPN3: a few families have dominant disease.
+## P
+- PGT-M and CVS are possible; often discussed for sarcoglycan types.
+- Before pregnancy: heart and lung review in at-risk types.
+- About half report weaker muscles in pregnancy; some lasting loss. Assisted birth is more common.
+## Q
+? A woman of 28 with CK of 6,000 has been on steroids for “polymyositis” and is worse. She cannot tiptoe. Which gene?
+= DYSF. Stop the steroids safely, and test R82.
+? A man of 35 with FKRP disease still walks well but wakes with headaches. What do you check?
+= Night breathing: overnight oxygen and carbon dioxide, and lung capacity lying flat.
+? Only one CAPN3 variant is found. Is it the cause?
+= Not proven. Look for a second variant, check protein in muscle, and consider the rare dominant form.
+? What must be excluded before calling weak hips and high CK in a man a limb girdle dystrophy?
+= Becker muscular dystrophy, Pompe disease and immune necrotising myopathy.
+? How does ribitol work in FKRP disease?
+= It raises the raw material for a weakened enzyme, so more dystroglycan is properly coated.
+## W
+- Fast weakness over weeks to months suggests immune myositis.
+- Dark urine and severe pain: check for muscle breakdown and kidney injury.
+- Heart disease can come first in FKRP and sarcoglycan types.
+## S
+Muscular Dystrophy UK, Jain Foundation (DYSF), global FKRP registry.
+## R
+- [Mathews 2026: ribitol trial](https://doi.org/10.1002/ana.78407)
+- [Straub 2025: consensus on genetic diagnosis](https://doi.org/10.1212/WNL.0000000000214291)
+- [GeneReviews: limb girdle overview](https://www.ncbi.nlm.nih.gov/books/NBK1408/)
+
+@edwards-syndrome
+## K
+- Trisomy 18: growth restriction, clenched overlapping fingers, heart defects.
+- Most affected pregnancies end in loss. Survival has a wide range, and some children live for years.
+- Do not say “incompatible with life”. Give facts and individual plans.
+- Recurrence after free trisomy is about 1%, or the age risk if higher.
+- Mosaic and partial forms have a different outlook. Always get a karyotype.
+## B
+About 1 in 6,000 to 8,000 babies are born alive with trisomy 18. The number of pregnancies is several times higher. It is the second commonest autosomal trisomy at birth. More girls than boys are born alive, because male fetuses are lost more often.
+## T
+### Origin
+| Type | Share | Cause |
+| Free trisomy | Over 90% | Extra whole chromosome, mostly from a maternal meiosis II error |
+| Mosaic | About 5% | Mixed cells |
+| Partial 18q | About 2 to 3% | Usually an unbalanced translocation |
+Risk rises with the mother’s age. There is no single gene to explain all signs.
+### Mosaicism
+The share of trisomic cells in blood does not predict outcome. Some people with mosaicism have normal learning and are found only after recurrent loss or an affected child.
+## H
+- Screening result and which test. Gestation.
+- Growth, fluid, movement and scan findings.
+- Previous pregnancies, losses, and family translocation.
+- What the parents know, hope for and fear. Faith and cultural needs.
+- For an older child: feeding, breathing, seizures, growth and family life.
+## E
+### Baby
+| Sign | How to look |
+| Small, thin | Plot weight, length, head |
+| Prominent back of head | Side view |
+| Small mouth and jaw | Side view, open mouth |
+| Low-set, pointed ears | Compare with the eye line |
+| Clenched hand | Index finger lies over the third, and fifth over the fourth |
+| Short breastbone | Feel its length |
+| Rocker-bottom feet | Side view: curved sole, prominent heel |
+| Heart | Murmur, colour, pulses |
+| Belly wall | Exomphalos |
+| Tone | Low, then stiff |
+## I
+### Pregnancy
+CVS or amniocentesis with rapid trisomy test, then karyotype or array to check for a structural cause. Array alone finds the extra dose but may not show a translocation.
+### Newborn
+- Rapid test on blood (R26), with full karyotype.
+- Echocardiogram, brain and kidney scans if they will help care.
+- Airway review, feeding study, sleep study when goals include longer life.
+## V
+Full trisomy causes severe learning and physical disability in all long-term survivors. Mosaic trisomy ranges from the full picture to no signs. Partial trisomy depends on which part is extra.
+## X
+### Survival
+A 2025 study of all 503 babies born with trisomy 18 in Texas between 1999 and 2008 gave survival to age 10.
+| Group | Alive at 10 years |
+| All | 8.6% |
+| Full trisomy | 6.6% |
+| Mosaic or partial | 43.8% |
+### General figures for liveborn babies
+| Point | Alive, about |
+| 1 week | 50 to 60% |
+| 1 month | 35 to 40% |
+| 1 year | 10 to 13%, higher where intensive care and surgery are offered |
+These figures depend on the care chosen. They mix babies given comfort care with those given full treatment.
+### After a prenatal diagnosis at 12 weeks
+About 70% are lost before term without intervention. Losses are fewer later in pregnancy: about 65% from 18 weeks in one large study.
+### Recurrence
+| Finding | Risk |
+| Free trisomy, mother under 35 | About 1% for any trisomy |
+| Free trisomy, older mother | Her age risk |
+| New translocation | Under 1%, small mosaic risk |
+| Parent carries translocation | Depends on the segments; often 5 to 15% |
+## D
+- Fetal akinesia sequence (Pena-Shokeir): contractures, small lungs, normal chromosomes.
+- Distal arthrogryposis: clenched hands, normal growth and learning.
+- Trisomy 13: midline face, extra digits.
+- CHARGE syndrome.
+- Trisomy 9 mosaicism.
+- Smith-Lemli-Opitz syndrome.
+- Growth restriction from placental disease, for isolated small size.
+## N
+Causes of early death are central apnoea, heart failure, breathing problems and infection. Children who live beyond infancy make slow progress. They smile, know their family, and some sit, use a walker or signal choices. Most need tube feeding. Families often report good quality of life. Long-term risks include scoliosis, epilepsy, hearing loss, Wilms tumour and hepatoblastoma.
+## M
+### Principles
+- Use the baby’s name. Say “life-limiting”, not “incompatible with life”.
+- Offer three broad paths, which can change: comfort-focused care, selected treatments, or full treatment.
+- Involve children’s palliative care from the start, whatever path is chosen.
+- Write an advance care plan and share it with ambulance and emergency teams.
+### Heart surgery
+A 2023 US expert statement advises that decisions should not rest on the trisomy alone. Teams should weigh the heart defect, lungs, airway, other anomalies and family goals. Evidence is limited and selected. Japanese centres report longer survival after surgery for a hole in the heart, with many days in hospital.
+### Longer-term checks
+Feeding, breathing at night, seizures, hearing, eyes, spine, and kidneys. Abdominal ultrasound and AFP for tumours are offered by some teams: discuss benefit and burden.
+### Family
+Sibling support, respite, benefits, spiritual care, bereavement midwife and memory-making.
+## G
+- Explain that nothing the parents did caused it.
+- Parents’ chromosomes only if there is a structural change.
+- Relatives have no added risk with free trisomy.
+- Couples may hold different views. Allow time and see them again.
+## P
+### Screening and diagnosis
+- Combined test or NIPT (R445 in the NHS pathway). NIPT detects about 95 to 97%. Its positive predictive value varies with age, and is often 60 to 90%. Confirm before decisions.
+- Scan signs: thick nuchal fluid, exomphalos, choroid plexus cysts, clenched hands, heart defect, strawberry-shaped head, single umbilical artery, small size.
+- A single choroid plexus cyst with a normal scan and low screening chance does not need testing.
+### Options
+End the pregnancy; or continue, with a birth plan, monitoring choices, place of birth, resuscitation decisions and feeding plan. Support both equally.
+## Q
+? A couple ask if their baby with trisomy 18 “will definitely die at birth”. What do you say?
+= Many babies die before birth or in the first weeks. About 1 in 10 liveborn babies reach 1 year, and more with intensive care. We cannot say for one baby, and we will plan with you.
+? QF-PCR shows trisomy 18. Why also do a karyotype?
+= To find a translocation, which could change recurrence for the parents and relatives.
+? Scan shows clenched hands, no movement and normal chromosomes. What next?
+= Think of fetal akinesia. Offer fetal sequencing (R21) and check maternal antibodies.
+? A 2-year-old girl with trisomy 18 has a growing belly. What must be excluded?
+= Hepatoblastoma or Wilms tumour.
+? A woman’s blood shows 5% trisomy 18 cells after an affected child. What does it mean?
+= She may have mosaicism, including in eggs. Offer invasive testing or PGT in future pregnancies.
+## W
+- Do not quote one survival figure without saying whose babies it describes.
+- Agree an emergency plan before discharge.
+- Check that a NIPT “high chance” is confirmed before any irreversible step.
+## S
+SOFT UK, Antenatal Results and Choices, Sands, Together for Short Lives.
+## R
+- [Ludorf 2025: survival to age 10](https://doi.org/10.1001/jamanetworkopen.2025.29885)
+- [St Louis 2024: heart surgery statement](https://doi.org/10.1016/j.jtcvs.2023.11.054)
+
+@silver-russell-syndrome
+## K
+- Small before and after birth, head size spared, feeding difficulty, low glucose, and often uneven sides.
+- Causes: loss of methylation at 11p15 (IC1) or two maternal copies of chromosome 7.
+- Prevent fasting. Low glucose can harm.
+- Avoid overfeeding. Fast weight gain brings early puberty and later metabolic disease.
+- A new international consensus was published in September 2026. It bases the diagnosis mainly on molecular tests.
+## B
+Estimates range from 1 in 30,000 to 100,000. It is commoner after assisted conception, though the absolute risk is small. It is a mirror image of Beckwith-Wiedemann syndrome at the molecular level.
+## T
+### Growth balance at 11p15
+| Region | Normal | In Silver-Russell syndrome |
+| IC1 (H19 and IGF2) | Methylated on the father’s copy, so IGF2 is on | Methylation lost: IGF2 falls, H19 rises |
+| IC2 (KCNQ1OT1 and CDKN1C) | Methylated on the mother’s copy | Usually normal |
+### Causes
+| Cause | Share, about |
+| IC1 loss of methylation | 30 to 60% |
+| Maternal UPD7 | 5 to 10% |
+| Maternal duplication of 11p15 | 1 to 2% |
+| IGF2 variant (from the father), CDKN1C gain of function (from the mother) | Rare |
+| HMGA2, PLAG1 | Rare, dominant |
+| Maternal UPD11, usually mosaic | Rare |
+| No cause found | Up to 40% of those referred |
+Loss of methylation is mosaic. Blood can be normal while cheek or skin cells show it. Some people have loss at several imprinted sites. Their mothers may carry variants in genes such as NLRP5.
+## H
+- Birthweight, length and head size with gestation. Placenta.
+- Fertility treatment.
+- Slow feeds, vomiting, no hunger, tube feeding.
+- Sweating at night, waking pale, or fits when unwell (low glucose).
+- Speech, motor skills, attention, autism signs.
+- Age at first body odour or pubic hair.
+- Adult: muscle strength, weight, blood pressure, glucose, gut symptoms, mood.
+## E
+| Sign | How to check |
+| Large-looking head | Plot head, height and weight together |
+| Prominent forehead | Side view at 1 to 3 years: forehead beyond the face line |
+| Triangular face, small chin | Front view |
+| Uneven limbs | Block under the short side until hips are level; compare arms |
+| Curved little finger | Palm view |
+| Thin, low muscle | Upper arm and thigh |
+| Late soft spot closure | Feel |
+| Genitals | Undescended testes, hypospadias |
+| Womb and vagina | MRKH-type anomaly in some girls |
+## C
+### Netchine-Harbison score
+Count one point for each:
+| Item | Definition |
+| Small at birth | Weight or length 2 SD or more below the mean |
+| Slow growth | Height 2 SD or more below the mean at 24 months |
+| Relatively large head at birth | At least 1.5 SD above birth weight or length |
+| Prominent forehead | Side view, 1 to 3 years |
+| Uneven body | Leg difference 0.5 cm or more, or arm difference, or two other uneven parts |
+| Feeding difficulty or low BMI | BMI 2 SD or more below the mean at 24 months, or tube or appetite drug |
+Four or more: do molecular tests. The score guides testing. Under the 2016 consensus, a strong score alone could give a clinical diagnosis. The 2026 consensus asks for stricter, mainly molecular, criteria: maternal UPD7, or IC1 loss of methylation at 11p15 from any mechanism. People with other growth genes should be named by gene.
+## I
+- R452: methylation and copy number at 11p15 and chromosome 7. It also covers Temple syndrome (14q32).
+- If blood is clear and the score is 4 or more: cheek swab or skin.
+- Array. Then gene panel for IGF2, CDKN1C, HMGA2, PLAG1 and other short stature genes.
+- Fasting glucose and ketones, safely supervised. Urine ketones at home.
+- Bone age, IGF-1 (often high for the level of growth in 11p15 change), hormones by age.
+- Hips, spine, kidney scan if signs.
+## V
+| Feature | 11p15 loss | Maternal UPD7 |
+| Birth size | Smaller | Less small |
+| Asymmetry | Common | Rare |
+| Typical face, curved finger | Clearer | Milder |
+| Speech delay, autism | Less | More |
+| Myoclonus-dystonia (SGCE) | No | In some |
+| Early central puberty | Some | More |
+## X
+### Growth
+Untreated adult height averages about 3 SD below the mean: about 151 cm in men and 140 cm in women.
+### Recurrence
+| Finding | Risk |
+| IC1 loss, no DNA change | Under 1% |
+| Copy number or IC1 deletion | Up to 1 in 2, by parent of origin |
+| Maternal UPD7, parents’ chromosomes normal | Under 1% |
+| Father carries IGF2 variant | 1 in 2 |
+| Mother carries CDKN1C variant | 1 in 2 |
+| HMGA2, PLAG1 | 1 in 2 from either parent |
+## D
+- Temple syndrome: low tone, early puberty, 14q32.
+- 3-M syndrome: thin bones, prominent heels, normal head.
+- SHORT syndrome (PIK3R1): lipodystrophy, deep-set eyes.
+- Bloom, Nijmegen and Fanconi conditions: small head; avoid growth hormone and radiation.
+- IGF1R loss: small head.
+- Mulibrey nanism: heart and liver, yellow eye dots.
+- 12q14 deletion.
+- SHOX deficiency.
+- Placental growth restriction without syndrome.
+- Fetal alcohol spectrum disorder.
+## N
+Feeding is hardest in the first 2 to 5 years. Low glucose is most likely in the same period, with fasting or illness. Height runs below the third centile. Hormones of early puberty start early and speed bone age. In adults, UK and other studies show less muscle, more fat, and raised risk of high blood pressure, glucose problems and raised lipids, above all with fast childhood weight gain. Most adults live independently.
+## M
+### Feeding and glucose
+- Aim for slow, steady weight gain, not a normal BMI centile.
+- Treat reflux and constipation. Cyproheptadine is used by some teams. Tube feeding if needed.
+- Bedtime snack with slow-release starch in at-risk children. Never fast before surgery without a glucose drip.
+- Emergency letter: give glucose early in illness.
+### Growth and puberty
+- Growth hormone improves height, muscle and glucose stability. Start by specialist plan.
+- Watch adrenarche. Puberty blockers for 2 or more years may protect height in some.
+- Bone age checks.
+### Other
+Shoe raise or leg surgery for unequal legs, spine checks, orthodontics, speech therapy, learning and mental health support.
+### Adults
+Healthy weight, strength exercise, blood pressure, HbA1c, lipids and liver checks. Plan transfer to adult care. The 2026 consensus stresses lifelong follow-up.
+## G
+- Most cases are chance events. Reassure about siblings when the mechanism is clear.
+- Ask the laboratory for the mechanism, not just “abnormal methylation”.
+- Adults with IC1 loss have a low risk to children.
+- For IGF2 and CDKN1C, draw the parent of origin.
+- If several imprinted sites are affected, consider testing the mother’s maternal-effect genes.
+## P
+- Scan: growth restriction with relatively normal head, small placenta in some.
+- Prenatal methylation tests can give false results. Use expert centres.
+- PGT applies only to known DNA changes.
+- At birth: glucose checks and early feeding plan.
+## Q
+? A 2-year-old scores 5 on Netchine-Harbison, but blood methylation is normal. What next?
+= Test a cheek swab, then array and gene testing. Loss of methylation is mosaic.
+? The family is urged to “fatten her up”. What do you advise?
+= Aim for slow gain. Rapid weight gain brings insulin resistance and early puberty.
+? He needs dental surgery. What is the key risk?
+= Low glucose from fasting. Admit for a glucose drip and put him first on the list.
+? UPD7 is found in a boy with jerks and dystonia. Which gene explains the movement?
+= SGCE, which is imprinted and has no active paternal copy here.
+? A girl with small size also has a small head and sun rash. Should you start growth hormone?
+= No. First exclude Bloom syndrome and other DNA repair disorders.
+## W
+- Night sweats or morning fits: check glucose.
+- A small head argues against the diagnosis.
+- Early body odour needs an endocrine review.
+## S
+Child Growth Foundation, The MAGIC Foundation.
+## R
+- [Wakeling 2026: second international consensus](https://doi.org/10.1038/s41574-026-01303-3)
+- [Lokulo-Sodipe 2024: adults with Silver-Russell syndrome](https://doi.org/10.1210/clinem/dgae074)
+- [GeneReviews: Silver-Russell syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1324/)
+
+@sotos-syndrome
+## K
+- Overgrowth, large head, typical face and learning difficulty.
+- NSD1: variant, or 5q35 deletion. Over 95% are new.
+- The face is clearest from 1 to 6 years.
+- Tumour risk is low, about 3%. Routine tumour screening is not advised.
+- Adult height is often near the upper normal range.
+## B
+Incidence is about 1 in 10,000 to 15,000. In Europe, most have small NSD1 variants. In Japan, about half have a 5q35 deletion, because of local repeat structure. It is the commonest overgrowth syndrome with learning disability in many clinics.
+## T
+### Histone writer
+NSD1 adds methyl marks (H3K36) that guide where DNA is methylated. Losing one copy lowers methylation across the genome. This gives a very clear blood signature, used to classify variants.
+### Variants
+| Type | Share in Europe | Test |
+| Truncating or missense NSD1 | 80 to 85% | Sequencing |
+| 5q35 microdeletion | 10 to 15% | Array |
+| Part-gene deletion | About 5% | Dosage |
+Harmful missense changes lie in the working domains. Others are often harmless. This is why the position of a missense change matters as much as its rarity.
+### Why overgrowth?
+The lost marks change the activity of many growth and brain genes at once. Several overgrowth syndromes (NSD1, EZH2, DNMT3A) act on the same system of chemical marks. That is why their features overlap, and why a blood methylation signature can tell them apart.
+## H
+- Birth length and head size, jaundice, feeding, low tone.
+- First steps and words. Clumsiness.
+- Autism signs, attention, anxiety, tantrums, sleep.
+- Seizures, with or without fever.
+- Heart, kidney, constipation, ear infections.
+- Parents’ height, head size, school history and childhood photographs.
+## E
+| Sign | How to look |
+| Broad, high forehead | Front view |
+| Thin hair at front and temples | Front view |
+| Long, narrow face with pointed chin | Front view; longer with age |
+| Down-slanting eyes | Line between corners |
+| Red cheeks | Good light |
+| Large hands and feet | Measure |
+| Height and head | Plot with parents’ height |
+| Loose joints, flat feet | Standing |
+| Spine | Bend forward |
+| Heart and blood pressure | Every visit |
+| Nails and teeth | Early teeth eruption |
+Measure head and height. Do not judge by eye.
+## C
+### Cardinal features
+Three are present in at least 90%: typical face, learning disability, and overgrowth (height or head 2 SD or more above the mean in childhood). Major features (15% or more) include advanced bone age, heart defects, seizures, scoliosis, kidney anomalies, loose joints and behaviour problems. Gene testing confirms.
+## I
+- R27, or array (R28) for deletion.
+- Methylation signature (R431) for uncertain variants.
+- Echocardiogram, blood pressure, kidney ultrasound at diagnosis.
+- Hearing, eye and spine review. EEG if seizures.
+- Bone age adds little.
+## V
+| Feature | NSD1 variant | 5q35 deletion |
+| Overgrowth | More | Less |
+| Learning disability | Mild to moderate | Often more severe |
+| Heart and kidney anomaly | Less | More |
+There is no close link between a given variant and severity. Relatives with one variant may differ.
+Tell families that a gene result confirms the cause, but cannot forecast school needs. Early progress in the first few years is a better guide.
+## X
+| Problem | Frequency, about |
+| Learning disability, any | 97% |
+| Behaviour problems, autism traits | Most |
+| Advanced bone age | 75 to 80% |
+| Scoliosis | 30% |
+| Seizures | 25% |
+| Heart defect | 20% |
+| Kidney anomaly | 15% |
+| Tumour | 2 to 3% |
+A 2026 national study of 42 people with Sotos syndrome in Türkiye found 38 NSD1 variants, 23 of them new, and three deletions.
+### Recurrence
+| Finding | Risk |
+| Parents clear | Under 1% |
+| Affected parent | 1 in 2 |
+## D
+| Condition | Gene | Difference |
+| Weaver syndrome | EZH2 | Round face, soft doughy skin, bent fingers |
+| Malan syndrome | NFIX | Long face, eye problems, anxiety, slim build |
+| Tatton-Brown-Rahman syndrome | DNMT3A | Heavy brows, weight gain, blood cancer risk |
+| Beckwith-Wiedemann syndrome | 11p15 | Large tongue, exomphalos |
+| Simpson-Golabi-Behmel syndrome | GPC3 | Boys, coarse face, extra nipples |
+| PTEN syndrome | PTEN | Very large head, skin signs |
+| Fragile X syndrome | FMR1 | Large ears, normal height |
+| Luscan-Lumish and CHD8 disorders | SETD2, CHD8 | Large head, autism |
+| Marfan syndrome | FBN1 | Eyes and aorta |
+## N
+Babies are long with a large head. Growth is fast in the first years, then slows towards normal. Adult height is often between the 50th and 98th centile, though some are very tall. Low tone improves. Many attend mainstream school with help, and some have severe disability. Speech understanding is often better than expression. Anxiety and anger may persist. Adults may develop contractures, tremor, lymphoedema and aortic dilatation in a few reports. Life span is thought to be near normal.
+## M
+### Check list
+| Age | Focus |
+| Newborn | Jaundice, glucose, feeding, heart |
+| Preschool | Development, hearing, seizures, spine |
+| School | Learning plan, behaviour, spine, blood pressure |
+| Adult | Mental health, work, blood pressure, heart, bones, teeth |
+### Behaviour
+Clear routines, preparation for change, visual aids and autism services. Adults may look older than they are: explain this to school, so that expectations match age.
+### Tumours
+Sacrococcygeal teratoma, neuroblastoma, and leukaemia are reported. Yield is too low for scans. Investigate symptoms quickly.
+### Growth
+Reducing final height with hormones or surgery is rarely needed.
+## G
+- Dominant, nearly always new. Older fathers are linked to some new variants.
+- Affected parents are usually recognisable. If parents look unaffected, testing is still useful.
+- Mosaic parents are very rare.
+- Offer young adults advice on the 1 in 2 chance.
+- Say that size is not strength: loose, low-tone children tire easily.
+## P
+- CVS or PGT-M with a known variant.
+- Scan signs are vague: large head, wide ventricles, extra fluid.
+- Birth: large baby planning. Watch for low glucose and jaundice.
+## Q
+? A boy of 3 is tall with a long head, red cheeks, pointed chin and speech delay. Which gene?
+= NSD1. Request R27 and array.
+? His NSD1 missense variant is uncertain. What test can settle it?
+= The blood methylation signature, with parents’ testing.
+? Parents ask for yearly scans for cancer. What do you say?
+= Risk is about 3% and tumours vary, so screening is not advised. Come early with lumps, limps, pain or bruising.
+? A tall girl with delay has heavy, straight brows and weight gain. Which gene?
+= DNMT3A, Tatton-Brown-Rahman syndrome.
+? Will he be a giant?
+= Usually not. Growth slows, and most adults are within or just above the usual range.
+## W
+- New limp, belly mass or bruising needs prompt review.
+- Large head with vomiting or loss of skills needs imaging, not reassurance.
+- Do not expect behaviour to match apparent age.
+## S
+Child Growth Foundation, Unique.
+## R
+- [Uzman 2026: national cohort](https://doi.org/10.1111/cge.70225)
+- [GeneReviews: Sotos syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1479/)
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [head, ...parts] = x.trim().split(/\n## /), b = BOOK.find(e => e.id === head.slice(1).trim());
   if (!b) throw Error('No reference entry ' + head);

@@ -66,7 +66,7 @@ for (const b of C.BOOK) {
 }
 console.log(C.BOOK.length + ' reference entries');
 const full = C.BOOK.filter(b => b.full);
-for (const b of full) { const k = b.full.map(p => p[0]), need = b.kind === 'c' ? 'BHEIDNMGPS' : 'BHEDIGW'; ok(new Set(k).size === k.length && [...need].every(x => k.includes(x)), 'chapter sections ' + b.id); const cs = JSON.stringify(b.full).match(/\bR\d{2,3}\b/g) || []; ok(cs.every(c => C.CODE_NAMES[c] || UNLISTED.includes(c)), 'chapter codes ' + b.id + ' ' + cs.filter(c => !C.CODE_NAMES[c])); }
+for (const b of full) { const k = b.full.map(p => p[0]), need = b.kind === 'c' ? 'BHEIDNMGPS' : 'BHEDIGW'; ok(new Set(k).size === k.length && [...need].every(x => k.includes(x)), 'chapter sections ' + b.id); const cs = JSON.stringify(b.full).match(/\bR\d{2,3}\b/g) || []; ok(cs.every(c => C.CODE_NAMES[c] || +c.slice(1) <= 12 || UNLISTED.includes(c)), 'chapter codes ' + b.id + ' ' + cs.filter(c => !C.CODE_NAMES[c])); }
 ok(C.BOOK.every(b => b.full), 'every entry has a full chapter');
 { const f = C.GLOSSARY.flatMap(g => g.forms), all = JSON.stringify([C.BOOK, C.TOPICS, C.PAPERLIST]).toLowerCase(), dup = f.filter((x, i) => f.indexOf(x) !== i);
   ok(!dup.length, 'glossary duplicates ' + dup); ok(new Set(C.GLOSSARY.map(g => g.id)).size === C.GLOSSARY.length, 'glossary ids'); ok(C.GLOSSARY.every(g => g.text.length > 30 && /[.]$/.test(g.text)), 'glossary text');
@@ -87,8 +87,8 @@ console.log(full.length + ' full chapters');
   ok(got('Marfan, VHL and FH disease', 'x') === 'marfan-syndrome,von-hippel-lindau-syndrome,hlrcc-fh-tumour-syndrome', 'condition links by short name');
   ok(got('oculopharyngeal muscular dystrophy, X (cataract), Marfan syndrome', 'marfan-syndrome') === '', 'condition links avoid false matches');
   console.log(C.BOOK.reduce((a, b) => a + (got((b.full.find(p => p[0] === 'D') || ['', ''])[1].replace(/<[^>]+>/g, ' '), b.id).split(',').filter(Boolean).length), 0) + ' condition links in differentials'); }
-// Every R code in the text needs a name, because the site links only named codes to the Explorer. R9 is a muscular dystrophy type (LGMD R9).
-for (const f of files.filter(f => f !== 'codes')) for (const m of fs.readFileSync(dir + f + '.js', 'utf8').matchAll(/\bR\d{1,3}\b/g)) if (m[0] !== 'R9') ok(C.CODE_NAMES[m[0]], 'R code ' + m[0] + ' in ' + f);
+// Every R code in the text needs a name, because the site links only named codes to the Explorer. R1 to R12 are limb girdle muscular dystrophy types (LGMD R9); the directory has no such codes.
+for (const f of files.filter(f => f !== 'codes')) for (const m of fs.readFileSync(dir + f + '.js', 'utf8').matchAll(/\bR\d{1,3}\b/g)) if (+m[0].slice(1) > 12) ok(C.CODE_NAMES[m[0]], 'R code ' + m[0] + ' in ' + f);
 for (const x of C.CONSENSUS) ok(x.links.every(l => l.startsWith('ref-') ? C.BOOK.some(b => 'ref-' + b.id === l) : C.TOPICS.some(t => 'topic-' + t.id === l)) && /^https:\/\/(doi\.org\/10\.|www\.bsgm\.org\.uk\/)/.test(x.url) && (!x.rows || x.rows.every(r => r.length === 2)) && x.agreed.length && x.use && ['paper', 'abstract', 'geneRoute', 'title'].includes(x.basis), 'consensus ' + x.title);
 console.log(C.CONSENSUS.length + ' consensus statements');
 ok(C.EURO.length === 24, 'European syllabus has 24 groups');

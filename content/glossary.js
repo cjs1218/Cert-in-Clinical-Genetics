@@ -137,7 +137,7 @@ phenocopy; phenocopies = A person whose condition looks like the family’s but 
 phenotype; phenotypes = What can be seen or measured in a person, such as features, symptoms and test results.
 pleiotropy; pleiotropic = One gene affecting several body systems.
 plexiform; plexiform neurofibroma; plexiform neurofibromas = A nerve sheath tumour that spreads along several nerve branches. Some later become malignant.
-polygenic; polygenic score; polygenic risk score = A score that adds up many small-effect variants. It shifts risk up or down but rarely gives a diagnosis.
+polygenic; polygenic score; polygenic scores; polygenic risk score = A score that adds up many small-effect variants. It shifts risk up or down but rarely gives a diagnosis.
 polyhydramnios = Too much fluid around the baby. It can mean the baby is not swallowing well.
 population risk = The chance of a condition in the general public, used for comparison.
 posterior risk; posterior probability = The updated risk after adding new information in a Bayes calculation.
@@ -242,6 +242,12 @@ volvulus = a twisted bowel that cuts off its blood supply. It is an emergency.
 malrotation = the bowel did not turn into its usual position before birth.
 philtrum = the groove between the nose and upper lip.
 defibrillator = a device that shocks the heart out of a dangerous rhythm.
+ajmaline test = a hospital drug test that can reveal the Brugada ECG pattern.
+ectopic beat; ectopic beats; ectopics = extra heartbeats that come early.
+desmosome; desmosomes = the rivets that hold heart and skin cells together.
+winged scapula; winging = a shoulder blade that sticks out because the muscles holding it are weak.
+advance care plan = a written record of wishes and treatment choices for future illness.
+adrenarche = early hormone changes that cause body odour and pubic hair before puberty.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
