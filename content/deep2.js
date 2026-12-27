@@ -9434,4 +9434,1045 @@ Retina UK, Macular Society, RNIB.
 - [Liang 2026: gene therapy trial](https://doi.org/10.1056/NEJMoa2515953)
 - [Hensman 2026: acetazolamide trial](https://doi.org/10.1111/ceo.70146)
 - [GeneReviews: X-linked retinoschisis](https://www.ncbi.nlm.nih.gov/books/NBK1222/)
+
+@choroideremia-and-chorioretinal-degeneration
+## K
+- A boy or man with night blindness, shrinking side vision, and pale patches in the retina.
+- CHM gene, X-linked. All his daughters are carriers. His sons are clear.
+- Central sight often lasts into the 50s.
+- Look at the mother’s retina: patchy pigment supports the diagnosis.
+- Gyrate atrophy looks similar but is recessive and partly treatable. Test plasma ornithine.
+- Gene therapy trials have not proved a clear overall benefit so far.
+## B
+Choroideremia affects about 1 in 50,000 males. It causes about 4% of blindness from retinal disease, and is often mislabelled as retinitis pigmentosa. Gyrate atrophy is far rarer, with a few hundred people reported, and is commonest in Finland.
+## T
+### Choroideremia
+CHM makes REP1. This escort protein helps to attach a fatty tag to Rab proteins, which direct traffic inside cells. Other tissues can use a similar protein, CHML. The retina needs REP1, so only the eye is affected. The pigment layer, the light cells and the choroid (blood vessel layer) all waste away.
+### Gyrate atrophy
+OAT breaks down ornithine, with vitamin B6 as helper. Without it, ornithine rises 10 to 20 times and creatine falls. The pigment layer is damaged, and muscle and brain are affected mildly.
+### Pattern to remember
+| Point | Choroideremia | Gyrate atrophy |
+| Inheritance | X-linked | Recessive |
+| Edge of the pale areas | Irregular, central island | Scalloped, round |
+| Short sight | Mild | High |
+| Cataract | Some | Nearly all by 20 |
+| Blood test | Normal | High ornithine |
+## H
+- When did he first struggle in the dark? Cinemas, camping, stairs?
+- Bumping into people, missing a kerb.
+- Glasses: strength and age.
+- Cataract surgery when young.
+- Male relatives through the mother with “retinitis pigmentosa”.
+- Women in the family with later sight trouble.
+- Hearing loss, delay, cleft, obesity: a larger Xq21 deletion.
+- Muscle weakness, related parents (gyrate atrophy).
+- Driving, job, falls, mood.
+## E
+| Site | Look for |
+| Mid-side retina | Pale areas with large vessels showing |
+| Centre | An island of surviving tissue |
+| Pigment clumps | Few, unlike retinitis pigmentosa |
+| Disc and vessels | Near normal until late |
+| Lens | Cataract at the back of the lens |
+| Carrier | Fine patchy pigment, mostly to the sides |
+In a carrier, autofluorescence shows a speckled pattern. This is often clear when the ordinary view looks normal.
+## I
+- Autofluorescence and OCT: measure the island over time.
+- Visual fields. Electroretinogram: rods first, then cones.
+- R32 or R33. Ask that CHM dosage is included, as deletions are found in about a quarter.
+- RNA test or REP1 protein in blood cells for a variant of unknown meaning.
+- Plasma ornithine in every patient without a CHM variant, in all women with this picture, and with high short sight.
+- R28 microarray for delay or deafness.
+### Reading the result
+Nearly all harmful CHM variants destroy the protein. So be careful with a missense change. Look at male relatives’ eyes and ask for the protein test.
+## V
+No clear link between variant and severity in choroideremia. Brothers can differ by a decade or more. In gyrate atrophy, a few people respond to vitamin B6. This depends on the variant, for example p.Val332Met.
+## X
+| Stage in choroideremia | Usual age |
+| Night blindness | First or second decade |
+| Loss of side vision | 20s to 40s |
+| Fall in central sight | After 50 for many |
+| Carrier with symptoms | Minority, usually after 40; some are severe |
+### Gene therapy: pooled results in 2026
+Seven trials with 377 eyes were combined. Sharpness was a little better in treated eyes, but the difference could be chance. Light sensitivity did not change. Trials varied widely in dose and stage. One reading is that sharp sight changes too slowly for a one or two year trial.
+### Worked example: a carrier’s chance
+A woman’s brother and her mother’s brother both have choroideremia. Her mother is a certain carrier, so she has a 1 in 2 chance. Her retina looks normal on autofluorescence at 35. Suppose 90% of carriers show changes by then.
+0.5 × 0.10 ÷ (0.5 × 0.10 + 0.5) = 9%. Each son’s risk before testing: about 4.5%. A DNA test gives the answer.
+### Children of an affected man
+| Child | Risk |
+| Daughter | Carrier, certain |
+| Son | Not affected |
+| Daughter’s son | 1 in 2 |
+## D
+| Condition | Tells it apart |
+| X-linked retinitis pigmentosa (RPGR) | Pigment clumps, earlier central loss, golden sheen in carriers |
+| RPE65, dominant p.Asp477Gly | Looks like choroideremia; both sexes |
+| Gyrate atrophy | Ornithine |
+| Late retinitis pigmentosa | Pigment, thin vessels |
+| Bietti crystalline disease (CYP4V2) | Crystals, East Asian families |
+| Kearns-Sayre | Droopy lids, heart block |
+| Thioridazine damage | Drug history |
+| Ocular albinism carrier | Streaks of pigment, sight normal |
+## N
+Life span is normal. Many men read and work into their 50s with a small central field. This can confuse others, as a man may read a phone but need a cane. In gyrate atrophy, most are legally blind by 40 to 60.
+## M
+| Need | Plan |
+| Eye clinic | Yearly: field, lens, macular cysts |
+| Cataract | Surgery helps, even late |
+| Glare | Tinted lenses |
+| Mobility | Training early; torch, contrast, cane |
+| Driving | Tell the DVLA at diagnosis; field rules apply |
+| Work | Access to Work, sight support officer |
+| Mood | Ask; offer peer contact |
+| Diet supplements | No proven benefit |
+| Trials | Register; ask about eligibility early |
+### Gyrate atrophy
+- Metabolic team. Trial of vitamin B6 for some weeks with ornithine checks.
+- Low arginine (low protein) diet. It lowers ornithine, and may slow loss if started young. It is hard to keep.
+- Creatine may help muscle.
+## G
+- X-linked recessive, but carriers are not always symptom-free. Say so.
+- “Your sight will narrow slowly. Many men keep central sight for decades. We can plan ahead.”
+- Every daughter of an affected man carries it. Tell her when she can understand, and before she plans a family.
+- Offer carrier women an eye test at diagnosis, and again if they notice changes.
+- Boys at risk: an eye test by school age. DNA testing of a well boy needs careful thought, as there is no treatment yet. But glasses, safety and career plans can benefit.
+- Gyrate atrophy: 1 in 4. Test siblings’ ornithine early, as diet is best begun young.
+## P
+- Known variant: fetal sexing, then CVS, or PGT-M.
+- Few request it for a condition of adult sight loss. Offer facts without pressure.
+- Pregnancy does not speed up the disease.
+- Women with gyrate atrophy need a metabolic plan for pregnancy.
+## Q
+? A man of 28 has night blindness and pale retinal patches, with few pigment clumps. Which gene, and what is the risk to his daughters?
+= CHM. All daughters will be carriers.
+? A woman of 20 has the same look, with high short sight and cataracts. What blood test?
+= Plasma ornithine, for gyrate atrophy.
+? A boy with choroideremia is also deaf with delay. What test?
+= Microarray, for an Xq21 deletion.
+? Which RPE65 variant can mimic it?
+= The dominant p.Asp477Gly.
+? What did pooled gene therapy trials show by 2026?
+= No certain overall gain in sharpness or light sensitivity.
+## W
+- Sudden fall in central sight: look for a treatable cause, such as macular cysts, new vessels or cataract.
+- Flashes or a curtain: same-day eye review.
+- Falls or driving worries: act now, not at the next yearly visit.
+## S
+Retina UK, Choroideremia Research Foundation, RNIB, Metabolic Support UK.
+## R
+- [Redruello-Guerrero 2026: pooled gene therapy trials](https://doi.org/10.1007/s00417-026-07326-w)
+- [GeneReviews: choroideremia](https://www.ncbi.nlm.nih.gov/books/NBK1337/)
+
+@oculocutaneous-albinism
+## K
+- Low melanin in skin, hair and eyes, or in the eyes alone.
+- The eye signs define it: wobbling eyes, a flat fovea, a see-through iris and crossed nerve wiring.
+- Hair and skin colour vary from white to near normal. Compare with the family.
+- Always ask about bruising, infections, bowel and lungs. A syndrome changes care.
+- Babies may not fix or follow at first. Most do so by 3 to 6 months.
+- Sun protection for life prevents most skin cancer.
+- Say “person with albinism”.
+## B
+About 1 in 17,000 worldwide. In parts of Africa it is about 1 in 1,000 to 5,000. About 1 in 70 people carry a variant. Ocular albinism affects about 1 in 50,000 males.
+## T
+Melanin is made in small bags called melanosomes. In the developing eye, it also guides nerve fibres and the shape of the fovea. If it is low, too many fibres cross to the other side of the brain.
+| Type | Gene | Notes |
+| OCA1 | TYR | White hair at birth; 1A none, 1B some pigment later |
+| OCA2 | OCA2 | Commonest worldwide; common in Africa |
+| OCA3 | TYRP1 | Reddish-brown, southern Africa |
+| OCA4 | SLC45A2 | Like OCA2; common in Japan |
+| OCA6, 7, 8 | SLC24A5, LRMDA, DCT | Rare |
+| Ocular | GPR143 | X-linked, eyes only |
+| Eye signs without low pigment | SLC38A8 | FHONDA |
+### With other body signs
+| Syndrome | Genes | Danger |
+| Hermansky-Pudlak | HPS1 and ten others | Bleeding, lung scarring, colitis |
+| Chédiak-Higashi | LYST | Infection, sudden blood crisis |
+| Griscelli | RAB27A, MYO5A | Blood crisis or brain disease |
+## H
+- Colour of hair at birth and now. Family colouring.
+- Does the skin tan or only burn?
+- Eye wobble: from what age? Improving?
+- Bruises, nosebleeds, heavy periods, bleeding after teeth or birth.
+- Infections, fevers, mouth ulcers.
+- Diarrhoea with blood; breathlessness.
+- Puerto Rican or Swiss mountain roots (Hermansky-Pudlak).
+- Delay with fair skin: 15q11 deletion (Angelman or Prader-Willi).
+- Bullying. Ask gently.
+## E
+| Sign | How to check |
+| Iris shines through | Dark room, light through the slit lamp |
+| Pale fundus | Dilated view |
+| Flat fovea | OCT |
+| Wobble | Watch at rest and near |
+| Squint | Cover test |
+| Head turn | Used to steady the eyes: do not correct it |
+| Skin | Freckles, moles without pigment, rough sun spots |
+| Bruises, gums | Bleeding type |
+## I
+- R39 covers albinism and congenital nystagmus.
+- OCT and visual evoked potentials (crossed pattern).
+- Platelet function in anyone with bruising, or before surgery if no gene is known. A normal platelet count and clotting screen do not exclude Hermansky-Pudlak syndrome.
+- Blood film for giant granules if there are infections.
+- R28 if there is delay.
+### One TYR variant only: a common puzzle
+In up to a third of people with mild disease, only one clear variant is found. Look for two common TYR changes on the same copy: p.Ser192Tyr and p.Arg402Gln. Together, on the copy opposite a severe variant, they can cause mild albinism. Each alone is common in healthy Europeans. So parents must be tested to show which copy they lie on. Deep intronic TYR variants are also described.
+## V
+| Pair in TYR | Usual result |
+| Two null | White hair for life, sight about 6/60 |
+| Null and leaky | Some pigment, better sight |
+| Null and p.Arg402Gln with p.Ser192Tyr | Mild, often eye signs only |
+Sight cannot be predicted closely in one child.
+## X
+### Eyes in babies: a 2026 Dutch study
+Of 60 infants, 92% were late to fix and follow. Half did so by 3.2 months, and nearly all by 6 months. Sharpness then rose quickly, and settled at the low end of normal for age on baby tests.
+| Outcome in older children and adults | Figure, about |
+| Sight | 6/18 to 6/60 |
+| Can drive in the UK | Minority |
+| Need for glasses | Most |
+### Skin: pooled studies in 2026
+Among 1,747 people, 19% had skin cancer and 38% had early sun damage. The studies varied widely, so do not quote this as a UK figure. Rates with good protection should be lower. Over half were squamous cell type. Melanoma is rare, but has little colour, so it can be missed.
+### Family risks
+| Situation | Risk |
+| Sibling | 1 in 4 |
+| Child of an affected person, unrelated partner | 1/70 × 1/2 = 1 in 140 |
+| Two affected people, same gene | All children affected |
+| Two affected people, different genes | Children usually unaffected |
+| Carrier mother of GPR143 | Sons 1 in 2 |
+## D
+| Condition | Tells it apart |
+| FRMD7 nystagmus | Normal fovea or mild change, normal wiring |
+| Achromatopsia | Hates light, no colour, abnormal cone ERG |
+| Aniridia | Iris missing, cornea disease |
+| Waardenburg | Deafness, white patch |
+| Phenylketonuria | Fair, delay; newborn test |
+| Homocystinuria | Fair, tall, lens moves |
+| Menkes | Pale twisted hair, fits |
+| Birdshot disease | Adult loss of pigment |
+## N
+Learning and life span are normal in non-syndromic types. Sight is stable or gets a little better through childhood. In Hermansky-Pudlak types 1, 2 and 4, lung scarring is the main threat from the 30s.
+## M
+| Area | Plan |
+| Sun | Factor 50, lip balm, hat, sleeves, shade; also on cloudy days and at school |
+| Skin checks | Learn to self-check; yearly by a clinician in adults |
+| Eyes | Glasses, tints, squint care; keep the head turn |
+| School | Front seat, large print, tablet copy, sun plan |
+| Vitamin D | Supplement |
+| Sight registration | Offer when criteria are met |
+| Driving | Check with the DVLA; telescopes do not help in the UK |
+### If Hermansky-Pudlak
+Haemophilia centre card. No aspirin or NSAIDs. Desmopressin or platelets for surgery. Lung tests yearly in adults. No smoking. Flu and pneumococcal vaccines. Check bowel symptoms.
+### If Chédiak-Higashi
+Urgent immunology. Transplant can prevent the blood crisis.
+## G
+- “Your child will see, learn and play. Sight will be reduced, and glasses cannot fully correct it.”
+- Reassure about the first months: poor eye contact at 8 weeks is expected and usually improves.
+- In some families, myths and stigma cause harm. Ask what relatives have said.
+- People with albinism face danger in some countries. Take care with travel and asylum questions.
+- Ocular albinism: explain the X-linked pattern. The mother’s retina can prove it.
+## P
+- Prenatal testing is possible with known variants, but few ask.
+- Hermansky-Pudlak mothers: plan for bleeding, and avoid spinal blocks until checked. Avoid forceps if the baby may be affected.
+- Chédiak-Higashi: many families do ask for testing.
+## Q
+? A baby of 7 weeks with white hair does not fix. What do you tell the parents?
+= Delay is usual in albinism. Most start by 3 to 6 months.
+? A girl with albinism has heavy periods and bruises, with a normal platelet count. What test?
+= Platelet function, for Hermansky-Pudlak syndrome.
+? One TYR variant is found in mild disease. What else do you look for?
+= p.Arg402Gln with p.Ser192Tyr on the other copy.
+? A boy has nystagmus and a flat fovea. His mother has streaky retinal pigment. Which gene?
+= GPR143.
+? Fair skin, delay, fits and a happy manner. What test?
+= 15q11 methylation, for Angelman syndrome.
+## W
+- Fever with infections and silver hair: urgent blood count and immunology.
+- Any sore that does not heal in 4 weeks: urgent skin review.
+- Before surgery: ask about bleeding every time.
+## S
+Albinism Fellowship, RNIB, Nystagmus Network, Hermansky-Pudlak Syndrome Network.
+## R
+- [Neijzen 2026: early sight in albinism](https://doi.org/10.1111/ceo.70175)
+- [Tranquillini 2026: skin cancer in albinism](https://doi.org/10.1016/j.abd.2026.501374)
+- [GeneReviews: albinism overview](https://www.ncbi.nlm.nih.gov/books/NBK590568/)
+- [GeneReviews: Hermansky-Pudlak syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1287/)
+
+@renal-coloboma-syndrome
+## K
+- Small kidneys and an unusual optic disc. The gene is PAX2, dominant.
+- Either organ can be affected alone. Check both in every relative.
+- PAX2 can also cause protein in urine and FSGS in an adult with normal eyes.
+- Kidney failure came at a median of 11 years with loss-of-function variants and 24 years with others in a review of published cases.
+- Always test a relative before they donate a kidney.
+## B
+Rare: a few hundred families are published. But PAX2 variants are found in about 5 to 10% of children with small kidneys, and in a few per cent of familial FSGS. Many are never told to have their eyes checked.
+## T
+PAX2 is a transcription factor. In the kidney, it drives the branching of the ureteric bud and keeps cells alive. With half the dose, fewer filters (nephrons) are made. Each works too hard and scars over time. In the eye, PAX2 closes the optic stalk around the vessels. If it fails, the disc is wide and dug-out.
+| Dose or change | Result |
+| Loss of one copy | Small kidneys, disc change |
+| Missense in the DNA-binding (paired) part | Range, may be FSGS only |
+| Switched on again in adult cells | Seen in kidney tumours; not inherited |
+## H
+- Pregnancy: low fluid, small or bright kidneys.
+- Thirst, wet beds, poor growth, tiredness.
+- Urine infections or reflux.
+- Sight in each eye, squint, flashes.
+- Hearing, above all high notes.
+- Loose joints, soft skin, gout.
+- Relatives: dialysis, transplant, “one small kidney”, poor sight in one eye.
+- Medicines that harm kidneys.
+## E
+| Area | Sign |
+| Growth | Short if kidney function is low |
+| Blood pressure | Raised |
+| Disc | Large, central hole filled with tissue, vessels leave from the edge like spokes |
+| Retina around it | Fluid, thinning |
+| Eye size | Small in some |
+| Ears | Usually normal shape (pits suggest BOR) |
+| Skin, joints | Soft, loose in some |
+A disc can look odd while sight is 6/6. So ask an eye doctor to dilate the pupils in every case.
+## I
+- Creatinine, electrolytes, uric acid, urine protein to creatinine ratio.
+- Kidney ultrasound: small, bright, sometimes cysts.
+- Dilated eye exam, OCT, fields.
+- Hearing test.
+- R199 for familial kidney malformations, R195 for protein loss, or R36 when the eye leads. Check that PAX2 is on the panel. R27 if there are other defects.
+- Ask for dosage: whole gene deletions occur. If 10q24 is lost, check for wider features.
+### Kidney biopsy
+It may show FSGS or few, large filters. If PAX2 is found first, a biopsy may not be needed, and steroids can be avoided.
+## V
+A Korean study of 27 people, plus 301 published cases, compared variant types.
+| Outcome | Loss of function | Other |
+| Kidney and eye together | 82% | Less often |
+| Age at kidney failure (median, all cases) | 11 years | 24 years |
+| Eye disease | More, earlier, worse | Less |
+The commonest variant is a small repeat change in exon 2, c.76dup. Even so, people in one family with this change range from newborn failure to normal kidneys at 60.
+## X
+| Feature | How often, about |
+| Kidney disease of any kind | 90% |
+| Disc change | 70 to 80% |
+| Hearing loss | 5 to 10% |
+| Reflux | 15 to 25% |
+| Kidney failure (Korean group) | 52%, median age 14.5 |
+### Why published figures look severe
+Families are found because a child is ill. In relatives found by testing, disease is milder. Quote a range.
+### Worked example: a possible donor
+A girl of 12 needs a kidney. Her father has the same disc as she has, with normal creatinine. Her mother’s eyes and kidneys are normal.
+- The father very likely carries the variant. He should not donate, even though his creatinine is normal, as he may have too few filters.
+- Her brother of 19 has not been tested: 1 in 2. If his eyes and scan are normal, and 90% of carriers show something, risk falls to 0.5 × 0.1 ÷ (0.5 × 0.1 + 0.5) = 9%. That is still too high for a donor. Test DNA first.
+## D
+| Condition | Tells it apart |
+| Branchio-oto-renal (EYA1) | Ear pits, neck cysts, deafness |
+| HNF1B | Diabetes, low magnesium, cysts |
+| CHARGE | Ears, balance, choanae |
+| Nephronophthisis with retinal disease | Dilute urine, abnormal ERG |
+| Alport | Blood in urine, high-tone deafness |
+| Morning glory disc | One eye, vessels at the skull base; MRI |
+| Papilloedema | Raised disc, headache |
+| Reflux scarring | Uneven kidneys, normal discs |
+## N
+Kidney function falls slowly over years. Puberty and pregnancy are times of risk. Transplant works well, and the disease does not return in the new kidney. Sight is often stable, but fluid or detachment can occur at any age.
+## M
+| Area | Plan |
+| Kidneys | Creatinine, urine protein and blood pressure at least yearly for life, including carriers with normal tests |
+| Protein loss or high pressure | ACE inhibitor or ARB |
+| SGLT2 inhibitor | Discuss with the kidney team in adults |
+| Fluids and salt | Free water in those with dilute urine |
+| Avoid | NSAIDs, smoking |
+| Eyes | Yearly; protect the better eye; teach detachment signs |
+| Hearing | At diagnosis, then every few years |
+| Transplant | Plan before dialysis is needed |
+Do not treat PAX2-related FSGS with long steroid courses.
+## G
+- Autosomal dominant, 1 in 2. Nearly all show something, but the range is wide.
+- About half are new. Hidden mosaicism is reported, so quote about 1 to 5% for siblings when parents test clear.
+- “Your eye finding is a clue to look at your kidneys. Finding it early gives us years to protect them.”
+- Testing children is fair, as care starts at once.
+- A parent with one odd disc can have a baby with kidney failure at birth. Say this before a pregnancy.
+## P
+- Known variant: CVS or PGT-M.
+- Scans at 20, 28 and 34 weeks: kidney size and fluid. Very low fluid before 24 weeks can stop lungs from growing.
+- A mother with kidney disease needs a joint clinic. Stop ACE inhibitors or ARBs as advised, by the first positive test. Use aspirin from 12 weeks.
+- Newborn: creatinine after 48 hours, scan, and an eye exam.
+## Q
+? A man of 30 has protein in his urine, FSGS and an odd optic disc. Which gene?
+= PAX2.
+? Why should his well sister not donate yet?
+= She has a 1 in 2 chance of carrying the variant. Test first.
+? What two checks does a child with an isolated disc coloboma need today?
+= Creatinine with urine protein, and a kidney scan.
+? A child has ear pits and small kidneys. Which gene is more likely?
+= EYA1, for branchio-oto-renal syndrome.
+? Does the disease come back in a transplant?
+= No.
+## W
+- New shadow or fall in sight: same-day eye review.
+- Vomiting illness in a child with low kidney function: early fluids and blood tests.
+- Newborn with little urine: urgent kidney team.
+## S
+Kidney Care UK, MACS, RNIB.
+## R
+- [Kim 2025: PAX2 variants and outcome](https://doi.org/10.1038/s41431-025-01822-z)
+- [GeneReviews: PAX2-related disorder](https://www.ncbi.nlm.nih.gov/books/NBK1451/)
+
+@septo-optic-dysplasia
+## K
+- Two of three: small optic nerves, midline brain defect, pituitary hormone lack.
+- Low cortisol can kill. Test hormones before anaesthetics, and in any illness.
+- Hormone lack can appear years later. One normal set of tests is not enough.
+- Most cases are not caused by a single gene. Recurrence is low.
+- It is linked with young mothers and first pregnancies.
+- A missing septum alone on scan often means a good outcome, but test after birth.
+## B
+About 1 in 10,000 births, and rising in some regions. Small optic nerves are now one of the leading causes of childhood blindness in high-income countries. Boys and girls are equally affected.
+## T
+The front midline of the brain, the optic nerves and the pituitary form together in weeks 4 to 7. One view is a genetic fault in a shared switch. Another is a blood vessel event in the first weeks. Both may be true in different children.
+| Gene | Notes |
+| HESX1 | Best known; dominant with skipping, or recessive |
+| SOX2 | Small eyes, gullet, delay |
+| SOX3 | X-linked; duplication or loss |
+| OTX2 | Eyes and pituitary |
+| PROKR2, FGFR1, FGF8 | Overlap with Kallmann |
+| TUBA1A, others | With brain folding faults |
+Together they explain only a few per cent.
+### What do recent exome studies say?
+In 34 child and parent trios with small optic nerves, no single-gene cause could be shown. The authors suggested that many small genetic effects add up. In a US study of 26 babies with this diagnosis who had genetic tests, a third had some finding, but none was judged to be the cause.
+## H
+- Newborn: low sugar, long jaundice, small penis, cold or floppy.
+- Eye wobble by 3 months; not fixing.
+- Growth, always thirsty, wet nappies.
+- Sleep: awake at night, asleep by day.
+- Fits, one-sided weakness (brain cleft).
+- Behaviour, autism signs, appetite.
+- Pregnancy: age, bleeding, drugs, alcohol, diabetes.
+- Family: hormone problems, no smell, early death.
+## E
+| Area | Sign |
+| Discs | Small, pale, sometimes a double ring |
+| Eyes | Wobble, squint, poor reaction |
+| Growth | Falling height speed after 6 months |
+| Genitals | Small penis, hidden testes |
+| Midline | Single front tooth, cleft |
+| Tone | Low, or stiff on one side |
+| Skin | Cold, pale; prolonged jaundice |
+## I
+### First tests (same week in a baby)
+Glucose, sodium, 8 am cortisol (or random in a baby, with a stimulation test if in doubt), free T4 with TSH, prolactin, IGF-1. LH, FSH and testosterone at 4 to 12 weeks in boys. Paired sodium and osmolality if thirsty.
+### Imaging
+MRI with fine cuts of the optic nerves and pituitary. Look for a bright spot in the wrong place, a thin stalk, a missing septum, a thin corpus callosum and a cleft in the brain.
+### Genetics
+- R28 microarray for most.
+- R159 when the pituitary is affected.
+- R87 with a brain folding fault or cleft.
+- R27 with other features. Tell families that a clear result is usual.
+### Repeat
+Hormone review every 3 to 6 months in the first years, then every 6 to 12 months until growth ends.
+## V
+There is no clear pattern by gene. Imaging tells more about outcome than genes do. A brain cleft or folding fault raises the chance of fits and learning problems.
+## X
+| Finding (Brazil, 48 people) | Figure |
+| Small optic nerves | 93%, mostly both eyes |
+| Midline brain change | 95% |
+| At least one hormone low | 73% |
+| More than one hormone low | Two thirds of those |
+| All three signs | Over a third |
+| Mother aged 25 or under | 50% |
+### Missing septum or corpus callosum on a prenatal scan
+In a US centre, 86 babies had full checks after such a scan. The diagnosis was made in 36%. Of these 31, most (71%) had small optic nerves only. Nine babies had hormone problems, and seven of them needed regular hydrocortisone. This was a referral centre, and some babies had wider corpus callosum defects. So risk is lower for a truly isolated missing septum.
+### Recurrence
+| Situation | Risk |
+| No gene, parents well | Under 1 to 2% |
+| HESX1, two variants | 1 in 4 |
+| HESX1, one variant from a parent | Up to 1 in 2 to inherit; many stay well |
+| SOX3 in the mother | 1 in 2 for sons |
+## D
+| Condition | Tells it apart |
+| Isolated small optic nerves | Normal brain and hormones; still follow |
+| Holoprosencephaly | Joined front lobes, close-set eyes |
+| Schizencephaly | Brain cleft; may overlap |
+| CHARGE | Ears, balance, coloboma |
+| Kallmann | No smell, no puberty |
+| Congenital hypopituitarism (PROP1, POU1F1) | Normal eyes |
+| Leber congenital amaurosis | Flat ERG, normal nerves |
+| Albinism | Pale, flat fovea |
+## N
+Sight ranges from normal to none. It does not usually get worse. If it does, look again. Learning is normal in many with no cortical defect. Autism traits are common in children with severe sight loss. The main cause of early death is untreated cortisol lack during illness.
+## M
+| Need | Plan |
+| Cortisol lack | Hydrocortisone first, then thyroxine. Never the other way round |
+| Sick days | Double or triple dose; injection kit; card and hospital alert |
+| Water balance | Desmopressin with a written plan. Cortisol treatment can unmask it |
+| Growth hormone | By specialist |
+| Puberty | Early or late; plan from 8 to 10 |
+| Sleep | Routine, daylight, melatonin |
+| Sight | Early teacher, patch if one eye is better |
+| Weight | Watch from age 2; hunger can be severe |
+| Fits | Usual care |
+| Anaesthetic | Steroid cover |
+## G
+- “This happened very early. In most families we find no single gene, and it is unlikely to happen again.”
+- Do not let a mother feel that her age caused it. It is a link, not a fault.
+- Check parents’ height, puberty and smell if a gene is found.
+- Give the steroid emergency plan before you talk about genes.
+- Offer review if new signs appear, or in a few years as tests improve.
+## P
+- Missing septum at 20 weeks: check that the corpus callosum and front lobes are normal. Offer fetal MRI at 28 to 32 weeks, and array.
+- Optic nerves can sometimes be measured, but a normal look does not exclude disease.
+- Plan birth where newborn tests can be done: sugar checks for 48 hours, hormones, and eye exam in the first weeks.
+- In a later pregnancy: detailed scan for reassurance.
+## Q
+? A baby is jaundiced at 4 weeks with low sugars, a small penis and wobbling eyes. What must you test today?
+= Cortisol, glucose, free T4 and TSH.
+? Both thyroid and cortisol are low. Which do you replace first?
+= Cortisol.
+? Hormones were normal at birth. When can you stop testing?
+= Not until growth and puberty are complete.
+? What proportion have a proven single gene cause?
+= Only a few per cent.
+? A scan at 20 weeks shows an isolated missing septum. What do you offer?
+= Fetal MRI, array, and tests of eyes and hormones after birth.
+## W
+- Vomiting, drowsy or low sugar: give hydrocortisone by injection now, then call for help.
+- Free T4 low with normal TSH: this is not a normal result.
+- Sudden thirst or high sodium: urgent review.
+## S
+The Pituitary Foundation, Child Growth Foundation, RNIB, Contact.
+## R
+- [Phillipi 2025: outcome after a prenatal finding](https://doi.org/10.1055/a-2521-1020)
+- [Aparicio 2025: exomes in small optic nerves](https://doi.org/10.1080/13816810.2025.2540400)
+- [Braga 2025: 48 people with the condition](https://doi.org/10.1016/j.jped.2024.08.009)
+
+@senior-loken-syndrome
+## K
+- Kidney disease (nephronophthisis) with inherited retinal disease.
+- Clue: a thirsty, pale child with poor growth, normal blood pressure and little protein in the urine.
+- Any child with severe early sight loss from a cilium gene needs kidney checks for life.
+- Recessive, 1 in 4. Ask for NPHP1 deletion testing.
+- Think of Joubert syndrome: look for wobble, odd eye movements and the molar tooth sign.
+- The disease does not return after transplant.
+## B
+About 1 in a million. Nephronophthisis is one of the commonest genetic causes of kidney failure in children and young people, at about 5 to 10%. About 10 to 15% of people with it have retinal disease.
+## T
+Kidney tube cells and light cells share a small antenna: the cilium. A gate at its base controls what enters. When the gate fails, kidney tubes scar and form cysts at the inner border. In the eye, proteins cannot reach the light-sensing part.
+| Gene | Retina affected | Notes |
+| NPHP1 | About 10% | Commonest; whole-gene deletion |
+| IQCB1 (NPHP5) | Nearly always | Sight loss from birth |
+| CEP290 (NPHP6) | Most | Also Joubert, Meckel |
+| NPHP4 | Some | Late or mild |
+| SDCCAG8 | Most | Can look like Bardet-Biedl |
+| WDR19, TRAF3IP1 | Many | Bones, liver |
+| INVS, NPHP3 | Few | Infant type, organs reversed |
+| TTC21B | Few | Heavy protein loss, high blood pressure |
+## H
+- How much does the child drink at night? Wets the bed again after being dry?
+- Tired, pale, slow growth.
+- Sight: from birth, or night blindness in school years?
+- Wobble when walking, breathing pauses as a baby.
+- Itch, large liver.
+- Extra digits, weight gain.
+- Hearing and situs (heart on the right).
+- Related parents. Brothers and sisters: growth and thirst.
+## E
+| Area | Look for |
+| Growth | Falling height |
+| Blood pressure | Normal until late; high in infant type and TTC21B |
+| Skin | Pale |
+| Eyes | Wobble, poor pupils, high plus glasses, later pigment |
+| Eye movements | Cannot start a look to the side (Cogan): head jerks |
+| Gait | Wide |
+| Belly | Liver, spleen |
+| Hands, chest | Short digits, narrow chest |
+## I
+- Blood: creatinine, count, bone, liver tests.
+- Early morning urine strength: under 400 mosmol/kg suggests the tubes cannot concentrate. Dipstick is often clean.
+- Ultrasound: normal size or small, bright, lost borders. Cysts may be few or absent. A normal scan does not exclude it.
+- Electroretinogram, even with good sight.
+- R193 for cystic kidney disease. R32 when the eye leads. R27 if several organs are affected.
+- NPHP1 dosage. A sequence-only test will miss the commonest cause.
+- MRI brain if there is ataxia, delay or odd eye movements.
+- Liver scan and elastography.
+### Protein in the urine does not rule it out
+In a 2025 Chinese study of 21 children, 9 had moderate to heavy protein loss. TTC21B was common in this group. So a child labelled as having FSGS may have a ciliopathy.
+## V
+| Type | Kidney failure, median | Main genes |
+| Infant | By 1 to 3 years | INVS, NPHP3 |
+| Juvenile | About 13 years | NPHP1, NPHP4, IQCB1 |
+| Adolescent and adult | 19 years and later | NPHP3, NPHP1 |
+In IQCB1 disease, retina fails first and kidneys years later. Two loss-of-function CEP290 variants tend to cause brain disease as well.
+## X
+| Point | Figure |
+| Chinese study: age at first signs | Median 7.4 years |
+| Kidney failure in that study | 20 of 21, median 9.8 years |
+| NPHP1 as the cause | 62% |
+| TTC21B as the cause | 19% |
+### Worked example: a well sister
+A boy of 11 has two NPHP1 deletions and kidney failure. His sister is 8. Her creatinine, scan and urine strength are normal. Risk before tests: 1 in 4. Suppose 70% of affected children have weak urine by 8.
+0.25 × 0.3 ÷ (0.25 × 0.3 + 0.75) = 9%. Offer DNA testing, because she may be a future donor or patient.
+### Parents as donors
+Parents carry one variant. Carriers of NPHP1 are not known to have a raised risk, so they can be assessed as donors in the usual way.
+### Adults too
+A search of adults with kidney failure found NPHP1 deletions in about 1 in 200. Many had no earlier diagnosis. Think of it when the cause is “unknown”.
+## D
+| Condition | Tells it apart |
+| Joubert | Molar tooth, breathing pattern |
+| Bardet-Biedl | Weight, extra digits, learning |
+| Alström | Weight, diabetes, heart, deafness |
+| Cystinosis | Fanconi syndrome, corneal crystals |
+| Alport | Blood in urine, deafness |
+| Dominant tubulointerstitial (UMOD, MUC1) | Adult, parent affected, gout |
+| Primary hyperoxaluria | Stones, retinal deposits |
+| Diabetes insipidus | Normal creatinine |
+| Mitochondrial disease | Droopy lids, lactate |
+## N
+Kidney function falls in a steady way once symptoms start. Most need dialysis or a transplant in childhood or their teens. Life after transplant is good. Sight loss is often severe, and planning for both together matters.
+## M
+| Area | Plan |
+| Water and salt | Free access; do not restrict; extra in hot weather and illness |
+| Anaemia | Iron, erythropoietin |
+| Growth | Diet, bicarbonate, growth hormone when suitable |
+| Transplant | Assess early, before dialysis if possible |
+| Eyes | Low vision support, yearly check |
+| Liver | Yearly tests and scan in at-risk genes |
+| Learning | School plan for sight loss and hospital days |
+| Drugs | Avoid NSAIDs; tolvaptan is not for this disease |
+### Kidney checks for a child with early retinal disease
+| Gene result | Checks |
+| IQCB1, CEP290, SDCCAG8, NPHP genes | Creatinine, blood pressure, morning urine strength yearly; scan every 1 to 2 years |
+| RPE65, GUCY2D and other eye-only genes | None needed |
+| No gene found | Yearly creatinine until solved |
+## G
+- Autosomal recessive, 1 in 4. Severity differs even in one family.
+- “The eyes and kidneys share a tiny part in their cells. That is why both are affected.”
+- Offer sibling testing. Results change care, as kidney disease can be silent.
+- Give the news in steps. Two organs at once is a heavy load.
+- Affected adults: children are carriers. Risk of disease is low unless the partner is related.
+- Offer school a letter about drinking and toilet access.
+## P
+- Known variants: CVS or PGT-M.
+- Scan can show large bright kidneys in infant types. Juvenile types look normal.
+- After transplant, pregnancy is possible with planning. Change mycophenolate first.
+## Q
+? A girl of 9 drinks at night, is pale, and has poor sight. Her urine dipstick is clear. What tests?
+= Creatinine, blood count, morning urine strength, kidney scan and electroretinogram.
+? Panel sequencing is clear. What might be missed?
+= A whole NPHP1 deletion.
+? A baby with blindness from IQCB1 has normal kidneys. What follow-up?
+= Yearly kidney tests for life.
+? Which sign on MRI points to Joubert syndrome?
+= The molar tooth sign.
+? Heavy protein loss and scarring in a child with two TTC21B variants: what is the group of disease?
+= A ciliopathy, not primary FSGS.
+## W
+- Vomiting or poor drinking: these children dry out fast. Same-day fluids and blood tests.
+- Creatinine rising: early transplant referral.
+- Breathing pauses in a baby: monitor, and look for Joubert syndrome.
+## S
+Kidney Care UK, Ciliopathy Alliance, Retina UK, RNIB.
+## R
+- [Chen 2025: protein loss in nephronophthisis](https://doi.org/10.1080/0886022X.2025.2598179)
+- [GeneReviews: nephronophthisis-related ciliopathies](https://www.ncbi.nlm.nih.gov/books/NBK368475/)
+
+@lens-dislocation
+## K
+- The lens has slipped. Injury is the commonest cause overall. FBN1 is the commonest inherited cause.
+- Measure homocysteine in everyone. Homocystinuria is treatable, and surgery without treatment can cause fatal clots.
+- Scan the heart. An FBN1 variant means aortic follow-up, even with eye signs only.
+- ADAMTSL4: lens alone, or with an off-centre pupil. Recessive. No aortic disease.
+- Direction of slip is a clue, not proof.
+## B
+Inherited lens dislocation affects about 6 in 100,000 people. About 60% of people with Marfan syndrome have it, often before 10 years.
+## T
+Fine fibres (zonules) made mostly of fibrillin-1 hold the lens like the spokes of a wheel. They break if:
+| Problem | Cause |
+| Fibrillin is faulty | FBN1 |
+| Fibrillin is laid down badly | ADAMTSL4, ADAMTS10, ADAMTS17, LTBP2 |
+| Chemical damage | High homocysteine (CBS), sulfite (SUOX, MOCS1) |
+| Front of eye forms badly | ASPH, CPAMD8, PAX6, PXDN |
+| Force | Injury, surgery, very long eye |
+## H
+- Injury, contact sport, past eye surgery.
+- Blurred sight, glasses that change often, double image in one eye.
+- Sudden pain (lens moved forward).
+- Height, joints, chest surgery, collapsed lung.
+- Clots or stroke at a young age.
+- Learning, behaviour, fits in infancy.
+- Related parents.
+- Family: aorta, sudden death, lens surgery.
+## E
+| Look for | Suggests |
+| Wobbling iris on eye movement | Loose lens |
+| Lens edge in the pupil | Partial slip |
+| Pupil off-centre, lens the other way | ADAMTSL4 |
+| Small round lens, high short sight | Weill-Marchesani, LTBP2 |
+| Tall, long fingers, loose | Marfan |
+| Tall, stiff, fair, learning problems | Homocystinuria |
+| Short, stiff, stubby fingers | Weill-Marchesani |
+| Beaked nose, flat cheeks, filtering blebs | ASPH (Traboulsi) |
+Score for Marfan syndrome (Ghent). Measure arm span, sitting height and joint range. Examine parents and siblings with dilated pupils.
+## I
+- Total homocysteine on a prompt sample. Do not rely on newborn screening, as it misses some.
+- Echocardiogram: aortic root with Z score.
+- R125 when Marfan features are present. R36 for eye genes. Ask that FBN1 and ADAMTSL4 are both read.
+- Baby with fits: urine sulfite test on fresh urine, plasma uric acid (low in molybdenum cofactor deficiency).
+- Eye length, corneal shape, pressure, retina.
+- Hand X-ray if short.
+### Yield is high
+In 497 Chinese patients with lens dislocation from birth or childhood, targeted sequencing found a cause in 93%. FBN1 made up 83% and other genes 10%. People without an FBN1 variant had a worse slip and more other eye problems.
+## V
+| FBN1 variant | Eye picture |
+| Loses a cysteine | Lens dislocation more likely |
+| Stop or frameshift | Lens dislocation less often; longer eyes; aorta still at risk |
+| Exons 24 to 32 | Severe, early disease |
+In a 2026 study of 490 people with Marfan syndrome, variant type was linked with eye length, but not with how far the lens had slipped.
+### Isolated lens disease with FBN1
+Do not call it harmless. Some variants, such as p.Arg545Cys and others that swap a cysteine, are seen with and without aortic disease. Aortic disease may appear later. If the variant has been found in a person with aortic disease, Marfan syndrome is diagnosed under the Ghent rules.
+## X
+| Cause | Lens signs | Age |
+| Marfan | 60%; both eyes; often up and out | Childhood |
+| Homocystinuria, untreated | 70% by 8 to 10; often down and in | After 2 to 3 |
+| ADAMTSL4 | Nearly all; any way | First years |
+| Weill-Marchesani | Most; forward, with glaucoma | Teens |
+| Sulfite oxidase | Many survivors | Infancy |
+### Worked example
+A child of 5 has lens dislocation in both eyes and nothing else. Parents’ eyes and hearts are normal. Before tests, say FBN1 (new variant) 45%, ADAMTSL4 40%, CBS 5% and others 10%.
+Sibling risk: 0.45 × 0.01 + 0.40 × 0.25 + 0.05 × 0.25 + 0.10 × 0.10 = about 13%. After homocysteine is normal and FBN1 is clear, ADAMTSL4 rises to about 80%, and sibling risk to about 1 in 5.
+## D
+| Condition | Main clue |
+| Marfan | Aorta, build |
+| Loeys-Dietz | Lens is not dislocated; bifid uvula, vessels |
+| Homocystinuria | Homocysteine |
+| ADAMTSL4 | Eye only |
+| Weill-Marchesani | Short, stiff |
+| Aniridia | Iris |
+| Stickler | Vitreous, cleft |
+| Injury | One eye, history |
+| Syphilis | Blood test |
+| Pseudoexfoliation | Older age, flakes |
+A young child with one-sided slip and no clear story: think of safeguarding.
+## N
+The lens may stay for years or slip fully. Main risks to sight are lazy eye in young children, glaucoma when the lens moves forward, and retinal detachment. Health outlook depends on the cause.
+## M
+| Problem | Plan |
+| Blur | Glasses or contact lenses, through or beside the lens |
+| Lazy eye | Patching; treat early |
+| Surgery | If sight stays poor, pressure rises or the lens is loose |
+| After surgery | Contact lens or stitched implant; retinal checks for life |
+| Sport | Eye protection; no boxing or diving into pools |
+| FBN1 | Yearly aortic scan, beta blocker or ARB as advised |
+| Homocystinuria | Treat first: B6, folate, betaine, diet; clot plan for surgery |
+| Lens in front chamber | Emergency: lie flat, urgent eye team |
+Do not dilate the pupil in Weill-Marchesani without eye team advice, as the lens can come forward.
+## G
+- Give the cause a name before giving risk. The range is 1% to 50%.
+- FBN1: 1 in 2. A parent may have mild signs, so scan the heart and dilate the pupils.
+- ADAMTSL4 and CBS: 1 in 4. Check siblings’ homocysteine at once.
+- “Your child’s heart gene is clear, so heart scans can stop.” Say this only when ADAMTSL4 or another gene is proven.
+- If no gene is found: repeat the echo every 1 to 3 years, and look again later.
+## P
+- FBN1: follow the aortic plan for pregnancy.
+- Homocystinuria: raised clot risk, highest after birth. Heparin and metabolic care.
+- ADAMTSL4: no special risk.
+- Known variants: CVS or PGT-M.
+- Newborn of an affected parent: eye check in the first weeks, then yearly.
+## Q
+? Which blood test must every person with lens dislocation have?
+= Total homocysteine.
+? A boy has slipped lenses, off-centre pupils and a normal heart. Which gene?
+= ADAMTSL4.
+? A short woman with stubby fingers has round lenses and glaucoma. Which condition?
+= Weill-Marchesani syndrome.
+? FBN1 variant, eye signs only, normal aorta. What follow-up?
+= Regular aortic scans for life.
+? A baby has fits, low uric acid and later lens dislocation. Which group?
+= Molybdenum cofactor deficiency.
+## W
+- Sudden pain, haze and fixed pupil: the lens may be blocking the drain. Emergency.
+- Flashes or a curtain: same-day retinal review.
+- Chest or back pain in anyone who may have Marfan syndrome: call 999.
+## S
+Marfan Trust, RNIB, Metabolic Support UK.
+## R
+- [Jia 2026: genes in 497 patients](https://doi.org/10.1167/iovs.67.5.27)
+- [Huo 2026: FBN1 variants and eye size](https://doi.org/10.1167/iovs.67.11.29)
+- [GeneReviews: ADAMTSL4-related eye disorders](https://www.ncbi.nlm.nih.gov/books/NBK84111/)
+- [GeneReviews: Weill-Marchesani syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1114/)
+
+@wolf-hirschhorn-syndrome
+## K
+- Loss of the tip of 4p. Small baby, distinct face, low tone, fits and learning disability.
+- Epilepsy affects over 90%, mostly from the first year. Give a rescue plan at diagnosis.
+- Test with a microarray, then check parents’ chromosomes. An unbalanced translocation is common.
+- Many children walk and communicate. Avoid saying that they will never progress.
+- NSD2 variants alone cause a milder condition with some of the features.
+## B
+About 1 in 20,000 to 50,000 births, with two girls for each boy. It is likely to be under-diagnosed when growth and heart defects lead.
+## T
+| Gene or region (4p16.3) | Thought to cause |
+| NSD2 | Growth, face, delay |
+| LETM1, with neighbours | Fits |
+| CPLX1, PIGG, CTBP1 | Add to fits and delay |
+| FGFRL1 | Bones and face |
+| MSX1 (further in) | Teeth, cleft |
+| More than 9 to 10 million letters lost | More severe disease, more birth defects |
+### How it arises
+| Cause | Share, about |
+| Simple new deletion, mostly paternal | 55% |
+| Unbalanced translocation, new or from a parent | 40 to 45% |
+| Ring 4, complex change | Few |
+The translocation t(4;8)(p16;p23) is the best known. It is helped by common inversions in the mother, and can look normal under a microscope.
+## H
+- Pregnancy: slow growth, low fluid, scan findings.
+- Birth weight. Feeding: time taken, choking, reflux.
+- Fits: age at first, with fever? Length? Went to intensive care?
+- Staring spells with eyelid flicker.
+- Infections, ears, hearing.
+- Sleep, constipation, teeth.
+- Skills gained. How does the child ask for things?
+- Family: miscarriages, babies who died, learning disability.
+## E
+| Area | Sign |
+| Face | High forehead and broad nose bridge in one line (“Greek helmet”) |
+| Eyes | Wide-set, large, high brows; coloboma, squint |
+| Mouth | Short groove, turned-down corners, cleft |
+| Chin, ears | Small chin; ears simple with pits or tags |
+| Head | Small, uneven |
+| Skin | Dimple over the lower back, marbling, red marks |
+| Genitals | Hypospadias, hidden testes |
+| Spine, feet | Curve, club foot |
+| Muscle | Low bulk, thin legs |
+Use the kinder phrase “a broad nose bridge that runs up to the forehead” with families.
+## I
+- R28 microarray: finds nearly all. Read the whole report: a gain on another chromosome suggests a translocation.
+- Parents: chromosome test with FISH for 4p and the partner chromosome (R465).
+- Heart scan, kidney scan, eyes, hearing.
+- EEG awake and asleep. MRI if fits are severe.
+- Blood count (rare marrow disease), immunoglobulins, thyroid, creatinine.
+- Array clear but the picture is mild and similar: R27 for NSD2.
+## V
+| Deletion size | Usual picture |
+| Under 3.5 million letters | Milder; may lack major defects |
+| 5 to 18 million | Classic |
+| Over 22 to 25 million | Severe |
+In a Spanish and Latin American study of 140 people, worse function went with larger deletions, extra chromosome changes and severe epilepsy. An added gain, such as 8p or 11p, brings its own features.
+### NSD2 alone (Rauch-Steindl syndrome)
+Small size, small head, mild delay, triangular face. Epilepsy is not typical.
+## X
+| Feature | How often, about |
+| Growth problems | Over 80% |
+| Learning disability | All, two thirds severe |
+| Epilepsy | 92% (study of 140) |
+| Prolonged fits (status) | 58% |
+| Heart defect, mostly ASD | 50% |
+| Hearing loss | 40% |
+| Cleft | 25 to 50% |
+| Kidney or urine tract | 25 to 30% |
+| Low antibodies | Up to two thirds |
+### Milestones
+| Milestone | Those who reach it |
+| Sits alone | Most, 1 to 2 years or later |
+| Walks, alone or with help | About 45% |
+| Simple words or phrases | A minority; many use signs |
+### Worked example: family risk
+A child has 4p loss with 8p gain. The father carries a balanced t(4;8). The parents have had three miscarriages.
+- For a carrier with an affected live child, the risk of another live-born child with an unbalanced change is often 10 to 20%.
+- Two types can survive: 4p loss with 8p gain, and 4p gain with 8p loss. Mention both.
+- The father’s sister has a 1 in 2 chance of carrying it. Offer her a test.
+If both parents have normal results by FISH: under 1%.
+## D
+| Condition | Tells it apart |
+| Cri du chat | Cry, round face |
+| CHARGE | Ear shape, balance, choanae |
+| Seckel | Very small head, large nose, no typical line |
+| Smith-Lemli-Opitz | Joined toes 2 and 3, low cholesterol |
+| Cornelia de Lange | Brows meet, limb defects |
+| Opitz G/BBB | Wide-set eyes, hypospadias, swallowing |
+| Dravet | Fever fits without the face |
+## N
+Early years are the hardest, with feeding trouble, infections and long fits. Up to a third with large deletions die in the first 2 years, less with small ones. Fits often ease between 5 and 13, and many stop medicine. Skills go on growing slowly into adult life, without loss. Adults are small and need support for life.
+## M
+| Need | Plan |
+| Fever and fits | Treat fever early; buccal midazolam at home; written plan |
+| Epilepsy drugs | Valproate or levetiracetam most used; ethosuximide for absences. Avoid carbamazepine-type drugs with atypical absences |
+| Valproate | Check UK safety rules, for girls and boys |
+| Feeding | Speech and language review, high-energy feeds, tube often helps |
+| Growth | Use the 4p charts, extended in 2025 |
+| Infection | Vaccines; antibody tests if frequent |
+| Heart, kidney | At diagnosis; kidney function yearly |
+| Eyes, ears, teeth | Yearly |
+| Spine, hips | Yearly exam |
+| Communication | Signs, pictures, devices from the start |
+| Liver | Rare growths: act on symptoms |
+| Behaviour | Usually sociable; ask about sleep and pain |
+## G
+- Start with the child’s name and strengths. “Children with this condition learn more than older books say.”
+- Explain the test in plain words: “A piece of chromosome 4 is missing. Nothing you did caused it.”
+- Translocation in a parent: the parent is healthy, and it can pass quietly through a family. Draw it.
+- Offer to write to relatives.
+- Talk about long-term care and short breaks early.
+- In illness or decline: palliative care team alongside, not instead of, active care.
+## P
+- Scan: slow growth from early on, face shape, cleft, heart, small kidneys, single artery in the cord.
+- Array on CVS or amniocentesis. Karyotype alone may miss a small change.
+- NIPT for small deletions is not offered by the NHS. A private high-risk result needs proof.
+- Carrier parent: CVS with array and FISH, or PGT-SR.
+- Low PAPP-A and raised miscarriage risk are reported.
+## Q
+? A small baby has a broad nose bridge, a cleft and a heart defect. What test?
+= Microarray, R28.
+? The array shows 4p loss and 8p gain. What must you do next?
+= Check both parents for a balanced t(4;8) with FISH.
+? What medicine should the family have at home?
+= Buccal midazolam.
+? What usually happens to epilepsy after 5 to 13 years?
+= It eases, and many stop treatment.
+? Which gene alone gives a mild version?
+= NSD2.
+## W
+- A fit over 5 minutes: rescue medicine and 999.
+- Fever: treat early, as it can set off long fits.
+- Weight loss, or choking with feeds: review this week.
+## S
+Wolf-Hirschhorn Syndrome Trust, Unique, Contact, Young Epilepsy.
+## R
+- [Blanco-Lago 2025: epilepsy in 140 people](https://doi.org/10.3390/jcm14228044)
+- [Nevado 2025: predicting function](https://doi.org/10.3390/genes16070820)
+- [Calhoun 2025: extended growth charts](https://doi.org/10.1002/ajmg.a.64075)
+
+@cri-du-chat-syndrome
+## K
+- Loss of part of 5p. A high cat-like cry, small head, wide-set eyes and learning disability.
+- The cry fades. Diagnosis in an older child or adult rests on the microarray.
+- Understanding is far better than speech. Give signs and pictures early.
+- Check parents’ chromosomes: a translocation is found in about 10 to 15%.
+- Most deaths are in the first year. After that, survival into adult life is usual.
+- Feeding and sleep problems go on into adult life. Keep asking.
+## B
+About 1 in 15,000 to 50,000 births, slightly more girls. It may explain up to 1% of severe learning disability.
+## T
+| Region | Linked with |
+| 5p15.33 to 15.32 | Speech delay, mild facial change |
+| 5p15.31 | Cry (about here, borders differ by study) |
+| 5p15.2 | Small head, learning disability, typical face |
+| TERT (5p15.33) | Short telomeres; effect unclear |
+| CTNND2 (5p15.2) | Learning |
+| TRIO (5p15.2) | Head size and milestones |
+The cry comes from a small, soft voice box with a gap at the back, and from weak nerve control.
+### How it arises
+| Cause | Share, about |
+| New end deletion, mostly paternal | 80 to 85% |
+| Unbalanced translocation | 10 to 15% |
+| Deletion inside 5p, ring, mosaic, inversion | 5% |
+## H
+- Newborn cry. Ask to hear a video.
+- Birth weight, suck, choking, reflux, chest infections.
+- Constipation.
+- Sleep: settling, waking.
+- Head banging, hand biting, grabbing hair or objects.
+- Reaction to noise.
+- Words, signs, understanding. Toilet skills.
+- Family miscarriages, similar cry in a relative, learning disability.
+## E
+| Age | Face |
+| Baby | Round, wide-set eyes, inner eyelid folds, down-slant, small chin |
+| Child | Longer, coarser |
+| Adult | Narrow, small jaw, crowded teeth, early grey hair |
+Also look for: small head, low-set ears, single palm crease, short bones in the hand, flat feet, loose joints then stiffness, spinal curve, squint, and a heart murmur.
+## I
+- R28 microarray with exact break points.
+- Parents: chromosomes with FISH (R465), even if they are well.
+- Heart scan, kidney scan, hearing (sensorineural and glue ear), eyes.
+- MRI if fits or unusual signs: small brainstem and cerebellum are typical.
+- Swallow study with chest infections.
+- Array clear: consider CTNND2 or TRIO variants, or Angelman syndrome.
+## V
+Older advice said that a larger deletion means a worse outcome. Newer work asks which genes are lost.
+### TRIO in 52 Italian patients (2026)
+Those who kept two copies of TRIO had larger heads, and tended to sit, walk and speak earlier. Deletion size alone did not predict this. So read the gene list, not only the size.
+### Faces measured in 3D (2026)
+People with small losses at the very end of 5p had mild and non-specific features. They were different from the typical face. So a tiny terminal deletion should not be given the name cri du chat without care.
+## X
+| Feature | How often, about |
+| Cry in infancy | 95% |
+| Small head | Nearly all |
+| Learning disability | Nearly all; moderate to severe |
+| Heart defect | 15 to 30% |
+| Epilepsy | 5 to 15%; uncommon |
+| Self-injury | 70 to 90% at some time |
+| Spinal curve by adult life | Over half |
+### Milestones with early support
+| Milestone | About |
+| Sits | By 3 years, most |
+| Walks | By 6, most |
+| Short sentences | Half |
+| Feeds self | Most |
+| Dry by day | Half |
+### Adults: new studies in 2026
+| Study | Finding |
+| 70 adults, median age 31 | Poor sleep in 49%, insomnia in 36%. Many with a sleep problem had never been assessed |
+| 23 adults, aged 18 to 50 | Feeding trouble began at birth in 96%, and swallowing trouble went on through life |
+### Worked example: recurrence
+A baby has a 5p deletion with extra material from 13q. The mother carries a balanced t(5;13), and has had one other loss.
+- Often quoted risk of a live-born affected child: about 9 to 19%.
+- She is also at risk of miscarriage, and of the opposite change.
+- If neither parent carries a change: under 1%.
+An affected parent: 1 in 2. A few families with small deletions through several generations are known, some with mild signs.
+## D
+| Condition | Tells it apart |
+| Wolf-Hirschhorn | Fits, nose bridge |
+| Trisomy 18 | Clenched hands, early death |
+| Angelman | Laughing, fits, ataxia, no cry |
+| Laryngomalacia | Noise on breathing in, normal growth |
+| Smith-Magenis | Sleep upside down, hugging |
+| Mowat-Wilson | Hirschsprung, ear lobes |
+| Hypothyroidism | Hoarse cry, newborn test |
+## N
+About 5 to 10% die, mostly in the first year from chest infection, heart defects or breathing failure. After this, many reach their 50s and beyond. Skills improve with early teaching, and do not usually regress. If skills are lost, look for pain, low mood, epilepsy or sleep problems.
+## M
+| Need | Plan |
+| Newborn | Feeding help, watch breathing |
+| Therapy | Physiotherapy from the first weeks; daily play and movement |
+| Speech | Signs, pictures and devices at the same time as sounds |
+| Swallow | Review at each stage of life, also in adults |
+| Behaviour | Find the trigger: pain, boredom, demand. Teach another way to ask |
+| Sleep | Routine, melatonin if needed; check for apnoea; ask adults too |
+| Constipation | Treat early |
+| Spine | Yearly in growth |
+| Teeth | Regular care; crowded jaw |
+| Hearing and eyes | Yearly in childhood |
+| Anaesthetic | Small, floppy voice box and small jaw: plan for a hard airway |
+| Adults | Yearly learning disability health check, transition plan from 14 |
+## G
+- Tell parents what the child is likely to do, not only what is hard. Meet other families through the support group.
+- “The name comes from the cry. Many families prefer 5p minus.”
+- The parent’s test is quick, and answers the question of next time.
+- With a translocation, draw the family tree and offer tests to brothers and sisters.
+- Contraception, consent and safeguarding matter for teenagers and adults.
+- Parents’ own sleep and health: ask, and offer a carer’s assessment.
+## P
+- Scan: small head, small cerebellum, slow growth, wide-set eyes, extra neck fluid, heart defect. Many look normal.
+- Array on CVS or amniocentesis.
+- NIPT for 5p loss is not an NHS test. If a private test is positive, confirm it.
+- Carrier parent: early CVS with array and FISH, or PGT-SR.
+## Q
+? A newborn has a high mewing cry, a small head and wide-set eyes. What test?
+= Microarray, R28.
+? Which skill is usually stronger: speech or understanding?
+= Understanding.
+? Array shows loss of 5p15.33 only, with mild speech delay. Is this typical cri du chat?
+= No. The regions for the classic face and learning disability are kept.
+? Which gene loss was linked with smaller heads and later milestones in 2026?
+= TRIO.
+? An adult begins to hit her head. What do you do first?
+= Look for pain: teeth, ears, reflux, constipation. Then sleep and mood.
+## W
+- Noisy breathing or blue spells in a baby: urgent review.
+- New self-injury or lost skills: look for illness.
+- Choking or repeated chest infections at any age: swallow assessment.
+## S
+Cri du Chat Syndrome Support Group UK, Unique, Contact, The Challenging Behaviour Foundation.
+## R
+- [Guala 2026: TRIO and outcome](https://doi.org/10.3390/ijms27219400)
+- [Vanneste 2026: 3D face study](https://doi.org/10.1136/jmg-2025-110940)
+- [Bellone 2026: sleep in adults](https://doi.org/10.1016/j.sleep.2026.109250)
+- [Sforza 2026: swallowing from birth to adult life](https://doi.org/10.1002/ajmg.a.70370)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

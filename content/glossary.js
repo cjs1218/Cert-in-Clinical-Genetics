@@ -368,6 +368,14 @@ ptosis = drooping of the upper eyelid, on one or both sides.
 vestibular = to do with the balance part of the inner ear.
 crystallin; crystallins = the main proteins of the lens. They keep it clear.
 subretinal = placed under the retina, as in some gene therapies.
+choroid = the layer of blood vessels under the retina.
+ornithine = an amino acid. A very high level points to gyrate atrophy of the retina.
+melanosome; melanosomes = the small bag inside a pigment cell where melanin is made.
+septum pellucidum = a thin wall in the midline of the brain. It may be missing in septo-optic dysplasia.
+hypopituitarism = when the pituitary gland makes too little of one or more hormones.
+zonule; zonules; zonular = the fine fibres that hold the lens of the eye in place.
+FSGS; focal segmental glomerulosclerosis = scarring in parts of some kidney filters, which leaks protein into the urine.
+visual evoked potentials; visual evoked potential = a test of brain signals after the eye sees light or a pattern.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

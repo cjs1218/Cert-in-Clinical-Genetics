@@ -2036,7 +2036,7 @@ E Pale patches from the mid-periphery inwards, with little pigment clumping and 
 I Autofluorescence, OCT and fields. • R33 or R32. • Plasma ornithine: 10 to 20 times normal in gyrate atrophy. • Microarray if there is delay or deafness (Xq21 deletion).
 D X-linked retinitis pigmentosa, RPE65 disease (dominant form), Usher syndrome, and advanced retinitis pigmentosa.
 N Choroideremia: fields shrink through the 20s to 40s, but central sight is often kept to 50 to 60. Carriers are usually well, but some lose sight later through X-inactivation. Gyrate atrophy: blindness by 40 to 60.
-M Yearly eye review, cataract surgery and treatment of macular cysts. • Low vision, mobility and driving advice. • Gene therapy remains in trials. • Gyrate atrophy: vitamin B6 trial and an arginine-restricted diet under a metabolic team.
+M Yearly eye review, cataract surgery and treatment of macular cysts. • Low vision, mobility and driving advice. • Gene therapy trials have shown no certain overall benefit (pooled results, 2026). • Gyrate atrophy: vitamin B6 trial and an arginine-restricted diet under a metabolic team.
 G Choroideremia: X-linked. All daughters of an affected man are carriers; sons of a carrier are at 1 in 2. A carrier’s retina can confirm the pattern when genes are unclear. Gyrate atrophy: recessive, 1 in 4.
 P Prenatal testing is possible with known variants.
 S Retina UK, Choroideremia Research Foundation.
@@ -2114,7 +2114,7 @@ P Severe growth restriction with a typical profile, cleft or heart defect. Micro
 S Wolf-Hirschhorn Syndrome Trust, Unique.
 
 @cri-du-chat-syndrome
-B Terminal or interstitial 5p loss affects about 1 in 15,000 to 50,000 births. The cry maps to 5p15.3 and severe learning disability to 5p15.2. About 80 to 90% are new, mostly from the father’s chromosome.
+B Terminal or interstitial 5p loss affects about 1 in 15,000 to 50,000 births. The cry maps to 5p15.3 and severe learning disability to 5p15.2, where loss of TRIO is linked with a smaller head and later milestones. About 80 to 90% are new, mostly from the father’s chromosome.
 H High cat-like cry, slow growth, feeding, sleep and constipation. • Behaviour: self-injury, repetitive movement, short attention. • Family miscarriages.
 E Small head, round face that lengthens with age, wide-set down-slanting eyes, small chin, low ears, single palm crease and spinal curve.
 I Microarray (R28), then parental chromosomes (R465). • Echocardiogram, kidney scan, hearing and eyes.
