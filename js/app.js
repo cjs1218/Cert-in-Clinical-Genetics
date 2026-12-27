@@ -132,7 +132,7 @@ function runSBA(qs, o) {
       if (o.exam) { document.querySelectorAll('.opt').forEach(x => { x.classList.toggle('sel', x === b); x.setAttribute('aria-pressed', x === b); }); $('#next').disabled = false; return; }
       const ok = pick === q.o[0]; res[i] = { q, pick, ok }; record(q.id, ok);
       document.querySelectorAll('.opt').forEach((x, n) => { const op = opts[n], right = op === q.o[0]; x.disabled = true; if (right) x.classList.add('yes'); else if (x === b) x.classList.add('no'); x.innerHTML = `<span>${op[0]}</span>${right ? ' <em>Correct answer</em>' : x === b ? ' <em>Your answer</em>' : ''}<small>${op[1]}</small>`; });
-      $('#out').innerHTML = `<p class="fb ${ok ? 'g' : 'b'}">${ok ? 'Correct' : 'Not this time'}</p><p class="small">Source: ${src(q.r)}</p><p class="small">${report(q.id)}</p><div class="row"><button class="pri" id="next">${i + 1 < qs.length ? 'Next question' : 'See results'}</button></div>`;
+      $('#out').innerHTML = `<p class="fb ${ok ? 'g' : 'b'}">${ok ? 'Correct' : 'Not this time'}</p>${testsIn(q.q + ' ' + q.o.flat().join(' '))}<p class="small">Source: ${src(q.r)}</p><p class="small">${report(q.id)}</p><div class="row"><button class="pri" id="next">${i + 1 < qs.length ? 'Next question' : 'See results'}</button></div>`;
       $('#next').onclick = go; $('#next').focus({ preventScroll: true });
     };
     if (o.exam && i) showClock();
@@ -228,6 +228,7 @@ function caseRun(id) {
       el.querySelectorAll('.opt').forEach((x, n) => { const r = opts[n] === s.o[0]; x.disabled = true; if (r) x.classList.add('yes'); else if (x === b) x.classList.add('no'); x.innerHTML = `<span>${opts[n][0]}</span>${r ? ' <em>Best choice</em>' : x === b ? ' <em>Your answer</em>' : ''}<small>${opts[n][1]}</small>`; });
       const last = ++i === c.steps.length; active(); save();
       el.querySelector('.out').innerHTML = last ? `<p class="fb g">Case complete: ${right} of ${c.steps.length} best choices</p><p class="small">Sources: ${src(topic(c.t).refs.slice(0, 4))}</p><p class="small">${report(id)}</p><div class="row"><a class="btn pri" href="#practice-${c.t}">Practise this topic</a><a class="btn" href="#area-${topic(c.t).area}">More in this area</a></div>` : '<div class="row"><button class="pri go">What happens next</button></div>';
+      el.querySelector('.out').insertAdjacentHTML('afterbegin', testsIn(s.o.flat().join(' ')));
       const g = el.querySelector('.go'); if (g) g.onclick = () => { g.parentNode.remove(); next(); };
     };
   }; next();
@@ -408,6 +409,21 @@ function progress() {
 function about() {
   page(`<h1>About this site</h1><p>A free revision site for UK clinical genetics trainees. It follows the 2021 curriculum, updated in January 2026.</p><h2>How questions are made</h2><p>Questions were drafted with AI. Each topic lists sources for checking and further reading, and the date it was written. A topic stays marked as a draft until a named clinician has reviewed it. There are ${TOPICS.length} topics, ${SBA.length} single best answer questions and ${SAQ.length} short answer questions. Test criteria come from the National Genomic Test Directory, version 9.2 (November 2026). Where cancer guidelines differ, this site follows UKCGG.</p><h2>Help improve it</h2><p>Consultants and trainees can suggest or correct questions. <a href="${REPO}" target="_blank" rel="noopener">See the project on GitHub</a>.</p><h2>Limits</h2><p>This is for exam revision only. Check current guidance before any clinical decision. Never enter patient details.</p>`);
 }
+
+/* ---------- R codes ---------- */
+// Links every Test Directory code in the text to its page in the GeneRoute Explorer. Runs on anything added to the page, so quiz answers are covered too.
+const isCode = c => Object.prototype.hasOwnProperty.call(CODE_NAMES, c);
+// Answer options are buttons, which cannot hold links, so their codes are listed below once the question is answered.
+const testsIn = text => { const l = [...new Set(text.match(/\bR\d{1,3}\b/g) || [])].filter(isCode); return l.length ? `<p class="small">Tests mentioned: ${l.map(c => `<a class="rc" href="${GR + c}" target="_blank" rel="noopener">${c}: ${CODE_NAMES[c]}</a>`).join('; ')}</p>` : ''; };
+function linkCodes(root) {
+  const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => /\bR\d/.test(n.data) && n.parentElement && !n.parentElement.closest('a,button,summary,option,textarea,svg,h1') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT }), nodes = [];
+  while (walk.nextNode()) nodes.push(walk.currentNode);
+  for (const n of nodes) {
+    const l = n.data.split(/\b(R\d{1,3})\b/); if (!l.some((t, i) => i % 2 && isCode(t))) continue;
+    n.replaceWith(...l.map((t, i) => { if (!(i % 2) || !isCode(t)) return t; const a = document.createElement('a'); a.href = GR + t; a.target = '_blank'; a.rel = 'noopener'; a.className = 'rc'; a.title = CODE_NAMES[t] + ' (opens the Test Directory Explorer)'; a.textContent = t; return a; }));
+  }
+}
+new MutationObserver(() => linkCodes(main)).observe(main, { childList: true, subtree: true });
 
 /* ---------- Routing ---------- */
 function route() {
