@@ -2,6 +2,7 @@
 const $ = s => document.querySelector(s), main = $('#main');
 const REPO = 'https://github.com/cjs1218/Cert-in-Clinical-Genetics', GR = 'https://generoute.co.uk/test-directory-explorer/#';
 TOPICS.forEach(t => { t.area = t.area || 'cancer'; });
+const pic = (a, w) => `<img class="pic" src="img/${a}.${a === 'general' ? 'svg' : 'png'}" width="${w}" height="${w}" alt="">`;
 const areaOf = id => AREAS.find(a => a.id === id), topicsIn = a => TOPICS.filter(t => t.area === a);
 const topic = id => TOPICS.find(t => t.id === id), inTopic = id => SBA.filter(q => q.t === id);
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -32,7 +33,7 @@ function clock(secs, done) {
 }
 const page = (h, wide) => { main.innerHTML = wide ? h : `<div class="in">${h}</div>`; };
 const src = keys => keys.map(k => `<a href="${REFS[k][1]}" target="_blank" rel="noopener">${REFS[k][0]}</a>`).join('; ');
-const report = id => `<a href="${REPO}/issues/new?title=${encodeURIComponent('Question ' + id)}" target="_blank" rel="noopener">Report a problem with this question</a>`;
+const report = id => `<a href="${REPO}/issues/new?title=${encodeURIComponent('Problem: ' + id)}" target="_blank" rel="noopener">Report a problem with this page</a>`;
 
 /* ---------- Home: the curriculum drawn as a pedigree ---------- */
 const POS = { general: [1.6, 0], lab: [2.6, 0], cancer: [1, 1], cardiac: [2.1, 1], neuro: [3.2, 1], risk: [0, 1], prenatal: [0, 2], dysmorph: [1.1, 2], mito: [2.34, 2], metabolic: [3.3, 2], ethics: [2.8, 3], counsel: [1.7, 3] };
@@ -53,24 +54,24 @@ function home() {
   const d = due().length, s = streak(), done = db.daily === day();
   page(`<section class="hero"><div class="in"><div><h1>Clinical genetics revision</h1><p>Practise for the RCPath certificate and the ECMGG, one branch of the curriculum at a time.</p>
     <div class="row"><a class="btn pri" href="#daily">${done ? 'Do five more' : 'Today’s five questions'}</a>${d ? `<a class="btn" href="#mistakes">Review ${plural(d, 'mistake')}</a>` : ''}</div>
-    <p class="key">${s ? `${plural(s, 'day')} in a row. ` : ''}Tap a branch to start. It fills as you answer correctly.</p></div>
-    <svg id="map" role="group" aria-label="Curriculum map"></svg></div></section>
-    <div class="in"><div class="two"><section><h2>Learn</h2><ul class="list">
+    ${s ? `<p class="key">${plural(s, 'day')} in a row.</p>` : ''}</div>
+    <img src="img/hero.jpg" width="1267" height="950" alt="Five trainee doctors reading, talking and climbing on a DNA double helix"></div></section>
+    <div class="in"><h2>Choose an area</h2><ul class="tiles">${AREAS.map(a => `<li><a href="#${a.id === 'risk' ? 'risk' : 'area-' + a.id}">${pic(a.id, 120)}<b>${a.name}</b><span>${Math.round(areaMastery(a) * 100)}%</span></a></li>`).join('')}</ul><div class="two"><section><h2>Learn</h2><ul class="list">
       <li><a href="#topics"><b>All topics</b><span>${TOPICS.length} topics, ${SBA.length} questions, ${CASES.length} cases</span><i>${Math.round(mastery(SBA) * 100)}%</i></a></li>
+      <li><a href="#reference"><b>Reference</b><span>${BOOK.length} short entries on conditions and clinic problems</span></a></li>
       <li><a href="#risk"><b>Pedigree risk sums</b><span>${RISK.length} types, with new numbers each time</span><i>${Math.round(riskMastery() * 100)}%</i></a></li>
       <li><a href="#curriculum"><b>Curriculum checklist</b><span>Find where each condition is covered</span></a></li></ul></section>
     <section><h2>Practise for the exam</h2><ul class="list">
       <li><a href="#mock"><b>ECMGG written paper</b><span>Timed single best answers</span></a></li>
       <li><a href="#saq"><b>RCPath short answers</b><span>Write, then mark against a model</span></a></li>
       <li><a href="#oral"><b>ECMGG oral stations</b><span>For two or three people</span></a></li></ul></section></div></div>`, 1);
-  drawMap();
 }
 
 /* ---------- Areas and topics ---------- */
 function area(id) {
   const a = areaOf(id); if (!a) return topicsPage(); if (id === 'risk') return riskList();
   const ts = topicsIn(id), ids = ts.map(t => t.id), cs = CASES.filter(c => ids.includes(c.t)), ss = SAQ.filter(c => ids.includes(c.t));
-  page(`<p class="crumb"><a href="#topics">All topics</a></p><h1>${a.name}</h1><div class="row"><a class="btn pri" href="#practice-in-${id}">Practise ${plural(inArea(id).length, 'question')}</a></div><ul class="list">${ts.map(topicRow).join('')}</ul>
+  page(`<p class="crumb"><a href="#topics">All topics</a></p><div class="head">${pic(id, 96)}<h1>${a.name}</h1></div><div class="row"><a class="btn pri" href="#practice-in-${id}">Practise ${plural(inArea(id).length, 'question')}</a></div><ul class="list">${ts.map(topicRow).join('')}</ul>
     ${cs.length ? `<h2>Cases</h2><ul class="list">${cs.map(c => `<li><a href="#${c.id}"><b>${c.title}</b><span>${topic(c.t).name}, ${c.steps.length} decisions</span></a></li>`).join('')}</ul>` : ''}
     ${ss.length ? `<h2>Short answers</h2><ul class="list">${ss.map(c => `<li><a href="#${c.id}"><b>${c.title}</b><span>${topic(c.t).name}</span></a></li>`).join('')}</ul>` : ''}`);
 }
@@ -79,7 +80,7 @@ function topicsPage() {
   page(`<h1>All topics</h1><label for="find"><b>Find a topic, gene or condition</b></label><input type="text" id="find" autocomplete="off"><div class="row"><a class="btn" href="#curriculum">Curriculum checklist</a><a class="btn" href="#practice-all">Practise everything</a></div><div id="found"></div>`);
   const draw = () => {
     const q = $('#find').value.trim().toLowerCase(), hit = t => !q || [t.name, t.genes, t.codes.join(' '), t.trap, ...t.points.flat()].join(' ').toLowerCase().includes(q);
-    const h = AREAS.filter(a => a.id !== 'risk').map(a => { const ts = topicsIn(a.id).filter(hit); return ts.length ? `<h2><a href="#area-${a.id}">${a.name}</a></h2><ul class="list">${ts.map(topicRow).join('')}</ul>` : ''; }).join('');
+    const h = AREAS.filter(a => a.id !== 'risk').map(a => { const ts = topicsIn(a.id).filter(hit); return ts.length ? `<div class="head sm">${pic(a.id, 56)}<h2><a href="#area-${a.id}">${a.name}</a></h2></div><ul class="list">${ts.map(topicRow).join('')}</ul>` : ''; }).join('');
     $('#found').innerHTML = h || '<p>No topic matches. Try a gene name or a shorter word.</p>';
   };
   $('#find').oninput = draw; draw();
@@ -93,6 +94,7 @@ function topicPage(id) {
     <dl>${t.points.map(p => `<dt>${p[0]}</dt><dd>${p[1]}</dd>`).join('')}</dl>
     <div class="trap"><p><b>Exam trap:</b> ${t.trap}</p></div>
     <div class="row"><a class="btn pri" href="#practice-${id}">Practise ${plural(inTopic(id).length, 'question')}</a>${extra.map(e => `<a class="btn" href="#${e[0]}">${e[1]}</a>`).join('')}</div>
+    ${BOOK.some(b => b.topic === id) ? `<h2>In the reference</h2><ul class="chips">${BOOK.filter(b => b.topic === id).map(b => `<li><a href="#ref-${b.id}">${b.name}</a></li>`).join('')}</ul>` : ''}
     <div class="two">${t.codes.length ? `<section><h2>Tests on GeneRoute</h2><ul class="links">${t.codes.map(c => `<li><a href="${GR + c}" target="_blank" rel="noopener">${c}: criteria and genes</a></li>`).join('')}</ul></section>` : ''}
     <section><h2>Further reading</h2><ul class="links">${t.refs.map(k => `<li>${src([k])}</li>`).join('')}</ul></section></div>`);
 }
@@ -189,7 +191,7 @@ function oral(id) {
 
 /* ---------- Risk sums ---------- */
 function riskList() {
-  page(`<h1>Pedigree risk sums</h1><p>The numbers change every time. Work it out on paper, then check each step.</p><div class="row"><a class="btn pri" href="#risk-mix">Give me a random one</a></div><ul class="list">${RISK.map(g => { const r = db.risk[g.id]; return `<li><a href="#risk-${g.id}"><b>${g.name}</b><span>${g.skill}</span><i>${r ? `${r.ok}/${r.n} right` : 'New'}</i></a></li>`; }).join('')}</ul>`);
+  page(`<div class="head">${pic('risk', 96)}<h1>Pedigree risk sums</h1></div><p>The numbers change every time. Work it out on paper, then check each step.</p><div class="row"><a class="btn pri" href="#risk-mix">Give me a random one</a></div><ul class="list">${RISK.map(g => { const r = db.risk[g.id]; return `<li><a href="#risk-${g.id}"><b>${g.name}</b><span>${g.skill}</span><i>${r ? `${r.ok}/${r.n} right` : 'New'}</i></a></li>`; }).join('')}</ul>`);
 }
 const lastLevel = {};
 function risk(id) {
@@ -210,6 +212,36 @@ function risk(id) {
   $('#hint').onclick = () => note(p.hint); $('#show').onclick = () => { log(0); work(''); };
 }
 
+/* ---------- Desk reference ---------- */
+const gene = b => `https://www.ncbi.nlm.nih.gov/books/NBK1116/?term=${encodeURIComponent(b.gene)}`;
+const codeList = cs => cs.length ? `<ul class="links">${cs.map(k => `<li><a href="${GR + k}" target="_blank" rel="noopener">${k}: ${CODE_NAMES[k]}</a></li>`).join('')}</ul>` : '';
+let refState = { q: '', a: '' };
+function reference() {
+  page(`<h1>Reference</h1><p>Short entries on ${BOOK.filter(b => b.kind === 'c').length} conditions and ${BOOK.filter(b => b.kind === 'a').length} common clinic problems.</p><p class="draft">Draft, waiting for clinician review</p>
+    <label for="find"><b>Find a condition, gene, sign or R code</b></label><input type="text" id="find" autocomplete="off">
+    <label for="pick"><b>Area</b></label><select id="pick"><option value="">All areas</option>${AREAS.filter(a => BOOK.some(b => b.area === a.id)).map(a => `<option value="${a.id}">${a.name}</option>`).join('')}</select><div id="found" aria-live="polite"></div>`);
+  $('#find').value = refState.q; $('#pick').value = refState.a;
+  const row = b => `<li><a href="#ref-${b.id}"><b>${b.name}</b><span>${b.kind === 'c' ? b.genes : 'Look for: ' + b.think}</span></a></li>`;
+  const draw = () => {
+    const q = refState.q = $('#find').value.trim().toLowerCase(), a = refState.a = $('#pick').value, w = q.split(/\s+/).filter(Boolean);
+    const text = b => Object.values(b).flat(2).join(' ').toLowerCase();
+    let l = BOOK.filter(b => (!a || b.area === a) && w.every(x => text(b).includes(x)));
+    const rank = b => q && (b.name + ' ' + (b.genes || '')).toLowerCase().includes(q) ? 0 : 1;
+    const cs = l.filter(b => b.kind === 'c').sort((x, y) => rank(x) - rank(y) || x.name.localeCompare(y.name)), as = l.filter(b => b.kind === 'a').sort((x, y) => x.name.localeCompare(y.name));
+    $('#found').innerHTML = (as.length && !q ? `<h2>How to approach</h2><ul class="list">${as.map(row).join('')}</ul>` : '') + (cs.length ? `<h2>Conditions${q ? '' : ' A to Z'}</h2><ul class="list">${cs.map(row).join('')}</ul>` : '') + (as.length && q ? `<h2>How to approach</h2><ul class="list">${as.map(row).join('')}</ul>` : '') || '<p>Nothing matches. Try a gene name or fewer words.</p>';
+  };
+  $('#find').oninput = draw; $('#pick').onchange = draw; draw();
+}
+function refPage(id) {
+  const b = BOOK.find(x => x.id === id); if (!b) return reference();
+  const t = topic(b.topic), rows = b.kind === 'c' ? [['Genes', b.genes], ['Inheritance', b.inh], ['Key features', b.key], ['Diagnosis', b.dx], ['Management', b.mx], ['Family and recurrence', b.fam]] : [['Ask about', b.ask], ['Look for', b.look], ['Think of', b.think], ['Tests', b.test], ['Do not miss', b.warn]];
+  page(`<p class="crumb"><a href="#reference">Reference</a></p><h1>${b.name}</h1><p class="draft">Draft, waiting for clinician review. Written 27 December 2026.</p>
+    <dl>${rows.map(r => `<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl>
+    ${b.upd.length ? `<section class="upd"><h2>Recent guidance</h2>${b.upd.map(u => `<p>${u[0]} <a href="${u[1]}" target="_blank" rel="noopener">${u[2]}</a></p>`).join('')}</section>` : ''}
+    <div class="two">${b.codes.length ? `<section><h2>Tests</h2>${codeList(b.codes)}<p class="small">Codes match Test Directory v9.2, November 2026. GeneRoute shows the full criteria.</p></section>` : ''}
+    <section><h2>Learn more</h2><ul class="links"><li><a href="#topic-${t.id}">Revise and practise: ${t.name}</a></li>${b.kind === 'c' ? `<li><a href="${gene(b)}" target="_blank" rel="noopener">Search GeneReviews</a></li>` : ''}${t.refs.filter(k => b.area === 'cancer' && /UKCGG/.test(REFS[k][0])).map(k => `<li>${src([k])}</li>`).join('')}</ul></section></div><p class="small">${report(b.name)}</p>`);
+}
+
 /* ---------- Curriculum checklist ---------- */
 function curriculum() {
   const n = CURRICULUM.reduce((a, s) => a + s.groups.reduce((b, g) => b + g.items.length, 0), 0);
@@ -219,9 +251,9 @@ function curriculum() {
 /* ---------- Progress and about ---------- */
 function progress() {
   const seen = SBA.filter(q => db.q[q.id]).length, pb = (n, v) => `<div class="pb"><span>${n}</span><div class="bar"><div style="width:${v * 100}%"></div></div><span>${Math.round(v * 100)}%</span></div>`;
-  page(`<h1>Your progress</h1><p>${seen} of ${SBA.length} questions tried. ${plural(streak(), 'day')} in a row. ${plural(due().length, 'mistake')} due for review.</p>${due().length ? '<div class="row"><a class="btn pri" href="#mistakes">Review mistakes</a></div>' : ''}<h2>Correct at last try</h2>${AREAS.map(a => pb(`<a href="#area-${a.id}">${a.name}</a>`, areaMastery(a))).join('')}
+  page(`<h1>Your progress</h1><p>${seen} of ${SBA.length} questions tried. ${plural(streak(), 'day')} in a row. ${plural(due().length, 'mistake')} due for review.</p>${due().length ? '<div class="row"><a class="btn pri" href="#mistakes">Review mistakes</a></div>' : ''}<div class="mapbox"><svg id="map" role="group" aria-label="Curriculum map"></svg><p class="key">Each shape fills as you answer that area’s questions correctly.</p></div><h2>Correct at last try</h2>${AREAS.map(a => pb(`<a href="#area-${a.id}">${a.name}</a>`, areaMastery(a))).join('')}
     <h2>Your data</h2><p>${saved ? 'Progress is saved only in this browser on this device. Nobody else can see it. Clearing your browser data removes it.' : 'This browser is blocking storage, so progress will be lost when you close the page.'}</p><div class="row"><button id="wipe">Delete my progress</button></div>`);
-  $('#wipe').onclick = e => { if (!e.target.dataset.sure) { e.target.dataset.sure = 1; e.target.textContent = 'Delete everything? Press again'; return; } db = { q: {}, risk: {}, saq: {}, days: [], daily: '' }; save(); progress(); };
+  drawMap(); $('#wipe').onclick = e => { if (!e.target.dataset.sure) { e.target.dataset.sure = 1; e.target.textContent = 'Delete everything? Press again'; return; } db = { q: {}, risk: {}, saq: {}, days: [], daily: '' }; save(); progress(); };
 }
 function about() {
   page(`<h1>About this site</h1><p>A free revision site for UK clinical genetics trainees. It follows the 2021 curriculum, updated in January 2026.</p><h2>How questions are made</h2><p>Questions were drafted with AI. Each topic lists sources for checking and further reading, and the date it was written. A topic stays marked as a draft until a named clinician has reviewed it. There are ${TOPICS.length} topics, ${SBA.length} single best answer questions and ${SAQ.length} short answer questions. Test criteria come from the National Genomic Test Directory, version 9.2 (November 2026). Where cancer guidelines differ, this site follows UKCGG.</p><h2>Help improve it</h2><p>Consultants and trainees can suggest or correct questions. <a href="${REPO}" target="_blank" rel="noopener">See the project on GitHub</a>.</p><h2>Limits</h2><p>This is for exam revision only. Check current guidance before any clinical decision. Never enter patient details.</p>`);
@@ -231,11 +263,11 @@ function about() {
 function route() {
   stopClock(); const h = location.hash.slice(1) || 'home', [a, ...r] = h.split('-'), id = r.join('-');
   if (h === 'main') return;
-  const V = { home, topics: topicsPage, curriculum, exams, progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), risk: () => id ? risk(id) : riskList(),
+  const V = { home, topics: topicsPage, curriculum, exams, reference, ref: () => refPage(id), progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), risk: () => id ? risk(id) : riskList(),
     daily: () => runSBA(dailySet(), { title: 'Daily five', daily: 1 }), mistakes: () => runSBA(shuffle(due()).slice(0, 15), { title: 'Mistakes', empty: 'Nothing is due today. Missed questions come back the next day.' }),
     practice: () => runSBA(shuffle(id === 'all' ? SBA : areaOf(id.slice(3)) && id.startsWith('in-') ? inArea(id.slice(3)) : inTopic(id)), { title: id === 'all' ? 'All topics' : id.startsWith('in-') ? (areaOf(id.slice(3)) || {}).name : (topic(id) || {}).name || 'Practice', empty: 'There are no questions here yet.' }) };
   (V[a] || home)(); scrollTo(0, 0);
-  const sec = a === 'risk' ? 'risk' : ['exams', 'mock', 'saq', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
+  const sec = a === 'risk' ? 'risk' : ['reference', 'ref'].includes(a) ? 'reference' : ['exams', 'mock', 'saq', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
   document.querySelectorAll('nav a').forEach(n => n.getAttribute('href') === '#' + sec ? n.setAttribute('aria-current', 'page') : n.removeAttribute('aria-current'));
 }
 addEventListener('hashchange', () => { route(); main.focus({ preventScroll: true }); }); route();

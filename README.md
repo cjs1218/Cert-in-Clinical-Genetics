@@ -2,7 +2,7 @@
 
 A free revision site for UK clinical genetics trainees sitting the RCPath Certificate in Medical Genetics or the ECMGG.
 
-**Status: draft.** It covers all 12 areas. The questions were drafted with AI and have not yet been reviewed by a clinician.
+**Status: draft.** It covers every condition named in the 2021 curriculum. The questions and reference were drafted with AI and have not yet been reviewed by a clinician, so they are for learning and not for patient care.
 
 ## Run it
 
@@ -15,6 +15,8 @@ Open `index.html` in a browser. There is nothing to install or build.
 | `content/areas.js` | The 12 areas, and helpers for the content files |
 | `content/cancer.js` | Cancer topics, questions, cases, oral stations and references |
 | `content/*.js` | One file for each other area, in the same format |
+| `content/reference.js` | The A to Z reference. Original text: do not copy from textbooks |
+| `content/curriculum.js` | Curriculum checklist. The tests check that every item is covered |
 | `js/risk.js` | Pedigree risk questions, with new numbers each time |
 | `js/app.js` | Pages, timers and progress |
 | `tests/risk.test.js` | Checks risk answers by simulation, and the format of the content |

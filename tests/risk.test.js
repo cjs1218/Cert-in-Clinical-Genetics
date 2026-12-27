@@ -2,7 +2,7 @@
 const { RISK, parseAnswer, isRight, val } = require('../js/risk.js');
 const fs = require('fs'), path = require('path'), vm = require('vm'), dir = path.join(__dirname, '../content/');
 const files = ['areas', 'cancer', ...fs.readdirSync(dir).map(f => f.replace('.js', '')).filter(f => !['areas', 'cancer'].includes(f))];
-const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM })');
+const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM, BOOK, CODE_NAMES })');
 const N = 3e6, R = Math.random; let bad = 0;
 const ok = (c, m) => { if (!c) { bad++; console.log('FAIL', m); } };
 // Each simulation returns [counted, hits] from first principles.
@@ -44,5 +44,11 @@ console.log(`${items} curriculum items mapped; ${noQ.length} without the word in
 for (const a of C.AREAS) ok(a.id === 'risk' || C.TOPICS.some(t => (t.area || 'cancer') === a.id), 'area ' + a.id);
 const long = C.SBA.filter(q => q.o.slice(1).every(o => o[0].length < q.o[0][0].length));
 console.log(`${C.TOPICS.length} topics, ${C.SBA.length} SBA, ${C.SAQ.length} SAQ, ${C.CASES.length} cases, ${C.ORAL.length} oral; right answer longest in ${long.length}: ${long.map(q => q.id)}`);
+const bid = new Set();
+for (const b of C.BOOK) {
+  ok(!bid.has(b.id), 'duplicate reference ' + b.id); bid.add(b.id); ok(C.TOPICS.some(t => t.id === b.topic), 'reference topic ' + b.id);
+  ok(b.codes.every(k => C.CODE_NAMES[k]), 'reference code ' + b.id); ok((b.kind === 'c' ? [b.genes, b.inh, b.key, b.dx, b.mx, b.fam] : [b.ask, b.look, b.think, b.test, b.warn]).every(Boolean), 'reference text ' + b.id);
+}
+console.log(C.BOOK.length + ' reference entries');
 console.log(bad ? bad + ' problems' : 'All checks passed');
 process.exit(bad ? 1 : 0);
