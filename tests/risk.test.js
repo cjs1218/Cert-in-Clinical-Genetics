@@ -2,7 +2,7 @@
 const { RISK, parseAnswer, isRight, val } = require('../js/risk.js');
 const fs = require('fs'), path = require('path'), vm = require('vm'), dir = path.join(__dirname, '../content/');
 const files = [...fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8').matchAll(/content\/(\w+)\.js/g)].map(m => m[1]);
-const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM, BOOK, CODE_NAMES, EURO, PAPERS, PAPERLIST, GLOSSARY })');
+const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM, BOOK, CODE_NAMES, EURO, PAPERS, PAPERLIST, GLOSSARY, LINKS, linkPieces })');
 const N = 3e6, R = Math.random; let bad = 0;
 const ok = (c, m) => { if (!c) { bad++; console.log('FAIL', m); } };
 // Each simulation returns [counted, hits] from first principles.
@@ -82,6 +82,11 @@ for (const b of deep) {
 console.log(deep.map(b => b.id + ' ' + words(b)).join(', '));
 ok(C.BOOK.filter(b => b.notes).every(b => /^[a-z0-9-]+$/.test(b.notes)), 'GeNotes page names');
 console.log(full.length + ' full chapters');
+{ const ids = [...new Set([...C.LINKS.values()])]; ok(ids.every(i => i === '-' || (i.startsWith('topic-') ? T.has(i.slice(6)) : bid.has(i))), 'condition links go to a page');
+  const got = (t, self) => C.linkPieces(t, self, new Set()).filter(x => x[1]).map(x => x[1]).join();
+  ok(got('Marfan, VHL and FH disease', 'x') === 'marfan-syndrome,von-hippel-lindau-syndrome,hlrcc-fh-tumour-syndrome', 'condition links by short name');
+  ok(got('oculopharyngeal muscular dystrophy, X (cataract), Marfan syndrome', 'marfan-syndrome') === '', 'condition links avoid false matches');
+  console.log(C.BOOK.reduce((a, b) => a + (got((b.full.find(p => p[0] === 'D') || ['', ''])[1].replace(/<[^>]+>/g, ' '), b.id).split(',').filter(Boolean).length), 0) + ' condition links in differentials'); }
 ok(C.EURO.length === 24, 'European syllabus has 24 groups');
 for (const g of C.EURO) for (const [label, to] of g.items) { const [k, ...x] = to.split('-'), id = x.join('-'); ok(k === 'ref' ? bid.has(id) : k === 'topic' && T.has(id), `European syllabus: ${label} > ${to}`); }
 console.log(C.EURO.reduce((a, g) => a + g.items.length, 0) + ' European syllabus items linked');

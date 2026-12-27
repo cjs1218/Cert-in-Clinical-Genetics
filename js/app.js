@@ -346,6 +346,25 @@ function reference() {
   };
   $('#find').oninput = draw; $('#pick').onchange = draw; draw();
 }
+// Links condition names in the differential diagnosis to their pages, first mention only. Clue columns in tables are left alone.
+const trail = []; let hop = 0, backTo = 0;
+function linkConditions(id) {
+  const box = $('#s-D'); if (!box) return;
+  const walk = document.createTreeWalker(box, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest('a,h2,h3') || (n.parentElement.closest('td,th') || { cellIndex: 0 }).cellIndex > 0 ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT }), nodes = [], done = new Set();
+  while (walk.nextNode()) nodes.push(walk.currentNode);
+  for (const n of nodes) {
+    const l = linkPieces(n.data, id, done); if (l.length < 2) continue;
+    const out = document.createDocumentFragment();
+    for (const [t, to] of l) if (to) { const a = document.createElement('a'); a.href = '#' + (to.startsWith('topic-') ? to : 'ref-' + to); a.textContent = t; a.onclick = () => { trail.push([location.hash, scrollY, BOOK.find(b => b.id === id).name]); hop = 1; }; out.append(a); } else out.append(t);
+    n.replaceWith(out);
+  }
+}
+// After following one of those links, offers a way back to the same place.
+function backLink() {
+  if (!hop && !backTo) trail.length = 0; hop = 0; if (!trail.length) return;
+  const [h, y, name] = trail[trail.length - 1], b = document.createElement('button'); b.className = 'back'; b.textContent = '← Back to ' + name;
+  b.onclick = () => { trail.pop(); backTo = y || 1; location.hash = h; }; main.prepend(b);
+}
 const PARTS = { K: 'Key points', B: 'Background', T: 'Molecular genetics', V: 'Genotype and phenotype', X: 'Risks in numbers', Q: 'Viva practice', R: 'Key references', H: 'History', E: 'Examination', C: 'Diagnostic criteria', I: 'Investigations', D: 'Differential diagnosis', N: 'Natural history', M: 'Management and surveillance', G: 'Genetic advice', P: 'Pregnancy and prenatal diagnosis', S: 'Support groups', W: 'Do not miss' };
 const partBody = x => { if (x[0] === '<') return x; const l = x.split(' \u2022 '); return l.length > 1 ? `<ul>${l.map(y => `<li>${y}</li>`).join('')}</ul>` : `<p>${x}</p>`; };
 function refPage(id) {
@@ -390,7 +409,7 @@ function route() {
   const V = { home, glossary: glossaryPage, papers: papersPage, bayes: bayesPage, topics: topicsPage, curriculum, europe, exams, reference, ref: () => refPage(id), progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), paper: () => paper(id), risk: () => id ? risk(id) : riskList(),
     daily: () => runSBA(dailySet(), { title: 'Daily five', daily: 1 }), mistakes: () => runSBA(shuffle(due()).slice(0, 15), { title: 'Mistakes', empty: 'Nothing is due today. Missed questions come back the next day.' }),
     practice: () => runSBA(shuffle(id === 'all' ? SBA : areaOf(id.slice(3)) && id.startsWith('in-') ? inArea(id.slice(3)) : inTopic(id)), { title: id === 'all' ? 'All topics' : id.startsWith('in-') ? (areaOf(id.slice(3)) || {}).name : (topic(id) || {}).name || 'Practice', empty: 'There are no questions here yet.' }) };
-  closeTerm(); (V[a] || home)(); if (['ref', 'topic', 'papers', 'bayes'].includes(a)) dotTerms(main); scrollTo(0, 0);
+  closeTerm(); (V[a] || home)(); if (a === 'ref') linkConditions(id); backLink(); if (['ref', 'topic', 'papers', 'bayes'].includes(a)) dotTerms(main); scrollTo(0, backTo); backTo = 0;
   const sec = ['risk', 'bayes'].includes(a) ? 'risk' : ['reference', 'ref', 'papers', 'glossary'].includes(a) ? 'reference' : ['exams', 'mock', 'saq', 'paper', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'europe', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
   document.querySelectorAll('nav a').forEach(n => n.getAttribute('href') === '#' + sec ? n.setAttribute('aria-current', 'page') : n.removeAttribute('aria-current'));
 }

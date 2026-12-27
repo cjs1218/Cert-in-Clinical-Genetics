@@ -2423,6 +2423,978 @@ Breast Cancer Now, A-T Society.
 - [Hanson 2023: managing CHEK2 carriers](https://doi.org/10.1016/j.gim.2023.100870)
 - [NICE CG164: familial breast cancer](https://www.nice.org.uk/guidance/cg164)
 - [GeNotes: ATM-associated cancer risk](https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/atm-associated-cancer-risk/)
+@pten-hamartoma-tumour-syndrome
+## K
+- PTEN brakes the PI3K-AKT-mTOR pathway. Loss causes overgrowth, hamartomas and cancer.
+- Measure the head. Macrocephaly is present in over 90%.
+- Main cancer risks: breast, thyroid and womb. Older figures are too high because of how families were found.
+- Thyroid cancer can occur in childhood.
+- It is an important cause of autism with a large head.
+## B
+PTEN hamartoma tumour syndrome (PHTS) covers Cowden syndrome, Bannayan-Riley-Ruvalcaba syndrome, adult Lhermitte-Duclos disease and autism with macrocephaly. These are one condition seen at different ages. Prevalence is quoted as 1 in 200,000, but many people are not diagnosed, so the true figure is probably higher.
+## T
+### Mechanism
+PTEN is a phosphatase. It removes a phosphate from PIP3, which switches off AKT and mTOR. With less PTEN, cells grow larger, divide more and survive longer. PTEN also works in the nucleus to keep chromosomes stable. Growths often show loss of the second copy.
+### Variants
+- Truncating, splice and missense variants are found across the gene. Exon 5, which codes for the phosphatase core, is a common site.
+- Large deletions and promoter variants occur. Interpretation of promoter variants is difficult.
+- A 10q23 deletion that includes PTEN and BMPR1A causes severe polyposis in early childhood.
+- Mosaicism is recognised. Test another tissue if blood is negative and the picture is typical.
+- PTEN has a processed pseudogene (PTENP1), so the test must be specific.
+## H
+- Head size at birth and now. Development, autism and coordination.
+- Thyroid swelling or surgery, breast disease, heavy or irregular periods, bowel polyps, kidney cancer.
+- Lumps, vascular malformations and pain or swelling in a muscle.
+- Unsteadiness or headache in adults (Lhermitte-Duclos disease).
+- Relatives with large heads, goitre, early breast or womb cancer.
+## E
+- Head circumference: usually 58 cm or more in women and 60 cm or more in men.
+- Face: small skin-coloured bumps round the nose, eyes and mouth (trichilemmomas).
+- Mouth: cobbled gums and tongue, high palate.
+- Hands and feet: small keratoses and pits.
+- Penile freckling in boys and men.
+- Thyroid, breasts, lipomas and vascular marks.
+- In a child: tone, joint laxity and development.
+Measure both parents’ heads.
+## C
+### Clinical criteria
+| Major | Minor |
+| Breast cancer | Autism spectrum disorder |
+| Womb cancer | Colon cancer |
+| Follicular thyroid cancer | Three or more oesophageal glycogenic acanthoses |
+| Three or more bowel hamartomas | Three or more lipomas |
+| Adult Lhermitte-Duclos disease | Learning disability |
+| Macrocephaly | Papillary thyroid cancer |
+| Penile freckling | Thyroid nodules or goitre |
+| Multiple typical skin or mouth lesions | Kidney cancer, vascular anomalies, testicular lipomatosis |
+Clinical diagnosis needs three major signs, one of which is macrocephaly, Lhermitte-Duclos disease or bowel hamartomas, or two major with three minor. Testing thresholds are lower than this. Use the current R213 criteria.
+## I
+- R213: PTEN sequencing and dosage.
+- Macrocephaly with autism or delay may also be tested through R27.
+- Thyroid ultrasound at diagnosis by age and family history.
+- Brain MRI only for symptoms. Children may have enlarged perivascular spaces and white matter change, which do not need treatment.
+- A PTEN variant found only in a tumour is usually acquired.
+## V
+Hendricks and colleagues studied 455 European adults. Truncating variants gave a two to threefold higher breast cancer risk, and variants in the phosphatase domain about a twofold higher risk, than other variants. Missense variants appear more often in people found through autism than cancer. Prediction for one person remains poor, so all carriers follow the same surveillance.
+## X
+### Cancer risks by 60
+| Cancer | Older studies | Hendricks 2023, range by method |
+| Female breast | 67 to 78% | 54 to 76% |
+| Womb | 19 to 28% | 6 to 22% |
+| Thyroid | 6 to 38% | 9 to 21% |
+| Bowel, kidney and melanoma | Up to about 30% | Under 10% each |
+### Why the figures differ
+Early studies counted the cancer that led to the diagnosis. That inflates risk. The newer study removed these cancers and also followed people forward. Its lower figures are the better guide, but the confidence intervals are wide. Say this openly in clinic.
+Total cancer risk by 60 was 68 to 86% in women and 16 to 21% in men.
+## D
+- Gorlin syndrome: large head with pits, jaw cysts and basal cell cancers.
+- Birt-Hogg-Dube syndrome: facial bumps, lung cysts and kidney cancer.
+- Juvenile polyposis and Peutz-Jeghers syndrome.
+- PIK3CA overgrowth and Proteus syndrome, which are mosaic and patchy.
+- Tuberous sclerosis.
+- Sotos syndrome and NFIX-related overgrowth.
+- SDHx, KLLN and SEC23B: once proposed as other causes of Cowden syndrome, with weak evidence.
+- Benign familial macrocephaly.
+## N
+The head is large from birth or infancy. Motor delay and low tone are common in childhood and often improve. Skin signs appear by the 20s, and nearly all carriers have some by the late 20s. Benign thyroid disease affects up to three quarters. Benign breast disease is common and makes imaging harder to read. Second cancers are frequent, so follow-up continues after a first cancer.
+## M
+### UK surveillance (UKCGG 2024)
+| Organ | Plan |
+| Breast | NHS very high risk programme: MRI yearly from 30, with mammography from 40 |
+| Thyroid | Ultrasound yearly from 18, or earlier if a relative had thyroid cancer under 16 |
+| Kidney | Ultrasound every 2 years from 40 |
+| Bowel | Colonoscopy at 35 to 40, then by findings |
+| Skin | Baseline review from 30 |
+| Womb | No routine screening. Investigate abnormal bleeding quickly |
+| Brain | MRI only for symptoms |
+The European GENTURIS group published an updated guideline in July 2026. It covers breast, thyroid, womb, kidney, bowel and skin. Compare it with UKCGG advice, which the NHS follows.
+### Surgery
+Discuss risk-reducing mastectomy case by case. It is not usually offered before 30 or after 60. There is no evidence for risk-reducing hysterectomy, although it can be discussed when surgery is needed for another reason.
+### Children
+Physiotherapy, speech therapy, autism assessment and school support. Advise families about neck lumps.
+### mTOR inhibitors
+Sirolimus and everolimus act on the affected pathway. Trials have been small, and they are not standard care.
+## G
+- Autosomal dominant, 1 in 2. Nearly everyone has some sign by 30.
+- Estimates of new variants range from 10% to nearly half. Examine and test parents.
+- Childhood testing is appropriate, because it guides thyroid care and developmental support.
+- Two pathogenic PTEN variants in every cell are not compatible with life.
+- Clear parents: recurrence is low, but not zero because of germline mosaicism.
+## P
+- Prenatal testing and PGT-M are available for a known variant. Neither predicts autism or cancer.
+- A large head can complicate delivery. Tell the obstetric team.
+- Plan breast imaging around pregnancy and breastfeeding.
+## Q
+? A boy of 4 has autism and a head 4 standard deviations above the mean. His mother has a goitre. What next?
+= Measure his parents’ heads, examine skin and mouth, and test PTEN through R213 or R27 by criteria. The mother needs the same assessment.
+? Why quote 54 to 76% for breast cancer when a textbook says 85%?
+= The older figure came from families found because of cancer. The newer study corrected for this. The risk is still high enough for very high risk screening.
+? A tumour panel shows a PTEN variant in a womb cancer. Does the family need testing?
+= Usually not. PTEN is altered in most endometrioid womb cancers. Test blood if she also has a large head, skin signs or a suggestive family history.
+? What is adult Lhermitte-Duclos disease?
+= A slow-growing hamartoma of the cerebellum. In an adult it is a strong pointer to a germline PTEN variant.
+? A toddler has bleeding from many bowel polyps and a large head. What do you test?
+= Copy number at 10q23. A deletion of BMPR1A and PTEN causes severe early polyposis.
+## W
+- Do not miss the condition because nobody measured the head.
+- A thyroid nodule in a child with PHTS needs prompt specialist review.
+- Bleeding between periods or after menopause needs urgent assessment.
+## S
+PTEN UK and Ireland.
+## R
+- [UKCGG PTEN guideline, 2024](https://www.ukcgg.org/media/12988/ukcgg_pten_guideline_v1_26012024.pdf)
+- [Hoogerbrugge 2026: European GENTURIS guideline](https://doi.org/10.1038/s41431-026-02181-z)
+- [Hendricks 2023: cancer risks by sex and variant](https://doi.org/10.1093/jnci/djac188)
+- [Dhawan 2025: international management recommendations](https://doi.org/10.1158/1078-0432.CCR-24-3819)
+- [GeneReviews: PTEN hamartoma tumour syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1488/)
+
+@multiple-endocrine-neoplasia-type-1
+## K
+- Tumours of the parathyroids, pancreas or duodenum, and pituitary.
+- High calcium is the first sign in about 90%, and nearly universal by 50.
+- Metastatic neuroendocrine tumours cause most early deaths.
+- Variant type does not predict outcome.
+- Offer predictive testing in childhood, because blood tests start then.
+## B
+MEN1 affects about 1 in 30,000 people. It is found in 1 to 18% of people with primary hyperparathyroidism in published series, more often if they are under 30 or have several glands involved. It is also found in about a quarter to a third of people with gastrinoma.
+## T
+### Mechanism
+MEN1 on 11q13 encodes menin, a scaffold protein that helps to control gene activity by modifying chromatin. It acts as a tumour suppressor in endocrine tissue. Tumours show loss of the second copy. In some leukaemias, menin does the opposite and supports growth, which is why menin inhibitors exist.
+### Variants
+- Over 1,000 variants are spread through the gene. Most are truncating.
+- Large deletions occur in a few per cent, so dosage analysis is needed.
+- About 5 to 10% of typical families have no variant found.
+- Similar pictures arise from CDKN1B (MEN4), CDC73, CASR and AIP, or by chance.
+## H
+- High calcium: kidney stones, thirst, constipation, tiredness, low mood, fractures.
+- Gastrinoma: repeated ulcers, reflux and diarrhoea.
+- Insulinoma: sweating, confusion or fits when fasting, relieved by food.
+- Pituitary: loss of periods, milk from the breast, low libido, headache, loss of side vision, change in ring or shoe size.
+- Relatives with stones, ulcers, pituitary surgery, pancreatic tumours or early death.
+## E
+Several facial angiofibromas, collagenomas and lipomas. Check visual fields, signs of acromegaly and Cushing syndrome, and the neck for scars.
+## C
+### Making the diagnosis
+| Basis | Requirement |
+| Clinical | Two or more of parathyroid, pituitary and duodenal or pancreatic tumours |
+| Familial | One of these tumours, and a first-degree relative with MEN1 |
+| Genetic | A pathogenic variant, even with no signs |
+A person with one tumour and a relative with an unrelated common tumour can look like MEN1. Test before giving the family a diagnosis.
+## I
+- R217 for endocrine tumours that meet criteria. R151 covers familial hyperparathyroidism.
+- Calcium, parathyroid hormone, vitamin D and urine calcium. Low urine calcium suggests familial hypocalciuric hypercalcaemia.
+- Prolactin, IGF-1, fasting glucose with insulin, and gastrin. Proton pump inhibitors raise gastrin, so interpret results with a specialist.
+- MRI of the pituitary, and MRI, CT or endoscopic ultrasound of the pancreas. Specialist PET scans help to find spread.
+## V
+There is no reliable link between genotype and phenotype. Some families have mainly high calcium, and a few founder families have more pituitary disease. Two people with the same variant can have quite different courses. All carriers need full surveillance.
+## X
+| Feature | Approximate frequency |
+| Hyperparathyroidism | Over 95% by 50 |
+| Any pancreatic or duodenal tumour | 30 to 80% |
+| Gastrinoma | About 40% |
+| Non-functioning pancreatic tumour | About a third by 50; over half on endoscopic ultrasound |
+| Insulinoma | About 10% |
+| Pituitary adenoma | 15 to 55% |
+| Adrenal lesion | 20 to 40%, mostly harmless |
+| Thymic, lung or stomach carcinoid | 3 to 10% |
+| Female breast cancer | About 2 to 3 times the usual risk |
+### Worked example
+A man aged 50 has an affected mother. The family variant is not known. His calcium has always been normal. If 95% of carriers have high calcium by 50, his risk is (0.5 × 0.05) ÷ (0.5 × 0.05 + 0.5) = about 5%. This helps only when the test is not available. A variant test is far better.
+## D
+- Sporadic primary hyperparathyroidism.
+- MEN4 (CDKN1B).
+- MEN2A: medullary thyroid cancer and phaeochromocytoma.
+- CDC73 disease: jaw tumours and parathyroid cancer.
+- Familial hypocalciuric hypercalcaemia: does not need surgery.
+- AIP disease and other familial pituitary tumours.
+- Von Hippel-Lindau syndrome and neurofibromatosis type 1, for pancreatic or duodenal tumours.
+- Tuberous sclerosis, which also causes facial angiofibromas.
+## N
+High calcium usually starts in the 20s, but has been found before 10. Pituitary tumours can occur in childhood and may be larger than sporadic ones. Small pancreatic tumours often stay stable for years. Those over 2 cm are more likely to spread. Thymic carcinoid is rare but aggressive, and mostly affects men who smoke. Life expectancy has improved but remains shortened.
+## M
+### Surveillance: schedules differ
+| Test | GeNotes and Endocrine Society 2012 | GeneReviews |
+| Calcium and parathyroid hormone | Yearly from 8 | Yearly from 5 |
+| Prolactin and IGF-1 | Yearly from 5 | Yearly from 5 |
+| Pituitary MRI | Every 3 years from 5 | Every 3 to 5 years from 5 |
+| Pancreatic hormones | Yearly from under 10 | Yearly from 8 |
+| Gastrin | Yearly from 20 | Yearly from 20 |
+| Pancreatic imaging | Yearly from under 10 | Every 3 to 5 years from 20 |
+| Chest imaging | Every 1 to 2 years from 15 | Consider from 15 |
+Newer practice often starts scans later and spaces them more widely, to limit harm from many scans and false alarms. An international group published 55 recommendations in 2025 (Brandi). Agree a plan with the endocrine team and state which guideline it follows.
+### Treatment
+- Parathyroid: remove three and a half glands or all four, often with the thymus. Removing a single gland leads to recurrence.
+- Gastrinoma: proton pump inhibitor for life. Surgery is for selected people.
+- Insulinoma: surgery.
+- Non-functioning tumours: watch if small. Consider surgery near or above 2 cm, or if growing.
+- Pituitary: as for sporadic tumours. Prolactinoma is treated first with cabergoline.
+- Stop smoking. Protect bones.
+### If surgery for parathyroid disease is planned in a young person
+Test MEN1 first. The result changes the operation.
+## G
+- Autosomal dominant, 1 in 2. About 10% are new.
+- Predictive testing is usually offered from about 5, with the family’s agreement, because screening begins then.
+- A relative without the variant needs no surveillance.
+- If no variant is found, relatives still need calcium checks and clinical review.
+- Discuss work, insurance and the load of lifelong tests.
+## P
+- Check calcium before pregnancy. High maternal calcium raises the risk of loss, pre-eclampsia and low calcium in the newborn.
+- Pituitary tumours can grow in pregnancy. Ask about headaches and vision.
+- PGT-M and prenatal testing are possible with a known variant.
+- Avoid routine gadolinium and CT in pregnancy.
+## Q
+? A woman of 24 has kidney stones and calcium of 2.9 mmol/l. Why do you ask about her periods?
+= Loss of periods suggests a prolactinoma. With high calcium at 24, that points to MEN1.
+? How do you tell familial hypocalciuric hypercalcaemia from MEN1?
+= Urine calcium is low, parathyroid hormone is normal or slightly raised, and relatives have stable high calcium from birth. Test CASR, GNA11 and AP2S1. Surgery does not help.
+? The surgeon plans to remove one enlarged gland in a man of 28. What do you advise?
+= Test MEN1 first. If positive, all glands are at risk, and removing one will not cure him.
+? A family has typical MEN1 but no MEN1 variant. What could explain it?
+= A deletion or deep intronic change that was missed, CDKN1B, AIP or CDC73 disease, or chance. Check that dosage was done.
+? What do you say about pancreatic tumours to an anxious carrier?
+= Many carriers develop small tumours that stay stable. Regular scans aim to find the few that need treatment before they spread.
+## W
+- Hypoglycaemia can be mistaken for epilepsy or mental illness.
+- Ulcers with diarrhoea in a young adult need a gastrin test.
+- Vomiting and confusion may be severe high calcium, which is an emergency.
+## S
+AMEND.
+## R
+- [Brandi 2025: MEN1 recommendations](https://doi.org/10.1016/S2213-8587%2825%2900119-6)
+- [Thakker 2012: Endocrine Society guideline](https://doi.org/10.1210/jc.2012-1230)
+- [AACR 2025: surveillance in children](https://doi.org/10.1158/1078-0432.ccr-24-3860)
+- [GeneReviews: MEN1](https://www.ncbi.nlm.nih.gov/books/NBK1538/)
+
+@multiple-endocrine-neoplasia-type-2
+## K
+- Activating RET variants cause medullary thyroid cancer (MTC), phaeochromocytoma and parathyroid disease.
+- The codon sets the age for thyroid surgery.
+- Every person with MTC should be offered RET testing, whatever the family history.
+- Exclude phaeochromocytoma before any operation, anaesthetic or birth.
+- Loss of RET function causes Hirschsprung disease, the opposite mechanism.
+## B
+About 1 in 30,000 to 35,000 people are affected. MEN2A makes up about 95% and now includes familial MTC. MEN2B is about 5% and more severe. Up to 30% of MTC is inherited. RET variants are found in about 6 to 7% of people with apparently sporadic MTC.
+## T
+### Mechanism
+RET on 10q11.2 is a receptor tyrosine kinase active in cells from the neural crest. Its normal partners are the GDNF growth factors.
+- MEN2A: loss of a cysteine outside the cell (codons 609, 611, 618, 620 and 634) leaves another cysteine unpaired. Two receptors then join and stay switched on.
+- MEN2B: p.Met918Thr alters the kinase itself, so that it signals without a partner and acts on new targets.
+- Codons 609 to 620 can cause both MTC and Hirschsprung disease, because less receptor reaches the cell surface.
+RET is a rare example of an inherited oncogene. No second hit is needed.
+## H
+- Neck lump, diarrhoea, flushing.
+- Attacks of headache, sweating, palpitations, pallor or panic.
+- Collapse or very high blood pressure during surgery or labour.
+- Kidney stones.
+- Infant with constipation, or surgery for Hirschsprung disease.
+- MEN2B: crying without tears, poor feeding, constipation, low tone, delayed walking.
+- Relatives with thyroid surgery or sudden death.
+## E
+- Thyroid and neck nodes; blood pressure lying and standing.
+- Itchy, pigmented patch between the shoulder blades (cutaneous lichen amyloid, codon 634).
+- MEN2B: bumpy lips and tongue, thick everted eyelids, long thin build, high arches and muscle weakness. The aorta and lens are normal.
+## C
+### Subtypes
+| Type | Features |
+| Classical MEN2A | MTC, phaeochromocytoma and parathyroid disease |
+| MEN2A with lichen amyloid | Codon 634 |
+| MEN2A with Hirschsprung disease | Codons 609, 611, 618 and 620 |
+| Familial MTC | MTC only, across a large family |
+| MEN2B | Early aggressive MTC, phaeochromocytoma, neuromas; no parathyroid disease |
+Do not label a small family as familial MTC. Phaeochromocytoma may simply not have appeared yet.
+## I
+- R218: RET hotspot sequencing for MTC, or for phaeochromocytoma with other features.
+- R223 for phaeochromocytoma or paraganglioma alone.
+- Calcitonin and CEA. Calcitonin is naturally high in babies and varies between laboratories.
+- Plasma or urine metanephrines. Calcium and parathyroid hormone.
+- Check that the variant is a known activating change. Loss-of-function RET variants do not cause MEN2.
+## V
+### Risk by codon (American Thyroid Association)
+| Group | Codons | Usual age for thyroidectomy |
+| Highest | 918 | First year, ideally the first months |
+| High | 634, 883 | By 5, or earlier by calcitonin |
+| Moderate | 533, 609, 611, 618, 620, 768, 790, 804, 891, 912 | When calcitonin rises, or by family choice |
+p.Val804Met is common in the population and has low penetrance. When it is found by chance, without a family history, risk is much lower than older tables suggest.
+## X
+| Feature | MEN2A | MEN2B |
+| MTC | About 95% | Nearly 100% |
+| Phaeochromocytoma | About half with codon 634; 10 to 30% with others | About half |
+| Parathyroid disease | 20 to 30% with codon 634 | Under 1% |
+| Neuromas and typical face | No | Nearly all |
+### New variants
+About 5% of MEN2A and 75% of MEN2B are new. New p.Met918Thr variants almost always arise on the father’s copy and rise with his age. A selective advantage in sperm stem cells explains this, as in achondroplasia and Noonan syndrome.
+## D
+- Sporadic MTC: tumour often has an acquired RET or RAS variant.
+- Phaeochromocytoma: von Hippel-Lindau syndrome, SDHx disease, neurofibromatosis type 1, MAX and TMEM127.
+- Parathyroid disease: MEN1, CDC73 disease, familial hypocalciuric hypercalcaemia.
+- Neuromas: PTEN hamartoma tumour syndrome, neurofibromatosis type 1.
+- Long thin build: Marfan syndrome, homocystinuria.
+## N
+C-cell overgrowth comes first, then MTC, then spread to nodes. With codon 918, spread can occur before 1. With codon 634, MTC is common by 5 to 10. Phaeochromocytomas appear from the teens to the 40s, are often on both sides and rarely spread. MTC does not take up iodine. After surgery, a calcitonin that is undetectable is reassuring. A short doubling time predicts worse outcome.
+## M
+### Order matters
+1. Test for phaeochromocytoma. 2. If present, give alpha blockade and remove it first. 3. Then operate on the thyroid and parathyroids.
+### Surveillance
+| Target | Highest and high risk | Moderate risk |
+| MTC | Early surgery, then calcitonin and CEA yearly | Calcitonin yearly from about 5 |
+| Phaeochromocytoma | Metanephrines yearly from 11 (some start at 8) | From 16 |
+| Parathyroid (2A only) | Calcium yearly from 11 | From 16 |
+### After thyroidectomy
+Levothyroxine for life, with calcium checks early on. Radioiodine has no role, because C cells do not take up iodine. Children need an experienced surgeon, because damage to the parathyroids or voice nerve lasts for life.
+### Advanced disease
+RET inhibitors have changed treatment. In a trial of 291 people with advanced RET-mutant MTC, selpercatinib cut the risk of progression or death by about 72% compared with older drugs (hazard ratio 0.28), with fewer people stopping because of side effects.
+## G
+- Autosomal dominant, 1 in 2.
+- MEN2B: test as early as possible after birth. MEN2A: test before 5, or in infancy for codon 634.
+- This is a clear case for testing children, because a result leads to surgery that prevents cancer.
+- Trace relatives promptly. A person with a phaeochromocytoma may be at risk now.
+- Relatives without the variant need no surveillance.
+## P
+- Test metanephrines before pregnancy, or as soon as it is known. An untreated phaeochromocytoma can kill mother and baby.
+- PGT-M and prenatal testing are available. If a baby could have MEN2B, plan testing at birth.
+- RET inhibitors must be avoided in pregnancy.
+- Safe care in labour needs a plan shared by the obstetric, anaesthetic and endocrine teams if a phaeochromocytoma is present. Avoid drugs that can trigger a surge, such as metoclopramide and high-dose steroids.
+## Q
+? A baby has codon 918. The parents ask to wait until school age for surgery. What do you say?
+= Cancer may already be present in the first year and can spread. Surgery is advised within the first year in an expert centre.
+? A woman of 60 has MTC and no family history. Does she need RET testing?
+= Yes. About 1 in 15 people with apparently sporadic MTC carry a germline variant, and relatives can be protected.
+? RET p.Val804Met is found by chance in a man of 40 with no family history. How do you counsel him?
+= Risk is much lower than in families with MTC. Take a family history, check calcitonin and metanephrines, and seek specialist advice. Do not rush to surgery.
+? How can the same gene cause Hirschsprung disease and cancer?
+= Loss of function prevents nerve cells reaching the bowel. Gain of function drives growth. Some cysteine variants do both, because less receptor reaches the surface but what does is always on.
+? Before a hernia repair, a man with codon 634 has normal metanephrines from 3 years ago. Is that enough?
+= No. Repeat them before anaesthesia.
+## W
+- Never allow surgery without recent metanephrines.
+- A child with constipation, no tears and bumpy lips has MEN2B until excluded.
+- Panic attacks with high blood pressure may be phaeochromocytoma.
+## S
+AMEND, British Thyroid Foundation.
+## R
+- [American Thyroid Association guideline, 2015](https://doi.org/10.1089/thy.2014.0335)
+- [Hadoux 2023: selpercatinib in RET-mutant MTC](https://doi.org/10.1056/NEJMoa2309719)
+- [AACR 2025: surveillance in children](https://doi.org/10.1158/1078-0432.ccr-24-3860)
+- [GeneReviews: MEN2](https://www.ncbi.nlm.nih.gov/books/NBK1257/)
+
+@von-hippel-lindau-syndrome
+## K
+- Loss of VHL stabilises hypoxia-inducible factor (HIF). Cells act as if short of oxygen.
+- Haemangioblastomas of eye, brain and spine; kidney cancer; phaeochromocytoma; pancreatic lesions; inner ear tumours.
+- Family type predicts phaeochromocytoma risk.
+- Lifelong surveillance starts with eye checks by 5.
+- Operate on kidney tumours near 3 cm, sparing the kidney.
+## B
+Incidence is about 1 in 36,000. Penetrance is over 90% by 65. Kidney cancer and brain tumours were the main causes of death, but surveillance has improved survival. Belzutifan, a HIF-2α inhibitor, is the first drug aimed at the cause.
+## T
+### Mechanism
+In normal oxygen, HIF-α is tagged with hydroxyl groups. The VHL protein then marks it for destruction. Without VHL, HIF-2α builds up and switches on VEGF, erythropoietin and other growth signals. This explains the blood-filled tumours, raised red cell count and clear cell kidney cancer.
+VHL is a classic two-hit tumour suppressor on 3p25. The second copy is lost in each tumour. The same gene is lost in most sporadic clear cell kidney cancers.
+### Variants
+- About 70% are found by sequencing and 30% are deletions, so dosage analysis is essential.
+- Mosaicism accounts for some people with no family history.
+- Two copies of p.Arg200Trp cause Chuvash polycythaemia, a recessive condition with too many red cells, clots and high lung pressure, but no typical tumours.
+## H
+- Eyes: blurred vision, retinal laser treatment.
+- Brain and spine: headache, unsteadiness, vomiting, pain, weakness or numbness.
+- Ear: sudden or gradual hearing loss, tinnitus, vertigo.
+- Attacks of sweating, palpitations and headache.
+- Family: blindness, brain surgery, dialysis, kidney cancer, sudden death.
+## E
+Blood pressure, dilated eye examination, coordination, spinal signs, hearing and testes for epididymal cysts. Many people look well between tumours.
+## C
+### Clinical diagnosis
+| Family history | Needs |
+| Present | One typical tumour |
+| Absent | Two haemangioblastomas, or one haemangioblastoma with one other typical tumour |
+Typical tumours: retinal or central nervous system haemangioblastoma, clear cell kidney cancer, phaeochromocytoma or paraganglioma, pancreatic neuroendocrine tumour, and endolymphatic sac tumour. Kidney, pancreas or epididymal cysts alone are not enough, as they are common.
+## I
+- R225: VHL sequencing and dosage. R224 covers inherited kidney cancer, and R223 phaeochromocytoma.
+- At diagnosis: eye examination, metanephrines, MRI of brain, spine and abdomen, and a hearing test.
+- Test anyone with a haemangioblastoma. About 1 in 4 people with a cerebellar haemangioblastoma have VHL, more if young.
+- Negative blood test with typical disease: test tumour or another tissue for mosaicism.
+## V
+| Type | Phaeochromocytoma | Kidney cancer | Usual variant |
+| 1 | Low | High | Deletion or truncation |
+| 1B | Low | Low | Large deletion including BRK1 |
+| 2A | High | Low | Missense |
+| 2B | High | High | Missense |
+| 2C | Only feature | None | Missense with near-normal HIF control |
+Use these types to understand mechanism. They guide, but do not replace, surveillance. Families can change type as new tumours appear.
+## X
+| Lesion | Lifetime frequency | Mean age |
+| Retinal haemangioblastoma | 25 to 70% | About 25 |
+| Cerebellar | 44 to 72% | About 33 |
+| Spinal | 13 to 50% | About 33 |
+| Clear cell kidney cancer | 25 to 70% by 60 | About 39 |
+| Phaeochromocytoma | 10 to 20% | About 30 |
+| Pancreatic cysts or tumours | 35 to 70%; neuroendocrine in 5 to 17% | About 36 |
+| Endolymphatic sac tumour | 10 to 16% | About 22 |
+### Worked example
+A man of 60 has an affected parent and no signs on full screening. The family variant is unknown. If 90% of carriers have signs by 60, his risk is (0.5 × 0.1) ÷ (0.5 × 0.1 + 0.5) = about 9%.
+## D
+- Single haemangioblastoma without VHL.
+- SDHx disease, MEN2 and neurofibromatosis type 1, for phaeochromocytoma.
+- Birt-Hogg-Dube syndrome, HLRCC, BAP1 tumour predisposition and hereditary papillary renal cancer, for kidney tumours.
+- Polycystic kidney disease and tuberous sclerosis, for kidney cysts.
+- MEN1, for pancreatic tumours.
+## N
+Tumours appear through life, often in several organs. Haemangioblastomas grow in steps, with long quiet periods. Symptoms often come from the cyst beside the tumour rather than the tumour itself. Kidney cancers are usually many and on both sides. The risk of spread is very low while the largest is under 3 cm. Repeated surgery takes a toll, and anxiety before scans is common.
+## M
+### UK surveillance (UKCGG 2024)
+| Target | Test | From |
+| Eyes | Yearly specialist examination | By 5 |
+| Phaeochromocytoma | Yearly metanephrines | By 10, earlier with a family history |
+| Kidneys, pancreas, adrenals | Yearly MRI, or ultrasound | 11 |
+| Brain, spine and inner ear | MRI every 3 years | By 16 |
+Families with type 2C usually need phaeochromocytoma surveillance only. An international group (2023) advises earlier or more frequent tests for some sites: eyes from 1, metanephrines from 5, and brain and spine MRI every 2 years from 11.
+### Treatment
+- Retina: early laser or freezing. Lesions near the optic disc are harder to treat.
+- Brain and spine: remove when causing symptoms or growing fast.
+- Kidney: remove tumours when the largest solid one nears 3 cm, and keep as much kidney as possible.
+- Phaeochromocytoma: alpha blockade first, then surgery that spares part of the gland.
+- Endolymphatic sac tumour: early surgery can save hearing.
+- Pancreas: watch cysts. Consider surgery for neuroendocrine tumours that are large, growing fast or linked with an exon 3 variant.
+### Belzutifan
+In a study of 61 adults, 67% of those with kidney cancer had a response at about 50 months, including 11% with complete response. Among 50 with brain or spinal haemangioblastomas, 44% responded. There was no comparison group. Anaemia and low oxygen are the key side effects.
+In England, NICE TA1011 allows use through managed access while more evidence is collected. Check the current criteria.
+## G
+- Autosomal dominant, 1 in 2. About 20% are new.
+- Offer predictive testing in early childhood, before eye checks begin.
+- Clear parents: a small risk remains from mosaicism. Offer testing to siblings.
+- Relatives without the known variant can stop surveillance.
+- If no variant is found but the clinical diagnosis is firm, keep relatives under review.
+## P
+- Before pregnancy: metanephrines, eye check and MRI of brain and spine.
+- Repeat metanephrines early in pregnancy. Watch for headache, vomiting and visual change.
+- Plan pain relief with an anaesthetist, because of possible spinal lesions.
+- Belzutifan harms the fetus and can make hormonal contraception less reliable. Use an effective non-hormonal method.
+- PGT-M and prenatal testing are available.
+## Q
+? A woman of 28 has one cerebellar haemangioblastoma and no family history. What do you offer?
+= VHL testing with dosage, a full eye, kidney, adrenal and spine assessment, and thought about mosaicism if blood is negative.
+? Why does a large deletion that includes BRK1 lower kidney cancer risk?
+= Cells that lose BRK1 as well as VHL seem less able to grow and move. This gives type 1B disease.
+? A kidney tumour measures 2 cm. Should it come out?
+= Usually not yet. The risk of spread is very low under 3 cm, and more tumours will appear. Scan regularly and save kidney tissue.
+? How does belzutifan work?
+= It binds HIF-2α and stops it pairing with its partner, so growth genes stay off.
+? A child of 6 has an affected father. His eye check is normal. Can you wait to test?
+= Offer the test now. It decides whether he needs yearly checks, and spares him if negative.
+## W
+- Exclude phaeochromocytoma before any operation.
+- Sudden hearing loss needs urgent inner ear imaging.
+- Do not remove a whole kidney for a small tumour without expert advice.
+## S
+VHL UK/Ireland.
+## R
+- [UKCGG VHL guideline, 2024](https://www.ukcgg.org/media/12650/ukcgg_vhl_guideline_v1_16082024.pdf)
+- [International surveillance consensus, 2023](https://doi.org/10.1002/cncr.34896)
+- [Srinivasan 2025: belzutifan at 50 months](https://doi.org/10.1016/S1470-2045%2825%2900099-3)
+- [Iliopoulos 2024: belzutifan for haemangioblastomas](https://doi.org/10.1016/S1470-2045%2824%2900389-9)
+- [NICE TA1011: belzutifan](https://www.nice.org.uk/guidance/ta1011)
+- [GeneReviews: von Hippel-Lindau syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1463/)
+
+@gorlin-syndrome
+## K
+- Also called basal cell naevus syndrome. PTCH1 causes most cases and SUFU a minority.
+- Basal cell cancers from the teens, jaw keratocysts, palm and sole pits, and falx calcification.
+- Medulloblastoma risk depends on the gene: under 2% with PTCH1, much higher with SUFU.
+- Avoid radiotherapy if there is any alternative.
+- Know the gene before planning brain scans.
+## B
+UK prevalence is about 1 in 30,000. It is found in fewer than 1 in 200 people with basal cell cancer, but in about 1 in 5 of those with one before 19. Signs in the skin are fewer in people with darker skin, so jaw and skeletal signs matter more.
+## T
+### Hedgehog signalling
+PTCH1 (9q22.3) is a receptor that holds back SMO. When the Hedgehog signal binds PTCH1, SMO is freed and switches on GLI genes that drive growth. SUFU (10q24) holds back GLI further down the pathway.
+Loss of PTCH1 leaves SMO active, and SMO inhibitors work. Loss of SUFU acts below SMO, so SMO inhibitors do not work. This is a favourite exam point.
+### Variants
+- PTCH1: mostly truncating, spread through the gene, with some large deletions. A variant is found in about 60 to 85%.
+- SUFU: about 5 to 10% of families.
+- 9q22.3 microdeletions add developmental delay, overgrowth and craniosynostosis.
+- Mosaicism occurs in people with no family history. Test two separate tumours for the same variant.
+## H
+- Age and number of basal cell cancers. Previous radiotherapy.
+- Jaw swelling, loose teeth or cysts found by a dentist.
+- Childhood brain tumour in the person or a relative.
+- Birth weight and head size, cleft lip or palate, extra digits.
+- Pelvic pain or ovarian surgery.
+- Development.
+## E
+- Height and head circumference (large in about half), frontal bossing, wide-set eyes.
+- Skin of the whole body, including scalp and back. Small lesions can look like moles or skin tags.
+- Pits on palms and soles: soak hands in warm water for 10 minutes to show them.
+- Milia, epidermal cysts, cleft scars, extra or joined digits.
+- Spine, chest shape and high shoulder blade.
+## C
+### Clinical criteria
+| Major | Minor |
+| Basal cell cancer before 20, or many for age and sun exposure | Rib or vertebral anomalies |
+| Jaw keratocyst before 20 | Large head |
+| Two or more palm or sole pits | Cleft lip or palate |
+| Layered falx calcification, or any before 20 | Ovarian or cardiac fibroma |
+| SHH medulloblastoma | Mesenteric cysts |
+| First-degree relative affected | Eye anomalies, extra digits |
+Two major signs, or one major with two minor signs, make a clinical diagnosis.
+## I
+- R214: PTCH1 and SUFU. R456 covers a child with medulloblastoma of possible germline origin.
+- Baseline echocardiogram in infancy for cardiac fibroma.
+- Jaw imaging from about 8, using MRI where possible.
+- Avoid skull X-rays and CT done only to look for calcification.
+- Array if there is delay with typical signs.
+## V
+| | PTCH1 | SUFU |
+| Medulloblastoma | Under 2 to 2.4% | About 7 to 9% in a European review; up to a third in series of Gorlin families |
+| Jaw keratocysts | 75 to 90% | Rare or absent |
+| Basal cell cancer | About 80% by 50 | Fewer and later |
+| Meningioma | About 2% | 11 to 30% |
+| Ovarian fibroma | About 20% of females | May be more frequent |
+The higher SUFU medulloblastoma figures come from families found because of the tumour. The lower range includes relatives found by testing.
+## X
+### Evidence on medulloblastoma
+In the Manchester study (Smith 2014), 2 of 115 people with a PTCH1 variant had medulloblastoma (1.7%). Each of the three SUFU families had one case. The authors advised brain MRI for SUFU but not PTCH1.
+### Other risks
+| Feature | Frequency |
+| First basal cell cancer before 20 | About 13% |
+| Falx calcification by 30 | About 90% |
+| Rib or vertebral anomaly | 30 to 60% |
+| Cleft lip or palate | About 5% |
+| Cardiac fibroma | 1 to 5% |
+## D
+- Bazex syndrome: basal cell cancers, sparse hair and pitted skin.
+- Brooke-Spiegler syndrome (CYLD).
+- Xeroderma pigmentosum: severe sun sensitivity and freckling.
+- PTEN hamartoma tumour syndrome and Birt-Hogg-Dube syndrome.
+- Sotos syndrome in a large, delayed child.
+- Medulloblastoma from other genes: APC, TP53, BRCA2, PALB2, ELP1 and GPR161.
+- Single jaw keratocyst or sun-related basal cell cancers.
+## N
+Head growth is fast in infancy. Medulloblastoma peaks at 1 to 2, usually of the SHH type with nodular change, and often responds well without radiotherapy. Jaw cysts appear from about 8 and through the teens and 20s. Skin cancers start from the late teens, with wide variation from none to hundreds. Life expectancy is only a few years shorter than average. Scars, repeated surgery and low mood are the main burden.
+## M
+### Surveillance
+| Target | PTCH1 | SUFU |
+| Brain | Examination and head growth every 3 to 4 months to 5; no routine MRI | MRI every 3 to 4 months to 3, then every 6 months to 5 |
+| Meningioma | Symptoms only | Consider MRI every 3 to 5 years from 30 |
+| Jaw | Every 12 to 18 months from 8 | Less often needed |
+| Skin | At least yearly from 10, more often once cancers appear | At least yearly from 10 |
+| Ovaries | Ultrasound at about 18 | Ultrasound every 3 years from 5 |
+| Heart | Echocardiogram in infancy | Echocardiogram in infancy |
+European guidance (2021 and 2022) differs in detail. Agree a plan with dermatology, dental and paediatric cancer teams.
+### Treatment
+- Skin: surgery, creams, freezing or light therapy. Aim to limit scars.
+- Hedgehog inhibitors, such as vismodegib, shrink many tumours. Cramps, taste loss and hair loss limit use, and tumours return after stopping.
+- Jaw cysts: complete removal and long follow-up, as recurrence is common.
+- Strict sun protection and vitamin D advice.
+### Radiotherapy
+It can cause hundreds of skin cancers in the treated area. In a child with medulloblastoma, get an urgent genetic opinion before treatment.
+## G
+- Autosomal dominant, 1 in 2. Almost everyone shows some sign, but severity varies.
+- 20 to 30% are new. Examine and test both parents. Look for pits and ask about dental cysts.
+- Test children of SUFU families at birth, because brain scans start straight away.
+- Test PTCH1 families in infancy or early childhood, before jaw and skin checks.
+- SUFU penetrance is lower. An unaffected parent may carry it.
+## P
+- Large head can be seen on scan and may affect delivery.
+- PGT-M and prenatal testing are available.
+- Hedgehog inhibitors and oral retinoids cause severe birth defects. Strict contraception rules apply to women, and to men taking Hedgehog inhibitors.
+## Q
+? A child of 18 months has SHH medulloblastoma. Why is the genetic result urgent?
+= Radiotherapy could cause many skin cancers in Gorlin syndrome and is also harmful with TP53 variants. The result can change treatment.
+? Why does vismodegib fail in SUFU-related tumours?
+= It blocks SMO. SUFU acts below SMO, so the pathway stays on.
+? A man has a PTCH1 variant. Does his baby need brain MRI every 3 months?
+= No. First test the baby. PTCH1 carriers need clinical checks, not routine MRI, because the risk is under about 2%.
+? A dentist finds two jaw keratocysts in a girl of 13. What do you look for?
+= Palm and sole pits, large head, rib anomalies, skin lesions and family history. Offer R214.
+? PTCH1 and SUFU are normal in blood in a man with typical signs and no family history. What next?
+= Consider mosaicism. Test two separate tumours. A shared variant confirms it and allows testing of his children.
+## W
+- Do not give radiotherapy without considering this diagnosis.
+- New vomiting or unsteadiness in an infant with SUFU needs same-day imaging.
+- A basal cell cancer under 30 deserves a family history and a look at the palms.
+## S
+Gorlin Syndrome Group.
+## R
+- [European SIOPE surveillance guidance, 2021](https://doi.org/10.1007/s10689-021-00247-z)
+- [Basal cell naevus syndrome guideline, 2022](https://doi.org/10.1111/bjd.20700)
+- [Smith 2014: SUFU and medulloblastoma risk](https://doi.org/10.1200/JCO.2014.58.2569)
+- [AACR 2024: brain tumour predisposition](https://doi.org/10.1158/1078-0432.ccr-23-4033)
+- [GeneReviews: nevoid basal cell carcinoma syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1151/)
+
+@hypertrophic-cardiomyopathy
+## K
+- Heart muscle thickness of 15 mm or more in an adult, not explained by loading. In a first-degree relative, 13 mm or more.
+- Usually dominant sarcomere disease: MYBPC3 and MYH7 lead.
+- Always look for treatable look-alikes, especially Fabry disease and amyloidosis.
+- Penetrance depends on age. A normal scan at 20 does not exclude it.
+- Never use a variant of uncertain significance for predictive testing.
+## B
+About 1 in 500 people have HCM on imaging, but many have no symptoms. It is one of the commonest inherited heart conditions and a cause of sudden death in young people. Most people have a normal or near-normal lifespan with modern care.
+## T
+### The sarcomere
+Contraction depends on myosin heads pulling on actin. Many HCM variants free too many heads from their resting state. The heart then contracts too strongly, relaxes poorly and uses too much energy. Thickening, muscle disarray and scarring follow. Myosin inhibitors target this step directly.
+### Genes
+| Gene | Share of positive tests | Notes |
+| MYBPC3 | About half | Mostly truncating, too little protein; often later onset |
+| MYH7 | About a third | Mostly missense, abnormal protein; often earlier |
+| TNNT2, TNNI3 | About 5% each | Less thickening, but arrhythmia or stiffness can be severe |
+| TPM1, MYL2, MYL3, ACTC1 | 1 to 3% each | Definitive evidence |
+| PLN, ACTN2, CSRP3 and others | Rare | Check strength of evidence |
+A variant is found in 30 to 60%, and more often with a family history and young age. People with no variant often have a polygenic form linked to blood pressure, with lower risk to relatives.
+## H
+- Breathlessness, chest pain, faintness on effort or after meals, palpitations.
+- Blood pressure history and sports training.
+- Family: sudden deaths, drownings, single-car crashes, transplant, stroke under 50.
+- Clues to look-alikes: burning hands and feet, reduced sweating, deafness, carpal tunnel syndrome, muscle weakness, learning difficulty, diabetes.
+- Is inheritance dominant, X-linked or maternal?
+## E
+Jerky pulse, double apex beat, and an ejection murmur that gets louder on standing or straining. Look for dark red skin spots (angiokeratomas), Noonan features, lentigines, muscle wasting and thick tongue.
+## C
+### Imaging threshold
+| Person | Wall thickness |
+| Adult | 15 mm or more in any segment |
+| First-degree relative of someone with HCM | 13 mm or more |
+| Child | More than 2 standard deviations above the mean, with clinical judgement |
+## I
+- ECG: abnormal in over 90%, and may change before the scan does.
+- Echocardiogram at rest and on exercise, to look for outflow obstruction.
+- Cardiac MRI with contrast for scar and look-alikes.
+- 24 to 48-hour monitor. Exercise test with blood pressure.
+- Alpha-galactosidase A in men, and GLA gene testing in women. Blood and urine light chains with a bone tracer scan when amyloid is possible.
+- R131 for HCM. R135 for children or syndromic disease. R138 after sudden unexplained death.
+- Test the person who is clearly affected first.
+## V
+- Sarcomere-positive people present about 10 years earlier and have more heart failure, atrial fibrillation and arrhythmia than those with no variant.
+- Two pathogenic variants cause severe early disease. Babies with two truncating MYBPC3 variants often die or need a transplant.
+- Differences between genes are too small to set treatment for one person.
+- Founder MYBPC3 variants are common in some populations. A 25-base deletion in people of South Asian ancestry is frequent and has little effect alone.
+## X
+| Outcome | Figure |
+| Sudden death overall | About 0.5 to 1% a year |
+| Atrial fibrillation | 20 to 25% |
+| Outflow obstruction at rest or on effort | About two thirds |
+| Progress to weak, dilated heart | About 5% |
+### Worked example: a relative with a normal scan
+A man of 40 has a father with a known MYBPC3 variant. He declines testing. His ECG and scan are normal. If half of carriers show signs by 40, his risk of carrying it is (0.5 × 0.5) ÷ (0.5 × 0.5 + 0.5) = 1 in 3. He still needs repeat checks. A test would settle it.
+### Sudden death risk
+The HCM Risk-SCD tool gives a 5-year risk from age, wall thickness, left atrial size, outflow gradient, family history, runs of fast ventricular beats and unexplained fainting. A defibrillator is usually considered at 6% or more, may be considered at 4 to 6%, and is less often advised below 4%. Marked scarring and a weak heart also count. A separate tool is used in children. The adult tool must not be used for athletes, metabolic disease or after a cardiac arrest.
+## D
+| Condition | Clue |
+| High blood pressure or aortic stenosis | Even thickening, history |
+| Athlete’s heart | Large cavity, regresses with rest |
+| Fabry disease (GLA) | Burning pain, kidney disease, X-linked |
+| Amyloidosis | Older, carpal tunnel, small ECG complexes with thick walls |
+| Danon disease (LAMP2) | Very thick heart, weakness, X-linked dominant |
+| PRKAG2 disease | Short PR interval, conduction disease |
+| Pompe disease | Floppy infant, high creatine kinase |
+| Friedreich ataxia | Ataxia, diabetes |
+| Noonan syndrome | Face, height, pulmonary stenosis |
+| Mitochondrial disease | Deafness, diabetes, maternal line |
+## N
+Thickening usually develops from the teens to middle age, but can appear after 60. Disease in children is more often syndromic or metabolic. Later problems are atrial fibrillation, stroke, stiffness and, in a few, a weak heart. Carriers without thickening do well on the whole. About half developed HCM within 10 to 15 years in some cohorts, with wide variation.
+## M
+### Symptoms with obstruction
+- Beta blocker first, or verapamil or diltiazem. Avoid dehydration and drugs that widen blood vessels.
+- Myosin inhibitors: mavacamten is recommended by NICE (TA913) as an add-on for adults with obstructive disease. Test CYP2C19 first (R454), because slow metabolisers build up high levels. Regular scans are needed, as the drug can weaken the heart.
+- Septal myectomy, or alcohol ablation.
+### New trial evidence
+- MAPLE-HCM (2025): aficamten alone improved exercise capacity, while metoprolol alone reduced it (difference 2.3 ml/kg/min, 175 adults, 24 weeks).
+- SCOUT-HCM (2026): in 44 adolescents, mavacamten lowered the outflow gradient by 48 mmHg more than placebo over 28 weeks.
+- ACACIA-HCM (2026): in non-obstructive disease, aficamten gave small gains in exercise and symptoms. Heart function fell reversibly below normal in 10.5%, against 0.8% on placebo.
+### For everyone
+- Anticoagulate any atrial fibrillation, whatever the stroke score.
+- Exercise: in a study of 1,660 people treated in expert centres, vigorous exercise was not linked with more events. Give individual advice.
+- Yearly review of symptoms, scan and sudden death risk.
+## G
+- Autosomal dominant, 1 in 2, with incomplete penetrance.
+- Known variant: offer predictive testing. Carriers need ECG and scan every 1 to 3 years in childhood and every 3 to 5 years as adults. Non-carriers can be discharged.
+- No variant, or an uncertain variant: all first-degree relatives need clinical screening.
+- Children: discuss timing. UK practice often starts at about 10 to 12, or earlier with early disease in the family, symptoms or competitive sport.
+- Discuss insurance, driving, work and sport before testing.
+### After a sudden death
+Keep spleen or blood for DNA. Ask for expert heart pathology. Combine family screening with testing.
+## P
+- Most pregnancies go well. Risk is higher with severe obstruction, symptoms, a weak heart or arrhythmia.
+- Continue beta blockers, with growth scans. Mavacamten must be stopped before pregnancy.
+- PGT-M can be discussed. Fetal heart scans rarely detect sarcomere disease.
+## Q
+? A woman with HCM has an uncertain MYH7 variant. Her son asks for the test. What do you say?
+= The variant cannot tell him whether he is at risk. He needs an ECG and scan. Testing other affected relatives may help to classify it.
+? A man of 45 has a thick heart, protein in the urine and burning feet since childhood. Which test first?
+= Alpha-galactosidase A, for Fabry disease. It is treatable and X-linked.
+? Why test CYP2C19 before mavacamten?
+= The enzyme clears the drug. Slow metabolisers can reach high levels and develop heart failure, so the dose must be lower.
+? A teenage carrier has a normal scan. Can he play football?
+= Many can. Discuss individually with an inherited heart clinic. Current evidence does not support a blanket ban.
+? A baby has severe HCM and healthy parents. What do you think of?
+= Noonan syndrome (RAF1, RIT1), Pompe disease, mitochondrial or other metabolic disease, maternal diabetes, or two sarcomere variants.
+## W
+- Fainting on effort is an emergency sign.
+- Do not discharge a relative after one normal scan in youth.
+- Check that a negative result in a relative was for a variant that is truly pathogenic.
+## S
+Cardiomyopathy UK.
+## R
+- [NICE TA913: mavacamten](https://www.nice.org.uk/guidance/ta913)
+- [Garcia-Pavia 2025: aficamten or metoprolol](https://doi.org/10.1056/NEJMoa2504654)
+- [Rossano 2026: mavacamten in adolescents](https://doi.org/10.1056/NEJMoa2601103)
+- [Masri 2026: aficamten in non-obstructive HCM](https://doi.org/10.1056/NEJMoa2603021)
+- [Lampert 2023: vigorous exercise in HCM](https://doi.org/10.1001/jamacardio.2023.1042)
+- [GeneReviews: hypertrophic cardiomyopathy](https://www.ncbi.nlm.nih.gov/books/NBK1768/)
+
+@long-qt-syndrome
+## K
+- Slow recovery of the heartbeat signal can trigger torsades de pointes, fainting and sudden death.
+- Three genes cause nearly all typical disease: KCNQ1 (type 1), KCNH2 (type 2) and SCN5A (type 3).
+- Triggers give away the type: exercise, noise or sleep.
+- A normal ECG does not exclude it in a relative.
+- Beta blockers, trigger advice and drug avoidance prevent most events.
+## B
+Prevalence is about 1 in 2,000. It is a recognised cause of unexplained drowning, “epilepsy” that does not respond to treatment, and some sudden infant deaths. Acquired long QT from drugs or low potassium is much commoner, and may unmask a mild inherited form.
+## T
+### Ion channels
+The QT interval shows how long the ventricles take to reset. Potassium flows out to reset the cell. Sodium and calcium flow in.
+| Type | Gene | Current | Effect | Share |
+| 1 | KCNQ1 | IKs, slow potassium | Loss | 30 to 35% |
+| 2 | KCNH2 | IKr, rapid potassium | Loss | 25 to 30% |
+| 3 | SCN5A | Late sodium | Gain | 5 to 10% |
+IKs normally rises with adrenaline and shortens the QT on exercise. Without it, exercise is dangerous. IKr is blocked by many common medicines, which explains drug-related long QT.
+### Gene evidence
+A 2020 review of 17 reported genes found definitive evidence for only three in typical disease. CALM1, CALM2, CALM3 and TRDN had strong or definitive evidence for unusual, severe forms. CACNA1C had moderate evidence. Nine, including KCNE1, KCNE2, ANK2 and AKAP9, were limited or disputed for this condition. Do not act on variants in those genes alone.
+Loss of SCN5A function causes Brugada syndrome instead. Some variants do both.
+## H
+- What was the person doing at each faint? Swimming, running, a phone or alarm, fright, sleep, or the weeks after birth.
+- Fast recovery and pallor favour a heart cause. Long confusion favours epilepsy.
+- Medicines, vomiting, diarrhoea, fasting, eating disorder.
+- Family: sudden death under 40, drowning, car crash, infant death, epilepsy, deafness, pacemaker.
+## E
+Often normal. Test hearing (Jervell and Lange-Nielsen syndrome). Look for joined fingers and autism (Timothy syndrome), and small jaw, low-set ears, bent little fingers and episodes of weakness (Andersen-Tawil syndrome).
+## C
+### Schwartz score
+| Finding | Points |
+| QTc 480 ms or more | 3 |
+| QTc 460 to 479 ms | 2 |
+| QTc 450 to 459 ms in a male | 1 |
+| QTc 480 ms or more at 4 minutes of recovery from exercise | 1 |
+| Torsades de pointes | 2 |
+| T wave alternans | 1 |
+| Notched T wave in three leads | 1 |
+| Slow heart rate for age | 0.5 |
+| Faint with stress / without stress | 2 / 1 |
+| Deafness from birth | 0.5 |
+| Family member with definite long QT | 1 |
+| Unexplained sudden death under 30 in close family | 0.5 |
+A score of 3.5 or more means high probability. A QTc of 500 ms or more on repeated ECGs, or a pathogenic variant, also makes the diagnosis if no other cause is found. Count torsades or fainting, not both.
+## I
+- Several ECGs, with the QT measured by hand in lead II or V5. Bazett’s formula overcorrects at fast rates.
+- Exercise test: look at 4 minutes of recovery.
+- Potassium, magnesium, calcium, thyroid function.
+- Echocardiogram to check heart structure.
+- R127. Use R138 after sudden death or cardiac arrest.
+- Test the clearest case in the family first. About 20 to 25% of typical cases have no variant.
+## V
+| | Type 1 | Type 2 | Type 3 |
+| Trigger | Exercise, swimming | Noise, fright, after birth | Sleep, rest |
+| T wave | Broad | Low, notched | Late, narrow |
+| Best beta blocker evidence | Several work | Nadolol | Beta blocker, with mexiletine |
+| Extra care | Supervise swimming | Remove loud alarms; keep potassium up | Night-time risk |
+KCNQ1 missense changes in the pore or C-loop, and KCNH2 pore changes, carry more risk. Two KCNQ1 variants cause Jervell and Lange-Nielsen syndrome, with deafness and very high risk.
+## X
+### Who is at higher risk?
+QTc over 500 ms, previous fainting or arrest, events despite treatment, boys before puberty, women after puberty (type 2), and the 9 months after birth.
+### Beta blockers compared
+In 1,530 people from the Rochester registry, risk of a first event fell most with nadolol (hazard ratio 0.51, 95% CI 0.35 to 0.74) and propranolol (0.65, 0.46 to 0.90). In type 2, only nadolol gave a clear reduction. This was not a randomised trial.
+### Worked example: normal ECG in a relative
+A sister of a man with type 1 has a normal QTc. About 25% of carriers have a normal QTc. If nearly all non-carriers have a normal QTc, her risk is (0.5 × 0.25) ÷ (0.5 × 0.25 + 0.5) = 1 in 5. She needs the gene test.
+## D
+- Drug-related long QT and low potassium, magnesium or calcium.
+- Simple faint.
+- Epilepsy.
+- CPVT: normal resting ECG, collapse on exertion.
+- Brugada syndrome.
+- Hypertrophic cardiomyopathy and other structural disease.
+- Athletes and people with eating disorders can have a borderline QT.
+## N
+First events usually occur from 5 to 15 in type 1 and somewhat later in type 2. Many carriers never have symptoms. Untreated people with fainting had a high death rate in early studies. With treatment, death is rare. Cardiac arrest as the first event does occur, which is why well carriers are treated.
+## M
+### Treatment
+- Beta blocker for most, including carriers with a normal QTc. Nadolol is often preferred. Missed doses are dangerous. If the usual tablet is not available, get urgent advice.
+- Mexiletine shortens the QT in many people with type 3, and in some with type 2.
+- Left cardiac sympathetic denervation if events continue, or beta blockers are not tolerated.
+- Defibrillator after cardiac arrest, or for repeated events despite treatment. Avoid using one as first treatment in well people, because complications are common in the young.
+### Lifestyle
+- Check every medicine at crediblemeds.org. This includes antibiotics, antifungals, anti-sickness, antipsychotic and hay fever drugs.
+- Treat vomiting and diarrhoea early, with potassium checks.
+- School and family should know basic life support and where a defibrillator is.
+### Exercise
+A study of 1,413 people, mostly treated, found event rates of 2.6% with vigorous exercise and 2.7% without over 3 years. The confidence interval was too wide to prove equal safety. This supports individual decisions made with a specialist, and does not apply to untreated people.
+## G
+- Autosomal dominant, 1 in 2, with reduced penetrance.
+- Offer testing at any age, including newborns, because treatment starts early.
+- New variants are uncommon in types 1 to 3, but usual with CALM and CACNA1C.
+- Before calling a variant pathogenic, check its frequency and segregation. SCN5A and KCNH2 have many rare harmless missense changes.
+- No variant found: first-degree relatives need ECG and exercise testing.
+- If both parents carry KCNQ1 variants, each child has a 1 in 4 risk of Jervell and Lange-Nielsen syndrome.
+## P
+- Continue beta blockers through pregnancy and breastfeeding. The 9 months after birth carry the most risk, above all in type 2.
+- Avoid QT-prolonging drugs in labour, including some anti-sickness medicines. Keep potassium normal.
+- A slow fetal heart rate can be a sign of an affected baby. Do an ECG soon after birth.
+- PGT-M is possible with a known pathogenic variant.
+## Q
+? A girl of 12 collapses while swimming. Her ECG shows a broad T wave and QTc of 490 ms. Which type is likely, and what do you do first?
+= Type 1. Start a beta blocker, stop unsupervised swimming, check potassium and drugs, and test R127 and relatives.
+? A panel reports a rare KCNE2 variant in a family with sudden death. Do you test relatives for it?
+= No. Evidence for KCNE2 in inherited long QT is disputed. Rely on clinical tests in relatives.
+? Why does noise trigger type 2?
+= A sudden surge of adrenaline increases inward calcium before the slow potassium current can respond. With weak IKr, the cell cannot reset in time.
+? A mother with type 2 has just given birth. What advice matters most?
+= Keep taking the beta blocker, limit night-time alarms, avoid risky medicines, and arrange close follow-up for 9 months.
+? A carrier’s QTc is normal. Can she take clarithromycin?
+= No, if there is an alternative. It blocks IKr and could trigger torsades.
+## W
+- “Epilepsy” with collapse on exercise or noise needs an ECG today.
+- A drowning in a good swimmer should prompt family screening.
+- Never stop a beta blocker suddenly.
+## S
+Arrhythmia Alliance, SADS UK, British Heart Foundation.
+## R
+- [Adler 2020: review of long QT genes](https://doi.org/10.1161/CIRCULATIONAHA.119.043132)
+- [Lampert 2024: vigorous exercise in long QT](https://doi.org/10.1161/CIRCULATIONAHA.123.067590)
+- [Abu-Zeitone 2014: beta blockers compared](https://doi.org/10.1016/j.jacc.2014.05.068)
+- [GeneReviews: long QT syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1129/)
+
+@achondroplasia
+## K
+- FGFR3 p.Gly380Arg, a gain-of-function change that slows growth plate cartilage.
+- Over 80% are new, from the father, and rise with his age.
+- The first two years carry the most danger, from squeezing of the brainstem at the skull base.
+- Average intelligence. Most health problems can be anticipated.
+- Drugs that raise growth rate are now in use or in trials. Views on them differ.
+## B
+Achondroplasia is the commonest skeletal dysplasia, at about 1 in 20,000 to 30,000 births. Many people see it as a difference and part of their identity, not a disease. Use the family’s preferred words, such as “person with achondroplasia”, “short stature” or “dwarfism”.
+## T
+### Mechanism
+FGFR3 normally slows bone growth. The variant sits in the part that crosses the cell membrane and holds the receptor in its active state. It signals through STAT1 and MAPK, so cartilage cells divide less and mature poorly. Bones that form from cartilage are short. Skull vault bones, which form directly from membrane, are normal or large. This explains the large head, flat midface and narrow skull base.
+### One gene, several conditions
+| Condition | Typical FGFR3 change | Severity |
+| Hypochondroplasia | p.Asn540Lys | Mild |
+| Achondroplasia | p.Gly380Arg, in about 99% | Moderate |
+| SADDAN | p.Lys650Met | Severe, with delay and skin change |
+| Thanatophoric dysplasia type 1 | p.Arg248Cys, p.Tyr373Cys and others | Usually lethal at birth |
+| Thanatophoric dysplasia type 2 | p.Lys650Glu | Usually lethal at birth |
+| Muenke syndrome | p.Pro250Arg | Coronal craniosynostosis |
+### Paternal age effect
+The two base changes that cause p.Gly380Arg (c.1138G>A in most) occur at one of the most mutable sites known. Sperm stem cells with the variant also have a growth advantage, so they increase with age.
+## H
+- Scans in pregnancy, birth, parents’ heights and ages.
+- Infant: snoring, pauses in breathing, sweating at night, poor feeding, floppy or stiff limbs.
+- Child: motor skills, ear infections, speech, leg pain, bowing.
+- Adult: back pain, leg numbness or weakness when walking, bladder change, sleep, mood.
+- Practical needs at home, school and work.
+## E
+- Upper limb segments shorter than lower. Trident fingers. Limited elbow straightening, loose knees.
+- Large head, forehead prominence, flat midface.
+- Curve in the lower back when sitting, bowed legs.
+- In infants: reflexes, ankle clonus, tone and head control at every visit.
+- Plot height, weight and head size on achondroplasia charts.
+## C
+### X-ray signs
+- Narrowing of the space between lumbar pedicles from top to bottom.
+- Square iliac wings with narrow notches, and flat acetabular roofs.
+- Short, thick long bones with a scooped-out upper femur in infants.
+- Small skull base with a large vault.
+Typical clinical and X-ray signs are enough for diagnosis. A gene test confirms it and is needed for prenatal options or drug treatment.
+## I
+- R24 for FGFR3 testing.
+- Sleep study in the first months and repeated by symptoms.
+- MRI of the skull base and neck if there are abnormal signs, central apnoea or abnormal head growth. Some centres scan all infants.
+- Hearing test by 1, then yearly in early childhood.
+- Head ultrasound if growth crosses centiles. Large ventricles are common and seldom need a shunt.
+## V
+Nearly all people share the same variant, so differences in severity come from other genes, chance and care. A person with typical signs and no p.Gly380Arg needs review of the X-rays and wider FGFR3 testing. If signs are mild, think of hypochondroplasia.
+## X
+### Complications
+| Problem | Frequency |
+| Death in the first year | 2 to 5% without assessment |
+| Skull base compression needing surgery | 5 to 10% or more |
+| Sleep apnoea | At least a third |
+| Middle ear disease | Over half |
+| Leg bowing needing treatment | 10 to 25% |
+| Symptoms of spinal stenosis | About 10% by 10 and up to 80% by 60 |
+Average adult height without treatment is about 131 cm in men and 124 cm in women.
+### When both parents have achondroplasia
+| Child | Risk at conception | Among surviving children |
+| Two copies (usually lethal in infancy) | 1/4 | Not applicable |
+| Achondroplasia | 1/2 | 2/3 |
+| Average height | 1/4 | 1/3 |
+### When parents have different conditions
+If one has achondroplasia and the other hypochondroplasia, 1/4 of children inherit both. They tend to have severe disease. Test both partners before counselling.
+## D
+| Condition | Clue |
+| Hypochondroplasia | Milder, face near normal |
+| Thanatophoric dysplasia | Very short ribs and limbs, seen before birth |
+| Pseudoachondroplasia (COMP) | Normal at birth, normal face, loose joints |
+| Cartilage-hair hypoplasia (RMRP) | Fine hair, immune problems |
+| Spondyloepiphyseal dysplasia congenita | Short trunk, flat vertebrae, myopia |
+| Metaphyseal dysplasias | Bowed legs, normal face |
+| SHOX deficiency | Short forearms, normal head |
+## N
+Babies are floppy, sit and walk late, and catch up. The back curve usually settles once walking starts. Ear and airway problems peak from 2 to 8. Leg pain and bowing appear in childhood. Spinal stenosis dominates adult life. Heart disease and obesity shorten life by some years. Most people live independent lives and many have families.
+## M
+### First two years
+- Examine for brainstem and cord compression at each visit, and do an early sleep study.
+- Avoid unsupported sitting, soft baby seats, bouncers and carriers that curl the back.
+- Support the head and neck. Limit time in car seats and never leave the baby asleep in one.
+- Refer urgently to neurosurgery for apnoea, clonus, weakness or poor feeding with abnormal MRI.
+### Childhood and adult life
+- Ears, speech, sleep, teeth, weight, legs and back each year.
+- Adaptations for toilets, steps, desks and driving.
+- Adults: ask about walking distance, numbness and bladder control. Check blood pressure with the right cuff size.
+- Peer support and help with bullying and mood.
+### Anaesthetics
+Plan ahead for a difficult airway, limited neck extension, sleep apnoea and difficult spinal block.
+### Treatments that increase growth
+| Drug | Action | Trial result |
+| Vosoritide | Copies C-type natriuretic peptide; daily injection | About 1.6 cm a year more than placebo in ages 5 to 17; smaller, uncertain effect under 5 |
+| Navepegritide | Long-acting version; weekly injection | 1.49 cm a year more than placebo in ages 2 to 11 (84 children) |
+| Infigratinib | Oral FGFR1 to 3 inhibitor | 1.74 cm a year more than placebo in ages 3 to 17 (114 children, 2026) |
+All were measured over 1 year. Effects on skull base compression, spinal stenosis, final height and daily life are still uncertain. Growth plates must be open. NICE listed vosoritide and navepegritide as being assessed when this was checked in December 2026, so check NHS availability.
+Offer balanced information. Some families welcome treatment. Others feel that height is not a problem to be fixed.
+## G
+- Autosomal dominant, full penetrance.
+- Average-height parents: recurrence under 1%, from germline mosaicism.
+- One affected parent: 1 in 2.
+- Meet new parents soon after diagnosis. Give good news too, show pictures of adults living well, and offer contact with a support group.
+## P
+### In the fetus
+Limb length usually falls behind only after about 24 weeks, so a normal 20-week scan does not exclude it. Later signs are a large head, short femur and extra fluid.
+- NIPD (R309) when the mother is of average height and the scan is suggestive.
+- CVS, amniocentesis or PGT-M for affected couples. Double inheritance can be tested early.
+### For a mother with achondroplasia
+Caesarean birth is needed because the pelvis is small. Arrange early anaesthetic and lung review. General anaesthetic may be safer than a spinal.
+## Q
+? Average-height parents have a baby with achondroplasia. The father is 47. What is their recurrence risk?
+= Under 1%. The variant was almost certainly new in one sperm. A small risk remains because of germline mosaicism, so prenatal testing can be offered.
+? A baby of 5 months with achondroplasia has clonus and snores. What do you do?
+= Refer urgently for a sleep study and MRI of the skull base, and discuss with neurosurgery. Sudden death is a risk.
+? Two parents with achondroplasia have a living child. What is the chance that the child has average height?
+= 1 in 3, because children with two copies do not usually survive.
+? At 30 weeks, the femur is well below the 3rd centile and the head is large. The 20-week scan was normal. Which test avoids a needle in the womb?
+= NIPD for FGFR3 (R309), as the variant is new and absent from the mother.
+? How does vosoritide help when the receptor stays overactive?
+= It acts through a separate receptor to block the MAPK pathway below FGFR3, so cartilage growth improves.
+## W
+- Pauses in breathing or clonus in an infant need urgent assessment.
+- Leg weakness or bladder change in an adult is an emergency.
+- Do not use standard growth charts to judge head size.
+## S
+Achondroplasia UK, Restricted Growth Association, Little People UK.
+## R
+- [Savarirayan 2026: infigratinib phase 3 trial](https://doi.org/10.1056/NEJMoa2604565)
+- [Savarirayan 2026: navepegritide trial](https://doi.org/10.1001/jamapediatrics.2025.4771)
+- [Savarirayan 2020: vosoritide phase 3 trial](https://doi.org/10.1016/S0140-6736%2820%2931541-5)
+- [Savarirayan 2024: vosoritide under 5](https://doi.org/10.1016/S2352-4642%2823%2900265-1)
+- [GeneReviews: achondroplasia](https://www.ncbi.nlm.nih.gov/books/NBK1152/)
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [head, ...parts] = x.trim().split(/\n## /), b = BOOK.find(e => e.id === head.slice(1).trim());
   if (!b) throw Error('No reference entry ' + head);
