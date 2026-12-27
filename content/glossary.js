@@ -187,6 +187,14 @@ wild-type = The usual version of a gene or protein.
 Wnt = A growth signalling pathway. APC keeps it under control in the bowel.
 X-linked = Caused by a gene on the X chromosome. Males have one X, so they are usually affected more severely.
 Z score; Z scores = How far a measurement is from average for a person’s age or size, in standard deviations. A score of 2 is above about 98% of people.
+wrist sign; wrist and thumb signs; Walker-Murdoch sign = The thumb and little finger wrap round the other wrist, and the thumb covers the whole nail of the little finger. It shows long fingers and a thin wrist, as in Marfan syndrome.
+thumb sign; Steinberg sign = With the thumb folded across the palm inside a closed fist, its whole end segment sticks out past the little finger side. It is a sign of Marfan syndrome.
+hindfoot deformity = Seen from behind, the heel tilts outwards and the ankle rolls in, with the forefoot turned out and a low arch. It scores 2 in the Marfan score. Flat feet with a straight heel score 1.
+pes planus; flat feet; flat foot = A low or absent inner arch of the foot when standing.
+protrusio acetabuli = The hip socket bulges into the pelvis. It is seen on X-ray, CT or MRI, and is common in Marfan syndrome.
+arachnodactyly = Long, slender fingers and toes.
+scoliosis = A sideways curve and twist of the spine. A rib hump may show when the person bends forward.
+kyphosis; thoracolumbar kyphosis = An outward curve of the spine, seen from the side.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

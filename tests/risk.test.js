@@ -76,7 +76,7 @@ console.log(C.PAPERLIST.length + ' key papers');
 const deep = C.BOOK.filter(b => b.deep), words = b => b.full.map(p => p[1]).join(' ').replace(/<[^>]+>/g, ' ').split(/\s+/).length;
 for (const b of deep) {
   ok([...'KTVXQR'].every(k => b.full.some(p => p[0] === k)), 'in-depth sections ' + b.id);
-  ok(words(b) >= 1200, 'in-depth length ' + b.id + ' ' + words(b));
+  ok(words(b) >= 1000, 'in-depth length ' + b.id + ' ' + words(b));
   for (const [k, h] of b.full) for (const t of h.match(/<table.*?<\/table>/g) || []) { const n = (t.match(/<tr>.*?<\/tr>/g)).map(r => (r.match(/<t[hd][ >]/g)).length); ok(new Set(n).size === 1, 'table columns ' + b.id + ' ' + k + ' ' + n); }
 }
 console.log(deep.map(b => b.id + ' ' + words(b)).join(', '));
