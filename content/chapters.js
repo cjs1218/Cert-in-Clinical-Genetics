@@ -2138,7 +2138,7 @@ P Hernia, polyhydramnios, short limbs and a typical profile. Amniocentesis is be
 S PKS Kids, Unique.
 
 @potocki-lupski-syndrome
-B Duplication of 17p11.2, the mirror of the Smith-Magenis deletion, adds a copy of RAI1. Two thirds have the common 3.7 Mb duplication. Estimated incidence is about 1 in 20,000 to 25,000.
+B Duplication of 17p11.2, the mirror of the Smith-Magenis deletion, adds a copy of RAI1. Two thirds or more have the common 3.7 Mb duplication. Estimated incidence is about 1 in 20,000 to 25,000.
 H Poor feeding, slow weight gain, low tone, late speech, autism features, attention, snoring.
 E Often subtle: triangular face, broad forehead, down-slanting eyes, small chin. Low weight. Listen to the heart.
 I Microarray (R28). • Echocardiogram with aorta. • Sleep study. • Kidney scan, hearing and eyes. • Check whether the duplication reaches PMP22, which causes Charcot-Marie-Tooth disease.
@@ -2156,7 +2156,7 @@ E Often subtle: long lashes, full brows, bulbous nose, large fleshy hands, thin 
 I Microarray (R28), then R27 for SHANK3 variants. • Karyotype for ring 22. • Kidney scan, echocardiogram, EEG, MRI. • Parental chromosomes.
 D Angelman, Rett, Smith-Magenis, fragile X and Kleefstra syndromes, and Sotos syndrome.
 N Learning disability is moderate to profound with large deletions; SHANK3 variants alone can have better motor skills. Seizures affect a quarter to a half. Psychiatric illness, bipolar pattern and regression appear from the teens. Lymphoedema and kidney anomalies occur with larger deletions.
-M Communication aids. • Seizure, sleep, reflux and constipation care. • Look for hidden pain. • Prompt psychiatric assessment of sudden change. • Ring 22: NF2-type surveillance, with brain MRI and hearing from about 10.
+M Communication aids. • Seizure, sleep, reflux and constipation care. • Look for hidden pain. • Prompt psychiatric assessment of sudden change. • Ring 22: NF2-type plan with an NF2 centre. US-led advice is brain MRI every 1 to 2 years from 10; European advice is brain imaging at 14 to 16.
 G New in over 80%: about 1%, allowing for mosaicism, which is well documented in SHANK3. Balanced translocation in a parent: high. Test parents’ chromosomes even if the array looks simple.
 P Prenatal microarray. Few signs on scan.
 S Phelan-McDermid Syndrome Foundation UK, Unique.
@@ -2167,7 +2167,7 @@ H Polyhydramnios, severe feeding problems, vomiting, seizures, delay, itchy skin
 E High forehead with narrow temples, sparse curly hair, absent brows, down-slanting eyes, ptosis, rough skin on the arms (keratosis pilaris), many moles and thick palms or soles.
 I R27. • Echocardiogram and ECG. • EEG, MRI, eye examination, kidney scan, growth and thyroid tests.
 D Noonan syndrome (milder learning problems), Costello syndrome (papillomas, loose hands), Noonan-like syndrome with loose anagen hair (SHOC2), and Baraitser-Winter syndrome.
-N Learning disability is moderate to severe in most. Pulmonary stenosis affects about 45% and hypertrophic cardiomyopathy 40%. Seizures affect about half and may be hard to treat, especially with BRAF variants. Cancer risk looks low but is not well measured.
+N Learning disability is moderate to severe in most. Pulmonary stenosis affects about 45% and hypertrophic cardiomyopathy 40%. Seizures affect about half and may be hard to treat, especially with BRAF variants. Cancer risk is raised before about age 3, but the number is small (1.6% of 690 published people).
 M Tube feeding and reflux care. • Heart follow-up for life. • Seizure treatment. • Emollients and skin checks. • Eye, hearing, spine and growth review. • Development support.
 G Nearly always new, about 1% recurrence. MAP2K2 can be inherited from a mildly affected parent. An affected person: 1 in 2.
 P Raised nuchal translucency, excess fluid and large head. RASopathy testing within R21 where criteria are met.
@@ -2179,7 +2179,7 @@ H Excess fluid in pregnancy, large birthweight, then severe failure to thrive, t
 E Full lips, wide mouth, curly hair, loose soft skin, deep palm creases, wrists bent to the little finger side, tight Achilles, and papillomas round the nose and anus from about 2.
 I HRAS (R27). • Echocardiogram and 24-hour ECG. • Glucose and cortisol in infancy. • Brain and neck MRI for Chiari malformation. • Bone density in adults.
 D Cardiofaciocutaneous and Noonan syndromes, Williams syndrome, cutis laxa, Beckwith-Wiedemann syndrome and lysosomal disease.
-N Learning disability is mild to moderate with a warm, sociable nature. Hypertrophic cardiomyopathy affects about 60% and arrhythmia about half, especially atrial tachycardia in infants. Tumours affect about 15% by 20. p.Gly12Cys and p.Gly12Val can be lethal in infancy.
+N Learning disability is mild to moderate with a warm, sociable nature. Hypertrophic cardiomyopathy affects about 60% and arrhythmia about half, especially atrial tachycardia in infants. Cancer affects about 13% by 20. p.Gly12Cys and p.Gly12Val can be lethal in infancy.
 M International guidance: abdominopelvic ultrasound every 3 months to 14 for p.Gly12 variants, and every 6 to 12 months to 10 for neuroblastoma. • Yearly urine test from 10 for bladder cancer. • Heart follow-up. • Growth hormone only after heart and tumour review. • Orthopaedic and dental care.
 G Nearly always new, with under 1% recurrence. Rare germline mosaicism is reported. An affected person: 1 in 2.
 P Severe polyhydramnios, large head, fast heart rate and bent wrists. Test if a scan suggests it.
@@ -2215,7 +2215,7 @@ H Low tone, late walking, few words, sleep, autism, constipation, reflux, infect
 E Flat midface, joined or arched brows, up-slanting eyes, open mouth with everted lower lip and tongue out, short broad head, and obesity.
 I Microarray (R28) and R27; methylation signature (R431). • Echocardiogram, kidney scan, hearing, EEG, sleep study.
 D Down syndrome, Smith-Magenis, Pitt-Hopkins, Angelman and Phelan-McDermid syndromes, and KMT2C disorder.
-N Learning disability is moderate to severe, with better understanding than speech. Heart defects affect about 40%, seizures 30%. Regression with psychosis or catatonia is common after puberty, often after bad sleep. Larger deletions add breathing and feeding problems.
+N Learning ranges from average (about 15%) to severe disability, with better understanding than speech. Heart defects affect about 40%, seizures 15 to 30%. Regression with psychosis or catatonia is common after puberty, often after bad sleep. Larger deletions add breathing and feeding problems.
 M Early communication aids. • Heart and kidney follow-up. • Treat sleep loss early. • Regression: urgent psychiatric review, with olanzapine reported to help. • Weight and seizure care.
 G New in most: about 1%. Mildly affected mosaic parents are reported, so test both. Deletion: check for a parental translocation.
 P Prenatal testing for a known change. No specific scan pattern.

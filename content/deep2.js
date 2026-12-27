@@ -10475,4 +10475,1197 @@ Cri du Chat Syndrome Support Group UK, Unique, Contact, The Challenging Behaviou
 - [Vanneste 2026: 3D face study](https://doi.org/10.1136/jmg-2025-110940)
 - [Bellone 2026: sleep in adults](https://doi.org/10.1016/j.sleep.2026.109250)
 - [Sforza 2026: swallowing from birth to adult life](https://doi.org/10.1002/ajmg.a.70370)
+
+@pallister-killian-syndrome
+## K
+- Some cells carry an extra chromosome made of two short arms of chromosome 12, called i(12p). These cells have four copies of 12p.
+- Blood is often normal. Test skin or cheek cells.
+- Think of it with a diaphragmatic hernia, a large baby, thin hair at the temples and very low tone.
+- Learning disability is often severe, but mild cases are known.
+- Brain scan changes are far commoner than older reviews said (97% in a 2024 study).
+- It is a chance event. The chance in a brother or sister is not clearly raised.
+## B
+About 1 in 20,000 to 25,000 births, but this is likely to be an undercount, because the blood test can miss it. Boys and girls are equally affected.
+## T
+| Term | Meaning |
+| Isochromosome | A chromosome with two copies of the same arm |
+| Supernumerary | Extra to the usual 46 |
+| Tetrasomy 12p | Four copies of 12p |
+| Tissue-limited mosaic | Present in some tissues and missing in others |
+### How it arises
+- The usual first step is an error in the mother’s second meiotic division, so the egg has the extra chromosome. The chance rises with maternal age.
+- The extra chromosome is then lost in some cells after conception. This leaves a mix of cells.
+- Blood cells divide fast and lose it early. Skin fibroblasts keep it for longer.
+- The level in one tissue does not predict how the child will do.
+## H
+- Pregnancy: excess fluid, short limbs, large baby, maternal age.
+- Birth: weight, breathing, hernia repair, feeding.
+- Low tone, milestones, words, understanding.
+- Fits, spasms, jerks. Ask to see a video.
+- Sleep, constipation, reflux, chest infections.
+- Hearing and sight.
+- Growth: fast before birth, then slower.
+## E
+| Look at | Find |
+| Hair | Sparse at the temples and front; fills in with age |
+| Forehead and eyes | High forehead, wide-set eyes, inner eyelid folds |
+| Nose and lip | Short nose, long groove, lip dips in the middle (“Pallister lip”) |
+| Cheeks and jaw | Full cheeks; jaw grows later |
+| Skin | Pale or dark streaks and patches; extra nipples |
+| Limbs | Short upper arms and thighs; small hands and feet |
+| Other | Anal position, hernias, heart murmur |
+How to check for skin streaks: look at the trunk and limbs under a Wood’s lamp (ultraviolet light) in a dark room. Pale streaks stand out.
+The face coarsens with age. The thin hair improves, so an older child can be missed. Ask for baby photographs.
+## I
+- Skin biopsy for fibroblasts: karyotype (R265) or microarray (R343).
+- Cheek cells: a quick first test by FISH or array, with no need for a biopsy.
+- Blood: array may show it in a newborn, but a normal result does not rule it out.
+- Tell the laboratory which condition you suspect. A low-level mix is easy to miss.
+### After diagnosis
+- Echocardiogram, chest X-ray for the diaphragm, kidney scan.
+- Brain MRI and EEG.
+- Hearing and eye tests.
+- Swallow assessment. Spine and hips.
+- Glucose in newborns, as low levels are reported.
+## V
+### Brain scans in 31 children (2024)
+A children’s radiologist read each MRI without knowing the history. All but one child had a change. Older papers had reported about 34%.
+| Finding | How often |
+| Smaller brain volume | 74% |
+| Corpus callosum change | 67% |
+| Large fluid spaces | 65% |
+| Large cisterna magna | 50% |
+| Polymicrogyria (too many small folds) | 48% |
+All 14 children with polymicrogyria had it around the Sylvian fissure, and in 10 it was on both sides. This helps to explain the poor speech, drooling and swallowing trouble. So these MRI signs in a floppy child should prompt a skin or cheek test.
+### Pregnancy study of 114 people
+Diaphragmatic hernia, heart defects and short upper limbs were the most useful signs. None was present in every baby, and none was specific on its own.
+### Cancer
+Single cases of pineal tumour and Burkitt lymphoma are reported. This does not prove a raised risk, and no screening is advised.
+## X
+| Feature | How often, about |
+| Learning disability | Nearly all; most severe to profound |
+| Low tone | Nearly all |
+| Seizures | Half |
+| Hearing loss | Half or more |
+| Heart defect | A quarter to 40% |
+| Diaphragmatic hernia | 10 to 15% of live-born; more in pregnancy series |
+| Anal anomaly | 10 to 15% |
+### Worked example: can the array see it?
+In fibroblasts, 40% of cells have i(12p). Each of these has two extra copies of 12p.
+- Average copies = 2 + (0.40 × 2) = 2.8. The array shows this clearly.
+In blood, 2% of cells have it.
+- Average copies = 2 + (0.02 × 2) = 2.04. The array will look normal.
+Most arrays need about 10% or more abnormal cells here, though laboratories differ. A karyotype that counts 30 cells gives about a 95% chance of finding a cell line present in 10% of cells: 1 − 0.9³⁰ = 0.96.
+## D
+| Condition | Tells it apart |
+| Fryns syndrome | Hernia, small finger ends, often lethal; recessive |
+| Simpson-Golabi-Behmel | Boys, large size goes on, tumours |
+| Beckwith-Wiedemann | Large tongue, ear creases, one side larger |
+| Cornelia de Lange | Small size, joined brows, hernia |
+| Trisomy 12p (all cells) | Seen on a blood karyotype |
+| MCAP | Large brain, capillary marks, lip mark |
+| Other mosaic trisomy | Skin streaks; needs the same skin test |
+Fryns syndrome matters most, because the recurrence risk is 1 in 4. A baby who dies with a hernia should have a skin or tissue sample stored and tested for i(12p) before the label of Fryns is given.
+## N
+- Newborn period: hernia, lung size and breathing decide survival.
+- Childhood: slow progress. Some walk and use words, and many need full care.
+- Seizures can begin at any age, with infantile spasms in some.
+- Chest infections, constipation and contractures build up.
+- Adults are known, but there are few good studies of later life.
+- A few people have near-normal learning. These may be found by chance.
+## M
+| Need | Plan |
+| Hernia | Birth in a unit with newborn surgery |
+| Feeding | Early swallow review; tube feeding if unsafe |
+| Seizures | Standard drugs; EEG if new spells or loss of skills |
+| Hearing | Test at diagnosis, then yearly in childhood |
+| Eyes | Test for squint, long or short sight, and visual processing |
+| Communication | Signs, switches, eye-gaze devices |
+| Posture | Physiotherapy, hip and spine checks |
+| Sleep | Look for apnoea, reflux and fits |
+| Skin | No treatment needed for streaks |
+| Family | Palliative care team alongside active care when health is fragile |
+| Anaesthetic | Warn of low tone and airway trouble |
+## G
+- “This was a chance event when the egg was made. Nothing that you did caused it.”
+- Parents do not need a chromosome test for the usual i(12p).
+- Give the later risk as no more than the usual age-related chance of a chromosome change. No clear repeat in a family is established.
+- Offer a detailed scan in the next pregnancy, and talk through invasive testing without pressure.
+- Explain the word mosaic with a picture of mixed tiles.
+- An affected parent is almost unknown. If it arose, take expert advice.
+## P
+- Scan signs: diaphragmatic hernia, excess fluid, short upper arms and thighs, heart defect, flat profile, wide-set eyes, thick neck, large size.
+- Weight tends to be high for dates from the second trimester.
+- Amniocentesis is the best test. CVS and fetal blood miss more cases.
+- Array on uncultured amniotic cells avoids loss of the extra chromosome in culture. Ask for cultured cells too if doubt remains (R22 for array).
+- False negatives happen. Say so before the test.
+- NIPT may show extra 12p by chance, but it is not a test for this condition.
+## Q
+? A baby has a diaphragmatic hernia and thin temple hair. The blood array is normal. What next?
+= Test skin fibroblasts or cheek cells for i(12p).
+? How many copies of 12p are in the abnormal cells?
+= Four.
+? Which MRI finding was seen in about half of children in 2024?
+= Polymicrogyria around the Sylvian fissure.
+? Why does blood often look normal?
+= The extra chromosome is lost from fast-dividing blood cells.
+? Which recessive syndrome has a similar baby with a hernia?
+= Fryns syndrome.
+## W
+- Breathing trouble at birth: suspect a hernia and avoid bag and mask if you can.
+- Clusters of brief jerks in a baby: same-day EEG for infantile spasms.
+- Choking or repeated chest infections: urgent swallow review.
+## S
+PKS Kids, Unique, Contact, CDH UK.
+## R
+- [Fetta 2024: brain scans in 31 children](https://doi.org/10.1186/s13023-024-03065-5)
+- [Salzano 2018: 114 pregnancies](https://doi.org/10.1002/ajmg.a.40499)
+- [Izumi 2023: near-normal learning and lymphoma, one case](https://doi.org/10.1159/000530197)
+- [De Martino 2024: pineal tumour, one case](https://doi.org/10.1007/s00381-024-06426-4)
+
+@potocki-lupski-syndrome
+## K
+- An extra copy of 17p11.2 that includes RAI1. It is the mirror of <a href="#ref-smith-magenis-syndrome">Smith-Magenis syndrome</a>.
+- Think of a thin, floppy, slow-feeding baby, then late speech and autism features.
+- Signs are mild. The microarray makes the diagnosis.
+- Check the heart and the aortic root at diagnosis, and again over time.
+- Look at the edges of the duplication. PMP22 next door causes a nerve disease.
+- Nearly all are new, but test both parents.
+## B
+About 1 in 25,000 births. It is found less often than this because the signs are subtle. Doctors looked for it because the matching deletion was already known.
+## T
+| Region | Meaning |
+| RAI1 | Main dose-sensitive gene; one extra copy is enough |
+| Common 3.7 Mb duplication | About two thirds in older reports; 85% in a 2026 French series |
+| Other sizes | From 0.4 to nearly 20 Mb |
+| PMP22 (17p12) | If included, adds Charcot-Marie-Tooth type 1A |
+| FLCN | Inside the common region; an extra copy is not known to cause Birt-Hogg-Dubé syndrome |
+### How it arises
+Repeated blocks of DNA sit on each side of the region. They can line up wrongly in meiosis. One product has a deletion and the other has a duplication. This is called non-allelic homologous recombination. Copies with unusual ends arise by other errors when DNA is copied.
+## H
+- Feeding from birth: slow suck, choking, tube feeding, weight.
+- Tone and walking.
+- First words, understanding, signs.
+- Social play, routines, attention, worry.
+- Snoring, pauses in breathing, restless legs. Parents often do not notice, so ask in detail.
+- Fits or low sugar in the baby.
+- Numb feet, high arches or falls in the child or a parent (PMP22).
+## E
+| Look at | Find |
+| Growth | Low weight; short in some |
+| Face | Triangular face, broad forehead, down-slanting eyes, long nasal tip, small jaw |
+| Mouth | High palate, dental crowding |
+| Tone | Low, with loose joints |
+| Heart | Murmur |
+| Spine | Curve |
+| Nerves | Ankle jerks and high arches if PMP22 is included |
+Many children have no clear facial pattern. A normal look does not rule it out.
+## I
+- R28 microarray. Read the start and end points against a gene list.
+- Both parents: array or targeted test for the same change.
+- ECG and echocardiogram, with aortic root measured against body size.
+- Kidney scan, hearing, eyes.
+- Sleep study: ask for one early, as parents may see no problem.
+- If short or low sugar: growth hormone tests.
+- Thyroid function.
+- Unclear small duplication near RAI1: a methylation pattern exists for this condition and its mirror. Ask the laboratory if R431 is suitable.
+- PMP22 included: nerve examination and neurology advice.
+## V
+### Smith-Magenis against Potocki-Lupski (2026)
+One US centre compared 69 people with the duplication and 46 with the deletion.
+| Commoner with the duplication | Commoner with the deletion |
+| Low weight | High weight |
+| Chewing or swallowing trouble | Constipation |
+| Central sleep apnoea | Waking many times |
+| Limb movements in sleep | Self-injury |
+| Wide aortic root | High blood fats |
+| Low thyroid function | Short stature |
+Records were read back over 25 years, so some features may have been missed.
+### French series of 56 people (2026)
+Low birth weight, eye, bone and skin findings were more frequent than expected. Behaviour problems were noted in 23%. A few people hurt themselves or others, which was thought to belong only to Smith-Magenis syndrome. In 43 families with both parents tested, none was inherited.
+### Methylation (2025)
+The two conditions show opposite methylation patterns in blood. This may help with small or unclear duplications.
+## X
+| Feature | How often, about |
+| Speech delay | All |
+| Learning disability | Most; often mild to moderate |
+| Autism | About 60% in one small group |
+| Heart or aorta finding | 40% |
+| Sleep apnoea on testing | Frequent, usually mild |
+### Worked example: none out of 43
+In the French series, no duplication was inherited in 43 families. Does this mean the true figure is zero?
+- Use the rule of three. If an event is seen 0 times in n people, the upper 95% limit is about 3 ÷ n.
+- 3 ÷ 43 = 0.07, so up to about 7% could be inherited.
+- Affected parents are reported elsewhere. So still test both parents.
+### Recurrence
+| Parents | Chance in each pregnancy |
+| Neither has it | Under 1% (hidden mosaic) |
+| One has it | 1 in 2 |
+| One has a balanced rearrangement | Higher; needs chromosome advice |
+## D
+| Condition | Tells it apart |
+| Smith-Magenis (deletion) | Heavier, wakes at night, hurts self |
+| Yuan-Harel-Lupski | Larger duplication with PMP22; early nerve disease |
+| <a href="#ref-22q11-2-duplication">22q11.2 duplication</a> | Array; very variable |
+| Fragile X | Large ears, family history |
+| Prader-Willi | Floppy and poor feeding, then overeating |
+| Russell-Silver | Small with a relatively large head |
+| Marfan or Loeys-Dietz | Wide aorta with other body signs |
+## N
+- First two years: feeding is the main worry. Many need extra calories or a tube.
+- Most walk by about two years.
+- Speech comes late. It is often the hardest area, with trouble planning mouth movements.
+- School: attention, worry and social learning need support.
+- Weight often stays low.
+- Adult life: few data. Some adults are found after their child is diagnosed, and live independently.
+- The aorta can widen slowly. Dissection has not been a clear feature, but follow-up is short.
+## M
+| Need | Plan |
+| Feeding | Dietitian and swallow team; tube if weight falls |
+| Heart | Echo and ECG at diagnosis. If normal, GeneReviews suggests every 3 years |
+| Wide aorta | Cardiology plan as for other aortic disease; blood pressure |
+| Sleep | Treat apnoea. Check iron if legs are restless |
+| Speech | Therapy early, with signs and pictures |
+| Autism and attention | Assess by the usual routes; heart review before stimulant drugs |
+| Hormones | Thyroid, and growth hormone tests if short |
+| Eyes and teeth | Regular checks |
+| Spine | Look at every visit |
+| Nerves (PMP22) | Neurology, foot care, avoid vincristine |
+## G
+- “Your child has an extra copy of a small piece of chromosome 17. Copies on both sides of the same gene matter: too little and too much each cause a condition.”
+- Use a dial as a picture: gene dose turned down is Smith-Magenis, and turned up is Potocki-Lupski.
+- If a parent carries it, go gently. They may see their own school years in a new light.
+- PMP22: explain a second diagnosis and offer tests to relatives.
+- An affected person has a 1 in 2 chance in each pregnancy. How severe it will be cannot be predicted.
+## P
+- Often found by chance on an array after a scan finding or high chance result.
+- Scan may show slow growth or a heart defect, or be normal.
+- Talk through the range before parents decide: from mild learning problems to moderate disability.
+- Test both parents quickly. A well parent with the same change gives useful but not certain comfort.
+- Known family change: CVS, amniocentesis, or PGT for eligible couples.
+- Plan newborn feeding and heart checks.
+## Q
+? Which gene drives this condition, and what does its loss cause?
+= RAI1. Loss causes Smith-Magenis syndrome.
+? The duplication also includes PMP22. What else do you look for?
+= Charcot-Marie-Tooth type 1A.
+? Name two sleep findings that point to the duplication and not the deletion.
+= Central sleep apnoea and limb movements.
+? No inherited cases in 43 families. What is the upper limit?
+= About 7%, from the rule of three.
+? Which part of the heart scan must not be left out?
+= The aortic root.
+## W
+- Weight loss or choking: urgent feeding review.
+- Low sugar or fits in a baby: check hormones the same day.
+- Chest or back pain with a wide aorta: emergency assessment.
+- Vincristine can cause severe nerve damage if PMP22 is duplicated.
+## S
+Unique, PTLS Foundation, Contact, Charcot-Marie-Tooth UK (if PMP22 is included).
+## R
+- [Pehlivan 2026: compared with Smith-Magenis syndrome](https://doi.org/10.1038/s41431-026-02268-7)
+- [Coudert 2026: French series of 56](https://doi.org/10.1136/jmg-2025-111028)
+- [van der Laan 2026: methylation patterns](https://doi.org/10.1038/s41431-025-01956-0)
+- [Kaplan 2019: sleep studies](https://doi.org/10.1002/ajmg.a.61307)
+- [GeneReviews: Potocki-Lupski syndrome](https://www.ncbi.nlm.nih.gov/books/NBK447920/)
+
+@phelan-mcdermid-syndrome
+## K
+- Loss of one working copy of SHANK3, by a 22q13.3 deletion or a variant inside the gene.
+- Think of low tone, few or no words, autism, chewing and little response to pain.
+- After any end deletion of 22q, ask for a karyotype. A ring 22 brings a tumour risk.
+- Sudden change in a teenager or adult may be catatonia, bipolar illness, fits or hidden pain.
+- Avoid SSRIs, or use them with great care. They can trigger agitation.
+- Trial drugs are in progress. We found no approved treatment when checked in December 2026.
+## B
+About 1 in 8,000 to 30,000, and still missed. It explains around 0.5 to 1% of autism, and up to 2% of autism with learning disability.
+## T
+| Cause | Share, about | What to do |
+| Simple end deletion | Most | Karyotype and parents |
+| Ring chromosome 22 | 10 to 20% | Tumour follow-up |
+| Unbalanced translocation | Around 10% | Test parents; high recurrence |
+| SHANK3 sequence variant | A growing group | Parents; think of mosaic |
+| Deletion inside 22q13, SHANK3 kept | Few | Related picture; name with care |
+### Biology
+SHANK3 is a scaffold protein. It holds receptors in place at excitatory synapses. With half the amount, signals between nerve cells are weaker.
+Genes near the end of 22q also matter. ARSA causes <a href="#ref-metachromatic-leukodystrophy">metachromatic leukodystrophy</a> if both copies fail. NF2 and SMARCB1 are further up. A simple end deletion does not remove them, but an unstable ring can be lost.
+## H
+- Low tone and feeding as a baby. Late walking.
+- Words gained and lost.
+- Chewing clothes or objects.
+- Injuries without crying. Overheating with little sweat.
+- Sleep, constipation, reflux, vomiting.
+- Fits, staring.
+- Mood swings, sleepless periods, stillness, loss of skills.
+- Leg swelling.
+- Family history of miscarriage.
+## E
+| Look at | Find |
+| Growth | Normal or tall |
+| Face | Long lashes, full brows, wide nasal bridge, round nose tip, pointed chin |
+| Hands and feet | Large fleshy hands; thin, flaky toenails |
+| Skin | Swollen legs; red hot skin; café-au-lait patches |
+| Nerves | Low tone, unsteady walk |
+| Back | Dimple at the base of the spine |
+Signs are subtle. Diagnosis rests on the test.
+## I
+- R28 microarray, then R27 if it is normal.
+- SHANK3 is rich in G and C bases, so some sequence tests read it badly. Ask about coverage if the picture fits.
+- Karyotype after any end deletion, to look for a ring. Array cannot show the shape.
+- Parents’ chromosomes, even if the array looks simple (R465).
+- Kidney and bladder scan at diagnosis.
+- ECG and echocardiogram, with aortic root.
+- EEG with sleep if fits are possible or skills are lost.
+- Deletion includes ARSA and skills are lost: test for metachromatic leukodystrophy.
+## V
+### NNZ-2591: hope, not proof
+In an open study of 18 children (published 2025), 16 were rated as better after 13 weeks. There was no placebo group, and the company ran the study. A placebo-controlled phase 3 trial is recruiting, and its main part is due to end in October 2027.
+### Aortic root (2025)
+Eight of 59 people (14%) had a wide aortic root. It was linked with larger deletions.
+### Seizures (2024)
+41% of 98 people had seizures, at widely varied ages. Those with seizures had lower daily living skills.
+### Losing skills (2025)
+Skill loss was often reported in two studies with 374 and 207 people. Some happened after the age of 10.
+## X
+### Ring 22: two pieces of advice
+| Source | Brain MRI |
+| US-led guideline, 2023 | At diagnosis with spine, then brain every 1 to 2 years from age 10 to at least 40 |
+| European consensus, 2023 | Personal plan, with brain imaging at 14 to 16 |
+The European group put the tumour risk at 2 to 4% in people with a ring. Those who get tumours often have several. Agree a plan with the regional <a href="#ref-nf2-related-schwannomatosis">NF2</a> centre, and weigh up the need for an anaesthetic.
+### Worked example: tumour risk before the karyotype
+A child has an end deletion. The ring test is not back.
+- Chance of a ring: 10 to 20%. Take 15%.
+- Tumour risk with a ring: 2 to 4%. Take 3%.
+- 0.15 × 0.03 = 0.0045, or about 1 in 220.
+- Karyotype shows no ring: this extra risk goes.
+### Worked example: metachromatic leukodystrophy
+The deletion removes one ARSA copy. About 1 in 100 people carry a harmful ARSA variant.
+- The child needs only one faulty variant on the other copy.
+- Chance = 1 in 200, as a carrier passes on one of two copies: 1/100 × 1/2.
+- This is about 200 times the usual risk of about 1 in 40,000.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-angelman-syndrome">Angelman</a> | Laughter, EEG pattern, small head |
+| <a href="#ref-rett-syndrome">Rett</a> | Hand movements, girls, head slows |
+| Smith-Magenis | Day-night reversal, self-hugging |
+| <a href="#ref-kleefstra-syndrome">Kleefstra</a> | Flat midface, heart defects |
+| Fragile X | Family history, long face |
+| Sotos | Large head, tall, advanced bones |
+| Prader-Willi | Floppy, poor feeding, then hunger |
+## N
+| Age | What to expect |
+| Baby | Floppy, sleepy, slow to feed |
+| Child | Walks late; speech very limited in most |
+| Teenager | Mood cycles, sleeplessness, fits, loss of skills |
+| Adult | Lymphoedema, bowel problems, catatonia; kidney problems in some |
+Sequence variants tend to leave better motor skills. Larger deletions bring more kidney, heart and lymph problems. Life can be long, but outcome data in adults are thin.
+## M
+| Need | Plan |
+| Pain | Search for teeth, ear, bowel, bladder and bone causes with any change |
+| Sleep | Routine first; look for fits, reflux, restless legs. Check ferritin |
+| Bowel and reflux | Early referral |
+| Seizures | Standard drugs; EEG with new signs or loss of skills |
+| Catatonia | Urgent psychiatry. Lorazepam, then ECT if needed; antipsychotics can worsen it |
+| Mood cycles | Mood stabiliser with a specialist |
+| ADHD signs | Alpha agonist is often tried first |
+| Anxiety or low mood | SSRI only with great care, in low dose |
+| Lymphoedema | Compression and skin care; treat cellulitis early |
+| Kidney | Repeat scan if urinary signs |
+| Heat | Shade, water, fans |
+| Teeth | Every 6 months; chewing damage |
+| Communication | Devices from early childhood |
+The US guideline’s dose and screening details follow US practice. Use UK advice for vaccines and cervical screening.
+## G
+- “One of the two copies of a gene that helps brain cells to talk is missing.”
+- New change in most: quote about 1% to allow for mosaic, which is well known here.
+- Parent with a balanced translocation: often 5 to 15% or more. Refer for personal figures.
+- Parent with a ring 22: rare. Their child can have a ring or a deletion.
+- Affected person: 1 in 2.
+- Tell families what sudden change can mean, and give a written plan before the teens.
+## P
+- Scan is usually normal. Kidney anomalies are the main clue.
+- Array on CVS or amniocentesis (R22).
+- Ring found before birth: test the parents and look for SHANK3 loss.
+- Known change: CVS, amniocentesis or PGT.
+- NIPT does not reliably find it.
+## Q
+? Array shows a 22q13.3 end deletion. What test comes next, and why?
+= Karyotype, to find a ring 22 and its tumour risk.
+? Which tumour genes can be lost with a ring 22?
+= NF2 and SMARCB1.
+? A teenager with this condition stops moving and eating. What do you think of?
+= Catatonia. It needs urgent care.
+? The deletion includes ARSA, and skills are lost. Which test?
+= Tests for metachromatic leukodystrophy.
+? Why can a drug study with 16 of 18 improved still mislead?
+= No placebo group, and small numbers.
+## W
+- Stillness, staring, not eating or fever with stiffness: emergency.
+- Hot, red, swollen leg: same-day treatment for infection.
+- New headache, hearing loss or unsteadiness with a ring 22: urgent MRI.
+- An injury may not hurt. X-ray early.
+## S
+Phelan-McDermid Syndrome Foundation UK, Unique, NF2 BioSolutions UK (ring 22), Contact, Lymphoedema Support Network.
+## R
+- [Srivastava 2023: updated guideline](https://doi.org/10.1002/ajmg.a.63312)
+- [Koza 2023: European advice on counselling and ring 22](https://doi.org/10.1016/j.ejmg.2023.104773)
+- [van Balkom 2023: European advice on mental health](https://doi.org/10.1016/j.ejmg.2023.104770)
+- [Neumeyer 2025: NNZ-2591, open study](https://doi.org/10.1212/NXG.0000000000200338)
+- [Phase 3 trial record](https://clinicaltrials.gov/study/NCT07281079)
+- [Gluckman 2025: aortic root](https://doi.org/10.1002/ajmg.a.63872)
+- [GeneReviews: Phelan-McDermid syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1198/)
+
+@cardiofaciocutaneous-syndrome
+## K
+- A RASopathy with heart, face, skin and brain signs. BRAF is the main gene.
+- Think of severe feeding problems, sparse curly hair, missing brows, dry skin and fits.
+- Learning disability is greater than in Noonan syndrome.
+- Epilepsy affects about half and is often hard to treat.
+- Cancer risk is raised, but looks limited to children under 3 (2025). The total number is small.
+- Check immunity if infections recur.
+## B
+Estimated at 1 in 800,000 in Japan. The true figure is likely to be higher. Several hundred people are reported.
+## T
+| Gene | Share, about | Notes |
+| BRAF | 75% | More fits; heart disease |
+| MAP2K1 and MAP2K2 | 25% | MAP2K2 can run in families with mild signs |
+| KRAS | Under 3% | Overlaps with Noonan syndrome |
+### Biology
+Each variant leaves the RAS-MAPK pathway switched on too much. Signals tell cells to grow and divide. The germline BRAF variants differ from the p.Val600Glu change of tumours. That change is much stronger, and has been thought too harmful to survive in every cell.
+### Where in the pathway?
+RAS (HRAS, KRAS) → RAF (BRAF) → MEK (MAP2K1, MAP2K2) → ERK. MEK inhibitors act at the third step.
+## H
+- Excess fluid in pregnancy, large head, thick neck.
+- Vomiting, reflux, tube feeding, constipation.
+- Fits: age, type, longest one.
+- Milestones, speech, behaviour.
+- Itch, overheating, eczema.
+- Infections, ear disease.
+- Easy bruising.
+- Sight.
+## E
+| Look at | Find |
+| Head | Large, high forehead, narrow at the temples |
+| Hair | Sparse, curly, dry; brows thin or absent |
+| Eyes | Wide-set, down-slanting, droopy lids; squint, nystagmus |
+| Skin | Rough bumps on arms and face, dry scaly skin, thick palms and soles |
+| Moles | Many, dark, rising with age |
+| Heart | Murmur |
+| Tone | Low; later tight joints |
+How to check for keratosis pilaris: stroke the outer upper arm. It feels like sandpaper, with small plugs at each hair.
+Brow loss with rough red skin is called ulerythema ophryogenes. It is a strong clue in this group.
+## I
+- R27 gene panel or genome. R135 if cardiomyopathy leads.
+- Fetal: RASopathy genes within R21.
+- Echocardiogram and ECG at diagnosis.
+- EEG, and MRI of the brain.
+- Eye examination, hearing, kidney scan.
+- Growth and thyroid tests. Endocrine referral at 2 to 3 years.
+- Blood count, clotting if bruising.
+- Immune tests with frequent infections: lymphocyte counts, IgG, IgA and IgM.
+## V
+### Cancer (2025)
+US researchers pooled 690 people from 198 publications. Eleven (1.6%) had cancer. This was about five times the usual rate for age, and about 24 times for acute lymphoblastic leukaemia. The extra risk seemed to be before age 3. Case reports over-count rare events, so treat these figures with care.
+### Epilepsy (2024)
+In a survey of 138 families, 74 people had epilepsy. Oxcarbazepine gave the best control in carers’ reports. Levetiracetam was the drug used most, but did less well. This was not a trial, and the best drug depends on the seizure type.
+### Immunity (2025)
+| Finding in 56 people | How often |
+| Frequent infections | 32% |
+| Autoimmune illness | 25% |
+| Low IgA | 40% |
+| Low IgG | 21% |
+| Low lymphocytes | 21% |
+Six people needed treatment for this.
+### MEK inhibitors
+Trametinib has been used off label in severe infant heart disease in RASopathies. The evidence is case reports and small series. It is not a routine treatment in this syndrome.
+## X
+| Feature | How often, about |
+| Heart involvement | 75 to 80% |
+| Pulmonary stenosis | 45% |
+| Hypertrophic cardiomyopathy | 40% |
+| Learning disability | Nearly all; moderate to severe in most |
+| Epilepsy | 50% |
+| Eye findings | Most |
+### Worked example: relative and absolute risk
+Say 1 in 2,000 children develop leukaemia by age 15. If the rate were 24 times higher for all of childhood, the risk would be 24 ÷ 2,000 = 1.2%.
+- But the raised rate seems to stop at about 3.
+- So the true extra risk is lower than 1.2%.
+- “24 times” sounds frightening. “Around 1 in 100 or less” is more helpful.
+### Recurrence
+| Setting | Chance |
+| Both parents negative | About 1% |
+| Parent has the MAP2K2 variant | 1 in 2 |
+| Affected person | 1 in 2 |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-noonan-syndrome">Noonan</a> | Milder learning problems, brows present |
+| <a href="#ref-costello-syndrome">Costello</a> | Loose hands, papillomas, HRAS |
+| Loose anagen hair (SHOC2, PPP1CB) | Hair pulls out easily |
+| <a href="#ref-legius-syndrome">Legius</a> or NF1 | Many café-au-lait patches |
+| Baraitser-Winter | Ptosis, coloboma, brain folds |
+| Ectodermal dysplasia | Teeth and sweat |
+| Williams | Aortic narrowing, chatty |
+## N
+- Newborn: poor feeding is the rule. Some need a tube for years.
+- Heart disease can appear or change later. Pulmonary stenosis is often fixed, and thick muscle may settle or get worse.
+- Fits often begin in infancy, with spasms or focal fits. Status epilepticus is reported with BRAF variants.
+- Most learn to walk, late. Many use some words.
+- Teenage years: moles increase, scoliosis, delayed puberty, low bone density.
+- Adults into middle age are known.
+## M
+| Need | Plan |
+| Feeding | Tube, reflux drugs, early surgery review |
+| Heart | If first echo normal: every 2 to 3 years to 20, then every 3 to 5 years (GeneReviews) |
+| Seizures | Epilepsy team, rescue plan; test EEG if skills are lost |
+| Infantile spasms | Steroids can thicken heart muscle. Ask cardiology first |
+| Skin | Emollients, cool clothing, yearly skin check |
+| Eyes | Every 6 to 12 months |
+| Hearing | Every 2 to 3 years |
+| Growth hormone | Only with heart review |
+| Spine and bones | Spine to end of growth; bone density as young adult |
+| Infection | Vaccines on time; immune referral if frequent |
+| Anaesthetic | Heart, reflux and airway plan |
+### Tumour checks
+The 2024 international update advises following the Noonan plan.
+- Feel for a large liver or spleen from diagnosis: every 3 months to age 1, then at routine visits to 5.
+- Blood count only if ill or if these are found.
+- No routine brain scans.
+## G
+- “The signal that tells cells to grow is stuck a little too far on.”
+- Nearly all are new. Test both parents, above all with MAP2K2.
+- Speak plainly about epilepsy, and give a first aid plan at diagnosis.
+- Name the uncertainty about cancer. The absolute risk is low.
+- Share one emergency summary with school and hospital.
+## P
+- Raised nuchal translucency, cystic hygroma, excess fluid, large head, heart defect, fluid round the lungs.
+- R21 covers RASopathy genes when criteria are met. Array comes first or at the same time.
+- Scan again later: heart muscle can thicken in the third trimester.
+- Known variant: CVS, amniocentesis or PGT.
+- NIPD may be possible for a new variant in the last child. Ask the laboratory.
+## Q
+? Which gene causes about three quarters of cases?
+= BRAF.
+? Which gene is more likely to be inherited from a mild parent?
+= MAP2K2.
+? A baby has infantile spasms and thick heart muscle. What must you do before steroids?
+= Speak to cardiology.
+? In the 2025 pooled study, when was the cancer risk raised?
+= Mainly before age 3.
+? Which blood tests help with frequent infections?
+= Lymphocyte counts and IgG, IgA and IgM.
+## W
+- A fit over 5 minutes: emergency.
+- Bruising, pallor, fever or a large spleen: same-day blood count.
+- Fast breathing, poor feeding or fainting: urgent heart review.
+- Overheating: cool, give fluids, seek help early.
+## S
+CFC International, Noonan Syndrome Association, RASopathies Network, Epilepsy Action, Contact.
+## R
+- [Bess 2025: cancer risk, pooled cases](https://doi.org/10.1016/j.gim.2025.101423)
+- [Kenney-Jung 2024: epilepsy survey](https://doi.org/10.1002/ajmg.a.63428)
+- [Di Majo 2025: immunity](https://doi.org/10.3389/fimmu.2025.1598896)
+- [Perrino 2024: tumour checks in RASopathies](https://doi.org/10.1158/1078-0432.CCR-24-1611)
+- [GeneReviews: cardiofaciocutaneous syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1186/)
+
+@costello-syndrome
+## K
+- An HRAS gain-of-function variant. Over 80% have p.Gly12Ser.
+- Think of a big baby who then fails to thrive, with loose skin, deep palm creases and a fast heartbeat.
+- It is the RASopathy with the highest cancer risk: about 13% by age 20.
+- Main tumours: rhabdomyosarcoma, neuroblastoma, bladder cancer.
+- Ultrasound every 3 months to age 14 is the current international advice.
+- Papillomas appear from about 2, but are not needed for diagnosis.
+## B
+About 1 in 300,000 births in some estimates, and rarer in others. Nearly all arise on the father’s chromosome, with an older father on average.
+## T
+| Variant | Picture |
+| p.Gly12Ser | Classic; lower cancer rate in the group |
+| p.Gly12Ala | Higher cancer rate in small numbers |
+| p.Gly12Cys, p.Gly12Asp, p.Gly12Val | Severe newborn illness; may be lethal |
+| p.Gly13Cys | Milder, long lashes, loose hair; no cancer reported |
+| p.Thr58Ile, p.Ala146Val | Milder; may look like Noonan syndrome |
+### Biology
+HRAS is an on-off switch at the cell surface. The variant holds it on. Sperm-forming cells with such variants divide faster than their neighbours. This is called selfish selection, and it explains the link with the father’s age. The same process occurs in achondroplasia and Apert syndrome.
+HRAS lies at 11p15.5, close to the region for Beckwith-Wiedemann syndrome.
+## H
+- Pregnancy: excess fluid, fast fetal heart.
+- Weight at birth, then feeding, tube, irritability, sleep.
+- Spells of pallor or fast heart.
+- Low sugar, fits.
+- Milestones, friendliness, worry.
+- Lumps, pain, blood in the urine.
+- Hands, feet, hips, spine, mobility.
+## E
+| Look at | Find |
+| Face | Full cheeks, large mouth, full lips, wide nasal bridge |
+| Hair | Curly or sparse |
+| Skin | Soft, loose on hands and feet; darkens |
+| Hands | Deep creases; wrist and fingers bent to the little finger side |
+| Heels | Tight Achilles tendons |
+| Papillomas | Round nose, mouth and anus |
+| Heart | Murmur, fast or irregular pulse |
+| Head | Relatively large |
+How to check the wrist: rest the forearm flat. The hand drifts towards the little finger, and is hard to bring straight. Then press the palm: the skin is thick, soft and deeply lined.
+## I
+- HRAS sequencing on R27. R135 if the heart leads. R14 if a baby is acutely ill.
+- Echocardiogram and ECG at diagnosis, then 24-hour ECG.
+- Glucose. If low: cortisol and growth hormone.
+- MRI brain and neck: Chiari malformation, tethered cord.
+- Abdomen and pelvis ultrasound from diagnosis.
+- Hips, spine, bone density as an adult.
+- Eyes and hearing.
+- No HRAS variant: the diagnosis is wrong. Look again at the other RASopathy genes.
+## V
+### Cancer in 621 people (2023)
+Over 9% had cancer. By age 20, 13% had cancer and 11% had died from other causes. Deaths were highest before age 3. The rates of cancer and death were lower with p.Gly12Ser than with other variants.
+### Tumour checks (2024 update)
+| Tumour | Check |
+| Rhabdomyosarcoma | Ultrasound of abdomen and pelvis every 3 months to 14 |
+| Neuroblastoma | Ultrasound every 6 to 12 months to 10 |
+| Bladder | Yearly urine test from 10. Cystoscopy if blood is found |
+Urine catecholamines are not advised, because they are often high without a tumour. The 2026 GeneReviews chapter is softer. It says that scans every 3 to 6 months to age 8 to 10 may be considered, with no proof yet that they help. Follow your local plan, and tell families that benefit is unproven.
+### Bladder (2022)
+In 13 people over 10, 11 had bladder changes at cystoscopy. Most were pre-cancerous. This raises the question of routine cystoscopy. The 2024 group suggests that one every 2 years can be a shared decision.
+### Trametinib for a fast heartbeat (2026)
+A baby with p.Gly12Ser had a multifocal atrial tachycardia that many drugs did not control. It settled soon after trametinib. Thick heart muscle appeared after the drug was stopped. This rhythm can also settle by itself, so one case is not proof. Use is off label, by expert teams.
+## X
+| Feature | How often, about |
+| Feeding problems | Nearly all |
+| Hypertrophic cardiomyopathy | 60% |
+| Arrhythmia | Half |
+| Pulmonary stenosis | 20% |
+| Aortic widening | 5% |
+| Cancer by 20 | 13% |
+Of 37 people followed with thick heart muscle, 37% got worse, 27% were stable and 14% resolved. The rest had other or unclear courses.
+### Worked example: does genotype change the plan?
+In published cases, cancer was seen in 9.2% with p.Gly12Ser and 37.5% with p.Gly12Cys.
+- Relative risk = 37.5 ÷ 9.2 = about 4.
+- But only a few people have p.Gly12Cys, and severe cases are published more often.
+- So the 2024 group kept one plan for all.
+- No cancer has been reported with variants outside p.Gly12. The number is small, so follow expert advice for these.
+### Worked example: a screening scan
+Scans every 3 months from birth to 14 = 14 × 4 = 56 visits. If 13 in 100 children have a tumour, about 87 in 100 go through all of these without one. Discuss worry, travel and false alarms at the start.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-cardiofaciocutaneous-syndrome">Cardiofaciocutaneous</a> | No brows, rough skin, no papillomas |
+| <a href="#ref-noonan-syndrome">Noonan</a> | Milder, pulmonary stenosis, bruising |
+| <a href="#ref-beckwith-wiedemann-syndrome">Beckwith-Wiedemann</a> | Tongue, ear creases; keeps growing |
+| <a href="#ref-williams-syndrome">Williams</a> | Aortic narrowing, 7q11.23 |
+| Cutis laxa | Loose skin, hernias, lungs |
+| Storage disease | Loses skills; enzymes |
+| Donohue syndrome | Severe insulin resistance |
+## N
+- First 2 years: hard. Tube feeding, poor sleep, heart risk and high calorie needs.
+- Then often a clear change: a warm, sociable, happier child.
+- Learning disability is mild to moderate in most.
+- Short stature. Delayed or disordered puberty.
+- Tight tendons, hip and spine problems limit walking in some.
+- Adults: anxiety, reflux, low bone density, reduced mobility. In 20 older teenagers and adults (2020), no new cancer was reported in adult life.
+## M
+| Need | Plan |
+| Heart | Expert cardiology for life |
+| Fast heartbeat | Inpatient care; may need several drugs |
+| Feeding | Tube early; more calories than usual |
+| Sugar | Newborn checks; test hormones if low |
+| Growth hormone | Weigh up with great care: heart and tumour concerns |
+| Tendons and spine | Early splints and surgery review; new pain or weakness needs MRI |
+| Chiari | MRI for headache, apnoea or scoliosis |
+| Papillomas | Remove if sore |
+| Teeth | Delayed eruption; enamel wear |
+| Mind | Ask about anxiety in teens and adults |
+| Anaesthetic | Heart, airway, short neck, sedation needs |
+## G
+- “The gene is like a switch stuck on. It came by chance in one sperm cell.”
+- Never blame the father’s age. The chance for any one older father is tiny.
+- Recurrence under 1%, from mosaic parents. Affected person: 1 in 2.
+- Share both sides of tumour checks: early finding, and the burden.
+- Tell families which signs matter between scans: a new lump, belly pain, constipation, trouble passing urine.
+## P
+- Excess fluid, often severe. Large baby, large head, thick neck.
+- Fast fetal heartbeat. Bent wrists and closed fists.
+- Large weight for dates that is not from diabetes.
+- R21 where the scan criteria are met.
+- Severe variants can cause fluid in the baby or early death. Offer a post-mortem and stored DNA.
+- Plan birth with newborn intensive care and cardiology.
+## Q
+? Which gene, and which variant is found in over 80%?
+= HRAS, p.Gly12Ser.
+? What is the risk of cancer by age 20?
+= About 13%.
+? Why are urine catecholamines not used?
+= They are often raised without a tumour.
+? When do yearly urine checks for blood begin?
+= At age 10.
+? Which rhythm problem is typical in babies?
+= A multifocal atrial tachycardia, not from re-entry.
+## W
+- A fast or uneven heartbeat, or pale spells: emergency.
+- Blood in the urine at any age: urgent urology.
+- New lump, belly swelling or new constipation: urgent scan.
+- New weakness, headache or apnoea: urgent MRI.
+- Sleepy baby: check glucose.
+## S
+Costello Kids, Noonan Syndrome Association, RASopathies Network, Contact.
+## R
+- [Perrino 2024: tumour checks](https://doi.org/10.1158/1078-0432.CCR-24-1611)
+- [Astiazaran-Symonds 2023: cancer in 621 people](https://doi.org/10.1038/s41416-023-02229-7)
+- [Gripp 2019: management guideline](https://doi.org/10.1002/ajmg.a.61270)
+- [Leoni 2022: bladder](https://doi.org/10.1111/cge.14111)
+- [Taliercio 2026: trametinib, one case](https://doi.org/10.1002/ajmg.a.70180)
+- [GeneReviews: Costello syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1507/)
+
+@nicolaides-baraitser-syndrome
+## K
+- A missense or small in-frame change in the engine part (ATPase domain) of SMARCA2.
+- Think of thin scalp hair, early fits, severe speech loss, and finger joints that look large.
+- Facial features become clearer with age. A baby may look near normal.
+- Little finger nails are normal. This helps to tell it from Coffin-Siris syndrome.
+- A stop variant or whole-gene deletion is not the usual cause. Question the result.
+- Nearly all are new, but mosaic parents are reported.
+## B
+Very rare, with some hundreds of people known. Boys and girls are both affected.
+## T
+| Variant in SMARCA2 | Result |
+| Missense in the ATPase domain (exons 15 to 25) | Nicolaides-Baraitser syndrome |
+| In the end part of this domain | All had severe learning disability and epilepsy |
+| Missense outside the domain, in a cluster | Blepharophimosis and learning disability (BIS) |
+| Stop variant or deletion | Not an established cause; interpret with care |
+### Biology
+SMARCA2 is one of two motors of the BAF complex. This machine slides DNA along its spools (nucleosomes) so that genes can be read. A faulty motor still sits in the machine and blocks it. This is a dominant-negative effect. It explains why losing the gene is not the same as changing it.
+Other parts of the BAF complex cause <a href="#ref-coffin-siris-syndrome-and-arid1b">Coffin-Siris syndrome</a>. SMARCA4, SMARCB1 and SMARCE1 are examples.
+## H
+- Birth weight and feeding. Low tone.
+- Age at first fit, and how skills changed after it.
+- Words: gained, lost or never used.
+- Hair: ever thick?
+- Eczema, wrinkled skin.
+- Teeth: late, few or widely spaced.
+- Fractures, joint pain.
+- Mood: happy, sudden anger, fear.
+- Testicles in boys.
+## E
+| Look at | Find |
+| Hair | Sparse on the scalp, worst in the first years; brows can be full |
+| Face | Triangular, deep-set eyes, narrow nasal bridge, thick nose sides |
+| Mouth | Wide, thin upper lip, thick turned-out lower lip |
+| Skin | Wrinkled, little fat, eczema |
+| Fingers | Prominent joints, broad oval ends, short bones |
+| Feet | Gap between first and second toes |
+| Growth | Small; small head later in many |
+How to check the finger joints: look at the hands from above, palms down. The middle joints stand out because the fat between them is thin. The bones themselves are not swollen. This sign may appear only after early childhood.
+## I
+- R27 with the parents. R28 if done first is often normal.
+- Unclear missense: check where it sits in the gene, and test the parents (R375).
+- Methylation profile (R431) can separate this syndrome from BIS and from a harmless variant.
+- Hand X-ray: cone-shaped growth plates, short hand bones.
+- EEG and MRI.
+- Hearing (glue ear), eyes (short sight) and dental review.
+- Echocardiogram if there is a murmur. Heart defects are uncommon.
+- Biotinidase if it was not covered elsewhere: thin hair, rash and fits, and it can be treated.
+## V
+### Epilepsy and SMARCA2 (2025)
+A Chinese group studied 24 people and reviewed 46 more.
+| Finding | Result |
+| Median age at first fit | 15 months |
+| Main type | Focal, 61% |
+| Controlled with valproate or levetiracetam | 46% |
+| Variants in the ATPase domain, all studies | 77% |
+Dental problems were found in about half: wide gaps, joined teeth and missing teeth. The study chose people with epilepsy, so it cannot show how often fits occur.
+### A second SMARCA2 condition (2020)
+Fourteen of 20 people with variants elsewhere in the gene shared narrow eye openings, inner eyelid folds and a down-turned nose tip. Blood methylation patterns also differed from Nicolaides-Baraitser syndrome. A later paper found that BIS shares its pattern with ADNP syndrome.
+### Mosaic parents (2022)
+One mother carried the child’s variant in 5% of reads. In another family the father had it only in sperm. They had a healthy baby after embryo testing.
+### Other new reports
+Congenital glaucoma was described in one child in 2025. One case does not prove a link, but eye checks are easy.
+## X
+| Feature | How often, about |
+| Learning disability | All; severe in about half |
+| Sparse scalp hair | 97% |
+| Prominent finger joints | 84% |
+| Epilepsy | 65% |
+| Small head | 64%, mostly acquired |
+| Undescended testicles | 60% of boys |
+| Never speak | A third |
+| Missing teeth | 20% |
+### Worked example: a mosaic mother
+The variant is in 246 of 4,549 reads in the mother’s blood.
+- 246 ÷ 4,549 = 5.4% of reads.
+- Each affected cell has one changed copy and one normal copy. So about 11% of blood cells carry it.
+- This does not tell you how many eggs carry it. The risk could be anywhere from very low to 50%.
+### Worked example: a mosaic father
+The variant is found in 5% of reads from a semen sample.
+- A sperm cell has only one copy. So 5% of reads means about 5% of sperm.
+- The chance in each pregnancy is about 5%, or 1 in 20.
+This is why a semen test can give a better figure than blood.
+### Read the paper with care
+The mosaic mother’s variant was a stop change (p.Glu668Ter). That is not the usual type for this syndrome. Ask if the diagnosis was right before you use it as an example.
+## D
+| Condition | Tells it apart |
+| Coffin-Siris | Small little finger nail, hairy body, thin scalp hair |
+| BIS (SMARCA2 elsewhere) | Narrow eye openings |
+| <a href="#ref-williams-syndrome">Williams</a> | Good language, aortic narrowing |
+| <a href="#ref-cornelia-de-lange-syndrome">Cornelia de Lange</a> | Joined brows, small limbs |
+| Trichorhinophalangeal | Thin hair, cone growth plates, pear-shaped nose; learning often normal |
+| 2q37 deletion | Short hand bones; array |
+| Biotinidase deficiency | Treatable; ataxia, rash |
+| Storage disease | Loses skills, large organs |
+## N
+- Baby: low tone, feeding trouble, mild delay.
+- Fits start mostly in the first 2 years. Skills, above all speech, may slow or be lost at this point.
+- Childhood: thin hair may improve. Fat is lost, and fingers and face change.
+- Behaviour is mainly friendly. Periods of temper, fear or noise sensitivity occur.
+- Puberty is usually normal.
+- Adults: coarse face, some curve of the spine. Life span is not well known. The oldest reported people are in middle age.
+## M
+| Need | Plan |
+| Seizures | Epilepsy team; rescue plan. Refer early if two drugs fail |
+| Valproate | Often helps, but follow current UK safety rules for people who could become parents |
+| Speech | Signs and devices from the first year, before speech fails |
+| Feeding | Swallow review |
+| Teeth | Dentist from the first tooth, every 6 months |
+| Skin | Emollients; treat eczema |
+| Joints and spine | Physiotherapy; bone health on seizure drugs |
+| Testicles | Surgery review by 6 months |
+| Hearing | Yearly in childhood |
+| Behaviour | Look for pain, fits and tiredness first |
+| Adult care | Yearly health check, transition plan |
+## G
+- “The gene makes a motor that opens up other genes. The motor is jammed.”
+- Both parents clear on a blood test: quote about 1%.
+- If the couple need a closer figure, ask about deep sequencing of parents’ blood and semen.
+- Affected person: 1 in 2 in theory. GeneReviews knew of no one who had had children.
+- Tell parents that the look will change, and the diagnosis will not.
+## P
+- Few scan signs. Slow growth in some.
+- Known variant: CVS, amniocentesis or PGT. This also helps couples with a mosaic parent.
+- New missense in a fetus: interpret by its place in the gene, and by whether it is new. Do not predict from thin evidence.
+- Ask about NIPD for a known new variant.
+## Q
+? Which part of SMARCA2 is changed in this syndrome?
+= The ATPase (motor) domain.
+? Which nail sign points to Coffin-Siris syndrome instead?
+= A small or missing little finger nail.
+? A stop variant is reported as the cause. What do you do?
+= Question it. The usual mechanism is a changed protein, not loss.
+? A father has the variant in 5% of semen reads. What is the risk?
+= About 1 in 20.
+? Which treatable disease gives thin hair, rash and fits?
+= Biotinidase deficiency.
+## W
+- Fit over 5 minutes, or many in a day: emergency plan.
+- Loss of speech or skills: EEG with sleep.
+- Choking on feeds: urgent review.
+## S
+Unique, NCBRS Worldwide Foundation, Epilepsy Action, Contact.
+## R
+- [GeneReviews: SMARCA2-related Nicolaides-Baraitser syndrome](https://www.ncbi.nlm.nih.gov/books/NBK321516/)
+- [Yang 2025: epilepsy and SMARCA2](https://doi.org/10.1016/j.seizure.2025.05.019)
+- [Cappuccio 2020: variants outside the domain](https://doi.org/10.1038/s41436-020-0898-y)
+- [Sarli 2024: BIS and ADNP share a pattern](https://doi.org/10.1002/ajmg.c.32089)
+- [Pan 2022: embryo testing for a mosaic father](https://doi.org/10.3389/fgene.2022.989041)
+
+@kleefstra-syndrome
+## K
+- Loss of one working copy of EHMT1, by 9q34.3 deletion or gene variant.
+- Think of low tone, flat midface, open mouth, heart defect and speech far behind understanding.
+- The range is wide. About 15% had average intelligence in one study of 103 people.
+- Loss of skills in late puberty is an emergency. Olanzapine may help.
+- The first international guideline came out in 2026, with 66 recommendations.
+- EHMT2 is a new cause of a very similar condition (2026).
+## B
+About 1 in 25,000 to 35,000 people with developmental problems in older estimates. It is likely to be underdiagnosed. Men and women are equally affected.
+## T
+| Change | Effect |
+| EHMT1 variant (stop, splice, missense) | About half; core picture |
+| Deletion under 1 Mb | Core picture |
+| Deletion 1 Mb or more | More fits, motor, breathing and feeding problems |
+| EHMT2 variant, new in the child | Very similar; seven people in the first report |
+| KMT2C variant | Once called Kleefstra type 2. Now seen as a separate condition |
+### Biology
+EHMT1 and EHMT2 make partner enzymes. Together they place marks on histone H3 (at lysine 9), which keep genes quiet. With half of EHMT1, some genes are read at the wrong time. EHMT2 variants act in a different way: a faulty partner blocks the pair.
+The effect goes on in the adult brain. This is a reason to think that treatment after birth could help.
+## H
+- Low tone, feeding, reflux, birth weight (often high).
+- Walking age, words, signs, understanding.
+- Autism features, rituals, sleep.
+- Constipation, ear infections, chest infections.
+- Fits.
+- In a teenager: when did sleep change? What can the person no longer do?
+- Weight gain.
+- Family losses (translocation).
+## E
+| Look at | Find |
+| Head | Short, broad; small in some |
+| Eyes | Wide-set, slanting up, arched or joined brows |
+| Midface | Flat, short nose with open nostrils |
+| Mouth | Open, lower lip turned out, tongue forward, later large jaw |
+| Ears | Thick upper fold |
+| Heart | Murmur |
+| Weight | High from childhood |
+| Boys | Small penis, undescended testicles |
+The face may resemble Down syndrome in a baby. If the chromosomes are normal, think of this.
+## I
+- UK route: R28 microarray and R27. The guideline prefers genome sequencing as a trio first.
+- 9q34.3 deletion: test both parents by karyotype or EHMT1 FISH (R465).
+- Uncertain variant or strong suspicion with clear tests: methylation profile (R431), and dosage of EHMT1.
+- Echocardiogram and ECG at diagnosis.
+- Kidney scan. The guideline text that we read did not set an interval.
+- Hearing and eyes at diagnosis.
+- EEG with sleep if fits or loss of skills. MRI with focal fits, psychosis or regression.
+## V
+### Olanzapine for regression (2026)
+In an international group of 54 people, 16 took olanzapine. Ten improved in daily living skills, and four improved for a time. There was no comparison group. Laboratory work suggested that support cells called astrocytes make nerve networks overactive, and that olanzapine calms this.
+### EHMT2 (2026)
+Seven people with new EHMT2 variants had the same look, histone marks and blood methylation pattern. So a positive methylation profile with normal EHMT1 should lead you to EHMT2.
+### Two large groups
+| Feature | Boston, 65 people (2025) |
+| Heart defect | 40% |
+| Autism | 38% |
+| Hearing loss | 32% |
+| Constipation | 31% |
+| Marked motor problems | 24% |
+| Epilepsy | 15%; hard to treat in 9% |
+Among 103 people tested in 2024, 98% of those who spoke had a speech disorder. Learning ranged from average (15%) to severe disability (15%). Neither age nor genotype explained the range. A corrected version of this paper came out in 2025.
+## X
+### Follow-up in the 2026 guideline
+| Area | Advice |
+| Hearing | Yearly to 6, then every 2 years to early teens |
+| Speech | At diagnosis, then yearly to 12 |
+| Heart | Cardiology at diagnosis; yearly ECG from 18 |
+| Growth | Weight and waist at least yearly in adults |
+| Hormones | Thyroid at puberty; watch for early diabetes |
+| Bones | Density at puberty or after a fracture |
+| Mind | Ask every year; plan from mid-teens |
+| Bowel | Ask at all ages |
+### Worked example: how sure are we about olanzapine?
+Ten of 16 improved = 63%.
+- With so few people, the 95% range is about 35% to 85%.
+- Some people improve with time or better sleep.
+- So: worth trying early with a psychiatrist, but not proven.
+### Recurrence
+| Finding | Chance |
+| Both parents clear | About 1% |
+| Parent mosaic | Up to 1 in 2 |
+| Parent has a balanced translocation | High; ask for personal figures |
+| Affected person | 1 in 2 |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-down-syndrome">Down syndrome</a> | Trisomy 21 |
+| <a href="#ref-smith-magenis-syndrome">Smith-Magenis</a> | Self-injury, reversed sleep |
+| Pitt-Hopkins | Breathing spells, wide mouth |
+| <a href="#ref-angelman-syndrome">Angelman</a> | Laughter, small head |
+| <a href="#ref-phelan-mcdermid-syndrome">Phelan-McDermid</a> | Little pain response, tall |
+| <a href="#ref-kabuki-syndrome">Kabuki</a> | Long eye openings, finger pads |
+| KMT2C disorder | Milder; own methylation pattern |
+## N
+| Age | What to expect |
+| Baby | Low tone, feeding, heart surgery in some |
+| Child | Walks at 2 to 3 years; signs before words; ear disease |
+| Teenager | Weight gain, mood change, risk of regression |
+| Adult | Slowness or apathy in some after regression; arrhythmia; diabetes |
+Regression was reported in 11 to 50% across studies. It is a clear loss of daily living skills, often after weeks of poor sleep, with psychosis or stillness. The sooner it is treated, the better the hope of getting skills back.
+## M
+| Need | Plan |
+| Regression | Urgent psychiatry. Check pain, infection, thyroid, EEG, MRI |
+| Drug choice | Olanzapine first to consider; watch weight, sugar and ECG |
+| Catatonia | Benzodiazepine under expert care; some people get more agitated |
+| Sleep | Diary, routine, look for apnoea. Watch for odd reactions to melatonin |
+| Seizures | Valproate and carbamazepine have helped; levetiracetam may cause irritability |
+| Communication | Signs and devices do not slow speech |
+| Weight | Early diet advice, above all with antipsychotics |
+| Ears | Treat glue ear and wax |
+| Constipation | Fluids, fibre, medicine; check thyroid |
+| Heart drugs | Ask cardiology before drugs that affect rhythm |
+| Family | Ask how carers are at each visit |
+Follow current UK rules on valproate. Record daily skills each year (Vineland scale). Then a loss can be shown and not only felt.
+## G
+- “This gene helps to keep other genes quiet at the right time. One copy is not working.”
+- Tell parents about regression before puberty. Use calm words: a known risk, with a plan.
+- Give a one-page plan: who to call when sleep fails for more than a few nights.
+- Do not predict level from the test. The range runs from average learning to severe disability.
+- Mosaic parents can be mildly affected. Examine them.
+## P
+- No typical scan pattern. Heart defect, excess fluid or kidney changes may show.
+- Array for deletion; R21 for sequence variants if criteria are met.
+- Known change: CVS, amniocentesis or PGT.
+- Parental translocation: array and FISH in each pregnancy.
+## Q
+? Which gene, and at which place?
+= EHMT1, at 9q34.3.
+? A 17-year-old stops sleeping, then cannot dress herself. What is this?
+= Regression. Refer to psychiatry urgently.
+? Which drug has the most support, and what is the limit of the evidence?
+= Olanzapine. There is no comparison group.
+? The methylation profile is positive but EHMT1 is normal. Which gene next?
+= EHMT2.
+? What yearly heart test begins at 18?
+= An ECG.
+## W
+- Several nights without sleep in a teenager: act the same week.
+- Not moving, eating or drinking: emergency.
+- Fainting or fast heartbeat: same-day ECG.
+- Sudden weight gain or thirst on olanzapine: check sugar.
+## S
+KleefstraSyndrome.org, Unique, IDefine, Contact.
+## R
+- [Bouman 2026: international guideline](https://doi.org/10.1016/j.gim.2026.102070)
+- [Vermeulen-Kalk 2026: olanzapine](https://doi.org/10.1172/JCI195803)
+- [Hnízda 2026: EHMT2](https://doi.org/10.1038/s41467-026-74987-w)
+- [Frazier 2025: 65 people in Boston](https://doi.org/10.1111/cge.14697)
+- [Morison 2024: speech and learning](https://doi.org/10.1136/jmg-2023-109702)
+- [Rots 2024: KMT2C is separate](https://doi.org/10.1016/j.ajhg.2024.06.009)
+- [GeneReviews: Kleefstra syndrome](https://www.ncbi.nlm.nih.gov/books/NBK47079/)
+
+@mowat-wilson-syndrome
+## K
+- Loss of one copy of ZEB2 at 2q22.3.
+- The face makes the diagnosis: uplifted ear lobes with a dip in the middle, and a pointed chin.
+- Suspect it in any child with Hirschsprung disease and delay. But half do not have Hirschsprung disease.
+- Epilepsy is nearly universal by school age. It often improves in the teens.
+- Scan for the spleen. Missing it can be fatal.
+- Recurrence is about 2%, because of germline mosaic parents.
+## B
+About 1 in 50,000 to 70,000 births. Before the test existed, many people were thought to have Angelman syndrome.
+## T
+| ZEB2 change | Share, about | Picture |
+| Stop or frameshift | 80% or more | Classic |
+| Whole-gene or part deletion | 15% | Classic; larger ones more severe |
+| Chromosome break | 1% | Classic |
+| Missense, splice, in-frame | Under 5% | Often milder; may lack the typical face |
+### Biology
+ZEB2 turns other genes off. It is needed as neural crest cells leave the neural tube and travel. These cells build the bowel nerves, parts of the face and heart, and pigment cells. ZEB2 also guides brain cells that use GABA, the main calming signal. This may explain the fits.
+## H
+- First stool: after 48 hours? Constipation, swollen belly.
+- Fits: with fever at first? At night?
+- Walking, words, signs, understanding.
+- Smile, laughter, mouth movements, teeth grinding.
+- Response to pain.
+- Sleep.
+- Severe infections.
+- Heart or bladder surgery.
+## E
+| Look at | Find |
+| Ear lobes | Turned up, with a central dip, like small pasta shells or red blood cells |
+| Brows | Full in the middle, with a gap; flared |
+| Eyes | Wide-set, deep-set, large |
+| Nose | Round tip, central part hangs low |
+| Mouth and chin | Open, M-shaped upper lip; long pointed chin |
+| Fingers | Slim, tapered, with prominent joints |
+| Boys | Hypospadias, undescended testicles |
+| Body | Slim, short, small head; pale or dark patches |
+How to check the ear lobe: look from the front, then lift the hair and look from the side. The lobe points up and forward. Press gently: the middle is hollow. This sign stays for life, but the dip gets less clear with age. The chin gets longer.
+## I
+- R27 for ZEB2, and R28 for deletions.
+- Suspected but not found: methylation profile (R431). A ZEB2 pattern was published in 2024. Deep intronic or insertion changes may need extra tests.
+- Bowel: surgical review and suction rectal biopsy if constipation is severe or from birth.
+- Ultrasound: kidneys and spleen. Blood film for Howell-Jolly bodies, which show a poor spleen.
+- Echocardiogram. Ask about the pulmonary arteries, including a sling.
+- EEG with sleep. MRI brain.
+- Eyes, hearing, urology in boys.
+## V
+### Epilepsy over time
+| Study | Finding |
+| 40 people, Italy (2021) | 36 had epilepsy, and all of those over 5. Mean start 3.4 years. Absences came later, at about 7 |
+| Same study | Electrical status in sleep in 14 of 36, mostly from 5 to 13 |
+| 31 children, China (2026) | 58% began with fever. A third had convulsive status epilepticus |
+| Both | Valproate and levetiracetam helped most |
+About 4 in 10 Chinese children had belly symptoms with their fits. In a child with bowel disease, these are easy to mistake for a bowel problem.
+### Why do only some have Hirschsprung disease? (2026)
+Two children with ZEB2 variants had genome tests. The one with long-segment disease also had a common higher-risk pattern near RET. The other did not. This fits what is known about RET, but two children cannot prove it.
+### Outcome of bowel surgery (2025)
+Eleven children with this syndrome were compared with 44 others with Hirschsprung disease. They had more constipation, worse bowel control, and bowel infection that came back over a longer time. Plan longer follow-up.
+## X
+| Feature | How often, about |
+| Learning disability | All; severe in most |
+| Epilepsy | 80 to 90% |
+| Hirschsprung disease | 44% |
+| Constipation without it | 29% |
+| Heart defect | 58% |
+| Hypospadias | 60% of boys |
+| Undescended testicles | 41% of boys |
+| Corpus callosum change | Around half of those scanned |
+| Kidney anomaly | 25% |
+### Worked example: risk of the bowel disease next time
+Both parents are clear on a blood test. Recurrence is about 2%.
+- Chance that the next child has the syndrome: 0.02.
+- Chance of Hirschsprung disease if affected: 0.44.
+- Both: 0.02 × 0.44 = 0.009, or about 1 in 110.
+- An unaffected child has only the usual risk, about 1 in 5,000.
+### Milestones
+| Skill | Usual picture |
+| Sits | About 20 months |
+| Walks | Mean about 4 years; some never walk alone |
+| Words | Few or none |
+| Understanding | Clearly better than speech |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-angelman-syndrome">Angelman</a> | Same happy manner; no Hirschsprung disease, ears normal |
+| Pitt-Hopkins | Breathing spells, wide mouth, constipation |
+| <a href="#ref-rett-syndrome">Rett</a> | Lost hand use |
+| Goldberg-Shprintzen (KIFBP) | Hirschsprung disease, abnormal brain folds; recessive |
+| <a href="#ref-waardenburg-syndrome">Waardenburg type 4</a> | Deafness, pigment change |
+| <a href="#ref-smith-lemli-opitz-syndrome">Smith-Lemli-Opitz</a> | Joined toes, low cholesterol |
+| <a href="#ref-hirschsprung-disease">Isolated Hirschsprung</a> | Normal development |
+## N
+- Newborn: bowel blockage, heart disease, hypospadias.
+- Early years: severe delay, first fits, small head.
+- 5 to 13: most active epilepsy. Watch for electrical status in sleep, which can slow learning.
+- Teens and adults: fits get fewer. The face lengthens. Contractures and scoliosis can appear.
+- Mood is usually happy. Repeated movements and mouthing are typical.
+- Adults have reached middle age. Deaths are mostly early, from heart disease, bowel infection or sepsis.
+## M
+| Need | Plan |
+| Hirschsprung disease | Specialist surgery; teach signs of bowel infection |
+| Constipation | Treat for life |
+| Seizures | EEG in sleep in school years; rescue drug at home |
+| Valproate | Often works; follow current UK safety rules |
+| Spleen absent or weak | Extra vaccines, daily antibiotic, alert card, early treatment of fever |
+| Heart | By defect; look for a pulmonary artery sling if noisy breathing |
+| Eyes | Yearly to 6 |
+| Hearing | Yearly to 3 |
+| Growth | Use the syndrome’s own charts; every 6 months to 3, then yearly |
+| Teeth | Yearly or more |
+| Movement | Physiotherapy, foot supports |
+| Speech | Signs and devices; many understand well |
+| Boys | Hypospadias repair; testicles by 6 to 12 months |
+## G
+- “One of two copies of a gene that guides early nerve cells is not working.”
+- Give the 2% figure and offer testing in each later pregnancy, even if both parents’ blood tests are clear.
+- Families with more than one affected child are reported. One in 2025 had a deletion inside the gene.
+- Affected person: 1 in 2 in theory. Very few have had children.
+- Milder missense variants: be open about the uncertain outlook.
+- Isolated Hirschsprung disease with normal development does not need ZEB2 testing by itself.
+## P
+- Scan: missing corpus callosum, large fluid spaces, heart defect, hypospadias, kidney change. Bowel signs are rare before birth.
+- The facial signs are not reliable on scan.
+- R21 finds sequence variants when criteria are met. Array finds deletions.
+- Known variant: CVS, amniocentesis or PGT. NIPD may be possible.
+- Plan birth near a newborn surgical team if the baby is affected.
+## Q
+? Describe the ear lobe sign.
+= Turned-up lobes with a central dip.
+? Which organ must you look for on ultrasound besides the kidneys?
+= The spleen.
+? What share have proven Hirschsprung disease?
+= About 44%.
+? Both parents are clear. What recurrence do you quote?
+= About 2%.
+? A 7-year-old learns more slowly, but has few visible fits. Which test?
+= EEG in sleep, for electrical status.
+## W
+- Swollen belly, fever or foul loose stool after Hirschsprung surgery: emergency. This may be enterocolitis.
+- Fever with no spleen: antibiotics at once.
+- Fit over 5 minutes: emergency.
+- Green vomiting in a newborn: emergency surgery review.
+- Noisy breathing: think of a pulmonary artery sling.
+## S
+Mowat-Wilson Syndrome Foundation, Unique, Bowel Research UK, Contact, Epilepsy Action.
+## R
+- [GeneReviews: classic Mowat-Wilson syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1412/)
+- [Ivanovski 2018: 87 people and care advice](https://doi.org/10.1038/gim.2017.221)
+- [Ricci 2021: epilepsy over time](https://doi.org/10.1016/j.yebeh.2021.108315)
+- [Ju 2026: epilepsy in 31 children](https://doi.org/10.1002/epd2.70149)
+- [Collins 2026: RET pattern](https://doi.org/10.1155/humu/1822472)
+- [Cheng 2025: bowel surgery outcome](https://doi.org/10.1016/j.jpedsurg.2025.162217)
+- [Ivanovski 2020: growth charts](https://doi.org/10.1186/s13023-020-01418-4)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

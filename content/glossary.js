@@ -376,6 +376,19 @@ hypopituitarism = when the pituitary gland makes too little of one or more hormo
 zonule; zonules; zonular = the fine fibres that hold the lens of the eye in place.
 FSGS; focal segmental glomerulosclerosis = scarring in parts of some kidney filters, which leaks protein into the urine.
 visual evoked potentials; visual evoked potential = a test of brain signals after the eye sees light or a pattern.
+isochromosome; isochromosomes = a chromosome with two copies of one arm and none of the other.
+tetrasomy = four copies of a chromosome or part of one, where two are expected.
+non-allelic homologous recombination = a swap between look-alike blocks of DNA that lined up wrongly. It makes deletions and duplications.
+ring chromosome; ring chromosomes = a chromosome whose two ends have joined to make a ring. It can be lost when cells divide.
+catatonia = a state of stillness, staring, odd postures or not eating. It is an emergency and can be treated.
+keratosis pilaris = small rough plugs at the hairs, often on the upper arms. It feels like sandpaper.
+cystoscopy; cystoscopies = looking inside the bladder with a thin camera.
+off label = using a medicine for a purpose or age group that is not on its licence.
+electrical status epilepticus in sleep; electrical status in sleep = near-constant epilepsy signals on the EEG during sleep. It can slow learning without obvious fits.
+Howell-Jolly bodies = small dots in red blood cells. They show that the spleen is missing or not working.
+suction rectal biopsy = a tiny sample from the lining of the rectum, used to look for missing bowel nerves.
+selfish selection = when a variant helps sperm-forming cells to multiply, so it becomes commoner in the sperm of older men.
+astrocyte; astrocytes = star-shaped support cells in the brain that help nerve cells to work.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
