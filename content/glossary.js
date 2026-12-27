@@ -340,6 +340,13 @@ osteosarcoma = a bone cancer, most often near the knee in children and teenagers
 skin fibroblasts; fibroblasts; fibroblast = cells grown from a small skin sample. They show inherited DNA without blood cells.
 prostaglandin = a drug that keeps a vital heart vessel open in some newborns with heart disease.
 MDS; myelodysplastic syndrome = a bone marrow disease with poor quality blood cells. It can turn into acute leukaemia.
+nucleotide excision repair = a repair system that cuts out and replaces damaged DNA, such as damage from sunlight.
+sister chromatid exchange = swapping of DNA between the two copies of a chromosome. Very high in Bloom syndrome.
+parafibromin = the protein made by CDC73. Loss of its stain in a parathyroid tumour points to CDC73 disease.
+calcium-sensing receptor = the protein that measures blood calcium in the parathyroid glands and kidneys.
+clearance ratio = a comparison of how much calcium and creatinine the kidneys pass. Low in familial hypocalciuric hypercalcaemia.
+collodion membrane; collodion = a tight shiny film on the skin of some newborns, which later peels.
+levacetylleucine = an oral drug, related to an amino acid, that can ease ataxia in some rare diseases.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

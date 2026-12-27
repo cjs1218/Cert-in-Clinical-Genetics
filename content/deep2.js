@@ -6442,4 +6442,1008 @@ Neuroblastoma UK, Solving Kids’ Cancer UK, CCLG, CCHS Family Network.
 - [Kamihara 2024: predisposition and surveillance](https://doi.org/10.1158/1078-0432.CCR-24-0237)
 - [GeneReviews: ALK-related neuroblastoma](https://www.ncbi.nlm.nih.gov/books/NBK24599/)
 - [GeneReviews: congenital central hypoventilation](https://www.ncbi.nlm.nih.gov/books/NBK1427/)
+
+@xeroderma-pigmentosum
+## K
+- Skin and eyes cannot repair damage from ultraviolet (UV) light.
+- Two ways to present: severe burn after a few minutes of sun, or early freckles with no burning.
+- Freckles before 2 years are never normal. Ask about XP.
+- About a quarter develop nerve decline: hearing, walking, swallowing, thinking.
+- Full UV protection from the day of diagnosis changes life expectancy.
+- UK care is through the national XP service at Guy’s and St Thomas’.
+## B
+About 1 to 3 per million births in Western Europe, and up to 1 in 20,000 in Japan. It is also commoner in North Africa, the Middle East and Turkey. The type varies by place: XP-A in Japan, and XP-C in North Africa and Turkey.
+## T
+UV light joins neighbouring DNA letters together. Nucleotide excision repair cuts out the damaged piece and fills the gap.
+| Step | Genes |
+| Find damage anywhere | XPC, DDB2 (XP-E) |
+| Open the DNA | ERCC3 (XP-B), ERCC2 (XP-D) |
+| Check and hold | XPA |
+| Cut both sides | ERCC4 (XP-F), ERCC5 (XP-G) |
+| Copy past damage | POLH (XP variant) |
+A second route finds damage in genes that are in use. XPC and DDB2 are not needed for this route. That is why XP-C and XP-E rarely burn badly and usually spare the nerves.
+## H
+- First sun exposure: burn after how long? How long did it last?
+- Freckles: age, and are they on covered skin?
+- Eyes: pain in light, redness, dry.
+- Skin or lip lumps, past biopsies.
+- Hearing, falls, clumsiness, school decline, swallowing.
+- Medicines that raise sun sensitivity.
+- Related parents, relatives with early skin cancer.
+- How is UV kept out at home, school and car?
+## E
+| Area | Look for |
+| Exposed skin | Freckles, pale spots, dry thin skin, rough patches, cancers |
+| Under the chin and buttocks | Usually clear: this contrast is a clue |
+| Lips and tongue tip | Freckles, cracks, lumps |
+| Eyes | Red, cloudy cornea, lid loss, growths |
+| Nerves | Absent ankle reflexes, toe walking, deafness |
+| Head and height | Small in XP-A, XP-D and Cockayne overlap |
+## I
+- R227 covers XP, trichothiodystrophy and Cockayne syndrome.
+- Skin cell UV repair test (unscheduled DNA synthesis) if the gene result is unclear. It is normal in POLH disease, which needs a caffeine survival test.
+- Hearing test and reflexes at diagnosis: the best early signs of nerve disease.
+- MRI and nerve conduction if signs are present.
+- Vitamin D level.
+- Do not test by exposing the child to light.
+## V
+| Type | Burning and nerves | Skin cancer |
+| XP-A | Burns badly; nerve disease common | High |
+| XP-C | Rarely burns; nerves spared | Very high, young |
+| XP-D | Burns badly; nerve disease in some | High |
+| XP-E | Rarely burns; nerves usually spared | High, later |
+| XP-F, G | Burns badly; variable nerves | Lower |
+| Variant | Rarely burns; nerves spared | High from the 20s |
+### XPA
+In 18 US patients, stop variants in exons 3 and 5 went with severe nerve disease. A change that let the protein restart in exon 2 went with mild disease. Both copies affected the outcome.
+### Look at people, not just types
+In 69 Turkish patients, 55% had XP-C and 22% the variant type. None of the four with XP-D had nerve disease, yet three of eight with XP-E did.
+## X
+| Risk without protection | Figure, about |
+| Non-melanoma skin cancer under 20 | 10,000 times others |
+| Melanoma under 20 | 2,000 times |
+| Median age at first skin cancer | 9 |
+| Internal cancers | Raised, up to 30 times or more |
+In 116 UK patients, 7 (6%) had cancer or pre-cancer change on the lip or in the mouth. The youngest was 9.
+### Worked example: children of an affected person
+XP affects about 2 per million in the UK. So q is the square root of 0.000002 = 0.0014, and carriers are about 1 in 350.
+- Partner unrelated: 1 × 1/350 × 1/2 = 1 in 700.
+- Partner is a first cousin: chance of carrying the same variant is about 1/4. Risk: 1/4 × 1/2 = 1 in 8.
+### Sibling born today
+Risk is 1 in 4. Protect from birth, and test in the first days. A wait of weeks matters.
+## D
+| Condition | Tells it apart |
+| Erythropoietic protoporphyria | Burning pain in minutes, few marks, high porphyrins |
+| Cockayne syndrome | Small, sunken eyes, no cancer |
+| Trichothiodystrophy | Brittle hair |
+| Rothmund-Thomson, Bloom | Rash type, height |
+| Carney, Peutz-Jeghers | Lip freckles without sun damage |
+| Child with burns | Safeguarding, but think of XP |
+| Gorlin syndrome | Pits, jaw cysts |
+## N
+With early full protection, many people without nerve disease now live into later adult life. In older series, median survival was about 30 with nerve disease and 37 without. Main causes of death were skin cancer, nerve decline and internal cancer.
+## M
+### Protection
+- Visor or hood with UV film, long clothing, gloves.
+- Sunscreen factor 50 on all exposed skin, every 2 hours, and lip balm.
+- UV film on windows at home, school and car.
+- Meter to check rooms. Old fluorescent and halogen bulbs may give off UV. LED bulbs are usually safe.
+- Vitamin D supplement.
+### Checks
+| Check | How often |
+| Skin, scalp, lips, mouth | Every 3 to 12 months; family weekly to monthly |
+| Eyes | Every 6 to 12 months; lubricating drops |
+| Hearing, nerves | Yearly |
+| Dentist | Every 6 months |
+### Treatment of cancers
+Surgery that saves skin, freezing, fluorouracil or imiquimod cream. Checkpoint inhibitors have worked in some with advanced cancer. Most people tolerate X-ray treatment normally, but test a small dose first. Avoid cisplatin: it is badly tolerated.
+### Helping people keep to it
+A small UK trial (16 adults) gave seven one-to-one sessions with text messages. Face UV dose fell compared with controls. Fatigue with protection is normal, so ask without blame.
+## G
+- Autosomal recessive: 1 in 4. Carriers do not need extra checks.
+- Give the plan on the day of the diagnosis: “You can start protecting today, and it works.”
+- Speak plainly about the chance of nerve disease. Do not promise either way, even with a known type.
+- School needs a care plan and UV survey.
+- Watch for isolation. Night play, friends and support groups matter.
+## P
+- CVS or PGT-M with known variants.
+- Pregnancy is usually safe. Vitamin D is needed.
+- Plan for the baby: covers, room lights and test before going home. Neonatal light treatment for jaundice must be avoided until the test is back.
+## Q
+? A child of 18 months has freckles on the face, but none on the buttocks. What do you suspect?
+= XP, most likely XP-C as there is no history of burning.
+? Why do XP-C patients often not burn?
+= Repair of genes in use still works.
+? Which test is normal in POLH disease?
+= Unscheduled DNA synthesis.
+? What two simple checks pick up early nerve disease?
+= Hearing test and ankle reflexes.
+? A newborn sibling is jaundiced. What must you avoid?
+= Light treatment, until XP is excluded.
+## W
+- Any new or growing lump, or change in lip: see within days.
+- Red painful eye: same-day eye clinic.
+- Choking or weight loss: swallow assessment.
+## S
+XP Support Group, Teddington Trust, Action for XP.
+## R
+- [Baskurt 2026: 69 patients in Turkey](https://doi.org/10.1093/bjd/ljaf533)
+- [Nayee 2026: lip and mouth disease in 116 UK patients](https://doi.org/10.1093/ced/llag121)
+- [Walburn 2025: XPAND trial](https://doi.org/10.1093/bjd/ljae393)
+- [Sagun 2024: XPA variants and severity](https://doi.org/10.1371/journal.pgen.1011265)
+- [GeneReviews: Xeroderma pigmentosum](https://www.ncbi.nlm.nih.gov/books/NBK1397/)
+
+@cockayne-syndrome
+## K
+- Growth fails, then the body and brain age early.
+- Sunken eyes, small head, tremor, deafness and sight loss with a cheerful nature.
+- ERCC6 (about two thirds) and ERCC8 (about one third). Recessive.
+- Never give metronidazole. It can cause fatal liver failure.
+- No raised skin cancer risk, even though the skin burns.
+- Do not overfeed. Low weight for height is expected.
+## B
+About 2 to 3 per million births in Europe. It is probably missed in mild and very severe forms.
+## T
+When DNA damage blocks a gene that is being read, CSB (ERCC6) and CSA (ERCC8) call in repair. Without them, reading stops and cells die. Nerve, inner ear, retina and fat cells suffer most. Cells that die do not become cancers, which explains the lack of skin cancer.
+Mitochondria are also affected.
+### Related gene effects
+| Genes | Picture |
+| ERCC6, ERCC8 | Cockayne |
+| ERCC6, ERCC2, ERCC5, ERCC1 | COFS: severe before birth |
+| ERCC3, ERCC2, ERCC4, ERCC5 | XP with Cockayne |
+| UVSSA, some ERCC6 | UV-sensitive syndrome: burning only |
+## H
+- Birth size. When did growth slow?
+- Feeding time, vomiting, reflux.
+- Burns after sun.
+- Cold blue hands and feet.
+- Steps gained and lost; walking; tremor.
+- Hearing, sight, cataract.
+- Teeth.
+- Past antibiotics: any metronidazole? Any liver illness?
+- Related parents.
+## E
+| Area | Sign |
+| Growth | Weight falls more than height; head falls away first |
+| Face | Sunken eyes, thin nose, large ears, loss of fat |
+| Skin | Dry, thin, sunburn; cold hands |
+| Eyes | Cataract, retina with pigment, small pupils, few tears |
+| Teeth | Decay, missing, small |
+| Joints | Bent hips, knees, ankles; curved back |
+| Nerves | Unsteady, tremor, stiff legs with weak reflexes |
+| Manner | Sociable, happy |
+## C
+Consider it with growth failure and small head by age 2, plus three or more of: sun rash, retinal pigment or cataract, deafness, tooth problems, sunken eyes. MRI signs add weight. DNA or cell testing confirms.
+## I
+- R227. If the first signs are delay and small head, R27 may find it first.
+- MRI: too little white matter, small cerebellum, calcium in the putamen and cortex (CT shows calcium best, but use it only if it will change care).
+- Hearing, eye exam with ERG.
+- Nerve conduction: slow, from loss of myelin.
+- Liver enzymes (often mildly raised), kidney, blood pressure, glucose.
+- Cell test: RNA making does not recover after UV.
+### Reading the result
+- One variant only: ask for deletions and deep intronic changes. ERCC8 deletions of single exons are well described.
+- No variant, but a clear picture: do the cell test. If RNA recovery is slow, look at ERCC1, ERCC3, ERCC4 and ERCC5.
+## V
+There is little link between gene and severity, and no clear link with variant type. ERCC6 and ERCC8 look the same. Siblings are usually similar, but not always.
+| Type | Start | Usual course |
+| II (severe) | Before birth | Death by about 5 to 7 |
+| I (moderate) | By 1 to 2 years | Death in the teens |
+| III (mild) | After 2 to 3 years | Into the 30s or beyond |
+## X
+| Feature | How often, about |
+| Growth failure | 100% |
+| Small head | Over 95% |
+| Hearing loss | 60 to 80%, rising with age |
+| Cataract | About half |
+| Retinal disease | About half |
+| Sun sensitivity | 75% |
+| Severe liver harm in those given metronidazole | Most in one survey, with deaths |
+Cataract before 3 years suggests a shorter life.
+### Worked example: brother of an affected child
+A well brother asks about his own children. His partner is unrelated.
+- He is a carrier: 2/3.
+- She is a carrier: with 2.5 per million affected, about 1 in 320.
+- Risk: 2/3 × 1/320 × 1/4 = about 1 in 1,900.
+## D
+| Condition | Tells it apart |
+| XP | Freckles, skin cancer |
+| COFS | Severe joint bends and small eyes at birth |
+| Mitochondrial disease | High lactate, attacks |
+| Aicardi-Goutières | Calcium, chilblains, irritable, interferon signal |
+| Pelizaeus-Merzbacher | Nystagmus, no growth failure |
+| Hutchinson-Gilford | Hair loss, normal thinking |
+| Lipodystrophy | High triglycerides |
+| Poor feeding or neglect | Improves with feeding; do not blame parents |
+## N
+Children learn, then slowly lose skills. Many have words, humour and strong bonds. Causes of death are chest infection, kidney failure, stroke and liver disease. Overall mean age at death in older series was 12.
+## M
+| Area | Plan |
+| Drugs | Alert for metronidazole; avoid growth hormone |
+| Feeding | Tube if needed; small feeds; aim for comfort, not the normal chart |
+| Swallow, speech | Early therapy and later review; picture or device support |
+| Hearing | Aids; implants can work well |
+| Eyes | Lubricant drops; cataract surgery with care |
+| Skin | Sun cover, warm gloves |
+| Joints | Stretching, splints |
+| Tremor | Levodopa can help |
+| Blood pressure, kidney, liver | Every 6 to 12 months |
+| Teeth | Every 6 months |
+### Anaesthetics
+Risky: small stiff airway, stomach reflux. Use a smaller tube and plan for a longer stay. Combine procedures, such as dental work and hearing tests, under one anaesthetic.
+### Advance care
+Begin early, with the community and hospice team. Review after each illness.
+## G
+- Autosomal recessive, 1 in 4.
+- “This condition shortens life. We cannot stop it, but we can help comfort, hearing, seeing and joy.”
+- Write the metronidazole alert in all records, and give the family a card. Dentists use this drug often.
+- Tell parents not to fear skin cancer, but to cover up for burns.
+- Test siblings only if they have signs, unless the parents ask and understand.
+- Ask what the child enjoys. Plan care around it, and write it in the plan.
+## P
+- CVS or PGT-M with known variants.
+- Type II may show small size, small head, cataract or joint bends on scan.
+- A few women with mild disease have had babies. Small pelvis and early birth are concerns.
+## Q
+? A child with Cockayne syndrome has a tooth abscess. Which drug is forbidden?
+= Metronidazole.
+? Why is skin cancer risk not raised?
+= Damaged cells die, and general repair still works.
+? A dietitian aims for the 9th centile weight. What do you advise?
+= Aim lower. Overfeeding causes vomiting and does not add growth.
+? What on MRI suggests Cockayne syndrome?
+= Low white matter, small cerebellum and calcium in the putamen.
+? A person burns, but has no other signs. ERCC6 variants are found. What is it?
+= UV-sensitive syndrome.
+## W
+- Jaundice or sleepiness after any antibiotic: urgent liver tests.
+- Noisy breathing or chest infection: early review.
+- Sudden weakness: stroke.
+## S
+Amy and Friends, Together for Short Lives, Sense.
+## R
+- [GeneReviews: Cockayne syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1342/)
+- [Spoden 2026: swallowing and communication](https://doi.org/10.1002/ajmg.a.70101)
+
+@trichothiodystrophy
+## K
+- Brittle, short hair with “tiger tail” bands under polarised light.
+- The hair lacks sulphur because it lacks cysteine-rich proteins.
+- About half are sun-sensitive. These have variants in ERCC2, ERCC3 or GTF2H5.
+- Infection is the main danger in early childhood.
+- No raised skin cancer risk, although ERCC2 can also cause XP.
+- Mothers have high rates of pre-eclampsia and HELLP in affected pregnancies.
+## B
+About 1 per million births in Western Europe. Severity ranges from hair change alone to early death.
+## T
+| Group | Genes |
+| Sun-sensitive | ERCC2 (most), ERCC3, GTF2H5 |
+| Not sun-sensitive | MPLKIP, GTF2E2, RNF113A (X-linked), CARS1, TARS1, AARS1, MARS1 |
+### Why so many features?
+TFIIH is a machine with two jobs: DNA repair and switching on genes. In trichothiodystrophy, the machine is unstable. Repair loss explains sunburn. Poor gene reading and protein making explain hair, skin, growth and brain signs.
+### One gene, three diseases
+ERCC2 variants can cause XP, trichothiodystrophy or XP with Cockayne. The place of the change matters. Those that stop repair alone give XP. Those that make TFIIH unstable give brittle hair.
+### Fever clue
+Some ERCC2 variants are heat-sensitive. Hair can fall out during a fever and regrow.
+## H
+- Skin at birth: shiny film (collodion)?
+- Hair: when did it start to break? Does it fall with fever?
+- Burning in the sun.
+- Infections: chest, ears, bowel, sepsis.
+- Feeding, growth, steps.
+- Eyes: cataract, poor tears.
+- Pregnancy: blood pressure, HELLP, early birth, small baby.
+- Related parents; affected boys only (RNF113A).
+## E
+| Area | Sign |
+| Hair | Short, uneven, rough; brows and lashes too |
+| Skin | Dry scales |
+| Nails | Split, soft, spoon-shaped |
+| Face | Small chin, large ears, thin nose |
+| Size | Small, small head |
+| Eyes | Cataract, squint, small cornea |
+| Teeth | Decay |
+| Bones | Dense centre, thin outer bones |
+| Manner | Friendly, active |
+| Testes | May be small or undescended |
+## I
+- Hair: cut 30 or more hairs near the scalp. Ask for polarised light. Look for bands and clean breaks.
+- Hair amino acids: low cysteine (under half).
+- R227 for sun-sensitive types. For the others, R27, or R165 where skin scaling leads.
+- Blood count: small red cells with raised HbA2 can mimic beta thalassaemia trait. This is a useful clue.
+- Immunoglobulins, vaccine responses, lymphocytes; neutrophils.
+- MRI: low myelin.
+- Eye exam, hearing, hip and spine X-ray if painful.
+### Limits of the hair test
+Bands may be missing in the first months, and weak bands can be seen in other people. Confirm with DNA or sulphur level.
+### If the gene test is clear
+Ask whether the panel covers the protein-making genes (CARS1, TARS1, AARS1, MARS1), which were found later than the others. A UV repair test on skin cells separates the sun-sensitive group from the rest.
+## V
+| Gene | Notes |
+| ERCC2 | Widest range; most severe cases |
+| ERCC3 | Few, often milder |
+| GTF2H5 | Repair very low, variable signs |
+| MPLKIP | Normal repair, delay, often milder infection |
+| RNF113A | Males; severe delay, low antibodies |
+| AARS1, CARS1, TARS1 | Milder; hair and skin lead |
+## X
+| Feature | How often, about |
+| Brittle hair | 100% |
+| Developmental delay | 86% |
+| Small stature | 73% |
+| Skin scaling | 65% |
+| Eye problems | 51% |
+| Infections | 46% |
+| Sun sensitivity | 42% |
+| Pregnancy complications in the mother | 28% |
+These come from a review of 112 published patients. Nineteen died before 10, and 13 of these deaths were from infection. That was 20 times the usual rate. Severe cases are more likely to be published.
+### Worked example: what does a variant pair predict?
+A child has one ERCC2 variant known in trichothiodystrophy and one that destroys the protein. The null variant adds nothing. So the first variant decides the picture. Expect trichothiodystrophy. If the first variant were an XP type, expect XP.
+### Family risk
+Sibling: 1 in 4. For RNF113A: a carrier mother has a 1 in 4 chance of an affected boy in each pregnancy.
+## D
+| Condition | Hair or skin clue |
+| Menkes | Twisted hair, low copper, boys |
+| Netherton | Bamboo hair, very high IgE |
+| Argininosuccinic aciduria | Nodes on hair, high ammonia |
+| Biotinidase deficiency | Hair loss, rash, fits: treatable |
+| Cockayne | Thin but not brittle hair |
+| Ectodermal dysplasia | Sweat and teeth |
+| Monilethrix | Beaded hair |
+## N
+Many children reach adult life with a mild to moderate learning disability. The first years carry most risk, from infection. Some older people get stiff, painful hips. Hair may improve with age.
+## M
+- Fever: treat as possibly serious. Same-day review, blood culture, low threshold for antibiotics.
+- Immunology: extra vaccines, preventive antibiotics, or immunoglobulin if low.
+- Skin: emollient every day. Avoid strong acids and overheating.
+- Hair: soft brush, no tight styles, no chemicals.
+- Sun: cover and factor 50 if sensitive.
+- Eyes, teeth, hearing: yearly.
+- Hips: X-ray if pain.
+- Feeding help, therapies, school plan.
+- Anaesthetic: check neck and airway, warm carefully.
+- Review growth and puberty each year. Thyroid and growth hormone lack have been reported in a few.
+### Metronidazole
+The danger is known for Cockayne syndrome. For trichothiodystrophy there is little data. Use another drug where you can.
+## G
+- Autosomal recessive in most, 1 in 4. X-linked in RNF113A.
+- “The same gene name appears in online pages about skin cancer. Your child’s type does not carry that risk.”
+- Severity can differ within a family.
+- Carriers are well. A mother may have had a stormy pregnancy because the baby was affected.
+## P
+- CVS or PGT-M with known variants.
+- If a future baby is known to be affected: aspirin as per usual risk rules, closer blood pressure checks and growth scans.
+- Raised hCG and low estriol in screening have been reported.
+- Unexplained HELLP with a scaly baby with odd hair: think of this diagnosis.
+## Q
+? What does “tiger tail” mean?
+= Light and dark bands along the hair under polarised light.
+? Which gene can cause both XP and trichothiodystrophy?
+= ERCC2.
+? A child with brittle hair has small red cells and HbA2 of 4%. Both parents have normal blood. What does this suggest?
+= TFIIH-type trichothiodystrophy, which lowers globin production.
+? The hair falls out during a fever. Which mechanism?
+= A heat-sensitive ERCC2 variant.
+? A boy with brittle hair has an affected maternal uncle. Which gene?
+= RNF113A.
+## W
+- Fever with drowsiness: treat for sepsis.
+- Newborn with a collodion film: warm, moist incubator, fluid balance, eye care.
+- Hip pain or limp: X-ray.
+## S
+Contact, Gene People, Ichthyosis Support Group.
+## R
+- [Lanzafame 2025: mechanisms review](https://doi.org/10.1016/j.mrrev.2025.108555)
+- [Faghri 2008: review of 112 cases](https://doi.org/10.1136/jmg.2008.058743)
+
+@ataxia-telangiectasia
+## K
+- An unsteady toddler who seems to plateau, then worsens from 5 or 6.
+- Raised alpha-fetoprotein after age 2 is the quickest clue.
+- Two ATM variants. Recessive.
+- Avoid radiotherapy, and limit X-rays and CT.
+- Think of the family: carriers have a raised breast cancer risk.
+- New in 2026: levacetylleucine eased ataxia in a phase 3 trial. Check NHS access.
+- National clinics: Nottingham (children) and Papworth (adults).
+## B
+UK prevalence is about 1 to 3 per million. Birth incidence is about 1 in 100,000 to 300,000. Around 1 in 100 to 200 people carry an ATM variant.
+## T
+ATM is an enzyme that senses a double-strand DNA break. It then halts the cell cycle, calls in repair, and starts cell death if repair fails.
+| Lost function | Result |
+| Repair in nerve cells | Loss of cerebellar Purkinje cells |
+| Cutting and joining immune genes | Low T cells, IgA, IgG2 and IgE |
+| Break control in lymphocytes | 7;14 rearrangements, leukaemia, lymphoma |
+| Response to radiation | Severe tissue injury |
+| Insulin signals | Diabetes |
+## H
+- Age at sitting and walking. Never quite steady?
+- Better at running than standing still?
+- Drooling, slurring, slow reading, head turns to look.
+- Cough with drinks. Chest infections.
+- Bruises, lumps, weight loss.
+- Family breast cancer, leukaemia; related parents.
+- Past X-rays or CT.
+- Teenagers: thirst, periods, tremor, mood.
+## E
+| Sign | How to check |
+| Swaying at rest | Ask the child to sit or stand still |
+| Eye movement | Move a toy side to side: head thrusts first, eyes lag |
+| Red vessels | On the white of the eye near the corners, then ears; from 4 to 6 |
+| Movement | Writhing, jerks, fixed postures |
+| Reflexes | Fade with age |
+| Skin | Early grey hair, patches, granulomas |
+| Spine, feet | Curve, turned-in feet |
+| Chest | Weak cough, crackles |
+## I
+- Alpha-fetoprotein: raised in over 95% after 2 years. Under 2, all babies are high.
+- R295 for ATM gene testing. R294 for DNA repair testing if unclear.
+- IgG, A, M, E, lymphocyte subsets, vaccine responses.
+- MRI: often normal at first; cerebellum shrinks later.
+- Avoid CT and repeated X-rays.
+- Swallow study, lung function, glucose, liver tests.
+### Found by newborn screening
+SCID screening (TREC test) can pick up A-T, as T cells are low. The baby looks well. This gives early knowledge without a cure, so parents need time and support. Whether a low result predicts severe immune disease is not known.
+## V
+| Variants | Picture |
+| Two with no protein | Classic |
+| One leaky (some kinase activity) | Variant type: starts later, dystonia or tremor, longer life |
+| c.7271T>G | Milder nerve disease, high breast risk |
+| c.5762-1050A>G | Milder, UK and Irish families |
+| High IgM type | Severe infection, early death |
+## X
+| Outcome in classic disease | Figure, about |
+| Wheelchair by 10 to 12 | Most |
+| Any cancer by 20 | 20 to 25% |
+| Share that are lymphoid in childhood | 80 to 85% |
+| Median survival | 25 to 30 |
+### Worked example 1: a well sibling
+A sister is 3 and walks well. Prior risk 1/4. Suppose 90% of affected children are unsteady by 3.
+0.25 × 0.10 ÷ (0.25 × 0.10 + 0.75) = 3%. Still not zero.
+### Worked example 2: her future children
+If she is unaffected, she is a carrier with chance 2/3. Partner 1 in 100. Risk: 2/3 × 1/100 × 1/4 = 1 in 600.
+## D
+| Condition | Tells it apart |
+| Cerebral palsy | Does not get worse |
+| Friedreich | Starts later, heart, AFP normal |
+| Oculomotor apraxia 1 | Low albumin |
+| Oculomotor apraxia 2 (SETX) | Teens, AFP modestly high |
+| MRE11 disease | Same look, AFP normal |
+| RNF168, PNKP | Repair genes |
+| Niemann-Pick C | Up and down gaze lost, large spleen |
+| Vitamin E lack | Treatable |
+| Opsoclonus, tumour | Sudden start |
+## N
+Slow decline in walking, speech and swallowing. Thinking is often near normal, although slow speech hides it. Lung disease and cancer are the leading causes of death. Variant disease may allow life into the 50s and beyond.
+## M
+| Area | Plan |
+| Lungs | Airway clearance, cough aid, vaccines, early antibiotics |
+| Swallow, weight | Yearly review; discuss tube early |
+| Immune | Immunoglobulin if needed; avoid live vaccines if T cells are low |
+| Movement | Physio, trihexyphenidyl, levodopa or amantadine in some |
+| Spine, feet | Splints; surgery with care |
+| Diabetes, liver | Yearly from about 12 |
+| Cancer | Reduced drug doses; no radiotherapy |
+| Women with A-T | Yearly breast MRI from 25; no mammogram |
+### Trials in 2026
+| Drug | Trial | Result |
+| Levacetylleucine by mouth | 73 people, 4 years and over, 12 weeks each arm | Ataxia score 1.9 points better out of 40 |
+| Dexamethasone inside red cells | 105 children | Missed its main goal |
+- Levacetylleucine had no serious drug-related harm. The longest blinded period was 12 weeks, so effect on long-term decline is unknown. An older trial of a related form did not show benefit, and a 2026 pooled analysis of both was not significant.
+- The FDA approved it for A-T in September 2026. The European medicines committee backed it on 10 December 2026, from age 6 and 20 kg. We found no UK approval or NICE guidance for A-T when checked in December 2026.
+## G
+- Autosomal recessive, 1 in 4.
+- Mother and female carrier relatives: about 2 to 3 times the usual breast cancer risk, and higher with c.7271T>G. Use the UKCGG advice in the <a href="#ref-atm-and-chek2">ATM chapter</a>.
+- Keep the two talks apart if you can: the child’s news first, the parents’ own risk later. But do not forget it.
+- Testing a well baby sibling: discuss. There is no treatment that must start early, but X-rays can be avoided and family plans made.
+- Carriers can have normal medical X-rays, and radiotherapy if they need it.
+## P
+- CVS or PGT-M with known variants.
+- Most women with classic disease have early ovarian failure. In variant disease, pregnancy is possible with joint care.
+## Q
+? A child of 3 is unsteady with AFP of 90. What test next?
+= ATM testing, R295.
+? Why should this child not have a CT head scan as routine?
+= Radiation breaks DNA, which the cells cannot handle well.
+? A boy has ataxia, head thrusts and normal AFP. Name a gene.
+= MRE11, or APTX (check albumin).
+? His mother asks if his illness affects her. What do you say?
+= She is a carrier with a raised breast cancer risk. Offer assessment.
+? What did the 2026 dexamethasone trial show?
+= No significant gain on the main score at 6 months.
+## W
+- Lymph node, bruising, weight loss or limp: urgent blood count and review.
+- Before chemotherapy or radiotherapy for any child with ataxia: exclude A-T.
+- Weak cough with fever: same-day care.
+## S
+Action for A-T, A-T Society, Ataxia UK.
+## R
+- [Martakis 2026: levacetylleucine trial](https://doi.org/10.1016/S1474-4422%2826%2900158-4)
+- [Russo 2026: NEAT trial](https://doi.org/10.1016/S2352-4642%2826%2900125-2)
+- [Iqbal 2026: pooled trials](https://doi.org/10.1007/s12311-026-02108-w)
+- [Weitering 2025: newborn screening](https://doi.org/10.70962/jhi.20250052)
+- [CHMP opinion, December 2026](https://www.ema.europa.eu/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-aqneursa-vr-0000354947_en.pdf)
+
+@bloom-syndrome
+## K
+- Very small from before birth, with a red rash on the cheeks after sun.
+- Every kind of cancer, early and often more than one.
+- BLM, recessive. Founder variant in Ashkenazi Jewish people.
+- Test: many swaps between sister chromatids (about 10 times normal).
+- Drugs for cancer need lower doses. Avoid radiotherapy where possible.
+- Learning is usually normal.
+## B
+Fewer than 300 people are on the international registry. In Ashkenazi Jewish people, about 1 in 100 are carriers, and about 1 in 48,000 births are affected. About a quarter to a third of patients have this background.
+## T
+BLM is a RecQ helicase. It works with TOP3A, RMI1 and RMI2 to undo crossed DNA strands without swapping them. Without BLM, strands swap too often. This leads to loss of the healthy copy of tumour genes.
+The Ashkenazi founder variant is c.2207_2212delinsTAGATTC, known as blmAsh.
+### A shared picture
+RMI1, RMI2 and TOP3A cause small size and high swaps, usually with no rash. TOP3A can also cause a weak heart.
+## H
+- Birth weight (often under 2.3 kg at term), feeding, reflux.
+- Rash: cheeks, nose, worse in summer.
+- Ears, chest, how often?
+- Thirst, weight, tiredness (diabetes, thyroid).
+- Bowel bleeding, lumps, bruises.
+- Reaction to X-rays or chemotherapy.
+- Ashkenazi background or related parents.
+- Family cancer.
+## E
+| Area | Sign |
+| Size | Small, in proportion, thin |
+| Face | Narrow, small chin, prominent nose and ears |
+| Skin | Red vessels on cheeks in butterfly shape, cracked lower lip |
+| Skin elsewhere | Dark and light patches side by side |
+| Voice | High |
+| Testes | Small |
+| Head | Small, in line with height |
+## I
+- R260 for chromosome breakage testing, and R229 when a variant is known. A laboratory can count sister chromatid exchange: over 60 per cell, against under 10.
+- BLM sequencing with deletions.
+- Blood count, immunoglobulins, glucose or HbA1c, lipids, thyroid.
+- Avoid X-ray tests if ultrasound or MRI will do.
+### Trap
+Some patients have two groups of blood cells, one with normal swap counts. This comes from repair of the gene in a blood stem cell. Test another tissue if the picture fits but the count is mixed.
+## V
+Nearly all variants destroy the protein, and the picture is alike in all. Differences in cancer type come mostly from chance.
+## X
+| Outcome | Figure, about |
+| Any cancer by 25 | 40 to 50% |
+| Any cancer by 40 | Over 80% |
+| Mean age at first cancer | 24 to 26 |
+| More than one cancer | About 40% of those with cancer |
+| Diabetes | 15 to 20%, mean age 27 |
+| Adult height, men | About 149 cm |
+| Adult height, women | About 138 cm |
+| Age | Leading cancers |
+| Under 20 | Leukaemia, lymphoma, Wilms |
+| 20 to 40 | Bowel, skin, breast, throat |
+### Worked example: carrier test before pregnancy
+A woman is a known blmAsh carrier. Her Ashkenazi partner (prior 1 in 100) tests clear for blmAsh, which finds 97% of carriers in this group.
+- Left-over carrier chance: 0.01 × 0.03 ÷ (0.01 × 0.03 + 0.99) = 1 in 3,300.
+- Risk to a baby: 1/3,300 × 1/4 = 1 in 13,200.
+Without the test it was 1/100 × 1/4 = 1 in 400.
+## D
+| Condition | Tells it apart |
+| Silver-Russell | Large head for size, uneven limbs |
+| Fanconi anaemia | Thumb changes, breakage with DEB or MMC |
+| Nijmegen breakage | Very small head, 7;14 changes |
+| Rothmund-Thomson | Rash on limbs, thumbs |
+| Cockayne | Decline, deafness |
+| Lupus | Antibodies |
+| 3-M syndrome | No rash, bone signs |
+## N
+Growth stays far below normal. Infections ease with age. Cancer is the main cause of death, with median survival in the late 20s to 30s. Some people live into their 50s. Lung disease from repeated infection also shortens life.
+## M
+### Cancer checks (international advice)
+| Site | Plan |
+| Wilms | Belly scan every 3 months to 8 |
+| Lymphoma | Symptom talk; examine every 3 to 6 months |
+| Whole body | MRI every 1 to 2 years from 12 to 13 |
+| Bowel | Colonoscopy yearly from 10 to 12; stool test between |
+| Breast | MRI yearly from 18 |
+| Skin | Yearly |
+There is no trial proof that these checks lengthen life. Most advice comes from registry data and expert opinion. Discuss with the cancer genetics MDT and record on NICPR.
+### Other care
+- Feeds: high-energy feeds add fat more than height.
+- Growth hormone: small gain, with worry about cancer. Most experts advise against routine use.
+- HPV vaccine. Sun cover. No smoking.
+- Glucose, lipids and thyroid yearly from 10.
+### If cancer comes
+In a French study of nine children with Bloom syndrome and cancer, five were not known to have it when cancer was found. Six had full chemotherapy, often at lower doses. Five went into remission, but one died from treatment effects. So treatment can cure, and dose matters. Many teams begin at about half dose for drugs that damage DNA.
+## G
+- Autosomal recessive, 1 in 4.
+- “Your child’s mind develops as expected. The body is small, and we need to look out for cancer early.”
+- Parents (carriers): a small rise in bowel cancer risk is debated. No extra UK checks.
+- Tell the family to bring the plan to every hospital visit.
+- Treat teenagers by their age, not their size.
+- Move care to adult teams in good time. Cancer checks matter most in the 20s, just when follow-up is often lost.
+## P
+- CVS or PGT-M with known variants.
+- Scan: early poor growth with long bones all short.
+- Men: no or few sperm. Women: fertile, but early menopause. Offer advice in the late teens.
+- Pregnancy: risk of early birth.
+## Q
+? A small girl has a cheek rash after sun, and sister chromatid exchange of 80 per cell. Diagnosis?
+= Bloom syndrome.
+? Why check another tissue if half of the cells have a normal count?
+= The blood may have mended itself in part. Skin will show the true state.
+? A 24-year-old with Bloom syndrome has bowel cancer. What must the oncologist know?
+= Lower chemotherapy doses, and avoid radiotherapy.
+? Which gene causes high swaps, small size and heart muscle disease without rash?
+= TOP3A.
+? Is learning disability typical?
+= No.
+## W
+- Weight loss, fever, lump, bleeding or bruising: urgent tests, at any age.
+- Before chemotherapy in any child who is very small with a rash: think of this diagnosis.
+## S
+Bloom’s Syndrome Association, Jnetics, Contact.
+## R
+- [Pacaud 2025: cancers in children with Bloom syndrome](https://doi.org/10.1155/humu/7065233)
+- [Cunniff 2018: health supervision advice](https://doi.org/10.1002/ajmg.a.40374)
+- [GeneReviews: Bloom syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1398/)
+
+@nijmegen-breakage-syndrome
+## K
+- Small head from birth that gets relatively smaller, with infections and lymphoma.
+- NBN, recessive. One Slavic founder variant explains nearly all cases.
+- Cancer risk is very high: about 40% by 10 and up to 78% by 20 in the largest series, mostly lymphoma.
+- Avoid X-rays, CT and radiotherapy.
+- Girls do not start puberty without hormones.
+- Alpha-fetoprotein is normal, and there is no ataxia.
+## B
+About 1 in 100,000 births in Poland, Czechia, Slovakia and Ukraine. It is much rarer elsewhere. Carriers of c.657_661del5 are about 1 in 150 to 200 in these countries. UK services see it in families from Central and Eastern Europe.
+## T
+NBN joins MRE11 and RAD50. This trio grips the ends of a broken DNA strand and wakes ATM. Without it, breaks last too long, and immune gene rejoining goes wrong.
+The founder variant makes two part-proteins. One keeps a little function, which is why the baby survives. Complete loss is not seen in living people.
+### Relatives in the pathway
+| Gene | Condition |
+| ATM | Ataxia-telangiectasia |
+| MRE11 | Ataxia-like |
+| RAD50 | Nijmegen-like, no immune defect |
+| LIG4, NHEJ1 | Small head and immune defect |
+## H
+- Head size at birth and now.
+- Chest, sinus and urine infections.
+- Low blood counts, autoimmune illness.
+- Growth, feeding.
+- Learning: often good early, slower from school age.
+- Girls: periods.
+- Lumps, cough, breathlessness.
+- Parents’ birthplace; relatives with lymphoma or infant deaths.
+- Past X-rays.
+## E
+| Area | Sign |
+| Head | Small, forehead slopes back |
+| Face | Middle part comes forward, long nose, small chin |
+| Eyes | Slant up, small openings, red vessels |
+| Skin | Brown and pale patches, thin hair, early grey |
+| Hands | Bent little finger, webbed toes 2 and 3 |
+| Size | Mildly small |
+| Lymph nodes, spleen | Check each visit |
+| Behaviour | Cheerful, shy, active when young |
+## I
+- R259.
+- NBN founder test first in Slavic families, then full sequence.
+- Chromosomes: breaks, with 7;14 changes in lymphocytes. Growth may fail in culture.
+- IgG with subclasses, IgA, vaccine responses, T and B cells, new T cells (TREC).
+- AFP: normal.
+- MRI brain: small frontal lobes, sometimes a thin corpus callosum.
+- Kidney ultrasound (one kidney or misplaced).
+- Hormones in girls from about 10: high FSH.
+Newborn SCID screening may find it, because T cells are low.
+## V
+People with two copies of the founder variant have a similar face, but their immune and cancer course varies. Other variants, such as p.Arg215Trp with the founder variant, can cause a more severe brain picture. A few adults with infertility alone have had two NBN variants.
+## X
+| Outcome | Figure, about |
+| Any cancer in 241 patients | 63% |
+| Cancer by 10 years | 40% |
+| Cancer by 20 years | 78% |
+| Non-Hodgkin lymphoma as share of tumours | 63% |
+| Median age at first cancer | 9 to 10 |
+| Alive at 20 years | 45%; 86% if no cancer, 30% if cancer |
+| Low antibodies | 80% or more |
+| Ovarian failure in girls | Nearly all |
+| Normal or borderline IQ in early childhood | About half, then falls |
+The cancer and survival rates come from a 2021 study in 11 countries. An earlier register of 149 patients had cancer in 42% and 50% survival at 20.
+### Worked example: sister’s child
+A Polish woman’s brother has the condition. She is well. Her partner is also Polish.
+- She is a carrier: 2/3.
+- He is a carrier: about 1/170.
+- Risk: 2/3 × 1/170 × 1/4 = 1 in 1,020.
+A simple founder test of both settles it. If she is a carrier and he is clear, the risk is very small.
+## D
+| Condition | Tells it apart |
+| Fanconi anaemia | Thumbs, marrow failure, DEB or MMC test |
+| Bloom | Rash, swap count |
+| Seckel, primary microcephaly | No immune defect |
+| LIG4 | Low blood counts, small head |
+| Ataxia-telangiectasia | Ataxia, high AFP |
+| 22q11.2 deletion | Heart, calcium |
+| Fetal alcohol, infection before birth | History, scans |
+## N
+Cancer is the leading cause of death, then infection. Survival to 20 was 45 to 50% in two large series. Those who never had cancer did far better. Outlook may improve with adapted chemotherapy and early transplant.
+## M
+| Area | Plan |
+| Immune | Immunoglobulin if low; preventive antibiotics; no live vaccines if T cells are low |
+| Lungs | Function yearly; MRI rather than CT |
+| Cancer | Examine every 3 to 6 months; blood count, LDH; ultrasound of nodes and belly |
+| Hormones | Estrogen from about 12; bone health |
+| Kidney | One scan |
+| School | Assess at 5 and again at 10 to 11 |
+| Radiation | Alert in all records; use MRI and ultrasound |
+### Cancer treatment
+Use adapted protocols: less of the drugs that act like radiation (such as bleomycin and epipodophyllotoxins) and lower doses of alkylating drugs. No radiotherapy.
+### Transplant
+Stem cell transplant with reduced-intensity treatment can correct the immune defect and may lower lymphoma risk. In the 241-patient study, 49 had a transplant. Among those with cancer, 20-year survival was 43% with transplant and 30% without. Of 14 who had it before any cancer, only one later developed cancer. This was not a trial, so fitter patients may have been chosen. Discuss early with a transplant centre.
+## G
+- Autosomal recessive, 1 in 4.
+- Use an interpreter where needed, and give a letter that relatives abroad can use.
+- “Radiation” covers CT, repeated X-rays and radiotherapy. It does not mean phones or MRI.
+- Carriers: any rise in breast, prostate or lymphoid cancer is small and unsure. UK practice adds no extra checks. NBN is not on the standard UK breast panel.
+- Test a potential sibling donor before transplant.
+## P
+- CVS or PGT-M for the founder variant is simple.
+- On scan, head growth may slow only in the third trimester.
+- Women: egg donation is the usual path to pregnancy. Men: fertility is often reduced.
+## Q
+? A child of 4 from a Polish family has head size on the 0.4th centile, recurrent chest infections and normal AFP. Which test?
+= R259, starting with the NBN founder variant.
+? What is the most likely cancer?
+= Lymphoma.
+? A girl of 13 with the condition has no breast development. Why?
+= Ovarian failure. Offer estrogen.
+? Which image should replace a chest CT?
+= Chest MRI, if available.
+? How does it differ from ataxia-telangiectasia?
+= Small head, no ataxia and normal AFP.
+## W
+- Lymph node over 2 cm, breathlessness, neck swelling: same-day review.
+- Before any radiotherapy in a child with a very small head and lymphoma: test NBN.
+- Fever with low antibodies: early antibiotics.
+## S
+Immunodeficiency UK, Contact, Gene People.
+## R
+- [GeneReviews: Nijmegen breakage syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1176/)
+- [Wolska-Kuśnierz 2021: outcome and transplant in 241 patients](https://doi.org/10.1158/1078-0432.CCR-20-2574)
+- [Wolska-Kuśnierz 2015: 149 patients](https://doi.org/10.1007/s10875-015-0186-9)
+
+@familial-primary-hyperparathyroidism
+## K
+- About 1 in 10 people with primary hyperparathyroidism have an inherited cause.
+- Test if under 45, more than one gland is affected, there is a family history, parathyroid cancer, or signs of a syndrome.
+- Exclude familial hypocalciuric hypercalcaemia before surgery.
+- MEN1 is the commonest cause. CDC73 carries a cancer risk.
+- The gene changes the operation, so test before surgery, not after.
+## B
+Primary hyperparathyroidism affects about 1 in 1,000 adults, and more women over 50. In people under 30 to 45, about 1 in 10 or more have a gene finding.
+## T
+| Gene | Condition | Parathyroid picture |
+| MEN1 | MEN1 | All glands, uneven, often by 20 to 25 |
+| CDKN1B | MEN4 | Later, mild |
+| RET | MEN2A | Mild, 20 to 30% |
+| CDC73 | Jaw tumour syndrome | One gland, very high calcium, cancer |
+| GCM2 | Isolated | Low penetrance |
+| CASR, GNA11, AP2S1 | Familial hypocalciuric | Not a tumour |
+CDC73 makes parafibromin, a tumour suppressor. Loss of its stain in a tumour points to CDC73.
+## H
+- How was high calcium found? Any old normal results?
+- Stones, breaks, low mood, thirst, constipation.
+- Lithium, thiazide, calcium and vitamin D tablets.
+- Earlier neck surgery: how many glands? Did it work?
+- MEN1: ulcers, low sugar, pituitary, no periods, milk from the breast.
+- MEN2: thyroid lump, blood pressure spells.
+- CDC73: jaw lump, womb problems, heavy periods, miscarriage, kidney cysts.
+- Family: stones, “calcium”, neck scars, sudden death.
+## E
+Neck (a lump you can feel raises concern for cancer), face for angiofibromas, trunk for collagen marks and fat lumps, jaw, blood pressure, visual fields, lips and tongue bumps (MEN2B).
+## I
+### Confirm
+Adjusted calcium and PTH twice, vitamin D, kidney function, magnesium, phosphate, urine calcium to creatinine clearance ratio.
+### Genes
+| Picture | Test |
+| Familial or young, isolated | R151 |
+| Parathyroid cancer | R226 |
+| Two or more endocrine tumours | R217 |
+| Suspected calcium-sensing type | R151 or R319 |
+### A new caution about urine tests
+In a US study of 1,599 people having parathyroid surgery, three were found to have a familial hypocalciuric variant. All three had ratios of 0.010 or more, so the usual cut-off missed them. But only 16% of the group had a gene test. So a “normal” ratio does not exclude it, above all in a young person or with no old normal calcium.
+### If CDC73 is found
+Jaw X-ray (panoramic), kidney ultrasound or MRI, pelvic ultrasound in women.
+## V
+CDC73: variants that stop the protein carry a higher risk of cancer than missense variants. Whole-gene deletions occur, so ask for dosage.
+MEN1: no useful link between variant and picture.
+GCM2: variants that raise activity are found in some families with isolated disease, but also in healthy people. This is a risk factor more than a diagnosis.
+RET codon 634: highest rate of parathyroid disease in MEN2A.
+## X
+| CDC73 feature | How often, about |
+| Hyperparathyroidism | 80 to 95% over life |
+| Parathyroid cancer | 10 to 15%, or more |
+| Jaw fibroma | 25 to 50% |
+| Kidney cysts or tumours | 15 to 20% |
+| Womb tumours | Up to 75% of women |
+| MEN1 | Figure, about |
+| High calcium by 50 | 90 to 95% |
+| Comes back after partial surgery | 40 to 60% by 10 to 15 years |
+### Worked example: normal calcium in a relative
+A man of 40 has a mother with a CDC73 variant. His calcium is normal. Suppose 65% of carriers have high calcium by 40.
+0.5 × 0.35 ÷ (0.5 × 0.35 + 0.5) = 26%. So a normal calcium is not enough. Test the variant.
+## D
+- Familial hypocalciuric hypercalcaemia.
+- Sporadic single adenoma: over 80% of all cases.
+- Lithium, thiazide.
+- Tertiary disease from kidney failure.
+- Vitamin D lack with high PTH and normal calcium.
+- Cancer: PTH is low.
+- Biotin tablets, which can give false PTH results in some assays.
+## N
+Single-gland CDC73 disease can be cured, but may return years later. Parathyroid cancer often follows a slow course, with death from high calcium. MEN1 outlook depends on pancreas and chest tumours more than on calcium.
+## M
+| Gene | Operation |
+| None found, one gland | Remove that gland |
+| MEN1 | Remove 3 to 3.5 glands and thymus |
+| MEN2A | Remove large glands only; screen for phaeochromocytoma first |
+| CDC73 | Remove the affected gland whole; do not cut into it |
+| CDC73 with suspected cancer | Remove with the nearby thyroid lobe |
+| Familial hypocalciuric | No operation |
+### CDC73 follow-up
+| Test | Suggested |
+| Calcium, PTH | Yearly from about 5 to 10 |
+| Neck ultrasound | Every 1 to 3 years |
+| Jaw X-ray | Every 5 years |
+| Kidney scan | Every 5 years |
+| Womb ultrasound | From adult life, if symptoms or planning pregnancy |
+International childhood advice was updated in 2025. Agree the plan with the endocrine MDT.
+### Medicines
+Cinacalcet lowers calcium when surgery is not possible. Fluids and bisphosphonate for very high levels.
+## G
+- Autosomal dominant, 1 in 2.
+- No gene found but a clear family history: offer first-degree relatives calcium every 1 to 3 years.
+- A person with “sporadic” disease may be the first in the family. Ask again at each visit.
+- Predictive tests in children: MEN1 from about 5, CDC73 from about 5 to 10, RET by codon and earlier.
+- GCM2: penetrance is low, so do not promise or alarm. Use with an expert.
+## P
+- High calcium in pregnancy: miscarriage, pre-eclampsia, stones.
+- Above about 2.85 mmol/l or with symptoms: surgery in the second trimester is often advised.
+- Newborn: calcium checks in the first days; fits can come at up to 2 weeks.
+- CDC73 women: womb polyps and fibroids can lead to loss. Offer early gynaecology advice.
+- PGT-M is available for known variants.
+## Q
+? A man of 27 has high calcium and a jaw lump. Which gene?
+= CDC73.
+? A tumour shows no parafibromin. What do you do?
+= Refer for CDC73 germline testing and treat it as higher risk.
+? Which condition must be excluded before neck surgery?
+= Familial hypocalciuric hypercalcaemia.
+? A woman of 32 has high calcium and high prolactin. What is the test?
+= R217, for MEN1.
+? How does the operation differ between MEN1 and CDC73?
+= Most glands and thymus in MEN1. One whole gland, uncut, in CDC73.
+## W
+- Calcium over 3.0 with symptoms, or over 3.5: emergency.
+- Neck lump with very high calcium: suspect cancer. No needle biopsy.
+- Before any surgery: check for phaeochromocytoma if RET is possible.
+## S
+AMEND, Hyperparathyroid UK.
+## R
+- [Wasserman 2025: childhood surveillance](https://doi.org/10.1158/1078-0432.CCR-24-3860)
+- [Taylor 2026: limits of urine calcium](https://doi.org/10.1097/XCS.0000000000002166)
+- [GeneReviews: CDC73-related disorders](https://www.ncbi.nlm.nih.gov/books/NBK3789/)
+
+@familial-hypocalciuric-hypercalcaemia
+## K
+- A calcium sensor set a little too high. Blood calcium is raised for life, and urine calcium is low.
+- Usually harmless. Neck surgery does not cure it.
+- About 1 in 3,000 people in UK Biobank carry a type 1 variant, far more than once thought.
+- A urine ratio under 0.01 supports it. A higher ratio does not exclude it.
+- Type 3 (AP2S1) can cause symptoms.
+- Two CASR variants: life-threatening disease in the newborn.
+## B
+Older figures were 1 in 10,000 to 80,000. In 2026, a gene-first study of about 490,000 UK Biobank volunteers found type 1 variants in 33 per 100,000. It is therefore likely that most people with it do not know.
+## T
+| Type | Gene | Share, about |
+| 1 | CASR | 65% |
+| 2 | GNA11 | Under 5% |
+| 3 | AP2S1 (codon 15) | 5 to 10% |
+| Unknown | None found | 20 to 30% |
+The receptor sits on parathyroid and kidney cells. High calcium switches it on, which lowers PTH and lets calcium into urine. With one weak copy, the body “thinks” calcium is normal when it is high.
+### The mirror image
+CASR or GNA11 variants that switch the receptor on cause autosomal dominant hypocalcaemia: low calcium, low PTH and high urine calcium. Vitamin D treatment can harm the kidneys. A receptor blocker, encaleret, met its goals in a phase 3 trial. The FDA was reviewing it when we checked in December 2026.
+## H
+- Any old normal calcium? One normal result in adult life makes this unlikely.
+- Symptoms? Stones, breaks, ulcers point to other causes.
+- Neck surgery in the patient or family. Did calcium stay high?
+- Lithium, thiazide, calcium, vitamin D.
+- Pancreatitis, gallstones.
+- Children: learning, bone pain (type 3).
+- Newborn: floppy, poor feeding, rib breaks, breathing trouble.
+## E
+Usually normal. Look for a neck scar. In a baby: tone, chest shape, breathing, fluid state.
+## I
+### Blood and urine
+| Test | This condition | Primary hyperparathyroidism |
+| Calcium | Mild rise | Mild to high |
+| PTH | Normal, or slightly high in 1 in 5 | High or high-normal |
+| Magnesium | High-normal | Low-normal |
+| Phosphate | Low-normal | Low |
+| Clearance ratio | Usually under 0.01 | Usually over 0.02 |
+### The ratio
+(Urine calcium × blood creatinine) ÷ (blood calcium × urine creatinine). Use the same units for each pair. First correct vitamin D, stop thiazide and lithium if safe, and check that kidney function is good.
+Worked: urine calcium 1.5 mmol/l, blood creatinine 0.07 mmol/l, blood calcium 2.75 mmol/l, urine creatinine 8 mmol/l. Ratio = 0.105 ÷ 22 = 0.0048. This is low.
+### Genes
+R151 or R319. Test when the ratio is under 0.02, the person is young, there is no old normal calcium, or the family is affected.
+### Parents
+A calcium test in both parents is cheap and useful.
+## V
+- Type 1: from near normal to clear rise. In UK Biobank, mean calcium was about 2.6 mmol/l against 2.4 in others, with overlap.
+- Type 2: mildest.
+- Type 3: highest calcium and magnesium, with more symptoms, low bone density and learning problems in some.
+- Two CASR variants, or one with a strong blocking effect: newborn severe disease.
+## X
+### Is it linked to pancreatitis?
+In UK Biobank, pancreatitis and diabetes were not clearly raised after correction for many tests. So do not blame the variant for these. Look for other causes.
+### Worked example: using the ratio
+Of 100 people sent with high calcium and PTH that is not low, suppose 5 have this condition.
+Suppose a ratio under 0.01 is seen in 80% of them, and in 15% of those with hyperparathyroidism.
+- With this condition: 5 × 0.80 = 4.
+- With hyperparathyroidism: 95 × 0.15 = 14.
+- Chance of this condition: 4 ÷ 18 = 22%.
+
+So a low ratio alone is not proof. In a person of 25 with an affected parent, the starting chance is far higher, and the result means more. Inputs are for teaching.
+### Family
+Each child: 1 in 2. Nearly all who inherit have raised calcium, from infancy.
+## D
+- Primary hyperparathyroidism, including MEN1.
+- Lithium, thiazide.
+- Antibodies to the receptor (with other autoimmune disease).
+- Vitamin D lack with hyperparathyroidism: falsely low urine calcium.
+- Low calcium intake.
+- CYP24A1 disease: PTH low, stones.
+- Immobility, cancer, sarcoid: PTH low.
+## N
+Normal life span. Most have no symptoms. Bone density is normal in type 1. Some also develop true hyperparathyroidism by chance, as both are common.
+## M
+| Situation | Plan |
+| No symptoms | No drug, no diet, no surgery; letter to keep |
+| Symptoms, or type 3 | Endocrine review; cinacalcet can help |
+| Calcium above about 3.0 | Look for a second cause |
+| Earlier surgery without cure | Test genes before a second operation |
+| Newborn severe | Intensive care, fluids, bisphosphonate, cinacalcet trial, surgery if needed |
+| Newborn, one copy, mild | Often settles over months |
+Do not restrict dietary calcium. Treat vitamin D lack as usual, with checks.
+### Follow-up
+Most can be discharged from yearly blood tests after the diagnosis is firm. Type 3 needs review.
+## G
+- Autosomal dominant, 1 in 2.
+- “Your calcium is set a little higher. This is your normal.”
+- The main benefit of testing is to stop needless surgery for relatives. Give them a letter with the gene and variant.
+- Related couples, or two affected parents: 1 in 4 for the severe newborn form.
+- A variant of uncertain meaning in CASR is common. Test relatives with and without high calcium to help.
+## P
+| Mother | Baby | Expect in baby |
+| Affected | Not affected | Low calcium after birth, even fits |
+| Affected | Affected | Usually fine |
+| Not affected | Affected (from father) | High calcium for weeks |
+Tell the neonatal team. Check calcium on days 2, 5 and after 1 to 2 weeks if at risk. No treatment is needed for the mother.
+Prenatal testing is rarely asked for, except for the severe form.
+## Q
+? A well woman of 30 has calcium 2.72, PTH normal, ratio 0.006. Her father had a failed neck operation. What is it?
+= Familial hypocalciuric hypercalcaemia.
+? A ratio of 0.013 is found in a man of 24. Can you exclude it?
+= No. Test the genes.
+? A learning problem and calcium of 2.95 in a child with low urine calcium: which gene?
+= AP2S1.
+? A 5-day-old baby is floppy with calcium 4.8. Parents are cousins. Diagnosis?
+= Neonatal severe hyperparathyroidism, from two CASR variants.
+? CASR variant with low calcium and high urine calcium. What is it?
+= Autosomal dominant hypocalcaemia.
+## W
+- Newborn with calcium over 3.0, or floppy with rib breaks: emergency.
+- Do not book parathyroid surgery in a young adult without thinking of this first.
+- Fits in a baby of an affected mother: check calcium at once.
+## S
+Parathyroid UK, AMEND.
+## R
+- [Charoenngam 2026: UK Biobank study](https://doi.org/10.1093/jbmr/zjag129)
+- [Taylor 2026: limits of urine tests](https://doi.org/10.1097/XCS.0000000000002166)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

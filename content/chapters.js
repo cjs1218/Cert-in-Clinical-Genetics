@@ -1784,7 +1784,7 @@ E Swaying trunk, slow start to eye movements with head thrusts, chorea or dyston
 I Alpha-fetoprotein, raised in over 95% after age 2. • R295, then R294 if unclear. • Immunoglobulins and lymphocytes. • Raised chromosome breakage or low ATM protein. • MRI is often normal early on.
 D Cerebral palsy, Friedreich ataxia, oculomotor apraxia types 1 and 2, MRE11 disease, Nijmegen breakage syndrome and Niemann-Pick disease type C.
 N Most use a wheelchair by about 10. Cancer affects about a quarter, mainly leukaemia and lymphoma in childhood. Lung disease is the other main cause of death. Median survival is about 25 to 30, longer in variant disease. Insulin-resistant diabetes occurs.
-M Avoid radiotherapy, and limit X-rays and CT. • Reduced-dose chemotherapy by specialists. • Immunoglobulin when needed; care with live vaccines. • Lung, swallowing, nutrition and spine review. • Women: yearly MRI from 25 in the very high risk programme, with no mammography. • Yearly glucose in teenagers and adults. • Nottingham (children) and Papworth (adults) clinics.
+M Levacetylleucine eased ataxia in a 2026 trial; no UK approval or NICE guidance found in December 2026. • Avoid radiotherapy, and limit X-rays and CT. • Reduced-dose chemotherapy by specialists. • Immunoglobulin when needed; care with live vaccines. • Lung, swallowing, nutrition and spine review. • Women: yearly MRI from 25 in the very high risk programme, with no mammography. • Yearly glucose in teenagers and adults. • Nottingham (children) and Papworth (adults) clinics.
 G Autosomal recessive, 1 in 4. Parents and carrier relatives need ATM breast cancer advice. c.7271T>G carries a higher breast risk. Test younger siblings after discussion, as they may not yet show signs.
 P CVS or amniocentesis with known variants. PGT is available.
 S A-T Society.
@@ -1807,7 +1807,7 @@ H Small head at birth, chest and urinary infections, slowing learning after earl
 E Marked small head, sloping forehead, prominent midface, long nose, small chin, up-slanting eyes, café-au-lait and pale patches, and curved little fingers.
 I R259: chromosome 7 and 14 rearrangements in lymphocytes, radiation sensitivity and NBN testing. • Immunoglobulins with subclasses, T cells. • Alpha-fetoprotein is normal, unlike in ataxia-telangiectasia.
 D Seckel syndrome, LIG4 and NHEJ1 deficiency, Fanconi anaemia, primary microcephaly and Bloom syndrome.
-N Over 40% develop cancer by 20, mostly lymphoma, with a median age of about 9 to 10. Growth stays small. Learning disability becomes mild to moderate with age. Ovarian failure is almost universal.
+N Cancer is very common: 42% to 63% of patients in two large series, and up to 78% by 20 years, mostly lymphoma. Growth stays small. Learning disability becomes mild to moderate with age. Ovarian failure is almost universal.
 M Yearly clinical review for cancer, with prompt investigation. • Avoid ionising radiation; use MRI or ultrasound. • Immunoglobulin and antibiotics. • Adapted chemotherapy. • Consider stem cell transplant. • Hormone replacement in girls.
 G Autosomal recessive, 1 in 4. Carriers may have a modest rise in cancer risk, but UK practice does not add screening. Offer testing to siblings at diagnosis.
 P Small head may appear late on scan. Use DNA testing with known variants.
@@ -1826,10 +1826,10 @@ P High calcium in pregnancy risks loss, pre-eclampsia and newborn fits from low 
 S Hyperparathyroid UK, AMEND.
 
 @familial-hypocalciuric-hypercalcaemia
-B The calcium-sensing receptor sets the body’s calcium level. One faulty CASR copy (type 1, about 65%) raises the set point in parathyroid and kidney. GNA11 (type 2) is rare. AP2S1 (type 3) is often more severe. Prevalence is at least 1 in 10,000 to 80,000, and probably higher.
+B The calcium-sensing receptor sets the body’s calcium level. One faulty CASR copy (type 1, about 65%) raises the set point in parathyroid and kidney. GNA11 (type 2) is rare. AP2S1 (type 3) is often more severe. Older figures were 1 in 10,000 to 80,000. A 2026 UK Biobank study found type 1 variants in about 1 in 3,000.
 H Usually found by chance. • Family told they have “overactive parathyroids”, or who had surgery without benefit. • Pancreatitis is occasionally reported. • Newborn with weak muscles or fractures.
 E Normal.
-I Calcium high, parathyroid hormone normal or slightly high, magnesium high-normal, urine calcium low. • Clearance ratio below 0.01 in about 80%; between 0.01 and 0.02 overlaps with hyperparathyroidism. • Correct vitamin D first. • R151 or R319. • Check parents’ calcium.
+I Calcium high, parathyroid hormone normal or slightly high, magnesium high-normal, urine calcium low. • Clearance ratio below 0.01 in about 80%; a higher ratio does not exclude it, so consider gene testing. • Correct vitamin D first. • R151 or R319. • Check parents’ calcium.
 D Primary hyperparathyroidism, MEN1, lithium, thiazide use, and antibodies to the receptor.
 N Benign, with normal life span. Type 3 may cause symptoms, low bone density and learning problems. Two CASR variants usually cause severe newborn hyperparathyroidism with very high calcium, fractures and danger to life.
 M Avoid parathyroid surgery. • Give a letter that explains the diagnosis. • No routine follow-up for most. • Cinacalcet for the few with symptoms, often type 3. • Severe newborn disease: specialist care, with total parathyroidectomy in some.
