@@ -30,6 +30,11 @@ c$(2024, 'ref-mutyh-associated-polyposis ref-base-excision-repair-disorders-nthl
   ['Offer testing to the partner of someone with two MUTYH variants, whatever their ethnicity.', 'If the partner cannot be tested, offer full testing to the children.', 'Sequence the whole gene. Do not test only p.Tyr179Cys and p.Gly396Asp.', 'Do not routinely test partners of people with one variant, unless the couple are related or there is polyposis or bowel cancer in the partner’s family.'],
   [], 'About 1 to 2% of White European people carry one variant, so the chance matters. One variant alone does not clearly raise cancer risk.', 'paper');
 
+c$(2025, 'ref-hereditary-papillary-renal-cancer topic-riskcomm', 'Kidney cancer in the family, but no gene found', 'Whitworth, BJU International, 2025. UKCGG meeting, January 2024', 'https://doi.org/10.1111/bju.16667',
+  ['Some relatives should still be offered scans when genetic tests are clear or not possible. One example is the first-degree relative of someone diagnosed under 40.', 'Ultrasound every 2 to 3 years is reasonable.'],
+  ['The evidence is thin, so this is expert opinion. See the paper for the full list of family patterns.'],
+  'Do the full genetic assessment first. A clear test does not always mean no family risk.', 'abstract');
+
 c$(2026, 'ref-mutyh-associated-polyposis topic-polyposis', 'MUTYH testing in people of Gujarati heritage', 'McVeigh, Journal of Medical Genetics, 2026', 'https://doi.org/10.1136/jmg-2025-111212',
   ['UKCGG has published specific advice for this group. It adds to the 2024 partner testing statement.'], [], 'This is a short letter with no abstract, and we have not read the text. Read it before advising a family of Gujarati heritage.', 'title');
 

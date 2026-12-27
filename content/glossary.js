@@ -347,6 +347,16 @@ calcium-sensing receptor = the protein that measures blood calcium in the parath
 clearance ratio = a comparison of how much calcium and creatinine the kidneys pass. Low in familial hypocalciuric hypercalcaemia.
 collodion membrane; collodion = a tight shiny film on the skin of some newborns, which later peels.
 levacetylleucine = an oral drug, related to an amino acid, that can ease ataxia in some rare diseases.
+cAMP pathway; cAMP = a signal inside cells that many hormones use. Too much of it makes some gland cells grow.
+somatostatin analogue; somatostatin analogues = a drug that lowers growth hormone release, such as octreotide or lanreotide.
+macroadenoma; macroadenomas = a pituitary tumour of 1 cm or more.
+prolactin = the hormone that starts milk production. A high level can come from a pituitary tumour or from drugs.
+base excision repair = a repair system that removes one damaged DNA letter and fills the gap.
+mutational signature; mutational signatures = a pattern of changes in tumour DNA that points to the cause, such as sunlight or a repair fault.
+optic fissure = the slit under the developing eye. It should close by week 7 of development.
+posterior embryotoxon = a white line just inside the edge of the cornea. Common and harmless on its own.
+conformer; conformers = a smooth plastic shape placed in a small eye socket to help it grow.
+glaucoma = damage to the optic nerve, usually from high pressure in the eye.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

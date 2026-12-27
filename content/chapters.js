@@ -1843,9 +1843,9 @@ H Fast growth in childhood, ring or shoe size, headache, vision, periods, milk d
 E Height with parents’, hands, jaw, visual fields, skin pigment and lumps, and blood pressure.
 I Prolactin, IGF-1, growth hormone suppression, thyroid, cortisol and sex hormones. • Pituitary MRI. • Calcium. • R217. • Microarray for GPR101 when growth speeds up before 5.
 D Sporadic adenoma, MEN1, McCune-Albright syndrome, Carney complex, Sotos syndrome and familial tall stature.
-N AIP tumours usually start before 30, are large, make growth hormone or prolactin, and respond less well to somatostatin analogues. Penetrance is about 15 to 30%. X-linked acrogigantism starts by age 1 to 3.
-M Joint pituitary clinic with surgery, drugs and rarely radiotherapy. • AIP carriers: yearly height, puberty, prolactin and IGF-1 from about 4. • Consider a baseline MRI from about 10. • Reduce checks after 30 if all normal.
-G AIP: autosomal dominant, 1 in 2, with low penetrance, so family history may be absent. The R304X founder variant is found in Northern Ireland. GPR101: usually new; an affected mother passes it to half her children.
+N AIP tumours usually start before 30, are large, make growth hormone or prolactin, and respond less well to somatostatin analogues. Penetrance was at most 28% by 49 in a 2026 study. X-linked acrogigantism starts by age 1 to 3.
+M Joint pituitary clinic with surgery, drugs and rarely radiotherapy. • AIP carriers: yearly height, puberty, prolactin and IGF-1 from about 4. • Consider a baseline MRI from about 10. • If a full check after 30 is clear, long follow-up has low yield.
+G AIP: autosomal dominant, 1 in 2, with low penetrance, so family history may be absent. The p.Arg304Ter founder variant is found in Northern Ireland. p.Arg304Gln is different and likely benign. GPR101: usually new; an affected mother passes it to half her children.
 P Prolactin tumours may grow in pregnancy: watch vision. Prenatal testing is seldom requested.
 S The Pituitary Foundation.
 
@@ -1867,8 +1867,8 @@ H Polyp number, bowel cancer age, and breast, womb, bladder, brain and skin tumo
 E Usually normal. Skin for basal cell cancers.
 I R211 covers both genes. • Tumour mutation signature: SBS36 with MUTYH, SBS30 with NTHL1. • Colonoscopy and upper endoscopy.
 D Attenuated familial adenomatous polyposis, POLE and POLD1 polyposis, MSH3 and MLH3 disease, Lynch syndrome and serrated polyposis.
-N NTHL1: usually 8 to 50 adenomas in mid-life, high lifetime bowel cancer risk, and more than one primary cancer in over half. Breast cancer is the commonest cancer outside the bowel in women. Figures come from small, selected series.
-M Colonoscopy as for MUTYH-associated polyposis: from 18 to 20, yearly without surgery. • Upper endoscopy from about 35 or at diagnosis. • NTHL1: breast screening and prompt review of abnormal bleeding, planned with a specialist. • Register on NICPR.
+N NTHL1: usually 8 to 50 adenomas in mid-life. In a 2025 review of 77 people, 82% had a cancer, 51% bowel cancer and 33% breast cancer. Breast cancer is the commonest cancer outside the bowel in women. Figures come from small, selected series.
+M Colonoscopy from 18 to 20: yearly for MUTYH-associated polyposis without surgery; published advice for NTHL1 is every 2 years. • Upper endoscopy from about 35 or at diagnosis. • NTHL1: breast screening and prompt review of abnormal bleeding, planned with a specialist. • Register on NICPR.
 G Autosomal recessive, 1 in 4. Test siblings. Risk to children depends on the partner, and partner testing can be offered. One NTHL1 variant alone is not known to need surveillance.
 P Prenatal testing is not usually requested.
 S Polyposis UK, Bowel Cancer UK.
@@ -1915,7 +1915,7 @@ H Light sensitivity, eye pressure treatment, late or missing teeth, hernia at th
 E White line at the edge of the cornea (posterior embryotoxon), iris strands, off-centre or extra pupils, flat midface, small peg teeth, and loose skin at the navel.
 I Gonioscopy and eye pressure. • R36 with copy number, as deletions are common. • Echocardiogram, hearing test and dental X-ray. • Growth hormone if short.
 D Aniridia, Peters anomaly, iridocorneal endothelial syndrome (one eye, not inherited), Alagille syndrome, oculodentodigital dysplasia, and normal embryotoxon.
-N Glaucoma affects about half, usually in childhood to early adult life, and can be hard to control. PITX2: teeth and navel signs. FOXC1: heart defects, deafness and white matter change on MRI. Learning is usually normal.
+N Glaucoma affects over half, often in childhood, and can be hard to control. In a 2026 study, 36% of eyes with glaucoma were blind by 10 years. PITX2: teeth and navel signs. FOXC1: heart defects, deafness and white matter change on MRI. Learning is usually normal.
 M Pressure checks for life, at least yearly, and more often in children. • Drops, then surgery. • Dental plan. • Heart and hearing care.
 G Autosomal dominant, 1 in 2, with near complete penetrance but wide variation. Examine parents’ eyes. New variants are common in isolated cases.
 P Eye signs are not reliably seen on scan. Check the baby’s eyes within days of birth, because glaucoma can be present.

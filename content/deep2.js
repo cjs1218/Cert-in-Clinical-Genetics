@@ -7446,4 +7446,1011 @@ Parathyroid UK, AMEND.
 ## R
 - [Charoenngam 2026: UK Biobank study](https://doi.org/10.1093/jbmr/zjag129)
 - [Taylor 2026: limits of urine tests](https://doi.org/10.1097/XCS.0000000000002166)
+
+@familial-pituitary-tumours
+## K
+- Most pituitary tumours are not inherited. Test when the person is young, very tall, has a large tumour, or has a family or syndrome clue.
+- AIP: large growth hormone or prolactin tumours, usually before 30. Penetrance is only about 28%.
+- Fast growth before age 5: X-linked acrogigantism (extra copy of GPR101).
+- Check calcium in every case, for MEN1.
+- AIP p.Arg304Ter is harmful. AIP p.Arg304Gln is now thought to be benign. Do not mix them up.
+- After 30, a carrier with normal tests is unlikely to develop a tumour.
+## B
+Pituitary tumours that cause illness affect about 1 in 1,000 people. About 2 to 5% are familial. Familial isolated pituitary adenoma means two or more relatives, with no other syndrome. AIP explains 10 to 20% of these families. In very young giants, about 30% have AIP variants and about 10% have the GPR101 change.
+You may also see the newer name “pituitary neuroendocrine tumour” (PitNET).
+## T
+| Gene | Condition | Action |
+| AIP | Isolated familial tumours | Loss |
+| GPR101 | X-linked acrogigantism | Extra copy, wrong switch |
+| MEN1 | MEN1 | Loss |
+| CDKN1B | MEN4 | Loss |
+| PRKAR1A | Carney complex | Loss |
+| GNAS (mosaic) | McCune-Albright | Always on |
+| SDHA to SDHD, MAX | With phaeochromocytoma or paraganglioma | Loss |
+AIP normally keeps growth hormone cells in check through the cAMP pathway. The second copy is lost in the tumour.
+### How GPR101 works
+The small gain on Xq26.3 breaks a boundary in the folded DNA. GPR101 then sits next to a strong pituitary switch. So the position of the break matters, not only the extra copy.
+## H
+- When did growth speed up? Ask for school height records and photos.
+- Shoe and ring size, sweating, snoring, joint pain.
+- Headache, bumping into things (side vision).
+- Periods, milk, sex drive, puberty.
+- Weight gain, bruising (cortisol).
+- Stones, ulcers, low sugar (MEN1).
+- Freckles on lips, heart lumps (Carney).
+- Patches and bone pain (McCune-Albright).
+- Family: heights, tumours, “gigantism”, early death.
+- Irish family roots.
+## E
+| Area | Check |
+| Height | Against parents and centile |
+| Face, hands | Large jaw, gaps in teeth, thick fingers |
+| Vision | Finger test of side vision; colour |
+| Skin | Freckles, jagged patches, angiofibromas |
+| Neck | Thyroid, scar |
+| Abdomen, blood pressure | Cushing signs |
+| Puberty stage | Delay or early |
+## I
+### Hormones and scan
+Prolactin, IGF-1, growth hormone in a sugar test, cortisol, thyroid, LH, FSH, sex hormones, calcium, PTH. Pituitary MRI. Formal visual fields.
+### Who needs a germline test?
+An international consensus was published in 2026 (we read the abstract only). The usual triggers are:
+- family history of a pituitary tumour
+- growth hormone or prolactin tumour over 1 cm with onset before about 30
+- gigantism
+- any childhood pituitary tumour
+- signs of MEN1, Carney complex or SDH disease.
+### Which test?
+- R217 for the endocrine tumour genes.
+- R28 microarray for GPR101 when growth speeds up before 5. In boys with new changes, some are mosaic, so use a sensitive copy number test.
+- Affected tissue for GNAS.
+- Do not test everyone. In unselected adults, AIP variants are rare.
+## V
+### Two codon 304 variants
+| Variant | Meaning |
+| p.Arg304Ter | Harmful; founder in Northern Ireland and elsewhere |
+| p.Arg304Gln | Found in 0.16% of UK Biobank. A 2025 study says likely benign: no predictive tests and no follow-up |
+If a family was told that p.Arg304Gln is the cause, ask the laboratory to review it.
+### By gene
+| Gene | Tumour | Usual start |
+| AIP | Growth hormone, prolactin; large | Teens to 20s |
+| GPR101 | Growth hormone and prolactin; or enlarged gland | By 1 to 3 years |
+| MEN1 | Prolactin most | 20s to 40s |
+| PRKAR1A | Growth hormone | Adult |
+## X
+### AIP in the 2026 European study
+| Finding | Figure |
+| Relatives with a harmful variant | 105 |
+| Affected | 23 |
+| Highest estimated risk | 28% by 49 |
+| Median age at diagnosis, first case | 20 |
+| Median age at diagnosis, affected relative | 30 |
+| New tumour after a clear first check | 1 person (small, at 27) |
+Follow-up was short in many, so keep some caution.
+### Worked example
+A man of 35 has a father with an AIP variant. He is well. Suppose 20% of carriers have shown by 35.
+0.5 × 0.80 ÷ (0.5 × 0.80 + 0.5) = 44%. Being well tells you little, as most carriers stay well. A DNA test is needed.
+His child’s risk of a tumour before any test: 0.44 × 0.5 × 0.28 = about 6%.
+## D
+- Sporadic adenoma.
+- Tall parents, early puberty.
+- Sotos, Marfan, Klinefelter, Weaver syndromes.
+- High prolactin from drugs, pregnancy, low thyroid or a stalk press.
+- Non-pituitary lumps: craniopharyngioma, Rathke cyst.
+- Pseudoacromegaly with very high insulin.
+## N
+AIP tumours are larger, harder to cure with surgery and less responsive to first-line somatostatin drugs. In GPR101 disease, untreated growth is extreme. With good control, life span is near normal. Many need lifelong hormone replacement.
+## M
+### Treatment
+- Joint pituitary MDT.
+- Prolactin tumour: cabergoline first. Ask about gambling and other impulse problems.
+- Growth hormone tumour: surgery, then pasireotide or pegvisomant if needed.
+- GPR101: pegvisomant often needed.
+- Vision threat: urgent surgery.
+### Carriers of a harmful AIP variant
+| Age | Suggested |
+| From about 4 | Yearly height, growth speed, puberty |
+| 10 to 30 | Add IGF-1 and prolactin yearly; one baseline MRI |
+| First test after 30 | One full check; if clear, long follow-up has low yield |
+There is no UKCGG protocol that we found. Agree the plan with a pituitary centre.
+## G
+- AIP: autosomal dominant, 1 in 2, but fewer than 1 in 3 develop a tumour.
+- “A negative family history does not exclude it. Many carriers never know.”
+- Predictive tests in children are fair, as checks begin in childhood.
+- GPR101: most girls have a new change. An affected mother passes it to half of her children, and sons and daughters are both affected. One unaffected carrier was reported in 2025, so breakpoints need expert review.
+- Height is emotional. Ask about teasing and body image.
+## P
+- Fertility may need hormone help.
+- Cabergoline is usually stopped once pregnant, unless the tumour is large.
+- Large prolactin tumours: vision checks each trimester.
+- Prenatal testing is rarely asked for in AIP families.
+## Q
+? A boy of 3 is far above the 99.6th centile and his hands are large. Which test, apart from hormones?
+= Microarray for GPR101 gain.
+? A report says AIP p.Arg304Gln in a man with acromegaly at 50. Do you test his children?
+= No. It is likely benign.
+? A woman of 24 has a 3 cm growth hormone tumour and no family history. Is a gene test fair?
+= Yes, R217.
+? What blood test should all these patients have?
+= Calcium.
+? A carrier aged 42 has normal hormones and MRI. What follow-up?
+= Discuss discharge with symptom advice, as yield is low.
+## W
+- Sudden headache with vision loss or collapse: pituitary bleed. Give hydrocortisone and call the team.
+- New loss of side vision: same-day review.
+- Never stop steroid replacement in illness.
+## S
+The Pituitary Foundation, AMEND, Child Growth Foundation.
+## R
+- [De Sousa 2026: consensus on genetic testing](https://doi.org/10.1038/s41574-026-01291-4)
+- [Piazzola 2026: AIP carriers (MAAPY)](https://doi.org/10.1111/jne.70338)
+- [Loughrey 2025: p.Arg304Gln](https://doi.org/10.1093/ejendo/lvaf044)
+
+@hereditary-papillary-renal-cancer
+## K
+- Many papillary kidney tumours on both sides, usually after 40.
+- Cause: a MET variant that switches the kinase on.
+- No skin, eye or lung signs. The family history or the number of tumours is the only clue.
+- UKCGG: abdominal MRI every 2 years from 30, or 5 years before the earliest family case.
+- Do not call every MET variant a cancer variant. Most are not.
+- Aim to save kidney tissue, as new tumours keep coming.
+## B
+Very rare: some tens of families worldwide. Inherited causes explain about 3 to 5% of kidney cancers in all, and HPRC is one of the least common.
+## T
+MET is the receptor for hepatocyte growth factor. The harmful variants sit in the kinase part (exons 15 to 21). They tip the switch towards “on”. In tumour cells, chromosome 7 is copied, and it is the copy with the variant that is doubled.
+A few families have variants in another part of the kinase. In the laboratory, these still need the growth factor to be active. Rare duplications within MET have been reported too, so dosage matters.
+### Loss is different
+| MET change | Effect |
+| Kinase, switched on (germline) | Hereditary papillary kidney cancer |
+| Exon 14 skipping (in tumour) | Lung cancer drug target |
+| Loss of function (germline) | Not a kidney cancer cause |
+| Rare missense | Links to deafness and joint disease in single families |
+## H
+- Kidney tumour: age, one or both sides, how many?
+- Get the pathology: type 1 papillary, or another type?
+- Relatives with kidney cancer, dialysis or kidney removal.
+- Skin bumps, collapsed lung, fibroids, eye or brain tumours (other syndromes).
+- Smoking, weight, blood pressure.
+- Any CT or ultrasound in healthy relatives?
+## E
+Usually normal. Look with care for signs that point elsewhere:
+| Sign | Condition |
+| Small pale bumps on face | Birt-Hogg-Dubé |
+| Painful skin lumps, fibroids | FH |
+| Face angiofibromas, pale patches | Tuberous sclerosis |
+| Eye, brain, pancreas | Von Hippel-Lindau |
+| Pink dome-shaped spots | BAP1 |
+Check blood pressure and scars.
+## I
+- R224 inherited renal cancer: BAP1, FH, FLCN, MET, SDHB and VHL.
+- NICE NG256 (2026) links testing to age 46 or under, family history, tumours on both sides or many, and signs of a syndrome. Check the test directory for the exact rule.
+- Ask for pathology review if the type does not fit.
+- MRI with contrast. These tumours take up little contrast and can look like cysts. Ultrasound can miss them.
+- Kidney function and urine protein.
+### Reading the variant
+Ask: is it in the kinase? Is it known? Is the change one that activates? Loss-of-function MET variants do not cause this condition. Send doubtful ones to the MDT.
+## V
+No strong link between variant and age. Some variants, such as those at codons 1228, 1230 and 1250, activate strongly. Early-onset families exist, with tumours in the 20s and 30s.
+## X
+| Fact | Figure, about |
+| Kidney cancer by 80 | Up to 90% in known families |
+| Usual start | 40s to 50s, or later |
+| Tumours per kidney | A few seen, with hundreds of tiny ones |
+| Spread at under 3 cm | Rare |
+UKCGG notes that the lifetime risk is not fully settled. Families were found because several people were ill, so 90% may be too high.
+### Worked example
+A woman’s father has the condition. She is 50 with a clear MRI. Suppose 40% of carriers have a visible tumour by 50.
+0.5 × 0.60 ÷ (0.5 × 0.60 + 0.5) = 37.5%. A clear scan does not replace a DNA test. If the test is clear too, she can stop scans.
+### Family history with no gene found
+A UK consensus agreed that some relatives may still have scans when tests are clear or not possible, such as the first-degree relative of someone diagnosed under 40. Ultrasound every 2 to 3 years was thought reasonable. It is based on expert opinion.
+## D
+| Condition | Kidney tumour |
+| Hereditary leiomyomatosis (FH) | Papillary look, aggressive, act at once |
+| Birt-Hogg-Dubé | Chromophobe, mixed |
+| Von Hippel-Lindau | Clear cell |
+| Tuberous sclerosis | Angiomyolipoma |
+| SDH disease | Pale vacuoles, may spread |
+| BAP1 | Clear cell, aggressive |
+| Lynch syndrome | Renal pelvis, ureter |
+| Sporadic papillary | One, older |
+Long-term dialysis also causes many papillary tumours.
+## N
+Growth is slow. Survival is good if tumours are watched and removed at the right size. Later risks are spread, repeated operations and kidney failure.
+## M
+| Step | Plan |
+| Scans | Abdominal MRI every 2 years from 30, or 5 years before the earliest family case |
+| Small tumours | Watch; MRI or ultrasound rather than repeated CT |
+| Around 3 cm | Remove the tumour, keep the kidney; or heat or freeze |
+| Spread | Oncology: MET drugs (such as savolitinib or cabozantinib) by trial or approved use |
+| Kidney health | Blood pressure, no smoking, healthy weight |
+| Register | NICPR |
+Leave tiny tumours alone. Chasing each one harms the kidney. The 3 cm rule does not apply to FH disease, which needs early wide surgery.
+## G
+- Autosomal dominant, 1 in 2. New variants are rare.
+- Predictive tests from about 18, before scans begin at 30. Earlier if there is early family disease.
+- “This is a slow type. We aim to find tumours while they are small, and keep your kidneys working.”
+- People with a clear predictive test go back to usual risk.
+- A chance MET finding on a broad test needs expert review before any family is told.
+- Talk about insurance before testing. Refer to the UK Code on genetic testing.
+## P
+- No special plan if kidneys are normal.
+- With tumours: check function and blood pressure. MRI without contrast is possible.
+- PGT-M is possible for a clear activating variant. Few ask for it.
+## Q
+? A man of 52 has seven type 1 papillary tumours in both kidneys. Which gene?
+= MET.
+? Why not use ultrasound alone?
+= Tumours are small and look like the kidney around them.
+? A stop variant in MET is found by chance. Does it cause this condition?
+= No. The disease needs a switched-on kinase.
+? Why is chromosome 7 often extra in the tumour?
+= The copy with the MET variant is doubled.
+? Which other “papillary” syndrome must not be watched to 3 cm?
+= Hereditary leiomyomatosis (FH).
+## W
+- Blood in urine or flank pain: urgent referral.
+- Fast growth, or an odd look: consider FH or SDH and act early.
+- One kidney left: specialist centre before any operation.
+## S
+Kidney Cancer UK, Action Kidney Cancer, Kidney Care UK.
+## R
+- [UKCGG: MET guideline, 2024](https://www.ukcgg.org/media/12645/ukcgg_met_guideline_v1_28062024.pdf)
+- [NICE NG256: kidney cancer](https://www.nice.org.uk/guidance/ng256)
+- [Whitworth 2025: UK consensus, strong family history but no gene found](https://doi.org/10.1111/bju.16667)
+- [Guérin 2025: MET variants that still need ligand](https://doi.org/10.1002/1878-0261.13806)
+
+@base-excision-repair-disorders-nthl1-mutyh
+## K
+- Two recessive polyposis conditions with a shared repair fault. MUTYH is commoner. NTHL1 is very rare.
+- NTHL1 disease affects many organs: bowel, breast, womb, brain lining, skin, bladder.
+- Suspect it with 10 or more adenomas and more than one kind of cancer, with well parents.
+- The tumour leaves a mark: signature SBS30 for NTHL1, and SBS36 (with SBS18) for MUTYH.
+- One NTHL1 variant alone does not raise cancer risk, on current evidence.
+- For MUTYH detail, see the <a href="#ref-mutyh-associated-polyposis">MUTYH chapter</a>.
+## B
+MUTYH: about 1 in 50 to 60 people of white European descent carry one variant. NTHL1: the main variant, p.Gln90Ter (also written p.Gln82Ter), is carried by about 1 in 200 to 400. Only 77 people with two NTHL1 variants were found in a 2025 review of the world literature.
+## T
+Bases in DNA are damaged every day. Base excision repair finds one bad base, snips it out and fills the gap.
+| Gene | Job | If lost |
+| OGG1 | Removes oxidised G | Little disease seen |
+| MUTYH | Removes A wrongly paired with oxidised G | C to A changes |
+| NTHL1 | Removes oxidised C and T | C to T changes |
+| MBD4 | Removes T from T:G pairs | Polyps, leukaemia, eye melanoma |
+These changes hit APC and KRAS, so polyps form.
+### MBD4
+MBD4 is the newest of the group. Two variants cause adenomas, early AML and a risk of uveal melanoma.
+## H
+- Polyps: number, type, age.
+- Every cancer, with age and site.
+- Womb bleeding, breast lumps, blood in urine.
+- Headache or fits (meningioma).
+- Skin cancers, keratoses.
+- Siblings: polyps, cancer. Parents: usually clear.
+- Related parents, or parents from one small region.
+## E
+Usually normal, so the history does the work. Check skin for basal cell cancers and keratoses, breasts if symptoms, belly scars. No CHRPE, bone lumps or lip freckles.
+## I
+- R211 includes MUTYH and NTHL1.
+- Read both copies: confirm the two variants are on different chromosomes, by testing parents or children.
+- Tumour whole genome: look for signature SBS30 or SBS36. This can solve a case with a variant of unknown meaning. Adenomas show the same marks.
+- Colonoscopy and upper endoscopy at diagnosis.
+- A breast cancer panel may not include NTHL1. Ask, if the pattern fits.
+## V
+Nearly all NTHL1 variants found so far destroy the protein. In 54 families, 93% of first cases had p.Gln90Ter on at least one copy. No clear link with cancer type.
+In MUTYH disease, two copies of p.Tyr179Cys are linked to earlier disease than two copies of p.Gly396Asp.
+## X
+### NTHL1: 77 people with two variants (2025 review)
+| Finding | Figure |
+| Any cancer | 82%, median first age 47 |
+| Bowel cancer | 51%, median age 50 (31 to 73) |
+| Breast cancer | 33%, median age 47 (36 to 68) |
+| 10 or more polyps | 56% of those scoped |
+Most were found because they were ill, so these figures are too high for a well sibling.
+### One variant only
+In a Turkish study, 0.36% of 8,100 people tested for cancer risk carried p.Gln90Ter, against 0.27% of 10,000 tested for other reasons. This was not a real difference. And 19% of carriers in the study had another cancer gene variant. So keep looking when you find only one.
+### Worked example: risk to children
+| Affected parent | Partner’s carrier chance | Each child |
+| NTHL1 | About 1 in 300 | 1 × 1/300 × 1/2 = 1 in 600 |
+| MUTYH | About 1 in 55 | 1 × 1/55 × 1/2 = 1 in 110 |
+This is why partner testing is advised for MUTYH and is optional for NTHL1.
+## D
+| Condition | Clue |
+| Attenuated FAP | Dominant |
+| POLE, POLD1 | Dominant; womb, brain |
+| MSH3, MLH3 | Recessive, few families |
+| Lynch syndrome | Few polyps, tumour lacks repair protein |
+| CMMRD | Childhood, skin patches |
+| Serrated polyposis | Polyp type |
+| BRCA, PALB2 | Breast without polyps |
+## N
+With regular colonoscopy, most bowel cancer should be prevented. Many people with NTHL1 disease get more than one cancer over time. Long-term data are thin.
+## M
+| Site | NTHL1: suggested | Basis |
+| Bowel | Colonoscopy every 2 years from 18 to 20 | GeneReviews and reviews |
+| Bowel, UK | As for MUTYH disease, through a polyposis centre | BSG 2019 found too little data for a rule |
+| Stomach, duodenum | Upper endoscopy at diagnosis, then by findings | Expert opinion |
+| Breast | Yearly MRI from 30 in published advice | Discuss at MDT; not a standard NHS group |
+| Womb | Prompt tests for bleeding; discuss scans from 40 | Weak |
+| Brain, skin, bladder | Act on symptoms | Weak |
+Put on NICPR. No NTHL1 guideline from UKCGG was found when checked in December 2026.
+### Surgery
+Bowel removal with ileorectal join if polyps cannot be controlled, or with cancer.
+### Aspirin
+No trial data in these conditions. Do not carry over the Lynch syndrome result without discussion.
+## G
+- Autosomal recessive: 1 in 4 for siblings. Test them, as parents are well and nobody is watching.
+- All children of an affected person carry one variant.
+- “One changed copy of NTHL1 does not need extra screening.”
+- One MUTYH variant: family history guides bowel checks.
+- For partners of people with MUTYH disease, follow UKCGG: offer full gene testing, whatever their ethnicity.
+- Say what is unsure. People may meet very high figures online that come from small, selected series.
+## P
+- Adult onset, so prenatal testing is rarely sought.
+- Finish due endoscopy before pregnancy where possible.
+- If womb surgery is being considered, talk about plans for children first.
+## Q
+? A woman had breast cancer at 47, womb cancer at 52 and 14 adenomas. Parents are well. Which gene?
+= NTHL1.
+? A bowel cancer genome shows signature SBS30. What do you test?
+= NTHL1 in blood.
+? A panel finds one NTHL1 variant in a man with bowel cancer at 38. Is this the answer?
+= No. Look for a second variant and for other genes.
+? Which signature goes with MUTYH?
+= SBS36, often with SBS18.
+? Why do adenomas form in both conditions?
+= Unrepaired bases cause changes in APC.
+## W
+- Rectal bleeding, anaemia or bowel change: urgent pathway, even if the last scope was clear.
+- Bleeding after menopause: urgent.
+- New fits or headache with vomiting: brain scan.
+## S
+Polyposis UK, Bowel Cancer UK, Eve Appeal.
+## R
+- [Gao 2025: NTHL1 review of 77 people](https://doi.org/10.1186/s13053-025-00323-w)
+- [Ertürkmen Aru 2026: single NTHL1 variants](https://doi.org/10.1007/s10689-026-00578-9)
+- [McVeigh 2024: MUTYH partner testing (UKCGG)](https://doi.org/10.1136/jmg-2024-109910)
+- [BSG, ACPGBI and UKCGG 2019: hereditary bowel cancer](https://doi.org/10.1136/gutjnl-2019-319915)
+
+@legius-syndrome
+## K
+- Café-au-lait patches and freckles, with no neurofibromas and no Lisch nodules.
+- SPRED1, autosomal dominant. A mild RASopathy.
+- It looks the same as NF1 in a young child. Only a gene test can tell.
+- No NF1-type tumour checks are needed.
+- Learning and attention still need support.
+- Telling them apart lifts a heavy label from a family.
+## B
+About 1 in 46,000 to 75,000. It is probably missed. Of people who met the old NF1 criteria, about 1 to 4% have it. Among those with patches and freckles only, and an affected parent, the share is higher, near 1 in 5.
+## T
+SPRED1 carries neurofibromin to the cell membrane, where it turns RAS off. Without enough SPRED1, neurofibromin is in the wrong place.
+| Point | NF1 | Legius |
+| Gene | NF1, 17q11.2 | SPRED1, 15q14 |
+| Protein | The brake | Brings the brake to the wheel |
+| Second hit in patches | Yes | Yes |
+| Neurofibromas | Yes | No |
+A patch forms when a pigment cell loses the second copy too.
+## H
+- Patches: age, number, and did they fade in adults?
+- Speech, reading, attention, behaviour.
+- Lumps? None expected. Ask twice.
+- Sight, headache, bone breaks.
+- Parents and grandparents: patches, “NF” label, any lumps?
+- Has anyone in the family had yearly NF1 checks for decades with nothing found?
+- Childhood cancer or related parents (CMMRD).
+## E
+| Look for | Legius | NF1 |
+| Patches | Yes | Yes |
+| Armpit or groin freckles | About half | Most by 7 |
+| Neurofibromas | No | Most adults |
+| Lisch nodules | No | Most adults |
+| Bowed shin, sphenoid gap | No | Some |
+| Large head | Some | Some |
+| Lipomas | Some adults | Not typical |
+| Noonan-like face | A few | A few |
+Examine both parents undressed to the waist. A parent over 30 with many patches and no lumps is a strong clue.
+## C
+### Diagnosis (2021 consensus)
+In a person with no affected parent, both are needed:
+- six or more patches on both sides of the body, with no other NF1 feature except freckles
+- a SPRED1 variant at about 50% in normal tissue, such as blood.
+With an affected parent, one of these is enough. Mosaic Legius syndrome is also described.
+## I
+- R222 covers NF1 and SPRED1. Ask that both have dosage tested: about 10% of SPRED1 variants are deletions of exons or the gene.
+- Slit lamp exam: no Lisch nodules.
+- No MRI, unless signs demand it. Harmless bright spots seen in NF1 are not typical here.
+### If the result is unclear
+- A SPRED1 missense variant: test affected and unaffected relatives, and ask if RNA or protein work is possible.
+- An NF1 variant of unknown meaning in a family with patches only: do not settle on NF1 until SPRED1 dosage is checked.
+- If both genes are clear: think of mosaic NF1, CMMRD, KITLG and GNAS.
+## V
+Over 90% of variants stop the protein. No link with severity. Missense variants are often of uncertain meaning, so family testing helps.
+## X
+| Feature | How often, about |
+| Six or more patches | Nearly all |
+| Freckles | 30 to 50% |
+| Learning difficulty | 15 to 30% |
+| ADHD in children | 20 to 30% |
+| Large head | 20 to 30% |
+### Worked example: the well grandfather
+A man of 45 has eight patches and no lumps. His daughter and grandson have patches only. Before the examination, say 90% of such families have NF1 and 10% Legius. About 2% of adults of 45 with NF1 have no neurofibromas.
+| Cause | Sum | Result |
+| NF1 | 0.90 × 0.02 = 0.018 | 15% |
+| Legius | 0.10 × 1 = 0.10 | 85% |
+Looking at one older relative turns the odds round.
+### Tumours
+Single cases of leukaemia and other tumours are on record. No clear rise has been shown, but only a few hundred people have been studied.
+## D
+| Condition | Tells it apart |
+| NF1 | Lumps, eye and bone signs with age |
+| Mosaic NF1 | One region |
+| CMMRD | Fuzzy patches, childhood cancer |
+| Familial patches (KITLG) | Dark and pale patches |
+| McCune-Albright | Jagged, hormones, bone |
+| Noonan with lentigines | Many small spots, heart |
+| Normal | Fewer than 3 |
+Mild NF1 variants, such as p.Met992del and those at Arg1809, also cause patches with no visible neurofibromas. These people still have NF1.
+## N
+Normal life span. Patches fade with age. School is the main issue, and most adults work and live as others do.
+## M
+| Need | Plan |
+| School | Early assessment, reading and attention support |
+| ADHD | Usual treatment |
+| Eyes, blood pressure, scans | No special checks |
+| Records | Remove any “NF1” label; write to GP, eye clinic and school |
+| Skin | Cover make-up if wanted |
+| Discharge | After diagnosis, with a contact for new signs |
+If blood tests ever suggest leukaemia, investigate as in any child.
+## G
+- Autosomal dominant, 1 in 2. Patches in nearly all who inherit it.
+- “This is not NF1. Your child does not need tumour scans.”
+- People may feel relief, then anger at years of checks. Make time for both.
+- Test the oldest affected relative, as this may change care for a whole family.
+- New variants occur. Parents clear: about 1% for a sibling.
+- Give the family a short letter that states the gene, the variant and what is not needed. Schools, insurers and hospitals often still file it under NF1.
+- Life and travel insurance forms may ask about “neurofibromatosis”. The correct answer is now no.
+- Review old family files marked NF1 with patches only.
+## P
+- No pregnancy risks known.
+- Prenatal testing is possible, but seldom wanted.
+- A baby can have a skin look at 6 to 12 months, or a cord blood test if the family wishes.
+## Q
+? A boy of 7 and his mother, 35, have patches and freckles only. What test gives the most help?
+= R222, for NF1 and SPRED1, in the mother or the boy.
+? What does SPRED1 do?
+= It brings neurofibromin to the membrane, where it can turn RAS off.
+? Does a child with Legius syndrome need yearly eye checks for glioma?
+= No.
+? Name an NF1 variant that mimics it.
+= p.Met992del.
+? Both genes are clear in a child with patches and bowel polyps. What next?
+= Test for CMMRD.
+## W
+- Any true neurofibroma: go back to the diagnosis.
+- Bruising, pallor or lasting fever: blood count, as in any child.
+- A SPRED1 missense variant alone does not prove the diagnosis.
+## S
+Nerve Tumours UK, Childhood Tumour Trust, ADHD Foundation.
+## R
+- [Legius 2021: revised criteria for NF1 and Legius syndrome](https://doi.org/10.1038/s41436-021-01170-5)
+- [GeneReviews: Legius syndrome](https://www.ncbi.nlm.nih.gov/books/NBK47312/)
+- [Chelleri 2024: new SPRED1 variants](https://doi.org/10.1002/ajmg.a.63824)
+
+@anophthalmia-and-microphthalmia
+## K
+- Anophthalmia: no visible eye. Microphthalmia: small eye. They are one spectrum with coloboma.
+- First step: is it one eye or both, and is anything else affected?
+- SOX2 is the commonest gene in severe disease of both eyes. Check the pituitary, gullet and genitals.
+- Refer to an eye and socket team in the first 2 weeks. The face grows around the eye.
+- Examine both parents’ eyes. A small coloboma changes the risk.
+- For a child with other features, use a broad test, not an eye panel alone.
+## B
+Together about 1 in 7,000 to 10,000 births. True absence of both eyes is about 1 in 100,000. One-third to one-half have other defects.
+## T
+The eye starts as a bud from the brain in week 4. The lens and optic cup then shape each other.
+| Stage | Genes |
+| Eye field | RAX, SOX2, OTX2, PAX6 |
+| Vitamin A supply | STRA6, ALDH1A3, RARB |
+| Cup and fissure | VSX2, CHD7, BCOR, GDF6 |
+| Later growth | MFRP, PRSS56 |
+| X-linked | BCOR, HCCS, PORCN, NAA10 |
+## H
+- Pregnancy: alcohol, valproate, isotretinoin, thalidomide-like drugs, fever, rash, infection.
+- Feeding: choking, froth (gullet).
+- Breath-holding, low sugar, long jaundice (pituitary).
+- Fits, movement, steps.
+- Girls only affected, or male losses (X-linked dominant).
+- Family: small or odd eyes, coloboma, early glasses with high plus lenses.
+- Related parents.
+## E
+| Area | Look for |
+| Lids and socket | Small gap, closed or hidden eye |
+| Eye | Cornea size, coloboma, cyst, lens |
+| Face | Cleft, high forehead, skin tags |
+| Ears | CHARGE shape, tags |
+| Digits | Joined, extra, split |
+| Skin | Streaks, thin areas |
+| Genitals | Small penis, hidden testes |
+| Teeth | Large front teeth (BCOR) |
+| Heart, belly wall | Murmur, hernia |
+Then dilate and examine both parents.
+## I
+- Eye ultrasound: length of the eye. MRI of brain, eyes, pituitary, corpus callosum.
+- Electrical test of vision if any eye tissue is present.
+- R28 microarray.
+- R36 for eye disease alone; R27 if there are other features, or R14 if acutely ill.
+- Cortisol, thyroid, growth hormone. LH and FSH in the first 3 months.
+- Kidney scan, echocardiogram, hearing.
+- Infection tests: toxoplasma, rubella, CMV, varicella, Zika if travel.
+### Why go broad?
+In a US study of 189 people with eye defects plus other features, exome testing gave an answer in 32%, or up to 48% if likely findings were counted. Most of the genes were not on eye panels.
+## V
+| Gene | Picture | Inheritance |
+| SOX2 | Both eyes; gullet, delay, genital, fits | Dominant, new |
+| OTX2 | Variable eyes; pituitary, retina | Dominant, may skip |
+| RAX | Eyes, sometimes brain, salt loss | Recessive |
+| STRA6 | Eyes, lungs, heart, diaphragm | Recessive |
+| ALDH1A3 | Eyes, sometimes autism | Recessive |
+| PAX6 two copies | No eyes, brain defects, often lethal | Two carriers with aniridia |
+| BCOR | Teeth, heart, cataract; girls | X-linked dominant |
+| HCCS | Skin lines of the face and neck; girls | X-linked dominant |
+| FRAS1, FREM2 | Hidden eyes, joined digits, kidneys | Recessive |
+| MFRP, PRSS56 | Short eye, high plus glasses | Recessive |
+## X
+| Group | Gene or chromosome cause found |
+| Severe, both eyes | 60 to 80% |
+| One eye only | 10 to 20% |
+| Other features present | 30 to 50% |
+### Recurrence for a sibling
+| Situation | Risk |
+| SOX2, parents clear in blood | About 1 to 5%, for hidden mosaicism |
+| Recessive gene | 1 in 4 |
+| No cause found, both eyes | 10 to 15% |
+| No cause found, one eye, parents’ eyes normal | 2 to 5% |
+| A parent has coloboma | Up to 1 in 2 |
+### Worked example
+A baby has no eyes. Parents are cousins, and all tests are clear. Suppose the chance of a recessive cause is 60%, dominant new 30%, and environment 10%. Sibling risk: 0.60 × 0.25 + 0.30 × 0.02 + 0 = 16%.
+## D
+- Hidden eye under skin (Fraser).
+- Eye that shrank after birth from infection or injury.
+- CHARGE, Goltz, Aicardi, Lenz, oculo-facio-cardio-dental.
+- Trisomy 13, 13q deletion, 14q22 deletion (OTX2).
+- Goldenhar (one side).
+- Fetal alcohol, infection.
+- Fanconi anaemia (small eyes, thumbs).
+## N
+Sight depends on the better eye. Small eyes risk glaucoma, cataract and retinal detachment. Learning depends on the cause: normal in many with isolated disease.
+## M
+| When | Plan |
+| First 2 weeks | Eye and socket team; conformer shapes to stretch lids and socket |
+| First weeks | Hormones, heart, kidney, hearing |
+| First months | Early sight support teacher; touch and sound play |
+| First years | Protect the better eye: glasses, patching, checks |
+| School | Braille or large print, cane training, EHCP |
+| Teens | Puberty hormones (SOX2, OTX2) |
+Never remove a small eye that can see light. Painted shells can be worn over it.
+## G
+- Early words matter. “We do not know why yet. Your baby will learn and play in other ways.” Meet the family again within weeks.
+- Many cases have no cause found. Offer review in 2 to 3 years.
+- SOX2: test both parents’ blood, and explain hidden mosaicism.
+- OTX2: a parent with normal eyes can carry it.
+- Offer contact with adults with sight loss.
+- Explain the painted shell early. Parents often fear strangers’ questions more than the diagnosis.
+### If no cause is found
+Say that a normal test does not mean a normal chance next time. Give the range in the table, and record which genes were looked at, so that a later review can start there.
+- Guilt over a drink or tablet before a missed period is common. Be honest and kind.
+## P
+- Eyes can be measured on scan from 12 to 14 weeks. Absent eyes may be seen at 20 weeks.
+- Fetal MRI for brain. R21 may apply with other major defects.
+- Known variant: CVS or PGT-M.
+- Folic acid as usual. Avoid high-dose vitamin A.
+## Q
+? A baby has no eyes, a blind-ending gullet and a small penis. Which gene?
+= SOX2.
+? Why test the pituitary?
+= SOX2 and OTX2 also shape it. Low cortisol can be fatal.
+? A girl has small eyes and pink, thin skin lines on the face and neck. Which gene?
+= HCCS.
+? The eyes are covered by skin, and fingers are joined. What else do you scan?
+= Kidneys and airway (Fraser syndrome).
+? When should socket treatment start?
+= In the first weeks of life.
+## W
+- Low sugar, or collapse in a baby with SOX2 or OTX2: hydrocortisone now.
+- Choking with first feeds: stop, and pass a tube.
+- Red, hard or cloudy small eye: glaucoma.
+## S
+MACS (Microphthalmia, Anophthalmia and Coloboma Support), RNIB, Royal Society for Blind Children.
+## R
+- [Kunisetty 2024: exome in 189 people](https://doi.org/10.1167/iovs.65.3.25)
+- [GeneReviews: SOX2 disorder](https://www.ncbi.nlm.nih.gov/books/NBK1300/)
+
+@ocular-coloboma
+## K
+- A gap where the eye did not close, usually at the lower inner side.
+- A keyhole pupil is the sign you see. The gap that harms sight is at the back, so dilate.
+- Look for CHARGE in every baby: ears, nose, nerves, heart.
+- Check the kidneys: PAX2.
+- Examine both parents with dilated pupils. One small gap changes the risk to up to 1 in 2.
+- Lifelong risk of retinal detachment.
+## B
+About 1 in 5,000 to 10,000 births. It causes up to 10% of childhood blindness. About half are in both eyes.
+## T
+The eye cup has a slit along its lower edge, which lets vessels in. It must close in weeks 5 to 7, from the middle outwards. If it fails, layers are missing at that spot.
+| Closure fails | Result |
+| Front | Iris gap (keyhole) |
+| Middle | Retina and choroid gap |
+| Back | Disc gap |
+| All along | Small eye with coloboma |
+A gap in another direction (“atypical”) has other causes, such as injury or aniridia.
+## H
+- Pregnancy: alcohol, drugs, diabetes, infection.
+- Breathing or feeding trouble at birth, choking.
+- Hearing, balance, late walking.
+- Kidney disease, reflux, high blood pressure in the family.
+- Heart, growth, puberty.
+- Development and behaviour.
+- Family with odd pupils, poor sight in one eye, or retinal detachment.
+- New floaters or flashes.
+## E
+| Sign | Condition |
+| Cup ears, one-sided face weakness | CHARGE |
+| Pits or tags by the ear, neck pits | Branchio-oto-renal, cat eye |
+| Red scars or skin on the neck | TFAP2A (BOFS) |
+| Long eyelids, finger pads | Kabuki |
+| Wide-set eyes, high brows, droopy lids | Baraitser-Winter |
+| Skin streaks, missing digits | Goltz |
+| Fast breathing, wobble | Joubert, COACH |
+| Anal defect with down-slanting eyes | Cat eye |
+Measure both corneas. Test each eye’s sight on its own.
+## I
+- Dilated exam, OCT, eye length, refraction.
+- Creatinine, urine protein, kidney scan in all.
+- Hearing test in all. Echocardiogram if young or with any other sign.
+- MRI or CT of inner ears if CHARGE is likely: missing semicircular canals are strong proof.
+- Calcium and immune tests if 22q11.2 deletion is possible.
+- R36 for eye disease alone.
+- R28 and R27 with other features. The yield is about a third to a half in that group.
+## V
+| Gene | Extra clue |
+| CHD7 | CHARGE |
+| PAX2 | Kidneys, disc gap |
+| ACTB, ACTG1 | Brain folds, brows |
+| KMT2D, KDM6A | Kabuki |
+| TFAP2A | Neck and lip |
+| TMEM67 | Liver fibrosis, brain stem |
+| YAP1 | Variable: cleft, deafness, delay |
+| SMOC1 | Limb defects |
+| MITF two copies | Deafness, white hair, bone |
+| Isolated | Mostly none found |
+## X
+| Site | Sight |
+| Iris only | Normal; glare |
+| Retina, macula spared | Often good |
+| Disc involved | Variable |
+| Macula involved | Poor |
+### Recurrence
+| Situation | Risk |
+| Both parents’ eyes normal, isolated | 5 to 10% |
+| One parent affected | Up to 1 in 2 |
+| One affected child, parents related | Up to 1 in 4 |
+| Two affected children, parents normal | About 1 in 4, or hidden dominant |
+### Worked example: why look in the parents’ eyes?
+A child has an isolated coloboma. Before the check, say 15% of such families have a dominant gene from one parent, and half of the carrier parents show a gap when dilated.
+- Both parents clear: 0.15 × 0.5 ÷ (0.15 × 0.5 + 0.85) = 8% that it is still hidden in one parent.
+- Sibling risk from this group: 0.08 × 0.5 = 4%, before adding other causes.
+- A gap found in a parent: sibling risk of inheriting is 1 in 2.
+## D
+- Iris surgery or injury.
+- Persistent pupil strands.
+- Aniridia (partial).
+- Axenfeld-Rieger: off-centre pupil, extra holes.
+- Large optic cup, pit or morning glory disc.
+- Toxoplasma scar.
+## N
+Most with an iris gap alone see well. The size of the gap on the photograph does not predict sight well. What matters is whether the centre of the retina (fovea) and the disc are spared. With a large retinal gap, the lifetime detachment risk is up to 20 to 40%. Cataract, glaucoma and new vessels can come later. Lazy eye is common and partly treatable.
+## M
+| Need | Plan |
+| Glasses, patching | Early, to age 7 or 8 |
+| Glare | Tinted lenses, cap, painted contact lens |
+| Retina | Yearly dilated check; laser along the edge in chosen cases |
+| Warning signs | Flashes, floaters, curtain: same day |
+| Sport | Eye protection |
+| Kidneys (PAX2) | Yearly creatinine, urine and blood pressure |
+| School | Sight support |
+| Driving | Check field and sharpness with DVLA rules |
+Teach the whole family the warning signs of detachment, and repeat them each year. A young child may only bump into things or cover one eye.
+## G
+- “The gap formed before week 7, often before you knew you were pregnant.”
+- Isolated disease: likely multifactorial or hidden dominant. Give a range.
+- Dominant families: some have only a tiny notch. Severity cannot be predicted.
+- PAX2: 1 in 2. Test relatives, because kidney disease can be silent.
+- CHARGE: usually new; see the <a href="#ref-charge-syndrome">CHARGE chapter</a>.
+- Review after 2 to 3 years, as gene lists grow.
+- Teach the child, in time, to describe the eye in their own words. “My pupil is a different shape” is often enough in school.
+### Who needs a wider look?
+| Finding | Next step |
+| Iris gap only, healthy child, normal kidneys and hearing | Eye care; parents’ eye check |
+| Both eyes, or a disc gap | R36, kidney tests |
+| One more defect, delay or poor growth | R28 and R27 |
+| Breathing or feeding trouble | Think CHARGE now |
+## P
+- Scan shows only small eyes or a cyst, not simple gaps.
+- With a heart defect or cleft, look at ears and eyes, and offer R21 if criteria are met.
+- Known variant: CVS or PGT-M.
+- Newborn of an affected parent: eye check in the first days.
+## Q
+? A baby has a keyhole pupil, a weak left face and blocked nose. Which gene?
+= CHD7.
+? A mother has a disc gap and raised creatinine. Which gene?
+= PAX2.
+? Which test of the parents matters most?
+= A dilated eye examination.
+? A teenager with a retinal coloboma sees flashes. What do you do?
+= Same-day eye casualty, for retinal detachment.
+? Where does a typical coloboma sit?
+= Below and towards the nose.
+## W
+- Flashes, floaters or shadow: emergency.
+- A baby who turns blue when feeding and pinks up when crying: blocked nose passages.
+- White pupil: exclude retinoblastoma first.
+## S
+MACS, RNIB, CHARGE Family Support Group, Kidney Care UK.
+## R
+- [Kunisetty 2024: exome with other features](https://doi.org/10.1167/iovs.65.3.25)
+- [GeneReviews: PAX2-related disorder](https://www.ncbi.nlm.nih.gov/books/NBK1451/)
+
+@axenfeld-rieger-syndrome
+## K
+- A fault in the front of the eye with glaucoma in over half.
+- PITX2: eyes, teeth and navel. FOXC1: eyes, heart and hearing.
+- Eye pressure checks from the day of diagnosis, for life.
+- Dominant with very wide range, so examine both parents.
+- Many cases are deletions or changes outside the gene. A normal gene sequence does not exclude it.
+- In a 2026 study, more than a third of eyes with glaucoma were blind within 10 years.
+## B
+About 1 in 50,000 to 200,000 births. PITX2 and FOXC1 together explain about 40 to 60%.
+## T
+Neural crest cells move into the front of the eye, the face, teeth, heart and ear. Two transcription factors guide them.
+| Point | PITX2 (4q25) | FOXC1 (6p25) |
+| Harm by loss | Yes | Yes |
+| Harm by extra copy | Not typical | Yes: glaucoma |
+| Works with | FOXC1 | PITX2 |
+### Changes outside the gene
+PITX2 has distant switches. A 2026 study used whole genomes to solve two families. One had lost the switches (450,000 letters). The other had an inversion that moved the gene away from them. The gene itself was normal in both.
+## H
+- Watering, light-shy, large eyes in infancy.
+- Pressure treatment or operations: when?
+- Teeth: late, small, missing.
+- Navel hernia or repair.
+- Hearing, heart murmur.
+- Height, low energy (growth hormone).
+- Development (large 6p25 deletion).
+- Family: glaucoma, early blindness, dentures when young, odd pupils.
+## E
+| Area | Sign | How to see it |
+| Cornea edge | White line inside the rim | Slit lamp |
+| Iris | Thin, strands to the edge | Slit lamp, angle lens |
+| Pupil | Off-centre, extra holes | Torch |
+| Face | Flat middle, thin upper lip, wide nose bridge | From the side |
+| Teeth | Cone-shaped, gaps, missing upper front teeth | Count them |
+| Navel | Extra skin that did not shrink | Look |
+| Heart, ears | Murmur, hearing | Echo, test |
+The white line alone (posterior embryotoxon) is found in about 10 to 15% of healthy people. It is not enough for the diagnosis.
+## I
+- Eye pressure, cornea size, optic disc, angle view. Babies need this under anaesthetic.
+- R36, with dosage.
+- R28 microarray for 6p25 or 4q25 changes, above all with delay.
+- If both are clear and the picture is typical: ask for whole genome data to be checked for changes near PITX2 and FOXC1.
+- Echocardiogram, hearing test, dental X-ray.
+- Growth chart; hormone tests if short.
+- MRI if there are nerve signs: FOXC1 can cause white matter change and small vessel disease.
+## V
+| Feature | PITX2 | FOXC1 |
+| Teeth | Most | Few |
+| Navel | Most | Few |
+| Heart | Some | Common |
+| Hearing loss | Few | Common |
+| Glaucoma | Common, later | Common, earlier |
+| Brain vessels, white matter | No | Yes |
+## X
+### 96 children in Thailand and the US (2026 reports)
+| Finding | Figure |
+| Glaucoma over about 8 years | 55 to 57% |
+| Of these, needed surgery | 70%, median age 6 months |
+| Blind at first visit, eyes with glaucoma | 17% |
+| Blind at 5 years | 28% |
+| Blind at 10 years | 36% |
+| All with a FOXC1 variant | Had glaucoma |
+These were children at major eye centres, so milder families are under-counted. Diagnosis at birth and heart defects went with higher glaucoma risk.
+### Worked example: a baby of an affected parent
+Risk to inherit: 1 in 2. Glaucoma in about 55% of those. So about 27% (0.5 × 0.55) for each baby. If a DNA test at birth is clear, eye pressure checks can stop.
+## D
+| Condition | Tells it apart |
+| Iridocorneal endothelial syndrome | One eye, adult, not inherited |
+| Aniridia (PAX6) | Little iris, poor central sight |
+| Peters anomaly | Central white cornea |
+| Alagille | Embryotoxon, liver, heart |
+| Oculodentodigital (GJA1) | Joined fingers, small eyes, enamel |
+| Congenital glaucoma (CYP1B1) | No iris strands |
+| Hypodontia (MSX1, WNT10A) | Normal eyes |
+## N
+Without glaucoma, sight is usually good. With early glaucoma, repeated surgery is common. In the 2026 series, no operation gave full success without drugs in more than a quarter of eyes at 3 years. Drainage tubes did best, with drops. Learning is normal, unless there is a larger deletion.
+## M
+| Area | Plan |
+| Pressure | Newborn, then every 3 to 6 months in early years, then at least yearly for life |
+| Treatment | Drops, then surgery at a children’s glaucoma centre |
+| Glare | Tinted lenses, painted contact lens |
+| Teeth | Dentist from age 2; plan with orthodontist |
+| Navel | Extra skin is harmless; do not mistake it for a hernia |
+| Heart, hearing | At diagnosis; repeat hearing |
+| FOXC1 | Blood pressure, no smoking; tell stroke teams |
+Hand over to an adult glaucoma clinic with a clear summary. Pressure can rise again after years of calm, and loss of side vision is not noticed until late.
+## G
+- Autosomal dominant, 1 in 2. Nearly all who inherit it have some eye sign.
+- “One person may have a white line only, and another may lose sight. We cannot tell from the gene.”
+- Test and examine both parents and siblings. Early finding saves sight.
+- New variants are common. Parents clear: about 1%.
+- No variant found: still check first-degree relatives’ eyes.
+- Adults may not link their dentures, navel scar and glaucoma. Point out the pattern, as it helps them to find affected relatives.
+- Children may be teased about their pupils or teeth. Early dental work can help as much as eye care.
+## P
+- Scan may show a heart defect or a lasting bulge at the navel. Eye signs are not seen.
+- Known variant: CVS or PGT-M. Sight loss risk is a fair reason to discuss it.
+- Plan an eye check within days of birth.
+- Some glaucoma drops are best avoided in late pregnancy and breastfeeding. Ask the eye team early.
+## Q
+? A child has off-centre pupils, cone-shaped teeth and loose skin at the navel. Which gene?
+= PITX2.
+? A baby with the eye signs has a hole in the heart and deafness. Which gene?
+= FOXC1.
+? Gene sequence and dosage are clear, but the picture is classic. What next?
+= Whole genome review for changes in the switches near PITX2.
+? A healthy adult has a white line at the cornea edge only. What do you say?
+= It is a common normal finding.
+? What is the main threat to sight?
+= Glaucoma.
+## W
+- Large, cloudy or watering eyes in a baby: same-day eye review.
+- Painful red eye with vomiting: emergency.
+- Sudden weakness in a person with FOXC1 disease: stroke pathway.
+## S
+Glaucoma UK, RNIB, Little Hearts Matter.
+## R
+- [Seresirikachorn 2026: blindness risk](https://doi.org/10.1016/j.ajo.2026.06.004)
+- [Seresirikachorn 2026: surgery results](https://doi.org/10.1016/j.ajo.2025.10.031)
+- [Mitchell 2026: changes near PITX2](https://doi.org/10.1038/s41431-026-02086-x)
+
+@peters-anomaly
+## K
+- A white patch in the centre of the cornea at birth, with strands from the iris.
+- Refer to a children’s eye service within days. Sight pathways are set in the first weeks.
+- One eye, well child: often no gene found. Both eyes: look harder.
+- Short limbs, cleft and Cupid’s bow lip: Peters-plus syndrome (B3GLCT), recessive.
+- Glaucoma affects half or more.
+- “Peters” is a finding, not a cause. Name the gene where you can.
+## B
+About 1 to 2 per 100,000 births. Up to 80% are in both eyes. Around half or more have another eye or body defect. It is one of the main reasons for a corneal graft in infants.
+## T
+The lens, cornea and iris must come apart in weeks 4 to 7.
+| Type | What is stuck | Outlook |
+| 1 | Iris to cornea; lens clear | Better |
+| 2 | Lens to cornea; cataract | Worse; often both eyes |
+### Genes
+| Gene | Notes |
+| B3GLCT | Peters-plus. Adds glucose to proteins such as ADAMTS |
+| PAX6 | Also aniridia, poor central sight |
+| FOXC1, PITX2 | Also Axenfeld-Rieger |
+| CYP1B1 | Also congenital glaucoma |
+| FOXE3 | Lens missing |
+| COL4A1 | Brain bleeds, porencephaly |
+| PXDN | Cloudy cornea, cataract |
+## H
+- Seen at birth, or later? Getting better or worse?
+- Pregnancy: alcohol, drugs, rash, fever.
+- Forceps birth?
+- Feeding, growth, tone, fits.
+- Heart, kidney, hearing.
+- Family: glaucoma, iris defects, early strokes (COL4A1), short relatives.
+- Related parents.
+## E
+| Area | Peters-plus sign |
+| Size | Short, limbs more than trunk |
+| Hands | Broad, short fingers, bent little finger |
+| Lip | Marked Cupid’s bow, thin upper lip |
+| Mouth | Cleft lip or palate |
+| Face | Round, narrow eye openings, long groove above lip |
+| Ears, neck | Small ears, pits, wide neck |
+| Heart, genitals | Murmur; hidden testes |
+Eyes: size of cornea, white patch, iris strands, eye size, movement. Feel for a hard eye.
+## I
+- Exam under anaesthetic with high-frequency ultrasound: shows if the lens is stuck.
+- Pressure and disc.
+- R36 and R28.
+- B3GLCT if short, cleft or both eyes plus delay. Check it is on the panel. The common variant is a splice change, c.660+1G>A.
+- R27 if other features do not fit.
+- Echocardiogram, kidney scan, hearing.
+- Brain MRI with signs, or if COL4A1 is possible.
+- Sugar storage tests are not needed: usual CDG blood tests are normal in Peters-plus.
+### New findings
+A 2025 report of two unrelated patients found a new 1.6 Mb deletion at 8q21 (PEX2 and ZFHX4) in one with wider features, and a new FOXC1 variant in one with eye signs only. So test both copy number and sequence.
+## V
+B3GLCT: all patients have the eye and growth signs in some form. Delay ranges from none to severe, even among siblings with the same variants. PAX6: missense more often than stop variants.
+## X
+### Peters-plus
+| Feature | How often, about |
+| Short stature | Nearly all |
+| Short fingers | Nearly all |
+| Delay | 80% |
+| Cleft lip or palate | 45% |
+| Heart defect | 30% |
+| Kidney or genital | 10 to 20% |
+### Eye
+| Outcome | Figure, about |
+| Glaucoma | 50 to 70% |
+| Graft clear at 10 years | 35 to 45%; lower in type 2 |
+| Useful sight after graft for both eyes | About a third |
+### Recurrence
+| Cause | Sibling risk |
+| B3GLCT, CYP1B1, PXDN | 1 in 4 |
+| PAX6, FOXC1 from a parent | 1 in 2 |
+| New dominant variant | About 1% |
+| One eye, none found, parents clear | 1 to 3% |
+| Both eyes, none found | 5 to 10% |
+### Worked example
+A baby has both eyes affected and a cleft, and is on the 9th centile for length. One B3GLCT variant is found (c.660+1G>A), which is very rare in the general population. A clear second variant is missing. The picture and one known variant together make the diagnosis likely. Ask for dosage and RNA testing before you give a 1 in 4 risk.
+## D
+| Cause of cloudy cornea | Clue |
+| Birth injury | Forceps, vertical lines |
+| Congenital glaucoma | Large, hard eye |
+| Infection | Discharge, rubella, herpes |
+| MPS, mucolipidosis | Clear at birth, then haze |
+| Sclerocornea | White from the edge inwards |
+| Dermoid | Lump at the edge |
+| CHED | Even haze, both eyes |
+| Cystinosis | Crystals, later |
+## N
+Mild type 1 patches may shrink. Sight ranges from near normal to light only. Glaucoma can start years later. In Peters-plus, some die in infancy from heart defects. Most live to adult life.
+## M
+| Step | Plan |
+| First days | Eye team; check pressure; keep the eye wet |
+| First weeks | Decide: wait, widen the pupil, or graft |
+| Widened pupil | A drop or small iris cut can let light round the patch |
+| Graft | For both eyes or dense patches; needs drops for years and many visits |
+| After | Glasses, patching, pressure checks for life |
+| Peters-plus | Growth, cleft team, heart, therapy, school plan |
+Growth hormone helps only if a lack is proven.
+If one eye sees well, many families choose no graft. That is a fair choice.
+## G
+- Parents need honest odds on grafts: more than half fail over time.
+- “The white patch is there because two parts of the eye did not come apart. Nothing you did caused it” (true for most; ask about alcohol first).
+- Examine both parents’ eyes by slit lamp.
+- Peters-plus: 1 in 4. Carriers are well.
+- PAX6: warn about Wilms risk only if WT1 is also deleted.
+- No cause found: offer review in 2 to 3 years.
+## P
+- Peters-plus on scan: short limbs, cleft, heart defect, small brain structures, extra fluid.
+- The white patch itself can rarely be seen.
+- Known variants: CVS or PGT-M.
+- COL4A1 in the family: discuss birth by caesarean to lower the chance of brain bleeding.
+- Eye check on day 1 for any baby at risk.
+## Q
+? A baby has cloudy eyes, short limbs and a cleft lip. Which gene?
+= B3GLCT.
+? Which type has a worse outlook, and why?
+= Type 2, because the lens is stuck and cataract is present.
+? A baby’s cornea was clear at birth but hazy at 8 months. Is this Peters anomaly?
+= No. Think of glaucoma or MPS.
+? A child has the eye sign and an old brain bleed. Which gene?
+= COL4A1.
+? What would you do for the well parents of a child with this in both eyes?
+= Slit lamp examination and gene testing guided by the child’s result.
+## W
+- Cloudy eye in a newborn: seen by an eye specialist within days.
+- Red eye, pain or haze in a graft: same day, as this may be rejection.
+- Fits or weakness: brain scan.
+## S
+RNIB, MACS, Contact, CLAPA.
+## R
+- [Delas 2025: new variants](https://doi.org/10.3390/ijms26136454)
+- [GeneReviews: Peters plus syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1464/)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
