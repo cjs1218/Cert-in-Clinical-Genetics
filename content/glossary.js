@@ -209,6 +209,18 @@ orotic acid = a chemical that builds up in urine in OTC deficiency.
 sequestration = sudden trapping of blood in an organ, usually the spleen.
 dactylitis = painful swelling of the fingers or toes.
 priapism = a painful erection that does not settle.
+leukodystrophy; leukodystrophies = an inherited disease of the brain’s white matter.
+pseudodeficiency = a low enzyme result on testing, without disease.
+encephalocele = a gap in the skull through which brain or its coverings bulge.
+ductal plate malformation = abnormal small bile ducts in the liver, seen in ciliopathies.
+trigonocephaly = a pointed, triangular forehead caused by early closure of a skull seam.
+contracture; contractures = a joint that cannot move through its full range because tissues are tight.
+amyoplasia = a form of arthrogryposis in which limb muscle is replaced by fat and fibrous tissue.
+Blaschko lines = curved paths in the skin that follow how skin cells spread before birth.
+peroxisome; peroxisomes = small parts of the cell that break down some fats and make others.
+very long chain fatty acids = fats that build up in the blood when peroxisomes do not work.
+dentinogenesis imperfecta = weak, grey or amber teeth that wear down easily.
+Wormian bones = small extra bones in the seams of the skull.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
