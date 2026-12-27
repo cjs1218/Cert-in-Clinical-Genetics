@@ -287,6 +287,14 @@ levodopa = a medicine that the brain turns into dopamine.
 dystonia = muscles that pull a body part into a twisted posture.
 adjacent-1 = a split of translocation chromosomes that leaves one end extra and another missing.
 robertsonian translocation = two chromosomes with tiny short arms joined together at the centre.
+polymicrogyria = a brain surface with too many small folds.
+neural crest; neural crest cells = early cells that travel through the embryo to build the face, nerves and pigment.
+ribosome; ribosomes = the machines in a cell that build proteins.
+suture; sutures = the flexible seams between the skull bones in a baby.
+papilloedema = swelling of the optic nerve head from raised pressure in the brain.
+plagiocephaly = a head that is flat or slanted on one side.
+anti-müllerian hormone = a hormone from testes that stops a womb from forming.
+microtubule; microtubules = tiny tubes that give a cell its shape and carry things along.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

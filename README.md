@@ -17,7 +17,7 @@ Open `index.html` in a browser. There is nothing to install or build.
 | `content/*.js` | One file for each other area, in the same format |
 | `content/reference.js` | The A to Z reference. Original text: do not copy from textbooks |
 | `content/euro.js` | European syllabus (ECMGG): 24 groups, the extra reference entries, and questions on them. One line per entry, format at the top of the file |
-| `content/deep.js` | In-depth chapters that replace the shorter ones; the format is explained at the top of the file |
+| `content/deep.js`, `content/deep2.js` | In-depth chapters that replace the shorter ones; the format is explained at the top of `deep.js`. Add new chapters to the last file |
 | `content/glossary.js` | Glossary. Terms get a dotted line in chapters, topics and papers |
 | `content/links.js` | Other names for conditions, used to turn names in the differential diagnosis into links |
 | `content/consensus.js` | UK consensus statements, shown on their own page and in linked chapters |

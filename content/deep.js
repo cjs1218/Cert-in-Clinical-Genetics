@@ -13029,10 +13029,10 @@ Core screening scans: 3D T1, T2, 3D FLAIR and diffusion. Contrast is used in set
 | Type | Who | Course |
 | Childhood cerebral | 35 to 40% of boys, 3 to 12 | Severe disability in 2 to 4 years |
 | Adult cerebral | 20% or more of men with cord disease | Fast, once inflamed |
-| Adrenomyeloneuropathy | Nearly all men, from 20 to 40 | Slow, over decades |
+| Cord disease (AMN) | Nearly all men, from 20 to 40 | Slow, over decades |
 | Adrenal only | 10% at one time; most progress | Lifelong hormones |
 | Women | Over 80% by 60 | Cord and nerve signs. Adrenal and brain disease are rare |
-Type does not run true in a family. Never predict a boy’s future from his uncle.
+AMN is adrenomyeloneuropathy. Type does not run true in a family. Never predict a boy’s future from his uncle.
 ## X
 ### Family risk
 | Parent | Sons | Daughters |
@@ -13586,7 +13586,10 @@ Unique, Miscarriage Association, Tommy’s.
 ## R
 - [Le 2025: IVF results in translocation carriers](https://doi.org/10.1016/j.fertnstert.2024.11.010)
 - [Unique: balanced translocation guides](https://rarechromo.org/)
-`.trim().split(/\n(?=@)/).forEach(x => {
+`.trim().split(/\n(?=@)/).forEach(addDeep);
+
+// Turns one chapter's text into page content. Also used by deep2.js.
+function addDeep(x) {
   const [head, ...parts] = x.trim().split(/\n## /), b = BOOK.find(e => e.id === head.slice(1).trim());
   if (!b) throw Error('No reference entry ' + head);
   const link = s => s.replace(/\[([^\]]+)\]\((https:\S+?)\)(?=\s|$)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
@@ -13604,4 +13607,4 @@ Unique, Miscarriage Association, Tommy’s.
     }
     return [p[0], out.join('')];
   });
-});
+}
