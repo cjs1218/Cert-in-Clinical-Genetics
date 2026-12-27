@@ -3114,4 +3114,1101 @@ Unique, SWAN UK, Contact, Mencap.
 - [Jackson 2026: RNU2-2 epilepsy and delay](https://doi.org/10.1038/s41588-026-02551-9)
 - [Bensabath 2026: genome after exome](https://doi.org/10.1016/j.gim.2026.102824)
 - [GeneReviews: RNU4-2 disorder](https://www.ncbi.nlm.nih.gov/books/NBK622730/)
+
+@approach-related-parents
+## K
+- Most children of cousins are healthy.
+- For a first cousin couple with no known family condition, the chance of a serious problem at birth is about 6%, against about 3% for unrelated couples.
+- Only recessive risk rises. Dominant, X-linked and chromosome risks stay the same.
+- Draw the exact link. Repeated marriage within a family raises risk above the simple figure.
+- A known condition in the family matters far more than the cousin link itself.
+- Give facts, options and respect. Do not tell people whom to marry.
+## B
+More than a billion people live where marriage between relatives is common. In the UK this includes some families of Pakistani, Middle Eastern, North African, Irish Traveller and other backgrounds, with wide variation inside each group. “Consanguineous” usually means second cousins or closer. First cousin marriage is legal in the UK, and there is public debate about changing the law. Your role in clinic is to give accurate risk and choices.
+## T
+### Why risk rises
+We all carry one or two serious recessive variants, or more. Relatives may have inherited the same one from a shared ancestor. If both pass it on, the child has two copies.
+### The sums
+| Link | Genes shared | Child: two identical copies |
+| Siblings; parent and child | 1/2 | 1/4 |
+| Uncle and niece; double first cousins | 1/4 | 1/8 |
+| First cousins | 1/8 | 1/16 |
+| First cousins once removed | 1/16 | 1/32 |
+| Second cousins | 1/32 | 1/64 |
+The last column is the inbreeding coefficient, F. Count the steps through each shared ancestor. For first cousins there are two shared grandparents: 2 × (1/2) to the power 5 = 1/16.
+### Real families
+Measured F is often higher than expected, because earlier generations were related too. An array or genome shows long stretches where both copies match. These are called runs of homozygosity. They point to where a recessive gene may lie.
+## H
+- “How are you related?” Ask each partner. Draw both lines to the shared ancestors.
+- Were your parents or grandparents related?
+- Losses, stillbirths and infant deaths, with ages and causes.
+- Disability, deafness, blindness, anaemia, transfusions, kidney disease in children.
+- Home region, clan or community. Some have founder variants.
+- What have you heard about this? What worries you?
+- Use a professional interpreter, not a relative.
+- Offer some time alone. Ask about safety and free choice if there are signs of pressure.
+## E
+Examine a child or partner only if there is a concern. For an affected child, follow the approach for that problem. Look for more than one condition, because two recessive diseases can occur in the same child.
+## I
+### Couple with no known condition
+- Haemoglobinopathy screen for both. Do not wait for the first antenatal visit.
+- CFTR through R185, SMA or other carrier tests if criteria are met.
+- Known founder variants in their community, if a service offers these.
+- Wider carrier panels exist privately. Explain that a clear result lowers risk but does not remove it.
+### Couple with an affected child or relative
+- Find the diagnosis first. Review old notes, X-rays, blood spots and stored DNA.
+- Test the affected person: R27, R14 or a specific code.
+- Then test the couple for that variant.
+- If the child has died, exome or genome sequencing of both parents can look for genes where both carry a harmful variant.
+### Reading an array
+| Runs of homozygosity | Meaning |
+| One long block on one chromosome | Uniparental disomy; imprinting risk on 6, 7, 11, 14, 15, 20 |
+| Many blocks, under about 10% | Parents related, such as cousins |
+| About 25% | Parents may be first-degree relatives |
+A result near 25% can suggest abuse or incest. Do not phone the family with it. Discuss with a senior, the laboratory and safeguarding first.
+## V
+| Setting | Example conditions |
+| Pakistani heritage | Thalassaemia, primary microcephaly, deafness, metabolic disease |
+| Middle East | Homocystinuria, haemoglobin disorders |
+| Irish Traveller | Galactosaemia, Hurler syndrome |
+| Ashkenazi Jewish | Tay-Sachs, familial dysautonomia, Canavan |
+Do not assume a cause from background alone. New dominant and chromosome conditions are just as likely as in anyone else.
+## X
+### Risk of a serious problem
+| Couple | Total, about |
+| Unrelated | 2 to 3% |
+| Second cousins | 3% |
+| First cousins | 4 to 6% |
+| Double first cousins | Higher; few good figures |
+| Siblings or parent and child | 30% or more, with learning disability |
+### Born in Bradford
+This study followed 11,396 babies. Congenital anomalies were about twice as common when parents were first cousins, rising from about 3% to 6%. The link remained after allowing for poverty. Say both parts: “The risk doubles, and 94 in 100 babies do not have such a problem.”
+### Worked example 1: known recessive condition
+A man’s brother has a recessive condition. The man is well and marries his first cousin.
+- He is a carrier: 2/3.
+- His cousin: the shared grandparents. One of his parents on that side is a carrier. Her parent (a sibling) is a carrier with chance 1/2, so she is 1/4.
+- Risk = 2/3 × 1/4 × 1/4 = 1 in 24.
+With an unrelated partner, if carriers are 1 in 100: 2/3 × 1/100 × 1/4 = 1 in 600. (The other parent, who is not on the shared side, adds nothing for the cousin.)
+### Worked example 2: rare disease, no family history
+Disease frequency q = 1/200. Unrelated: q² = 1 in 40,000. First cousins: F × q + (1 - F) × q² = 1/16 × 1/200 + 15/16 × 1/40,000 = about 1 in 2,975. The rarer the disease, the greater the relative rise.
+## D
+In a child with disability whose parents are cousins, consider:
+- a recessive condition
+- a new dominant variant
+- a chromosome imbalance
+- fragile X or another X-linked cause
+- birth injury, infection or social causes
+- two conditions together.
+## N
+Risk is per pregnancy and does not rise with each healthy or affected child. Without a diagnosis, families may lose several children to the same condition. A diagnosis in the first child is the most useful step in the whole family’s care.
+## M
+| Need | Plan |
+| Before marriage or pregnancy | Pedigree, targeted carrier tests, folic acid, vitamin D |
+| Pregnancy | Early booking, haemoglobin screen, detailed scan |
+| Known variant | Prenatal test or PGT-M choices |
+| After birth | Hearing and blood spot screens; early review of concerns |
+| Wider family | Cascade testing, led by trusted relatives if they wish |
+Community genetics workers who share language and trust improve uptake.
+## G
+- Start with their question. Many couples fear blame.
+- Give the figure both ways: 6 in 100 with a problem, 94 in 100 without. In Bradford, the rise was similar in size to that in white British mothers over 34. Some people feel this comparison plays risk down, so use it with care.
+- Avoid “because you married your cousin”. Say: “You both happen to carry the same change.”
+- Do not say “inbred”, or suggest that other partners in the family are certain to be safe.
+- Explain that marrying outside the family lowers recessive risk, but gives no guarantee.
+- Discuss confidentiality before talking to in-laws. Women are sometimes blamed alone. State clearly that both parents contribute.
+- Respect faith views on termination, and ask rather than assume. Many faith authorities allow it in some settings before a stated time.
+## P
+- Known variant: CVS from 11 weeks, amniocentesis from 15, NIPD for some conditions, or PGT-M.
+- No known condition: usual screening plus a detailed scan.
+- Undiagnosed previous child: ask for urgent genome testing of stored DNA before the next pregnancy.
+## Q
+? First cousins ask about risk. There is no known illness. What do you say?
+= About 6 in 100 have a serious problem, compared with about 3 in 100. About 94 in 100 do not.
+? What is F for the child of an uncle and niece?
+= 1/8.
+? A child of cousins has a new dominant variant. Does the couple have a 1 in 4 risk?
+= No. The risk is about 1%, for hidden mosaicism.
+? An array shows 24% homozygosity in a girl’s baby. What do you do?
+= Speak to a senior and safeguarding before any contact about the result.
+? The couple’s own parents were cousins. Does this matter?
+= Yes. The true F is higher than 1/16, so the figure is a minimum.
+## W
+- Two sick babies with the same picture: assume recessive until shown otherwise, and store DNA.
+- Signs of force or fear: safeguarding.
+- Do not stop at the first diagnosis if it does not explain everything.
+## S
+Genetic Alliance UK, SWAN UK, Unique.
+## R
+- [Sheridan 2013: Born in Bradford](https://doi.org/10.1016/S0140-6736%2813%2961132-0)
+
+@approach-deafness-in-a-child
+## K
+- Five things to find fast: CMV, long QT, a wide vestibular aqueduct, Usher syndrome and meningitis.
+- Every deaf child needs an ECG.
+- Test for CMV by 21 days of age, or use the stored blood spot later.
+- R67 finds a cause in about half of children.
+- Two GJB2 variants are the commonest single cause.
+- Deafness is a language and culture for many. Ask what the family hopes to learn.
+## B
+About 1 to 2 in 1,000 UK babies have permanent hearing loss in both ears. By age 9 this doubles. Around half to two thirds of cases are genetic, and 70% of those have no other signs. See the <a href="#ref-hereditary-hearing-loss">hearing loss chapter</a> for gene detail.
+## T
+| Pattern | Share of genetic cases | Examples |
+| Recessive | 75 to 80% | GJB2, SLC26A4, STRC, OTOF |
+| Dominant | 15 to 20% | TECTA, MYO7A, COCH |
+| X-linked | 1 to 2% | POU3F4 |
+| Mitochondrial | About 1% | m.1555A>G |
+STRC loss is often a whole gene deletion with a look-alike gene beside it, and causes mild to moderate loss. Check that the test covers it. Boys who lose STRC with CATSPER2 may be infertile.
+## H
+- Newborn screen: pass or refer, date of the full test.
+- Pregnancy: rash, fever, contact with toddlers.
+- Birth: special care, ventilation, jaundice, gentamicin.
+- Meningitis, head injury.
+- Walking: late with a floppy trunk suggests balance organ loss.
+- Faints, fits with startle or exercise. Sudden death in relatives.
+- Seeing in the dark.
+- Steps down in hearing after small head bumps.
+- Family tree: age at onset, hearing aids, sign language, related parents.
+- Aminoglycoside deafness on the mother’s side.
+## E
+| Look at | Clue |
+| Outer ear | Small ear, tags, pits |
+| Neck | Pits or cysts; goitre |
+| Eyes | Bright blue or two colours; wide inner corners; coloboma |
+| Hair and skin | White forelock, patches |
+| Face | Flat midface, small jaw, cleft |
+| Hands and nails | Joined or missing digits, small nails |
+| Balance | Stand on one leg, eyes closed |
+| Urine | Blood |
+Examine both parents, including their eyes and hair.
+## I
+### Everyone
+- Full hearing tests: type, degree, both ears. Parents and siblings too.
+- ECG with QT measured by hand.
+- CMV: saliva or urine PCR by 21 days. After this, blood spot card. A negative card does not exclude it.
+- Eye exam by an ophthalmologist, then yearly in severe loss.
+- Urine dipstick.
+- MRI, with CT if needed: aqueduct, nerve and cochlea.
+### Genetics
+- R67 for monogenic hearing loss.
+- m.1555A>G: ask whether it is covered. A rapid test before gentamicin is used in some neonatal units.
+- Array or R27 if there is delay or more than one birth defect.
+### By clue
+| Clue | Add |
+| Goitre, wide aqueduct | Thyroid function |
+| Ear pits | Kidney scan |
+| Late walking | Balance tests, electroretinogram |
+| Short sight, cleft | Eye check for retinal tears |
+| Infertility or early menopause in family | Perrault syndrome genes |
+## V
+| Pattern on hearing test | Think of |
+| Flat, severe, from birth | GJB2 |
+| Steps down, changes | SLC26A4 |
+| Mild to moderate, high tones | STRC |
+| “Cookie bite” middle loss | TECTA, COL11A2 |
+| Low tones | WFS1 |
+| Emissions present, no brainstem wave | OTOF; nerve missing |
+| Mixed, X-linked boy | POU3F4: avoid stapes surgery, risk of fluid gush |
+| One ear | CMV, small nerve, Waardenburg |
+## X
+### Sibling risk, hearing parents
+| Situation | Risk |
+| Two GJB2 variants | 1 in 4 |
+| CMV proven | Very low |
+| No cause, one deaf child, R67 not done | About 10 to 18% |
+| No cause after full testing | Lower; no exact figure |
+| Two deaf children | 1 in 4 |
+### Worked example
+Suppose a deaf child has no cause. Chance recessive = 45%, dominant new = 5%, not genetic = 50%. The risk is 0.45 × 1/4 + 0.05 × 0.01 = about 11%. If R67 finds 70% of the recessive causes and is negative, the recessive share falls to 0.135 ÷ (0.135 + 0.05 + 0.50) = 20%, and the risk to about 5%.
+### Deaf couples
+If both have the same recessive cause, all children will be deaf. If causes differ, most children will hear. Test both before giving a figure.
+## D
+| Syndrome | Signs |
+| Usher | Night blindness; type 1 walks late |
+| Pendred | Goitre, wide aqueduct |
+| Waardenburg | Pigment, wide inner corners |
+| Branchio-oto-renal | Pits, neck cysts, kidneys |
+| Jervell and Lange-Nielsen | Faints, long QT |
+| Alport | Blood in urine, later onset |
+| Stickler | Short sight, cleft, joints |
+| CHARGE | Coloboma, choanae, balance |
+| Treacher Collins | Small ears, eyelid notch |
+## N
+Early sound or sign gives the best language. Outcomes with implants are good in GJB2, SLC26A4 and OTOF. CMV and SLC26A4 loss may progress, so test hearing more often. Usher type 1 children lose night vision by about 10.
+## M
+- Hearing aids or implant referral early. Aim for language by 6 months of age, spoken, signed or both.
+- CMV under 4 weeks old with symptoms or hearing loss: urgent call to infectious disease, as valganciclovir may help.
+- Pneumococcal vaccine before an implant.
+- Long QT: same-day cardiology.
+- Wide aqueduct: avoid head blows; discuss contact sport.
+- m.1555A>G: avoid aminoglycosides for the child and the maternal line, unless there is no safe option in a life-threatening infection.
+- Offer a deaf mentor or parent group.
+### OTOF gene therapy
+One injection into the inner ear can restore hearing in OTOF deafness. The US gave accelerated approval to the first product in April 2026. A small trial reported in December 2026 improved hearing in all treated ears of eight people at 26 weeks. We found no UK approval when checked. It makes early gene diagnosis more useful, but it treats only about 1 to 3% of genetic deafness.
+## G
+- “Would knowing the cause help you?” Accept no.
+- Say “deaf” and “hearing”. Avoid “abnormal”, “risk” and “suffer” unless the family uses them. “Chance” is neutral.
+- Book a registered sign language interpreter. Look at the person, not the interpreter.
+- Explain that a Usher result may arrive before any eye symptoms. Discuss before the test.
+- A GJB2 result usually means no other health problems.
+## P
+- Prenatal testing is possible for known variants, but few ask for it.
+- Some couples want to know in order to prepare for sign language or early aids.
+- Prevent CMV: hand washing after nappies and not sharing cups with toddlers.
+## Q
+? A deaf 2-year-old walked at 20 months. What must be done?
+= Consider Usher type 1. Arrange R67, electroretinogram and eye review.
+? A baby of 5 weeks fails screening. Saliva CMV is positive. Is this congenital CMV?
+= Not proven after 21 days. Test the stored blood spot.
+? R67 finds one GJB2 variant. Is this the cause?
+= Not by itself. Look for a second change, including the GJB6 region deletion, and other genes.
+? Why does a baby with OTOF deafness pass one type of screen?
+= Outer hair cells still make emissions. The signal fails at the next step.
+? A deaf couple hope for a deaf child. How do you respond?
+= Without judgement. Explore their reasons, explain the facts and the law on testing.
+## W
+- Fainting plus deafness: ECG today.
+- Facial weakness or dizziness with fever: urgent ENT.
+- Sudden loss: same-day ENT, as steroids may help.
+## S
+National Deaf Children’s Society, Sense, CMV Action, Usher Kids UK.
+## R
+- [Chen 2026: OTOF gene therapy trial](https://doi.org/10.1038/s41591-026-04763-2)
+- [GeneReviews: genetic hearing loss](https://www.ncbi.nlm.nih.gov/books/NBK1434/)
+
+@approach-sight-loss
+## K
+- Work out which part fails: front of eye, rods, cones, optic nerve or brain.
+- White pupil or new squint in a child: exclude retinoblastoma first.
+- Rods give night blindness. Cones give glare and poor colour.
+- Look for other organs: ears, kidneys, weight, fingers, blood.
+- Some causes can be treated: RPE65, Refsum disease, low vitamin A, cataract with a metabolic cause.
+- Find the gene before you quote risk.
+## B
+Inherited retinal disease affects about 1 in 3,000 people. It is one of the commonest causes of sight impairment in UK adults of working age. In children, brain-related sight loss is the most common cause, often after early birth. A genetic cause is found in about a third to a half of severe childhood cases.
+## T
+| Layer | Example genes | Main sign |
+| Lens | CRYAA, GJA8, FOXE3 | Cloudy pupil |
+| Whole eye | PAX6, SOX2, OTX2 | Small or missing eye, no iris |
+| Rods | RHO, USH2A, RPGR | Night blindness, tunnel vision |
+| Cones, macula | ABCA4, CNGB3, BEST1 | Central loss, glare |
+| Both from birth | CEP290, GUCY2D, RPE65 | Roving eyes |
+| Pigment | OCA2, TYR, GPR143 | Pale retina, crossed nerve wiring |
+| Optic nerve | OPA1, LHON variants | Pale disc |
+Over 280 genes cause retinal disease. All inheritance patterns occur, including the need for two different genes (rare).
+## H
+- When was the first sign? Fast or slow? One eye or both?
+- Trips at dusk. Finding a seat in the cinema.
+- Glare, screwing up eyes, colours.
+- Faces and reading: central loss.
+- Baby: fixes and follows? Eye poking? Eye wobble from what age?
+- Hearing, weight, extra fingers removed at birth.
+- Thirst, bed-wetting (kidney).
+- Diet, bowel surgery (vitamin A).
+- Drugs: hydroxychloroquine, vigabatrin, ethambutol.
+- Relatives: who drove, who stopped, only men affected?
+## E
+| Test | Notes |
+| Light reflex in both pupils | White means urgent |
+| Iris | Missing, notch, or light shines through it |
+| Eye movement | Fine fast wobble; slow roving |
+| Discs and retina | Pigment clumps, pale disc, bull’s eye |
+| Skin, hair | Paler than family |
+| Hands, feet | Extra digits, scars |
+| Weight, teeth, joints | Bardet-Biedl, Stickler |
+| Mother | Patchy retina or golden sheen: carrier of X-linked disease |
+## I
+### Eye tests
+| Test | Tells you |
+| Electroretinogram | Rod or cone function |
+| Visual evoked potential | Nerve and brain pathway |
+| OCT | Layers of the retina |
+| Autofluorescence | Stressed or lost cells |
+| Visual field | Tunnel or centre |
+### Genetic tests
+- R32 retinal disorders. R41 optic nerve. R39 albinism. R31 cataract. R36 structural eye disorders.
+- R33 for possible X-linked retinitis pigmentosa. RPGR has a repeat-rich end (ORF15) that standard tests may miss.
+- R42 for LHON.
+- CEP290 has a deep variant (c.2991+1655A>G) and ABCA4 has several. Ask whether the test finds them.
+### Blood and urine
+- Baby with both-sided cataract: galactosaemia tests, TORCH infection, calcium, glucose, urine reducing sugars and organic acids. In a boy, think of Lowe syndrome.
+- Night blindness: vitamin A, phytanic acid.
+- Retinal disease in a child: kidney function and urine concentration.
+- Albinism with bruising: platelet function (Hermansky-Pudlak).
+## V
+| Age and picture | Think of |
+| Birth, roving eyes, eye poking | Leber congenital amaurosis |
+| Birth, glare, normal retina | Achromatopsia |
+| Birth, eye wobble, pale skin | Albinism |
+| Birth, no iris | PAX6; test for WT1 deletion |
+| 5 to 15, reading fails | Stargardt disease |
+| 5 to 15, colour and acuity slowly fall | OPA1 |
+| Teens, night blindness | Retinitis pigmentosa |
+| 15 to 35, sudden central loss | LHON |
+| Boy, split retinal layers | RS1 |
+| Boy, night blind, slow loss | Choroideremia |
+## X
+### Family risk by pattern
+| Pattern | Risk to children of an affected person |
+| Recessive | Usually under 1%, unless the partner is a carrier or relative |
+| Dominant | 1 in 2; PRPF31 may skip people |
+| X-linked, man | No sons; all daughters carriers |
+| LHON, man | None |
+### Worked example: man with retinitis pigmentosa, no family history
+Suppose recessive 50%, X-linked 15%, new dominant or hidden dominant 15%, unclear 20%.
+- Risk to a child of serious disease from the dominant share alone: 0.15 × 1/2 = 7.5%.
+- Daughters may be carriers if X-linked.
+A gene result replaces all of this. Do not quote a single figure before testing.
+### Test yield
+UK eye teams surveyed in 2026 said that about 38% of their cases remain unsolved. A negative result does not mean “not genetic”.
+## D
+Look-alikes for genetic disease:
+- drug toxicity
+- vitamin A lack
+- old infection (rubella, syphilis, toxoplasma)
+- inflammation of the retina
+- immune disease linked with cancer
+- brain tumour pressing on the nerve
+- functional sight loss.
+### With other signs
+| Sign | Condition |
+| Deafness | Usher; also Refsum, mitochondrial |
+| Obesity, extra digits | Bardet-Biedl |
+| Kidney failure | Senior-Loken |
+| Diabetes, deafness | Wolfram; m.3243A>G |
+| Loss of skills | CLN3 Batten disease |
+| Tall, lens out of place | Marfan, homocystinuria |
+| Ataxia | SCA7, abetalipoproteinaemia |
+## N
+Most retinitis pigmentosa progresses over decades. Central vision is often kept into the 40s or 50s. Stargardt disease affects reading early but side vision stays. Achromatopsia is stable. Total blindness is less common than people fear, but do not promise.
+## M
+- RPE65 disease with enough living cells: voretigene gene therapy, funded by the NHS (NICE HST11).
+- Refsum disease: diet low in phytanic acid.
+- Low vitamin A or E: replace.
+- Cataract in babies: surgery within weeks.
+- Macular swelling: drops or tablets may help.
+- ABCA4: avoid vitamin A supplements.
+- Tinted lenses, low vision aids, sight impairment certificate, school vision teacher.
+- Driving: the person must tell the DVLA if standards may not be met.
+- Ask about mood. Offer an Eye Clinic Liaison Officer.
+- Register for trials. A gene result opens the door.
+## G
+- Ask what they fear most: total blindness, job, children.
+- Carrier women of X-linked disease can lose vision themselves. Offer an eye check.
+- Usher genes may be found in a person thought to have eye disease alone.
+- Send letters in large print, by email or audio, as they prefer.
+- Childhood testing is reasonable when it changes schooling, treatment or trials.
+## P
+- Known variant: prenatal test or PGT-M. Many choose neither. Explore views without steering.
+- Family with retinoblastoma, cataract or aniridia: plan a newborn eye check in the first days.
+- Congenital glaucoma: large cloudy eyes need same-day review.
+## Q
+? A baby has a white pupil in photographs. What now?
+= Urgent eye referral under the two-week pathway for retinoblastoma.
+? A baby has no iris. Which cancer risk must be checked?
+= Wilms tumour, if a deletion removes PAX6 and WT1.
+? A man with retinitis pigmentosa has a mother with patchy pigment. What pattern?
+= X-linked. She is likely to be a carrier.
+? R32 is negative in a boy with X-linked features. What next?
+= Check that RPGR ORF15 was covered (R33).
+? Which test tells rods from cones?
+= The electroretinogram.
+## W
+- White pupil, new squint, cloudy large eye: same week or sooner.
+- Sudden loss: not a genetics referral. Send to eye casualty.
+- Headache with pale discs: scan.
+## S
+RNIB, Retina UK, Royal Society for Blind Children, Nystagmus Network.
+## R
+- [Souza Mendes 2026: UK retinal services](https://doi.org/10.1136/bjo-2026-330005)
+- [NICE HST11: voretigene](https://www.nice.org.uk/guidance/hst11)
+- [GeneReviews: retinitis pigmentosa overview](https://www.ncbi.nlm.nih.gov/books/NBK1417/)
+
+@approach-family-history-of-breast-cancer
+## K
+- Take both sides of the family, over three generations.
+- Test a living affected relative first, if you can.
+- UKCGG prefers CanRisk for breast cancer risk. Use R208 criteria for gene testing.
+- Three screening groups: near population, moderate and high. Gene carriers have their own very high risk plan.
+- A clear gene test does not make a strong family history vanish.
+- Offer risk-lowering medicines. This step is often missed.
+## B
+About 1 in 7 UK women get breast cancer, most after 50. About 5% of cases come from a high-risk gene. Many more families have a cluster from common variants, shared habits and chance.
+## T
+| Gene | Breast risk to 80, about | Other cancers |
+| BRCA1 | 72% | Ovary |
+| BRCA2 | 69% | Ovary, prostate, pancreas, male breast |
+| PALB2 | 53% | Pancreas, ovary (small) |
+| TP53 | Very high, young | Sarcoma, brain, adrenal |
+| PTEN | High | Thyroid, womb |
+| CDH1 | 40 to 50% (lobular) | Stomach |
+| ATM, CHEK2 | 20 to 40% | Pancreas (ATM); others |
+| RAD51C, RAD51D | About 20% | Ovary |
+| STK11, NF1 | Raised | See their chapters |
+### Polygenic risk
+Hundreds of common variants each add a little. A combined score can shift a woman up or down a group. The NHS does not use these scores routinely. UKCGG advises against entering scores from unvalidated commercial tests.
+## H
+- Each relative: cancer site, age, one or both breasts, receptor status, alive or not, tested or not.
+- Ovarian, prostate (high grade), pancreas, sarcoma, brain, adrenal, stomach, thyroid, womb.
+- Grandparents’ origin: Jewish, Westray or Whalsay.
+- Number of women who lived past 50. Few women or adoption can hide a gene.
+- Personal: periods, children, hormones, weight, alcohol, biopsies with atypia, chest radiotherapy when young.
+- Density, if known.
+- What prompted the visit? A recent death changes the talk.
+Check key diagnoses with reports. “Stomach cancer” may have been ovarian.
+## E
+- Any lump or nipple change: urgent breast clinic, not genetics.
+- Head size and skin if PTEN is possible.
+- Lips and mouth for STK11. Skin for NF1.
+## I
+### Who to test (R208)
+- Breast cancer under 40.
+- Triple negative under 60.
+- Both breasts, with onset under 60.
+- Any male breast cancer.
+- CanRisk or Manchester score showing a 10% or higher chance of a variant.
+- Breast cancer at any age with Ashkenazi Jewish ancestry, or a grandparent from Westray or Whalsay.
+Other family routes exist, such as under 45 with a close relative under 45. Check the directory for the full wording.
+### Order of testing
+- First: a living affected relative who is most likely to carry (youngest, or with ovarian cancer).
+- Next: stored tissue or blood of a relative who has died.
+- Last: an unaffected person, only if no one else is available and criteria are met.
+### Other codes
+R207 ovarian cancer. R216 for TP53. R213 for PTEN. R215 for CDH1. R444 for treatment choices.
+## V
+| Pattern | Think of |
+| Breast and ovary, triple negative | BRCA1 |
+| Male breast, pancreas, prostate | BRCA2 |
+| Under 30, sarcoma, HER2 positive | TP53 |
+| Lobular, stomach | CDH1 |
+| Large head, thyroid | PTEN |
+| Several relatives over 50, no ovary | CHEK2, ATM or polygenic |
+## X
+### Risk groups
+| Group | Lifetime from 20 | Risk from 40 to 50 |
+| Near population | Under 17% | Under 3% |
+| Moderate | 17 to 29% | 3 to 8% |
+| High | 30% or more | Over 8% |
+UKCGG consensus: when the 10-year and lifetime figures point to different groups, there was no agreed answer. Discuss in your local meeting.
+### Do simple criteria miss people?
+A 2026 UK study looked at 1,258 women under 50. NICE family history criteria picked out 4.4% of those who developed cancer in 10 years, and referred 1.4% of women. A full risk model found up to 35%, but referred 26.5%. So there is a trade-off between finding more and referring more.
+### Adding a polygenic score
+In a 2026 Swiss study of 252 women with a family history and no gene found, the score moved 37% to a different group. About half went up and half went down.
+### Worked example: a negative test in a well woman
+A woman’s mother (now dead) had breast cancer at 38. Chance the mother carried a high-risk variant: 20%. So the daughter’s chance is 10%. A test that finds 95% is negative.
+| Step | Carrier | Not carrier |
+| Prior | 0.10 | 0.90 |
+| Negative | 0.05 | 1 |
+| Joint | 0.005 | 0.90 |
+Carrier chance left: 0.55%. Her family-based risk remains, as the mother’s cancer is still unexplained.
+### When a known variant is excluded
+If the family’s BRCA variant is known and she does not have it, her risk returns close to population level, unless the other side has a history.
+## D
+- Chance: two relatives over 60 is common.
+- Polygenic and shared environment.
+- Wrong report: benign lump, or cancer spread from another place.
+- Dense breasts or past chest radiotherapy.
+- A gene from the father’s side.
+## N
+Risk rises with age. A woman who is well at 60 has already passed part of her risk. Update the assessment when the family changes or at key ages (about 30, 40 and 50).
+## M
+### Screening for women without a gene variant
+| Group | NHS plan |
+| Near population | National screening from 50 |
+| Moderate | Mammogram yearly, 40 to 49; may consider 50 to 59 |
+| High | Mammogram yearly, 40 to 59; consider 30 to 39 |
+MRI is used by NICE criteria that depend on the chance of carrying a gene. BRCA1, BRCA2 and PALB2 carriers enter the very high risk programme: MRI yearly from 25, with mammogram from 40.
+NICE is updating its family history guideline. The date was not known in December 2026.
+### Medicines
+| Woman | Option |
+| Before menopause | Tamoxifen for 5 years |
+| After menopause | Anastrozole for 5 years; or raloxifene or tamoxifen |
+Offer in high risk. Consider in moderate risk. Medicines lower the chance of cancer by about a third to a half. They have not been proven to lengthen life. Avoid tamoxifen with past clots or womb cancer, and stop before pregnancy. Check bones with anastrozole.
+### Surgery
+Discuss risk-reducing mastectomy in high risk women after full counselling. UKCGG advises 5-year, 10-year and lifetime figures. CanRisk gives these.
+### Everyone
+Less alcohol, healthy weight, exercise, breast awareness. Give balanced advice on the pill and HRT, using the person’s risk group.
+## G
+- Use numbers out of 100, over 10 years and for life. Show those who stay well.
+- “Your chance is higher than average. It is still more likely that you will not get breast cancer” is true for most moderate-risk women.
+- Low risk is good news. Give a clear letter with reasons to come back.
+- Relatives may disagree about testing. Offer letters they can share.
+- Include men. They can carry and pass on variants.
+- Trans and non-binary people: ask about breast tissue, surgery and hormones, and screen by anatomy.
+## P
+- Offer testing before pregnancy if results would change choices.
+- Pause MRI and tamoxifen in pregnancy. Report any lump at once.
+- PGT-M is available for BRCA1, BRCA2 and others.
+## Q
+? A well woman of 38 has a living mother who had breast cancer at 39. Whom do you test?
+= The mother, under R208.
+? The mother’s test is clear. Is the daughter at population risk?
+= No. Use CanRisk to set her group.
+? A woman tests negative for her sister’s known BRCA2 variant. What is her risk?
+= Close to population, if the other side of the family is clear.
+? Family with breast cancer at 29 and a child with sarcoma. Which gene?
+= TP53. Use R216, and avoid radiotherapy where there is a good alternative.
+? Which medicine suits a high-risk woman of 58 with a past leg clot?
+= Anastrozole, after a bone check, rather than tamoxifen or raloxifene.
+## W
+- Lump or nipple change: two-week referral.
+- Do not test a well relative and call it “all clear” when the affected person was not tested.
+- Ovarian cancer in the family changes the plan, even if there is only one case.
+## S
+Breast Cancer Now, Prevent Breast Cancer, BRCA Umbrella, NHS Jewish BRCA Testing Programme (check if open).
+## R
+- [UKCGG and ABS: using CanRisk](https://doi.org/10.1038/s41416-024-02733-4)
+- [NICE CG164](https://www.nice.org.uk/guidance/cg164)
+- [Frost 2026: NICE criteria and BOADICEA](https://doi.org/10.1038/s41416-026-03547-2)
+- [Bethge 2026: polygenic score in CanRisk](https://doi.org/10.1016/j.clbc.2026.11.010)
+
+@approach-family-history-of-bowel-cancer
+## K
+- Test the tumour first. Mismatch repair (MMR) testing of any bowel cancer in the family is the best single step.
+- Lynch syndrome is the commonest gene cause, at about 3% of bowel cancers.
+- Ask about polyps: how many, what type and at what age.
+- Ask about womb, ovary, stomach, ureter, skin and brain cancer too.
+- No gene and moderate risk: one colonoscopy at 55. High risk: every 5 years from 40 to 75.
+- Symptoms go to the urgent pathway, whatever the risk group.
+## B
+About 1 in 15 men and 1 in 18 women in the UK get bowel cancer. About 1 in 4 people with bowel cancer has an affected relative, but only about 5% have a high-risk gene.
+## T
+| Route | Genes |
+| Few polyps, fast change | MLH1, MSH2, MSH6, PMS2, EPCAM |
+| Many adenomas | APC, MUTYH, NTHL1, POLE, POLD1, AXIN2, MSH3 |
+| Hamartomas | STK11, SMAD4, BMPR1A, PTEN |
+| Mixed polyps | GREM1 (Ashkenazi Jewish duplication) |
+| Serrated polyps | Usually no gene; RNF43 rarely |
+APC p.Ile1307Lys is a weak risk variant found mainly in Ashkenazi Jewish people. It does not cause polyposis. Follow UKCGG advice for this variant, not FAP care.
+## H
+- Each cancer: site (right or left), age, tumour test, survival.
+- Polyps: number over life, type, copies of reports.
+- Stopping of colonoscopy, bowel removed, stoma: why?
+- Womb cancer under 60, ovary, stomach, bile duct, ureter, sebaceous skin lumps, brain tumour.
+- Children in the family with bowel cancer, brain tumour or café-au-lait patches (CMMRD).
+- Related parents: MUTYH.
+- Own bowel: bleeding, change of habit, weight loss.
+- Colitis, smoking, weight, aspirin use.
+## E
+| Sign | Gene |
+| Dark spots on lips | STK11 |
+| Skin cysts, jaw bumps, missing teeth | APC |
+| Dark flat spots on the retina (CHRPE) | APC |
+| Large head, skin bumps | PTEN |
+| Sebaceous growths | Lynch (Muir-Torre) |
+| Nosebleeds, red spots | SMAD4 |
+| Hard belly lump | Desmoid: APC |
+## I
+### Tumour
+- Immunohistochemistry for four MMR proteins, or microsatellite testing. NICE advises this for all bowel cancers.
+- Loss of MLH1 and PMS2: test BRAF V600E and MLH1 promoter methylation. If present, usually a chance event.
+- Loss of MSH2, MSH6 or PMS2 alone: go to germline testing.
+- Old tissue blocks can still be tested.
+### Germline
+- R210 for Lynch syndrome: MMR-deficient tumour, or family meeting the modified Amsterdam criteria.
+- R211 for polyposis: 5 or more adenomas with bowel cancer, 5 or more under 40, 10 or more under 60, or 20 or more from 60. It also covers early onset bowel cancer by criteria.
+- Test an affected person first.
+## V
+| Pattern | Likely |
+| Bowel and womb, three relatives, two generations | Lynch |
+| Hundreds of polyps by 20 | FAP |
+| 10 to 100 polyps, parents clear | MUTYH, attenuated APC |
+| One young case, normal tumour MMR | Often no gene |
+| Several older cases, normal MMR | “Familial type X”; no known gene |
+## X
+### Risk without a gene (BSG, ACPGBI and UKCGG)
+| Family | Group | Plan |
+| 3 or more affected, first-degree to each other, across generations | High | Colonoscopy every 5 years, 40 to 75 |
+| 1 first-degree under 50, or 2 first-degree at any age | Moderate | One colonoscopy at 55 |
+| All others | Average | National screening |
+After the colonoscopy at 55, follow polyp rules, then national screening.
+### Lifetime risk, about
+| Family | Risk |
+| None | 1 in 15 to 18 |
+| One parent over 60 | 1 in 12 |
+| One parent under 45 | 1 in 6 to 10 |
+| High group | 1 in 5 or more |
+These come from older data. They are guides.
+### Worked example: is this Lynch syndrome?
+A man had bowel cancer at 44. Prior chance of Lynch is about 10%. The tumour has normal MMR staining. Staining misses about 6% of Lynch tumours, and is normal in about 85% of others.
+| Step | Lynch | Not Lynch |
+| Prior | 0.10 | 0.90 |
+| Normal staining | 0.06 | 0.85 |
+| Joint | 0.006 | 0.765 |
+Chance left: under 1%.
+## D
+- Shared diet, smoking and chance.
+- Inflammatory bowel disease.
+- Past pelvic radiotherapy.
+- Wrong site: ovary, womb or “stomach” cancer.
+- Diverticular disease reported as cancer.
+## N
+Most bowel cancers grow from polyps over about 10 years. In Lynch syndrome this is faster, at 1 to 3 years in some. Removing polyps prevents cancer. Colonoscopy still misses a few, so symptoms between tests matter.
+## M
+- Agree the group and write it down. Tell the GP, the endoscopy unit and the person.
+- National screening uses FIT every 2 years from 50 to 74 in England.
+- No gene and moderate or high risk: plan as above. Do not repeat colonoscopy more often “to be safe”: bleeding and perforation occur in about 1 in 1,000 to 2,000.
+- Lynch, FAP, MUTYH and others: use their own chapters.
+- Aspirin is advised in Lynch syndrome. It is not routine for people with only a family history; discuss with the GP.
+- Weight, smoking, alcohol, processed meat and activity all matter.
+- Offer testing for H. pylori in Lynch syndrome by local policy.
+### If no sample can be tested
+Use the family pattern. If Amsterdam criteria are met, R210 in the best available person may be allowed. Record that a negative test in a well person is not conclusive.
+## G
+- Low risk: “You can join national screening. You do not need extra tests.” Explain why extra colonoscopy does more harm than good here.
+- Ask permission to seek relatives’ records. Death certificates and registry data help.
+- Explain why the tumour of a relative who has died could protect the living.
+- Do not test children for Lynch syndrome. Do offer APC testing from about 10 to 12, or earlier with symptoms.
+## P
+- PGT-M and prenatal testing are available for known variants, though few use them.
+- If both partners have a history suggesting Lynch, or are related, discuss CMMRD.
+- Plan surveillance around pregnancy. Report bleeding; do not assume piles.
+## Q
+? A woman of 40 has a father with bowel cancer at 48. No tumour sample. What group?
+= Moderate. One colonoscopy at 55, after trying to get his tumour tested.
+? Her aunt had womb cancer at 50. Does this change anything?
+= Yes. Lynch syndrome becomes more likely. Test either tumour.
+? Tumour lacks MLH1 and PMS2, and has BRAF V600E. Next?
+= Usually sporadic. No germline test, unless the person is young or the family history is strong.
+? A man of 52 has 14 adenomas. Which code?
+= R211.
+? Three relatives over two generations, MMR normal. What plan?
+= High familial risk: colonoscopy every 5 years from 40 to 75.
+## W
+- Bleeding, weight loss, anaemia or change of habit: FIT and urgent referral, not routine genetics.
+- A “negative FIT” does not replace planned colonoscopy in high-risk groups.
+- Do not use Amsterdam criteria alone. They miss many Lynch families.
+## S
+Bowel Cancer UK, Lynch Syndrome UK, Polyposis Registry (St Mark’s).
+## R
+- [Monahan 2020: BSG, ACPGBI and UKCGG guideline](https://doi.org/10.1136/gutjnl-2019-319915)
+- [UKCGG guidelines](https://www.ukcgg.org/)
+
+@approach-possible-marfan-syndrome
+## K
+- The question is: is there an aortic risk?
+- Three key steps: examine and score, echo with a Z score, and slit lamp.
+- Tall and slim with a normal echo and eyes is usually just tall and slim.
+- Children may not show signs yet. Repeat the echo until growth ends.
+- Think of the look-alikes, above all Loeys-Dietz, vascular EDS and homocystinuria.
+- Chest or back pain with sudden onset is a dissection until proved otherwise.
+## B
+Marfan syndrome affects about 1 in 5,000. Many more people are referred than have it. About 1 in 4 cases is new, so a clear family history is not needed.
+## T
+| Gene | Condition |
+| FBN1 | Marfan; also lens-only, stiff skin, short stature forms |
+| TGFBR1, TGFBR2, SMAD3, TGFB2, TGFB3 | Loeys-Dietz |
+| COL3A1 | Vascular EDS |
+| ACTA2, MYH11, MYLK, PRKG1, LOX | Aortic disease with few outer signs |
+| FBN2 | Beals (contractural arachnodactyly) |
+| CBS | Homocystinuria |
+| SKI | Shprintzen-Goldberg |
+| BGN, FLNA | X-linked |
+A normal look does not exclude aortic gene disease.
+## H
+- Eyes: glasses, sudden change, lens or retina surgery.
+- Chest: pain, collapsed lung, breathlessness, heart beats.
+- Joints, back pain, hernias, dental crowding.
+- Bruising, bowel or womb rupture (vascular EDS).
+- Learning, clots.
+- Pregnancy and birth problems.
+- Family: heights, sudden deaths under 60, “heart attack” in a slim young adult, aortic surgery, lens problems. Get post-mortem reports.
+- Sport and job.
+## E
+### How to check each sign
+| Sign | Method | Points |
+| Wrist sign | Wrap thumb and little finger round the other wrist; the thumb covers the whole nail of the little finger | 1 |
+| Thumb sign | Fold thumb into a fist; the whole end bone shows past the palm edge | 1 |
+| Both signs | Both present | 3 in total |
+| Breastbone out (carinatum) | Look from the side | 2 |
+| Breastbone in, or uneven chest | Look from the side and below | 1 |
+| Hindfoot deformity | From behind: heel tilts outwards, inner ankle drops and rolls in, front of foot turns out | 2 |
+| Flat foot only | Arch flat when standing | 1 |
+| Span and trunk | Span ÷ height over 1.05 and short trunk ratio (0.85 or less), with no bad curve | 1 |
+| Spine | Curve of 20 degrees, or rounded upper back | 1 |
+| Elbow | Will not straighten beyond 170 degrees | 1 |
+| Face | Three of: long head, sunken eyes, down-slanting eyes, flat cheeks, small jaw | 1 |
+| Skin | Stretch marks not due to weight or pregnancy | 1 |
+| Short sight | More than 3 dioptres | 1 |
+| Mitral valve prolapse | Echo | 1 |
+| Collapsed lung | History | 2 |
+| Dura or hip socket (scan) | Only if imaged for a reason | 2 each |
+A score of 7 or more out of 20 is positive.
+### Look also for
+Split uvula, wide-set eyes, thin see-through skin, crumpled ears, blue sclera, very loose or stiff joints.
+## I
+- Echo: aortic root at the sinuses, with Z score for age, sex and size. Use the same calculator each time.
+- Slit lamp with wide pupils, by an ophthalmologist.
+- R125 if criteria are met: for example, a dilated root under 50, a score of 7 or more, dissection, or a strong family history. Check the directory wording.
+- Homocysteine if the lens is displaced and there is no FBN1 variant, or learning or clots.
+- MRI or CT head to pelvis if Loeys-Dietz or vascular EDS is likely.
+- Do not scan the spine or hips just to gain points.
+## V
+### Diagnosing Marfan syndrome (revised Ghent, 2010)
+| Family history | You need |
+| None | Root Z of 2 or more, plus one of: lens dislocation, FBN1 variant, score of 7 or more |
+| None | Or lens dislocation plus an FBN1 variant known to cause aortic disease |
+| Affected relative | Any one: lens dislocation, score of 7 or more, or root Z of 2 or more over age 20 (3 or more under 20) |
+[Read the revised Ghent criteria](https://doi.org/10.1136/jmg.2009.072785)
+### If criteria are not met
+| Finding | Call it |
+| Lens dislocation, no aortic change | Ectopia lentis syndrome; keep checking the aorta |
+| Score 5 or more, root normal | MASS phenotype |
+| Mitral prolapse, score under 5 | Mitral valve prolapse syndrome |
+Do not use the last two labels under 20. Follow up instead.
+## X
+### Which children have it?
+A 2026 Belgian study tested 129 children with suspected Marfan syndrome. Half (64) had an FBN1 variant. The best clues were:
+- hindfoot deformity
+- lens dislocation (41% against 0%)
+- aortic disease in the family
+- root Z score of 2 or more
+- tall height and long arm span.
+About 61% of those with the variant met the clinical criteria when seen. So 39% did not yet. Children were chosen for testing, so these figures do not apply to every tall child.
+### Worked example
+A boy of 12 has a Marfan father with a known FBN1 variant. Prior 1 in 2. His echo, eyes and score are normal. If 40% of carriers of his age show no criteria: 0.5 × 0.4 ÷ (0.5 × 0.4 + 0.5 × 1) = 29%. Normal findings do not exclude it. Test the variant.
+## D
+| Condition | Tells it apart |
+| Loeys-Dietz | Wide-set eyes, split uvula, twisted arteries, allergy; tears at smaller size |
+| Vascular EDS | Thin skin, bruises, small joints loose; root often normal |
+| Homocystinuria | Lens down, stiff joints, clots, learning |
+| Beals | Bent fingers from birth, crumpled ears |
+| Stickler | Flat face, cleft, short sight, deafness |
+| ADAMTSL4 | Lens only, recessive |
+| 47,XXY | Tall, small testes |
+| Sotos | Large head, learning |
+| Hypermobility | Very loose; normal eyes and aorta |
+## N
+With modern care, people with Marfan syndrome can live close to a normal life span. The root grows about 0.5 to 1 mm a year in adults. Growth over 3 mm a year is a warning. Most sudden deaths follow dissection, often in those who did not know.
+## M
+### When Marfan syndrome is confirmed
+- Echo at diagnosis, 6 months, then yearly if stable.
+- Beta blocker, angiotensin receptor blocker, or both.
+- Surgery at a root of about 50 mm, or 45 mm with extra risks.
+- Avoid heavy lifting to strain and contact sport. Encourage gentle activity.
+- Avoid fluoroquinolone antibiotics if there is another choice.
+- Eye and spine review.
+### When it is not clear
+| Person | Plan |
+| Child, some signs, normal echo | Repeat every 1 to 2 years until growth ends |
+| Adult, low score, normal echo and eyes | Discharge with safety advice |
+| Adult, dilated root, no gene | Yearly echo; screen first-degree relatives |
+## G
+- Say what you found and what you did not.
+- “Being tall is not a disease. Your heart and eyes are normal today.”
+- 1 in 2 for children of an affected person. Severity varies within a family.
+- If a new variant is found in a child, test parents clinically and by DNA.
+- An uncertain FBN1 variant should not be used to diagnose or to clear relatives.
+- Discuss insurance, pilots, armed forces and elite sport.
+## P
+- Root over 45 mm: advise against pregnancy before surgery. For 40 to 45 mm, weigh other risks with the team.
+- Before pregnancy: image the whole aorta; stop angiotensin blockers.
+- Beta blocker, monthly or trimester echo, and a delivery plan.
+- Dissection risk is highest in the third trimester and first weeks after birth.
+- Prenatal test or PGT-M for a known variant.
+## Q
+? A girl of 14 is tall, with a score of 5, root Z of 1.2 and normal eyes. No family history. What now?
+= Does not meet criteria. Repeat the echo until growth ends.
+? A man has lens dislocation, but a normal aorta and score of 3. Is it Marfan syndrome?
+= Only if an FBN1 variant known to cause aortic disease is found. Check homocysteine and ADAMTSL4 too.
+? How do you check hindfoot deformity?
+= Look from behind while standing. The heel tilts out and the inner ankle drops, with the forefoot turned out.
+? A slim man of 32 has tearing back pain. The ECG is normal. What next?
+= CT aortogram now.
+? Root Z of 2.5 in a man of 25 whose sister has Marfan syndrome. Diagnosis?
+= Marfan syndrome, by the family rule.
+## W
+- Sudden severe chest, neck, back or belly pain: emergency CT.
+- Sudden visual change: lens or retina, same day.
+- A split uvula or twisted arteries: use lower size limits for surgery.
+## S
+Marfan Trust, Ehlers-Danlos Support UK, Aortic Dissection Awareness UK.
+## R
+- [Loeys 2010: revised Ghent criteria](https://doi.org/10.1136/jmg.2009.072785)
+- [Tyvaert 2026: red flags in children](https://doi.org/10.1136/archdischild-2026-330318)
+- [GeneReviews: Marfan syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1335/)
+
+@approach-sudden-unexplained-death
+## K
+- Two jobs: find out why, and keep relatives safe.
+- Secure DNA: blood in EDTA, or frozen spleen, at the post-mortem. Without it, the answer may be lost.
+- Get an expert heart pathology opinion.
+- See first-degree relatives soon. ECG, exercise test and echo come before gene panels.
+- An uncertain variant must not be used to clear or to alarm relatives.
+- This is a bereaved family. Go at their pace.
+## B
+In the UK about 12 or more people under 35 die each week from an undiagnosed heart condition, by charity estimates. When the post-mortem finds a normal heart, the term is sudden arrhythmic death syndrome (SADS).
+### Words
+| Term | Meaning |
+| Sudden cardiac death | Within an hour of symptoms, or within 24 hours of being seen well |
+| Autopsy-negative | Heart normal, toxicology clear |
+| SIDS | Under 1 year, unexplained after full review |
+| SUDEP | Sudden death in a person with epilepsy |
+## T
+| Heart at post-mortem | Main genes |
+| Normal | KCNQ1, KCNH2, SCN5A, RYR2, CASQ2, CALM1 to 3 |
+| Thick | MYBPC3, MYH7, TNNT2; check GLA, PRKAG2 |
+| Scarred or fatty | PKP2, DSP, DSG2, DSC2, TMEM43, FLNC, PLN |
+| Large and thin | TTN, LMNA, RBM20 |
+| Torn aorta | FBN1, COL3A1, TGFBR1 and 2 |
+| Inflamed | DSP can look like myocarditis |
+TNNT2 can kill with little thickening. FLNC and DSP can show scar that is easy to miss.
+## H
+### The person who died
+- What were they doing? What was seen: colour, sounds, fits?
+- Fever, new medicine, drugs, alcohol, energy drinks, low potassium.
+- Past faints, fits, near drowning, chest pain.
+- “Epilepsy” that began with exercise or startle.
+- Old ECGs, smartwatch data, sport screening, school medicals.
+### The family
+Sudden death, cot death, drowning, single-car crash, epilepsy, deafness, pacemakers, muscle disease, transplants. Include related parents.
+| Trigger | Think of |
+| Swimming, running | KCNQ1, RYR2 |
+| Alarm, phone, shock; after birth | KCNH2 |
+| Sleep, fever | SCN5A (Brugada or long QT 3) |
+| Emotion, play in a child | CPVT |
+| During sport, collapse | HCM, ARVC, odd coronary artery |
+| Sauna, fasting, vomiting | Any, through low potassium |
+## E
+Relatives: height, skin, palms (thick skin with woolly hair: DSP, JUP), muscle strength, murmur, pulse, blood pressure. Look for signs of Marfan syndrome and lipid deposits.
+## I
+### After the death
+- Speak with the coroner’s officer early (procurator fiscal in Scotland). Ask for tissue and consent rules.
+- Heart sent whole to a specialist centre.
+- Toxicology.
+- Store DNA: EDTA blood, spleen, liver or muscle, frozen. Fixed blocks give poor DNA.
+- R138 when criteria are met. Under 18, check R441.
+- Interpret with a clinical cardiologist and a pathologist.
+### Relatives
+| Step | Test |
+| First visit | History, ECG with high chest leads, echo |
+| Same period | Exercise test, 24-hour monitor or longer |
+| If unclear | Ajmaline test, heart MRI, signal-averaged ECG |
+| Older adults | Coronary disease tests, lipids |
+Do not run a wide panel in a well relative if the person who died was not tested and the relative has no findings.
+## V
+### What do tests find?
+| Method | Yield, about |
+| Gene testing after death, ages 1 to 50 (2026 review) | 19% |
+| Clinical review of relatives | 25 to 40% |
+| Both together | Up to 50% in some centres |
+The 2026 review pooled 66 studies and 4,452 cases. Yield was higher in younger people. Older studies reported higher yields, probably because they called variants harmful more easily.
+## X
+### Risk to relatives
+If a cause is found and is dominant, each first-degree relative has a 1 in 2 chance of the variant. RYR2 and calmodulin variants are often new in children.
+### Worked example: what does a normal check mean?
+A man’s brother died at 24 with a normal heart. Suppose a 40% chance that an inherited cause exists, and that it is dominant.
+- Prior that the man carries it: 0.40 × 1/2 = 20%.
+- Full tests are normal. They pick up about 60% of adult carriers.
+- After: 0.20 × 0.40 ÷ (0.20 × 0.40 + 0.80) = 9%.
+Risk of an event in someone with normal tests is far lower still. This supports discharge for many adults, with advice to return if symptoms start.
+### Children
+Repeat review every 2 to 5 years, or as local policy says, until growth ends, because signs may appear later.
+## D
+- Coronary artery disease, above all over 35. Check for familial hypercholesterolaemia.
+- Myocarditis.
+- Odd origin of a coronary artery.
+- Lung clot, brain bleed, asthma, anaphylaxis.
+- Epilepsy (SUDEP); some have SCN1A or KCNQ1 variants.
+- Drugs, choking, suicide.
+- Infant: infection, fatty acid disorder, unsafe sleep, inflicted injury.
+## N
+Families without a diagnosis have a low rate of later events after a full normal review. Grief, guilt, anxiety and sleep problems are common and can last for years. Early expert support helps.
+## M
+- First contact within weeks. Name one lead person.
+- Until reviewed: advise relatives with faints to stop hard exercise and seek urgent care. Others can carry on normally, using judgement.
+- Treat by cause: beta blocker, drug avoidance lists, ICD, lifestyle.
+- Fever plan for possible Brugada syndrome.
+- Teach resuscitation. Suggest where the nearest defibrillator is.
+- Offer bereavement support from Cardiac Risk in the Young or the British Heart Foundation.
+- Hold a joint clinic: cardiology, genetics, specialist nurse, psychology.
+### Survivors of cardiac arrest
+Same approach, with the person as the main source of answers. Add coronary imaging, MRI, drug testing and genetics.
+## G
+- Begin with the person who died. Use their name.
+- “We may find the reason, and we may not. Both can help us keep the family safe.”
+- Explain the post-mortem in plain words. Offer to go through the report line by line.
+- A predictive test needs a clearly harmful variant. Check it at least every few years, as classification may change.
+- Test children for a known variant when it changes care, for example in long QT or CPVT from birth.
+- Do not assume that parents accept genetic guilt well. Say: “No one could have known.”
+- Discuss insurance and work before predictive tests.
+## P
+- Known variant: discuss newborn ECG, cord blood test and drug plan.
+- Long QT type 2: extra care for 9 months after birth.
+- PGT-M is available for clear, severe conditions.
+## Q
+? A boy of 14 dies while swimming. The post-mortem is normal. Which two genes lead your list?
+= KCNQ1 and RYR2.
+? The coroner has only fixed tissue. Why is that a problem?
+= DNA is broken up. Ask for frozen spleen or EDTA blood, or test the parents and siblings clinically.
+? A panel shows an uncertain SCN5A variant. Can you test his sister for it?
+= Not to predict her risk. Offer clinical tests, and only use family testing for research or classification.
+? A father’s echo shows mild thickening. What next?
+= Assess for hypertrophic cardiomyopathy, look again at the pathology, and test the son’s DNA.
+? A woman died in her sleep aged 28 with a fever. What test for relatives?
+= ECG with high leads, and consider ajmaline.
+## W
+- Relative who faints on exercise: stop sport, see within days.
+- Do not let the only sample be destroyed. Call before the funeral.
+- A normal resting ECG does not exclude CPVT.
+## S
+Cardiac Risk in the Young (CRY), SADS UK, British Heart Foundation, Lullaby Trust.
+## R
+- [Fukushima 2026: gene testing after sudden death](https://doi.org/10.1016/j.gim.2026.102714)
+- [ESC 2022: ventricular arrhythmia and sudden death](https://doi.org/10.1093/eurheartj/ehac262)
+
+@approach-floppy-infant
+## K
+- First question: is the baby weak, or only low in tone?
+- Alert, weak, no reflexes: nerve or muscle. Drowsy, with fair power and brisk reflexes: brain.
+- SMA is an emergency. Send SMN1 the same day.
+- Shake the mother’s hand: she may have myotonic dystrophy.
+- Rapid genome tests can miss SMA, myotonic dystrophy and Prader-Willi syndrome. Ask for each by name.
+- Treat the treatable: sepsis, low glucose, Pompe disease, myasthenia, metabolic disease.
+## B
+Low tone is a sign, not a diagnosis. Brain causes make up about 60 to 80%. Lack of oxygen, infection and prematurity are common and must be excluded first. Genetic causes account for around half of those that last beyond the first days.
+## T
+| Level | Examples | Key genes |
+| Brain | Down, Prader-Willi, malformation, Zellweger | Chromosome 21, 15q11 to 13, PEX genes |
+| Spinal cord nerve cells | SMA; SMARD1 | SMN1; IGHMBP2 |
+| Nerve | Severe neuropathy | MPZ, PMP22, EGR2 |
+| Nerve to muscle junction | Myasthenic syndromes | CHRNE, RAPSN, DOK7, COLQ |
+| Muscle | Congenital myopathy, dystrophy, DM1, Pompe | RYR1, MTM1, NEB, ACTA1, LAMA2, DMPK, GAA |
+## H
+### Pregnancy and birth
+- Movements: when first felt, strong or weak?
+- Extra fluid round the baby: poor swallowing.
+- Breech, small baby, long labour, Apgar, cord gas.
+- Mother’s drugs: opioids, magnesium, benzodiazepines, SSRIs.
+### Baby
+Feeding, choking, cry, breathing, seizures. Getting better, the same or worse? Worse over days suggests metabolic disease or SMA.
+### Family
+- Mother: slow hand release, tired face, cataract, myasthenia.
+- Losses, stillbirth, infant death, related parents.
+- Boys only: MTM1.
+## E
+### How to test tone
+| Test | Floppy result |
+| Pull to sit | Head falls right back |
+| Hold under the arms | Slips through your hands |
+| Hold face down | Hangs like an inverted U |
+| Lying | Frog legs, arms by the head |
+### Is there weakness?
+Can the baby lift arms and legs off the bed when upset? If not, the baby is weak.
+| Sign | Brain | Nerve or muscle |
+| Alertness | Reduced | Normal |
+| Power against gravity | Fair | Poor |
+| Reflexes | Normal or brisk | Low or absent |
+| Fists, scissoring | May be present | No |
+| Seizures, odd features | More often | Less often |
+### Look closely
+- Tongue: fine ripples (SMA). Large (Pompe, Down).
+- Face: tented upper lip, no expression (DM1, myopathy).
+- Eyes: droop, do not move (myasthenia, MTM1, RYR1).
+- Chest: bell shape with belly breathing (SMA).
+- Joints: contractures or club feet mean weakness before birth.
+- Genitals: small, undescended testes (Prader-Willi).
+- Heart, liver, spleen, skin, nipples.
+## I
+### First hours
+Sepsis screen, glucose, gas, lactate, ammonia, calcium, magnesium, thyroid, blood count. Head ultrasound or MRI.
+### Same day if weak
+| Test | For |
+| SMN1 dosage: R70 (or R472 for treatment) | SMA |
+| DMPK repeat: R72 | DM1 |
+| GAA dried spot; chest X-ray, ECG | Pompe |
+| CK after day 3 | Over 1,000: dystrophy |
+### Same day if brain type
+| Test | For |
+| 15q methylation: R48 | Prader-Willi |
+| Rapid trisomy test and array | Down; deletions |
+| Very long chain fatty acids | Zellweger |
+| Acylcarnitines, organic acids, transferrin | Metabolic; CDG |
+### Broad test
+R14 if acutely ill, or R69 for a floppy infant. Check with the laboratory whether it reports SMN1, and send the single tests anyway.
+### Later, if no answer
+Nerve and muscle electrical tests, muscle MRI or ultrasound, muscle biopsy, genome review.
+### A trap
+CK is raised after birth for a few days, and after seizures. SMN1 sequencing finds only the 5% of patients who have a small variant on one copy; dosage finds the rest.
+## V
+| Picture | Likely |
+| Well for weeks, then weak, tongue ripples | SMA type 1 |
+| Weak at birth, club feet, ventilated, mother with grip | Congenital DM1 |
+| Tube fed, very sleepy, improves by weeks | Prader-Willi |
+| Long thin boy, ventilated, eyes do not move | MTM1 |
+| Apnoea with fever, droopy lids, varies | Myasthenic syndrome |
+| Contractures, CK in thousands, white matter change | LAMA2 |
+| High forehead, large soft spot, seizures | Zellweger |
+| Large heart and tongue | Pompe |
+| Joints loose, hips out, normal mind | EDS, kyphoscoliotic type |
+## X
+### SMA sums
+About 1 in 50 people carry one SMN1 copy only. Birth frequency is about 1 in 10,000. About 95% of affected babies have no copy of exon 7 on either chromosome. About 2 to 5% of carriers have two copies on one side, which a dosage test misses.
+### Recurrence
+| Cause | Sibling risk |
+| SMA, most myopathies, Zellweger | 1 in 4 |
+| Prader-Willi, deletion or disomy | Under 1% |
+| Prader-Willi, imprinting centre deletion | Up to 1 in 2 |
+| DM1 from mother | 1 in 2 inherit |
+| MTM1, mother a carrier | 1 in 2 boys |
+| ACTA1, new dominant | About 1%, more with mosaicism |
+### Worked example
+A floppy newborn is alert, with weak arms and absent reflexes. Say SMA 40%, DM1 5%, others 55%. SMN1 exon 7 dosage shows two copies. It misses about 5% of SMA. SMA chance left: 0.40 × 0.05 ÷ (0.40 × 0.05 + 0.60) = 3%. If the signs are typical, ask for SMN1 sequencing.
+## D
+Not genetic:
+- lack of oxygen at birth
+- sepsis, meningitis, congenital CMV
+- low glucose, sodium, calcium or thyroid
+- drugs given to the mother
+- spinal cord injury at birth: watch for a level
+- infant botulism: constipation, big pupils, from 2 weeks
+- mother with autoimmune myasthenia: temporary.
+“Benign” low tone with loose joints is a label for hindsight, after normal power, reflexes, CK and progress.
+## N
+Depends on cause. Treated SMA is now very different from the past, above all if treatment begins before symptoms. Babies with Prader-Willi syndrome become stronger, then face hunger from early childhood. Congenital DM1 babies who leave the ventilator often walk, but have learning disability.
+## M
+### Emergencies with treatment
+| Condition | Treatment |
+| SMA | Gene therapy, nusinersen or risdiplam: call the centre the same day |
+| Pompe | Enzyme within days |
+| Myasthenic syndrome | Drug depends on gene; pyridostigmine can worsen DOK7 and COLQ |
+| Vitamin B6 or biotin disorders | Trial while tests run |
+| Urea cycle, organic acids | Emergency plan |
+### For all
+- Breathing: cough support, plan for illness. Decide together about ventilation.
+- Feeding: safe swallow check, tube.
+- Position, splints, hip and spine review.
+- Anaesthetic alert: RYR1 and malignant hyperthermia; avoid suxamethonium in muscle disease.
+- Early palliative care input alongside active care.
+### SMA newborn screening
+An NHS evaluation began in parts of England in October 2026. Full coverage is planned by spring 2028. A baby may not have been screened, so never assume. Screening looks for the common deletion, so it misses about 5%.
+## G
+- News often comes fast. Sit down, use the baby’s name, give one or two facts at a time.
+- Explain why several tests were sent at once.
+- DM1: the mother may learn that she is affected too. Offer her own care, heart checks and time.
+- If the baby may die, store DNA, take photographs with consent, and consider a muscle and skin sample.
+- Return for a second talk within days, and a full genetics visit in 6 to 8 weeks.
+## P
+- Known cause: CVS or PGT-M.
+- Clues in pregnancy: few movements, too much fluid, club feet, thin ribs, high arms. Consider DM1, SMA type 0, Prader-Willi and myopathies.
+- Next baby at risk of SMA: test at birth or before, with treatment planned in week 1.
+## Q
+? A baby of 5 weeks is alert, breathes with the belly and has no reflexes. What do you send?
+= SMN1 dosage today, and call the SMA centre.
+? The rapid genome is normal in a weak baby whose mother has a weak grip. What is missing?
+= The DMPK repeat test.
+? A sleepy, floppy boy feeds by tube and has undescended testes. Which test?
+= 15q11 to 13 methylation.
+? CK is 900 on day 1 after a hard birth. Does this prove dystrophy?
+= No. Repeat after day 3 to 5.
+? A floppy girl has a drooping lid and apnoea with colds. What is a safe step?
+= Admit for monitoring, request myasthenic gene testing, and take specialist advice before pyridostigmine.
+## W
+- Belly breathing or a weak cry: high dependency care.
+- Weakness that gets worse each day: SMA, botulism or metabolic.
+- Do not say “he will grow out of it” before checking power and reflexes.
+## S
+SMA UK, Muscular Dystrophy UK, PWSA UK, Together for Short Lives.
+## R
+- [Cicala 2026: the floppy infant revisited](https://doi.org/10.1111/dmcn.70135)
+- [SMA newborn screening in England](https://www.gov.uk/government/publications/introduction-of-spinal-muscular-atrophy-sma-screening-in-england-frequently-asked-questions-faqs/introduction-of-spinal-muscular-atrophy-sma-screening-in-england-frequently-asked-questions-faqs)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

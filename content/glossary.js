@@ -315,6 +315,11 @@ bull’s eye macula; bull’s eye maculopathy = a ring of damage around the cent
 pseudodominance; pseudodominant = a recessive disease that seems to pass from parent to child, because the other parent is a carrier.
 small nuclear RNA; RNA genes; RNA gene = genes that make a working RNA instead of a protein. Exome tests usually miss them.
 stem cell transplant; transplant of stem cells = replacing the blood-forming cells, so that new cells can make a missing enzyme.
+inbreeding coefficient = the chance that a person has two identical copies of a gene, both from one shared ancestor. It is 1 in 16 for a child of first cousins.
+founder effect = a variant that is common in a group because the group descends from a small number of people.
+aortic root = the first part of the main artery, where it leaves the heart. It widens in Marfan syndrome.
+molecular autopsy = gene testing after death to look for a cause.
+frog-leg posture; frog legs = legs flopped outwards at rest. It is a sign of low tone in a baby.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
