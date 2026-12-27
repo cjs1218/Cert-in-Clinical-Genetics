@@ -221,6 +221,16 @@ peroxisome; peroxisomes = small parts of the cell that break down some fats and 
 very long chain fatty acids = fats that build up in the blood when peroxisomes do not work.
 dentinogenesis imperfecta = weak, grey or amber teeth that wear down easily.
 Wormian bones = small extra bones in the seams of the skull.
+chelation = medicine that removes extra iron or other metals from the body.
+hepcidin = a hormone that limits how much iron the gut absorbs.
+vitreous = the clear gel that fills the eye.
+retinal detachment = the light-sensitive layer lifts off the back of the eye. It needs same-day care.
+acrogeria = thin, wrinkled skin of the hands and feet that looks older than the person.
+nerve conduction = a test of how fast and how strongly nerves carry signals.
+supravalvular aortic stenosis; SVAS = narrowing of the main artery just above the heart valve.
+orchidometer = a string of beads of known size, used to measure testes.
+basement membrane = a thin supporting sheet under cells, such as the kidney filter.
+anterior lenticonus = a cone-shaped bulge at the front of the lens of the eye, typical of Alport syndrome.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
