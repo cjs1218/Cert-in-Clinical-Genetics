@@ -59,6 +59,7 @@ function home() {
     <div class="in"><h2>Choose an area</h2><ul class="tiles">${AREAS.map(a => `<li><a href="#${a.id === 'risk' ? 'risk' : 'area-' + a.id}">${pic(a.id, 120)}<b>${a.name}</b><span>${Math.round(areaMastery(a) * 100)}%</span></a></li>`).join('')}</ul><div class="two"><section><h2>Learn</h2><ul class="list">
       <li><a href="#topics"><b>All topics</b><span>${TOPICS.length} topics, ${SBA.length} questions, ${CASES.length} cases</span><i>${Math.round(mastery(SBA) * 100)}%</i></a></li>
       <li><a href="#reference"><b>Reference</b><span>${BOOK.length} conditions and clinic problems, each with a full chapter</span></a></li>
+      <li><a href="#papers"><b>Key papers</b><span>${PAPERLIST.length} recent studies, with findings, limits and exam use</span></a></li>
       <li><a href="#risk"><b>Pedigree risk sums</b><span>${RISK.length} types, with new numbers each time</span><i>${Math.round(riskMastery() * 100)}%</i></a></li>
       <li><a href="#curriculum"><b>Curriculum checklist</b><span>Find where each condition is covered</span></a></li>
       <li><a href="#europe"><b>European syllabus</b><span>All 24 groups of conditions for the ECMGG</span></a></li></ul></section>
@@ -96,6 +97,7 @@ function topicPage(id) {
     <dl>${t.points.map(p => `<dt>${p[0]}</dt><dd>${p[1]}</dd>`).join('')}</dl>
     <div class="trap"><p><b>Exam trap:</b> ${t.trap}</p></div>
     ${noteList(id, true)}
+    ${paperSec('topic-' + id)}
     <div class="row"><a class="btn pri" href="#practice-${id}">Practise ${plural(inTopic(id).length, 'question')}</a>${extra.map(e => `<a class="btn" href="#${e[0]}">${e[1]}</a>`).join('')}</div>
     ${noteList(id, false)}
     <div class="two">${t.codes.length ? `<section><h2>Tests on GeneRoute</h2><ul class="links">${t.codes.map(c => `<li><a href="${GR + c}" target="_blank" rel="noopener">${c}: criteria and genes</a></li>`).join('')}</ul></section>` : ''}
@@ -273,6 +275,13 @@ function risk(id) {
   $('#hint').onclick = () => note(p.hint); $('#show').onclick = () => { log(0); work(''); };
 }
 
+/* ---------- Key papers ---------- */
+const paperBox = x => `<details class="viva"><summary>${x.title}<span class="cite">${x.cite}</span></summary><dl><dt>Study</dt><dd>${x.design}</dd><dt>Found</dt><dd>${x.found}</dd><dt>Limits</dt><dd>${x.limits}</dd><dt>Use it</dt><dd>${x.use}</dd></dl><p><a href="https://doi.org/${x.doi}" target="_blank" rel="noopener">Read the paper</a></p></details>`;
+const paperSec = id => { const l = papersFor(id); return l.length ? `<section><h2>Recent key papers</h2>${l.map(paperBox).join('')}</section>` : ''; };
+function papersPage() {
+  page(`<h1>Key papers</h1><p>${PAPERLIST.length} studies and guidelines from peer-reviewed journals, 2023 to 2026. Each has what it found, its limits and how to use it in an answer.</p><p class="draft">Draft, waiting for clinician review. Summaries were written from the abstracts on 27 December 2026. Where a paper differs from UK guidance, follow the guidance.</p>${AREAS.filter(a => PAPERLIST.some(x => x.area === a.id)).map(a => `<h2>${a.name}</h2>${PAPERLIST.filter(x => x.area === a.id).map(paperBox).join('')}`).join('')}`);
+}
+
 /* ---------- Desk reference ---------- */
 const gene = b => `https://www.ncbi.nlm.nih.gov/books/NBK1116/?term=${encodeURIComponent(b.gene)}`;
 const codeList = cs => cs.length ? `<ul class="links">${cs.map(k => `<li><a href="${GR + k}" target="_blank" rel="noopener">${k}: ${CODE_NAMES[k]}</a></li>`).join('')}</ul>` : '';
@@ -282,7 +291,7 @@ function reference() {
     <label for="find"><b>Find a condition, gene, sign or R code</b></label><input type="text" id="find" autocomplete="off">
     <label for="pick"><b>Area</b></label><select id="pick"><option value="">All areas</option>${AREAS.filter(a => BOOK.some(b => b.area === a.id)).map(a => `<option value="${a.id}">${a.name}</option>`).join('')}</select><div id="found" aria-live="polite"></div>`);
   $('#find').value = refState.q; $('#pick').value = refState.a;
-  const row = b => `<li><a href="#ref-${b.id}"><b>${b.name}</b><span>${b.kind === 'c' ? b.genes : 'Look for: ' + b.think}</span></a></li>`;
+  const row = b => `<li><a href="#ref-${b.id}"><b>${b.name}</b><span>${b.kind === 'c' ? b.genes : 'Look for: ' + b.think}${b.deep ? ' <em class="deep">In depth</em>' : ''}</span></a></li>`;
   const draw = () => {
     const q = refState.q = $('#find').value.trim().toLowerCase(), a = refState.a = $('#pick').value, w = q.split(/\s+/).filter(Boolean);
     const text = b => Object.values(b).flat(2).join(' ').toLowerCase();
@@ -293,14 +302,15 @@ function reference() {
   };
   $('#find').oninput = draw; $('#pick').onchange = draw; draw();
 }
-const PARTS = { B: 'Background', H: 'History', E: 'Examination', C: 'Diagnostic criteria', I: 'Investigations', D: 'Differential diagnosis', N: 'Natural history', M: 'Management and surveillance', G: 'Genetic advice', P: 'Pregnancy and prenatal diagnosis', S: 'Support groups', W: 'Do not miss' };
-const partBody = x => { const l = x.split(' \u2022 '); return l.length > 1 ? `<ul>${l.map(y => `<li>${y}</li>`).join('')}</ul>` : `<p>${x}</p>`; };
+const PARTS = { K: 'Key points', B: 'Background', T: 'Molecular genetics', V: 'Genotype and phenotype', X: 'Risks in numbers', Q: 'Viva practice', R: 'Key references', H: 'History', E: 'Examination', C: 'Diagnostic criteria', I: 'Investigations', D: 'Differential diagnosis', N: 'Natural history', M: 'Management and surveillance', G: 'Genetic advice', P: 'Pregnancy and prenatal diagnosis', S: 'Support groups', W: 'Do not miss' };
+const partBody = x => { if (x[0] === '<') return x; const l = x.split(' \u2022 '); return l.length > 1 ? `<ul>${l.map(y => `<li>${y}</li>`).join('')}</ul>` : `<p>${x}</p>`; };
 function refPage(id) {
   const b = BOOK.find(x => x.id === id); if (!b) return reference();
   const t = topic(b.topic), rows = b.kind === 'c' ? [['Genes', b.genes], ['Inheritance', b.inh], ['Key features', b.key], ['Diagnosis', b.dx], ['Management', b.mx], ['Family and recurrence', b.fam]] : [['Ask about', b.ask], ['Look for', b.look], ['Think of', b.think], ['Tests', b.test], ['Do not miss', b.warn]];
   const dl = r => `<dl>${r.map(x => `<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join('')}</dl>`;
-  page(`<article class="ref"><p class="crumb"><a href="#reference">Reference</a></p><h1>${b.name}</h1><p class="draft">Draft, waiting for clinician review. Written 27 December 2026.${b.compared ? ` Key figures compared with GeNotes on ${b.compared}.` : ''}</p>
+  page(`<article class="ref"><p class="crumb"><a href="#reference">Reference</a></p><h1>${b.name}</h1><p class="draft">Draft, waiting for clinician review. Written 27 December 2026.${b.compared ? ` Key figures compared with GeNotes on ${b.compared}.` : ''}${b.deep ? ' In-depth chapter.' : ''}</p>
     ${b.full ? `${b.kind === 'c' ? dl(rows.slice(0, 3)) : ''}<div class="jump" role="group" aria-label="Jump to a section">${b.full.map(p => `<button data-to="s-${p[0]}">${PARTS[p[0]]}</button>`).join('')}</div>${b.full.map(p => `<section id="s-${p[0]}"${p[0] === 'W' ? ' class="trap"' : ''}><h2 tabindex="-1">${PARTS[p[0]]}</h2>${partBody(p[1])}</section>`).join('')}` : dl(rows)}
+    ${paperSec('ref-' + b.id)}
     ${b.upd.length ? `<section class="upd"><h2>Recent guidance</h2>${b.upd.map(u => `<p>${u[0]} <a href="${u[1]}" target="_blank" rel="noopener">${u[2]}</a></p>`).join('')}</section>` : ''}
     <div class="two">${b.codes.length ? `<section><h2>Tests</h2>${codeList(b.codes)}<p class="small">Codes match Test Directory v9.2, November 2026. GeneRoute shows the full criteria.</p></section>` : ''}
     <section><h2>Learn more</h2><ul class="links"><li><a href="#topic-${t.id}">Revise and practise: ${t.name}</a></li>${b.notes ? `<li><a href="https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/${b.notes}/" target="_blank" rel="noopener">GeNotes (NHS England)</a></li>` : ''}${b.gene ? `<li><a href="${gene(b)}" target="_blank" rel="noopener">Search GeneReviews</a></li>` : ''}${t.refs.filter(k => b.area === 'cancer' && /UKCGG/.test(REFS[k][0])).map(k => `<li>${src([k])}</li>`).join('')}</ul></section></div><p class="small">${report(b.name)}</p></article>`);
@@ -333,11 +343,11 @@ function about() {
 function route() {
   stopClock(); const h = location.hash.slice(1) || 'home', [a, ...r] = h.split('-'), id = r.join('-');
   if (h === 'main') return;
-  const V = { home, bayes: bayesPage, topics: topicsPage, curriculum, europe, exams, reference, ref: () => refPage(id), progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), paper: () => paper(id), risk: () => id ? risk(id) : riskList(),
+  const V = { home, papers: papersPage, bayes: bayesPage, topics: topicsPage, curriculum, europe, exams, reference, ref: () => refPage(id), progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), paper: () => paper(id), risk: () => id ? risk(id) : riskList(),
     daily: () => runSBA(dailySet(), { title: 'Daily five', daily: 1 }), mistakes: () => runSBA(shuffle(due()).slice(0, 15), { title: 'Mistakes', empty: 'Nothing is due today. Missed questions come back the next day.' }),
     practice: () => runSBA(shuffle(id === 'all' ? SBA : areaOf(id.slice(3)) && id.startsWith('in-') ? inArea(id.slice(3)) : inTopic(id)), { title: id === 'all' ? 'All topics' : id.startsWith('in-') ? (areaOf(id.slice(3)) || {}).name : (topic(id) || {}).name || 'Practice', empty: 'There are no questions here yet.' }) };
   (V[a] || home)(); scrollTo(0, 0);
-  const sec = ['risk', 'bayes'].includes(a) ? 'risk' : ['reference', 'ref'].includes(a) ? 'reference' : ['exams', 'mock', 'saq', 'paper', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'europe', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
+  const sec = ['risk', 'bayes'].includes(a) ? 'risk' : ['reference', 'ref', 'papers'].includes(a) ? 'reference' : ['exams', 'mock', 'saq', 'paper', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'europe', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
   document.querySelectorAll('nav a').forEach(n => n.getAttribute('href') === '#' + sec ? n.setAttribute('aria-current', 'page') : n.removeAttribute('aria-current'));
 }
 addEventListener('hashchange', () => { route(); main.focus({ preventScroll: true }); }); route();

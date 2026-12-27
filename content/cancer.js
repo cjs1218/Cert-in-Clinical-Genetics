@@ -71,7 +71,7 @@ const TOPICS = [
       ['Start with the tumour', 'All new colorectal and endometrial cancers should have mismatch repair testing by IHC or MSI.'],
       ['Read the IHC', 'MLH1 and PMS2 are lost together in MLH1 disease. MSH2 and MSH6 are lost together in MSH2 disease. Isolated MSH6 or PMS2 loss points to that gene.'],
       ['Exclude sporadic loss', 'MLH1 loss with a BRAF V600E variant or MLH1 promoter hypermethylation is usually sporadic.'],
-      ['Risks to 75', 'Colorectal: MLH1 46%, MSH2 43%, MSH6 15%. Endometrial: 43%, 57% and 46%. PMS2 carriers have lower risks.'],
+      ['Risks to 75', 'UKCGG figures. Colorectal (men, women): MLH1 56%, 48%; MSH2 56%, 43%; MSH6 16 to 17%. Endometrial: MLH1 37%, MSH2 44%, MSH6 46%. PMS2 risks are lower.'],
       ['Colonoscopy', 'Every two years, from 25 for MLH1 and MSH2, and from 35 for MSH6 and PMS2, until 75.'],
       ['Other measures', 'Aspirin 75 mg daily from 20 (MLH1, MSH2) or 30 (MSH6, PMS2), after H. pylori testing. Discuss hysterectomy with BSO for MLH1, MSH2 and MSH6, not before 35 to 40. For PMS2, discuss hysterectomy after the menopause.']
     ],
@@ -214,8 +214,8 @@ const SBA = [
     ['Biallelic germline variants in MUTYH', 'This causes adult polyposis, not childhood glioma with café-au-lait patches.'],
     ['A mosaic somatic variant in GNAS', 'McCune-Albright syndrome does not typically cause high-grade glioma.']], r: ['g_lynch'] },
   { id: 'lynch-5', t: 'lynch', q: 'Which gene carries a markedly raised endometrial cancer risk with a much lower colorectal risk than MLH1?', o: [
-    ['MSH6', 'Risks to 75 are about 46% for endometrial and 15% for colorectal cancer.'],
-    ['MSH2', 'MSH2 carries high risks of both, about 57% and 43%.'],
+    ['MSH6', 'Risks to 75 are about 46% for endometrial and 16 to 17% for colorectal cancer.'],
+    ['MSH2', 'MSH2 carries high risks of both, about 44% for endometrial and 43% for colorectal cancer in women.'],
     ['EPCAM', 'Deletions confined to EPCAM give a high colorectal risk and a lower endometrial risk.'],
     ['APC', 'APC causes polyposis, with very high colorectal cancer risk.'],
     ['CDH1', 'CDH1 is linked to diffuse gastric and lobular breast cancer.']], r: ['plsd'] },
@@ -394,7 +394,7 @@ const SAQ = [
   { id: 'saq-lynch', t: 'lynch', title: 'Mismatch repair loss at 46', stem: 'A 46-year-old woman has endometrial cancer. IHC shows loss of MSH6 only. Her father had bowel cancer at 63 and a paternal aunt had endometrial cancer at 58.', p: [
     ['What is the most likely gene involved, and why?', 2, ['MSH6', 'Isolated MSH6 loss: MSH6 needs MSH2 for stability, but MSH2 remains stable without MSH6']],
     ['Is BRAF or MLH1 methylation testing useful here? Explain.', 2, ['No', 'These tests look for a sporadic cause of MLH1 loss, and MLH1 is present']],
-    ['Give two ways the cancer risks for this gene differ from MLH1.', 2, ['Lower colorectal cancer risk (about 15% to 75)', 'Similar or higher endometrial risk (about 46% to 75), or later onset']],
+    ['Give two ways the cancer risks for this gene differ from MLH1.', 2, ['Lower colorectal cancer risk (about 16 to 17% by 75)', 'Similar or higher endometrial risk (about 46% by 75), or later onset']],
     ['The variant is confirmed. What colonoscopy advice would you give a carrier?', 2, ['Every two years', 'From 35 to 75']],
     ['Name two other risk-reducing measures to discuss with a female carrier.', 2, ['Aspirin 75 mg daily from 30, after H. pylori testing', 'Hysterectomy with bilateral salpingo-oophorectomy once family complete, not before 35 to 40']],
     ['Her brother and his partner both carry a variant in this gene. What is the reproductive risk?', 2, ['1 in 4 for each child', 'Constitutional mismatch repair deficiency, with childhood brain, blood and bowel cancers']]], r: ['msh6', 'plsd'] },

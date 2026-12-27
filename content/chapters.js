@@ -489,7 +489,7 @@ H Histology of every stomach cancer (diffuse or intestinal), lobular breast canc
 E Lips and palate. Otherwise normal.
 I R215. • Expert pathology. • Endoscopy with the Cambridge protocol: many random and targeted biopsies in a specialist centre.
 D Sporadic gastric cancer, H. pylori disease, GAPPS, Lynch syndrome and Li-Fraumeni syndrome.
-N Diffuse gastric cancer risk to 80 is about 30 to 40% in more recent studies, up to 70% in older studies of severe families, and lower when found by chance. Lobular breast cancer risk is about 40 to 55%, with a reported range of 23 to 68%. Tiny early cancer foci are found in most removed stomachs, but not all would progress.
+N Risk estimates have fallen. A 2024 JAMA study of 213 families gave a lifetime risk of advanced gastric cancer of 10% in men and 7% in women, rising to about 38% with three affected first-degree relatives. Other recent studies gave 30 to 40%, and older studies of severe families up to 70%. Breast cancer risk in women was 37% in the 2024 study, with a reported range of 23 to 68%. Tiny early cancer foci are found in most removed stomachs, but not all would progress.
 M Total gastrectomy is recommended between 20 and 30 in confirmed families, after careful preparation. • Yearly specialist endoscopy for those who defer. • Breast MRI in the very high risk programme from 30; mastectomy can be considered. • Treat H. pylori. • After gastrectomy: lifelong B12, dietitian and bone care.
 G Autosomal dominant, 1 in 2. Predictive testing from 16 to 18. Interpret CDH1 missense variants cautiously. A variant found by chance on a breast panel needs different counselling from one in a classic family.
 P Women can have healthy pregnancies after gastrectomy with nutrition support. PGT may be considered.

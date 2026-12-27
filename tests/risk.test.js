@@ -2,7 +2,7 @@
 const { RISK, parseAnswer, isRight, val } = require('../js/risk.js');
 const fs = require('fs'), path = require('path'), vm = require('vm'), dir = path.join(__dirname, '../content/');
 const files = [...fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8').matchAll(/content\/(\w+)\.js/g)].map(m => m[1]);
-const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM, BOOK, CODE_NAMES, EURO, PAPERS })');
+const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM, BOOK, CODE_NAMES, EURO, PAPERS, PAPERLIST })');
 const N = 3e6, R = Math.random; let bad = 0;
 const ok = (c, m) => { if (!c) { bad++; console.log('FAIL', m); } };
 // Each simulation returns [counted, hits] from first principles.
@@ -68,6 +68,15 @@ console.log(C.BOOK.length + ' reference entries');
 const full = C.BOOK.filter(b => b.full);
 for (const b of full) { const k = b.full.map(p => p[0]), need = b.kind === 'c' ? 'BHEIDNMGPS' : 'BHEDIGW'; ok(new Set(k).size === k.length && [...need].every(x => k.includes(x)), 'chapter sections ' + b.id); const cs = JSON.stringify(b.full).match(/\bR\d{2,3}\b/g) || []; ok(cs.every(c => C.CODE_NAMES[c] || UNLISTED.includes(c)), 'chapter codes ' + b.id + ' ' + cs.filter(c => !C.CODE_NAMES[c])); }
 ok(C.BOOK.every(b => b.full), 'every entry has a full chapter');
+for (const x of C.PAPERLIST) ok(x.links.every(l => l.startsWith('ref-') ? C.BOOK.some(b => 'ref-' + b.id === l) : C.TOPICS.some(t => 'topic-' + t.id === l)) && /^10\.\d{4}/.test(x.doi) && [x.design, x.found, x.limits, x.use].every(Boolean) && C.AREAS.some(a => a.id === x.area), 'paper ' + x.title);
+console.log(C.PAPERLIST.length + ' key papers');
+const deep = C.BOOK.filter(b => b.deep), words = b => b.full.map(p => p[1]).join(' ').replace(/<[^>]+>/g, ' ').split(/\s+/).length;
+for (const b of deep) {
+  ok([...'KTVXQR'].every(k => b.full.some(p => p[0] === k)), 'in-depth sections ' + b.id);
+  ok(words(b) >= 1200, 'in-depth length ' + b.id + ' ' + words(b));
+  for (const [k, h] of b.full) for (const t of h.match(/<table.*?<\/table>/g) || []) { const n = (t.match(/<tr>.*?<\/tr>/g)).map(r => (r.match(/<t[hd][ >]/g)).length); ok(new Set(n).size === 1, 'table columns ' + b.id + ' ' + k + ' ' + n); }
+}
+console.log(deep.map(b => b.id + ' ' + words(b)).join(', '));
 ok(C.BOOK.filter(b => b.notes).every(b => /^[a-z0-9-]+$/.test(b.notes)), 'GeNotes page names');
 console.log(full.length + ' full chapters');
 ok(C.EURO.length === 24, 'European syllabus has 24 groups');

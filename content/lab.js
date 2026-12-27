@@ -1,6 +1,7 @@
 addContent('lab', {
   refs: {
     acgs: ['ACGS variant classification guideline 2024', 'https://www.genomicseducation.hee.nhs.uk/wp-content/uploads/2024/08/ACGS-2024_UK-practice-guidelines-for-variant-classification.pdf'],
+    acgs26: ['ACGS best practice guideline for variant classification, December 2026', 'https://doi.org/10.1136/jmg-2026-111835'],
     genotes: ['GeNotes: NHS genomics notes for clinicians', 'https://www.genomicseducation.hee.nhs.uk/genotes/'], mosaic: nbk('mosaicism resource', 585455),
     gnomad: ['gnomAD: population variant data', 'https://gnomad.broadinstitute.org/'], decipher: ['DECIPHER', 'https://www.deciphergenomics.org/'], panelapp: ['Genomics England PanelApp', 'https://panelapp.genomicsengland.co.uk/']
   },
@@ -10,7 +11,7 @@ addContent('lab', {
       trap: 'A normal genome does not exclude everything. Methylation defects, low-level mosaicism and some repeats need their own tests.', refs: ['ngtd', 'genotes', 'panelapp'] },
     { id: 'classify', name: 'Classifying variants', genes: 'ACMG and ACGS criteria', codes: ['R375', 'R387', 'R442', 'R296'],
       points: [['Points', 'Pathogenic 10 or more, likely pathogenic 6 to 9, VUS 0 to 5.'], ['PVS1', 'A null variant in a gene where loss of function causes disease. Reduce its weight near the end of the gene.'], ['PM2', 'Absent or very rare in population data. Now used at supporting level.'], ['PS2 and PM6', 'New variants, with and without confirmed parentage.'], ['PM3', 'Found in trans with a pathogenic variant in a recessive disorder.'], ['Family testing', 'Segregation can add evidence. R375 covers testing relatives to help classify a variant.']],
-      trap: 'Do not count the same evidence twice, for example using both PVS1 and PM4 for one variant.', refs: ['acgs', 'gnomad', 'decipher'] },
+      trap: 'Do not count the same evidence twice, for example using both PVS1 and PM4 for one variant.', refs: ['acgs26', 'acgs', 'gnomad', 'decipher'] },
     { id: 'mosaic', name: 'Mosaicism, imprinting and UPD', genes: 'Non-Mendelian mechanisms', codes: ['R265', 'R343', 'R263', 'R431'],
       points: [['Somatic mosaicism', 'Blood may be normal. Test affected tissue with deep sequencing.'], ['Germline mosaicism', 'Explains recurrence after an apparently new variant. A general figure is about 1%, but it is higher in DMD and osteogenesis imperfecta.'], ['Skewed X-inactivation', 'Can cause symptoms in female carriers.'], ['Uniparental disomy', 'Isodisomy can unmask a recessive condition when only one parent is a carrier.'], ['Imprinting', 'The effect depends on which parent the variant came from.'], ['Methylation signatures', 'R431 can help to interpret a VUS in some neurodevelopmental genes.']],
       trap: 'Parents testing negative does not make the recurrence risk zero. Always mention germline mosaicism.', refs: ['mosaic', 'genotes'] }
