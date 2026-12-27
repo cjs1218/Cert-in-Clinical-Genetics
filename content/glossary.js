@@ -248,6 +248,17 @@ desmosome; desmosomes = the rivets that hold heart and skin cells together.
 winged scapula; winging = a shoulder blade that sticks out because the muscles holding it are weak.
 advance care plan = a written record of wishes and treatment choices for future illness.
 adrenarche = early hormone changes that cause body odour and pubic hair before puberty.
+venesection = taking blood from a vein on purpose, to lower the body’s iron.
+ferritin = a blood protein that reflects iron stores, but also rises with inflammation.
+transferrin saturation = the share of the blood’s iron carrier that is loaded with iron.
+elastography = a scan that measures how stiff the liver is, to look for scarring.
+c-peptide = a fragment released with insulin, which shows how much insulin the body makes.
+sulfonylurea; sulfonylureas = tablets that make the pancreas release more insulin.
+xanthomata; xanthoma = fatty lumps in skin or tendons caused by high cholesterol.
+aplasia cutis = a patch of scalp where skin is missing at birth.
+base editing = a way to change one DNA letter without cutting both strands.
+apheresis = a machine that filters one part, such as LDL, out of the blood.
+bronchiectasis = widened, scarred airways that collect mucus and infection.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

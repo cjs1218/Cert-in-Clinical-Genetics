@@ -9228,7 +9228,7 @@ FKRP adds ribitol-phosphate to alpha-dystroglycan. This sugar chain anchors musc
 | R1 CAPN3 | 8 to 15 | No | Late |
 | R2 DYSF | 15 to 25 | Rare | Rare |
 | R3 to R6 sarcoglycan | 3 to 15 | Yes | Yes |
-| R9 FKRP | Childhood to 40s | Yes, about half | Yes, even while walking |
+| R9 FKRP | Childhood to 40s | Yes, about half | Yes |
 | R12 ANO5 | 20 to 50, mostly men | Uncommon | No |
 | D1 DNAJB6 | 20 to 60 | No | Rare |
 FKRP p.Leu276Ile on both copies: milder. One copy with a severe variant: earlier onset.
@@ -9687,6 +9687,1008 @@ Child Growth Foundation, Unique.
 ## R
 - [Uzman 2026: national cohort](https://doi.org/10.1111/cge.70225)
 - [GeneReviews: Sotos syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1479/)
+@patau-syndrome
+## K
+- Trisomy 13: midline brain and face defects, extra fingers, scalp defects and heart disease.
+- Always get a karyotype: up to 1 in 5 involve a Robertsonian translocation.
+- A 13;14 carrier has a low risk of an affected baby, about 1% or less.
+- About 1 in 12 liveborn babies in one large study lived to 10 years.
+- Use “life-limiting”, and plan care for each baby.
+## B
+About 1 in 10,000 to 16,000 babies are born alive with trisomy 13. Many more are found in pregnancy, often at the 12-week scan. It is rarer at birth than trisomy 18.
+## T
+### Origin
+| Type | Share | Cause |
+| Free trisomy | About 75 to 80% | Mostly maternal meiosis error; rises with age |
+| Translocation | Up to 20% | Usually Robertsonian 13;14 or 13;13 |
+| Mosaic | About 5% | Error after fertilisation, or rescue |
+### Why the midline?
+Extra copies of genes on chromosome 13 disturb the forming forebrain and face. The holoprosencephaly gene ZIC2 is on 13q, but loss, not gain, of ZIC2 causes isolated holoprosencephaly. No single gene explains trisomy 13.
+## H
+- Screening route, gestation and scan findings.
+- Past miscarriages, stillbirths, babies with birth defects.
+- Family translocation or fertility problems.
+- What the parents understand, hope for and fear.
+- For an older child: seizures, breathing pauses, feeding, comfort and family support.
+## E
+| Sign | How to look |
+| Scalp | Raw or thin patch at the crown (aplasia cutis) |
+| Eyes | Small or absent, close together; check for coloboma |
+| Lip and palate | Midline or two-sided cleft |
+| Hands and feet | Extra finger on the little finger side; clenched fingers |
+| Heels | Prominent |
+| Nails | Narrow and curved |
+| Heart | Murmur, colour, side of the heart |
+| Belly wall | Exomphalos |
+| Skin | Flat red marks on the forehead |
+A normal-looking face does not exclude severe brain disease.
+## I
+- CVS or amniocentesis: rapid trisomy test (R401), then karyotype.
+- Newborn: rapid test (R26) and karyotype.
+- Ultrasound or MRI of the brain, echocardiogram, kidney scan and eye examination, when results will help care.
+- If chromosomes are normal with cystic kidneys: test for ciliopathies.
+- Parents’ karyotypes only when a translocation is found.
+## V
+- Full trisomy: severe disability in survivors.
+- Translocation trisomy: same picture as free trisomy, as the extra dose is similar.
+- Mosaic: from severe to near typical. Blood level does not predict learning.
+- Partial trisomy of the upper part of 13q tends to be milder than of the lower part.
+## X
+### Survival
+In a study of all 295 babies born with trisomy 13 in Texas from 1999 to 2008:
+| Group | Alive at 10 years |
+| All | 8.5% |
+| Full trisomy | 4.9% |
+| Mosaic or partial | 25.0% |
+### Early figures
+Median survival is about 1 to 2 weeks with comfort-focused care. About 10% or more are alive at 1 year, and more where intensive care is offered. Figures reflect care choices as well as the condition.
+### Pregnancy loss
+About half are lost between 12 weeks and term without intervention.
+### Recurrence
+| Finding | Risk |
+| Free trisomy | About 1% or less, or age risk |
+| New Robertsonian translocation | Under 1% |
+| Parent carries 13;14 | Liveborn trisomy 13 about 1% or less |
+| Parent carries 13;13 | All continuing pregnancies affected |
+A 13;14 carrier also has a small risk of uniparental disomy 14 in the baby (under 1%). It causes Temple or Kagami-Ogata syndrome. Discuss UPD testing if the fetus carries the balanced translocation.
+## D
+- Meckel-Gruber syndrome: encephalocele, large cystic kidneys, 1 in 4 recurrence.
+- Smith-Lemli-Opitz syndrome: joined second and third toes, low cholesterol.
+- Isolated holoprosencephaly: SHH, ZIC2, SIX3, TGIF1.
+- Pallister-Hall syndrome (GLI3): central extra digit, hypothalamic mass.
+- Hydrolethalus syndrome.
+- CHARGE syndrome.
+- Trisomy 18: overlapping fingers, small size.
+- Diabetic embryopathy.
+- Oral-facial-digital syndromes.
+Several of these are recessive. Missing one changes recurrence from 1% to 25%.
+## N
+Early deaths follow breathing pauses, heart failure or infection. Survivors have seizures, reflux, visual loss and profound learning disability, but many respond to family, smile and enjoy music and touch. Holoprosencephaly predicts shorter survival. High blood pressure and scoliosis may develop.
+## M
+### Before birth
+Meet with fetal medicine, genetics, neonatal and palliative teams. Offer all lawful options without pressure.
+### After birth
+- Warmth, feeding by the route that suits, and treatment of pain, breathlessness and seizures.
+- Agree on resuscitation, ventilation, antibiotics and hospital transfer. Review the plan as the child changes.
+- Surgery: decide by the individual baby, not by the trisomy alone. A US expert statement (2023) supports this for heart defects.
+- Hearing, vision, therapy, equipment, respite.
+### Family
+Memory-making, contact with other families, faith support, funeral and benefits advice. Give a named contact.
+## G
+- Tell parents they did not cause this.
+- Robertsonian 13;14 is the commonest such translocation, found in about 1 in 1,300 people. Carriers are well, but may have low sperm counts and more miscarriages.
+- Offer chromosome tests to the carrier’s relatives, at a time that suits them.
+- 13;13 carriers cannot have an unaffected child with their own eggs or sperm, save in exceptional correction. Discuss donor gametes or adoption with care.
+- Explain in simple drawings. This is a common exam station.
+## P
+- Scan: thick nuchal fluid, holoprosencephaly, midline cleft, extra digits, bright large kidneys, heart defect, exomphalos, small size, fast fetal heart rate.
+- NIPT (R445) finds about 90 to 95%. Its positive predictive value is lower than for trisomy 21, often 40 to 60% or less in low-risk women. Confirm by an invasive test.
+- A positive NIPT with a normal scan may reflect placental mosaicism. CVS can show the same false result. Amniocentesis is preferred.
+- Future: early scan, NIPT, CVS, or PGT for structural change.
+## Q
+? QF-PCR shows trisomy 13. Karyotype shows a 13;14 translocation. The mother carries it. What is her risk next time?
+= About 1% or less for a liveborn baby with trisomy 13, with a higher miscarriage risk and a small UPD14 risk.
+? NIPT is high-chance for trisomy 13, but the 13-week scan is normal. What do you advise?
+= It may well be a false positive. Offer amniocentesis, which avoids confined placental mosaicism.
+? A baby has a midline cleft, extra fingers and cystic kidneys, but normal chromosomes. Why is this urgent?
+= Recessive conditions such as Meckel-Gruber or Smith-Lemli-Opitz syndrome would carry a 1 in 4 risk.
+? A father carries a 13;13 translocation. What do you say?
+= His own sperm would give trisomy 13 or loss of 13. Offer donor sperm or adoption, and support.
+? What does trisomy 13 share with trisomy 18 in counselling?
+= Both need individual facts, choices without pressure, and early palliative support.
+## W
+- Do not rely on NIPT for irreversible choices.
+- Do not stop at “trisomy 13”: find out which type.
+- Breathing pauses at home need an agreed plan.
+## S
+SOFT UK, Antenatal Results and Choices, Sands, Together for Short Lives.
+## R
+- [Ludorf 2025: survival to age 10](https://doi.org/10.1001/jamanetworkopen.2025.29885)
+- [St Louis 2024: heart surgery statement](https://doi.org/10.1016/j.jtcvs.2023.11.054)
+
+@rubinstein-taybi-syndrome
+## K
+- Broad, often angled thumbs and big toes, typical face, short stature and learning disability.
+- CREBBP (type 1) or EP300 (type 2). EP300 is milder.
+- Nearly always new. Look closely at parents in EP300 families.
+- The first international consensus was published in 2024.
+- Tell the anaesthetist: the airway is difficult and collapses easily.
+## B
+About 1 in 100,000 to 125,000 births. EP300 disease is probably under-recognised, as thumbs may look normal.
+## T
+### Two partner proteins
+CREBBP and EP300 make two similar enzymes. They add acetyl groups to histones, which opens DNA for reading. Losing half of either one disturbs many growth and brain genes.
+| Cause | Share, about |
+| CREBBP variant or part-gene deletion | 50 to 60% |
+| EP300 variant or deletion | 8 to 10% |
+| No variant found | Up to 30% in older series |
+Missing cases may be deep intronic, mosaic, or another condition.
+### Same genes, different condition
+Missense variants in the last part of exon 30 and start of exon 31 cause Menke-Hennekam syndrome. It has delay, small head and feeding trouble, but not the typical thumbs or face.
+## H
+- Pregnancy: pre-eclampsia (EP300), extra fluid.
+- Feeding, vomiting, constipation, chest infections.
+- Noisy breathing, snoring, pauses.
+- First words and steps. Many follow speech better than they talk.
+- Sensitivity to noise, short attention, repetitive movements, anxiety, mood change in adults.
+- Heavy periods, keloids, skin lumps.
+- Past anaesthetic problems.
+## E
+| Sign | How to look |
+| Thumbs and big toes | Broad end bone; may bend outward. Compare with other digits |
+| Other fingertips | May be broad |
+| Smile | Grimace, with nearly closed eyes |
+| Nose | Column between nostrils hangs below them, seen from the side |
+| Eyes | Down-slanting, long lashes, arched brows |
+| Teeth | Extra cusp behind the upper front teeth (talon cusp) |
+| Palate | High and narrow |
+| Skin | Keloid scars, firm lumps (pilomatricomas), extra hair |
+| Growth | Small head, short; weight rises in the teens |
+| Eyes, again | Cloudy or large eye in a baby suggests glaucoma |
+| Spine | Curve, sacral dimple, change in walking |
+## C
+The 2024 consensus gives clinical criteria based on face, limbs, growth and development, for each type. Gene testing is central. A clear clinical picture can still support a diagnosis when tests are negative, after review of other causes.
+## I
+### Diagnosis
+- R27 with copy number, or array (R28) for 16p13.3 or 22q13.2 deletion.
+- Skin or cheek sample if mosaicism is likely.
+- Methylation signature (R431) for uncertain variants.
+### At diagnosis
+- Echocardiogram and ECG.
+- Kidney and bladder ultrasound.
+- Eye examination with pressures.
+- Hearing test.
+- Sleep study if snoring.
+- Spine MRI if there are neurological, bladder or spinal signs.
+- Dental review.
+## V
+| Feature | CREBBP | EP300 |
+| Broad or angled thumbs | Most | Mild or absent |
+| Learning disability | Mostly moderate to severe | Mild to moderate; a few in the usual range |
+| Typical face | Most | Subtle |
+| Pre-eclampsia in the pregnancy | Rare | Common |
+| Small head | Common | Common |
+Large 16p13.3 deletions that include nearby genes such as TRAP1 and DNASE1 may be more severe, but this is not constant.
+## X
+| Problem | Frequency, about |
+| Learning disability | Nearly all with CREBBP |
+| Feeding difficulty in infancy | 70 to 80% |
+| Constipation | 40 to 75% |
+| Undescended testes | 80 to 100% of boys |
+| Heart defect | 30% |
+| Kidney anomaly | 50% |
+| Keloids | 25% |
+| Pilomatricomas | Many adults |
+### Recurrence
+| Finding | Risk |
+| Parents clear | Under 1%, from mosaicism |
+| Affected parent | 1 in 2 |
+## D
+- Saethre-Chotzen, Pfeiffer and Apert syndromes: broad thumbs with skull fusion.
+- Floating-Harbor syndrome (SRCAP): similar nose, delayed bone age, triangular face.
+- Cornelia de Lange syndrome: joined brows, limb loss.
+- Mowat-Wilson syndrome: ear lobes, Hirschsprung disease.
+- Keipert syndrome (GPC4): broad digits, deafness.
+- Gabriele-de Vries syndrome (YY1).
+- FGFR and GLI3 disorders: extra digits.
+- Trisomy 13 mosaicism.
+- Simple stub thumb (brachydactyly type D): common family trait, with normal development.
+## N
+Most survive to adult life. Early risks are infection, heart disease and aspiration. Average walking age is 2 to 3 years, and first words about 2 years. Many use signs or few words. Puberty is usual in timing. Some adults lose skills or develop anxiety, low mood and obsessive behaviour. Cancer risk is uncertain: older reports overestimated it. Meningioma has been reported in adults.
+## M
+### By age
+| Age | Focus |
+| Infant | Feeding, reflux, glaucoma, heart, hearing, airway |
+| Child | Speech and signing, sleep apnoea, constipation, teeth, spine |
+| Teenager | Weight, periods, mood, keloids |
+| Adult | Mental health, weight, skin lumps, neurological change |
+### Hands
+Surgery for severely angled thumbs helps grip in some. It is best early. Most need none.
+### Anaesthetic
+The larynx is high and soft. Plan a senior team, the right tubes and close recovery. Arrhythmia has followed some drugs.
+### Skin
+Avoid non-essential surgery and piercings, as keloids can be severe.
+### Learning
+Short tasks, quiet rooms, picture and sign support, and strong use of social interest. Most children enjoy company and music, which helps therapy. Prepare them for change, and look for pain first when behaviour shifts.
+## G
+- Dominant, nearly all new.
+- For EP300, examine parents’ hands, face, head size and school history. Test both.
+- Avoid blaming pre-eclampsia: the fetal gene may be the cause of it.
+- Adults with mild disease need accessible advice on 1 in 2 risk.
+- After a negative test, reanalyse every few years.
+- Share the emergency and anaesthetic letter with the family, school and GP, so that the airway risk is not missed.
+- Plan early for adult services. Capacity, finances, work and living support need review from about 14.
+## P
+- Prenatal features are non-specific: extra fluid, small cerebellum, large gallbladder, angled thumbs.
+- CVS or PGT-M with a known variant.
+- For a later pregnancy after a new variant, offer testing for reassurance.
+- In EP300 pregnancies watch blood pressure.
+## Q
+? A child has delay, small head and normal thumbs. Her mother had severe pre-eclampsia. Which gene is worth thinking of?
+= EP300.
+? A CREBBP missense variant in exon 31 is found in a child without broad thumbs. What condition?
+= Menke-Hennekam syndrome.
+? He needs dental extractions. What must you send with him?
+= An anaesthetic alert: difficult, floppy airway, aspiration risk, and heart status.
+? A baby with broad thumbs has a cloudy cornea. What is urgent?
+= Same-day eye pressure check for glaucoma.
+? A 30-year-old man becomes withdrawn and unsteady. Is it “just the syndrome”?
+= No. Check pain, sleep, hearing, mood, neck and spine, and consider brain imaging.
+## W
+- Snoring with pauses needs a sleep study.
+- Change in walking or bladder control needs a spine MRI.
+- Behaviour change in an adult needs a medical review.
+## S
+Rubinstein-Taybi Syndrome Support Group UK, Unique.
+## R
+- [Lacombe 2024: international consensus](https://doi.org/10.1136/jmg-2023-109438)
+- [GeneReviews: Rubinstein-Taybi syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1526/)
+
+@haemochromatosis-hfe
+## K
+- p.Cys282Tyr on both copies causes most cases in northern Europe.
+- Many people with the genotype never become ill, but risk to age 80 is higher than was once taught, above all in men.
+- Compound p.Cys282Tyr with p.His63Asp rarely causes disease by itself.
+- Removing blood prevents organ damage.
+- Offer testing to adult siblings.
+## B
+About 1 in 150 people in the UK have two p.Cys282Tyr copies, and about 1 in 8 to 10 carry one. The rate is highest in Ireland (about 1 in 83). It is rare outside people of European ancestry.
+## T
+### Low hepcidin
+HFE helps the liver sense iron and make hepcidin. Hepcidin shuts ferroportin, the only iron exit from gut cells. With low hepcidin, iron floods in for decades. The body cannot remove it except by bleeding.
+### Other genes
+| Gene | Pattern | Clue |
+| HJV, HAMP | Recessive | Heart failure and low sex hormones before 30 |
+| TFR2 | Recessive | Like HFE, younger |
+| SLC40A1 (ferroportin) | Dominant | High ferritin; saturation low, normal or high by variant |
+| FTL (5’ region) | Dominant | High ferritin, normal saturation, early cataract; no iron overload |
+| CP | Recessive | Diabetes, retina and brain iron |
+A few people have one p.Cys282Tyr and a rare severe HFE variant on the other copy. A 2026 UK Biobank study confirmed that such rare loss-of-function variants raise risk.
+## H
+- Tiredness, knuckle pain, hip or knee replacement at a young age.
+- Low libido, erection problems, periods stopping early.
+- Diabetes, breathlessness, palpitations.
+- Alcohol, weight, hepatitis risk, iron and vitamin C tablets.
+- Blood donation, periods, pregnancies: these remove iron.
+- Family: liver cancer, cirrhosis, arthritis, siblings’ iron tests.
+## E
+| Sign | How to check |
+| Skin | Bronze or grey colour |
+| Hands | Bony swelling of the second and third knuckles |
+| Liver | Edge below ribs; spider veins; red palms |
+| Testes and body hair | Small, thinning |
+| Heart | Failure, irregular pulse |
+| Weight and waist | Fatty liver adds harm |
+## I
+### Order of tests
+- Fasting transferrin saturation and ferritin. Suspicious: saturation over 50% in men or 40% in women, with ferritin over 300 or 200 µg/l.
+- HFE test (R95) for the two common variants.
+- If overload is proven and R95 does not explain it: R96 panel.
+- Liver tests, glucose, sex hormones, ECG.
+- Fibrosis: elastography. Ferritin over 1,000 µg/l raises the risk of cirrhosis.
+- MRI measures liver iron and can replace biopsy.
+### High ferritin with normal saturation
+Think of alcohol, obesity, inflammation, cancer and cell damage before genes.
+## V
+| Genotype | Meaning |
+| C282Y and C282Y | At risk. Check iron yearly |
+| C282Y and H63D | Mildly raised iron. Overload needs another cause |
+| H63D and H63D | Not a cause of significant overload |
+| C282Y carrier | No disease. Reassure |
+## X
+### To age 80, UK Biobank (2024)
+| Outcome in men | C282Y on both copies | No variant |
+| Haemochromatosis diagnosed | 56% | n/a |
+| Liver disease | 20% | 8% |
+| Joint replacement | 28% | 17% |
+| Death | 33% | 25% |
+In women, diagnosis reached 41%, and liver disease 9% against 7%. Volunteers were healthier than average, so true risk may be higher. Compound heterozygotes had no clear excess.
+### Modifiers (2026)
+In 2,893 people with two copies, a high polygenic score for transferrin saturation raised the chance of clinical problems in men: 65% against 52% by 80. This is not yet used in care.
+### Family sums
+- Sibling: 1 in 4.
+- Child: must inherit one copy. The partner has a 1 in 10 chance of carrying, and passes it on half the time: 1 in 20.
+- Parents: at least carriers. One may have two copies.
+## D
+- Alcohol-related and metabolic fatty liver disease.
+- Transfusion overload, thalassaemia, sideroblastic anaemia.
+- Chronic viral hepatitis.
+- Porphyria cutanea tarda, which HFE variants promote.
+- Aceruloplasminaemia.
+- Hyperferritinaemia-cataract syndrome.
+- Osteoarthritis and calcium crystal arthritis.
+## N
+Iron builds from birth. Men may have symptoms from 40, women after the menopause. Cirrhosis raises the risk of liver cancer greatly, and the risk remains after treatment. Treatment before cirrhosis gives near normal survival. Tiredness, skin and heart function improve. Arthritis, established diabetes and low sex hormones often do not.
+## M
+### Venesection
+- Start: about 450 to 500 ml weekly, by weight and haemoglobin.
+- Target: ferritin about 20 to 30 µg/l, then keep under 50 with normal saturation.
+- Maintenance: usually 2 to 6 times a year. Many can become blood donors.
+- If venesection is not possible: red cell exchange, or chelation under specialists.
+### Lifestyle
+Little alcohol, none with cirrhosis. No iron or vitamin C tablets. Normal meat intake is fine. No raw shellfish. Hepatitis A and B vaccines.
+### Follow-up
+Cirrhosis: ultrasound every 6 months. Joints: usual care. Bone density if hormones are low.
+### New drugs
+Rusfertide copies hepcidin. It cut the need for venesection in a small early trial. It is not a standard treatment for haemochromatosis.
+## G
+- Recessive with incomplete penetrance. “At risk” is a better phrase than “has the disease” for a well person.
+- Adult siblings: HFE test, transferrin saturation and ferritin.
+- Children: do not test. Testing the other parent can settle it.
+- Do not screen the whole population: the UK National Screening Committee does not advise it. Newer penetrance data have reopened debate.
+- Address worry about insurance and stigma with alcohol.
+## P
+- Pregnancy uses iron, so venesection stops. Do not give routine iron without checking ferritin.
+- Neonatal haemochromatosis is a different disease. It is mostly immune, not HFE, and can be prevented in later pregnancies by immunoglobulin.
+## Q
+? A man of 50 has two C282Y copies, saturation 85%, ferritin 1,400. What do you check first?
+= Liver fibrosis by elastography, with liver tests, glucose and ECG. Start venesection.
+? His daughter, 12, asks for a test. What do you say?
+= Not now. Test her mother: if she has no variant, the girl can only be a carrier.
+? A woman with C282Y and H63D has ferritin of 600 and saturation of 38%. Is this haemochromatosis?
+= Unlikely. Look for weight, alcohol, inflammation and fatty liver.
+? A man of 22 has heart failure and no sexual development, and very high iron. Which genes?
+= HJV and HAMP. Use R96 and treat urgently.
+? Family with high ferritin and early cataracts, normal saturation. Which gene?
+= FTL. Avoid venesection: they do not have too much iron.
+## W
+- Ferritin over 1,000 needs a liver assessment.
+- Normal ferritin in a young homozygote does not mean lifelong safety: repeat.
+- Fever after raw oysters is an emergency.
+## S
+Haemochromatosis UK.
+## R
+- [Lucas 2026: modifiers of outcome](https://doi.org/10.1016/j.jhepr.2026.101781)
+- [Lucas 2024: outcomes to age 80](https://doi.org/10.1136/bmjopen-2023-081926)
+- [GeneReviews: HFE haemochromatosis](https://www.ncbi.nlm.nih.gov/books/NBK1440/)
+
+@alpha-1-antitrypsin-deficiency
+## K
+- Two ways to cause harm: too little protein in the lung, and trapped protein in the liver.
+- PiZZ (p.Glu366Lys on both copies) causes most severe disease.
+- Smoking is the greatest threat. Never starting adds many years.
+- Test everyone with COPD at least once, and any baby with unexplained jaundice.
+- Drugs that silence or correct the gene are in trials.
+## B
+PiZZ affects about 1 in 2,000 to 5,000 people of northern European descent. About 1 in 25 to 30 carry one Z copy. Most affected people are not diagnosed, or wait years for a diagnosis.
+## T
+### The protein
+The liver makes alpha-1 antitrypsin (AAT) and sends it into blood. In the lung it blocks elastase, an enzyme from white cells that digests elastic tissue. Tobacco smoke brings in more white cells and also disables AAT.
+### Alleles
+| Allele | Change | Effect |
+| M | Usual | Normal level |
+| S | p.Glu288Val | Mildly low |
+| Z | p.Glu366Lys (old name Glu342Lys) | Folds badly, forms chains in liver cells; about 85% never leaves |
+| Null | Stop or loss | No protein: lung disease, no liver storage |
+| Pittsburgh | p.Met382Arg | Acts on clotting: bleeding |
+## H
+- Breathlessness, cough, wheeze, age at start.
+- Smoking (tobacco, cannabis, vaping), passive smoke, dust, fumes, wood stoves.
+- Newborn: jaundice over 2 weeks, pale stools, bleeding.
+- Adult: liver disease, itching, alcohol.
+- Painful hot skin lumps that ooze.
+- Family: emphysema before 50, liver transplant, childhood liver disease.
+## E
+- Chest: barrel shape, quiet breath sounds, long breath out.
+- Liver: size, spleen, fluid, spider veins.
+- Skin: tender red lumps on thighs or buttocks (panniculitis).
+- Baby: jaundice, bruising, growth, dark urine, stool colour.
+## I
+### Diagnosis
+- AAT level with CRP. Levels rise with infection, pregnancy and oestrogen, which can hide a carrier state.
+- Phenotype (protein gel) or genotype (R191). Rare and null alleles need full sequencing.
+### Lungs
+Lung function with gas transfer, and high-resolution CT. Emphysema is usually worse at the lung bases.
+### Liver
+A 2026 international consensus defines adult liver disease as raised liver enzymes, which may come and go, or fibrosis of stage 2 or more. It prefers elastography for staging, with 8 kPa or more as a sign of significant fibrosis. Normal enzymes do not exclude fibrosis.
+## V
+| Genotype | AAT level, about | Lung risk | Liver risk |
+| MM | 100% | Usual | Usual |
+| MS | 80% | Usual | Usual |
+| MZ | 60% | Raised in smokers | Slight, more with alcohol or obesity |
+| SS | 60% | Little | Little |
+| SZ | 40% | Raised in smokers | Slight |
+| ZZ | 15% | High | Raised |
+| Null, null | 0% | Very high | None from storage |
+## X
+### PiZZ babies
+| Outcome | Chance, about |
+| Raised liver tests in infancy | 50% |
+| Prolonged jaundice | 10 to 15% |
+| Severe liver disease in childhood | 2 to 3% |
+### PiZZ adults
+| Outcome | Chance, about |
+| Significant liver fibrosis | 20 to 35% |
+| Cirrhosis or liver cancer by old age | 10 to 15%, higher in men over 50 |
+| Panniculitis | Under 1% |
+### Family sums
+- Sibling of PiZZ: 1 in 4 for ZZ, 1 in 2 for MZ, if both parents are MZ.
+- Child of PiZZ: partner has 1 in 27 chance of carrying Z. Risk is 1/27 × 1/2, about 1 in 54.
+- Siblings differ in liver outcome. After one child with severe disease, the next PiZZ sibling has a higher risk than average: older studies suggest about 20 to 40%.
+## D
+- COPD from smoking alone.
+- Asthma, bronchiectasis, primary ciliary dyskinesia, cystic fibrosis.
+- Biliary atresia: urgent in babies with pale stools.
+- Alagille syndrome, familial intrahepatic cholestasis, galactosaemia.
+- Fatty liver, alcohol, viral hepatitis, Wilson disease, haemochromatosis.
+- Emphysema in connective tissue disease (FLCN causes cysts, not emphysema).
+## N
+People who smoke often have symptoms by 35 to 45, and shorter lives. Never-smokers found by family testing may have near-normal length of life. Lung function falls faster with smoking, infections and dust. Infant jaundice clears in most, though some later need a transplant. Adult liver disease peaks after 50.
+## M
+### Lungs
+- Stop-smoking support today, for the whole home.
+- Inhalers, exercise programme, vaccines, prompt infection treatment, oxygen by criteria.
+- Transplant for selected people. Lung volume reduction helps few.
+- Weekly infused AAT slows loss of lung density on CT. It is not routinely funded in the UK.
+### Liver
+- Healthy weight, little or no alcohol, hepatitis vaccines.
+- Yearly liver tests, and elastography at intervals by risk.
+- Cirrhosis: ultrasound every 6 months. Transplant cures the deficiency too.
+### Babies
+Fat-soluble vitamins, special milk, liver centre. Breastfeeding is fine.
+### Gene-based treatment in trials (December 2026)
+| Approach | Aim | Stage |
+| Fazirsiran (gene silencing) | Lower Z protein in the liver | Phase 3 |
+| BEAM-302 (DNA base editing) | Turn Z back to M once | Phase 1/2 with a pivotal group |
+| WVE-006 (RNA editing) | Correct the message, repeated doses | Early trials |
+In one man of 66, a liver biopsy 10 weeks after another base editor (YOLT-202) showed correction in about 54 to 57% of copies, with no off-target change found. This is a single case. None is licensed.
+## G
+- Describe as codominant: each copy adds its effect.
+- Offer testing to siblings of PiZZ people. Test partners before or during family planning if wished.
+- Children: testing can guide smoking and work advice, and liver checks. In Sweden, screened teenagers smoked less. Discuss worry and insurance.
+- MZ: say “carrier with a small added risk if you smoke or drink heavily”.
+- Avoid welding, mining and other dusty work.
+## P
+- Prenatal testing is possible with known variants, but outcome varies too much to predict.
+- Parents of a child with severe liver disease may ask for it. Discuss without judgement.
+- In pregnancy: check lung function and liver status. AAT levels rise in pregnancy.
+## Q
+? A baby of 5 weeks is jaundiced with pale stools and PiZZ. Can you stop there?
+= No. Exclude biliary atresia urgently. Both can present this way.
+? A man of 42, 10 pack-years, has basal emphysema. AAT is low. His sister smokes. What matters most?
+= Offer her testing and stop-smoking support now.
+? A person with PiMZ asks if they will need treatment.
+= Usually no. Avoid smoking, limit alcohol and keep a healthy weight.
+? AAT level is normal during pneumonia, but the history is strong. What next?
+= Check CRP, and send phenotype or genotype.
+? Why do null alleles spare the liver?
+= No misfolded protein is made, so nothing builds up.
+## W
+- Do not miss biliary atresia.
+- Vitamin K lack can cause brain bleeding in a jaundiced baby.
+- Liver enzymes can be normal in cirrhosis.
+## S
+Alpha-1 UK Support Group, Children’s Liver Disease Foundation, Asthma and Lung UK.
+## R
+- [Loomba 2026: adult liver disease consensus](https://doi.org/10.1053/j.gastro.2025.12.012)
+- [Krooss 2026: base editing case with biopsy](https://doi.org/10.1016/j.jhep.2026.09.028)
+- [GeneReviews: alpha-1 antitrypsin deficiency](https://www.ncbi.nlm.nih.gov/books/NBK1519/)
+
+@familial-hypercholesterolaemia
+## K
+- High LDL from birth causes early heart disease. It is common and treatable.
+- LDLR causes most, then APOB and PCSK9.
+- One in 2 first-degree relatives is affected. DNA cascade testing is the most useful step.
+- Children: test by 10. A 2026 European consensus supports starting treatment before puberty.
+- Two faulty copies cause heart disease in childhood.
+## B
+About 1 in 250 to 300 people have one faulty copy. About 1 in 300,000 have two. Most people in the UK who have it have not been found. Founder variants make it commoner in Afrikaner, French Canadian, Lebanese and Ashkenazi Jewish groups.
+## T
+### Clearing LDL
+LDL receptors on liver cells hook LDL by its APOB protein and pull it in. PCSK9 marks receptors for destruction.
+| Gene | Share of proven cases | Effect |
+| LDLR | Over 90% | Fewer or weak receptors |
+| APOB | About 5% | Hook does not fit |
+| PCSK9 (gain) | 1 to 2% | Too many receptors destroyed |
+| APOE p.Leu167del | Rare | Similar picture |
+| LDLRAP1 | Rare | Recessive form |
+### No variant found
+Many people with high cholesterol have a sum of common small effects (polygenic). They need treatment, but DNA cascade testing does not apply.
+## H
+- Age at heart attack, angina, bypass, stent or sudden death: first-degree under 60, second-degree under 50.
+- Highest untreated cholesterol, and what treatment was then in use.
+- Statin side effects, dose and adherence.
+- Smoking, blood pressure, diabetes, thyroid, kidney and liver disease.
+- Pregnancy plans and contraception.
+- Families related by blood, for the double form.
+## E
+| Sign | How to check |
+| Tendon lumps (xanthomata) | Pinch the Achilles for thickness; feel knuckle tendons as the fingers move |
+| Corneal arcus | White ring; matters under 45 |
+| Eyelid xanthelasma | Not specific |
+| Skin xanthomata in a child | Between fingers, buttocks, knees: double form |
+| Aortic murmur | Double form |
+| Pulses and blood pressure | All |
+Absence of tendon lumps does not exclude the condition.
+## C
+### Simon Broome (UK)
+| Label | Needs |
+| Definite | Cholesterol over 7.5 mmol/l or LDL over 4.9 in an adult (6.7 or 4.0 in a child), with tendon xanthomata in patient or close relative; or a DNA variant |
+| Possible | The same cholesterol, with family history of early heart attack or high cholesterol |
+### When to think of it
+Total cholesterol over 7.5 under 30, or over 9.0 from 30. Early heart disease in the person or family. The Dutch score (over 5: refer for DNA) is also used.
+## I
+- Two fasting or non-fasting lipid profiles, off or adjusted for treatment.
+- Exclude low thyroid, nephrotic syndrome, liver blockage, diabetes and drugs.
+- R134: LDLR (with dosage), APOB, PCSK9, and others such as LDLRAP1 and APOE.
+- Lipoprotein(a), once.
+- Heart assessment by age and symptoms. For the double form: echocardiogram and CT from childhood.
+## V
+- LDLR variants with no receptor activity: higher LDL and earlier disease than those with some activity.
+- APOB: milder.
+- At the same LDL level, people with a variant have about three times the heart risk of those without, because exposure began at birth.
+- Raised lipoprotein(a) adds risk.
+## X
+### Untreated single form
+| Outcome | Chance, about |
+| Heart disease in men by 50 | 50% |
+| Heart disease in women by 60 | 30% |
+### Inheritance
+| Parents | Child |
+| One affected | 1 in 2 |
+| Both affected | 1 in 4 double, 1 in 2 single, 1 in 4 clear |
+| Recessive (LDLRAP1) | 1 in 4 |
+### Yield
+A DNA variant is found in about 60 to 80% with definite, and 20 to 30% with possible disease.
+### Worked sum
+A well sister, 30, of a man with an LDLR variant has an LDL in the normal range. If only 5% of carriers have a level that low, and 80% of non-carriers do, her chance is (0.5 × 0.05) ÷ (0.5 × 0.05 + 0.5 × 0.8) = about 6%. A DNA test is still better.
+## D
+- Polygenic high cholesterol.
+- Familial combined high lipids: triglycerides raised too.
+- Sitosterolaemia (ABCG5, ABCG8): xanthomata in a child with parents who have normal levels; responds to ezetimibe.
+- Cerebrotendinous xanthomatosis (CYP27A1): tendon lumps, cataract, diarrhoea, normal cholesterol.
+- Lysosomal acid lipase deficiency: large liver.
+- Dysbetalipoproteinaemia (APOE2): palm crease xanthomata.
+- Low thyroid, kidney or liver disease.
+## N
+Artery changes are visible from about 8 to 10 years. With statins from youth, heart attack rates approach those of unaffected relatives: a Dutch study followed children for 20 years and found far fewer events than in their affected parents, who had started treatment late. The double form without treatment causes narrowing of the aortic valve and heart attack in the first two decades.
+## M
+### Adults
+| Step | Treatment |
+| 1 | High-intensity statin (atorvastatin or rosuvastatin): aim for over 50% fall in LDL |
+| 2 | Add ezetimibe |
+| 3 | PCSK9 antibody, if LDL stays over 5 mmol/l, or over 3.5 with heart disease (NICE) |
+| Others | Inclisiran, bempedoic acid by NICE criteria |
+Do not use general heart risk calculators: they underestimate risk.
+### Children
+- NICE: diagnosis by 10, specialist care, and consider a statin by 10.
+- The 2026 European Atherosclerosis Society consensus advises treatment before puberty, from 6 years if needed. It also gives new criteria and goals, and asks every country to set up childhood screening.
+- Statins have not harmed growth or puberty in long follow-up.
+### Double form
+Lipid centre from diagnosis. Statin, ezetimibe, PCSK9 antibody (little use if no receptor works), evinacumab or lomitapide by access rules, LDL apheresis, and liver transplant in a few.
+### Everyone
+No smoking, active life, less saturated fat, blood pressure care.
+## G
+- Autosomal dominant, about 90% or more penetrance for high LDL.
+- Cascade: first, second and, where possible, third-degree relatives. Write family letters.
+- Test children at risk by 10. If both parents are affected, test by 5, or earlier with signs.
+- Child-parent screening at vaccine visits has been piloted in England. It is not universal.
+- Address guilt after early deaths. This is one of the most preventable genetic causes of death.
+- Tell insurers only what is asked: discuss the UK code on genetic testing.
+## P
+- Statins: stop 3 months before conception, or as soon as pregnancy is known. Reassure after accidental exposure: evidence of birth defects is weak.
+- Do not use ezetimibe, PCSK9 drugs or bempedoic acid in pregnancy. Resins are possible.
+- Double form: preconception heart check, and apheresis through pregnancy.
+- Restart after breastfeeding, and shorten time off treatment.
+- Avoid delay in family planning: years off statins add risk.
+## Q
+? A man of 38 has a heart attack. Cholesterol is 9.2 and his Achilles tendons are thick. What is your most useful step for the family?
+= R134, then cascade testing of all first-degree relatives, including children.
+? No variant is found. Does he need less treatment?
+= No. Treat LDL. The family should have lipid tests rather than DNA tests.
+? A girl of 5 has yellow lumps between her fingers. Parents’ cholesterol levels are both 8.5. What is likely?
+= Two faulty copies. Refer urgently to a specialist lipid centre and arrange a heart scan.
+? A child has xanthomata, but both parents have normal cholesterol. What else?
+= Sitosterolaemia, or LDLRAP1 disease.
+? A woman of 28 on atorvastatin finds she is 6 weeks pregnant. What do you say?
+= Stop it now. The risk to the baby is likely to be very small. Offer usual scans.
+## W
+- Chest pain at any age needs urgent review.
+- Do not trust QRISK in this condition.
+- Diet alone is not enough.
+## S
+HEART UK, British Heart Foundation.
+## R
+- [Wiegman 2026: children and adolescents, European consensus](https://doi.org/10.1093/eurheartj/ehag382)
+- [NICE CG71](https://www.nice.org.uk/guidance/cg71)
+- [GeneReviews: familial hypercholesterolaemia](https://www.ncbi.nlm.nih.gov/books/NBK174884/)
+
+@monogenic-diabetes-mody
+## K
+- One gene change causes the diabetes. The name of the gene decides treatment.
+- GCK: mild, stable, needs no treatment outside pregnancy.
+- HNF1A and HNF4A: respond to low-dose sulfonylurea.
+- Diabetes before 6 months: test at once. Many can switch from insulin to tablets.
+- Found by chance, most MODY variants have lower penetrance than in clinic families.
+## B
+MODY causes about 1 to 3% of diabetes diagnosed under 30. About three quarters of people in the UK with it are thought to be misdiagnosed. In UK Biobank (published 2026), 1 in 1,052 people carried a MODY variant, and GCK was the commonest (1 in 2,787). Neonatal diabetes affects about 1 in 100,000 births.
+## T
+### Beta cell faults
+| Gene | Job | Picture |
+| GCK | Glucose sensor | Set point is higher |
+| HNF1A | Switch for beta cell genes | Falls over time; sugar in urine early |
+| HNF4A | Linked switch | Large baby, low sugar at birth, later diabetes |
+| HNF1B | Kidney and pancreas builder | Cysts, low magnesium, small pancreas |
+| KCNJ11, ABCC8 | Potassium channel that starts insulin release | Neonatal diabetes, or low sugar if the effect is opposite |
+| INS | Insulin itself | Neonatal diabetes |
+| CEL | Pancreas enzyme | Diabetes with poor fat digestion |
+### Genes with weak evidence
+A 2025 Exeter study compared 2,571 people with MODY with 155,501 controls. Rare variants in PDX1 and NEUROD1 are low-penetrance causes. Variants in APPL1 and single variants in WFS1 showed no link, and should not be reported as MODY. BLK, KLF11 and PAX4 are also not accepted.
+## H
+- Age and weight at diagnosis; ketoacidosis; insulin dose.
+- Low insulin need (under 0.5 units/kg a day) after 3 years or more.
+- Birthweight and sugar at birth.
+- Diabetes in each generation, with ages.
+- Kidney cysts, womb anomalies, gout, abnormal liver tests (HNF1B).
+- Deafness (mitochondrial), optic atrophy (Wolfram).
+- Sensitivity to gliclazide: low sugars on a small dose suggests HNF1A.
+## E
+- Weight, and dark velvety skin at the neck (insulin resistance): argues against MODY, but does not exclude it.
+- Fat distribution: thin limbs suggest lipodystrophy.
+- Eyes, hearing, blood pressure, feet.
+- Baby: growth, tone, delay, umbilical hernia and large tongue (6q24).
+## C
+### Who to test in the UK
+- Diagnosed before 6 months: always, whatever age they are now (R143).
+- Under 35 at diagnosis, antibody negative, with C-peptide present, and a MODY calculator score above the threshold: R141.
+- Stable fasting glucose of 5.5 to 8 mmol/l and HbA1c of about 38 to 60 mmol/mol, often found in pregnancy: R142.
+- Diabetes with kidney cysts: include HNF1B dosage.
+## I
+### Cheap tests first
+| Test | Supports MODY |
+| Islet antibodies (GAD, IA-2, ZnT8) | Negative |
+| C-peptide, over 3 years from diagnosis | Over 200 pmol/l |
+| hs-CRP | Very low in HNF1A |
+| HDL cholesterol | Normal or high in HNF1A |
+| Magnesium, kidney scan | Low, cysts in HNF1B |
+Then use the Exeter calculator, and send R141, R142 or R143.
+## V
+### By gene
+| Gene | Complications | First treatment |
+| GCK | Rare | None |
+| HNF1A | Same as other diabetes | Gliclazide, small dose |
+| HNF4A | Same as other diabetes | Gliclazide, small dose |
+| HNF1B | Kidney failure | Usually insulin |
+| KCNJ11, ABCC8 | Depends on control; some have developmental delay | High-dose glibenclamide |
+| INS | Same as type 1 | Insulin |
+| 6q24 | Goes away, often returns in the teens | Insulin, then review |
+HNF1B: about half have a whole-gene deletion at 17q12, which also raises the chance of autism and learning problems.
+HNF1A carriers may develop liver adenomas.
+## X
+### Penetrance depends on how you found it
+| Group | Diabetes, about |
+| HNF1A in clinic families | 60% by 25, over 90% by 50 |
+| MODY genes other than GCK, UK Biobank | 12% by 40, 32% by 60 |
+| GCK, UK Biobank | 95% have raised glucose |
+A parent with diabetes raised the risk about 2.5 times, and a high polygenic score for type 2 diabetes about 1.5 times. No excess deaths were seen.
+### Family sums
+- Dominant: 1 in 2 for a child.
+- HNF1B: new in up to half.
+- 6q24: paternal UPD 6, under 1%. Paternal duplication, 1 in 2 from the father. Loss of methylation with ZFP57 variants, 1 in 4.
+## D
+- Type 1: antibodies, ketoacidosis, falling C-peptide.
+- Type 2: weight, dark skin folds, family, ancestry. Now common in young people.
+- Mitochondrial diabetes (m.3243A>G): mother’s line, deafness, retinal change.
+- Wolfram syndrome: optic atrophy, deafness, diabetes insipidus.
+- Lipodystrophy: LMNA, PPARG.
+- Cystic fibrosis, haemochromatosis, pancreatitis.
+- IPEX (FOXP3), for a baby boy with diarrhoea and eczema.
+## N
+GCK: slight rise in glucose for life. Long-term studies find no important excess of vessel disease. HNF1A and HNF4A: glucose rises over years, and complications follow control. Heart disease is more common in HNF1A than in the general population. HNF1B: kidney function may fall to failure by mid-life. Neonatal diabetes: half are transient.
+## M
+### Switching treatment
+- HNF1A: from insulin or metformin to gliclazide 20 to 40 mg a day, with sugar checks. Agree a plan with the diabetes team. Many keep good control for years.
+- KCNJ11 and ABCC8: move to high-dose glibenclamide in a specialist setting. About 90% succeed. Earlier is better, also for the brain.
+- GCK: stop tablets and insulin. No yearly eye or foot screening is needed after diagnosis is secure, by local agreement.
+- Never stop insulin before the gene and C-peptide support it.
+### Other care
+Statins by 40 in HNF1A by usual rules. Kidney care and magnesium in HNF1B.
+## G
+- The first aim is to test relatives who already have diabetes: their treatment may change.
+- Well relatives: offer predictive testing with talk about age, benefit and insurance. A yearly HbA1c is an alternative.
+- Do not quote 95% lifetime risk to someone whose variant was found by chance.
+- Children at risk of HNF1A: test glucose from about 10. Genetic tests can wait, or be chosen by the family.
+- Name the gene in every letter: “diabetes” alone leads to wrong treatment.
+## P
+### GCK
+The baby’s genotype decides growth.
+| Fetus | If mother is not treated |
+| Has the GCK variant | Normal growth. Treating the mother may restrict growth |
+| Does not have it | Larger by about 500 to 700 g |
+Use fetal scans, or NIPT for GCK (R433) where offered, to decide on insulin.
+### HNF4A
+If either parent has the variant, the baby has a 1 in 2 chance. Watch growth, and check newborn sugar for at least 48 hours. Large size can happen even if the father carries it. Diazoxide may be needed.
+### Drugs
+Stop gliclazide before conception or by the second trimester, by plan. Glibenclamide and insulin are alternatives. Take 5 mg of folic acid.
+## Q
+? A slim woman of 26 has “type 1”, no antibodies, takes 12 units a day after 8 years, and her C-peptide is 600. Her mother and grandfather have diabetes. What next?
+= R141. HNF1A or HNF4A is likely, and a sulfonylurea may replace insulin.
+? A pregnant woman has fasting glucose of 5.9 and HbA1c of 42. Her father has the same. Which test?
+= R142. If GCK is confirmed, follow the baby’s growth and genotype.
+? A man of 45 has had insulin since he was 3 months old. Is testing still worthwhile?
+= Yes. KCNJ11 or ABCC8 disease can respond to tablets even after decades.
+? An exome done for another reason finds an HNF1A variant in a well man of 60 with HbA1c of 39. What is his outlook?
+= Lower risk than in clinic families. Offer yearly HbA1c and discuss relatives.
+? The report lists an APPL1 variant as a cause of MODY. What do you do?
+= Question it. Recent evidence does not support APPL1. Look for another cause.
+## W
+- Diabetes under 6 months is monogenic until shown otherwise.
+- Antibodies positive: MODY is very unlikely.
+- Ketones or falling C-peptide: do not stop insulin.
+## S
+Diabetes UK, Exeter diabetes genes team (diabetesgenes.org).
+## R
+- [Sharp 2026: population penetrance](https://doi.org/10.1210/clinem/dgaf599)
+- [Sriram 2025: which genes count](https://doi.org/10.2337/db25-0442)
+- [GeneReviews: MODY overview](https://www.ncbi.nlm.nih.gov/books/NBK500456/)
+
+@primary-ciliary-dyskinesia
+## K
+- Cilia beat poorly, so mucus stays. Wet cough starts in the first weeks and never clears.
+- A term baby who needs oxygen for unclear reasons is a key clue.
+- About half have reversed organs.
+- No single test rules it out. The 2025 European and American guideline says so clearly.
+- Recessive in nearly all.
+## B
+Clinical estimates are about 1 in 7,500 to 15,000, and gene databases suggest similar or higher rates. It is commoner in families with related parents. Diagnosis often comes after 5 years of age, and in many adults only after bronchiectasis.
+## T
+### The moving part
+Cilia in the airway, middle ear, sperm tail, Fallopian tube and brain lining share an engine of dynein arms. In the early embryo, spinning cilia set left and right.
+| Group | Genes | Clue |
+| Outer dynein arm | DNAH5, DNAI1, DNAI2 | Common; very low nitric oxide |
+| Both arms, assembly | DNAAF1, LRRC6, DNAAF3 | Cilia do not move |
+| Inner arm with disorganised tubules | CCDC39, CCDC40 | Worse lung function |
+| Normal structure | DNAH11 | Stiff fast beat; microscopy looks normal |
+| Central pair and radial spokes | RSPH1, RSPH4A, RSPH9, HYDIN | No reversed organs |
+| Few cilia | CCNO, MCIDAS, FOXJ1 | Few cilia; fluid on the brain |
+More than 55 genes are known.
+## H
+- Birth: term, breathing trouble after 12 to 24 hours, oxygen for days, collapsed lung lobe.
+- Wet cough daily, all year. Runny nose from birth.
+- Ears: glue ear, long discharge after grommets, hearing.
+- Chest infections, “asthma” that does not respond.
+- Adults: sinusitis, fertility trouble, ectopic pregnancy.
+- Heart defects, organs on the other side, missing spleen.
+- Related parents, affected cousins.
+## E
+| Sign | How to check |
+| Wet cough | Ask the child to cough |
+| Nose | Constant mucus, polyps |
+| Ears | Dull drums, discharge; hearing test |
+| Heart side | Feel the apex beat on both sides |
+| Liver side | Percuss |
+| Chest | Crackles at the bases or middle lobe |
+| Fingers | Clubbing is late |
+| Head size and eyes | Large head (FOXJ1, OFD1); poor vision (RPGR) |
+## C
+### PICADAR score
+Use it in people with daily wet cough from early life. Points come from term birth, chest symptoms as a newborn, neonatal unit stay, reversed organs, heart defect, constant runny nose, and ear problems. A high score supports referral. A low score does not exclude it, above all when organs are in the usual place.
+## I
+### What the 2025 guideline says
+- Genetics and electron microscopy are the reference tests.
+- Nasal nitric oxide, high-speed video and immunofluorescence are strongly recommended as added tests.
+- None is enough alone to diagnose, and no single test can exclude it.
+- Use an expert centre. Weigh the results against the symptoms.
+### In the UK
+Refer to a national diagnostic centre. R189 is the gene panel, and includes copy number. Exclude cystic fibrosis (sweat test) and immune deficiency.
+### At diagnosis
+Chest imaging, lung function, sputum culture, hearing test, echocardiogram, abdominal ultrasound for spleen and organ position.
+## V
+- CCDC39, CCDC40: earlier fall in lung function, poorer growth.
+- RSPH1: milder, and nitric oxide may be near normal.
+- DNAH11: normal microscopy; some men are fertile.
+- CCNO, MCIDAS: severe lung disease.
+- DNAH9: heart and side defects, mild chest disease.
+- FOXJ1: dominant, fluid on the brain.
+- RPGR and OFD1: X-linked, with retinal or syndromic signs.
+## X
+| Feature | Frequency, about |
+| Newborn breathing trouble at term | 80% |
+| Reversed organs | 50% |
+| Mixed organ position (heterotaxy) | 6 to 12% |
+| Bronchiectasis in adults | Nearly all |
+| Male infertility | 50 to 80%, by gene |
+| Female subfertility | About half |
+| Gene found | 70 to 80% |
+### Family sums
+- Sibling: 1 in 4.
+- Side is random: an affected sibling of a child with reversed organs still has a 50% chance of usual organ position.
+- Child of an affected person: low, if the partner is unrelated. The gene is often rare in each family.
+- Reversed organs as a chance finding: about 20 to 25% have PCD.
+## D
+- Cystic fibrosis: salt, poor growth, pancreas.
+- Immune deficiency: severe or unusual infections.
+- Long-lasting bacterial bronchitis.
+- Asthma: dry cough, wheeze, responds to treatment.
+- Aspiration, inhaled object.
+- Isolated heterotaxy genes: ZIC3, NODAL, CFC1.
+- Severe allergy and adenoids, for nose symptoms.
+- Damage to cilia from infection or smoke can mimic it: repeat samples.
+## N
+Lung function is often lower than expected in school years, and then varies. Many adults have near-normal life length, though some reach breathing failure in mid-life. Ear problems improve in the teens for many. Diagnosis before 5 years allows early airway care, which is thought to help.
+## M
+### English standards of care (2026)
+A national expert group agreed 15 standards. They cover chest, ear and nose, fertility, side defects and transfer to adult care. Care is through national specialist management services with local teams.
+### Chest
+- Airway clearance every day, with physiotherapist review.
+- Exercise.
+- Early antibiotics for a change in cough, guided by sputum.
+- Azithromycin three times a week halved flare-ups in a randomised trial. Use in selected people.
+- Surgery to remove lung is rarely right.
+### Ear and nose
+Hearing aids are often preferred to grommets, because discharge can be constant. Saline rinses.
+### Fertility
+Sperm test when ready. ICSI works for many. Women: early advice and warning of ectopic pregnancy.
+### Trials
+Inhaled drugs to hydrate mucus and mRNA therapy for DNAI1 are being studied. None is standard.
+## G
+- Test brothers and sisters with symptoms, even if their heart is on the left.
+- Two variants must be on opposite copies: test parents.
+- A clear gene test does not exclude it: 20 to 30% have no gene found.
+- Explain infection control: avoid close contact with people with cystic fibrosis or PCD in clinic.
+- Missing spleen or many small spleens: vaccines and antibiotic plan.
+## P
+- Reversed organs with a normal heart on scan: offer fetal echocardiogram, tell the newborn team, and check for PCD after birth if there is breathing trouble.
+- Prenatal testing or PGT-M: possible, seldom requested.
+- Pregnancy in affected women: extra airway clearance and sputum checks.
+## Q
+? A term baby needs oxygen for 4 days and has the heart on the right. What do you arrange?
+= Echocardiogram, spleen scan, and referral to a national PCD centre.
+? A girl of 7 has classic symptoms, but electron microscopy is normal. Is PCD excluded?
+= No. DNAH11 and others look normal. Use nitric oxide, video and R189.
+? Her brother has wet cough but normal organ position. Is he likely to be clear?
+= No. Side is random. He has a 1 in 4 chance before symptoms, and much higher with them.
+? A man with PCD wants children. What do you say?
+= Sperm often move poorly, but ICSI may work. Risk to a child is low unless his partner is a carrier.
+? A baby has PCD-like chest disease and fluid on the brain, with no family history. Which gene?
+= FOXJ1, usually a new dominant variant.
+## W
+- Daily wet cough for over 4 weeks is never normal.
+- Fever with no working spleen is an emergency.
+- Coughing blood needs prompt review.
+## S
+PCD Support UK.
+## R
+- [Shoemark 2025: European and American diagnostic guideline](https://doi.org/10.1183/13993003.00745-2025)
+- [Robson 2026: standards of care in England](https://doi.org/10.1183/23120541.00466-2025)
+- [GeneReviews: primary ciliary dyskinesia](https://www.ncbi.nlm.nih.gov/books/NBK1122/)
+
+@wilson-disease
+## K
+- Copper builds up because ATP7B cannot move it into bile.
+- It can present with liver, brain, blood or psychiatric illness, at any age from about 3.
+- Treatable. Missed, it kills.
+- Test every sibling at once.
+- Acute liver failure with haemolysis: phone a transplant centre now.
+## B
+About 1 in 30,000 people are diagnosed. Studies of gene frequency suggest up to about 1 in 7,000, so there may be missed cases, low penetrance, or both. About 1 in 90 people carry a variant on the older figures.
+## T
+### The copper pump
+Copper is absorbed from food. In liver cells, ATP7B has two jobs: load copper onto caeruloplasmin, and push the excess into bile. When it fails, copper damages liver cells, spills into blood, and settles in the brain, eyes, kidneys and joints.
+### Variants
+Over 700 disease-causing variants are known. p.His1069Gln is commonest in central and northern Europe, and p.Arg778Leu in East Asia. Most people have two different variants.
+Compare Menkes disease: ATP7A, X-linked, too little copper.
+## H
+- Tiredness, jaundice, swelling, bruising, nose bleeds.
+- Slurred speech, drooling, tremor, clumsiness, change in handwriting.
+- School or work decline, mood change, impulsive acts, psychosis.
+- Dark urine and sudden anaemia.
+- No periods, miscarriages, kidney stones, joint pain.
+- Siblings with liver or “psychiatric” illness, or unexplained death. Related parents.
+## E
+| Sign | How to check |
+| Kayser-Fleischer ring | Brown-green rim at the edge of the cornea. Needs a slit lamp |
+| Liver | Large or small and firm; spleen; fluid |
+| Speech | Read a paragraph aloud |
+| Tremor | Hold arms bent with elbows out: “wing-beating” |
+| Dystonia | Fixed grin, posture of hand or foot |
+| Walking | Heel to toe |
+| Mental state | Attention, mood, insight |
+| Nails | Blue moons (rare) |
+## C
+### Leipzig score
+Points are given for rings, neurological signs, low caeruloplasmin, haemolysis, liver copper, urine copper and gene variants. Four or more establishes the diagnosis. Two disease-causing variants give four points alone.
+## I
+| Test | Typical result | Trap |
+| Caeruloplasmin | Under 0.1 g/l is strong; 0.1 to 0.2 is suspicious | Raised by oestrogen and inflammation; low in 20% of carriers |
+| 24-hour urine copper | Over 1.6 µmol in adults; over 0.64 may be used in children | Raised in other liver disease |
+| Exchangeable copper ratio | Over 15 to 18.5% | Not everywhere |
+| Liver copper | Over 250 µg/g dry weight | Patchy |
+| MRI brain | Bright basal ganglia, thalamus, brainstem | Can be normal in liver disease |
+| R172 | Two variants | One variant only in a few: look for dosage or deep changes |
+Acute liver failure clues: haemolysis with a negative Coombs test, low alkaline phosphatase, and enzymes that are only modestly raised.
+## V
+Genotype predicts age and organ poorly. Truncating variants tend to give earlier disease with lower caeruloplasmin. Siblings may differ. Diet, iron, other genes and sex may matter. Women have more acute liver failure.
+## X
+| Feature | Frequency, about |
+| First signs in the liver | 40 to 50% |
+| First signs in the nervous system | 35 to 45% |
+| Psychiatric first | 10% |
+| Rings with neurological disease | 90 to 95% |
+| Rings with liver disease | 50% |
+### Family sums
+- Sibling: 1 in 4. A well sibling with normal copper tests in adult life has a lower risk, but use the gene test.
+- Child: affected parent passes one copy. Partner carrier 1 in 90, passes it half the time: 1 in 180. With a carrier rate of 1 in 45, it would be 1 in 90.
+- Nephew or niece: 2/3 × 1/2 × 1/90 × 1/2, about 1 in 540.
+## D
+- Autoimmune hepatitis: antibodies may also be positive in Wilson disease.
+- Fatty liver in a young slim person.
+- Viral and drug hepatitis.
+- Parkinson disease under 40, dystonia, Huntington disease.
+- MEDNIK syndrome (AP1S1), and disorders of glycosylation (low caeruloplasmin).
+- Aceruloplasminaemia: iron, diabetes, no copper excess.
+- Manganese disorders (SLC30A10, SLC39A14).
+- First psychosis or drug use.
+- Bile duct disease, which also raises copper.
+## N
+Liver disease usually starts between 5 and 35, and brain disease between 15 and 40. Late onset after 60 is recorded. Without treatment it progresses to liver failure or severe disability and death. With early, steady treatment, life length is near normal. Liver tests improve over 2 to 6 months. Neurological recovery is slower, and some disability may stay.
+## M
+### Medicines
+| Drug | Use | Watch |
+| Penicillamine | Removes copper | Rash, kidney protein loss, low blood count, lupus-like illness; give vitamin B6 |
+| Trientine | Removes copper; fewer side effects | Iron lack; bowel upset |
+| Zinc | Blocks absorption; for maintenance, or for people with two variants but no symptoms yet | Stomach upset; less effective in liver disease |
+Start low in neurological disease, as up to 1 in 4 or so may worsen at first.
+### Monitoring
+Blood count, liver tests, urine protein, 24-hour copper, and non-caeruloplasmin copper at 1, 3 and 6 months, then twice a year. Too much treatment causes anaemia and low white cells.
+### Transplant
+For acute liver failure or end-stage disease. It corrects the copper fault. It is debated for neurological disease alone.
+### Diet
+Avoid liver and shellfish at first. Limit nuts, chocolate and mushrooms. Check well water with copper pipes.
+### Research
+Gene therapy with viral vectors has reached early human trials. Many patients have antibodies to the viruses used. No product is licensed.
+## G
+- Recessive. Test all siblings from age 2 to 3, with the known variants. Start treatment before symptoms.
+- Parents and children: children are carriers at least. Offer partner testing if wished, or copper tests at 2 to 3 years.
+- Carriers do not need treatment.
+- Two variants and normal copper tests: monitor in a specialist clinic, as penetrance is not fully known.
+- Missed doses kill. Support adherence, above all in teenagers.
+## P
+- Never stop treatment in pregnancy. Reduce chelator dose by about 25 to 50% in the last months by specialist plan, to help wound healing.
+- Zinc can continue unchanged.
+- Assess varices and liver function before conception.
+- Breastfeeding on chelators is discussed case by case.
+- Prenatal testing is seldom requested.
+## Q
+? A girl of 15 has liver failure, haemolysis and a low alkaline phosphatase. What do you do?
+= Treat as Wilson disease and call a transplant centre. Do not wait for genetics.
+? Her brother, 9, is well. What tests?
+= The family’s variants now, with liver tests, caeruloplasmin and urine copper. Treat if affected.
+? A man of 24 has slurred speech, a tremor and new depression. Caeruloplasmin is normal. Is it excluded?
+= No. Do a slit lamp test, urine copper, MRI and R172.
+? Why might he worsen after starting penicillamine?
+= Copper moves quickly from stores to blood and brain. Start low and slow.
+? A sister has one ATP7B variant and a slightly low caeruloplasmin. Does she have the disease?
+= Probably a carrier. Check that the family’s second variant is absent and that urine copper is normal.
+## W
+- Any unexplained liver disease or movement disorder under 40: test for it.
+- Stopping treatment can cause fatal liver failure within months.
+- A negative antibody test for haemolysis with jaundice is a red flag.
+## S
+Wilson’s Disease Support Group UK, British Liver Trust.
+## R
+- [Poujois 2026: change from zinc to trientine](https://doi.org/10.1186/s13023-026-04311-8)
+- [GeneReviews: Wilson disease](https://www.ncbi.nlm.nih.gov/books/NBK1512/)
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [head, ...parts] = x.trim().split(/\n## /), b = BOOK.find(e => e.id === head.slice(1).trim());
   if (!b) throw Error('No reference entry ' + head);
