@@ -1,8 +1,8 @@
 // Checks every risk answer against an independent simulation or direct count of genotypes, and checks the content format.
 const { RISK, parseAnswer, isRight, val } = require('../js/risk.js');
 const fs = require('fs'), path = require('path'), vm = require('vm'), dir = path.join(__dirname, '../content/');
-const files = ['areas', 'cancer', ...fs.readdirSync(dir).map(f => f.replace('.js', '')).filter(f => !['areas', 'cancer'].includes(f))];
-const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM, BOOK, CODE_NAMES })');
+const files = [...fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8').matchAll(/content\/(\w+)\.js/g)].map(m => m[1]);
+const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM, BOOK, CODE_NAMES, EURO })');
 const N = 3e6, R = Math.random; let bad = 0;
 const ok = (c, m) => { if (!c) { bad++; console.log('FAIL', m); } };
 // Each simulation returns [counted, hits] from first principles.
@@ -50,5 +50,8 @@ for (const b of C.BOOK) {
   ok(b.codes.every(k => C.CODE_NAMES[k]), 'reference code ' + b.id); ok((b.kind === 'c' ? [b.genes, b.inh, b.key, b.dx, b.mx, b.fam] : [b.ask, b.look, b.think, b.test, b.warn]).every(Boolean), 'reference text ' + b.id);
 }
 console.log(C.BOOK.length + ' reference entries');
+ok(C.EURO.length === 24, 'European syllabus has 24 groups');
+for (const g of C.EURO) for (const [label, to] of g.items) { const [k, ...x] = to.split('-'), id = x.join('-'); ok(k === 'ref' ? bid.has(id) : k === 'topic' && T.has(id), `European syllabus: ${label} > ${to}`); }
+console.log(C.EURO.reduce((a, g) => a + g.items.length, 0) + ' European syllabus items linked');
 console.log(bad ? bad + ' problems' : 'All checks passed');
 process.exit(bad ? 1 : 0);

@@ -60,7 +60,8 @@ function home() {
       <li><a href="#topics"><b>All topics</b><span>${TOPICS.length} topics, ${SBA.length} questions, ${CASES.length} cases</span><i>${Math.round(mastery(SBA) * 100)}%</i></a></li>
       <li><a href="#reference"><b>Reference</b><span>${BOOK.length} short entries on conditions and clinic problems</span></a></li>
       <li><a href="#risk"><b>Pedigree risk sums</b><span>${RISK.length} types, with new numbers each time</span><i>${Math.round(riskMastery() * 100)}%</i></a></li>
-      <li><a href="#curriculum"><b>Curriculum checklist</b><span>Find where each condition is covered</span></a></li></ul></section>
+      <li><a href="#curriculum"><b>Curriculum checklist</b><span>Find where each condition is covered</span></a></li>
+      <li><a href="#europe"><b>European syllabus</b><span>All 24 groups of conditions for the ECMGG</span></a></li></ul></section>
     <section><h2>Practise for the exam</h2><ul class="list">
       <li><a href="#mock"><b>ECMGG written paper</b><span>Timed single best answers</span></a></li>
       <li><a href="#saq"><b>RCPath short answers</b><span>Write, then mark against a model</span></a></li>
@@ -77,7 +78,7 @@ function area(id) {
 }
 const topicRow = t => `<li><a href="#topic-${t.id}"><b>${t.name}</b><span>${t.genes}</span><i>${Math.round(mastery(inTopic(t.id)) * 100)}%</i></a></li>`;
 function topicsPage() {
-  page(`<h1>All topics</h1><label for="find"><b>Find a topic, gene or condition</b></label><input type="text" id="find" autocomplete="off"><div class="row"><a class="btn" href="#curriculum">Curriculum checklist</a><a class="btn" href="#practice-all">Practise everything</a></div><div id="found"></div>`);
+  page(`<h1>All topics</h1><label for="find"><b>Find a topic, gene or condition</b></label><input type="text" id="find" autocomplete="off"><div class="row"><a class="btn" href="#curriculum">Curriculum checklist</a><a class="btn" href="#europe">European syllabus</a><a class="btn" href="#practice-all">Practise everything</a></div><div id="found"></div>`);
   const draw = () => {
     const q = $('#find').value.trim().toLowerCase(), hit = t => !q || [t.name, t.genes, t.codes.join(' '), t.trap, ...t.points.flat()].join(' ').toLowerCase().includes(q);
     const h = AREAS.filter(a => a.id !== 'risk').map(a => { const ts = topicsIn(a.id).filter(hit); return ts.length ? `<div class="head sm">${pic(a.id, 56)}<h2><a href="#area-${a.id}">${a.name}</a></h2></div><ul class="list">${ts.map(topicRow).join('')}</ul>` : ''; }).join('');
@@ -239,13 +240,18 @@ function refPage(id) {
     <dl>${rows.map(r => `<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl>
     ${b.upd.length ? `<section class="upd"><h2>Recent guidance</h2>${b.upd.map(u => `<p>${u[0]} <a href="${u[1]}" target="_blank" rel="noopener">${u[2]}</a></p>`).join('')}</section>` : ''}
     <div class="two">${b.codes.length ? `<section><h2>Tests</h2>${codeList(b.codes)}<p class="small">Codes match Test Directory v9.2, November 2026. GeneRoute shows the full criteria.</p></section>` : ''}
-    <section><h2>Learn more</h2><ul class="links"><li><a href="#topic-${t.id}">Revise and practise: ${t.name}</a></li>${b.kind === 'c' ? `<li><a href="${gene(b)}" target="_blank" rel="noopener">Search GeneReviews</a></li>` : ''}${t.refs.filter(k => b.area === 'cancer' && /UKCGG/.test(REFS[k][0])).map(k => `<li>${src([k])}</li>`).join('')}</ul></section></div><p class="small">${report(b.name)}</p>`);
+    <section><h2>Learn more</h2><ul class="links"><li><a href="#topic-${t.id}">Revise and practise: ${t.name}</a></li>${b.gene ? `<li><a href="${gene(b)}" target="_blank" rel="noopener">Search GeneReviews</a></li>` : ''}${t.refs.filter(k => b.area === 'cancer' && /UKCGG/.test(REFS[k][0])).map(k => `<li>${src([k])}</li>`).join('')}</ul></section></div><p class="small">${report(b.name)}</p>`);
 }
 
 /* ---------- Curriculum checklist ---------- */
 function curriculum() {
   const n = CURRICULUM.reduce((a, s) => a + s.groups.reduce((b, g) => b + g.items.length, 0), 0);
-  page(`<p class="crumb"><a href="#topics">All topics</a></p><h1>Curriculum checklist</h1><p>Every presentation and condition named in section 3.4 of the 2021 Clinical Genetics curriculum (updated January 2026), plus the specialty capabilities: ${n} items. Each links to the topic that covers it.</p>${CURRICULUM.map(s => `<h2>${s.name}</h2>${s.groups.map(g => `<h3>${g.label}</h3><ul class="chips">${g.items.map(i => { const m = mastery(inTopic(i[1])); return `<li><a href="#topic-${i[1]}">${m >= .8 ? '<b aria-label="secure">✓</b> ' : ''}${i[0][0].toUpperCase() + i[0].slice(1)}</a></li>`; }).join('')}</ul>`).join('')}`).join('')}<p class="small">A tick means you got at least 80% of that topic’s questions right last time. The European syllabus for the ECMGG is wider, and lists many rarer conditions that are not all covered here. <a href="https://uems-genetics.org/Documents/ETR%20MedGen%202023_23-10-21.pdf" target="_blank" rel="noopener">See the European syllabus</a>.</p>`);
+  page(`<p class="crumb"><a href="#topics">All topics</a></p><h1>Curriculum checklist</h1><p>Every presentation and condition named in section 3.4 of the 2021 Clinical Genetics curriculum (updated January 2026), plus the specialty capabilities: ${n} items. Each links to the topic that covers it.</p>${CURRICULUM.map(s => `<h2>${s.name}</h2>${s.groups.map(g => `<h3>${g.label}</h3><ul class="chips">${g.items.map(i => { const m = mastery(inTopic(i[1])); return `<li><a href="#topic-${i[1]}">${m >= .8 ? '<b aria-label="secure">✓</b> ' : ''}${i[0][0].toUpperCase() + i[0].slice(1)}</a></li>`; }).join('')}</ul>`).join('')}`).join('')}<p class="small">A tick means you got at least 80% of that topic’s questions right last time. The ECMGG covers more rare conditions. <a href="#europe">See the European syllabus</a>.</p>`);
+}
+
+function europe() {
+  const n = EURO.reduce((a, g) => a + g.items.length, 0);
+  page(`<p class="crumb"><a href="#topics">All topics</a></p><h1>European syllabus</h1><p>The ${EURO.length} groups of conditions in the 2023 European training requirements, which the ECMGG follows: ${n} items. Each links to its entry.</p>${EURO.map(g => `<details class="eu"><summary><b>${g.name.replace(/^3\.\d+ /, '')}</b> (${g.items.length})</summary><ul class="chips">${g.items.map(i => `<li><a href="#${i[1]}">${i[0]}</a></li>`).join('')}</ul></details>`).join('')}<p class="small">Where the syllabus names only a category, such as “other”, this site covers the main examples. <a href="https://uems-genetics.org/Documents/ETR%20MedGen%202023_23-10-21.pdf" target="_blank" rel="noopener">See the syllabus document</a>.</p>`);
 }
 
 /* ---------- Progress and about ---------- */
@@ -263,11 +269,11 @@ function about() {
 function route() {
   stopClock(); const h = location.hash.slice(1) || 'home', [a, ...r] = h.split('-'), id = r.join('-');
   if (h === 'main') return;
-  const V = { home, topics: topicsPage, curriculum, exams, reference, ref: () => refPage(id), progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), risk: () => id ? risk(id) : riskList(),
+  const V = { home, topics: topicsPage, curriculum, europe, exams, reference, ref: () => refPage(id), progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), risk: () => id ? risk(id) : riskList(),
     daily: () => runSBA(dailySet(), { title: 'Daily five', daily: 1 }), mistakes: () => runSBA(shuffle(due()).slice(0, 15), { title: 'Mistakes', empty: 'Nothing is due today. Missed questions come back the next day.' }),
     practice: () => runSBA(shuffle(id === 'all' ? SBA : areaOf(id.slice(3)) && id.startsWith('in-') ? inArea(id.slice(3)) : inTopic(id)), { title: id === 'all' ? 'All topics' : id.startsWith('in-') ? (areaOf(id.slice(3)) || {}).name : (topic(id) || {}).name || 'Practice', empty: 'There are no questions here yet.' }) };
   (V[a] || home)(); scrollTo(0, 0);
-  const sec = a === 'risk' ? 'risk' : ['reference', 'ref'].includes(a) ? 'reference' : ['exams', 'mock', 'saq', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
+  const sec = a === 'risk' ? 'risk' : ['reference', 'ref'].includes(a) ? 'reference' : ['exams', 'mock', 'saq', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'europe', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
   document.querySelectorAll('nav a').forEach(n => n.getAttribute('href') === '#' + sec ? n.setAttribute('aria-current', 'page') : n.removeAttribute('aria-current'));
 }
 addEventListener('hashchange', () => { route(); main.focus({ preventScroll: true }); }); route();

@@ -16,6 +16,7 @@ Open `index.html` in a browser. There is nothing to install or build.
 | `content/cancer.js` | Cancer topics, questions, cases, oral stations and references |
 | `content/*.js` | One file for each other area, in the same format |
 | `content/reference.js` | The A to Z reference. Original text: do not copy from textbooks |
+| `content/euro.js` | European syllabus (ECMGG): 24 groups, the extra reference entries, and questions on them. One line per entry, format at the top of the file |
 | `content/curriculum.js` | Curriculum checklist. The tests check that every item is covered |
 | `js/risk.js` | Pedigree risk questions, with new numbers each time |
 | `js/app.js` | Pages, timers and progress |
