@@ -5,3 +5,5 @@
   if (!b) throw Error('No reference entry ' + id);
   b.notes = page || id;
 });
+// Entries whose key figures have been compared with GeNotes by AI. This is not a clinician review.
+'multiple-endocrine-neoplasia-type-1 multiple-endocrine-neoplasia-type-2 tuberous-sclerosis hereditary-pancreatitis li-fraumeni-syndrome beckwith-wiedemann-syndrome alport-syndrome monogenic-obesity familial-pituitary-tumours incontinentia-pigmenti lynch-syndrome brca1 brca2 palb2 atm-and-chek2 familial-adenomatous-polyposis mutyh-associated-polyposis peutz-jeghers-syndrome juvenile-polyposis pten-hamartoma-tumour-syndrome birt-hogg-dube-syndrome hlrcc-fh-tumour-syndrome hereditary-paraganglioma-sdhx gorlin-syndrome hereditary-diffuse-gastric-cancer neurofibromatosis-type-1 ataxia-telangiectasia fanconi-anaemia xeroderma-pigmentosum familial-primary-hyperparathyroidism nijmegen-breakage-syndrome'.split(' ').forEach(id => { BOOK.find(e => e.id === id && e.notes).compared = '27 December 2026'; });

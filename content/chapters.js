@@ -238,7 +238,7 @@ E Not usually needed for genetic assessment. Refer any breast symptom urgently.
 I R208 or R207 in an affected relative first. • Unaffected testing only when criteria are met and no affected relative is available. • R444 for treatment decisions about PARP inhibitors. • Predictive testing (R242) once the variant is known.
 D BRCA2, PALB2, RAD51C, RAD51D, TP53, PTEN and familial risk from common variants.
 N Breast cancer risk to 80 is about 72%, rising steeply from 30 to 50. Ovarian cancer risk is about 44%, mostly after 40, and high-grade serous. Second breast cancer risk is about 40% over 20 years. Prostate and pancreatic risks are slightly raised. Male breast cancer risk is about 0.4 to 1%.
-M Annual MRI from 25 to 39, MRI with mammography from 40 to 50, then mammography with or without MRI to 70. • Discuss bilateral risk-reducing mastectomy, which lowers breast cancer risk by over 90%. • Discuss salpingo-oophorectomy once family is complete, not before 35 to 40, with HRT to 50 if no breast cancer. • UKCGG does not recommend ovarian screening. • Preventive drugs are not recommended in UKCGG BRCA1 guidance because most cancers are triple negative. • Men can discuss PSA testing with their GP.
+M Annual MRI from 25 to 39, MRI with mammography from 40 to 50, then mammography with or without MRI to 70 (NHS programme, November 2025). GeNotes, last reviewed in 2023, still starts at 30 for most women. • Discuss bilateral risk-reducing mastectomy, which lowers breast cancer risk by over 90%. • Discuss salpingo-oophorectomy once family is complete, not before 35 to 40, with HRT to 50 if no breast cancer. • UKCGG does not recommend ovarian screening. • Preventive drugs are not recommended in UKCGG BRCA1 guidance because most cancers are triple negative. • Men can discuss PSA testing with their GP.
 G Autosomal dominant, 1 in 2, with incomplete and age-dependent penetrance. New variants are rare. A true negative result returns a person close to population risk, adjusted for the other side of the family. Two pathogenic variants are rare and cause a Fanconi-like condition. Predictive testing is for adults.
 P PGT is licensed and should be mentioned to carriers of childbearing age. Prenatal testing is possible but rarely requested. MRI contrast and mammography are avoided in pregnancy, so plan screening around it.
 S BRCA groups through Breast Cancer Now, Ovarian Cancer Action, Prevent Breast Cancer.
@@ -249,19 +249,19 @@ H As for BRCA1, with special attention to male breast cancer, prostate cancer (a
 E Not usually needed.
 I R208, R207 or R430. • R444 for treatment. • A tumour-only BRCA2 variant needs a germline test before relatives are tested.
 D BRCA1, PALB2, ATM, CHEK2 and familial prostate or pancreatic cancer.
-N Breast cancer risk to 80 is about 69%, with a later peak than BRCA1. Ovarian risk is about 17%, mostly after 50. Men have a breast cancer risk of about 7% and a prostate cancer risk roughly two to five times that of other men, often aggressive. Pancreatic cancer risk is a few per cent. Most breast tumours are oestrogen receptor positive.
+N Breast cancer risk to 80 is about 69%, with a later peak than BRCA1. Ovarian risk is about 17%, mostly after 50. Men have a breast cancer risk of about 4 to 7% and a prostate cancer risk roughly two to five times that of other men, often aggressive. Pancreatic cancer risk is a few per cent. Most breast tumours are oestrogen receptor positive.
 M Breast screening as for BRCA1. • Salpingo-oophorectomy once family is complete, not before 40 to 45. • Preventive drugs, such as tamoxifen, can be offered if there is no reason against them. • Men: yearly PSA from 40, with referral if over 3.0 ng/ml, and breast awareness. • Pancreatic surveillance through EUROPAC when family history fits.
 G Autosomal dominant, 1 in 2. Two pathogenic variants cause Fanconi anaemia type D1, with a very high risk of early childhood cancer. Consider partner testing when both come from a community with founder variants or are related.
 P PGT is licensed. Discuss timing of children alongside surgery. Predictive testing is delayed until adulthood.
 S As for BRCA1. Prostate Cancer UK for men.
 
 @palb2
-B PALB2 links BRCA1 to BRCA2. Loss-of-function variants are found in about 1 in 800 to 1,000 people and in about 1% of familial breast cancer.
+B PALB2 links BRCA1 to BRCA2. Loss-of-function variants are found in about 1 in 700 to 1,000 people and in about 1% of familial breast cancer.
 H As for BRCA1, including pancreatic and male breast cancer.
 E Not usually needed.
 I R208 or R207. • Most missense variants are of uncertain or low significance: check the classification before acting.
 D BRCA1, BRCA2, ATM and CHEK2.
-N Breast cancer risk to 80 is about 53%, from about 35% with no family history to over 70% with two affected relatives. Tumours may be triple negative. Ovarian cancer risk is about 5%, pancreatic cancer 2 to 3% and male breast cancer about 1%.
+N Breast cancer risk to 80 is about 53%, from about 35% with no family history to over 70% with two affected relatives. Tumours may be triple negative. Ovarian cancer risk is about 5% (range 2 to 10%), pancreatic cancer 2 to 3% and male breast cancer about 1%.
 M NHS very high risk breast programme from 25, without needing a CanRisk score. • Use CanRisk to personalise discussions about mastectomy, including 10-year risk. • Consider salpingo-oophorectomy at 50 if lifetime ovarian risk is 5% or more. • Pancreatic surveillance through EUROPAC when there is a family history on that side.
 G Autosomal dominant, 1 in 2, with risk strongly modified by family history and common variants. Two variants cause Fanconi anaemia type N, with childhood solid tumours. Consider partner testing before a pregnancy.
 P PGT may be considered. Explain Fanconi anaemia risk only when the partner has a chance of carrying a variant.
@@ -273,7 +273,7 @@ H Breast cancer in close relatives, because it alters advice more than the gene 
 E Not usually needed.
 I R208. • Check the exact variant: CHEK2 p.Ile157Thr and many missense changes carry little added risk. • CanRisk with full family history, hormones and density where available.
 D Polygenic familial breast cancer and high-risk genes.
-N Truncating variants raise breast cancer risk about two to two and a half times, giving a lifetime risk of roughly 20 to 30%. CHEK2 cancers are mostly oestrogen receptor positive. Prostate risk is modestly raised in both. ATM adds some pancreatic risk.
+N Truncating variants raise breast cancer risk about two to two and a half times, giving a lifetime risk of roughly 20 to 30%. CHEK2 cancers are mostly oestrogen receptor positive. Prostate risk is modestly raised in both. ATM also raises pancreatic risk about fourfold, with one lifetime estimate of 5 to 14%. ATM c.7271T>G gives a breast cancer risk of about 50%, with a wide range.
 M Screening by personal risk. Moderate (17 to 29%): mammography yearly 40 to 49. High (30% or more): yearly 40 to 59. • Very high risk programme from 30 if the 10-year risk meets the threshold (8% at 30 to 39, 12% at 40 to 49). • Direct entry from 30 for ATM c.7271T>G and for two CHEK2 variants. • Discuss mastectomy only if lifetime risk is 30% or more. • PSA can be considered from 50.
 G Autosomal dominant, 1 in 2, with low to moderate penetrance. A relative without the variant is not a true negative: she may still have raised risk from family history. Two ATM variants cause ataxia-telangiectasia, so discuss partner testing when relevant.
 P PGT is not usually offered for moderate-risk variants. For ataxia-telangiectasia it is.
@@ -298,7 +298,7 @@ E Skin for sebaceous adenomas or carcinomas and keratoacanthomas.
 I All new bowel and womb cancers should have MMR testing by IHC or MSI. • MLH1 loss: BRAF V600E and MLH1 promoter methylation to find sporadic cases (methylation only for womb cancer). • R210 germline testing. • No germline variant: test the tumour for two acquired changes.
 D Sporadic MLH1 methylation, two acquired MMR variants, polymerase proofreading disease, MUTYH polyposis and familial bowel cancer without MMR loss.
 N Risks to 75. MLH1: bowel 46%, womb 43%, ovary 10%. MSH2: bowel 43%, womb 57%, ovary 17%, and the highest urinary tract and skin risk. MSH6: bowel 15%, womb 46%, ovary 13%, with later onset. PMS2: bowel and womb risks are much lower. Survival after Lynch-related bowel and womb cancer is good.
-M Colonoscopy every 2 years from 25 (MLH1, MSH2) or 35 (MSH6, PMS2) to 75. • Aspirin daily for at least 5 years: UKCGG gives 75 mg from 20 (MLH1, MSH2) or 30 (MSH6, PMS2). Test for H. pylori first. • Hysterectomy with BSO not before 35 to 40 for MLH1, MSH2 and MSH6; after the menopause for PMS2. • No womb or ovarian screening outside research, but act fast on abnormal bleeding. • Register on the national Lynch portal. • MMR-deficient cancers respond well to immunotherapy.
+M Colonoscopy every 2 years from 25 (MLH1, MSH2) or 35 (MSH6, PMS2) to 75. • Aspirin daily for at least 5 years: UKCGG gives 75 mg from 20 (MLH1, MSH2) or 30 (MSH6, PMS2). GeNotes still lists the older 150 mg dose. Test for H. pylori first. • Hysterectomy with BSO not before 35 to 40 for MLH1, MSH2 and MSH6; after the menopause for PMS2. • No womb or ovarian screening outside research, but act fast on abnormal bleeding. • Register on the national Lynch portal. • MMR-deficient cancers respond well to immunotherapy.
 G Autosomal dominant, 1 in 2. Predictive testing from about 18, or shortly before screening starts. If both partners carry a variant in the same gene, the risk of constitutional mismatch repair deficiency is 1 in 4.
 P PGT is licensed. Discuss family completion before gynaecological surgery.
 S Lynch Syndrome UK, Bowel Cancer UK.
@@ -316,7 +316,7 @@ P Prenatal testing and PGT are appropriate once both variants are known.
 S European C4CMMRD network, Lynch Syndrome UK.
 
 @familial-adenomatous-polyposis
-B APC controls Wnt signalling. Loss of the second copy starts an adenoma. Incidence is about 1 in 8,000 to 10,000. Position matters: variants near codon 1309 cause severe early polyposis; those at either end of the gene cause attenuated disease; desmoid risk rises with variants beyond about codon 1400. GAPPS, a gastric polyposis, results from promoter 1B variants.
+B APC controls Wnt signalling. Loss of the second copy starts an adenoma. Incidence is about 1 in 8,000 to 10,000. Position matters: variants near codon 1309 cause severe early polyposis; those at either end of the gene cause attenuated disease; desmoid risk rises with variants beyond about codon 1400. GAPPS, a gastric polyposis, results from promoter 1B variants. The common Ashkenazi variant p.Ile1307Lys raises bowel cancer risk 1.5 to 2 times but does not cause FAP.
 H Rectal bleeding, change in habit, and age at colectomy or death in relatives. • Desmoid tumours, thyroid cancer, liver tumour in a young child, and dental problems.
 E Skull and jaw osteomas, epidermoid cysts (especially before puberty), abdominal wall masses, and teeth. • CHRPE on eye examination: four or more, or in both eyes, is suggestive.
 I Colonoscopy with polyp count and histology. • R211 panel, or R414 in children with signs outside the bowel. • Test blood and polyps if mosaicism is likely.
@@ -347,7 +347,7 @@ I Clinical criteria: two or more Peutz-Jeghers polyps, or polyps or typical pigm
 D Laugier-Hunziker syndrome, Carney complex, juvenile polyposis, PTEN disease, and normal lip freckles.
 N Median age at first symptom is 10 to 13, usually from small bowel polyps. About half have intussusception by 20. Lifetime cancer risk is high (37 to over 80% by 70), including bowel, breast (30 to 50%) and pancreas (10 to 35%). Rare tumours: ovarian sex cord tumours, adenoma malignum of the cervix, and testicular Sertoli cell tumours.
 M Upper endoscopy, colonoscopy and small bowel imaging from 8, repeated every 3 years if polyps are found; otherwise resume at 18. • Remove small bowel polyps over 1.5 to 2 cm, or if causing symptoms. • Breast MRI in the very high risk programme from 30. • Pancreatic surveillance through research. • Examine testes yearly in boys. • Follow cervical screening and report bleeding.
-G Autosomal dominant, 1 in 2. About 25% are new. Test at-risk children by 8, or sooner with symptoms.
+G Autosomal dominant, 1 in 2. About 25% are new. Predictive testing can be offered from 3, and should be done by 8, when surveillance starts.
 P PGT and prenatal testing are possible. Anaemia and bowel obstruction need watching in pregnancy.
 S PJS support through the Polyposis Registry.
 
@@ -357,9 +357,9 @@ H Bleeding, anaemia, polyp prolapse and low albumin. • Nosebleeds, stroke or b
 E Clubbing, pallor, telangiectases and head size.
 I Criteria: more than five juvenile polyps in the bowel, juvenile polyps throughout the gut, or any number with a family history. • R211 with dosage. • Exclude PTEN when the head is large. • A contiguous 10q23 deletion (BMPR1A and PTEN) causes severe infantile polyposis.
 D Solitary juvenile polyp (common and harmless), PTEN hamartoma syndrome, Peutz-Jeghers syndrome and Cronkhite-Canada syndrome.
-N Bowel cancer risk is about 40 to 70% over a lifetime. Gastric polyposis and cancer are mainly linked to SMAD4. Infantile disease can be fatal through bleeding and protein loss. SMAD4 can also cause aortic root dilation.
+N Bowel cancer risk is about 40 to 70% over a lifetime. Gastric polyposis and cancer are mainly linked to SMAD4. Infantile disease can be fatal through bleeding and protein loss. Up to about three quarters of people with SMAD4 variants have signs of HHT, and over a third may have aortic disease.
 M Colonoscopy from 15, every 1 to 3 years, earlier with symptoms. • Upper endoscopy from 18 (SMAD4) or 25 (BMPR1A). • SMAD4: assess for HHT with chest imaging and echocardiogram, and link to an HHT centre. • Surgery if polyps cannot be controlled.
-G Autosomal dominant, 1 in 2, with about 25 to 50% new. Test children by 15, or earlier for SMAD4, because lung AVMs matter in childhood.
+G Autosomal dominant, 1 in 2, with about 25 to 50% new. Predictive testing can be offered from 3. Do it by 15 for bowel surveillance, and earlier for SMAD4, because lung AVMs matter in childhood.
 P Screen for lung AVMs before pregnancy in SMAD4 carriers. PGT is possible.
 S Polyposis Registry, HHT UK.
 
@@ -383,7 +383,7 @@ I R213, or a Cleveland Clinic score giving at least 10%. • Thyroid ultrasound.
 D Gorlin syndrome, Birt-Hogg-Dube syndrome, juvenile polyposis, PIK3CA overgrowth, Proteus syndrome, tuberous sclerosis and familial macrocephaly.
 N Lifetime breast cancer risk is about 40 to 60% or more, depending on ascertainment. Thyroid cancer (usually follicular or papillary) is about 6 to 38% and can occur in childhood. Womb cancer is about 20 to 28% and kidney up to 30%, though these may be overestimates. Adult Lhermitte-Duclos disease is a benign cerebellar tumour.
 M Yearly thyroid ultrasound from 18, earlier with a family history under 16. • NHS very high risk breast programme from 30. • Renal ultrasound every 2 years from 40. • Colonoscopy at 35 to 40, then by findings. • Baseline skin review from 30. • No routine womb screening: investigate abnormal bleeding fast. • Development and school support for children.
-G Autosomal dominant, 1 in 2, high penetrance of some sign by 30 but varied severity. New variants account for between 10 and 45%. Testing in childhood is appropriate, as it guides development and thyroid care.
+G Autosomal dominant, 1 in 2, high penetrance of some sign by 30 but varied severity. Estimates of the share that is new vary widely, from 10% to over half. Testing in childhood is appropriate, as it guides development and thyroid care.
 P Prenatal testing and PGT are possible. Macrocephaly may complicate delivery.
 S PTEN UK and Ireland.
 
@@ -429,8 +429,8 @@ H Headache, sweating, palpitations, high blood pressure, neck lump, tinnitus, ho
 E Blood pressure lying and standing, neck, cranial nerves (IX to XII) and ear.
 I R223. • Plasma metanephrines with 3-methoxytyramine. • MRI from skull base to pelvis; functional imaging for tumours. • Loss of SDHB staining in the tumour supports pathogenicity for any SDHx gene.
 D VHL, MEN2, NF1, MAX, TMEM127 and FH disease.
-N SDHB: tumours outside the adrenal, 25% or more metastatic, but lifetime penetrance only about 20 to 40% by 60. SDHD: many head and neck tumours, with penetrance over 60 to 80% when paternally inherited. SDHC: lower risk, mostly head and neck. SDHA: very low penetrance (a few per cent).
-M SDHB: yearly symptoms, blood pressure and biochemistry from 5; abdominal MRI every 12 to 24 months from 10; neck and thorax MRI every 2 to 3 years from 14 to 16. • SDHD (paternal) and SDHC: biochemistry from 10 and MRI every 2 to 3 years from 13 to 16. • Alpha blockade before surgery. • Surveillance of incidental SDHA carriers is not routine.
+N SDHB: tumours outside the adrenal, metastatic in 25 to 40%, but penetrance in relatives only about 20 to 30%. SDHD: many head and neck tumours, with penetrance about 40 to 50% in relatives who inherit it from the father, and higher in older family studies. SDHC: about 10 to 25%, mostly head and neck. SDHA: very low penetrance (a few per cent).
+M SDHB: yearly symptoms, blood pressure and biochemistry from 5; abdominal MRI every 12 to 24 months from 10; neck and thorax MRI every 2 to 3 years from 14 to 16 (UKCGG; GeNotes says 10 to 14). • SDHD (paternal) and SDHC: biochemistry from 10 and MRI every 2 to 3 years from 13 to 16. • Alpha blockade before surgery. • Surveillance of incidental SDHA carriers is not routine.
 G Autosomal dominant. SDHD and SDHAF2: tumours follow inheritance from the father; after maternal inheritance the risk is 5% or less. The variant still passes at 1 in 2, so risk can reappear in the next generation. Two variants can cause mitochondrial complex II disease.
 P Measure metanephrines before pregnancy and in the first trimester. PGT may be considered for SDHB.
 S AMEND, Pheo Para Alliance.
@@ -441,7 +441,7 @@ H Painful skin lumps, worse in the cold. • Heavy periods, fibroids or hysterec
 E Firm skin-coloured or brown papules on trunk and limbs, often in clusters or a band.
 I R365 or R224. • Biopsy of skin or uterine lesions; loss of FH staining or 2SC positivity helps. • Distinguish pathogenic variants for recessive disease only.
 D Sporadic fibroids, other kidney cancer syndromes, and Birt-Hogg-Dube syndrome.
-N Skin leiomyomas appear at a mean of about 25 to 30. Fibroids affect most women, in the 20s and 30s. Kidney cancer risk is about 15% in families and may be lower otherwise. It is often a single, fast-growing tumour that spreads when small.
+N Skin leiomyomas appear at a mean of about 25 to 30. Fibroids affect most women, in the 20s and 30s. Kidney cancer risk is about 15 to 21% in families and may be lower otherwise. It is often a single, fast-growing tumour that spreads when small.
 M Yearly renal MRI with thin slices from 10 to 75. • Remove any solid lesion promptly with wide margins, not by watchful waiting. • Consider yearly gynaecology review and ultrasound from 20. • Pain control for skin lumps.
 G Autosomal dominant, 1 in 2. Two variants cause fumarase deficiency, with severe brain disease: 1 in 4 if both parents are carriers. Test children by about 8 to 10.
 P Discuss fertility early because of fibroids. Consider partner testing for recurrent disease risk or related parents.
@@ -453,8 +453,8 @@ H Collapsed lung, age and number of episodes. • Facial bumps after 20. • Kid
 E Small white dome-shaped papules on nose, cheeks, neck and upper trunk; skin tags; mouth papules.
 I R224 or R190. • Skin biopsy shows fibrofolliculoma. • Chest CT: thin-walled cysts, mainly basal and next to the septa. • Kidney MRI.
 D Tuberous sclerosis, PTEN disease, LAM, Marfan syndrome, vascular EDS, alpha-1 antitrypsin deficiency and simple pneumothorax.
-N Skin signs develop in over 80%, usually after 25. Lung cysts affect over 80% and pneumothorax about 25 to 30%, mostly before 40. Kidney tumours affect about 15 to 30%, at a mean age of about 50. They are often chromophobe or hybrid types and tend to grow slowly.
-M Kidney MRI yearly from 18 to 70. • Baseline chest CT at 20 or at diagnosis. • Kidney-sparing surgery at about 3 cm. • Avoid smoking. Discuss flying after a recent pneumothorax, and avoid scuba diving. • Colonoscopy only for family history. • Laser for skin if wanted.
+N Skin signs develop in over 80%, usually after 25. Lung cysts affect over 80% and pneumothorax about 25 to 30%, mostly before 40. Kidney tumours affect about 15 to 35% of people diagnosed through signs, at a mean age of about 50, but only about 1% of FLCN carriers found in population studies. They are often chromophobe or hybrid types and tend to grow slowly.
+M Kidney MRI yearly from 18 to 70. • Baseline chest CT at 20 or at diagnosis (UKCGG); GeNotes advises this mainly for people exposed to pressure changes. • Kidney-sparing surgery at about 3 cm. • Avoid smoking. Discuss flying after a recent pneumothorax, and avoid scuba diving. • Colonoscopy only for family history. • Laser for skin if wanted.
 G Autosomal dominant, 1 in 2, with varied signs within a family. Offer predictive testing from 18.
 P No major effect on pregnancy; treat sudden breathlessness as possible pneumothorax.
 S BHD Foundation (Myrovlytis Trust).
@@ -489,7 +489,7 @@ H Histology of every stomach cancer (diffuse or intestinal), lobular breast canc
 E Lips and palate. Otherwise normal.
 I R215. • Expert pathology. • Endoscopy with the Cambridge protocol: many random and targeted biopsies in a specialist centre.
 D Sporadic gastric cancer, H. pylori disease, GAPPS, Lynch syndrome and Li-Fraumeni syndrome.
-N Diffuse gastric cancer risk to 80 is about 40% in men and 30% or more in women from tested families, and lower in families found by chance. Lobular breast cancer risk is about 40 to 55%. Tiny early cancer foci are found in most removed stomachs, but not all would progress.
+N Diffuse gastric cancer risk to 80 is about 30 to 40% in more recent studies, up to 70% in older studies of severe families, and lower when found by chance. Lobular breast cancer risk is about 40 to 55%, with a reported range of 23 to 68%. Tiny early cancer foci are found in most removed stomachs, but not all would progress.
 M Total gastrectomy is recommended between 20 and 30 in confirmed families, after careful preparation. • Yearly specialist endoscopy for those who defer. • Breast MRI in the very high risk programme from 30; mastectomy can be considered. • Treat H. pylori. • After gastrectomy: lifelong B12, dietitian and bone care.
 G Autosomal dominant, 1 in 2. Predictive testing from 16 to 18. Interpret CDH1 missense variants cautiously. A variant found by chance on a breast panel needs different counselling from one in a classic family.
 P Women can have healthy pregnancies after gastrectomy with nutrition support. PGT may be considered.
@@ -1089,7 +1089,7 @@ H Age at first patches, lumps, pain, headache, vision, seizures, school progress
 E Count patches. Freckles in armpits and groin, lumps, plexiform areas (soft, thick skin with hair or pigment), Lisch nodules, spine, tibia, height, head, blood pressure and visual acuity. Examine both parents’ skin and eyes.
 I Two or more criteria: six or more patches (5 mm before, 15 mm after puberty), freckling, two neurofibromas or one plexiform, optic glioma, two Lisch nodules or choroidal change, bone lesion, pathogenic variant, or affected parent (2021 criteria). • R222 for uncertain cases, mosaicism or reproductive plans. • MRI only for symptoms or signs. • RNA analysis improves detection.
 D Legius syndrome, mosaic NF1, constitutional MMR deficiency, McCune-Albright, Noonan with multiple lentigines, NF2 and normal skin (one or two patches).
-N Patches by 1 year, freckles by 3 to 5, neurofibromas from puberty. Half have learning difficulty. Optic glioma: 15%, symptomatic in 5%, mostly under 7. Scoliosis 10%, tibial dysplasia 2 to 5%, malignant nerve sheath tumour 8 to 13% lifetime. Life expectancy is reduced by 8 to 15 years.
+N Patches by 1 year, freckles by 3 to 5, neurofibromas from puberty. Half have learning difficulty. Optic glioma: 15%, symptomatic in 5%, mostly under 7. Scoliosis 10%, tibial dysplasia 2 to 5%, malignant nerve sheath tumour 8 to 15% lifetime. Life expectancy is reduced by 8 to 15 years.
 M Yearly review for all, by the Manchester checklist used locally. • Eye checks at least yearly to 8. • Blood pressure yearly: renal artery stenosis in children, phaeochromocytoma in adults. • Breast screening from 40 to 50. • MEK inhibitors for inoperable plexiform tumours. • National Complex NF1 service (Manchester and London) for difficult problems.
 G Autosomal dominant, 1 in 2, full penetrance by 8 years. Severity cannot be predicted. Unaffected parents: under 1%. Mosaic (segmental) NF1: risk is below 1 in 2, but an affected child has full disease. At-risk child: check skin yearly; no patches by 5 makes NF1 very unlikely.
 P Prenatal testing and PGT are available. In pregnancy neurofibromas may grow and blood pressure needs care. Check for spinal tumours before epidural.
@@ -1168,7 +1168,7 @@ P Scan for heart defects, ear shape, small eyes, polyhydramnios and cleft. Prena
 S CHARGE Family Support Group, Sense.
 
 @fanconi-anaemia
-B At least 22 FANC genes repair DNA crosslinks. FANCA causes about 60 to 70%, then FANCC and FANCG. All are recessive except FANCB (X-linked) and RAD51 (dominant). BRCA2 (D1), PALB2 (N) and BRIP1 (J) are also Fanconi genes. Prevalence is about 1 in 130,000 to 160,000.
+B About 20 or more FANC genes repair DNA crosslinks. FANCA causes about 60 to 70%, then FANCC and FANCG. All are recessive except FANCB (X-linked) and RAD51 (dominant). BRCA2 (D1), PALB2 (N) and BRIP1 (J) are also Fanconi genes. Prevalence is about 1 in 130,000 to 160,000.
 H Growth, bruising, infections, thumb surgery, kidney anomalies, hearing, fertility, and severe reactions to chemotherapy. • Relatedness. • Early cancers in siblings, or breast and pancreatic cancer in parents.
 E Short stature, small head and eyes, thumbs and radii, café-au-lait and pale patches, hips, genitals and ears. About a quarter to a third have no visible anomalies.
 I Chromosome breakage test with diepoxybutane or mitomycin C (R260 or R258). • If blood is mosaic, test skin fibroblasts. • Gene testing (R229) after a positive test. • Blood count, film, HbF and marrow.
@@ -1741,7 +1741,7 @@ P Tumours are sometimes seen on third-trimester scans. Prenatal testing is possi
 S Neuroblastoma UK, Solving Kids’ Cancer UK.
 
 @xeroderma-pigmentosum
-B Faults in nucleotide excision repair (XPA to XPG) leave ultraviolet damage in DNA. The variant type (POLH) cannot copy past that damage. UK incidence is about 2 to 3 per million births.
+B Faults in nucleotide excision repair (XPA to XPG) leave ultraviolet damage in DNA. The variant type (POLH) cannot copy past that damage. It affects about 1 to 3 per million births in Europe, and more in Japan and North Africa.
 H Severe burning after minutes of sun in some, or freckles before 2 in others. • Painful eyes in light. • Falls, hearing loss and learning decline. • Related parents.
 E Freckles and pale spots on exposed skin, dry skin, skin cancers, inflamed eyes, reduced reflexes, deafness, head size and gait.
 I R227, with cell repair tests where results are unclear. • Baseline skin photographs, eye examination, hearing test, neurology review and vitamin D.
@@ -1813,12 +1813,12 @@ P Small head may appear late on scan. Use DNA testing with known variants.
 S Contact, Immunodeficiency UK.
 
 @familial-primary-hyperparathyroidism
-B About 5 to 10% of primary hyperparathyroidism is inherited. MEN1 is the commonest cause. CDC73 causes hyperparathyroidism-jaw tumour syndrome. RET and CDKN1B are less common. CASR variants cause the benign look-alike.
+B About 10% of primary hyperparathyroidism is inherited. MEN1 is the commonest cause. CDC73 causes hyperparathyroidism-jaw tumour syndrome. RET and CDKN1B are less common. CASR variants cause the benign look-alike.
 H Age at onset, stones, fractures, tiredness, previous neck surgery. • Family stones, ulcers, pituitary or pancreatic tumours, thyroid cancer, adrenal tumours. • Jaw swelling and womb tumours.
 E Neck, face for angiofibromas, jaw, skin, blood pressure and visual fields.
 I Repeat calcium with parathyroid hormone, vitamin D, kidney function and urine calcium to creatinine clearance. • R151. • R226 for parathyroid cancer. • R217 where the picture suggests MEN1. • In CDC73 disease: jaw X-ray and kidney scan.
 D Familial hypocalciuric hypercalcaemia, sporadic adenoma, lithium, thiazides, and vitamin D problems.
-N MEN1: all four glands, often recurring after surgery. MEN2A: mild. CDC73: often one gland, with 15 to 20% lifetime risk of parathyroid cancer, ossifying jaw fibromas in about a third, kidney cysts and womb tumours.
+N MEN1: all four glands, often recurring after surgery. MEN2A: mild. CDC73: often one gland, with a parathyroid cancer risk of about 15%, ossifying jaw fibromas in about a third, kidney cysts and womb tumours.
 M Do not operate until familial hypocalciuric hypercalcaemia is excluded. • MEN1: subtotal or total removal with thymus. • CDC73: remove the affected gland whole without spilling. • CDC73 carriers: yearly calcium from about 5 to 10, with jaw and kidney imaging at intervals set by the specialist team.
 G Usually autosomal dominant, 1 in 2, with incomplete penetrance. If gene tests are clear and the family is small, offer first-degree relatives a calcium check.
 P High calcium in pregnancy risks loss, pre-eclampsia and newborn fits from low calcium. Joint endocrine care.
