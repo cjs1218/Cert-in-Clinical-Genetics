@@ -293,7 +293,7 @@ function reference() {
   };
   $('#find').oninput = draw; $('#pick').onchange = draw; draw();
 }
-const PARTS = { B: 'Background', H: 'History', E: 'Examination', I: 'Investigations', D: 'Differential diagnosis', N: 'Natural history', M: 'Management and surveillance', G: 'Genetic advice', P: 'Pregnancy and prenatal diagnosis', S: 'Support groups', W: 'Do not miss' };
+const PARTS = { B: 'Background', H: 'History', E: 'Examination', C: 'Diagnostic criteria', I: 'Investigations', D: 'Differential diagnosis', N: 'Natural history', M: 'Management and surveillance', G: 'Genetic advice', P: 'Pregnancy and prenatal diagnosis', S: 'Support groups', W: 'Do not miss' };
 const partBody = x => { const l = x.split(' \u2022 '); return l.length > 1 ? `<ul>${l.map(y => `<li>${y}</li>`).join('')}</ul>` : `<p>${x}</p>`; };
 function refPage(id) {
   const b = BOOK.find(x => x.id === id); if (!b) return reference();
