@@ -58,7 +58,7 @@ function home() {
     <img src="img/hero.jpg" width="1267" height="950" alt="Five trainee doctors reading, talking and climbing on a DNA double helix"></div></section>
     <div class="in"><h2>Choose an area</h2><ul class="tiles">${AREAS.map(a => `<li><a href="#${a.id === 'risk' ? 'risk' : 'area-' + a.id}">${pic(a.id, 120)}<b>${a.name}</b><span>${Math.round(areaMastery(a) * 100)}%</span></a></li>`).join('')}</ul><div class="two"><section><h2>Learn</h2><ul class="list">
       <li><a href="#topics"><b>All topics</b><span>${TOPICS.length} topics, ${SBA.length} questions, ${CASES.length} cases</span><i>${Math.round(mastery(SBA) * 100)}%</i></a></li>
-      <li><a href="#reference"><b>Reference</b><span>${BOOK.length} conditions and clinic problems, ${BOOK.filter(b => b.full).length} with full chapters</span></a></li>
+      <li><a href="#reference"><b>Reference</b><span>${BOOK.length} conditions and clinic problems, each with a full chapter</span></a></li>
       <li><a href="#risk"><b>Pedigree risk sums</b><span>${RISK.length} types, with new numbers each time</span><i>${Math.round(riskMastery() * 100)}%</i></a></li>
       <li><a href="#curriculum"><b>Curriculum checklist</b><span>Find where each condition is covered</span></a></li>
       <li><a href="#europe"><b>European syllabus</b><span>All 24 groups of conditions for the ECMGG</span></a></li></ul></section>
@@ -278,11 +278,11 @@ const gene = b => `https://www.ncbi.nlm.nih.gov/books/NBK1116/?term=${encodeURIC
 const codeList = cs => cs.length ? `<ul class="links">${cs.map(k => `<li><a href="${GR + k}" target="_blank" rel="noopener">${k}: ${CODE_NAMES[k]}</a></li>`).join('')}</ul>` : '';
 let refState = { q: '', a: '' };
 function reference() {
-  page(`<h1>Reference</h1><p>${BOOK.filter(b => b.kind === 'c').length} conditions and ${BOOK.filter(b => b.kind === 'a').length} common clinic problems. ${BOOK.filter(b => b.full).length} have full chapters, and the rest are short notes for now.</p><p class="draft">Draft, waiting for clinician review</p>
+  page(`<h1>Reference</h1><p>${BOOK.filter(b => b.kind === 'c').length} conditions and ${BOOK.filter(b => b.kind === 'a').length} common clinic problems. Each has a full chapter.</p><p class="draft">Draft, waiting for clinician review</p>
     <label for="find"><b>Find a condition, gene, sign or R code</b></label><input type="text" id="find" autocomplete="off">
     <label for="pick"><b>Area</b></label><select id="pick"><option value="">All areas</option>${AREAS.filter(a => BOOK.some(b => b.area === a.id)).map(a => `<option value="${a.id}">${a.name}</option>`).join('')}</select><div id="found" aria-live="polite"></div>`);
   $('#find').value = refState.q; $('#pick').value = refState.a;
-  const row = b => `<li><a href="#ref-${b.id}"><b>${b.name}</b><span>${b.kind === 'c' ? b.genes : 'Look for: ' + b.think}</span>${b.full ? '<i>Full</i>' : ''}</a></li>`;
+  const row = b => `<li><a href="#ref-${b.id}"><b>${b.name}</b><span>${b.kind === 'c' ? b.genes : 'Look for: ' + b.think}</span></a></li>`;
   const draw = () => {
     const q = refState.q = $('#find').value.trim().toLowerCase(), a = refState.a = $('#pick').value, w = q.split(/\s+/).filter(Boolean);
     const text = b => Object.values(b).flat(2).join(' ').toLowerCase();
@@ -303,7 +303,7 @@ function refPage(id) {
     ${b.full ? `${b.kind === 'c' ? dl(rows.slice(0, 3)) : ''}<div class="jump" role="group" aria-label="Jump to a section">${b.full.map(p => `<button data-to="s-${p[0]}">${PARTS[p[0]]}</button>`).join('')}</div>${b.full.map(p => `<section id="s-${p[0]}"${p[0] === 'W' ? ' class="trap"' : ''}><h2 tabindex="-1">${PARTS[p[0]]}</h2>${partBody(p[1])}</section>`).join('')}` : dl(rows)}
     ${b.upd.length ? `<section class="upd"><h2>Recent guidance</h2>${b.upd.map(u => `<p>${u[0]} <a href="${u[1]}" target="_blank" rel="noopener">${u[2]}</a></p>`).join('')}</section>` : ''}
     <div class="two">${b.codes.length ? `<section><h2>Tests</h2>${codeList(b.codes)}<p class="small">Codes match Test Directory v9.2, November 2026. GeneRoute shows the full criteria.</p></section>` : ''}
-    <section><h2>Learn more</h2><ul class="links"><li><a href="#topic-${t.id}">Revise and practise: ${t.name}</a></li>${b.gene ? `<li><a href="${gene(b)}" target="_blank" rel="noopener">Search GeneReviews</a></li>` : ''}${t.refs.filter(k => b.area === 'cancer' && /UKCGG/.test(REFS[k][0])).map(k => `<li>${src([k])}</li>`).join('')}</ul></section></div><p class="small">${report(b.name)}</p></article>`);
+    <section><h2>Learn more</h2><ul class="links"><li><a href="#topic-${t.id}">Revise and practise: ${t.name}</a></li>${b.notes ? `<li><a href="https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/${b.notes}/" target="_blank" rel="noopener">GeNotes (NHS England)</a></li>` : ''}${b.gene ? `<li><a href="${gene(b)}" target="_blank" rel="noopener">Search GeneReviews</a></li>` : ''}${t.refs.filter(k => b.area === 'cancer' && /UKCGG/.test(REFS[k][0])).map(k => `<li>${src([k])}</li>`).join('')}</ul></section></div><p class="small">${report(b.name)}</p></article>`);
   main.querySelectorAll('.jump button').forEach(x => { x.onclick = () => { const h = $('#' + x.dataset.to + ' h2'); h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true }); }; });
 }
 

@@ -67,7 +67,8 @@ for (const b of C.BOOK) {
 console.log(C.BOOK.length + ' reference entries');
 const full = C.BOOK.filter(b => b.full);
 for (const b of full) { const k = b.full.map(p => p[0]), need = b.kind === 'c' ? 'BHEIDNMGPS' : 'BHEDIGW'; ok(new Set(k).size === k.length && [...need].every(x => k.includes(x)), 'chapter sections ' + b.id); const cs = JSON.stringify(b.full).match(/\bR\d{2,3}\b/g) || []; ok(cs.every(c => C.CODE_NAMES[c] || UNLISTED.includes(c)), 'chapter codes ' + b.id + ' ' + cs.filter(c => !C.CODE_NAMES[c])); }
-ok(C.BOOK.slice(0, C.BOOK.findIndex(b => b.id === 'moebius-sequence')).every(b => b.full), 'every UK curriculum entry has a full chapter');
+ok(C.BOOK.every(b => b.full), 'every entry has a full chapter');
+ok(C.BOOK.filter(b => b.notes).every(b => /^[a-z0-9-]+$/.test(b.notes)), 'GeNotes page names');
 console.log(full.length + ' full chapters');
 ok(C.EURO.length === 24, 'European syllabus has 24 groups');
 for (const g of C.EURO) for (const [label, to] of g.items) { const [k, ...x] = to.split('-'), id = x.join('-'); ok(k === 'ref' ? bid.has(id) : k === 'topic' && T.has(id), `European syllabus: ${label} > ${to}`); }
