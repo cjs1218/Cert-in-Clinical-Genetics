@@ -19,6 +19,7 @@ const REFS = {
   msh6: ['UKCGG MSH6 guideline', 'https://www.ukcgg.org/media/12841/msh6-guidelines-v5_final.pdf'],
   pms2: ['UKCGG PMS2 guideline', 'https://www.ukcgg.org/media/12842/pms2-guidelines-v5_final.pdf'],
   plsd: ['Prospective Lynch Syndrome Database, risks to 75 (Gut 2018)', 'https://pubmed.ncbi.nlm.nih.gov/28754778/'],
+  capp3: ['CaPP3 trial: aspirin dose in Lynch syndrome (2026)', 'https://doi.org/10.1016/S2468-1253(26)00114-7'],
   dg27: ['NICE DG27: testing colorectal cancers for Lynch syndrome', 'https://www.nice.org.uk/guidance/dg27'],
   apc: ['UKCGG APC guideline', 'https://www.ukcgg.org/media/12625/ukcgg_apc_guideline_v1_15092023.pdf'],
   smad4: ['UKCGG SMAD4 guideline', 'https://www.ukcgg.org/media/12643/ukcgg_smad4_guideline_v1_15092023.pdf'],
@@ -57,7 +58,7 @@ const TOPICS = [
     points: [
       ['Risks', 'Breast cancer risk to 80 is about 72% for BRCA1 and 69% for BRCA2. Ovarian risk is about 44% and 17%.'],
       ['Pathology', 'BRCA1 tumours are often triple negative. BRCA2 tumours are more often oestrogen receptor positive.'],
-      ['Who to test', 'R208 covers breast cancer under 40, triple negative under 60, bilateral with onset under 60, any male breast cancer, and a CanRisk score of 10% or more.'],
+      ['Who to test', 'R208 covers breast cancer under 40, triple negative under 60, bilateral with onset under 60, any male breast cancer, and a CanRisk score of 10% or more. With Ashkenazi Jewish ancestry, or a grandparent from Westray or Whalsay, breast cancer at any age is enough.'],
       ['Breast screening', 'BRCA1, BRCA2 and PALB2 carriers join the NHS very high risk programme: annual MRI from 25, with mammography added from 40.'],
       ['Ovarian surgery', 'UKCGG: discuss once family is complete. Not before 35 to 40 for BRCA1, or 40 to 45 for BRCA2. For RAD51C, RAD51D and PALB2, consider from 50 if lifetime risk is 5% or more. For BRIP1, consider at 50.'],
       ['Ovarian screening', 'UKCGG does not recommend it. Surgery is the effective way to lower risk.'],
@@ -75,7 +76,7 @@ const TOPICS = [
       ['Other measures', 'Aspirin 75 mg daily from 20 (MLH1, MSH2) or 30 (MSH6, PMS2), after H. pylori testing. Discuss hysterectomy with BSO for MLH1, MSH2 and MSH6, not before 35 to 40. For PMS2, discuss hysterectomy after the menopause.']
     ],
     trap: 'Two carriers of variants in the same mismatch repair gene have a 1 in 4 chance of a child with constitutional mismatch repair deficiency.',
-    refs: ['mlh1', 'msh2', 'msh6', 'pms2', 'dg27', 'bsg', 'plsd', 'g_lynch'] },
+    refs: ['mlh1', 'msh2', 'msh6', 'pms2', 'dg27', 'capp3', 'bsg', 'plsd', 'g_lynch'] },
   { id: 'polyposis', area: 'cancer', name: 'Polyposis', genes: 'APC, MUTYH, STK11, SMAD4, BMPR1A', codes: ['R211', 'R414', 'R212'], checked: '2026-12-27', reviewed: null,
     points: [
       ['FAP', 'Autosomal dominant, APC. Hundreds to thousands of adenomas. About 20 to 25% of cases are new variants.'],
