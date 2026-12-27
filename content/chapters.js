@@ -1295,7 +1295,7 @@ E Acuity, colour vision (red-green lost early), central scotoma, swollen nerve f
 I R42. • OCT, visual fields, MRI to exclude other causes. • ECG for pre-excitation.
 D Optic neuritis, dominant optic atrophy (OPA1), toxic or nutritional optic neuropathy, compression, giant cell arteritis and neuromyelitis optica.
 N Onset peaks at 15 to 35 but occurs at any age. About half of male and 10% of female carriers lose vision. Most settle at 6/60 or worse. Partial recovery is best with m.14484T>C (up to 60%) and poorest with m.11778G>A (about 4 to 25%).
-M Stop smoking and limit alcohol. • Idebenone started early. • Register sight impairment; low vision and work support. • Gene therapy remains in trials.
+M Stop smoking and limit alcohol. • Idebenone from age 12 (NICE TA1093, 2025), started early. • Register sight impairment; low vision and work support. • Gene therapy remains in trials.
 G Maternal. All children of a carrier woman inherit the variant, if homoplasmic. Affected men have no risk to children. Predictive testing can confirm carrier status but cannot predict sight loss.
 P Prenatal testing is not usually useful, as outcome cannot be predicted. Discuss egg donation or mitochondrial donation if requested.
 S LHON Society, RNIB.

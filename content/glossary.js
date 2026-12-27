@@ -295,6 +295,17 @@ papilloedema = swelling of the optic nerve head from raised pressure in the brai
 plagiocephaly = a head that is flat or slanted on one side.
 anti-müllerian hormone = a hormone from testes that stops a womb from forming.
 microtubule; microtubules = tiny tubes that give a cell its shape and carry things along.
+homoplasmy; homoplasmic = all copies of mitochondrial DNA in the sample carry the same variant.
+mitochondrial bottleneck; bottleneck = the narrowing in egg formation that lets only a small sample of a mother’s mitochondrial DNA through, so children can have very different levels.
+ragged red fibres; ragged red = muscle fibres packed with faulty mitochondria, which look red and uneven under a special stain.
+ophthalmoplegia; CPEO = weakness of the muscles that move the eyes. CPEO is the slow form seen in mitochondrial disease.
+anion gap = a sum from blood salt results. A high value means that extra acids are present.
+ketones; ketone = fuels made from fat when the body lacks glucose. Low ketones with low glucose suggest a fat-burning disorder or high insulin.
+myoclonus; myoclonic = sudden, brief, shock-like jerks of a muscle or limb.
+central scotoma; scotoma = a blind patch in the field of vision. A central one affects faces and reading.
+status epilepticus = a seizure that goes on for five minutes or more, or repeats without recovery. It is an emergency.
+haplogroup = a branch of the mitochondrial or Y chromosome family tree, defined by shared harmless variants.
+mitochondrial DNA depletion; DNA depletion = too few copies of mitochondrial DNA in a tissue, usually from a nuclear gene fault.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
