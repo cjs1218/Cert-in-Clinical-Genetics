@@ -1247,7 +1247,7 @@ E Arm span and sitting height ratio, short forearms, bowed radius, prominent uln
 I Wrist and forearm X-ray: triangular carpal bones, radial lucency. • R52: dosage of SHOX and its enhancers, then sequencing. • Karyotype in girls, and in boys with other features, since Xp or Yp rearrangements can delete SHOX.
 D Turner syndrome, hypochondroplasia, isolated Madelung deformity from injury, familial short stature and other mesomelic dysplasias.
 N Adult height varies from normal to about 2 to 3 SD below average. Madelung deformity appears around puberty, more in girls because of oestrogen. Wrist pain may limit activity. Learning is normal, unless a larger Xp deletion is present.
-M Growth hormone before growth ends. • Hand surgery for pain. • Avoid repeated wrist loading.
+M Growth hormone before growth ends. NICE TA188 recommends it for growth failure when SHOX deficiency is confirmed by DNA test. • Hand surgery for pain. • Avoid repeated wrist loading.
 G Pseudoautosomal dominant, 1 in 2. A father can pass a Y-linked variant that moves to X through crossover, so sex cannot predict which child is affected. Two affected parents: 1 in 4 Langer dysplasia. Measure parents, who are often short with minor signs.
 P Not usually requested. Langer dysplasia can be seen on second trimester scan.
 S Child Growth Foundation.

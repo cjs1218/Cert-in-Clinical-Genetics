@@ -1962,7 +1962,7 @@ IQ averages 60 to 70. Deaths come from breathing failure, heart disease, infecti
 ## M
 ### By age
 - Baby: feeding support with tube feeds if needed, physiotherapy and early referral to endocrinology.
-- Growth hormone: improves muscle, height and body fat. Do a sleep study before and soon after starting, and look for large tonsils. Avoid in severe obesity or untreated sleep apnoea.
+- Growth hormone: improves muscle, height and body fat. Do a sleep study before and soon after starting, and look for large tonsils. Avoid in severe obesity or untreated sleep apnoea. [NICE TA188](https://www.nice.org.uk/guidance/ta188) recommends it for growth failure in Prader-Willi syndrome, once genetic testing confirms the diagnosis. Judge success by body composition as well as height.
 - Child: calorie limits (often about two thirds of usual needs), locked food, set meals and shared rules at school. Families need support, not blame.
 - Teenager and adult: sex hormones, bone density, diabetes checks, scoliosis and mental health.
 ### Medicines for hunger
@@ -3621,7 +3621,7 @@ Untreated adult height is about 143 to 147 cm in UK women, roughly 20 cm below t
 ## M
 International guidelines were updated in 2024 (Gravholt).
 ### Growth and hormones
-- Growth hormone from about 2 years once growth slows; it adds about 5 to 8 cm.
+- Growth hormone from about 2 years once growth slows; it adds about 5 to 8 cm. [NICE TA188](https://www.nice.org.uk/guidance/ta188) recommends it for girls with growth failure in Turner syndrome.
 - Low-dose oestrogen, preferably through the skin, from 11 to 12. Increase over 2 to 3 years. Add progestogen after bleeding starts or about 2 years.
 - Continue hormones until the usual age of menopause, for bones, heart and wellbeing.
 ### Heart
@@ -9520,6 +9520,8 @@ Feeding is hardest in the first 2 to 5 years. Low glucose is most likely in the 
 - Emergency letter: give glucose early in illness.
 ### Growth and puberty
 - Growth hormone improves height, muscle and glucose stability. Start by specialist plan.
+- NHS access is through the “small for gestational age” rule in [NICE TA188](https://www.nice.org.uk/guidance/ta188). It covers children with growth failure at 4 years or later. The licence also asks for current height below -2.5 SD and height below -1 SD after allowing for the parents.
+- Stop if growth speed rises by less than 50% in the first year, or when final height is near (under 2 cm a year).
 - Watch adrenarche. Puberty blockers for 2 or more years may protect height in some.
 - Bone age checks.
 ### Other
@@ -10689,6 +10691,991 @@ Wilson’s Disease Support Group UK, British Liver Trust.
 ## R
 - [Poujois 2026: change from zinc to trientine](https://doi.org/10.1186/s13023-026-04311-8)
 - [GeneReviews: Wilson disease](https://www.ncbi.nlm.nih.gov/books/NBK1512/)
+@constitutional-mismatch-repair-deficiency
+## K
+- Two faulty copies of one mismatch repair gene. Cancer starts in childhood.
+- Skin looks like NF1. Think of it when NF1 testing is clear or a child with “NF1” has an unusual cancer.
+- PMS2 is the commonest gene, so the family may have little cancer history.
+- Intensive surveillance improves survival.
+- Checkpoint immunotherapy works in many solid tumours, but not in blood cancers.
+## B
+It is very rare: about 1 in a million children where parents are unrelated, and far more often where they are related. A few hundred cases are reported. It may be the most penetrant cancer predisposition known: most people have cancer by 20.
+## T
+### No repair anywhere
+In Lynch syndrome one copy still works, until a tumour loses it. Here neither copy works, so every cell collects errors from the start. Later faults in POLE or POLD1 inside a tumour remove proofreading as well. The result is an extreme number of mutations.
+| Gene | Share, about |
+| PMS2 | 60 to 65% |
+| MSH6 | 20 to 26% |
+| MLH1 or MSH2 | 8 to 22%, by series |
+MLH1 and MSH2 cases tend to have cancer earlier.
+### Why skin signs?
+NF1 is a large gene that is easily hit. Early errors in single skin cells cause café-au-lait patches.
+## H
+- Child or young adult: brain tumour, leukaemia, lymphoma, bowel cancer or many polyps.
+- Second cancer, or severe side effects of treatment.
+- Skin patches from birth, more over time.
+- Parents related, or from the same small community.
+- Bowel or womb cancer in either side, at any age.
+- Brother or sister with childhood cancer.
+## E
+| Sign | How to look |
+| Café-au-lait patches | Often ragged edges and uneven colour; count and measure |
+| Pale patches | Use a Wood lamp |
+| Freckling | Armpits and groin |
+| Pilomatricomas | Hard lumps, face and arms |
+| Neurofibromas, Lisch nodules | Usually absent |
+| Belly, glands, nerves | At every visit |
+## C
+### Score used in Europe (2024)
+Test a person with cancer who scores 3 or more. At least one point must come from the cancer list.
+| Feature | Points |
+| Lynch-type cancer or high-grade adenoma under 25 | 3 |
+| Many bowel adenomas under 25, no other cause | 3 |
+| T-cell lymphoblastic lymphoma under 18 | 2 |
+| High-grade glioma under 25 | 2 |
+| Any other cancer under 18 | 1 |
+| NF1-like skin signs | 2 |
+| Two or more pilomatricomas | 2 |
+| Several developmental vein anomalies on brain MRI | 2 |
+| Lynch syndrome in a first- or second-degree relative | 2 |
+| Related parents | 1 |
+This is a short version. Use the full published table in clinic.
+### Without cancer
+Consider testing a child who has NF1-like signs, no NF1 or SPRED1 variant, and a pointer such as related parents or Lynch syndrome in the family.
+## I
+- Immunohistochemistry: protein is missing in tumour and normal cells. In most tumours normal cells stain, so the laboratory must comment on this.
+- R210 with a method that separates PMS2 from its pseudogene.
+- Blood tests for microsatellite instability in normal cells. New sequencing assays report over 99% accuracy.
+- Do not rely on usual tumour MSI tests: brain tumours can look stable.
+- Test parents to show that the variants are on opposite copies.
+- Avoid a “likely” label. European guidance asks for a firm answer.
+## V
+| Gene | Tendency |
+| MLH1, MSH2 | Blood cancer in early childhood |
+| MSH6, PMS2 | Brain, then bowel; later onset |
+Hypomorphic variants (some repair left) cause disease in adults, with bowel cancer in the 20s and 30s. They may be mistaken for severe Lynch syndrome.
+## X
+### Tumours in 201 patients
+| Site | Share | Median age |
+| Brain | 51% | 9.7 years |
+| Bowel and gut | 22% | 20 years; bowel cancer 16 |
+| Blood | 18% | 9.7 years |
+| Other | 9% | Later |
+### Family sums
+- Sibling: 1 in 4. A well sibling has a 2 in 3 chance of Lynch syndrome.
+- Person with PMS2 Lynch syndrome, unrelated partner: partner’s chance is about 1 in 714. Risk to a child is 1/714 × 1/4, about 1 in 2,900.
+- If the partner is a first cousin on the side with the variant: the partner’s chance is up to 1 in 4 (1 in 8 if it is not known which grandparent’s side), so the risk is 1 in 16 to 1 in 32.
+### Survival
+In one international study, 79% with full surveillance were alive at 4 years, against 15% without. Families who chose surveillance may have differed in other ways.
+## D
+- NF1: usually has Lisch nodules and neurofibromas by teens.
+- Legius syndrome (SPRED1): patches only, no tumours.
+- Li-Fraumeni syndrome: sarcoma, adrenal and choroid plexus cancers.
+- POLE and POLD1 disease: polyps and cancers, with proteins present.
+- FAP and MUTYH disease.
+- Ataxia-telangiectasia and Nijmegen breakage syndrome: lymphoma with other signs.
+- Lynch syndrome with very early cancer.
+## N
+Blood and brain cancers come first, then bowel cancer in the teens, and womb or urinary cancers in young adults. More than half have a second cancer. Low-grade gliomas can turn high-grade, so early surgery is considered. With surveillance and immunotherapy, more people reach adult life.
+## M
+### Surveillance (European group)
+| Test | From | How often |
+| Clinical review | Diagnosis | Every 6 months |
+| Brain MRI | 2 | Every 6 months to 20, then yearly |
+| Colonoscopy | 6 | Yearly; 6-monthly once polyps appear |
+| Upper endoscopy and capsule | About 10 | Yearly |
+| Womb and pelvic ultrasound | 20 | Yearly |
+| Whole-body MRI | Diagnosis | At least once; yearly is optional |
+US groups start several of these earlier.
+### Treatment
+- Contact the national or international expert group at diagnosis.
+- Temozolomide: tumours resist it, and it may add mutations.
+- Checkpoint inhibitors: in 38 people, 64% of brain tumours and all other solid tumours responded, but no blood cancers. Results in a small French series of high-grade glioma were poor.
+- Watch for swelling at the start of treatment (flare), which can look like growth.
+- Aspirin is discussed, but has not been proven here.
+## G
+- Recessive. Both parents have Lynch syndrome: arrange their care at the same visit if you can.
+- Test siblings quickly, because surveillance starts at 2.
+- Tell the wider family about Lynch syndrome.
+- Two shocks at once: a sick child and parents’ own risk. Offer psychology early.
+- Offer partner testing to people with Lynch syndrome who are related to their partner, or who come from a community with a founder variant.
+## P
+- CVS or PGT-M when both variants are known. PMS2 may need special methods.
+- Parents need their own Lynch care before or between pregnancies.
+## Q
+? A girl of 7 has 8 café-au-lait patches and T-cell lymphoma. NF1 testing is clear. What next?
+= Score her: 2 for T-cell lymphoma and 2 for skin. Test the mismatch repair genes (R210) and check parents.
+? The report says MSH6 is lost in tumour and in normal cells. What does it mean?
+= Suspect two inherited faults, not Lynch syndrome alone.
+? Both parents are cousins with a PMS2 variant and are well. Their child is healthy at 3. What do you offer?
+= Test the child now. The risk is 1 in 4 and screening should already have started.
+? Why may standard MSI testing mislead in a brain tumour?
+= Brain tumours from this condition often show few of the usual repeat changes.
+? A child’s glioblastoma has a huge mutation number. What treatment should the team discuss?
+= Checkpoint immunotherapy, through expert advice, and germline testing now.
+## W
+- Do not call it NF1 without checking when cancer is unusual or parents are related.
+- New headache or vomiting: urgent brain imaging, even after a clear scan months ago.
+- Never discard the parents’ own risk.
+## S
+European C4CMMRD network, Lynch Syndrome UK, Children’s Cancer and Leukaemia Group.
+## R
+- [Vasen 2026: care networks, criteria and outcomes](https://doi.org/10.1007/s10689-026-00584-x)
+- [GeneReviews: Lynch syndrome and biallelic disease](https://www.ncbi.nlm.nih.gov/books/NBK1211/)
+
+@mutyh-associated-polyposis
+## K
+- Recessive adenomatous polyposis. Parents are usually well.
+- Two faulty copies give a very high risk of bowel cancer without colonoscopy.
+- Bowel cancer can occur with few or no polyps.
+- One faulty copy: a small increase in risk, with no extra screening.
+- UKCGG: offer testing to the partner, with full gene sequencing.
+## B
+About 1 in 50 people of northern European descent carry one variant (2 to 3% in some studies). About 1 in 10,000 have two. It explains roughly 1% of bowel cancer, and more in people under 50 or with 15 or more adenomas.
+## T
+### Cleaning up oxidised DNA
+Oxygen damages guanine. The damaged base (8-oxoG) pairs wrongly with adenine. MUTYH removes that adenine. Without it, G:C changes to T:A in APC, KRAS and other genes. The tumour carries signature SBS36, and often KRAS p.Gly12Cys.
+### Variants
+| Variant | Old name | Note |
+| p.Tyr179Cys | Y165C | More severe |
+| p.Gly396Asp | G382D | Milder |
+| p.Glu480* | E466X | Commoner with Indian (Gujarati) heritage |
+| p.Pro405Leu | P391L | Dutch families |
+Test the whole gene, not only the two common variants.
+## H
+- Number of adenomas in life, age, and type. Ask for reports.
+- Bowel cancer in brothers and sisters. Parents often clear.
+- Related parents.
+- Womb, ovary, bladder, skin and breast cancer.
+- Upper gut symptoms and past endoscopy.
+- Partner’s family and ancestry.
+## E
+- Usually normal. Look for abdominal scars, a stoma, anaemia.
+- Skin: sebaceous lumps can occur and may mimic Muir-Torre syndrome.
+- Retinal patches and jaw lumps are rare and suggest FAP.
+## I
+- R211 covers MUTYH and other polyposis genes.
+- Known family variant: R242.
+- Colonoscopy with dye or image enhancement, and polyp pathology.
+- Upper endoscopy with a side-viewing look at the ampulla and, as new data suggest, the far duodenum.
+- Tumour clue: KRAS p.Gly12Cys with many G to T changes. Follow up germline only as UKCGG advises.
+## V
+| Genotype | Tendency |
+| Two p.Tyr179Cys | Earlier cancer (mid 40s), more duodenal adenomas |
+| One of each | Between |
+| Two p.Gly396Asp | About 10 years later |
+A 2026 international study of 679 people found that duodenal adenomas were about 5 times more likely with two p.Tyr179Cys copies, and 4 times with two p.Glu480* copies, than with two p.Gly396Asp copies.
+## X
+### Two copies
+| Outcome | Figure, about |
+| Bowel cancer without surveillance, lifetime | 70 to 90% |
+| Bowel cancer present when diagnosed, in clinic series | 60% |
+| Duodenal adenoma by 70 | 17 to 64%, by genotype |
+| Duodenal cancer by 70 | 0.6% |
+In the 2026 study, 13% had duodenal adenomas at the first endoscopy (median age 53). At least 4 of 5 duodenal cancers were in the third or fourth part, which routine tests may not reach.
+### One copy
+A 2026 UK study found a 1.4-fold bowel cancer risk. If the population lifetime risk is about 6%, this gives about 8%. That does not reach the level for extra colonoscopy.
+### Family sums
+- Sibling: 1 in 4 for two copies, 1 in 2 for one.
+- Child, partner untested: 1/50 × 1/2 = 1 in 100.
+- Child, partner fully sequenced and clear: under 1 in 1,000.
+- Child, partner has one variant: 1 in 2.
+## D
+- FAP, including the attenuated form: dominant or new, APC. Mosaic APC can look the same.
+- NTHL1 disease: recessive, many cancer types.
+- POLE and POLD1 disease: dominant.
+- MSH3 and MLH3 disease: recessive, rare.
+- Lynch syndrome: few adenomas.
+- Serrated polyposis: sometimes found alongside.
+- GREM1 duplication: mixed polyps.
+- Colibactin-related polyposis: gut bacteria, no gene found.
+## N
+Adenomas usually number 10 to a few hundred, from the 30s to 50s. Cancer before 30 is rare. Many cancers are on the right side, and more than one may be present. Survival after bowel cancer is better than in sporadic disease. With good surveillance, cancer is mostly preventable.
+## M
+### Bowel
+- Colonoscopy yearly from 18 to 20 (UK). Longer gaps are used when few polyps are found, by specialist decision.
+- Remove polyps by endoscopy when possible.
+- Surgery: colectomy with ileorectal join in most. Rectum removal if there are many rectal polyps.
+- After surgery: check the rectum or pouch yearly.
+### Duodenum
+- Upper endoscopy from about 35, repeated by Spigelman stage.
+- The 2026 study supports genotype-based timing, careful examination of the third and fourth parts, and removing all visible adenomas. UK guidance has not yet changed.
+### Aspirin
+Not proven in this condition. Discuss it case by case.
+### One copy
+Follow family history. Do not offer extra screening for the variant alone.
+## G
+- Offer testing to brothers and sisters first.
+- Offer the partner full MUTYH sequencing, whatever their ancestry. If this cannot be done, offer full testing to the adult children.
+- Children: predictive testing at about 18, when screening starts.
+- A person with one variant: explain the small risk, reassure, and do not test their partner unless there is relatedness, polyposis or early bowel cancer in the partner’s family.
+- Avoid the word “carrier” without saying what it means.
+- Write to relatives in plain terms: “this runs across a generation, not down it”.
+- When a person with two variants has young children, record a date to revisit testing at 18, unless the partner’s result settles it first.
+## P
+- Prenatal testing is legally possible but rarely asked for, as the disease is adult and preventable.
+- Plan colonoscopy before pregnancy when it is due.
+- Discuss fertility before rectal surgery.
+## Q
+? A man of 47 has bowel cancer and 30 adenomas. His parents are in their 80s and well. Which gene?
+= MUTYH. R211 also covers APC and others.
+? He has two variants. His wife is of Pakistani descent. What test should she have?
+= Full sequencing of MUTYH, not just the two common European variants.
+? A woman has one p.Gly396Asp variant from a panel. She asks for yearly colonoscopy. What do you say?
+= Her added risk is small, about 1.4 times average. She follows family history guidance and the national screening programme.
+? A woman has two p.Tyr179Cys copies and a clear duodenum at 50. Can you stop?
+= No. Her genotype has a higher risk, and lesions may be further along. Continue.
+? What tumour change points to MUTYH?
+= KRAS p.Gly12Cys with many G to T changes (signature SBS36).
+## W
+- Polyposis in one generation only: think recessive.
+- Do not promise “no cancer risk” to people with one copy.
+- Check that the two variants are on opposite copies.
+## S
+Bowel Cancer UK, The Polyposis Registry at St Mark’s.
+## R
+- [Truscott 2026: duodenal disease](https://doi.org/10.14309/ajg.0000000000004220)
+- [Sherwood 2026: one variant and bowel cancer](https://doi.org/10.1038/s41698-026-01425-x)
+- [McVeigh 2024: UKCGG partner testing](https://doi.org/10.1136/jmg-2024-109910)
+- [GeneReviews: MUTYH polyposis](https://www.ncbi.nlm.nih.gov/books/NBK107219/)
+
+@peutz-jeghers-syndrome
+## K
+- Dark lip spots in a child and small bowel polyps that block the gut.
+- STK11 is the only known gene. Dosage testing is essential.
+- Start gut surveillance at 8, to prevent emergency surgery.
+- Cancer risk is raised, but newer corrected figures are lower than the classic ones.
+- Look for early puberty and large testes in boys.
+## B
+About 1 in 50,000 to 200,000. About a quarter are new in the family. It affects all ancestries and both sexes equally.
+## T
+### The master switch for energy
+STK11 makes LKB1, an enzyme that turns on AMPK when a cell lacks energy. This calms mTOR and holds cell shape. Loss lets glands and smooth muscle grow together into branching polyps.
+| STK11 change | Share, about |
+| Small variants | 65 to 70% |
+| Exon or whole-gene deletion | 25 to 30% |
+| None found | Under 10% |
+Polyps themselves rarely turn cancerous. Cancer seems to arise mostly from other tissue. A 2026 study found that cancer rates did not follow polyp numbers.
+## H
+- Cramping belly pain, vomiting, black stool, tiredness.
+- Operations or scans for bowel “telescoping” (intussusception).
+- Lip spots in childhood photographs.
+- Boys: breast growth, fast growth. Girls: early periods or bleeding.
+- Watery vaginal discharge (cervix).
+- Smoking.
+- Family: bowel blockage, breast, pancreas, lung and bowel cancer.
+## E
+| Sign | How to look |
+| Lips | Spots 1 to 5 mm that cross the edge of the lip; stretch the lip |
+| Inside the cheeks | Torch; these spots stay for life |
+| Around eyes, nose, anus | May be present |
+| Finger and toe pads | Palm and sole side |
+| Belly | Scars, mass, tenderness |
+| Testes | Size, firmness; breast tissue |
+| Growth and puberty | Plot |
+Ordinary freckles are sparse near the lips and never occur inside the mouth.
+## C
+### Clinical diagnosis: any one
+- Two or more proven Peutz-Jeghers polyps.
+- Any number of these polyps with a close relative affected.
+- Typical spots with a close relative affected.
+- Any number of these polyps with typical spots.
+## I
+- R212, with dosage.
+- Expert pathology: branching muscle inside the polyp.
+- Blood count, iron.
+- Endoscopy both ends, and capsule or MRI of the small bowel.
+- Hormones and testis ultrasound if there are signs.
+## V
+Some studies link truncating variants to earlier polyps and more surgery than missense variants. The link to cancer is not consistent. Do not change surveillance by genotype. People with mosaic STK11 variants can have full signs with a weak or missing signal in blood. If the picture is typical and blood is clear, ask about testing a polyp or skin sample.
+## X
+### Cancer figures, old and new
+| Source | Result |
+| Older pooled families | Any cancer by 70: 37 to over 80% |
+| French network 2026, 161 people, corrected for how families were found | By 70: 18% in men, 37% in women |
+The French study found breast, lung and cervical cancer most often. The small bowel had the highest relative risk. Pancreatic risk was raised about 12-fold at 50, much lower than the 100-fold once quoted. Lung cancer was unexpectedly high. Small numbers mean wide uncertainty.
+### Other figures
+| Outcome | Chance, about |
+| Intussusception by 20 | 50% |
+| Laparotomy by 18, without surveillance | 30% |
+| Ovarian sex cord tumour | Many women, small and benign |
+### Inheritance
+Child 1 in 2. If a parent has no signs and no variant, sibling risk is about 1% or less.
+## D
+- Laugier-Hunziker syndrome: adult onset, nail bands, no polyps.
+- Carney complex (PRKAR1A): lip spots, heart myxoma, skin myxoma.
+- Juvenile polyposis: different polyp type.
+- PTEN syndrome: large head, skin bumps.
+- Cronkhite-Canada syndrome: older adult, hair loss, nail changes.
+- McCune-Albright syndrome.
+- Addison disease: diffuse colour, tiredness.
+- Single Peutz-Jeghers polyp without other signs: usually not the syndrome.
+## N
+Spots appear by 1 to 5 years and fade after puberty, save inside the mouth. Polyps cause pain and bleeding from about 10. In adults, cancer becomes the main concern, mostly after 30. Women have excess risk at young ages, from breast and gynaecological cancer.
+## M
+### Surveillance
+| Site | Plan |
+| Stomach, small and large bowel | From 8. If polyps: every 3 years. If clear: again at 18, then every 3 years. Earlier with symptoms |
+| Breast | Yearly MRI in the NHS very high risk programme from 30, then by programme rules |
+| Cervix | Attend routine screening. Report watery discharge or bleeding |
+| Pancreas | Through research or expert centres (for example EUROPAC) |
+| Testes | Yearly examination to puberty |
+| Lung | No agreed screening. Strong stop-smoking advice |
+### Polyps
+Remove small bowel polyps of 1.5 to 2 cm or more, or any that cause symptoms, by balloon enteroscopy or combined surgery. Clear the whole bowel at any laparotomy, to avoid repeated operations.
+### Emergency
+Severe cramps or vomiting: same-day assessment for intussusception. Give families a letter.
+### Drugs
+mTOR and COX-2 inhibitors are not standard.
+## G
+- Dominant, 1 in 2, with nearly full penetrance for spots or polyps.
+- Offer predictive testing in childhood, and by 8, because it changes care. Test earlier with symptoms.
+- Use balanced cancer figures: say that older studies over-counted severe families.
+- Laser can fade lip spots. Ask about teasing.
+- Offer psychology: pain, surgery and fear of cancer build up.
+## P
+- PGT-M and prenatal testing are available.
+- In pregnancy: anaemia and bowel blockage can be missed as “normal” symptoms.
+- Discuss risk-reducing breast surgery as an individual choice.
+## Q
+? A child of 6 has dark lip spots and colicky pain. What is the immediate concern?
+= Intussusception. Assess today, then arrange R212.
+? STK11 sequencing is clear in a girl with typical polyps and spots. What next?
+= Check that dosage was done. About a quarter have deletions. If still clear, treat on clinical grounds.
+? A mother has read that her son has an 85% cancer risk. How do you respond?
+= That came from small, selected families. Newer corrected figures are lower, though still raised. Surveillance and not smoking help.
+? A boy of 5 has breast growth. What do you think of?
+= A Sertoli cell tumour of the testis making oestrogen. Examine and scan.
+? Why not wait until 18 to test?
+= Bowel blockage happens in childhood, and endoscopy starts at 8.
+## W
+- Belly pain in this condition is intussusception until excluded.
+- Watery discharge may mean a gland tumour of the cervix, which smear tests can miss.
+- One solitary polyp does not make the diagnosis.
+## S
+The Polyposis Registry at St Mark’s, PJS support groups.
+## R
+- [Rémond 2026: corrected cancer risks](https://doi.org/10.1038/s41431-026-02116-8)
+- [GeneReviews: Peutz-Jeghers syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1266/)
+
+@juvenile-polyposis
+## K
+- “Juvenile” names the polyp type, not the patient’s age.
+- One such polyp in a child is common and harmless.
+- BMPR1A and SMAD4 each cause about a quarter of cases.
+- SMAD4 also causes HHT: look for vessel malformations in the lung and brain.
+- SMAD4 carries stomach polyps and cancer.
+## B
+About 1 in 100,000. Between a quarter and a half are new in the family. A single juvenile polyp is found in up to 2% of children.
+## T
+### Growth brakes
+BMP and TGF-beta signals tell gut lining cells to stop dividing. BMPR1A is the receptor. SMAD4 carries the message to the nucleus. Vessel lining also uses SMAD4, which explains HHT.
+Without this brake, the supporting tissue swells and the glands above it grow in response. Cancer can then arise inside a mixed or adenoma-like part of a polyp. So the pathologist should look for and report dysplasia.
+Losing both BMPR1A and PTEN at 10q23 causes juvenile polyposis of infancy: bleeding, diarrhoea, protein loss, large head and birth defects.
+## H
+- Rectal bleeding, polyp passed or seen at the anus, diarrhoea, swelling.
+- Nosebleeds, shortness of breath, migraine, stroke, brain abscess.
+- Heart or cleft defects, delay.
+- Family: polyps, bowel or stomach cancer, HHT, aortic disease.
+## E
+| Sign | How to look |
+| Pallor, swelling | Anaemia, low albumin |
+| Clubbing | Polyps, or lung vessel malformation |
+| Red spots | Lips, tongue, finger pads: press to blanch |
+| Oxygen level | Lying and standing |
+| Head size | Large suggests PTEN |
+| Heart, spine, joints | Marfan-like features and murmurs in SMAD4 |
+## C
+### Clinical criteria: any one
+- More than five juvenile polyps in the bowel.
+- Juvenile polyps in more than one part of the gut.
+- Any number of juvenile polyps with an affected relative.
+Exclude PTEN syndrome and other causes first.
+## I
+- Expert pathology: swollen glands filled with mucus, in an inflamed base.
+- R211 with dosage. Add PTEN if the head is large.
+- Array for infants or for delay (10q23 deletion).
+- Full blood count, iron, albumin.
+- Endoscopy at both ends; small bowel imaging once.
+### If SMAD4
+- Bubble echocardiogram for lung vessel malformation.
+- Brain MRI by HHT centre advice.
+- Echocardiogram for aortic root and valves.
+- Check iron and nosebleeds.
+## V
+| Feature | SMAD4 | BMPR1A |
+| Stomach polyps | Many | Few |
+| Stomach cancer | Raised | Low |
+| HHT signs | Most | No |
+| Aorta and valve disease | In some | No |
+| Heart defects at birth | Few | Few |
+Missense variants in a hot spot at SMAD4 p.Ile500 cause Myhre syndrome: stiff joints, short stature, deafness. It is a different condition, with gain of function.
+## X
+| Outcome | Figure, about |
+| Variant found in people who meet criteria | 40 to 60% |
+| Bowel cancer over a lifetime | 40 to 70% in older series |
+| Stomach cancer with SMAD4 | 10 to 30% |
+| HHT signs with SMAD4 | 75% or more |
+| Aortic enlargement with SMAD4 | Up to about a third |
+Older series lacked modern polyp removal, so present risk is probably lower.
+### Talking about numbers
+Give the gene first, as risk differs. For BMPR1A, speak mainly about the bowel. For SMAD4, cover bowel, stomach and vessels in turn. A person may have severe vessel disease with few polyps, or the reverse, even within one family.
+### Inheritance
+Child 1 in 2. If parents are clear by gene test and endoscopy, siblings have about a 1% risk.
+## D
+- Solitary juvenile polyp.
+- PTEN syndrome: mixed polyps, thyroid and breast disease.
+- Peutz-Jeghers syndrome.
+- HHT from ENG or ACVRL1: no polyposis.
+- Mixed polyposis (GREM1).
+- FAP.
+- Inflammatory polyps with colitis.
+- Cronkhite-Canada syndrome.
+- Gorlin syndrome: stomach hamartomas.
+## N
+Polyps start in the first or second decade. Bleeding is the usual sign. Numbers vary from five to hundreds. Bowel cancer occurs at an average age in the 40s. Severe stomach disease causes bleeding, protein loss and blockage in SMAD4 carriers, and may need gastrectomy. HHT complications can happen at any age, including childhood.
+## M
+### Gut
+| Test | From | How often |
+| Colonoscopy | 15, or earlier with symptoms | 1 to 3 yearly |
+| Upper endoscopy, SMAD4 | 18 | 1 to 3 yearly |
+| Upper endoscopy, BMPR1A | 25 | 1 to 3 yearly |
+Remove polyps over about 1 cm. Surgery is for polyps that cannot be controlled, high-grade change, cancer or severe bleeding.
+### SMAD4 and vessels
+- Manage in an HHT centre.
+- Treat lung vessel malformations by blocking them, to prevent stroke and abscess.
+- Give antibiotic cover before dental work and use air filters on drips when a lung malformation is present or not excluded.
+- Avoid scuba diving.
+- Watch iron: loss may be from nose, stomach or bowel.
+### PTEN deletion
+Add PTEN surveillance for thyroid and, later, breast.
+## G
+- Dominant, 1 in 2, with varied signs.
+- SMAD4: offer testing in early childhood, because of lung malformations.
+- BMPR1A: test by about 12 to 15, or earlier with bleeding or anaemia.
+- Do not assume that a child’s nosebleeds are trivial in SMAD4 families.
+- No variant found: first-degree relatives have colonoscopy from about 15, as advised by specialists.
+- Families with SMAD4 may already attend an HHT clinic without knowing about polyps, or a polyp clinic without knowing about HHT. Check that both are covered, and name both in every letter.
+- Explain that “juvenile polyps” can occur in adults, as the term often confuses relatives and insurers.
+## P
+- Women with SMAD4: exclude lung vessel malformation before pregnancy. Untreated, it can bleed.
+- Check the aorta before and during pregnancy.
+- PGT-M is possible.
+## Q
+? A child of 4 has one juvenile polyp removed and no family history. What follow-up?
+= None is needed for a syndrome. Return if bleeding recurs or more polyps are found.
+? A man of 30 has 20 juvenile polyps and nosebleeds. Which gene, and what is urgent?
+= SMAD4. Screen for lung vessel malformation and check iron.
+? A baby has severe polyposis, a large head and delay. Which test?
+= Array for a 10q23 deletion that removes BMPR1A and PTEN.
+? A SMAD4 carrier has a brain abscess. Why?
+= A lung vessel malformation let bacteria bypass the lung filter.
+? A teenager has a SMAD4 change at p.Ile500, short stature and stiff joints. Is this juvenile polyposis?
+= No. It is Myhre syndrome.
+## W
+- SMAD4 means two diseases. Refer to both teams.
+- Do not dismiss sudden neurological signs: think stroke or abscess.
+- Severe tiredness may be iron loss from more than one place.
+## S
+The Polyposis Registry at St Mark’s, HHT UK.
+## R
+- [GeneReviews: juvenile polyposis](https://www.ncbi.nlm.nih.gov/books/NBK1469/)
+- [GeneReviews: hereditary haemorrhagic telangiectasia](https://www.ncbi.nlm.nih.gov/books/NBK1351/)
+
+@hereditary-paraganglioma-sdhx
+## K
+- Offer genetic testing to everyone with a phaeochromocytoma or paraganglioma who meets R223: about 1 in 3 have an inherited cause.
+- SDHB: more spread. SDHD: many neck tumours, only when inherited from the father.
+- SDHA: very low penetrance. Do not over-screen people found by chance.
+- Block hormones with alpha blockers before any procedure.
+- Never biopsy a tumour before checking hormones.
+## B
+These tumours affect about 3 to 8 people per million each year. Population data suggest that SDHx variants are carried by far more people than ever have a tumour.
+## T
+### Metabolism as a cancer cause
+The SDH enzyme sits in mitochondria. When it fails, succinate builds up. Succinate blocks enzymes that sense oxygen and clean DNA of methyl marks. The cell acts as if starved of oxygen, and makes growth signals and vessels.
+Loss of any one part (A, B, C or D) breaks the complex, so SDHB staining disappears. SDHA staining is lost only with SDHA variants.
+### Parent of origin
+SDHD and SDHAF2 cause tumours almost only after inheritance from the father. The likely reason is loss of the mother’s whole chromosome 11 in the tumour, which removes the working copy and nearby growth controls together.
+## H
+- Spells of headache, sweating, thumping heart, pallor, panic.
+- High blood pressure when young, or swings during anaesthetics, exertion or passing urine (bladder tumour).
+- Neck lump, pulsing noise in the ear, hoarseness, choking, tongue weakness.
+- Kidney cancer under 50, stomach tumour (GIST), pituitary tumour.
+- Draw both sides: which parent passed it on?
+## E
+| Sign | How to check |
+| Blood pressure | Lying and standing; both arms |
+| Neck | Lump at the jaw angle that moves side to side, not up and down |
+| Ear | Red, pulsing mass behind the drum |
+| Tongue, palate, voice, shoulder | Nerves IX to XII |
+| Skin | Café-au-lait patches (NF1), haemangiomas |
+| Thyroid | MEN2 |
+| Eyes | Horner syndrome; retina for VHL |
+## I
+- Plasma free metanephrines (lying, rested) or 24-hour urine. Add 3-methoxytyramine.
+- R223 panel: SDHx, VHL, RET, MAX, TMEM127, FH.
+- MRI skull base to pelvis at diagnosis of SDHx disease.
+- Functional scan: gallium DOTATATE PET is most sensitive in SDHx disease.
+- Tumour SDHB staining: helps to sort uncertain variants.
+- Exclude NF1 by examination.
+## V
+| Gene | Main site | Spread |
+| SDHB | Belly, pelvis, chest | 25 to 40% of those with tumours |
+| SDHD | Neck, often several | Under 10% |
+| SDHC | Neck, chest | Low |
+| SDHA | Any; also GIST | Raised in those with tumours |
+| SDHAF2 | Neck, several | Low |
+SDH-lacking GIST occurs in the stomach of young people and does not respond to imatinib. Carney-Stratakis is GIST with paraganglioma from SDHx variants. Carney triad adds lung chondroma and is usually due to SDHC methylation, not inherited.
+## X
+### Penetrance in relatives
+| Gene | Tumour by 60 to 80, about |
+| SDHB | 20 to 30% |
+| SDHD from father | 40 to 50%, higher in older family studies |
+| SDHD from mother | 5% or less |
+| SDHC | 10 to 25% |
+| SDHA | About 2% in population estimates, up to 10 to 13% in some relative studies |
+| Kidney cancer with SDHB | About 5% |
+### SDHA, 2026
+In a US clinic, 106 people with SDHA variants had up to 10 years of screening. No new SDHA tumour was found. Yet 47% of tumours in affected people behaved aggressively. So most need little screening, but tumours need respect.
+### Worked sum
+A woman has SDHD from her father. Her child has a 1 in 2 chance of the variant, but a tumour risk of only about 0.5 × 5% = 2.5% at most. Her son’s children would again be at full risk.
+## D
+- VHL syndrome: noradrenaline, both adrenals, young.
+- MEN2: adrenaline, medullary thyroid cancer.
+- NF1: adrenal, skin signs.
+- MAX, TMEM127: adrenal, both sides.
+- FH: rare, can spread.
+- EPAS1 (HIF2A): polycythaemia, mosaic.
+- Panic disorder, thyroid excess, cocaine.
+- Neck lump: lymph node, branchial cyst, schwannoma.
+## N
+Tumours arise at about 30 to 40, but SDHB disease has been seen from 6. Neck tumours grow slowly, about 1 mm a year, and many can be watched. Untreated hormone release can cause stroke, heart attack or death. Spread may appear over 10 years after surgery.
+## M
+### Surveillance for well carriers (UKCGG)
+| Gene | Blood pressure and metanephrines | MRI |
+| SDHB | Yearly from 5 | Abdomen every 12 to 24 months from 10; neck to pelvis every 2 to 3 years from 14 to 16 |
+| SDHD (father), SDHC | Yearly from 10 | Every 2 to 3 years from 13 to 16 |
+| SDHA, in tumour families | Yearly from about 10 | Every 3 to 5 years from about 15 |
+| SDHA, found by chance | None | None, unless staining is lost or family history fits |
+GeNotes gives slightly earlier ages for some scans. Follow local agreed policy.
+### Treatment
+- Alpha blocker for 7 to 14 days, then beta blocker if needed. Never beta blocker first.
+- Surgery for hormone-making tumours. SDHB: remove the whole adrenal, not part.
+- Neck tumours: watch, radiotherapy or surgery, by a skull base team. Surgery can harm nerves.
+- Spread: radionuclide therapy, chemotherapy, sunitinib. Belzutifan is licensed in the US (May 2025). No NICE recommendation for this use was found in December 2026.
+- Kidney cancer: NICE NG256 names SDH-deficient tumours as a reason for genetic assessment.
+## G
+- Autosomal dominant. Always record the parent of origin on the pedigree.
+- SDHB: predictive testing from about 5, when checks start. SDHD and SDHC: from about 10.
+- SDHA: offer to first-degree relatives in tumour families, from around 10. Do not cascade after a chance finding in someone with an unrelated cancer.
+- Maternal SDHD: no routine surveillance, by local policy, but tell the next generation.
+- Two faulty copies cause a childhood mitochondrial disease (complex II). Consider related partners.
+- Explain wide uncertainty honestly. Many people with SDHB never have a tumour.
+## P
+- Check metanephrines before pregnancy, or at booking, and again in the second trimester. A missed tumour can kill mother and baby.
+- MRI without contrast is safe.
+- Surgery in the second trimester, or a planned caesarean with tumour removal, by a specialist team.
+- PGT-M: possible for SDHB. Discuss low penetrance.
+## Q
+? A woman of 32 has a pulsing neck lump. Her father’s sister and his father had the same. Which gene?
+= SDHD, passed through her father. Check metanephrines and scan skull base to pelvis.
+? Her brother’s children and her own children: who needs surveillance?
+= Her brother’s, if they have the variant, as it comes from their father. Hers have low tumour risk but can pass it on.
+? A cancer panel in a man with lung cancer finds an SDHA variant. Do you test his children?
+= No, unless the tumour has lost SDH staining or there is a family history.
+? A surgeon starts propranolol for a phaeochromocytoma. What is wrong?
+= Beta block alone lets alpha effects run free and can cause a crisis. Give an alpha blocker first.
+? SDHB stain is lost but SDHA is kept. What does it tell you?
+= One of the SDH genes, not SDHA, is likely to be faulty.
+## W
+- Chest pain, severe headache and very high blood pressure: treat as a crisis.
+- Avoid metoclopramide, steroids and some antidepressants until hormones are controlled.
+- Warn every anaesthetist and midwife.
+## S
+AMEND, Pheo Para Alliance, GIST/PAWS-GIST Cancer UK.
+## R
+- [Hanson 2023: UK SDHA recommendations](https://doi.org/10.1136/jmedgenet-2021-108355)
+- [Ellis 2026: SDHA surveillance results](https://doi.org/10.1530/EO-26-0048)
+- [NICE NG256: kidney cancer](https://www.nice.org.uk/guidance/ng256)
+- [GeneReviews: hereditary paraganglioma](https://www.ncbi.nlm.nih.gov/books/NBK1548/)
+
+@hlrcc-fh-tumour-syndrome
+## K
+- Painful skin lumps, early severe fibroids, and an aggressive kidney cancer.
+- Fibroids are often the first sign. Ask women about surgery under 40.
+- Kidney risk is lower than once thought: about 7% by 70 in a 2026 study of people found in many ways.
+- These kidney tumours spread early. Operate on small solid lesions.
+- Some FH variants cause only recessive disease, and others only phaeochromocytoma.
+## B
+Clinical families are rare, but about 1 in 1,000 people may carry a pathogenic FH variant. Many are carriers of the recessive childhood disease alone, and have little or no tumour risk.
+## T
+### A metabolic tumour gene
+FH turns fumarate into malate in the energy cycle. Without it, fumarate builds up. It sticks to proteins (called 2SC), silences genes by blocking demethylation, and gives a false signal of low oxygen.
+### Three groups of FH variant
+| Group | Meaning |
+| HLRCC | Skin, womb and kidney risk |
+| Phaeochromocytoma only | A few variants |
+| Recessive carrier only | For example c.1431_1433dup (p.Lys477dup): risk is for children if the partner also carries FH |
+Always ask the laboratory which group a variant belongs to.
+## H
+- Skin lumps that hurt with cold, touch or pressure.
+- Heavy periods, pelvic pain, age at fibroids, number and size, surgery.
+- Fertility plans.
+- Kidney cancer in relatives, age and type.
+- High blood pressure spells.
+- Baby in the family with severe delay or seizures.
+## E
+| Sign | How to look |
+| Skin leiomyomas | Firm pink-brown bumps, 2 to 20 mm, on arms, trunk, often in a band. Rub gently with something cold: they may stand up or hurt |
+| Belly | Fibroid womb, kidney mass |
+| Blood pressure | Every visit |
+| Scars | Myomectomy, hysterectomy |
+## C
+Likely with several skin leiomyomas, one proven by biopsy. Suspect with a single lesion and family history, fibroids needing surgery before 40, or kidney cancer of type 2 papillary or FH-deficient pattern. Gene testing confirms.
+## I
+- R365, or R224 when kidney cancer is the main feature.
+- Tumour: loss of FH stain, or positive 2SC stain. FH stain can look normal with some missense variants, so 2SC adds value.
+- MRI of kidneys with contrast and thin slices. Ultrasound misses small lesions.
+- Uncertain variant: FH enzyme activity in cells, in expert centres.
+- FH-deficient fibroid under a microscope: about 1 in 100 fibroids. Most are not inherited, but offer germline testing by criteria.
+## V
+There is no reliable link between most HLRCC variants and the number of lesions. Severity varies in one family. A mother may have only fibroids, while her son has skin lumps or kidney cancer. So ask about all three organs in every relative. Two pathogenic variants cause fumarase deficiency: low tone, seizures, brain malformation and early death.
+## X
+### Kidney cancer
+| Source | Chance by 70, about |
+| Clinic families | 15 to 21% |
+| Large US health system, 2026 (111 people in the HLRCC group) | 7% (range 2 to 15%) |
+| Recessive-only variants, same study | 2.6%, similar to usual risk |
+Risk before 25 was negligible in that study, though childhood cases are reported.
+### Fibroids: review of 410 women (2026)
+| Feature | Result |
+| Mean age at diagnosis | 32 |
+| Several fibroids | 89% |
+| Needed surgery | 94% |
+| Hysterectomy | 67%, at a mean age of 35 |
+| Tested for FH before the gynaecology diagnosis | Under 1% |
+These women came from clinics, so typical carriers may do better.
+### Inheritance
+Child 1 in 2. If both parents carry FH variants: 1 in 4 for fumarase deficiency.
+## D
+- Ordinary fibroids: common, later.
+- Kidney: VHL (clear cell), BHD (chromophobe), MET (papillary type 1), TSC, BAP1, SDHx.
+- Skin: neurofibroma, dermatofibroma, scar.
+- Cowden syndrome.
+- MED12 changes in ordinary fibroids: not inherited.
+- Phaeochromocytoma from SDHx or VHL.
+## N
+Skin lumps start in the 20s and increase. Fibroids start 10 years earlier than usual. Kidney cancer is mostly single, at about 40, and can spread from tumours under 1 cm. Parathyroid adenoma and phaeochromocytoma occur in a few.
+## M
+### Kidney
+- MRI yearly from about 10 to 75 (UKCGG). The 2026 US data question the need in children. Follow UK advice until it changes.
+- Any solid lesion: remove promptly with a wide margin. Do not wait for 3 cm. NICE NG256 treats HLRCC as a higher-risk syndrome, with more frequent imaging and wider surgery.
+- Spread: bevacizumab with erlotinib gives good response rates. Discuss immunotherapy in a specialist centre.
+### Fibroids
+- Yearly review from about 20. Offer ultrasound for symptoms.
+- Hormone treatment, myomectomy or hysterectomy.
+- Ask the pathologist for FH and 2SC stains.
+### Skin
+Removal, laser or freezing. For pain: avoid cold; nifedipine, gabapentin or a nerve block may help.
+### Smoking
+Stop.
+## G
+- Dominant, 1 in 2, with varied penetrance.
+- Predictive testing: by 8 to 10, when imaging starts, or later after discussion of the new data.
+- Chance finding on a panel: check the variant’s group before giving HLRCC advice.
+- Recessive-only carrier: no cancer surveillance. Offer partner testing if related, or if they wish.
+- Tell women that knowing early may protect fertility choices.
+- Men can be missed, because they have no fibroids. Ask about brothers and fathers.
+## P
+- Discuss timing of children, egg freezing and fibroid treatment.
+- Fibroids can cause pain, bleeding and birth problems.
+- PGT-M is available for HLRCC or fumarase deficiency.
+## Q
+? A woman of 29 needs surgery for 10 fibroids. Her mother had a hysterectomy at 34 and an uncle died of kidney cancer. What do you ask pathology to do?
+= FH and 2SC stains. Offer R365 now, and kidney MRI if positive.
+? MRI shows a solid 9 mm kidney lesion in a man with HLRCC. The surgeon suggests waiting. Do you agree?
+= No. These tumours can spread when small. Arrange urgent specialist surgery.
+? A panel for breast cancer finds FH c.1431_1433dup. What does it mean?
+= She carries recessive fumarase deficiency. It is not thought to cause HLRCC.
+? Why is ultrasound not enough?
+= Lesions can be small, and look like cysts or normal tissue.
+? A skin lump hurts in the cold. What is it likely to be?
+= A leiomyoma. Biopsy it.
+## W
+- A “complex cyst” in this condition needs expert review.
+- Do not apply VHL or BHD size rules.
+- Rapid fibroid growth after the menopause needs urgent review.
+## S
+Kidney Cancer UK, HLRCC Family Alliance.
+## R
+- [Hoffman 2026: kidney cancer risk by variant group](https://doi.org/10.1186/s13053-026-00342-1)
+- [Hessi 2026: fibroids review](https://doi.org/10.1038/s41431-026-02255-y)
+- [NICE NG256: kidney cancer](https://www.nice.org.uk/guidance/ng256)
+- [GeneReviews: FH tumour predisposition](https://www.ncbi.nlm.nih.gov/books/NBK1252/)
+
+@birt-hogg-dube-syndrome
+## K
+- Three organs: face bumps, lung cysts with collapse, and kidney tumours.
+- A first collapsed lung in a non-smoker with basal cysts is a classic clue.
+- Kidney tumours are often several and slow. The 3 cm rule applies.
+- MRI, not ultrasound, for the kidneys.
+- Bowel cancer risk is not proven. Screen by family history.
+## B
+Clinic figures suggest 1 in 200,000. Population studies find FLCN variants up to 40 times more often, so many carriers are unaware or mildly affected. About 5 to 10% of first collapsed lungs without a known cause may be due to it.
+## T
+### Folliculin and lysosomes
+FLCN helps cells sense nutrients at the lysosome. When it is lost, the TFEB and TFE3 switches stay in the nucleus and drive growth genes. Most kidney tumours lose the second FLCN copy.
+A run of eight cytosines in exon 11 is a hot spot for insertion or deletion. Any truncating variant can cause all features. There is no “pneumothorax-only” gene change.
+## H
+- Collapsed lung: age, side, number, surgery, smoking.
+- Breathlessness on flights, diving, playing wind instruments.
+- Face bumps, often called acne or skin tags.
+- Kidney tumour type, number and age.
+- Family with collapsed lungs or kidney cancer.
+- Salivary gland lumps, which are rare.
+## E
+| Sign | How to look |
+| Fibrofolliculomas | White or skin-coloured domes, 2 to 4 mm, on nose, cheeks, neck, behind the ears; in side light |
+| Skin tags | Neck, armpits |
+| Mouth | Small bumps on the gums or lips |
+| Chest | Scars, quiet side |
+| Belly | Mass or scars |
+| Look for others | Nail and gum fibromas (TSC), large head (PTEN) |
+## C
+### European guideline (2024)
+A clinical diagnosis without a variant needs one major or two minor points.
+| Point | Detail |
+| Major | More than five fibrofolliculomas or trichodiscomas, one proven by biopsy, adult onset |
+| Minor | Several basal lung cysts on both sides without other cause |
+| Minor | Kidney cancer that is early, multiple or on both sides |
+| Minor | First-degree relative with BHD |
+A pathogenic FLCN variant confirms it.
+## I
+- R224 when kidney disease leads, or R190 when collapsed lungs lead.
+- Skin biopsy by a dermatologist.
+- High-resolution chest CT: thin-walled, oval cysts at the bases, along the septa and near the heart. Lung ultrasound does not diagnose cysts.
+- Kidney MRI.
+- Kidney pathology: hybrid oncocytic, chromophobe. Clear cell also occurs.
+## V
+No strong link between variant and phenotype. Two relatives with the same change may have only skin bumps, or only lung collapse. For this reason all carriers need the same kidney surveillance. Cysts seem commoner with some exon variants. Smoking raises the chance of lung collapse.
+## X
+### In people diagnosed by signs (European guideline)
+| Feature | Lifetime chance |
+| Skin bumps by 70 | 87 to 97% |
+| Collapsed lung | 24 to 48%; median first age 34 |
+| Kidney cancer | 15 to 30% |
+### In people found by chance
+Kidney cancer was found in only about 1% of FLCN carriers in population studies. Use lower and less certain figures for them.
+### Travel
+Risk of collapse is estimated at 0.6% per flight and 0.3% per dive. Commercial flying is generally safe.
+### Inheritance
+Child 1 in 2. New variants are uncommon.
+## D
+### Cysts and collapse
+- LAM and TSC: round cysts all over; women; kidney angiomyolipomas.
+- Marfan, vascular Ehlers-Danlos and Loeys-Dietz syndromes.
+- Alpha-1 antitrypsin deficiency: emphysema.
+- Langerhans cell disease: smoker, upper zones.
+- Sjögren disease and lymphoid pneumonia.
+- Simple collapse in a tall young man.
+### Skin
+- TSC: angiofibromas, redder, from childhood.
+- Cowden syndrome: trichilemmomas.
+- Brooke-Spiegler syndrome (CYLD).
+### Kidney
+VHL, HLRCC, MET, TSC, SDHx, BAP1.
+## N
+Lung cysts are present by the 20s and change little. Lung function stays near normal. Collapse occurs mostly from 20 to 40 and recurs in three quarters without surgery. Skin bumps appear after 25. Kidney cancer is found at about 50, often slow. Clear cell types can spread.
+## M
+### Kidney
+| Guide | Plan |
+| UKCGG | MRI yearly from 18 to 70 |
+| European (2024) | MRI every 1 to 2 years from 20, lifelong |
+Watch solid tumours under 3 cm. At 3 cm, or fast growth, remove the tumour and save the kidney. Heat or freezing is an alternative. This matches NICE NG256, which asks teams to plan imaging together with the chest team.
+### Lung
+- Baseline low-dose CT at diagnosis in adults, usually from 20. No routine repeats.
+- Collapse: usual emergency care. Offer surgery to stick the lung (pleurodesis) after the first or second event.
+- No smoking or vaping.
+- Avoid flying with an untreated collapse. Seek expert advice on diving; most are advised against it.
+### Skin
+Laser helps for a time. mTOR creams did not help in a trial.
+### Bowel
+No extra colonoscopy, except by family history.
+## G
+- Dominant, 1 in 2.
+- Predictive testing from 18. Earlier only for a reason, such as diving or flying plans.
+- Relatives who are well at 60 can still carry it.
+- Ask pilots and divers early.
+- Give each carrier a short letter to show in an emergency: “at risk of collapsed lung; do a chest X-ray for sudden pain or breathlessness”.
+- Skin bumps affect confidence. Ask, and offer a dermatology visit.
+- Chance finding: confirm the variant, examine, scan, and explain that risk is lower than in families.
+## P
+- Pregnancy and labour are usually safe. Sudden chest pain or breathlessness: chest X-ray at once.
+- Vaginal birth is not contraindicated. Consider early pain relief if collapse was recent.
+- PGT-M is available, seldom chosen.
+## Q
+? A woman of 32, non-smoker, has a second collapsed lung. CT shows oval cysts at both bases. What do you do?
+= Test FLCN (R190), look at the skin, scan the kidneys and discuss pleurodesis.
+? A man with BHD has three kidney tumours, the largest 2.2 cm. What is the plan?
+= Watch with MRI at 3 to 6 months, then by growth. Operate at 3 cm.
+? He asks about flying on holiday. What do you say?
+= Commercial flights are generally safe if there is no current collapse. Know the symptoms.
+? His brother has facial bumps but no kidney tumour at 45. Is he clear?
+= No. Offer testing and MRI. Kidney tumours can come later.
+? How do LAM cysts differ?
+= They are round and spread evenly, in women, and often with kidney fatty tumours.
+## W
+- Sudden breathlessness: emergency.
+- Do not remove a whole kidney for a small BHD tumour.
+- Ultrasound can miss these tumours.
+## S
+BHD Foundation (Myrovlytis Trust), Kidney Cancer UK.
+## R
+- [Geilswijk 2024: European guideline](https://doi.org/10.1038/s41431-024-01671-2)
+- [Marciniak 2026: review](https://doi.org/10.1038/s41572-026-00745-3)
+- [NICE NG256: kidney cancer](https://www.nice.org.uk/guidance/ng256)
+- [GeneReviews: Birt-Hogg-Dubé syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1522/)
+
+@nf2-related-schwannomatosis
+## K
+- New name since 2022. It is not a type of NF1.
+- Tumours on both hearing nerves are diagnostic.
+- Up to half or more of people with no family history are mosaic. A clear blood test does not exclude it.
+- Children often present with eye, skin or nerve signs, not hearing loss.
+- Care is through four national centres in England.
+## B
+About 1 in 25,000 to 33,000 births, and about 1 in 60,000 people living with it. Half are the first in the family.
+## T
+### Merlin
+NF2 makes merlin, which tells cells to stop growing when they touch. Schwann cells, meninges and spinal cord lining depend on it. Tumours lose both copies, usually with loss of chromosome 22.
+### Related conditions
+| Gene | Condition | Difference |
+| NF2 | NF2-related schwannomatosis | Both hearing nerves, meningiomas, ependymomas |
+| SMARCB1 | Schwannomatosis | Painful nerve tumours; hearing nerve rarely |
+| LZTR1 | Schwannomatosis | Painful; one hearing nerve in some; common in the population |
+In LZTR1 and SMARCB1 disease, each tumour carries the germline variant plus a different NF2 change on the same chromosome.
+## H
+- Hearing: one side worse, phone use, ringing. Balance in the dark.
+- Vision: squint, cataract, poor sight in one eye.
+- Child: foot drop, hand wasting, facial palsy that did not recover.
+- Limb weakness, numbness, back pain, bladder change.
+- Seizures, headache.
+- Skin lumps since childhood.
+- Family: hearing loss, brain or spine tumours, early death.
+## E
+| Sign | How to check |
+| Hearing | Whisper test, tuning forks, then audiogram |
+| Face and swallow | Nerves V, VII, IX to XII |
+| Balance | Heel to toe, eyes closed |
+| Skin plaques | Slightly raised, rough, darker, hairy, under 2 cm |
+| Nerve lumps | Along a limb nerve; tapping causes tingling |
+| Eyes | Slit lamp: cataract at the back of the lens; retinal membrane or hamartoma |
+| Café-au-lait patches | Few, usually under six |
+| Limbs | Power, reflexes, sensory level |
+## C
+### 2022 international criteria: diagnosis with any one
+- Hearing nerve (vestibular) schwannoma on both sides.
+- The same NF2 variant in two separate tumours.
+- Two major criteria, or one major and two minor.
+### Major
+One-sided vestibular schwannoma; first-degree relative (not a sibling) with NF2 disease; two or more meningiomas; NF2 variant in blood or other normal tissue.
+### Minor
+Ependymoma; schwannoma (count more than one); and, counted once each: young cataract, retinal hamartoma, epiretinal membrane under 40, single meningioma.
+A blood variant with low allele fraction shows mosaicism.
+## I
+- MRI brain with thin cuts through the hearing canals, and whole spine.
+- R221: deep sequencing and dosage of NF2, with LZTR1 and SMARCB1.
+- Clear blood: test two tumours, fresh or frozen. A shared NF2 change means mosaicism. The change can then be tested in children.
+- Audiogram and speech tests, eye examination.
+- Ring chromosome 22 (karyotype) if there is learning disability.
+## V
+| Change | Tendency |
+| Truncating, exons 2 to 13 | Severe: early, many tumours |
+| Splice | Varied; worse in early exons |
+| Missense | Milder |
+| Large deletion | Mild to moderate |
+| Mosaic | Milder, often one-sided or local |
+A UK genetic severity score (1 to 3) uses this to predict hearing loss and survival.
+## X
+| Feature | Frequency, about |
+| Both hearing nerves affected by 30 | 90 to 95% |
+| Meningioma | 50 to 60% |
+| Spinal tumour | 65 to 90% |
+| Cataract | 60 to 80% |
+| Ependymoma | 30 to 50%, few need surgery |
+| No family history | 50 to 60%; up to half or more are mosaic |
+### Chance in children
+| Parent | Risk |
+| Inherited, or variant at 50% in blood | 1 in 2 |
+| Mosaic, variant seen in blood | Under 1 in 2, by level |
+| Mosaic, variant only in tumours | Low, often under 1 in 10 |
+| Child with a clear test for the tumour variant | Population risk |
+### Single vestibular schwannoma
+Under 30: about 1 in 10 or more have a predisposition. Over 50, alone: very unlikely.
+## D
+- Sporadic vestibular schwannoma: one side, over 50.
+- LZTR1 and SMARCB1 schwannomatosis: pain.
+- NF1: many patches, freckles, Lisch nodules. Never both hearing nerves.
+- Meningioma syndromes: SMARCE1 (clear cell), SUFU, BAP1.
+- CMMRD.
+- VHL: endolymphatic sac tumour.
+- Hearing loss from other causes.
+## N
+Average first symptom is about 18 to 24, and diagnosis 5 to 7 years later. Hearing loss is stepwise, and most lose useful hearing by mid-life. Vision may fail too, which makes communication very hard. Older studies gave an average age at death in the 30s to 40s. Specialist centre care has improved this. Cancerous change is rare, but radiation raises it.
+## M
+### Centres and surveillance
+| Test | Plan |
+| Clinical and eye review | From birth or diagnosis, yearly |
+| Hearing | Yearly |
+| Brain MRI | From 10 (earlier with severe variants), yearly at first |
+| Spine MRI | From 10, about every 3 years |
+### Treatment
+- Treat symptoms and threat, not every tumour.
+- Bevacizumab, through the national centres: shrinks about 40% of vestibular tumours, and hearing improves in a similar share. Watch blood pressure and kidney protein. It can affect periods and fertility.
+- Brigatinib: in a trial of 40 people with growing tumours (2024), 10% of target tumours and 23% of all tumours shrank. Hearing improved in 35% of eligible ears. Best results were in meningioma and other schwannomas. It is not routine in the UK: check trial and access status.
+- Surgery: aim to keep hearing and facial movement.
+- Radiosurgery: selected older people. Small risk of cancerous change.
+- Meningiomas: watch, and operate for growth or symptoms.
+### Living well
+- Hearing aids, cochlear or brainstem implant.
+- Lip-reading and sign language before hearing is lost.
+- Never swim alone: people can lose direction under water.
+- Eye care, physiotherapy, pain and psychology support.
+- DVLA advice.
+## G
+- Dominant, 1 in 2 when inherited, and full penetrance by 60.
+- Always ask “could this be mosaic?” in the first person affected.
+- Affected children of a mosaic parent have full, often worse, disease.
+- Test children at risk early in life, as eye signs and tumours occur in childhood.
+- If the variant is unknown: eye checks from birth, hearing and MRI from about 10. MRI normal at 30 makes it very unlikely.
+- Avoid saying “neurofibromatosis type 2” in new letters, but add the old name once.
+## P
+- Plan MRI before pregnancy. Growth in pregnancy is reported, but not proven.
+- Stop bevacizumab well before conception, by specialist plan.
+- Epidural: check for spinal tumours first.
+- CVS or PGT-M with a known variant, including one found only in tumour.
+## Q
+? A child of 6 has a squint, a cataract and a rough skin plaque. What do you think of?
+= NF2-related schwannomatosis. Arrange MRI and R221.
+? A woman of 24 has tumours on both hearing nerves and a clear blood test. What do you tell her about children?
+= She has the condition and is probably mosaic. Test two tumours. Risk to a child is below 1 in 2, and can be tested once the variant is known.
+? A man of 62 has one vestibular schwannoma. Does he need genetics?
+= Usually not, if there are no other tumours or family history.
+? A man of 35 has many painful nerve tumours but normal hearing nerves. Which genes?
+= LZTR1 and SMARCB1.
+? Two tumours share the same NF2 variant that is absent in blood. What does that prove?
+= Mosaicism. It meets the diagnostic criteria.
+## W
+- Sudden weakness, bladder change or loss of vision: urgent imaging.
+- Raised brain pressure can blind: check the optic discs.
+- One normal blood test never excludes it.
+## S
+Nerve Tumours UK, NF2 BioSolutions UK, RNID.
+## R
+- [Plotkin 2024: brigatinib trial](https://doi.org/10.1056/NEJMoa2400985)
+- [Plotkin 2022: updated criteria](https://doi.org/10.1016/j.gim.2022.05.007)
+- [GeneReviews: NF2-related schwannomatosis](https://www.ncbi.nlm.nih.gov/books/NBK1201/)
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [head, ...parts] = x.trim().split(/\n## /), b = BOOK.find(e => e.id === head.slice(1).trim());
   if (!b) throw Error('No reference entry ' + head);

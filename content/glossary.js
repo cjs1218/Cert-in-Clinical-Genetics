@@ -259,6 +259,14 @@ aplasia cutis = a patch of scalp where skin is missing at birth.
 base editing = a way to change one DNA letter without cutting both strands.
 apheresis = a machine that filters one part, such as LDL, out of the blood.
 bronchiectasis = widened, scarred airways that collect mucus and infection.
+checkpoint inhibitor; checkpoint inhibitors; checkpoint immunotherapy = drugs that release the immune system to attack cancer.
+intussusception = one piece of bowel slides inside the next and blocks it, like a telescope.
+metanephrines = breakdown products of adrenaline, measured to find a phaeochromocytoma.
+leiomyoma; leiomyomas = a benign lump of smooth muscle, in skin or womb (fibroid).
+fibrofolliculoma; fibrofolliculomas = small benign white bumps around hair follicles on the face.
+pleurodesis = a procedure that sticks the lung to the chest wall to stop it collapsing.
+ependymoma; ependymomas = a tumour of the lining of the brain spaces or spinal cord.
+vestibular schwannoma; vestibular schwannomas = a benign tumour on the hearing and balance nerve.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
