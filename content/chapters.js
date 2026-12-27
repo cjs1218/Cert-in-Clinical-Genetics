@@ -1475,7 +1475,7 @@ E Vision and retina (bull’s eye maculopathy), ataxia, myoclonus, tone and cogn
 I Enzymes for PPT1 and TPP1 on a dried blood spot. • Blood film: vacuolated lymphocytes in CLN3. • R231, or R271 for CLN2. • MRI: cerebellar shrinkage. • EEG with slow flashes in CLN2. • Electroretinogram.
 D Rett syndrome, mitochondrial disease, Niemann-Pick C, retinitis pigmentosa or cone-rod dystrophy, leukodystrophies and progressive myoclonic epilepsies.
 N CLN1: onset 6 to 24 months, rapid loss. CLN2: seizures at about 3, wheelchair by 5 to 6, blindness, death usually by 8 to 12 untreated. CLN3: sight loss first, seizures at about 10, dementia, death in the 20s. Milder adult types exist.
-M Seizures: avoid carbamazepine, phenytoin and lamotrigine in CLN2 if they worsen myoclonus. • Physiotherapy, feeding, sleep, communication and sight support. • Palliative care early. • Heart checks in teenagers with CLN3. • Discuss trials.
+M Seizures: avoid carbamazepine, phenytoin and lamotrigine in CLN2 if they worsen myoclonus. • Physiotherapy, feeding, sleep, communication and sight support. • Palliative care early. • Heart checks in teenagers with CLN3. • CLN2: NICE does not recommend cerliponase alfa for new patients (HST34, February 2026); those already treated can continue. • Discuss trials.
 G Mostly autosomal recessive, 1 in 4. CLN4 (DNAJC5) is dominant. Younger siblings may be affected but well: offer testing with careful counselling about what treatment exists.
 P Prenatal testing and PGT with known variants.
 S Batten Disease Family Association.

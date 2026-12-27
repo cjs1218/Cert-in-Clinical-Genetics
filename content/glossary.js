@@ -306,6 +306,15 @@ central scotoma; scotoma = a blind patch in the field of vision. A central one a
 status epilepticus = a seizure that goes on for five minutes or more, or repeats without recovery. It is an emergency.
 haplogroup = a branch of the mitochondrial or Y chromosome family tree, defined by shared harmless variants.
 mitochondrial DNA depletion; DNA depletion = too few copies of mitochondrial DNA in a tissue, usually from a nuclear gene fault.
+lysosome; lysosomes; lysosomal = the recycling centre of the cell. It breaks down waste with enzymes.
+glycosaminoglycans; glycosaminoglycan; GAGs = long sugar chains found in joints, bone, skin and other tissue. They build up in mucopolysaccharidoses.
+enzyme replacement; enzyme replacement therapy = regular infusions of a missing enzyme. Most do not reach the brain.
+CRIM; cross-reactive immunological material = a test of whether the body makes any of its own enzyme protein. If none, it may reject infused enzyme.
+dysostosis multiplex = the pattern of bone changes on X-ray seen in lysosomal storage diseases.
+bull’s eye macula; bull’s eye maculopathy = a ring of damage around the centre of the retina, which affects central vision.
+pseudodominance; pseudodominant = a recessive disease that seems to pass from parent to child, because the other parent is a carrier.
+small nuclear RNA; RNA genes; RNA gene = genes that make a working RNA instead of a protein. Exome tests usually miss them.
+stem cell transplant; transplant of stem cells = replacing the blood-forming cells, so that new cells can make a missing enzyme.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

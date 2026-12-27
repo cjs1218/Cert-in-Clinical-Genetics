@@ -2026,4 +2026,1092 @@ Metabolic Support UK. Emergency plans: BIMDG.
 - [Koeberl 2024: mRNA trial](https://doi.org/10.1038/s41586-024-07266-7)
 - [Mekdade 2026: transplant in propionic acidaemia](https://doi.org/10.1002/jimd.70216)
 - [Vissac 2026: transplant in methylmalonic acidaemia](https://doi.org/10.1002/jimd.70165)
+
+@glycogen-storage-disease
+## K
+- Large liver with low glucose, or muscle pain and weakness, in a child or adult.
+- Low glucose with high lactate means type I. Low glucose with high ketones suggests 0, III, VI or IX.
+- Type Ib adds low, poorly working neutrophils, infections and bowel disease.
+- Pompe disease (type II) has its own chapter.
+- Mostly recessive. PHKA2 (type IXa) is X-linked.
+- Never fast a child with type I without a glucose plan.
+## B
+All types together affect about 1 in 20,000 births. Type I is about 1 in 100,000. McArdle disease (type V) is about 1 in 100,000 or commoner, as mild cases are missed. Type IIIa is common in the Faroe Islands. Type Ia is commoner in Ashkenazi Jewish people (p.Arg83Cys).
+## T
+Glycogen is stored glucose. The liver releases it between meals. Muscle keeps it for its own use.
+| Type | Gene | Main organ |
+| 0a | GYS2 | Liver, small store |
+| Ia | G6PC1 | Liver, kidney |
+| Ib | SLC37A4 | Liver, kidney, neutrophils |
+| III | AGL | Liver, with or without muscle |
+| IV | GBE1 | Liver, muscle, nerve |
+| V | PYGM | Muscle |
+| VI | PYGL | Liver |
+| VII | PFKM | Muscle, red cells |
+| IX | PHKA2, PHKB, PHKG2 | Liver |
+### Why type I differs
+Glucose-6-phosphatase is the last step for both stored and newly made glucose. When it fails, the liver cannot release either. Lactate, fats and urate rise instead. Lactate feeds the brain for a time, so a child may look well with a very low glucose.
+### Why neutrophils fail in Ib
+A food sugar (1,5-anhydroglucitol) turns into a toxic form inside neutrophils. The SLC37A4 transporter normally clears it. SGLT2 inhibitors make the kidney pass the sugar into urine, which lowers the toxin.
+## H
+- Time from food to symptoms. Night feeds, sweats, morning seizures.
+- Big belly, poor height, nosebleeds.
+- Ib: mouth ulcers, abscesses, diarrhoea.
+- Muscle: cramps in the first minutes of exercise, then a “second wind”.
+- Dark urine after a sprint or lifting.
+- Avoiding school sport. Many are called lazy.
+- Related parents, liver deaths, gout in a young relative.
+## E
+| Sign | Points to |
+| Doll-like cheeks, thin limbs | Type I |
+| Large liver, normal spleen | I, III, VI, IX |
+| Large liver and spleen, jaundice | IV |
+| Weakness of hips and shoulders | III, adult V |
+| Mouth ulcers, abscess | Ib |
+| Gout lumps, yellow skin fat spots | Untreated I |
+Plot height. Check the heart in type III.
+## I
+### First tests
+Glucose, lactate, ketones, urate, triglycerides, liver enzymes, CK and blood count, taken fasting and after food.
+| Type | Fasting pattern |
+| I | Low glucose, high lactate, high urate and fats |
+| III | Low glucose, ketones, high CK in IIIa |
+| 0 | Fasting ketones; high glucose and lactate after food |
+| VI, IX | Mild ketones, raised liver enzymes |
+### Genetics
+- R274 covers glycogen storage disease. R273 tests the common PYGM variants for type V.
+- R98 if the picture is unclear.
+- Liver biopsy is rarely needed now.
+- Do not do a long diagnostic fast at home or on a general ward.
+### McArdle
+CK is high even at rest. A supervised walk or cycle test shows the heart rate falling after 7 to 10 minutes (second wind). The old forearm test with a tight cuff can harm muscle.
+## V
+- PYGM p.Arg50Ter is the commonest variant in northern Europe.
+- AGL exon 3 variants cause IIIb (liver only), because muscle uses another start site.
+- GBE1 p.Tyr329Ser causes adult polyglucosan body disease: bladder trouble, neuropathy and stiff legs after 40, mainly in Ashkenazi Jewish people.
+- PHKG2 (IXc) is more severe, with cirrhosis.
+## X
+### Long-term problems, type I
+| Problem | Frequency, about |
+| Liver adenoma by 30 | 50 to 75% |
+| Adenoma turning to cancer | Up to 10% of those |
+| Kidney disease in adults | Common; less with good control |
+| Osteoporosis or low bone density | Common |
+### Worked example: McArdle and “dominance”
+A man with McArdle disease has two PYGM variants. If 1 in 160 people are carriers, the chance for each child is 1 × 1/160 × 1/2 = 1 in 320. If his child is affected, the likely reason is a carrier partner. This is pseudodominance.
+### X-linked type IXa
+A carrier mother: 1 in 2 sons affected. Daughters may have a slightly large liver.
+## D
+- Fat oxidation disorders: low ketones, no fasting lactate.
+- Fructose-1,6-bisphosphatase deficiency: lactate rises with fasting; liver near normal between attacks.
+- Fructose intolerance: sick after fruit.
+- Gaucher, Niemann-Pick and Wolman disease: large spleen.
+- High insulin: large baby, no ketones.
+- For McArdle: CPT2 deficiency (long exercise, fasting, fever), RYR1, dystrophinopathy, statin damage.
+- Inflammatory bowel disease in Ib.
+## N
+Type I children who keep steady glucose grow well and live into adult life. Adenomas, kidney disease and bone loss need lifelong checks. Types VI and IXa usually improve by puberty. Type IIIa liver disease improves, but muscle disease appears in the 30s and 40s, with thick heart muscle in some. Classic type IV causes cirrhosis by 5. Life span in McArdle disease is normal.
+## M
+### Type I
+| Area | Plan |
+| Food | Small frequent meals; limit sucrose, fructose and lactose |
+| Between meals | Uncooked cornstarch; longer-acting starch at night |
+| Night | Pump tube feed or starch; alarm on the pump |
+| Illness | Emergency letter; early intravenous glucose |
+| Monitoring | Glucose and lactate, continuous sensor |
+| Liver | Ultrasound yearly, or MRI in adults |
+| Kidney | Urine albumin; ACE inhibitor if raised |
+| Clinic drugs | Allopurinol, lipid drugs, vitamin D |
+Avoid oestrogen pills if there are adenomas.
+### Type Ib
+- Empagliflozin is now widely used, outside its licence, through specialist centres.
+- A Turkish study in 2026 looked at 42 people. Children on empagliflozin had fewer infections, admissions and bowel disease than those on G-CSF alone or no treatment. Counts did not always rise, but the cells worked better.
+- Pause it when vomiting, fasting or before surgery, as low glucose and ketoacidosis can occur.
+- G-CSF long term may enlarge the spleen and has a small leukaemia risk.
+### Gene therapy for type Ia
+In a trial of 46 people aged 8 and over, starch intake fell by 41% with gene therapy and 10% with placebo at 48 weeks. Liver enzyme rises needed steroids. The US gave accelerated approval in August 2026. We found no UK approval when checked. Diet continues after treatment.
+### Type III and McArdle
+- III: high protein, less starch, heart scan yearly.
+- V: warm up gently, use the second wind, avoid heavy lifting, take sugar before planned exercise. Tell anaesthetists.
+## G
+- State the exact type, as outlook differs greatly.
+- Recessive, 1 in 4. Test siblings.
+- Females with PHKA2 variants are carriers. Offer testing to maternal relatives.
+- For McArdle: “Your muscles start slowly, then switch fuel.”
+## P
+- CVS or PGT-M for types I and IV, if wished.
+- Type I pregnancy: glucose needs rise early. Scan the liver each trimester.
+- Plan glucose for labour. Check the baby’s glucose.
+- Empagliflozin is usually stopped in pregnancy, on specialist advice.
+## Q
+? A boy of 8 months has seizures before breakfast, a large liver, glucose 1.4 and lactate 9. Which type?
+= Type I. Start feeds and refer the same day.
+? He also has abscesses and neutrophils of 0.4. Which gene?
+= SLC37A4 (type Ib).
+? A runner has cramps for ten minutes, then feels better. What test?
+= PYGM testing (R273) and resting CK.
+? Why does giving fruit juice not suit type I long term?
+= Fructose becomes lactate, as the block stops it becoming glucose.
+? A person on empagliflozin is vomiting. What do you do?
+= Stop it, give glucose, and check glucose, ketones and gas.
+## W
+- Drowsy or not eating: glucose now, tests second.
+- Belly pain with pallor: a bleeding adenoma.
+- Dark urine after exercise: check CK and kidney function the same day.
+## S
+Association for Glycogen Storage Disease UK. Emergency plans: BIMDG.
+## R
+- [Uçar 2026: empagliflozin in type Ib](https://doi.org/10.1002/jimd.70198)
+- [Mitchell 2026: gene therapy trial in type Ia](https://doi.org/10.1002/jimd.70241)
+- [GeneReviews: GSD type I](https://www.ncbi.nlm.nih.gov/books/NBK1312/)
+
+@homocystinuria
+## K
+- Four systems: eyes, skeleton, brain and blood vessels.
+- Any young person with a lens dislocation or an unexplained clot needs a total homocysteine.
+- Looks like Marfan syndrome, but joints are stiff, the lens usually drops down, and learning may be affected.
+- Take the sample before starting any vitamins.
+- About half respond to vitamin B6.
+- Newborn screening can miss it, above all in B6 responders.
+## B
+Found clinically in about 1 in 100,000 to 200,000 in the UK. It is commoner in Ireland (about 1 in 65,000) and Qatar (about 1 in 1,800). DNA studies suggest that many mild adults are never found.
+## T
+CBS joins homocysteine to serine to make cystathionine. It needs vitamin B6. When it fails, homocysteine and methionine both rise, and cysteine falls.
+Homocysteine damages vessel lining, promotes clots, and weakens fibrillin and collagen links. This explains the overlap with Marfan syndrome.
+| Variant | B6 response |
+| p.Ile278Thr (c.833T>C) | Usually yes |
+| p.Gly307Ser (c.919G>A) | No; Irish |
+| p.Arg336Cys (c.1006C>T) | No; Qatari |
+### Remethylation defects
+Here homocysteine is high, but methionine is low or normal. Causes are MTHFR, MTR, MTRR, and cobalamin C (MMACHC). A low-methionine diet harms these patients, so tell them apart first.
+## H
+- Glasses: age, speed of change.
+- Late speech, school support, mood, psychosis.
+- Clot in leg, lung, brain vein or artery. Triggers: surgery, pill, pregnancy.
+- Broken bones.
+- Vegan diet, nitrous oxide use, bowel disease.
+- Was the baby screened? In which country?
+- Siblings, even if well. Related parents.
+## E
+| Feature | Homocystinuria | Marfan syndrome |
+| Lens | Down and inwards; gets worse | Up and out; often stable |
+| Joints | Stiff | Loose |
+| Learning | Often affected | Normal |
+| Aorta | Usually normal | Root widens |
+| Clots | Yes | No |
+| Bones | Early osteoporosis | Mild change |
+| Inheritance | Recessive | Dominant |
+Also look for fair, thin hair, flushed cheeks, a trembling iris and net-like skin.
+## I
+- Total homocysteine: usually over 100 µmol/l. Send on ice, or in a special tube, and separate quickly.
+- Methionine and amino acids. High methionine supports CBS disease.
+- B12, folate, methylmalonic acid and kidney function.
+- CBS sequencing through R98. Check local advice on the best route.
+- DEXA, eye review, MRI if there are signs.
+- Raised but under 50: think of B12, folate, kidney or thyroid disease, or a common MTHFR variant.
+### Do not order MTHFR for clots
+The common c.665C>T variant (677C>T) is found in about 1 in 10 people as two copies. It does not usefully predict clots or miscarriage.
+### Screening gap
+UK screening uses methionine on the day 5 sample, followed by homocysteine. In 2026, a report described a boy with a normal methionine at 48 hours. He was diagnosed at 4 months, and his stored sample had the same two variants. A normal screen does not exclude it.
+## V
+- Non-responders: earlier and more severe. Lens and learning problems in childhood.
+- Partial responders: need vitamin and diet.
+- Responders: may present in adult life with one clot.
+- Siblings share a genotype, but may differ.
+## X
+### Without treatment
+| Event | Responders | Non-responders |
+| Lens dislocation by 10 | About 55% | About 80% |
+| Clot by 15 | About 12% | About 27% |
+| Clot by 30 | About 25 to 50% | About 50% |
+| Death by 30 | About 4% | About 23% |
+These are from an international series of 1985. Milder adults were probably missed, so true risks may be lower.
+### Treatment effect
+With good control, one international group had about one tenth of the clots expected.
+### Family sums
+- Sibling: 1 in 4.
+- Affected person with an unrelated partner, if carriers are 1 in 150: 1 × 1/150 × 1/2 = 1 in 300.
+- In Qatar, with carriers near 1 in 21: 1 × 1/21 × 1/2 = 1 in 42. Always ask ancestry.
+## D
+- Marfan syndrome.
+- ADAMTSL4 lens disease: lens out of place, no other signs, recessive.
+- Weill-Marchesani syndrome: short, stiff, small round lens.
+- Molybdenum cofactor or sulfite oxidase deficiency: baby seizures, lens later.
+- Cobalamin C disease: retina, blood count, kidney (haemolytic uraemic syndrome).
+- B12 lack. Nitrous oxide misuse.
+- Inherited thrombophilia, antiphospholipid syndrome.
+## N
+Treatment from birth allows normal learning, sight and bones. Late treatment still prevents new clots and further eye damage. The main cause of early death is clotting. Mood and personality problems are common in those treated late.
+## M
+### Target
+European guidance advises total homocysteine below 100 µmol/l in those who do not respond fully to vitamin B6. In responders, aim below 50.
+| Treatment | Notes |
+| Pyridoxine | Test with folate for 6 weeks. Doses over 500 mg a day may damage nerves; follow specialist limits |
+| Low-methionine diet | With cystine-added protein substitute |
+| Betaine | Turns homocysteine into methionine; watch very high methionine (over 1,000) for brain swelling |
+| Folate and B12 | Keep both full |
+| Clot prevention | Surgery, long travel, dehydration, after birth |
+### Daily and special care
+- No nitrous oxide at surgery or in labour.
+- Avoid oestrogen pills.
+- Drink well. Do not smoke.
+- Yearly eye check, DEXA from teens, mood and learning support.
+- Lens surgery only with an experienced team.
+- Enzyme treatments are in trials.
+## G
+- Recessive, 1 in 4. Test siblings with homocysteine at any age. Newly found well adults benefit.
+- Carriers have normal or near normal levels. They do not need treatment.
+- Tell families that “homocystinuria” and “a slightly raised homocysteine” are very different.
+- Diet is hard for teenagers. Ask, do not blame.
+- Give an emergency letter that covers surgery and clots.
+## P
+- CVS or PGT-M with known variants.
+- Pregnancy: keep control tight. Low molecular weight heparin in the third trimester and for 6 weeks after birth. Some use it throughout.
+- Most babies are healthy. Maternal levels do not act like maternal PKU.
+- Test a newborn at risk early with homocysteine, not methionine alone.
+## Q
+? A girl of 9 is tall, with lenses displaced down and learning support. Next test?
+= Total homocysteine before any vitamins.
+? A man of 24 has a brain vein clot. Homocysteine is 180, methionine high. What next?
+= CBS disease is likely. Treat the clot, start a B6 trial with folate, test CBS and see siblings.
+? Homocysteine is 150 but methionine is low. Does he need a low-methionine diet?
+= No. Look for a remethylation or cobalamin defect.
+? Why avoid nitrous oxide?
+= It switches off B12, which is needed to clear homocysteine.
+? A mother has two copies of MTHFR 677T. Is she affected?
+= No. This is a common variant.
+## W
+- New headache or leg swelling: clot until shown otherwise.
+- Painful red eye: lens in the front chamber.
+- Drowsy on betaine: check methionine.
+## S
+Metabolic Support UK, HCU Network.
+## R
+- [Morris 2017: European CBS guideline](https://doi.org/10.1007/s10545-016-9979-0)
+- [González de Aledo-Castillo 2026: missed by screening](https://doi.org/10.3390/ijns12030073)
+- [GeneReviews: homocystinuria](https://www.ncbi.nlm.nih.gov/books/NBK1524/)
+
+@mucopolysaccharidoses
+## K
+- Waste sugars build up in joints, bones, heart, airway and, in some types, the brain.
+- Clue: ear infections, hernias, stiff fingers and a large head in one child.
+- Speech delay and wild behaviour with few body signs: think Sanfilippo (type III).
+- All are recessive except type II (Hunter), which is X-linked.
+- Hurler syndrome is urgent. Transplant works best before about 2 years.
+- Anaesthetics can be dangerous. Use an expert centre.
+## B
+| Type | Births, about |
+| I (Hurler to Scheie) | 1 in 100,000 |
+| II (Hunter) | 1 in 130,000 boys or more |
+| III (Sanfilippo) | 1 in 70,000 |
+| IV (Morquio) | 1 in 200,000 |
+| VI (Maroteaux-Lamy) | 1 in 300,000 |
+| VII (Sly) | Very rare |
+## T
+Glycosaminoglycans (GAGs) are long sugar chains in tissue. Lysosomes break them down step by step. Which chain is stuck predicts the picture.
+| Stuck chain | Effect | Types |
+| Heparan sulfate | Brain | I, II, III |
+| Dermatan sulfate | Bones, heart, cornea | I, II, VI |
+| Keratan sulfate | Growth plate, cornea | IV |
+### Genes and tests
+| Type | Gene | R code |
+| I | IDUA | R277 |
+| II | IDS | R278 |
+| IIIA | SGSH | R291 |
+| IIIB | NAGLU | R292 |
+| IVA | GALNS | R287 |
+| IVB | GLB1 | R288 |
+| VI | ARSB | R290 |
+R276 covers a wider lysosomal panel.
+## H
+- Ear tubes, tonsils, hernia repairs: how many and how early?
+- Snoring, pauses in sleep.
+- Hands: buttons, numbness. Carpal tunnel disease in a child is a red flag.
+- Speech: late, then lost. Sleep: awake at night.
+- Behaviour: chewing, climbing, no fear.
+- Maternal uncles or brothers affected (Hunter).
+- Hip pain labelled Perthes disease.
+## E
+| Sign | Detail |
+| Face | Full lips, large tongue, thick hair and brows |
+| Cornea | Cloudy in I, IV, VI; clear in II |
+| Spine | Lump low in the back (gibbus) |
+| Hands | Fingers do not straighten; no redness or swelling |
+| Joints | Stiff, but loose in IV |
+| Skin | Pebbly patches over shoulders in II |
+| Liver, spleen | Large |
+| Heart | Murmur |
+| Chest and knees | Sticking-out breastbone and knock knees in IV |
+Stiff joints without swelling or raised blood markers are not arthritis until MPS is excluded.
+## I
+- Urine GAGs with a type pattern. Normal results do not exclude III or IV.
+- White cell enzyme. Ask for sulfatases together: if several are low, it is multiple sulfatase deficiency.
+- Gene test to confirm, and to help family testing.
+- X-rays: broad ribs, hook-shaped vertebrae, bullet-shaped finger bones.
+- Baseline: echo, ECG, sleep study, lung tests, eye pressure, hearing, MRI of brain and neck.
+### Traps
+- Pseudodeficiency: a low enzyme in a test tube, but normal function in the body. Check GAGs and genotype.
+- Hunter: some IDS changes are inversions with the nearby pseudogene IDS2. Sequencing may miss them.
+## V
+- IDUA p.Trp402Ter and p.Gln70Ter in two copies: Hurler.
+- IDUA p.Arg89Gln or c.590-7G>A with a null variant: usually attenuated.
+- IDS whole gene deletion or inversion: severe, with brain disease and seizures.
+- SGSH p.Ser298Pro: slower Sanfilippo.
+- About two thirds of people with Hunter syndrome have brain disease.
+## X
+### Hunter: Bayes for a mother
+A boy is the only one affected. About 1 in 3 cases would be new, so his mother starts at 2 in 3 to be a carrier. She has two well sons as well.
+| Step | Carrier | Not carrier |
+| Prior | 2/3 | 1/3 |
+| Two well sons | 1/4 | 1 |
+| Joint | 1/6 | 1/3 |
+Her risk: 1/6 ÷ (1/6 + 1/3) = 1 in 3. DNA testing gives a clear answer. If negative, allow for gonadal mosaicism.
+### Recessive types
+Well sibling with an unrelated partner, if carriers are 1 in 160: 2/3 × 1/160 × 1/4 = 1 in 960.
+## D
+- Mucolipidosis II and III: urine GAGs normal, blood enzymes high.
+- GM1 gangliosidosis, fucosidosis, mannosidosis.
+- Multiple sulfatase deficiency: with dry scaly skin.
+- SEDC and other skeletal dysplasias.
+- Juvenile arthritis; Perthes disease in both hips.
+- Autism or ADHD, in type III.
+- Thickened features from antiepileptic drugs or low thyroid.
+## N
+| Type | Untreated course |
+| Hurler | Slows by 18 months; death by 10 |
+| Scheie | Adult; heart valves, cornea, hands |
+| Hunter, severe | Skills lost from 6 to 8; death in teens |
+| III | Behaviour, then dementia; death in teens or 20s |
+| IVA | Height about 1 metre; neck cord damage |
+| VI | Heart, airway, cornea; normal learning |
+## M
+### Treating the cause
+| Type | UK option |
+| Hurler | Stem cell transplant, with enzyme before and around it |
+| I, attenuated | Laronidase weekly |
+| II | Idursulfase weekly; does not treat brain |
+| IVA | Elosulfase alfa, by NICE criteria |
+| VI | Galsulfase weekly |
+| III | Supportive care; research trials |
+### New treatments
+- Hunter: tividenofusp alfa crosses into the brain by using the transferrin receptor. The US gave accelerated approval in March 2026, based on a fall in heparan sulfate in spinal fluid. Proof of better learning is awaited.
+- Sanfilippo A: the US approved the gene therapy rebisufligene etisparvovec in September 2026. Treatment aims at children who still have most of their skills.
+- Hurler: a gene-corrected stem cell treatment gave high enzyme levels in eight children (2021). A trial against standard transplant is under way.
+- We found no UK approval for these when checked in December 2026. Ask the MPS centre about trials, as early referral decides who can join.
+### Care for all
+- ENT and sleep: tubes, tonsils, night breathing support.
+- Neck: MRI and bending X-rays before anaesthesia; fuse if unstable.
+- Heart valves, cornea, hips, knees, carpal tunnel.
+- Bowel, teeth, hearing aids, communication aids.
+- Behaviour in III: safe room, sleep plan, melatonin. Stimulants often do not help.
+- Palliative care and respite.
+## G
+- Test younger siblings the same week for Hurler.
+- Hunter: test mother, then sisters, aunts and female cousins by DNA. Enzyme level is unreliable for carriers.
+- Hunter in a girl: look for skewed X inactivation or a chromosome change.
+- Avoid the old word “gargoylism”. Use the type name.
+- Sanfilippo parents have often been told that behaviour is their fault. Say clearly that it is not.
+## P
+- CVS with known variants is best; enzyme is possible.
+- Fluid collection (hydrops) or a large liver on scan can be MPS VII, IVA or other lysosomal disease.
+- Do not use NIPT sexing alone to exclude Hunter: a boy needs testing.
+- PGT-M is available for families.
+## Q
+? A child of 14 months has a hernia, glue ear and a low back lump. What is the urgent test?
+= IDUA enzyme and urine GAGs. Refer for transplant if Hurler.
+? A girl of 4 has lost words, sleeps little and has thick hair. Urine GAG total is normal. Is Sanfilippo excluded?
+= No. Ask for heparan sulfate pattern and enzymes, or R276.
+? Why does weekly enzyme not protect the brain?
+= The enzyme is too large to cross from blood into the brain.
+? Which MPS has loose joints?
+= Type IV (Morquio).
+? A baby’s screen shows low IDUA but normal GAGs. What might this be?
+= Pseudodeficiency.
+## W
+- New weak legs or clumsy hands: neck cord compression.
+- Any anaesthetic: plan with an MPS centre.
+- Do not wait for DNA before referring a baby with likely Hurler.
+## S
+MPS Society.
+## R
+- [Shirley 2026: tividenofusp alfa](https://doi.org/10.1007/s40291-026-00859-0)
+- [Gentner 2021: gene therapy for Hurler](https://doi.org/10.1056/NEJMoa2106596)
+- [GeneReviews: MPS I](https://www.ncbi.nlm.nih.gov/books/NBK1162/)
+- [GeneReviews: MPS II](https://www.ncbi.nlm.nih.gov/books/NBK1274/)
+
+@gaucher-disease
+## K
+- Large spleen, low platelets and bone pain at any age.
+- An enzyme blood test makes the diagnosis. Avoid marrow biopsy and spleen removal.
+- Type 1 spares the brain in childhood. Types 2 and 3 do not.
+- Two copies of p.Asn409Ser (N370S), or one copy, protect against types 2 and 3.
+- Treatment works well for blood, liver and spleen. It does not treat the brain.
+- Risk of Parkinson disease is raised in patients and carriers, but most never get it.
+## B
+About 1 in 40,000 to 60,000 births overall. In Ashkenazi Jewish people, about 1 in 15 are carriers, so 1/15 × 1/15 × 1/4 = 1 in 900 are affected. Many of these have no symptoms.
+## T
+GBA1 makes glucocerebrosidase, which breaks down a fat from old blood cells. The fat collects in macrophages, called Gaucher cells. They fill spleen, liver and marrow and release signals that harm bone.
+### Names
+| New name | Old name | Note |
+| p.Asn409Ser | N370S | Type 1 only |
+| p.Leu483Pro | L444P | Two copies: type 3 or 2 |
+| p.Asp448His | D409H | Two copies: heart valves |
+| c.84dup | 84GG | Null |
+A false copy (GBAP1) lies next door and is 96% alike. Exchange between them makes “RecNciI” and similar changes. Short-read tests can miss or misread these, so use a laboratory with a specific method.
+## H
+- Bruises, nosebleeds, heavy periods, bleeding after dental work.
+- Tired, full after small meals.
+- Bone pain; sudden severe pain with fever (bone crisis).
+- Hip replacement when young.
+- Late growth and puberty.
+- Tremor, loss of smell, acting out dreams; relatives with Parkinson disease.
+- Infant: poor suck, arching, noisy breathing.
+- Ancestry, spleen removal in relatives.
+## E
+- Spleen, may reach the pelvis. Liver.
+- Pallor, bruises.
+- Hip movement, limp, spine shape.
+- Eye movement: ask the child to look side to side quickly. Slow or jerky looks, with a head thrust, suggest type 3.
+- Neck arching, squint, stiff limbs: type 2.
+- Newborn with shiny, tight skin: severe type 2.
+- Adults: smell, tremor, arm swing.
+## I
+- Glucocerebrosidase in white cells, or a dried blood spot then white cells.
+- R272 for GBA1.
+- Lyso-Gb1: the most specific marker of disease load. Chitotriosidase is useful, but about 1 in 20 people make none.
+- Blood count, ferritin (high, with normal iron saturation), liver tests, B12, vitamin D, immunoglobulins (myeloma check).
+- MRI of spleen, liver, spine and femurs. DEXA.
+- Children: eye movement recording, hearing, EEG.
+### Carriers
+Do not use enzyme to find carriers. Results overlap with normal.
+## V
+| Type | Features | Common genotype |
+| 1 | No early brain disease | At least one p.Asn409Ser |
+| 2 | Baby, rapid brain disease | Two severe variants |
+| 3 | Slow brain disease, eye sign | Two p.Leu483Pro |
+| Perinatal | Hydrops, collodion skin | Two null-like |
+Two p.Asn409Ser: from no symptoms to moderate disease.
+## X
+### Parkinson disease in type 1
+A 2026 registry study followed 1,618 people with type 1 disease.
+| Age | Parkinson disease diagnosed | Any parkinsonian picture |
+| 60 | 4.0% | 6.0% |
+| 80 | 12.2% | 22.9% |
+So at 80, about 1 in 8 had the diagnosis, and about 7 in 8 did not.
+### Carriers
+Lifetime risk by 80 is about 5 to 10% in most population studies, against 2 to 3% without a variant. Severe variants raise it more than p.Asn409Ser. Clinic families give higher figures.
+### Worked example
+A well Ashkenazi Jewish man has a sister with Gaucher disease. His partner is also Ashkenazi Jewish. He is a carrier with chance 2/3 if truly unaffected, but some affected adults are well, so test him. Risk to a child: 2/3 × 1/15 × 1/4 = 1 in 90.
+### Cancer
+Myeloma risk is several times higher than average, but the absolute risk stays low.
+## D
+- Leukaemia, lymphoma, myeloproliferative disease.
+- Niemann-Pick B and C: lung disease or eye movement up and down.
+- Thalassaemia, chronic haemolysis.
+- Liver scarring with a large spleen.
+- Immune platelet disorder (spleen is not large).
+- Perthes disease, bone infection.
+- Lysosomal acid lipase deficiency.
+- PSAP (saposin C) deficiency: same picture, normal enzyme.
+## N
+Type 1 can start at 2 or 80. With treatment, blood counts improve in months, organs in 1 to 2 years and bone more slowly. Dead bone does not recover. Type 2 is usually fatal by 2 to 4. In type 3, people may live to adult life, with slow learning, seizures or jerks in some.
+## M
+| Area | Plan |
+| Who | Treat most symptomatic people, all children with signs, type 3 |
+| Enzyme | Infusion every 2 weeks, often at home |
+| Tablet | Eliglustat for adults with type 1 after CYP2D6 testing |
+| Bone | Vitamin D, pain plan, hip surgery, bisphosphonate in some |
+| Bleeding | Platelets and clotting tests before surgery |
+| Spleen | Do not remove, unless life-saving |
+| Checks | Every 6 to 12 months at an NHS lysosomal centre |
+### Eliglustat cautions
+CYP2D6 and CYP3A blocking drugs, and grapefruit, raise levels and may affect heart rhythm. Check every new medicine.
+### Longer gaps between infusions
+A French registry study in 2026 compared infusions every 3 to 4 weeks with every 2 weeks in stable adults. Events were similar over about 6 years (hazard ratio 0.98, range 0.54 to 1.51). It was not a randomised trial. Only a specialist centre should change the plan.
+### Brain
+High-dose ambroxol and drugs that enter the brain are being tested. None is standard.
+## G
+- 1 in 4 for siblings. Test them, as treatment helps.
+- Testing parents: one may have mild disease.
+- Discuss Parkinson risk before testing carriers, not after. Give the figure for staying well too. There is no proven prevention.
+- Prediction limits: two well siblings with the same genotype can have very different disease.
+- Reproductive carrier screening finds many mild couples. Explain type 1 in fair terms.
+## P
+- Prenatal testing is mostly requested for types 2 and 3.
+- Pregnancy: enzyme is usually continued. Eliglustat is normally avoided. Check platelets before an epidural.
+- Bone crises may occur after birth.
+- Hydrops with shiny skin: test GBA1.
+## Q
+? A woman of 30 has a large spleen, platelets of 70 and ferritin of 900. Haematology plan a marrow test. What do you suggest first?
+= Glucocerebrosidase enzyme.
+? A child has two p.Leu483Pro variants. Which type?
+= Usually type 3, sometimes type 2. Examine eye movements.
+? Does enzyme infusion lower Parkinson risk?
+= Not shown. It does not enter the brain.
+? A carrier asks, “Will I get Parkinson disease?”
+= Probably not. Risk is raised to about 5 to 10% by 80.
+? Enzyme is normal but Gaucher cells are seen. What else?
+= PSAP disease, or “pseudo-Gaucher” cells in blood cancers.
+## W
+- Bone pain with fever: crisis or infection. Take cultures.
+- Baby with neck arching and large spleen: urgent referral.
+- Back pain, high calcium or anaemia in an adult: myeloma check.
+## S
+Gauchers Association, Parkinson’s UK.
+## R
+- [Alcalay 2026: Parkinson risk in type 1](https://doi.org/10.1212/WNL.0000000000214986)
+- [Beydon 2026: longer infusion gaps](https://doi.org/10.1111/joim.70079)
+- [GeneReviews: Gaucher disease](https://www.ncbi.nlm.nih.gov/books/NBK1269/)
+
+@pompe-disease
+## K
+- One disease, two pictures: a floppy baby with a huge heart, or an adult with weak hips and weak breathing.
+- Breathlessness lying flat may come before leg weakness.
+- Send a dried blood spot enzyme test. It is quick.
+- In babies, every week counts. Start enzyme fast and check CRIM status.
+- Recessive, 1 in 4. Test well siblings.
+- c.-32-13T>G on one copy means later onset, not the infant form.
+## B
+About 1 in 40,000 by older estimates. Newborn screening finds more, at 1 in 10,000 to 25,000, mostly later-onset types. The infant form is about 1 in 100,000 or less in Europe. The UK does not screen newborns.
+## T
+GAA breaks down glycogen inside lysosomes. When it fails, swollen lysosomes burst and damage muscle. Recycling inside the cell (autophagy) also jams. This limits how well enzyme treatment works in damaged muscle.
+| Variant | Meaning |
+| c.-32-13T>G | Leaky splicing; 1 to 10% or more normal enzyme; adult onset |
+| c.525del, exon 18 deletion | Null; Dutch and others |
+| p.Arg854Ter | Null; African ancestry |
+| c.1935C>A (p.Asp645Glu) | Chinese infant form |
+| p.Gly576Ser with p.Glu689Lys | Pseudodeficiency; East Asian |
+### CRIM
+Cross-reactive immunological material means that some GAA protein is made. CRIM-negative babies make none. Their immune system treats the infused enzyme as foreign and blocks it. They need immune treatment with the first doses.
+## H
+### Baby
+Poor feeding, sweating, few movements, chest infections, slow weight gain.
+### Adult
+- Stairs, low chairs, getting off the floor. Running at school.
+- Sleep: propped on pillows, morning headache, sleepy by day.
+- Back pain, falls, choking.
+- Raised “liver enzymes” from muscle, found by chance.
+- Anaesthetic problems.
+- Sisters or brothers with similar symptoms.
+## E
+| Test | Finding |
+| Baby tone | Head lag, frog legs, alert face |
+| Tongue | Large, firm |
+| Heart | Gallop, large liver |
+| Adult rise from floor | Uses hands |
+| Shoulder blades | Stick out |
+| Belly breathing, lying | Moves in on a breath: weak diaphragm |
+| Voice, count in one breath | Short |
+| Lids | Droop in a few |
+Facial muscles are mostly spared.
+## I
+- GAA enzyme in a dried blood spot, then white cells with acarbose.
+- R274 includes GAA. Test parents to prove the variants are on opposite copies.
+- CK 1.5 to 15 times normal. It can be normal in older adults.
+- Urine glucose tetrasaccharide (Glc4): used in monitoring.
+- Baby: chest X-ray, echo, ECG (short PR, giant QRS).
+- Adult: lung capacity sitting and lying. A fall of over 10% on lying is abnormal; over 25% suggests marked diaphragm weakness.
+- Sleep study, blood gas, spine and muscle MRI.
+- Muscle biopsy may be normal. Do not wait for it.
+## V
+| Form | Onset | Heart |
+| Classic infantile | Birth to 3 months | Always |
+| Non-classic infantile | Before 1 | Mild or none |
+| Late onset | Any age after 1 | Rare |
+Two null variants: infantile. c.-32-13T>G with a null: usually adult, but some children have signs.
+## X
+### Infant outcome
+Without treatment, fewer than 1 in 10 classic infants live past 1 year. With enzyme from early life, most survive the first years, but some still need a ventilator, and speech, hearing and brain white matter problems appear.
+### Adult enzyme evidence
+A UK review in 2026 pooled 60 studies.
+| Measure at about 1 year | Gain against placebo |
+| 6-minute walk, alglucosidase | About 25 m |
+| 6-minute walk, avalglucosidase | About 54 m |
+| Lung capacity | No clear difference |
+Benefit held for 1 to 3 years, then slowly fell over 10 to 15 years. There was little sound evidence that one enzyme beats another.
+### Worked example
+If 1 in 40,000 are affected, q = 1/200 and carriers are about 1 in 100. Child of an affected adult: 1 × 1/100 × 1/2 = 1 in 200. Because the partner’s variant could be null, but the affected parent may pass c.-32-13T>G, the type in the child would vary. Test the partner if wished.
+## D
+### Baby
+- SMA: no reflexes, normal heart.
+- Fibroelastosis, mitochondrial or RASopathy cardiomyopathy.
+- PRKAG2 disease, Danon disease.
+- Prader-Willi syndrome: heart normal.
+### Adult
+- LGMD, mostly CAPN3 and FKRP.
+- FSHD, dystrophinopathy in a carrier woman.
+- Myositis that does not respond to steroids.
+- Motor neurone disease, myasthenia.
+- Congenital myopathy with breathing weakness (SELENON).
+## N
+Adults lose about 1 to 2% of lung capacity each year on average. About half need a wheelchair or night ventilator after 15 to 20 years of symptoms in older series. Breathing failure is the main cause of death. Weak artery walls (basilar and aorta) occur in a few.
+## M
+### Baby
+- Same-day transfer to a specialist centre.
+- CRIM by genotype or blood test within days. Immune tolerance drugs with the first infusions if negative; many centres give them to all infants.
+- High or weekly dosing is often used.
+- Echo, feeding, hearing, physio. Avoid propofol and sevoflurane if possible, as sudden arrhythmia may occur.
+### Adult
+| Area | Plan |
+| Enzyme | Alglucosidase, avalglucosidase, or cipaglucosidase with miglustat |
+| Start | When there are symptoms or objective signs |
+| Review | Walk, stairs and lung tests every 6 months |
+| Stop | If there is no benefit, with a clear plan |
+| Breathing | Night ventilation, cough aids, vaccines |
+| Exercise | Supervised aerobic and strength training |
+| Food | Good protein; check swallowing |
+| Scan | Consider brain vessel imaging |
+NICE recommends avalglucosidase (TA821) and cipaglucosidase with miglustat (TA912), within their licences.
+## G
+- Test all siblings, even well adults: lung function lying down may already be low.
+- Warn that predictions from genotype are loose, even within a family.
+- Newborn screening abroad may find a well child with a late-onset genotype. Offer review, not alarm.
+- Discuss work, driving, insurance and pregnancy.
+- “Your muscles store sugar that they cannot clear. The infusion slows the damage.”
+## P
+- CVS or PGT-M with known variants. Enzyme is a second choice.
+- Thick fetal heart walls: consider GAA, RASopathies and maternal diabetes.
+- Treatment before birth has been reported in very few babies and is research.
+- Pregnancy: lung tests each trimester; enzyme is usually continued; plan the anaesthetic.
+## Q
+? A baby of 3 months is floppy and alert, with a large tongue and huge QRS complexes. What do you send?
+= GAA dried blood spot, today, and call a specialist centre.
+? A man of 45 cannot lie flat. Legs are only slightly weak, and CK is 600. What test?
+= GAA enzyme, and lung capacity lying down.
+? Why does CRIM status matter?
+= It predicts blocking antibodies and guides immune treatment.
+? Enzyme is low in a well East Asian baby. What could it be?
+= Pseudodeficiency. Look for p.Gly576Ser.
+? A well sister has the same two variants. Does she start enzyme?
+= Not at once. Start regular checks, and treat at the first signs.
+## W
+- Morning headache or confusion: carbon dioxide build-up.
+- Oxygen alone at night can worsen this. Use a ventilator.
+- Baby for a scan or line: cardiac anaesthetist.
+## S
+Pompe Support Network, Association for Glycogen Storage Disease UK, Muscular Dystrophy UK.
+## R
+- [Corbett 2026: NIHR review of enzyme treatment](https://doi.org/10.3310/GJRH0730)
+- [NICE TA821: avalglucosidase alfa](https://www.nice.org.uk/guidance/ta821)
+- [NICE TA912: cipaglucosidase alfa](https://www.nice.org.uk/guidance/ta912)
+- [GeneReviews: Pompe disease](https://www.ncbi.nlm.nih.gov/books/NBK1261/)
+
+@batten-disease
+## K
+- A child loses skills, sight and seizure control. This is childhood dementia.
+- Speech delay plus first seizure at 2 to 4: test TPP1 enzyme (CLN2).
+- Fast sight loss at 4 to 7 with normal early learning: think CLN3.
+- Mostly recessive, 1 in 4. Test younger siblings with care.
+- From February 2026, NICE does not recommend cerliponase alfa for newly diagnosed CLN2. Those already on it may continue.
+- Diagnosis still matters, for care, family planning and trials.
+## B
+“Batten disease” is the family name for neuronal ceroid lipofuscinoses. At least 13 genes are known. Together they affect about 1 in 50,000 to 100,000 births in the UK, more in Finland and Sweden. About 3 to 6 children a year are diagnosed with CLN2 in the UK.
+## T
+Lysosomes fail to clear waste. A yellow-brown material (lipofuscin-like) collects, and neurons die. The retina, cerebellum and cortex suffer most.
+| Type | Gene | Usual onset |
+| CLN1 | PPT1 | 6 to 24 months |
+| CLN2 | TPP1 | 2 to 4 years |
+| CLN3 | CLN3 | 4 to 7 years |
+| CLN5 | CLN5 | 4 to 7 years |
+| CLN6 | CLN6 | 2 to 5, or adult |
+| CLN7 | MFSD8 | 2 to 6 years |
+| CLN8 | CLN8 | 2 to 10 years |
+| CLN10 | CTSD | Birth |
+| CLN4 | DNAJC5 | Adult, dominant |
+| CLN11 | GRN | Adult, two copies |
+GRN matters twice: one altered copy causes frontotemporal dementia; two cause CLN11.
+## H
+- Speech: slow start, then loss. When did each skill go?
+- First seizure, types, triggers such as flicker.
+- Trips and falls. Clumsy hands.
+- Vision: sits near the television, looks from the side of the eye.
+- Behaviour, night waking, fears, hallucinations.
+- School reports, home videos. These date the change.
+- Siblings, their ages, related parents.
+## E
+| Look at | Finding |
+| Eyes | Bull’s eye macula, pale disc, thin vessels |
+| Gait | Wide and unsteady |
+| Jerks | At rest and with movement |
+| Head | Small, slowing (CLN1) |
+| Speech | Few words; fast, stuttered in CLN3 |
+| Tone | Floppy, then stiff |
+| Liver, spleen | Not large |
+A normal liver and face does not exclude lysosomal disease.
+## I
+- PPT1 and TPP1 enzymes: dried blood spot. Ask for them in any child of 2 to 4 with speech delay and a first unprovoked seizure.
+- R271 for CLN2, R231 for the wider group. R27 or R14 may find it first.
+- Blood film for vacuoles in lymphocytes: CLN3 only.
+- EEG with slow flashes (1 to 3 per second): large spikes in CLN2.
+- MRI: small cerebellum, thin cortex, dark thalami.
+- Eye tests: electroretinogram fades early.
+- Skin biopsy with electron microscopy if genes are unclear: “fingerprint” (CLN3) or “curvilinear” (CLN2) bodies.
+## V
+- CLN3: most have the 1 kb deletion of exons 7 and 8 (now c.461-280_677+382del966). Some panels miss it, so ask.
+- Milder CLN3 variants can cause retinal disease alone in adults.
+- TPP1 c.509-1G>C and p.Arg208Ter: classic disease. Milder variants cause later onset or ataxia alone (SCAR7).
+- PPT1 p.Arg122Trp: Finnish infant form. p.Thr75Pro: later onset.
+## X
+### CLN2 with and without enzyme
+| Measure | Untreated | On cerliponase |
+| Loss on 6-point motor and language scale | About 2 points a year | About 0.3 to 0.4 a year |
+| Cortex thickness lost each year (2026) | 12.5% | 4.2% |
+The second row is from 27 treated children compared with earlier untreated groups. The drug slows decline. It does not stop it, and it does not protect sight.
+### Sibling sums
+- Any sibling: 1 in 4.
+- A sibling of 9, well, in a CLN2 family with onset always before 5: risk is near zero, and carrier chance is 2 in 3.
+- A sibling of 1, well: still 1 in 4.
+- Two younger siblings: chance that at least one is affected = 1 - (3/4 × 3/4) = 7 in 16.
+## D
+- Epilepsy genes: SCN1A, SLC2A1 (treatable).
+- Rett syndrome: hand loss, female.
+- Mitochondrial disease, POLG.
+- GM1, GM2 gangliosidosis: cherry red spot.
+- Niemann-Pick C: eye movements up and down.
+- Sanfilippo: behaviour first.
+- Retinal dystrophy: ABCA4, or Bardet-Biedl syndrome.
+- Autoimmune brain disease.
+- Lafora and Unverricht-Lundborg disease in teens.
+## N
+| Type | Course without specific treatment |
+| CLN1 | All skills lost by 3; life to about 10 |
+| CLN2 | Not walking by 6; blind by 7 to 10; death by 8 to 12 |
+| CLN3 | Blind by 10; seizures at 10; wheelchair in teens; death in 20s |
+| CLN5 to 8 | Between CLN2 and CLN3 |
+| CLN4 | Dementia and seizures from 30 |
+## M
+### Cerliponase alfa (CLN2)
+- Enzyme given into the brain fluid every 2 weeks through a port. Risks: port infection, fever, device failure.
+- NICE accepted that it slows disease, but found that it did not meet its cost limits. HST34 (final in February 2026) does not recommend it. Children who began before the cut-off can carry on.
+- Check NICE and the family charity for changes, as this was strongly contested. Rules may differ in Scotland, Wales, Northern Ireland and abroad.
+- Tell parents the truth early and kindly. They will read about it online the same day.
+### Care for all types
+| Need | Plan |
+| Seizures | Valproate, levetiracetam, benzodiazepines; avoid carbamazepine, phenytoin, vigabatrin in CLN2 |
+| Jerks, dystonia | Baclofen, clonazepam, trihexyphenidyl |
+| Sleep and fear | Routine, melatonin; careful low-dose drugs |
+| Feeding | Early talk about a tube |
+| Sight | Vision teacher, touch and sound cues, before all sight is gone |
+| Heart (CLN3) | ECG yearly from teens; pacemaker for some |
+| Family | Hospice, play, siblings’ support, respite |
+Exclude POLG disease before valproate.
+### Research
+Gene therapy, antisense drugs and other enzymes are in trials. Early diagnosis gives the widest options.
+## G
+- 1 in 4. Carrier testing for parents, relatives and partners.
+- Testing a well younger sibling is one of the hardest talks in genetics. There may now be no NHS treatment that changes disease in England. Reasons to test: trial access, planning, ending doubt. Reasons to wait: loss of a normal childhood. Give time and more than one meeting.
+- GRN: explain the dementia risk to parents of a child with CLN11 before testing.
+- Offer bereavement support that starts at diagnosis.
+## P
+- CVS or PGT-M with known variants. Time matters, as many parents have younger children or plan more before the first is diagnosed.
+- NIPD may be possible for some families; ask the laboratory.
+- Offer cascade testing before relatives’ pregnancies.
+## Q
+? A girl of 3 with late speech has two unprovoked seizures. What cheap test should not be missed?
+= TPP1 enzyme on a dried blood spot.
+? A boy of 6 has fast sight loss and a bull’s eye macula. Which blood film finding helps?
+= Vacuolated lymphocytes, which suggest CLN3.
+? Exome is normal in likely CLN3. What might be missed?
+= The common 1 kb deletion.
+? Can a newly diagnosed child with CLN2 in England start cerliponase on the NHS?
+= Not routinely since NICE HST34. Check current guidance and trials.
+? A father of a child with CLN11 asks about himself.
+= As a GRN carrier, he has a high risk of frontotemporal dementia.
+## W
+- Loss of any skill needs review within weeks, not months.
+- Fever in a child with a brain port: urgent.
+- New fainting in CLN3: ECG.
+## S
+Batten Disease Family Association, Together for Short Lives, Contact.
+## R
+- [NICE HST34: cerliponase alfa](https://www.nice.org.uk/guidance/hst34)
+- [Petersen 2026: brain imaging on treatment](https://doi.org/10.1002/jimd.70202)
+- [GeneReviews: CLN2 disease](https://www.ncbi.nlm.nih.gov/books/NBK1428/)
+
+@congenital-disorders-of-glycosylation
+## K
+- Sugar chains on proteins are built or trimmed wrongly, so many organs are affected.
+- Clue: a floppy baby with a squint, inverted nipples, fat pads and a small cerebellum.
+- First test: transferrin isoforms. A normal result does not exclude all types.
+- PMM2-CDG is commonest. Clots and bleeding both occur.
+- MPI-CDG is treatable with mannose. Do not miss it.
+- Mostly recessive. Some are X-linked and nearly always new.
+## B
+Over 170 types are known. PMM2-CDG is found in about 1 in 20,000 to 80,000 births in Europe. The PMM2 variant p.Arg141His is carried by about 1 in 70 people of northern European descent.
+## T
+### Where it goes wrong
+| Step | Transferrin pattern | Example |
+| Building the chain (ER) | Type 1: whole chains missing | PMM2, MPI, ALG6 |
+| Trimming (Golgi) | Type 2: chains cut short | MGAT2, COG7, ATP6V0A2 |
+| O-linked chains | Often normal | POMT1 and other dystroglycan genes |
+| GPI anchor | Normal | PIGA, PIGN |
+| Sugar supply | Normal or changes with age | SLC35A2, GNE |
+### Why no one has two p.Arg141His
+This variant leaves almost no enzyme. Two copies are lethal before birth. Expected babies with two copies are absent, which proves the point.
+## H
+- Pregnancy: fetal swelling, few movements.
+- Feeding, vomiting, diarrhoea, weight.
+- Floppy, delayed, unsteady. Improvement over years is typical for PMM2.
+- “Strokes” after a fever or bump on the head that then recover.
+- Clots, nosebleeds, bleeding at surgery.
+- Low glucose, liver disease, bowel protein loss (MPI).
+- Seizures from early life (ALG13, SLC35A2).
+- Infections; related parents.
+## E
+| Sign | How to look |
+| Squint | From birth |
+| Nipples | Turned in |
+| Fat pads | Above buttocks, outer hips; fade with age |
+| Skin | Orange-peel or thick patches |
+| Joints, legs | Thin legs, contractures |
+| Reflexes | Weak or absent |
+| Liver, heart | Large liver; muffled heart sounds from fluid |
+| Loose skin | ATP6V0A2 |
+| Dry scaly skin, eye coloboma | SRD5A3 |
+## I
+- Transferrin isoforms (serum). Repeat after a few weeks in a newborn.
+- False positive: galactosaemia, fructose intolerance, heavy alcohol use, liver disease, or a harmless transferrin variant (test parents).
+- PMM2 enzyme or R98 for genes. R27 covers wider delay.
+- Clotting: factor XI, antithrombin, protein C, protein S.
+- Liver tests, albumin, glucose, insulin, thyroid, LH and FSH.
+- Echo in infants for fluid. MRI brain. Eye exam and electroretinogram.
+- Alkaline phosphatase and flow cytometry for GPI types.
+## V
+| Type | Picture |
+| PMM2 | Ataxia, neuropathy, squint, retina |
+| MPI | Liver, bowel, low glucose; normal brain |
+| ALG6 | Low tone, seizures |
+| SLC35A2 | Severe epilepsy, mostly girls, mosaic boys |
+| PGM1 | Split uvula, liver, muscle, low glucose |
+| SRD5A3 | Eyes, skin, cerebellum |
+| GNE | Adult muscle disease |
+PMM2 p.Phe119Leu with p.Arg141His is common in Scandinavia, with a severe picture.
+## X
+### PMM2: outcome
+| Finding | Frequency, about |
+| Death in first years | 20% |
+| Ataxia and small cerebellum | Over 90% |
+| Stroke-like episodes | 20 to 40% |
+| Clots | 10 to 20% |
+| Walk alone | Minority |
+### Acute events
+A French study reported 31 acute episodes in 13 people. They included 7 stroke-like episodes, 8 clots (4 in brain veins), 4 brain bleeds and 15 stroke mimics. Infection or a head knock was often the trigger. Clotting proteins fell further during episodes. The type of event could not be told from blood tests, so MRI and EEG are needed.
+### Recurrence
+Theory gives 1 in 4. Observed risk in PMM2 families is nearer 1 in 3. The reason is not clear. Quote “1 in 4 to 1 in 3”.
+### Carrier sum
+Carrier parent’s sibling: 1 in 2 carrier. With an unrelated partner (1 in 70): 1/2 × 1/70 × 1/4 = 1 in 560.
+## D
+- Mitochondrial disease, POLG.
+- Zellweger spectrum.
+- Prader-Willi syndrome, SMA, myotonic dystrophy in a floppy baby.
+- Joubert syndrome, pontocerebellar hypoplasia.
+- Vanishing cerebellum of premature birth.
+- Inherited protein C, S or antithrombin lack.
+- Bowel disease with protein loss.
+- For type 2: cutis laxa disorders.
+## N
+In PMM2, infancy is the dangerous time, with fluid round the heart, liver failure and infection. After about 5, most are stable. Adults have fixed learning disability, wheelchair use, neuropathy, curved spine and early ageing of the skin. Women often do not go through puberty. Life into middle age is common. MPI disease can be fatal from bleeding or liver failure without treatment.
+## M
+### Treatable types
+| Type | Treatment |
+| MPI | Mannose by mouth; transplant if liver fails |
+| PGM1 | Galactose |
+| SLC35A2 | Galactose trial |
+| CAD | Uridine; can stop epilepsy |
+| SLC39A8 | Manganese and galactose |
+Mannose does not help PMM2 disease.
+### PMM2 care
+- Emergency letter: fever, head injury, drowsiness.
+- Clots: move early, hydrate, avoid lines where possible. Plan surgery and long bed rest with haematology.
+- Bleeding: check clotting before any operation; plasma or antithrombin on advice.
+- Avoid oestrogen pills; plan hormone replacement with care, using skin patches.
+- Feeding tube, squint surgery, spine, bones, seizures, thyroid.
+- Acetazolamide helped ataxia in a small trial. Ask the specialist.
+- Epalrestat raised enzyme activity in cells. Trials are needed to show benefit in people.
+## G
+- Give the exact gene. X-linked types (SLC35A2, ALG13, SSR4, PIGA) need different advice.
+- SLC35A2 is usually new. Recurrence is about 1%.
+- PIGA: mother is often a carrier; sons at 1 in 2.
+- If a transferrin test is abnormal but no gene is found, exclude other causes before giving a risk.
+- “Your child’s cells attach sugar labels wrongly. The labels tell proteins where to go and how to work.”
+## P
+- DNA on CVS or PGT-M. Do not use transferrin or enzyme alone before birth.
+- Hydrops without a cause: add CDG and lysosomal genes to the list.
+- Check clotting in an affected woman early in pregnancy; plan clot prevention.
+## Q
+? A floppy baby has inverted nipples, a squint and a small cerebellum. What first test?
+= Transferrin isoforms.
+? The result is normal at 10 days, but suspicion is high. What next?
+= Repeat later, and send gene testing.
+? A toddler has bowel protein loss, clots and low glucose, but normal learning. Which gene?
+= MPI. Treat with mannose.
+? A child with PMM2-CDG is weak on one side after a fever. What do you do?
+= MRI, EEG and clotting tests urgently. It may be a stroke-like episode, clot or bleed.
+? Why does the lab ask for the parents’ blood?
+= To exclude a harmless transferrin variant.
+## W
+- Drowsy or weak on one side: emergency, with haematology.
+- Swollen leg or arm: clot.
+- Fast breathing in an infant: check for fluid round the heart.
+## S
+CDG UK, Metabolic Support UK.
+## R
+- [Wicker 2023: acute events in PMM2-CDG](https://doi.org/10.1016/j.ymgme.2023.107674)
+- [Iyer 2019: epalrestat in cells](https://doi.org/10.1242/dmm.040584)
+- [GeneReviews: PMM2-CDG](https://www.ncbi.nlm.nih.gov/books/NBK1110/)
+
+@approach-developmental-delay
+## K
+- Is it delay, or loss of skills? Loss of skills is urgent.
+- Look for treatable causes first.
+- Genome sequencing (R27) is the main test for moderate, severe or multi-system cases.
+- Most genetic causes are new dominant variants, but a recessive or X-linked cause changes the family’s risk.
+- A normal genome is not the end. Review the data later.
+- Explain uncertainty before the test, not after.
+## B
+| Term | Meaning |
+| Global delay | Under 5; well behind in two or more areas |
+| Learning disability | IQ under 70, poor daily skills, began in childhood |
+| Autism | Social and communication difference; may occur alone |
+| Regression | Loss of skills once gained |
+Learning disability affects 2 to 3% of people. A diagnosis is found in about 3 to 5 in 10 with moderate to severe disease, and fewer with mild delay alone.
+## T
+### Types of cause
+| Cause | Share of those with moderate or severe disability |
+| New dominant variant | About 30 to 40% |
+| Chromosome or copy number change | About 10 to 15% |
+| X-linked | About 5 to 10% |
+| Recessive | About 3 to 5%; up to 30% or more if parents are related |
+| Pregnancy, birth, infection | Varies |
+| Unknown | About half |
+### Genes that make no protein
+Exomes miss these. RNU4-2 (ReNU syndrome) is a new dominant cause that is about as common as Rett syndrome in the NHS genome service. In March 2026, two studies described a recessive RNU2-2 disorder. One found it in about 10% of families with a recessive diagnosis, and about 60% as many families as ReNU syndrome. Features are severe delay and hard-to-treat seizures.
+This matters: parents of a child with RNU2-2 on both copies have a 1 in 4 risk, not a low one.
+## H
+### Pregnancy and birth
+Bleeding, drugs (valproate), alcohol, infection, scan findings, movement, weight, Apgar, cooling, special care.
+### Development
+| Area | Red flag |
+| Movement | Not sitting by 9 months, not walking by 18 |
+| Hands | One hand used before 1 year |
+| Speech | No words by 18 months, no phrases by 2 and a half |
+| Social | No smile by 8 to 10 weeks |
+| Any | Loss of a skill at any age |
+### Then ask
+- Seizures, sleep, feeding, behaviour, hearing, sight.
+- Worse with fever, fasting or protein.
+- Family tree over three generations: schooling, miscarriage, sudden death, early menopause or shaking in grandparents (fragile X), related parents.
+- What do the parents hope to learn?
+## E
+- Height, weight and head size, with both parents’ heads.
+- Face at rest and smiling. Compare with parents and baby photos.
+- Skin: pale patches (Wood lamp), brown patches, streaks along lines (mosaic).
+- Hands, feet, nails, spine, genitals.
+- Heart, liver, spleen.
+- Tone, reflexes, gait, eye movement.
+- Watch: hand wringing, laughter, self-hugging, breath-holding.
+Take photos with consent. A pattern may show over time.
+## I
+### For everyone with real delay
+- Hearing and sight test.
+- CK in boys who walk late. Thyroid, ferritin and blood count. Lead if there is pica.
+### Genetic tests
+| Test | When |
+| R27 | Moderate or worse delay, or delay with other features; trio if possible |
+| R28 | Chromosome array for birth defects or a clear syndrome picture |
+| Fragile X | Ask whether the genome report covers it |
+| R14 | Acutely ill child |
+| Methylation | Angelman, Prader-Willi and similar |
+| Mosaic test | Skin streaks or uneven growth |
+Check the current directory, as rules change.
+### Metabolic tests
+Ammonia, lactate, amino acids, organic acids, acylcarnitines, creatine in urine, transferrin isoforms, GAGs and enzymes. Send if there is regression, attacks, large organs, coarse face, movement disorder, seizures or related parents.
+### MRI
+For small or large head, seizures, signs on one side, regression or stiff limbs. Not for all.
+## V
+| Clue | Think of |
+| Large head | PTEN, NSD1, fragile X, NFIX |
+| Small head | Infection, alcohol, chromosome, recessive genes |
+| Happy, jerky, no speech | Angelman |
+| Hand loss, girl | Rett (MECP2) |
+| Seizures in fever | SCN1A |
+| Seizures with low glucose in brain fluid | SLC2A1 |
+| Obese, low tone at birth | Prader-Willi |
+| Coarse face | Lysosomal |
+| Broad thumbs | Rubinstein-Taybi |
+| Eyebrows meet, small hands | Cornelia de Lange |
+## X
+### Yield of genome after exome
+A French study in 2026 tested 324 people whose exome gave no answer. Genome sequencing found a cause in 52 (16%). Ten had variants in RNA genes. Only about 6% of the whole group needed genome technology. The rest came from new knowledge or better analysis. So reanalysis of old data also works.
+### Sibling risk
+| Finding in the child | Risk to next child |
+| New dominant variant | About 1%, for hidden parental mosaicism |
+| Recessive | 1 in 4 |
+| Mother carries X-linked variant | 1 in 2 sons |
+| Parent has balanced translocation | Specific to the rearrangement |
+| No cause, before testing | About 5 to 10% |
+| No cause after trio genome | Lower than before, but not known exactly |
+### Worked example
+Before testing, suppose the cause is new dominant in 60%, recessive in 10%, X-linked or parental chromosome in 5%, and not single-gene in 25%. Risk = 0.60 × 0.01 + 0.10 × 0.25 + 0.05 × 0.25 + 0.25 × 0.05 = 0.056, or about 5.6%. Change any share and the answer moves.
+## D
+Do not miss these treatable causes:
+| Condition | Treatment |
+| Low thyroid | Thyroxine |
+| PKU, homocystinuria | Diet, vitamins |
+| Glucose transporter (SLC2A1) | Ketogenic diet |
+| Creatine synthesis disorders | Creatine |
+| Biotinidase deficiency | Biotin |
+| Cerebral folate transport | Folinic acid |
+| Pyridoxine-dependent epilepsy | Vitamin B6 |
+| Hurler syndrome | Transplant |
+| Severe iron lack, hearing loss | Treat |
+Also consider neglect, autism alone, epilepsy that blocks learning in sleep, cerebral palsy and muscle disease.
+## N
+Outlook follows the cause. A named diagnosis may stop further tests, show which organs to check, connect families, and open trials. For those without one, trends in the child’s own progress are the best guide. Avoid firm limits on what a young child will do.
+## M
+- Do not wait for a gene result to start therapy, hearing aids or school support.
+- Education, Health and Care plan where needed.
+- Treat sleep, reflux, constipation, pain and seizures.
+- Yearly health check from age 14 on the learning disability register.
+- Plan transition by 14 to 16.
+- Give parents a letter in plain language, with the gene, the variant and the support group.
+- Review undiagnosed cases about every 2 years, before a pregnancy, or if new signs appear.
+## G
+### Before the test
+Cover: what may be found, no result, uncertain result, chance findings if chosen, family impact, data use, and time to result.
+### After the test
+| Result | What to say |
+| Clear cause | “We have found the reason. It was not caused by anything you did.” |
+| Uncertain variant | “We cannot use this to make decisions yet.” Test parents, look at the child again |
+| Nothing | “We have not found a cause. There may still be one.” |
+- Check that a new variant is truly new in both parents, and that samples match.
+- Offer siblings testing only when it helps them.
+- Ask about guilt and blame, often between parents or grandparents.
+## P
+- Known variant: CVS, amniocentesis or PGT-M. For new variants, offer testing too, because of mosaicism in a parent.
+- No cause: scan and careful discussion of limits. Prenatal array or exome without a target gives limited reassurance.
+- If pregnant now with an undiagnosed affected child, ask the laboratory for priority.
+## Q
+? A boy of 3 has severe delay and a normal array. What is next?
+= R27 trio genome, after checking hearing, sight and treatable causes.
+? Trio exome was normal in 2021. Now what?
+= Reanalyse, and consider genome sequencing. RNA genes such as RNU4-2 are missed by exomes.
+? A girl has two RNU2-2 variants, one from each parent. What is the sibling risk?
+= 1 in 4.
+? A new variant is found in a known gene, but the child does not fit. What do you do?
+= Do not force a fit. Review evidence, phenotype and other findings with the laboratory.
+? The family declines testing. Is that acceptable?
+= Yes. Give support anyway, explain what may be missed and keep the door open.
+## W
+- Regression, seizures in a cluster, or drowsy spells: urgent.
+- Vomiting or sleepiness with illness: ammonia, glucose and gas.
+- Fast head growth: imaging.
+- Bruises or neglect: follow safeguarding steps.
+## S
+Unique, SWAN UK, Contact, Mencap.
+## R
+- [Greene 2026: recessive RNU2-2 disorder](https://doi.org/10.1038/s41588-026-02539-5)
+- [Jackson 2026: RNU2-2 epilepsy and delay](https://doi.org/10.1038/s41588-026-02551-9)
+- [Bensabath 2026: genome after exome](https://doi.org/10.1016/j.gim.2026.102824)
+- [GeneReviews: RNU4-2 disorder](https://www.ncbi.nlm.nih.gov/books/NBK622730/)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
