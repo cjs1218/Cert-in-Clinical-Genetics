@@ -1,0 +1,48 @@
+// Checks every risk answer against an independent simulation or direct count of genotypes, and checks the content format.
+const { RISK, parseAnswer, isRight, val } = require('../js/risk.js');
+const fs = require('fs'), path = require('path'), vm = require('vm'), dir = path.join(__dirname, '../content/');
+const files = ['areas', 'cancer', ...fs.readdirSync(dir).map(f => f.replace('.js', '')).filter(f => !['areas', 'cancer'].includes(f))];
+const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM })');
+const N = 3e6, R = Math.random; let bad = 0;
+const ok = (c, m) => { if (!c) { bad++; console.log('FAIL', m); } };
+// Each simulation returns [counted, hits] from first principles.
+const sim = f => { let n = 0, h = 0; for (let i = 0; i < N; i++) { const r = f(); if (r !== null) { n++; h += r; } } return h / n; };
+const coin = () => R() < .5 ? 1 : 0;
+const S = {
+  'recessive-sib': c => () => { const g = coin() + coin(); if (g === 2) return null; const p = R() < 1 / c ? 1 : 0; return g && p && coin() && coin() ? 1 : 0; },
+  'hardy-weinberg': r => () => { const a = R() < 1 / r, b = R() < 1 / r; if (a && b) return null; return (a || b) && coin() ? 1 : 0; },
+  'negative-screen': s => () => { const c = R() < 1 / 25; if (c && R() < s / 100) return null; return c && coin() && coin() ? 1 : 0; },
+  'x-linked-sons': n => () => { const c = coin(); for (let i = 0; i < n; i++) if (c && coin()) return null; return c && coin() && coin() ? 1 : 0; },
+  'isolated-boy': n => () => { const c = R() < 2 / 3; for (let i = 0; i < n; i++) if (c && coin()) return null; return c ? 1 : 0; },
+  'penetrance': p => () => { const c = coin(); if (c && R() < p / 100) return null; return c && coin() && R() < p / 100 ? 1 : 0; },
+  'age-onset': p => () => { const c = coin(); if (c && R() < p / 100) return null; return c && coin() ? 1 : 0; },
+  'cousins': k => () => { let z = 2; if (k !== 'affected') { z = coin() + coin(); if (z === 2) return null; } const cousin = coin() && coin(); return (z === 2 || (z && coin())) && cousin && coin() ? 1 : 0; },
+  'residual': ([p, n]) => () => { const c = R() < p / 100; for (let i = 0; i < n; i++) if (c && coin()) return null; return c ? 1 : 0; }
+};
+for (const g of RISK) for (const l of g.levels) {
+  const a = val(g.make(l).ans), s = sim(S[g.id](l)), se = Math.sqrt(a * (1 - a) / (N * .3));
+  ok(Math.abs(a - s) < 5 * se + (g.id === 'hardy-weinberg' ? a * .03 : 0), `${g.id} ${l}: ${a} vs simulated ${s}`);
+}
+for (const [t, v] of [['1/150', 1 / 150], ['1 in 150', 1 / 150], ['0.67%', .0067], ['.5', .5], ['1,000', null], ['abc', null], ['1/0', null], ['2 / 3', 2 / 3]]) ok(parseAnswer(t) === v || Math.abs(parseAnswer(t) - v) < 1e-9, 'parse ' + t);
+ok(isRight(.0067, [1, 150]) && !isRight(.0075, [1, 150]), 'tolerance');
+const ids = [...C.SBA, ...C.SAQ, ...C.CASES, ...C.ORAL].map(x => x.id), T = new Set(C.TOPICS.map(t => t.id));
+ok(new Set(ids).size === ids.length, 'duplicate ids');
+for (const q of C.SBA) { ok(q.o.length === 5 && q.o.every(o => o[0] && o[1]), 'options ' + q.id); ok(T.has(q.t), 'topic ' + q.id); ok(q.r.length && q.r.every(r => C.REFS[r]), 'refs ' + q.id); }
+for (const q of C.SAQ) ok(T.has(q.t) && q.p.length === 6 && q.p.every(p => p[1] === p[2].length), 'marks ' + q.id);
+for (const t of C.TOPICS) ok(t.points.length >= 6 && t.trap && t.refs.length && t.refs.every(r => C.REFS[r]) && C.SBA.some(q => q.t === t.id), 'topic ' + t.id);
+for (const q of C.SAQ) ok(q.r.every(r => C.REFS[r]), 'refs ' + q.id);
+for (const c of C.CASES) ok(T.has(c.t) && c.steps.every(s => s.o.length === 3), 'case ' + c.id);
+let items = 0; const noQ = [];
+for (const s of C.CURRICULUM) for (const g of s.groups) for (const [name, id, word] of g.items) {
+  items++; const t = C.TOPICS.find(x => x.id === id); if (!t) { ok(false, 'curriculum topic ' + id); continue; }
+  const qs = [...C.SBA.filter(q => q.t === id), ...C.SAQ.filter(q => q.t === id), ...C.CASES.filter(q => q.t === id)];
+  const text = JSON.stringify([t.name, t.genes, t.points, t.trap]).toLowerCase();
+  ok(word && text.includes(word), `curriculum: ${name} is not in the summary of ${id}`);
+  if (word && !JSON.stringify(qs).toLowerCase().includes(word)) noQ.push(name);
+}
+console.log(`${items} curriculum items mapped; ${noQ.length} without the word in a question: ${noQ.join(', ')}`);
+for (const a of C.AREAS) ok(a.id === 'risk' || C.TOPICS.some(t => (t.area || 'cancer') === a.id), 'area ' + a.id);
+const long = C.SBA.filter(q => q.o.slice(1).every(o => o[0].length < q.o[0][0].length));
+console.log(`${C.TOPICS.length} topics, ${C.SBA.length} SBA, ${C.SAQ.length} SAQ, ${C.CASES.length} cases, ${C.ORAL.length} oral; right answer longest in ${long.length}: ${long.map(q => q.id)}`);
+console.log(bad ? bad + ' problems' : 'All checks passed');
+process.exit(bad ? 1 : 0);

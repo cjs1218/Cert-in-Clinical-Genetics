@@ -1,0 +1,242 @@
+{
+const $ = s => document.querySelector(s), main = $('#main');
+const REPO = 'https://github.com/cjs1218/Cert-in-Clinical-Genetics', GR = 'https://generoute.co.uk/test-directory-explorer/#';
+TOPICS.forEach(t => { t.area = t.area || 'cancer'; });
+const areaOf = id => AREAS.find(a => a.id === id), topicsIn = a => TOPICS.filter(t => t.area === a);
+const topic = id => TOPICS.find(t => t.id === id), inTopic = id => SBA.filter(q => q.t === id);
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+
+// Progress lives only in this browser.
+const KEY = 'cgr.v1'; let db = { q: {}, risk: {}, saq: {}, days: [], daily: '' }, saved = true;
+try { db = Object.assign(db, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { saved = false; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(db)); } catch (e) { saved = false; } };
+const day = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const later = n => { const d = new Date(); d.setDate(d.getDate() + n); return day(d); };
+const active = () => { const t = day(); if (!db.days.includes(t)) db.days.push(t); };
+function streak() { let n = 0, i = db.days.includes(day()) ? 0 : -1; while (db.days.includes(later(i))) { n++; i--; } return n; }
+// Spaced repetition: a wrong answer returns tomorrow; right answers wait longer each time.
+const GAP = [1, 3, 7, 21, 60];
+function record(id, ok) { const r = db.q[id] || { n: 0, ok: 0, box: 0 }; r.n++; r.ok += ok ? 1 : 0; r.last = ok ? 1 : 0; r.missed = r.missed || !ok; r.box = ok ? Math.min(r.box + 1, 4) : 0; r.due = later(GAP[r.box]); db.q[id] = r; active(); save(); }
+const due = () => SBA.filter(q => db.q[q.id] && db.q[q.id].missed && db.q[q.id].due <= day());
+const mastery = qs => qs.length ? qs.filter(q => db.q[q.id] && db.q[q.id].last).length / qs.length : 0;
+const riskMastery = () => RISK.filter(g => db.risk[g.id] && db.risk[g.id].ok).length / RISK.length;
+const inArea = a => SBA.filter(q => topic(q.t).area === a);
+const areaMastery = a => a.id === 'risk' ? riskMastery() : mastery(inArea(a.id));
+
+let stopClock = () => {}, showClock = () => {};
+function clock(secs, done) {
+  stopClock(); const end = Date.now() + secs * 1000; let t;
+  const tick = () => { const el = $('#clock'); if (!el) return stopClock(); const s = Math.max(0, Math.round((end - Date.now()) / 1000)); el.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; if (!s) { stopClock(); done(); } };
+  stopClock = () => clearInterval(t); t = setInterval(tick, 500); showClock = tick; tick();
+}
+const page = (h, wide) => { main.innerHTML = wide ? h : `<div class="in">${h}</div>`; };
+const src = keys => keys.map(k => `<a href="${REFS[k][1]}" target="_blank" rel="noopener">${REFS[k][0]}</a>`).join('; ');
+const report = id => `<a href="${REPO}/issues/new?title=${encodeURIComponent('Question ' + id)}" target="_blank" rel="noopener">Report a problem with this question</a>`;
+
+/* ---------- Home: the curriculum drawn as a pedigree ---------- */
+const POS = { general: [1.6, 0], lab: [2.6, 0], cancer: [1, 1], cardiac: [2.1, 1], neuro: [3.2, 1], risk: [0, 1], prenatal: [0, 2], dysmorph: [1.1, 2], mito: [2.34, 2], metabolic: [3.3, 2], ethics: [2.8, 3], counsel: [1.7, 3] };
+function drawMap() {
+  const svg = $('#map'), W = 440, X = x => 58 + x * 98, Y = y => 38 + y * 104, r = 24;
+  const P = id => [X(POS[id][0]), Y(POS[id][1])], L = [];
+  const line = (a, b, c, d) => L.push(`M${a} ${b}L${c} ${d}`);
+  const union = (a, b, kids) => { const [ax, ay] = P(a), [bx] = P(b), m = (ax + bx) / 2, bar = ay + 60, k = kids.map(P); line(ax, ay, bx, ay); line(m, ay, m, bar); line(Math.min(m, ...k.map(p => p[0])), bar, Math.max(m, ...k.map(p => p[0])), bar); k.forEach(p => line(p[0], bar, p[0], p[1])); };
+  union('general', 'lab', ['cancer', 'cardiac', 'neuro']); union('risk', 'cancer', ['prenatal', 'dysmorph', 'mito']); union('mito', 'metabolic', ['ethics', 'counsel']);
+  svg.setAttribute('viewBox', `0 0 ${W} 410`);
+  svg.innerHTML = `<path d="${L.join('')}"/>` + AREAS.map((a, i) => {
+    const [x, y] = P(a.id), m = areaMastery(a), shape = c => a.sex === 'm' ? `<rect ${c} x="${x - r}" y="${y - r}" width="${2 * r}" height="${2 * r}"/>` : `<circle ${c} cx="${x}" cy="${y}" r="${r}"/>`;
+    const w = a.name.length * 7.7;
+    return `<a href="#${a.id === 'risk' ? 'risk' : 'area-' + a.id}" class="${a.live ? 'live' : ''}" aria-label="${a.name}: ${a.live ? Math.round(m * 100) + '% correct' : 'coming next'}">${shape('class="sh"')}${m ? `<clipPath id="c${i}"><rect x="${x - r}" y="${y + r - 2 * r * m}" width="${2 * r}" height="${2 * r * m}"/></clipPath><g clip-path="url(#c${i})">${shape('class="fill"')}</g>` : ''}<rect class="lab" x="${x - w / 2}" y="${y + r + 4}" width="${w}" height="18"/><text x="${x}" y="${y + r + 19}">${a.name}</text></a>`;
+  }).join('');
+}
+function home() {
+  const d = due().length, s = streak(), done = db.daily === day();
+  page(`<section class="hero"><div class="in"><div><h1>Clinical genetics revision</h1><p>Practise for the RCPath certificate and the ECMGG, one branch of the curriculum at a time.</p>
+    <div class="row"><a class="btn pri" href="#daily">${done ? 'Do five more' : 'Today’s five questions'}</a>${d ? `<a class="btn" href="#mistakes">Review ${plural(d, 'mistake')}</a>` : ''}</div>
+    <p class="key">${s ? `${plural(s, 'day')} in a row. ` : ''}Tap a branch to start. It fills as you answer correctly.</p></div>
+    <svg id="map" role="group" aria-label="Curriculum map"></svg></div></section>
+    <div class="in"><div class="two"><section><h2>Learn</h2><ul class="list">
+      <li><a href="#topics"><b>All topics</b><span>${TOPICS.length} topics, ${SBA.length} questions, ${CASES.length} cases</span><i>${Math.round(mastery(SBA) * 100)}%</i></a></li>
+      <li><a href="#risk"><b>Pedigree risk sums</b><span>${RISK.length} types, with new numbers each time</span><i>${Math.round(riskMastery() * 100)}%</i></a></li>
+      <li><a href="#curriculum"><b>Curriculum checklist</b><span>Find where each condition is covered</span></a></li></ul></section>
+    <section><h2>Practise for the exam</h2><ul class="list">
+      <li><a href="#mock"><b>ECMGG written paper</b><span>Timed single best answers</span></a></li>
+      <li><a href="#saq"><b>RCPath short answers</b><span>Write, then mark against a model</span></a></li>
+      <li><a href="#oral"><b>ECMGG oral stations</b><span>For two or three people</span></a></li></ul></section></div></div>`, 1);
+  drawMap();
+}
+
+/* ---------- Areas and topics ---------- */
+function area(id) {
+  const a = areaOf(id); if (!a) return topicsPage(); if (id === 'risk') return riskList();
+  const ts = topicsIn(id), ids = ts.map(t => t.id), cs = CASES.filter(c => ids.includes(c.t)), ss = SAQ.filter(c => ids.includes(c.t));
+  page(`<p class="crumb"><a href="#topics">All topics</a></p><h1>${a.name}</h1><div class="row"><a class="btn pri" href="#practice-in-${id}">Practise ${plural(inArea(id).length, 'question')}</a></div><ul class="list">${ts.map(topicRow).join('')}</ul>
+    ${cs.length ? `<h2>Cases</h2><ul class="list">${cs.map(c => `<li><a href="#${c.id}"><b>${c.title}</b><span>${topic(c.t).name}, ${c.steps.length} decisions</span></a></li>`).join('')}</ul>` : ''}
+    ${ss.length ? `<h2>Short answers</h2><ul class="list">${ss.map(c => `<li><a href="#${c.id}"><b>${c.title}</b><span>${topic(c.t).name}</span></a></li>`).join('')}</ul>` : ''}`);
+}
+const topicRow = t => `<li><a href="#topic-${t.id}"><b>${t.name}</b><span>${t.genes}</span><i>${Math.round(mastery(inTopic(t.id)) * 100)}%</i></a></li>`;
+function topicsPage() {
+  page(`<h1>All topics</h1><label for="find"><b>Find a topic, gene or condition</b></label><input type="text" id="find" autocomplete="off"><div class="row"><a class="btn" href="#curriculum">Curriculum checklist</a><a class="btn" href="#practice-all">Practise everything</a></div><div id="found"></div>`);
+  const draw = () => {
+    const q = $('#find').value.trim().toLowerCase(), hit = t => !q || [t.name, t.genes, t.codes.join(' '), t.trap, ...t.points.flat()].join(' ').toLowerCase().includes(q);
+    const h = AREAS.filter(a => a.id !== 'risk').map(a => { const ts = topicsIn(a.id).filter(hit); return ts.length ? `<h2><a href="#area-${a.id}">${a.name}</a></h2><ul class="list">${ts.map(topicRow).join('')}</ul>` : ''; }).join('');
+    $('#found').innerHTML = h || '<p>No topic matches. Try a gene name or a shorter word.</p>';
+  };
+  $('#find').oninput = draw; draw();
+}
+function topicPage(id) {
+  const t = topic(id); if (!t) return topicsPage();
+  const extra = [...CASES.filter(c => c.t === id).map(c => [c.id, 'Case: ' + c.title]), ...SAQ.filter(c => c.t === id).map(c => [c.id, 'Short answer: ' + c.title])];
+  const dt = new Date(t.checked + 'T12:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+  page(`<p class="crumb"><a href="#area-${t.area}">${areaOf(t.area).name}</a></p><h1>${t.name}</h1><p>${t.genes}</p>
+    <p class="draft">${t.reviewed ? `Reviewed by ${t.reviewed.by}, ${t.reviewed.on}` : 'Draft, waiting for clinician review'}. ${t.reviewed ? 'Updated' : 'Written'} ${dt}.</p>
+    <dl>${t.points.map(p => `<dt>${p[0]}</dt><dd>${p[1]}</dd>`).join('')}</dl>
+    <div class="trap"><p><b>Exam trap:</b> ${t.trap}</p></div>
+    <div class="row"><a class="btn pri" href="#practice-${id}">Practise ${plural(inTopic(id).length, 'question')}</a>${extra.map(e => `<a class="btn" href="#${e[0]}">${e[1]}</a>`).join('')}</div>
+    <div class="two">${t.codes.length ? `<section><h2>Tests on GeneRoute</h2><ul class="links">${t.codes.map(c => `<li><a href="${GR + c}" target="_blank" rel="noopener">${c}: criteria and genes</a></li>`).join('')}</ul></section>` : ''}
+    <section><h2>Further reading</h2><ul class="links">${t.refs.map(k => `<li>${src([k])}</li>`).join('')}</ul></section></div>`);
+}
+
+/* ---------- Single best answers ---------- */
+function runSBA(qs, o) {
+  let i = 0; const res = [];
+  if (!qs.length) return page(`<h1>${o.title}</h1><p>${o.empty}</p><div class="row"><a class="btn pri" href="#home">Back to home</a></div>`);
+  const finish = () => {
+    stopClock();
+    if (o.exam) { qs.forEach((q, n) => { if (!res[n]) res[n] = { q, ok: false, pick: null }; }); res.forEach(r => { if (r.pick) record(r.q.id, r.ok); }); }
+    if (o.daily) { db.daily = day(); save(); }
+    const ok = res.filter(r => r.ok).length, miss = res.filter(r => !r.ok);
+    page(`<div class="q"><h1>${o.title}</h1><p class="big">${ok} of ${qs.length}</p><p>${ok === qs.length ? 'Full marks.' : 'Missed questions will come back for review.'}</p>
+      ${miss.length ? `<h2>To review</h2>${miss.map(r => `<div class="part"><p><b>${r.q.q}</b></p><p>Answer: ${r.q.o[0][0]}. ${r.q.o[0][1]}</p><p class="small">You chose: ${r.pick ? r.pick[0] : 'no answer'}. Topic: <a href="#topic-${r.q.t}">${topic(r.q.t).name}</a></p></div>`).join('')}` : ''}
+      <div class="row"><button class="pri" id="again">Try another set</button><a class="btn" href="#home">Home</a></div></div>`);
+    $('#again').onclick = route; main.focus({ preventScroll: true }); scrollTo(0, 0);
+  };
+  const ask = () => {
+    const q = qs[i], opts = shuffle(q.o); let pick = null;
+    page(`<div class="q"><div class="meta"><span>${o.title}: question ${i + 1} of ${qs.length}</span>${o.exam ? '<span class="clock" id="clock" role="timer"></span>' : o.title === topic(q.t).name ? '' : `<a href="#topic-${q.t}">${topic(q.t).name}</a>`}</div><div class="bar"><div style="width:${i / qs.length * 100}%"></div></div>
+      <h1 class="stem" id="stem" tabindex="-1">${q.q}</h1><div id="opts">${opts.map((x, n) => `<button class="opt" data-n="${n}"><span>${x[0]}</span></button>`).join('')}</div><div id="out" aria-live="polite"></div>
+      ${o.exam ? `<div class="row"><button class="pri" id="next" disabled>${i + 1 < qs.length ? 'Next question' : 'Finish'}</button><button id="end">End paper</button></div>` : ''}</div>`);
+    const go = () => { i++; i < qs.length ? ask() : finish(); };
+    if (o.exam) { $('#next').onclick = () => { res[i] = { q, pick, ok: pick === q.o[0] }; go(); }; $('#end').onclick = e => { if (e.target.dataset.sure) finish(); else { e.target.dataset.sure = 1; e.target.textContent = 'End now? Press again'; } }; }
+    $('#opts').onclick = e => {
+      const b = e.target.closest('.opt'); if (!b || b.disabled) return; pick = opts[b.dataset.n];
+      if (o.exam) { document.querySelectorAll('.opt').forEach(x => { x.classList.toggle('sel', x === b); x.setAttribute('aria-pressed', x === b); }); $('#next').disabled = false; return; }
+      const ok = pick === q.o[0]; res[i] = { q, pick, ok }; record(q.id, ok);
+      document.querySelectorAll('.opt').forEach((x, n) => { const op = opts[n], right = op === q.o[0]; x.disabled = true; if (right) x.classList.add('yes'); else if (x === b) x.classList.add('no'); x.innerHTML = `<span>${op[0]}</span>${right ? ' <em>Correct answer</em>' : x === b ? ' <em>Your answer</em>' : ''}<small>${op[1]}</small>`; });
+      $('#out').innerHTML = `<p class="fb ${ok ? 'g' : 'b'}">${ok ? 'Correct' : 'Not this time'}</p><p class="small">Source: ${src(q.r)}</p><p class="small">${report(q.id)}</p><div class="row"><button class="pri" id="next">${i + 1 < qs.length ? 'Next question' : 'See results'}</button></div>`;
+      $('#next').onclick = go; $('#next').focus({ preventScroll: true });
+    };
+    if (o.exam && i) showClock();
+    if (i) { scrollTo(0, 0); $('#stem').focus({ preventScroll: true }); }
+  };
+  ask(); if (o.exam) clock(o.exam, finish);
+}
+// Daily five: due mistakes first, then unseen questions, then the rest.
+const dailySet = () => { const d = shuffle(due()), un = shuffle(SBA.filter(q => !db.q[q.id])), rest = shuffle(SBA); return [...new Set([...d.slice(0, 2), ...un, ...rest])].slice(0, 5); };
+
+/* ---------- Exam practice ---------- */
+function exams() {
+  page(`<h1>Exam practice</h1><p>RCPath and the ECMGG test the same knowledge in different ways. From 2028, only the ECMGG will be available to UK trainees.</p>
+    <ul class="list"><li><a href="#mock"><b>ECMGG written paper</b><span>The real paper has 110 questions in 137 minutes. Try the full paper, or a shorter one at the same pace.</span></a></li>
+    <li><a href="#oral"><b>ECMGG oral stations</b><span>The real exam has six stations: 2 minutes to read, 8 minutes to answer.</span></a></li>
+    <li><a href="#saq"><b>RCPath short answers</b><span>The real paper has 18 questions in 3 hours, with six parts each.</span></a></li></ul>
+    <h2>Official information</h2><ul class="links"><li><a href="https://www.rcpath.org/trainees/examinations/examinations-by-specialty/medical-genetics.html" target="_blank" rel="noopener">RCPath Certificate in Medical Genetics, with sample paper</a></li><li><a href="https://www.uems-ecmgg.org/Home.html" target="_blank" rel="noopener">ECMGG dates and registration</a></li><li><a href="https://www.thefederation.uk/training/specialties/clinical-genetics" target="_blank" rel="noopener">Clinical genetics curriculum</a></li></ul>`);
+}
+function mockStart() {
+  page(`<div class="q"><h1>ECMGG written paper</h1><p>Five options, one best answer, no negative marking. You get 75 seconds a question, as in the real paper. Answers appear at the end.</p><div class="row"><button class="pri" data-n="10">10 questions, 12 minutes</button><button data-n="20">20 questions, 25 minutes</button><button data-n="110">Full paper: 110 questions, 137 minutes</button></div></div>`);
+  main.querySelector('.row').onclick = e => { const n = +e.target.dataset.n; if (n) { runSBA(shuffle(SBA).slice(0, n), { title: 'Mock paper', exam: n === 110 ? 8220 : n * 75 }); scrollTo(0, 0); } };
+}
+function saqList() {
+  page(`<h1>RCPath short answers</h1><p>Six parts to each question. Allow 10 minutes, as in the real paper, then mark yourself.</p><ul class="list">${SAQ.map(s => { const d = db.saq[s.id], tot = s.p.reduce((a, p) => a + p[1], 0); return `<li><a href="#${s.id}"><b>${s.title}</b><span>${areaOf(topic(s.t).area).name}: ${topic(s.t).name}</span><i>${d && d.marked ? `${(d.t || []).length}/${tot}` : d ? 'Started' : ''}</i></a></li>`; }).join('')}</ul>`);
+}
+function saq(id) {
+  const s = SAQ.find(x => x.id === id); if (!s) return saqList();
+  const d = db.saq[id] = db.saq[id] || { a: {}, t: [], marked: 0 }, tot = s.p.reduce((a, p) => a + p[1], 0);
+  page(`<div class="q"><p class="crumb"><a href="#saq">All short answers</a></p><div class="meta"><span>${tot} marks</span><span class="clock" id="clock" role="timer">${d.marked ? '' : '10:00'}</span></div><h1>${s.title}</h1><p class="stem">${s.stem}</p>
+    ${s.p.map((p, n) => `<div class="part"><label class="pq" for="a${n}">${String.fromCharCode(97 + n)}) ${p[0]} (${plural(p[1], 'mark')})</label><textarea id="a${n}" data-n="${n}"></textarea><div class="model" id="m${n}" hidden>${p[2].map((m, k) => `<label class="tick"><input type="checkbox" id="t${n}-${k}" data-k="${n}-${k}"><span>${m}</span></label>`).join('')}</div></div>`).join('')}
+    <div class="row"><button class="pri" id="mark">Show model answers</button><button id="clear">Clear and start again</button></div><div id="score" aria-live="polite"></div><p class="small">Sources: ${src(s.r)}</p><p class="small">${report(id)}</p></div>`);
+  main.querySelectorAll('textarea').forEach(t => { t.value = d.a[t.dataset.n] || ''; t.oninput = () => { d.a[t.dataset.n] = t.value; save(); }; });
+  main.querySelectorAll('.tick input').forEach(c => { c.checked = d.t.includes(c.dataset.k); c.onchange = () => { d.t = [...main.querySelectorAll('.tick input:checked')].map(x => x.dataset.k); save(); score(); }; });
+  const score = () => { $('#score').innerHTML = `<p class="big">${d.t.length} of ${tot}</p>`; };
+  const mark = () => { stopClock(); $('#clock').textContent = ''; d.marked = 1; active(); save(); s.p.forEach((p, n) => $('#m' + n).hidden = false); $('#mark').hidden = true; score(); };
+  $('#mark').onclick = () => { mark(); $('#m0').scrollIntoView({ block: 'center' }); };
+  $('#clear').onclick = e => { if (!e.target.dataset.sure) { e.target.dataset.sure = 1; e.target.textContent = 'Clear answers? Press again'; return; } delete db.saq[id]; save(); saq(id); scrollTo(0, 0); };
+  if (d.marked) mark(); else clock(600, () => { const c = $('#clock'); if (c) c.textContent = 'Time is up'; });
+}
+function caseRun(id) {
+  const c = CASES.find(x => x.id === id); if (!c) return topicsPage(); let i = 0, right = 0;
+  page(`<div class="q"><p class="crumb"><a href="#topic-${c.t}">${topic(c.t).name}</a></p><h1>${c.title}</h1><div id="steps"></div></div>`);
+  const next = () => {
+    const s = c.steps[i], opts = shuffle(s.o), el = document.createElement('section'); el.className = i ? 'step' : '';
+    el.innerHTML = `<p>${s.s}</p><p class="stem">${s.q}</p>${opts.map((o, n) => `<button class="opt" data-n="${n}"><span>${o[0]}</span></button>`).join('')}<div class="out" aria-live="polite"></div>`; $('#steps').append(el); if (i) el.scrollIntoView({ block: 'start' });
+    el.onclick = e => {
+      const b = e.target.closest('.opt'); if (!b || b.disabled) return; const ok = opts[b.dataset.n] === s.o[0]; right += ok;
+      el.querySelectorAll('.opt').forEach((x, n) => { const r = opts[n] === s.o[0]; x.disabled = true; if (r) x.classList.add('yes'); else if (x === b) x.classList.add('no'); x.innerHTML = `<span>${opts[n][0]}</span>${r ? ' <em>Best choice</em>' : x === b ? ' <em>Your answer</em>' : ''}<small>${opts[n][1]}</small>`; });
+      const last = ++i === c.steps.length; active(); save();
+      el.querySelector('.out').innerHTML = last ? `<p class="fb g">Case complete: ${right} of ${c.steps.length} best choices</p><p class="small">Sources: ${src(topic(c.t).refs.slice(0, 4))}</p><p class="small">${report(id)}</p><div class="row"><a class="btn pri" href="#practice-${c.t}">Practise this topic</a><a class="btn" href="#area-${topic(c.t).area}">More in this area</a></div>` : '<div class="row"><button class="pri go">What happens next</button></div>';
+      const g = el.querySelector('.go'); if (g) g.onclick = () => { g.parentNode.remove(); next(); };
+    };
+  }; next();
+}
+function oralList() { page(`<h1>ECMGG oral stations</h1><p>One person is the candidate, one plays the patient and marks. A third can be the second examiner.</p><ul class="list">${ORAL.map(o => `<li><a href="#${o.id}"><b>${o.title}</b><span>2 minutes to read, 8 minutes to talk</span></a></li>`).join('')}</ul>`); }
+function oral(id) {
+  const o = ORAL.find(x => x.id === id); if (!o) return oralList();
+  page(`<div class="q"><p class="crumb"><a href="#oral">All stations</a></p><div class="meta"><span id="phase">Reading time</span><span class="clock" id="clock" role="timer">2:00</span></div><h1>${o.title}</h1><p class="stem">${o.brief}</p><div class="row"><button class="pri" id="start">Start reading time</button></div>
+    <details><summary class="btn">Patient and examiner only</summary><h2>Playing the patient</h2><p>${o.patient}</p><h2>Mark sheet</h2>${o.d.map((d, i) => `<div class="part"><h3>${d[0]}</h3>${d[1].map((m, k) => `<label class="tick"><input type="checkbox" id="o${i}-${k}"><span>${m}</span></label>`).join('')}</div>`).join('')}</details></div>`);
+  $('#start').onclick = e => { const b = e.target; if (b.dataset.p) return talk(); b.dataset.p = 1; b.textContent = 'Start talking now'; clock(120, talk); };
+  const talk = () => { $('#phase').textContent = 'Station time'; $('#start').hidden = true; active(); save(); clock(480, () => { $('#phase').textContent = 'Time is up'; }); };
+}
+
+/* ---------- Risk sums ---------- */
+function riskList() {
+  page(`<h1>Pedigree risk sums</h1><p>The numbers change every time. Work it out on paper, then check each step.</p><div class="row"><a class="btn pri" href="#risk-mix">Give me a random one</a></div><ul class="list">${RISK.map(g => { const r = db.risk[g.id]; return `<li><a href="#risk-${g.id}"><b>${g.name}</b><span>${g.skill}</span><i>${r ? `${r.ok}/${r.n} right` : 'New'}</i></a></li>`; }).join('')}</ul>`);
+}
+const lastLevel = {};
+function risk(id) {
+  const g = id === 'mix' ? RISK[Math.floor(Math.random() * RISK.length)] : RISK.find(x => x.id === id); if (!g) return riskList();
+  const pool = g.levels.filter(l => l !== lastLevel[g.id]), lv = pool[Math.floor(Math.random() * pool.length)]; lastLevel[g.id] = lv;
+  const p = g.make(lv); let done = 0;
+  page(`<div class="q"><p class="crumb"><a href="#risk">All risk sums</a></p><div class="meta"><span>${g.name}</span><span>${g.skill}</span></div><h1 class="stem">${p.text}</h1>${pedigree(p)}
+    <form id="f" autocomplete="off"><label for="ans"><b>Your answer</b></label><div class="ans"><input type="text" id="ans" inputmode="text" aria-describedby="how"><button class="pri">Check</button></div><p class="small" id="how">Type a fraction (1/150), “1 in 150” or a percentage (0.67%).</p></form>
+    <div class="row" id="help"><button id="hint">Hint</button><button id="show">Show working</button></div><div id="out" aria-live="polite"></div></div>`);
+  const note = t => { $('#out').innerHTML = `<p>${t}</p>`; };
+  const work = msg => {
+    $('#help').hidden = true; $('#f button').disabled = true; const b = p.bayes;
+    $('#out').innerHTML = `${msg}<h2>Working</h2>${b ? `<table><thead><tr><th></th><th>${p.who[0]}</th><th>${p.who[1]}</th></tr></thead><tbody>${b.rows.map(r => `<tr><td>${r[0]}</td><td>${show(r[1])}</td><td>${show(r[2])}</td></tr>`).join('')}<tr><td>Joint</td><td>${show(b.j1)}</td><td>${show(b.j0)}</td></tr><tr class="tot"><td>Posterior</td><td>${show(b.post)}</td><td>${show(comp(b.post))}</td></tr></tbody></table>` : ''}<ol>${p.steps.map(s => `<li>${s}</li>`).join('')}</ol><p class="fb">Answer: ${show(p.ans)} (${oneIn(p.ans)}, ${pc(p.ans)})</p><div class="row"><button class="pri" id="more">Another one</button><a class="btn" href="#risk">All risk sums</a></div>`;
+    $('#more').onclick = () => { risk(id); scrollTo(0, 0); };
+  };
+  const log = ok => { if (done) return; done = 1; const r = db.risk[g.id] = db.risk[g.id] || { n: 0, ok: 0 }; r.n++; r.ok += ok; active(); save(); };
+  $('#f').onsubmit = e => { e.preventDefault(); const v = parseAnswer($('#ans').value); if (v === null) return note('Type a fraction, “1 in” a number, or a percentage with the % sign.'); const ok = isRight(v, p.ans); log(ok ? 1 : 0); if (ok) work('<p class="fb g">Correct</p>'); else note('<b class="fb b">Not quite.</b> Try again, use the hint, or show the working.'); };
+  $('#hint').onclick = () => note(p.hint); $('#show').onclick = () => { log(0); work(''); };
+}
+
+/* ---------- Curriculum checklist ---------- */
+function curriculum() {
+  const n = CURRICULUM.reduce((a, s) => a + s.groups.reduce((b, g) => b + g.items.length, 0), 0);
+  page(`<p class="crumb"><a href="#topics">All topics</a></p><h1>Curriculum checklist</h1><p>Every presentation and condition named in section 3.4 of the 2021 Clinical Genetics curriculum (updated January 2026), plus the specialty capabilities: ${n} items. Each links to the topic that covers it.</p>${CURRICULUM.map(s => `<h2>${s.name}</h2>${s.groups.map(g => `<h3>${g.label}</h3><ul class="chips">${g.items.map(i => { const m = mastery(inTopic(i[1])); return `<li><a href="#topic-${i[1]}">${m >= .8 ? '<b aria-label="secure">✓</b> ' : ''}${i[0][0].toUpperCase() + i[0].slice(1)}</a></li>`; }).join('')}</ul>`).join('')}`).join('')}<p class="small">A tick means you got at least 80% of that topic’s questions right last time. The European syllabus for the ECMGG is wider, and lists many rarer conditions that are not all covered here. <a href="https://uems-genetics.org/Documents/ETR%20MedGen%202023_23-10-21.pdf" target="_blank" rel="noopener">See the European syllabus</a>.</p>`);
+}
+
+/* ---------- Progress and about ---------- */
+function progress() {
+  const seen = SBA.filter(q => db.q[q.id]).length, pb = (n, v) => `<div class="pb"><span>${n}</span><div class="bar"><div style="width:${v * 100}%"></div></div><span>${Math.round(v * 100)}%</span></div>`;
+  page(`<h1>Your progress</h1><p>${seen} of ${SBA.length} questions tried. ${plural(streak(), 'day')} in a row. ${plural(due().length, 'mistake')} due for review.</p>${due().length ? '<div class="row"><a class="btn pri" href="#mistakes">Review mistakes</a></div>' : ''}<h2>Correct at last try</h2>${AREAS.map(a => pb(`<a href="#area-${a.id}">${a.name}</a>`, areaMastery(a))).join('')}
+    <h2>Your data</h2><p>${saved ? 'Progress is saved only in this browser on this device. Nobody else can see it. Clearing your browser data removes it.' : 'This browser is blocking storage, so progress will be lost when you close the page.'}</p><div class="row"><button id="wipe">Delete my progress</button></div>`);
+  $('#wipe').onclick = e => { if (!e.target.dataset.sure) { e.target.dataset.sure = 1; e.target.textContent = 'Delete everything? Press again'; return; } db = { q: {}, risk: {}, saq: {}, days: [], daily: '' }; save(); progress(); };
+}
+function about() {
+  page(`<h1>About this site</h1><p>A free revision site for UK clinical genetics trainees. It follows the 2021 curriculum, updated in January 2026.</p><h2>How questions are made</h2><p>Questions were drafted with AI. Each topic lists sources for checking and further reading, and the date it was written. A topic stays marked as a draft until a named clinician has reviewed it. There are ${TOPICS.length} topics, ${SBA.length} single best answer questions and ${SAQ.length} short answer questions. Test criteria come from the National Genomic Test Directory, version 9.2 (November 2026). Where cancer guidelines differ, this site follows UKCGG.</p><h2>Help improve it</h2><p>Consultants and trainees can suggest or correct questions. <a href="${REPO}" target="_blank" rel="noopener">See the project on GitHub</a>.</p><h2>Limits</h2><p>This is for exam revision only. Check current guidance before any clinical decision. Never enter patient details.</p>`);
+}
+
+/* ---------- Routing ---------- */
+function route() {
+  stopClock(); const h = location.hash.slice(1) || 'home', [a, ...r] = h.split('-'), id = r.join('-');
+  if (h === 'main') return;
+  const V = { home, topics: topicsPage, curriculum, exams, progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), risk: () => id ? risk(id) : riskList(),
+    daily: () => runSBA(dailySet(), { title: 'Daily five', daily: 1 }), mistakes: () => runSBA(shuffle(due()).slice(0, 15), { title: 'Mistakes', empty: 'Nothing is due today. Missed questions come back the next day.' }),
+    practice: () => runSBA(shuffle(id === 'all' ? SBA : areaOf(id.slice(3)) && id.startsWith('in-') ? inArea(id.slice(3)) : inTopic(id)), { title: id === 'all' ? 'All topics' : id.startsWith('in-') ? (areaOf(id.slice(3)) || {}).name : (topic(id) || {}).name || 'Practice', empty: 'There are no questions here yet.' }) };
+  (V[a] || home)(); scrollTo(0, 0);
+  const sec = a === 'risk' ? 'risk' : ['exams', 'mock', 'saq', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
+  document.querySelectorAll('nav a').forEach(n => n.getAttribute('href') === '#' + sec ? n.setAttribute('aria-current', 'page') : n.removeAttribute('aria-current'));
+}
+addEventListener('hashchange', () => { route(); main.focus({ preventScroll: true }); }); route();
+}

@@ -1,0 +1,56 @@
+# Clinical genetics revision
+
+A free revision site for UK clinical genetics trainees sitting the RCPath Certificate in Medical Genetics or the ECMGG.
+
+**Status: draft.** It covers all 12 areas. The questions were drafted with AI and have not yet been reviewed by a clinician.
+
+## Run it
+
+Open `index.html` in a browser. There is nothing to install or build.
+
+## Files
+
+| File | What it holds |
+|---|---|
+| `content/areas.js` | The 12 areas, and helpers for the content files |
+| `content/cancer.js` | Cancer topics, questions, cases, oral stations and references |
+| `content/*.js` | One file for each other area, in the same format |
+| `js/risk.js` | Pedigree risk questions, with new numbers each time |
+| `js/app.js` | Pages, timers and progress |
+| `tests/risk.test.js` | Checks risk answers by simulation, and the format of the content |
+
+## Add or correct a question
+
+Edit the file for that area in `content/`. Each single best answer question looks like this:
+
+```js
+{ id: 'brca-6', t: 'brca', q: 'The question', o: [
+  ['The correct answer', 'Why it is right'],
+  ['A wrong answer', 'Why it is wrong'],
+  // five options in total
+], r: ['brca1'] }
+```
+
+- Put the correct answer **first**. The site shuffles the options.
+- Give a reason for every option.
+- `r` lists sources from the top of the file. Every question needs at least one.
+- Write questions from scratch. Do not copy past papers, sample papers or textbooks.
+- Where cancer guidelines differ, follow UKCGG over NICE.
+- Never use real patients or families.
+- Keep each `id` the same once it is live, because trainees' progress is stored against it.
+
+Then run `node tests/risk.test.js`.
+
+## Mark a topic as reviewed
+
+When a clinician has checked every question in a topic, set `reviewed` (add it if it is not there):
+
+```js
+reviewed: { by: 'Dr Name', on: '27 December 2026' }
+```
+
+Update `checked` to the date whenever the topic is checked against its sources.
+
+## Privacy
+
+Progress is saved only in the trainee's own browser. The site has no logins and collects no personal data.
