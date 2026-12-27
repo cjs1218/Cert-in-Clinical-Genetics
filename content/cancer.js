@@ -73,7 +73,7 @@ const TOPICS = [
       ['Exclude sporadic loss', 'MLH1 loss with a BRAF V600E variant or MLH1 promoter hypermethylation is usually sporadic.'],
       ['Risks to 75', 'UKCGG figures. Colorectal (men, women): MLH1 56%, 48%; MSH2 56%, 43%; MSH6 16 to 17%. Endometrial: MLH1 37%, MSH2 44%, MSH6 46%. PMS2 risks are lower.'],
       ['Colonoscopy', 'Every two years, from 25 for MLH1 and MSH2, and from 35 for MSH6 and PMS2, until 75.'],
-      ['Other measures', 'Aspirin 75 mg daily from 20 (MLH1, MSH2) or 30 (MSH6, PMS2), after H. pylori testing. Discuss hysterectomy with BSO for MLH1, MSH2 and MSH6, not before 35 to 40. For PMS2, discuss hysterectomy after the menopause.']
+      ['Other measures', 'Aspirin from 20 (MLH1, MSH2) or 30 (MSH6, PMS2), after H. pylori testing: 75 mg daily, or 150 mg if BMI is 30 or more. Discuss hysterectomy with BSO for MLH1, MSH2 and MSH6, not before 35 to 40. For PMS2, discuss hysterectomy after the menopause.']
     ],
     trap: 'Two carriers of variants in the same mismatch repair gene have a 1 in 4 chance of a child with constitutional mismatch repair deficiency.',
     refs: ['mlh1', 'msh2', 'msh6', 'pms2', 'dg27', 'capp3', 'bsg', 'plsd', 'g_lynch'] },
@@ -396,7 +396,7 @@ const SAQ = [
     ['Is BRAF or MLH1 methylation testing useful here? Explain.', 2, ['No', 'These tests look for a sporadic cause of MLH1 loss, and MLH1 is present']],
     ['Give two ways the cancer risks for this gene differ from MLH1.', 2, ['Lower colorectal cancer risk (about 16 to 17% by 75)', 'Similar or higher endometrial risk (about 46% by 75), or later onset']],
     ['The variant is confirmed. What colonoscopy advice would you give a carrier?', 2, ['Every two years', 'From 35 to 75']],
-    ['Name two other risk-reducing measures to discuss with a female carrier.', 2, ['Aspirin 75 mg daily from 30, after H. pylori testing', 'Hysterectomy with bilateral salpingo-oophorectomy once family complete, not before 35 to 40']],
+    ['Name two other risk-reducing measures to discuss with a female carrier.', 2, ['Aspirin from 30, after H. pylori testing: 75 mg daily, or 150 mg if BMI is 30 or more', 'Hysterectomy with bilateral salpingo-oophorectomy once family complete, not before 35 to 40']],
     ['Her brother and his partner both carry a variant in this gene. What is the reproductive risk?', 2, ['1 in 4 for each child', 'Constitutional mismatch repair deficiency, with childhood brain, blood and bowel cancers']]], r: ['msh6', 'plsd'] },
   { id: 'saq-brca', t: 'brca', title: 'Unaffected with a strong family history', stem: 'A 34-year-old unaffected woman is referred. Her mother died of high-grade serous ovarian cancer at 52, and her maternal aunt is alive after breast cancer at 39.', p: [
     ['Who should be tested first, and why?', 2, ['The aunt', 'She is living and affected, so a result is informative for the family']],

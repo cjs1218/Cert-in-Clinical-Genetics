@@ -279,7 +279,7 @@ function risk(id) {
 const paperBox = x => `<details class="viva"><summary>${x.title}<span class="cite">${x.cite}</span></summary><dl><dt>Study</dt><dd>${x.design}</dd><dt>Found</dt><dd>${x.found}</dd><dt>Limits</dt><dd>${x.limits}</dd><dt>Use it</dt><dd>${x.use}</dd></dl><p><a href="https://doi.org/${x.doi}" target="_blank" rel="noopener">Read the paper</a></p></details>`;
 const paperSec = id => { const l = papersFor(id); return l.length ? `<section><h2>Recent key papers</h2>${l.map(paperBox).join('')}</section>` : ''; };
 function papersPage() {
-  page(`<h1>Key papers</h1><p>${PAPERLIST.length} studies and guidelines from peer-reviewed journals, 2023 to 2026. Each has what it found, its limits and how to use it in an answer.</p><p class="draft">Draft, waiting for clinician review. Summaries were written from the abstracts on 27 December 2026. Where a paper differs from UK guidance, follow the guidance.</p>${AREAS.filter(a => PAPERLIST.some(x => x.area === a.id)).map(a => `<h2>${a.name}</h2>${PAPERLIST.filter(x => x.area === a.id).map(paperBox).join('')}`).join('')}`);
+  page(`<h1>Key papers</h1><p>${PAPERLIST.length} studies and guidelines from peer-reviewed journals, 2022 to 2026. Each has what it found, its limits and how to use it in an answer.</p><p class="draft">Draft, waiting for clinician review. Summaries were written from the abstracts on 27 December 2026. Where a paper differs from UK guidance, follow the guidance.</p>${AREAS.filter(a => PAPERLIST.some(x => x.area === a.id)).map(a => `<h2>${a.name}</h2>${PAPERLIST.filter(x => x.area === a.id).map(paperBox).join('')}`).join('')}`);
 }
 
 /* ---------- Desk reference ---------- */
