@@ -142,15 +142,60 @@ function exams() {
   page(`<h1>Exam practice</h1><p>RCPath and the ECMGG test the same knowledge in different ways. From 2028, only the ECMGG will be available to UK trainees.</p>
     <ul class="list"><li><a href="#mock"><b>ECMGG written paper</b><span>The real paper has 110 questions in 137 minutes. Try the full paper, or a shorter one at the same pace.</span></a></li>
     <li><a href="#oral"><b>ECMGG oral stations</b><span>The real exam has six stations: 2 minutes to read, 8 minutes to answer.</span></a></li>
-    <li><a href="#saq"><b>RCPath short answers</b><span>The real paper has 18 questions in 3 hours, with six parts each.</span></a></li></ul>
+    <li><a href="#saq"><b>RCPath short answers</b><span>Two full papers of 18 questions in 3 hours, or one question at a time.</span></a></li></ul>
     <h2>Official information</h2><ul class="links"><li><a href="https://www.rcpath.org/trainees/examinations/examinations-by-specialty/medical-genetics.html" target="_blank" rel="noopener">RCPath Certificate in Medical Genetics, with sample paper</a></li><li><a href="https://www.uems-ecmgg.org/Home.html" target="_blank" rel="noopener">ECMGG dates and registration</a></li><li><a href="https://www.thefederation.uk/training/specialties/clinical-genetics" target="_blank" rel="noopener">Clinical genetics curriculum</a></li></ul>`);
 }
+// Questions per area in a full 110-question mock. Shorter papers keep the same proportions.
+const MIX = { cancer: 16, dysmorph: 16, general: 14, neuro: 14, prenatal: 11, cardiac: 9, lab: 9, metabolic: 7, ethics: 5, counsel: 5, mito: 4 };
+function balanced(n) {
+  const want = Object.entries(MIX).map(([id, w]) => { const x = n * w / 110; return { id, k: Math.floor(x), f: x % 1 + Math.random() / 1000 }; });
+  let left = n - want.reduce((a, w) => a + w.k, 0);
+  [...want].sort((a, b) => b.f - a.f).forEach(w => { if (left > 0) { w.k++; left--; } });
+  return shuffle(want.flatMap(w => { // take topics in turn, so none is repeated until all have appeared
+    const ts = shuffle(topicsIn(w.id)).map(t => shuffle(inTopic(t.id))), out = [];
+    while (out.length < w.k && ts.some(t => t.length)) for (const t of ts) if (t.length && out.length < w.k) out.push(t.pop());
+    return out;
+  }));
+}
 function mockStart() {
-  page(`<div class="q"><h1>ECMGG written paper</h1><p>Five options, one best answer, no negative marking. You get 75 seconds a question, as in the real paper. Answers appear at the end.</p><div class="row"><button class="pri" data-n="10">10 questions, 12 minutes</button><button data-n="20">20 questions, 25 minutes</button><button data-n="110">Full paper: 110 questions, 137 minutes</button></div></div>`);
-  main.querySelector('.row').onclick = e => { const n = +e.target.dataset.n; if (n) { runSBA(shuffle(SBA).slice(0, n), { title: 'Mock paper', exam: n === 110 ? 8220 : n * 75 }); scrollTo(0, 0); } };
+  page(`<div class="q"><h1>ECMGG written paper</h1><p>Five options, one best answer, no negative marking. You get 75 seconds a question, as in the real paper. Answers appear at the end.</p><p>Each paper covers a spread of areas and topics. The balance is this site’s choice, not the official one.</p><div class="row"><button class="pri" data-n="10">10 questions, 12 minutes</button><button data-n="20">20 questions, 25 minutes</button><button data-n="110">Full paper: 110 questions, 137 minutes</button></div></div>`);
+  main.querySelector('.row').onclick = e => { const n = +e.target.dataset.n; if (n) { runSBA(balanced(n), { title: 'Mock paper', exam: n === 110 ? 8220 : n * 75 }); scrollTo(0, 0); } };
 }
 function saqList() {
-  page(`<h1>RCPath short answers</h1><p>Six parts to each question. Allow 10 minutes, as in the real paper, then mark yourself.</p><ul class="list">${SAQ.map(s => { const d = db.saq[s.id], tot = s.p.reduce((a, p) => a + p[1], 0); return `<li><a href="#${s.id}"><b>${s.title}</b><span>${areaOf(topic(s.t).area).name}: ${topic(s.t).name}</span><i>${d && d.marked ? `${(d.t || []).length}/${tot}` : d ? 'Started' : ''}</i></a></li>`; }).join('')}</ul>`);
+  page(`<h1>RCPath short answers</h1><h2>Full papers</h2><p>18 questions in 3 hours, as in the real exam. Mark yourself at the end.</p><ul class="list">${PAPERS.map((p, i) => `<li><a href="#paper-${i + 1}"><b>Paper ${i + 1}</b><span>18 questions from across the curriculum</span><i>${db.paper && db.paper.n === i ? 'Started' : (db.papers || {})[i] ? paperScore(i) : ''}</i></a></li>`).join('')}</ul><h2>One at a time</h2><p>Allow 10 minutes for each. Some of these also appear in the papers.</p><ul class="list">${SAQ.map(s => { const d = db.saq[s.id], tot = s.p.reduce((a, p) => a + p[1], 0); return `<li><a href="#${s.id}"><b>${s.title}</b><span>${areaOf(topic(s.t).area).name}: ${topic(s.t).name}</span><i>${d && d.marked ? `${(d.t || []).length}/${tot}` : d ? 'Started' : ''}</i></a></li>`; }).join('')}</ul>`);
+}
+/* A timed paper. Answers stay in db.paper until the end, then move to db.saq for marking. */
+const saqOf = id => SAQ.find(s => s.id === id), marksOf = s => s.p.reduce((a, p) => a + p[1], 0);
+const paperScore = n => `${PAPERS[n].reduce((a, id) => a + ((db.saq[id] || {}).t || []).length, 0)}/${PAPERS[n].reduce((a, id) => a + marksOf(saqOf(id)), 0)}`;
+function endPaper() {
+  const p = db.paper; if (!p) return; stopClock();
+  PAPERS[p.n].forEach(id => { db.saq[id] = { a: p.a[id] || {}, t: [], marked: 1 }; });
+  db.papers = { ...db.papers, [p.n]: day() }; delete db.paper; active(); save(); location.hash === `#paper-${p.n + 1}` ? route() : location.hash = `paper-${p.n + 1}`;
+}
+function paper(key) {
+  const [k, q] = key.split('-'), n = k - 1, ids = PAPERS[n], p = db.paper; if (!ids) return saqList();
+  if (p && Date.now() >= p.end) return endPaper();
+  const crumb = '<p class="crumb"><a href="#saq">All short answers</a></p>';
+  if (!p || p.n !== n) {
+    if (p) return page(`${crumb}<h1>Paper ${k}</h1><p>You have already started paper ${p.n + 1}. Finish it first.</p><div class="row"><a class="btn pri" href="#paper-${p.n + 1}">Go to paper ${p.n + 1}</a></div>`);
+    const done = (db.papers || {})[n];
+    page(`<div class="q">${crumb}<h1>Paper ${k}</h1>${done ? `<p class="big">${paperScore(n)}</p><p>Open each question to compare your answer with the model, and tick the points you made.</p><ul class="list">${ids.map((id, i) => { const s = saqOf(id), d = db.saq[id]; return `<li><a href="#${id}"><b>${i + 1}. ${s.title}</b><i>${d && d.marked ? `${d.t.length}/${marksOf(s)}` : ''}</i></a></li>`; }).join('')}</ul>` : `<p>18 questions, six parts each, in 3 hours. Model answers appear only when you finish.</p><p>Your answers are saved as you type, and you can close the page. The clock keeps running.</p>`}
+      <p class="small">Starting ${done ? 'again ' : ''}replaces any earlier answers to these questions once you finish.</p><div class="row"><button class="${done ? '' : 'pri'}" id="start">${done ? 'Sit it again' : 'Start the paper'}</button></div></div>`);
+    $('#start').onclick = () => { db.paper = { n, end: Date.now() + 108e5, a: {} }; save(); route(); scrollTo(0, 0); };
+    return;
+  }
+  const i = q ? q - 1 : -1, s = saqOf(ids[i]), head = t => `<div class="meta"><span>${t}</span><span class="clock" id="clock" role="timer"></span></div>`;
+  if (!s) {
+    const parts = id => Object.values(p.a[id] || {}).filter(x => x.trim()).length;
+    page(`<div class="q">${head(`Paper ${k}`)}<h1>Questions</h1><ul class="list">${ids.map((id, m) => `<li><a href="#paper-${k}-${m + 1}"><b>${m + 1}. ${saqOf(id).title}</b><i>${parts(id)} of 6</i></a></li>`).join('')}</ul><div class="row"><button id="finish">Finish and mark</button></div></div>`);
+    $('#finish').onclick = e => { if (e.target.dataset.sure) endPaper(); else { e.target.dataset.sure = 1; e.target.textContent = 'Finish now? Press again'; } };
+  } else {
+    const a = p.a[s.id] = p.a[s.id] || {};
+    page(`<div class="q">${head(`Paper ${k}: question ${i + 1} of 18`)}<h1>${s.title}</h1><p class="stem">${s.stem}</p>${s.p.map((x, m) => `<div class="part"><label class="pq" for="a${m}">${String.fromCharCode(97 + m)}) ${x[0]} (${plural(x[1], 'mark')})</label><textarea id="a${m}" data-n="${m}"></textarea></div>`).join('')}
+      <div class="row">${i < 17 ? `<a class="btn pri" href="#paper-${k}-${i + 2}">Next question</a>` : ''}${i ? `<a class="btn" href="#paper-${k}-${i}">Previous</a>` : ''}<a class="btn" href="#paper-${k}">All questions</a></div></div>`);
+    main.querySelectorAll('textarea').forEach(t => { t.value = a[t.dataset.n] || ''; t.oninput = () => { a[t.dataset.n] = t.value; save(); }; });
+  }
+  clock((p.end - Date.now()) / 1000, endPaper);
 }
 function saq(id) {
   const s = SAQ.find(x => x.id === id); if (!s) return saqList();
@@ -269,11 +314,11 @@ function about() {
 function route() {
   stopClock(); const h = location.hash.slice(1) || 'home', [a, ...r] = h.split('-'), id = r.join('-');
   if (h === 'main') return;
-  const V = { home, topics: topicsPage, curriculum, europe, exams, reference, ref: () => refPage(id), progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), risk: () => id ? risk(id) : riskList(),
+  const V = { home, topics: topicsPage, curriculum, europe, exams, reference, ref: () => refPage(id), progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), paper: () => paper(id), risk: () => id ? risk(id) : riskList(),
     daily: () => runSBA(dailySet(), { title: 'Daily five', daily: 1 }), mistakes: () => runSBA(shuffle(due()).slice(0, 15), { title: 'Mistakes', empty: 'Nothing is due today. Missed questions come back the next day.' }),
     practice: () => runSBA(shuffle(id === 'all' ? SBA : areaOf(id.slice(3)) && id.startsWith('in-') ? inArea(id.slice(3)) : inTopic(id)), { title: id === 'all' ? 'All topics' : id.startsWith('in-') ? (areaOf(id.slice(3)) || {}).name : (topic(id) || {}).name || 'Practice', empty: 'There are no questions here yet.' }) };
   (V[a] || home)(); scrollTo(0, 0);
-  const sec = a === 'risk' ? 'risk' : ['reference', 'ref'].includes(a) ? 'reference' : ['exams', 'mock', 'saq', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'europe', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
+  const sec = a === 'risk' ? 'risk' : ['reference', 'ref'].includes(a) ? 'reference' : ['exams', 'mock', 'saq', 'paper', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'europe', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
   document.querySelectorAll('nav a').forEach(n => n.getAttribute('href') === '#' + sec ? n.setAttribute('aria-current', 'page') : n.removeAttribute('aria-current'));
 }
 addEventListener('hashchange', () => { route(); main.focus({ preventScroll: true }); }); route();

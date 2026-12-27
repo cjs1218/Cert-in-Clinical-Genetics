@@ -2,7 +2,7 @@
 const { RISK, parseAnswer, isRight, val } = require('../js/risk.js');
 const fs = require('fs'), path = require('path'), vm = require('vm'), dir = path.join(__dirname, '../content/');
 const files = [...fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8').matchAll(/content\/(\w+)\.js/g)].map(m => m[1]);
-const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM, BOOK, CODE_NAMES, EURO })');
+const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM, BOOK, CODE_NAMES, EURO, PAPERS })');
 const N = 3e6, R = Math.random; let bad = 0;
 const ok = (c, m) => { if (!c) { bad++; console.log('FAIL', m); } };
 // Each simulation returns [counted, hits] from first principles.
@@ -31,6 +31,7 @@ for (const q of C.SBA) { ok(q.o.length === 5 && q.o.every(o => o[0] && o[1]), 'o
 for (const q of C.SAQ) ok(T.has(q.t) && q.p.length === 6 && q.p.every(p => p[1] === p[2].length), 'marks ' + q.id);
 for (const t of C.TOPICS) ok(t.points.length >= 6 && t.trap && t.refs.length && t.refs.every(r => C.REFS[r]) && C.SBA.some(q => q.t === t.id), 'topic ' + t.id);
 for (const q of C.SAQ) ok(q.r.every(r => C.REFS[r]), 'refs ' + q.id);
+for (const p of C.PAPERS) ok(p.length === 18 && new Set(p).size === 18 && p.every(id => C.SAQ.some(s => s.id === id)), 'paper has 18 different questions');
 for (const c of C.CASES) ok(T.has(c.t) && c.steps.every(s => s.o.length === 3), 'case ' + c.id);
 let items = 0; const noQ = [];
 for (const s of C.CURRICULUM) for (const g of s.groups) for (const [name, id, word] of g.items) {
