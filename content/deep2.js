@@ -5350,4 +5350,1096 @@ Unique, SWAN UK, Changing Faces, Contact.
 ## R
 - [Karaschinsky 2026: face analysis in clinic](https://doi.org/10.1002/ajmg.a.70365)
 - [Elements of Morphology](https://elementsofmorphology.nih.gov/)
+
+@approach-short-limbs-or-skeletal-dysplasia
+## K
+- Three questions: is the trunk or are the limbs short, which part of the limb, and which part of the bone on X-ray?
+- Get a full skeletal survey, read by an expert, before growth plates close.
+- Always check the neck, breathing and hearing.
+- Do not assume achondroplasia. Similar conditions have different risks.
+- Before birth, the key question is whether the chest is large enough for the baby to breathe.
+- Ask people how they wish to be described. Many prefer “person of short stature” or “person with dwarfism”.
+## B
+There are more than 700 genetic bone conditions. Together they affect about 1 in 3,000 to 5,000 births. Achondroplasia is the commonest that is seen in clinic, at about 1 in 25,000. Osteogenesis imperfecta is about 1 in 15,000 to 20,000.
+## T
+| Pathway and genes | Conditions |
+| Growth signal in cartilage: FGFR3, NPR2 | Achondroplasia, hypochondroplasia, thanatophoric |
+| Type II collagen: COL2A1 | SED, Kniest, achondrogenesis 2, Stickler |
+| Type I collagen: COL1A1, COL1A2 | Osteogenesis imperfecta |
+| Sulfate transport: SLC26A2 | Diastrophic, achondrogenesis 1B, MED |
+| Matrix: COMP, MATN3, ACAN | Pseudoachondroplasia, MED |
+| Cilia: EVC, DYNC2H1, IFT80 | Short rib dysplasias |
+| Channel: TRPV4 | Metatropic, brachyolmia |
+| Transcription: SOX9, RUNX2, SHOX | Campomelic, cleidocranial, Leri-Weill |
+| RNA: RMRP | Cartilage-hair hypoplasia |
+| Mineral: ALPL, PHEX | Hypophosphatasia, rickets |
+| Storage: GALNS and others | Dysostosis multiplex |
+## H
+- First noticed when? Scan, birth, walking, school?
+- Birth length and growth chart.
+- Breaks: how many, how easily?
+- Joint pain, stiff or loose joints, waddling.
+- Snoring, pauses in sleep, chest infections.
+- Hearing, short sight, cleft, teeth.
+- Weak legs, numb hands, bladder change (spine).
+- Infections, bowel disease (Hirschsprung in RMRP).
+- Parents’ heights and builds, related parents.
+## E
+### Measure
+| Measure | How | Meaning |
+| Sitting height | Seat to crown | High share: short limbs |
+| Span | Fingertip to fingertip | Less than height: short arms |
+| Head size | Tape | Large in achondroplasia |
+### Which part of the limb?
+| Part | Word | Example |
+| Upper arm, thigh | Rhizomelic | Achondroplasia |
+| Forearm, shin | Mesomelic | Leri-Weill |
+| Hands, feet | Acromelic | Acrodysostosis |
+### Clues
+| Sign | Think of |
+| Three-pronged hand | Achondroplasia |
+| Hitchhiker thumb, swollen ears | Diastrophic |
+| Extra fingers | Ellis-van Creveld, other cilia |
+| Blue sclera, soft teeth | Osteogenesis imperfecta |
+| Shoulders meet in front | Cleidocranial |
+| Fine sparse hair | RMRP |
+| Wrist bump, bent forearm | SHOX |
+| Normal face, very loose, short | COMP |
+| Coarse face, cloudy eyes | MPS |
+| Skin dimples over bent shins | Campomelic, hypophosphatasia |
+## I
+### X-rays
+Ask for skull, spine (front and side), chest, pelvis, one arm, one leg, one hand. Add neck in bending forward and back if there is loose tissue or C1 to C2 risk.
+| Site affected | Name | Example |
+| Bone ends | Epiphyseal | MED |
+| Flare near ends | Metaphyseal | Schmid, RMRP |
+| Vertebrae | Spondylo- | SED |
+| Shaft | Diaphyseal | Camurati-Engelmann |
+### Blood
+Calcium, phosphate, alkaline phosphatase, vitamin D, parathyroid hormone, kidney function. A low alkaline phosphatase is easy to miss.
+### Genes
+- R24 achondroplasia, R382 hypochondroplasia, R25 thanatophoric dysplasia, R102 osteogenesis imperfecta.
+- R104 for other skeletal dysplasias.
+- Use R27 if there is delay or other defects.
+### Others
+Sleep study, hearing, eyes, MRI of the skull base and spine if signs are present.
+## V
+| First seen | Main group |
+| Before 20 weeks | Lethal types |
+| Birth | Achondroplasia, diastrophic, type II collagen |
+| 1 to 4 years | Pseudoachondroplasia, hypochondroplasia, metaphyseal |
+| School | MED, SHOX, brachyolmia |
+| Adult, early joint wear | Mild MED, COL2A1 |
+## X
+### Before birth: will the chest be large enough?
+| Measure | Worrying level |
+| Femur length ÷ belly circumference | Under 0.16 |
+| Chest ÷ belly circumference | Under 0.6 to 0.8 |
+| Femur | Very short from the first half of pregnancy |
+Bent bones, breaks, cloverleaf skull and fluid add to concern. No single measure is certain.
+### Yield before birth
+In a 2026 study from China, 80 fetuses had skeletal signs on scan. Chromosome tests found a cause in 7.5%. Adding exome sequencing raised this to 54%. The commonest were osteogenesis imperfecta, achondroplasia and thanatophoric dysplasia. Most variants were new.
+### Recurrence
+| Situation | Risk |
+| Parents average height, FGFR3 variant new | Under 1% |
+| Dominant collagen, new in child | About 1 to 5%, for hidden mosaicism |
+| Recessive | 1 in 4 |
+| Two parents with achondroplasia | 1 in 4 average, 1 in 2 one copy, 1 in 4 lethal |
+### Worked example
+Two parents have achondroplasia. What is the chance that a baby who survives has achondroplasia? The four outcomes are 1 average, 2 achondroplasia, 1 lethal. Remove the lethal one: 2 in 3.
+## D
+- Family short height, late puberty.
+- Slow growth before birth from the placenta (small belly, limbs in proportion).
+- Rickets.
+- Growth hormone or thyroid lack: normal proportions.
+- Turner syndrome.
+- Coeliac and other long-term disease.
+- Injury. Think of safeguarding and of osteogenesis imperfecta at the same time.
+## N
+Most people with non-lethal types live long lives. Early risks are neck instability, narrow skull base and small chest. Later issues are spine narrowing, joint wear, pain and access. Many need joint replacement early.
+## M
+| Need | Plan |
+| Neck | X-ray or MRI before anaesthesia; avoid bouncing seats if unstable |
+| Breathing | Sleep study; night support |
+| Legs and spine | Orthopaedic team that knows the condition |
+| Bones that break | Bisphosphonate through specialist centre |
+| Ears, eyes, teeth | Yearly in at-risk types |
+| Home, school | Steps, toilet, desk, driving |
+| Mood, bullying | Peer groups |
+### Growth medicines in FGFR3 conditions
+| Trial | Extra growth in a year, against placebo |
+| Infigratinib tablet, achondroplasia (114 children) | 1.74 cm |
+| Vosoritide injection, hypochondroplasia (81 children) | 2.33 cm |
+Both were reported in 2026 and lasted 1 year. Effects on health, final height and daily life are not proven. Check NHS access. Offer facts, not pressure: some families do not see height as something to treat. See the <a href="#ref-achondroplasia">achondroplasia chapter</a>.
+## G
+- Give the diagnosis with warmth and with balance. Offer contact with a family or adult who lives with it.
+- Average-height parents: “This was a chance change, and more common with an older father.”
+- Partners may both have a condition, with different genes. Test both, as a baby could inherit both.
+- Do not assume that people of short stature want prenatal testing.
+## P
+- Dates first. Then serial growth.
+- NIPD is available for FGFR3 conditions (R309).
+- Fetal CT is used in a few centres. Fetal exome is through R21.
+- If a lethal type is likely: tell the truth kindly, offer choices, plan palliative care if the pregnancy goes on.
+- After birth or loss: X-ray, photographs, DNA and cartilage sample.
+- Pregnant women with short stature: lung tests, anaesthetic plan; most need a caesarean.
+## Q
+? A scan at 20 weeks shows very short bent femurs and a small chest. What tells you about survival?
+= Chest size and femur to belly ratio, plus the likely diagnosis. Refer to fetal medicine.
+? A child of 3 waddles, has a normal face and very loose joints. Which gene?
+= COMP. This is pseudoachondroplasia.
+? A child has bowed legs and a very low alkaline phosphatase. Diagnosis?
+= Hypophosphatasia, not rickets. Vitamin D may do harm.
+? Short stature, fine hair and severe chickenpox. What next?
+= RMRP, with immune tests. Avoid live vaccines until checked.
+? Which X-ray must be done before an anaesthetic in type II collagen disease?
+= Neck, bending forward and back.
+## W
+- New weakness, or change in bladder or gait: urgent MRI of spine.
+- Pauses in breathing in a baby with achondroplasia: same-day review.
+- Never pull a baby with suspected osteogenesis imperfecta by the legs.
+## S
+Little People UK, Restricted Growth Association, Brittle Bone Society, Short Statured Scotland.
+## R
+- [Mei 2026: exome in fetal skeletal dysplasia](https://doi.org/10.2147/IJWH.S576980)
+- [Savarirayan 2026: infigratinib trial](https://doi.org/10.1056/NEJMoa2604565)
+- [Dauber 2026: vosoritide in hypochondroplasia](https://doi.org/10.1056/EVIDoa2600257)
+
+@approach-cleft-lip-or-palate
+## K
+- Cleft lip (with or without palate) and cleft palate alone are different, with different genes and risks.
+- Most cleft lips are isolated. Cleft palate alone is more often part of a syndrome.
+- Look at both parents’ lips, teeth, palate and uvula.
+- Lower lip pits mean Van der Woude syndrome, until shown otherwise: 1 in 2.
+- Cleft palate with a small jaw: check for Stickler syndrome and protect the airway.
+- Cleft palate with heart or calcium problems: 22q11.2 deletion.
+## B
+About 1 in 700 UK babies have a cleft. About half are cleft palate alone. Cleft lip is commoner in boys and on the left. Cleft palate is commoner in girls.
+## T
+### When
+The lip closes at 4 to 7 weeks after conception, and the palate at 8 to 12. So a fault of the lip can spread to the palate, but not the other way round.
+### Genes
+| Gene | Condition |
+| IRF6 | Van der Woude, popliteal pterygium |
+| GRHL3 | Van der Woude type 2 |
+| TP63 | Split hand, hair and skin changes |
+| COL2A1, COL11A1, COL11A2 | Stickler |
+| TBX22 | X-linked cleft palate, tongue tie |
+| MSX1, WNT10A | Cleft with missing teeth |
+| CDH1 | Cleft with stomach and lobular breast cancer |
+| SATB2 | Cleft palate, large teeth, few words |
+| MEIS2 | Cleft palate, heart defect |
+| Many common variants | Isolated cleft (IRF6 region, 8q24) |
+## H
+- Seen on scan or at birth? Tested?
+- Medicines: valproate, topiramate, phenytoin, methotrexate, steroids by mouth, retinoids.
+- Smoking, alcohol, diabetes, folic acid.
+- Feeding, noisy breathing, blue spells, weight.
+- Hearing, sight, calcium fits, infections.
+- Development and speech, if older.
+- Family: cleft, split uvula, missing teeth, lip pits, nasal speech, early short sight, joint wear, stomach or breast cancer.
+## E
+### Look
+| Site | Check |
+| Lip | One or both sides; full or notch |
+| Lower lip | Two pits or mounds, near the middle |
+| Palate | Shine a light, press the tongue down, look to the back |
+| Uvula | Split or absent |
+| Submucous cleft | Blue line in the middle; feel a notch at the back edge |
+| Jaw | From the side |
+| Eyes | Short sight, spacing, coloboma |
+| Ears, hands, feet, skin, hair, nails | Syndrome clues |
+| Behind knees | Webs |
+| Heart, genitals, spine | Other defects |
+Then do the same quick look at both parents.
+## I
+| Situation | Test |
+| Isolated cleft lip, nothing else | Often none; careful examination |
+| Cleft palate alone | Array and 22q11.2; low threshold for more |
+| Small jaw | Eye exam, hearing; Stickler genes |
+| Lip pits in child or parent | IRF6 |
+| Other defect or delay | R28 array, R27 |
+| Midline cleft | Brain scan, sodium, hormone tests |
+| Family stomach or lobular breast cancer | CDH1 |
+All babies: hearing check, feeding review, growth.
+## V
+| Pattern | Think of |
+| Cleft lip or palate mixed in one family | IRF6, TP63, MSX1 |
+| Cleft palate, short sight, flat face | Stickler |
+| Cleft palate, nasal voice, narrow eyes | 22q11.2 |
+| Cleft, colobomas, choanae | CHARGE |
+| Cleft, small cheeks and ears | Treacher Collins |
+| Cleft, extra fingers, small eyes | Trisomy 13 |
+| Midline, eyes close | Holoprosencephaly |
+| Cleft, ring marks | Amniotic bands |
+| Cleft lip, split hand | TP63 |
+## X
+### Isolated cleft: chance for the next child
+| Who is affected | Lip with or without palate | Palate alone |
+| One child | 3 to 5% | 2 to 3% |
+| One parent | 3 to 5% | 3 to 6% |
+| Two children | About 10% | About 10% |
+| Parent and child | 10 to 17% | About 15% |
+| Identical twin | 40 to 60% | 25 to 30% |
+### What changes the figure?
+| Factor | Effect |
+| Both sides rather than one | Higher (6 to 8%) |
+| Affected person is of the less often affected sex | Slightly higher |
+| More distant relative | Falls fast: cousin about 0.5% |
+### Worked example: hidden Van der Woude
+A baby has an isolated cleft lip and palate. About 2 in 100 cleft babies have Van der Woude syndrome, and about 15 in 100 of these have no lip pits.
+- With no pits in the baby or parents, the chance falls from 2% to about 0.3%: 0.02 × 0.15 ÷ (0.02 × 0.15 + 0.98).
+- If the mother has pits, it is Van der Woude: 1 in 2 for each child to inherit. About 1 in 2 of those who inherit have a cleft.
+So the examination does more than any test.
+## D
+- Isolated, multifactorial: most common.
+- Medicine or alcohol effect.
+- Chromosome change.
+- Single gene syndrome.
+- Sequence: small jaw first (Pierre Robin).
+- Disruption: bands.
+## N
+Outcome is good when isolated. Children need surgery, speech therapy, ear care, dental work and sometimes later bone and jaw surgery. Glue ear is almost universal in cleft palate. If a syndrome is present, outlook follows the syndrome.
+## M
+| Age | Plan |
+| Birth | Cleft nurse within 24 hours; special bottle; airway check |
+| 3 to 6 months | Lip repair |
+| 6 to 12 months | Palate repair |
+| 18 months on | Speech checks |
+| 8 to 11 | Bone graft to the gum |
+| Teens | Braces; jaw or nose surgery if wanted |
+Hearing tests from birth. Care is through a regional NHS cleft centre until about 20.
+### Small jaw
+Lay the baby on the side or front under supervision. Some need a nose tube airway. Do not discharge without an oxygen study.
+## G
+- “It was not caused by anything you did” is true for most. Check medicine use first, then answer honestly.
+- Give both figures: 4 in 100 will have a cleft, 96 will not.
+- Tell adults with a repaired cleft about their children’s chance. Many were never told.
+- Folic acid 400 micrograms for all. 5 mg only for the usual reasons. Proof that a high dose prevents clefts is weak.
+- Stop smoking: it raises risk by about a third.
+- Before and after photographs, with consent from families, help parents at scan diagnosis.
+## P
+- The 20-week scan finds most cleft lips. It misses most isolated cleft palates.
+- 3D scan and MRI can help with the palate.
+- Found on scan: detailed scan, heart scan. Offer invasive testing if anything else is found, or if both sides or the middle are affected.
+- Cleft nurse contact within 24 hours of scan diagnosis.
+- Next pregnancy: detailed scan; no blood test finds isolated clefts.
+## Q
+? A baby has a cleft palate. The father has a nasal voice and a repaired heart. What test?
+= 22q11.2 deletion, in the baby first.
+? A mother has two small pits in her lower lip. Her baby has a cleft lip. What is the risk to the next child?
+= 1 in 2 to inherit IRF6; about 1 in 4 to have a cleft.
+? Can a cleft palate alone and a cleft lip occur in one family by the same cause?
+= Yes, in IRF6, TP63 and MSX1 conditions. Usually isolated types do not mix.
+? What must every baby with Robin sequence have, besides airway care?
+= An eye examination for Stickler syndrome.
+? A woman had a baby with cleft lip while on topiramate. What do you advise?
+= Epilepsy review before the next pregnancy; do not stop suddenly.
+## W
+- Noisy breathing or blue spells with a small jaw: emergency.
+- Fits: calcium at once.
+- Milk through the nose, slow feeding: look again for a hidden palate cleft.
+## S
+Cleft Lip and Palate Association (CLAPA), Changing Faces, Stickler Syndrome UK.
+## R
+- [GeneReviews: Van der Woude syndrome (IRF6)](https://www.ncbi.nlm.nih.gov/books/NBK1407/)
+- [CLAPA](https://www.clapa.com/)
+
+@approach-cafe-au-lait-patches
+## K
+- One to three patches are common and harmless.
+- Six or more over 5 mm before puberty: NF1 is likely, but it is not the only cause.
+- Look at both parents’ skin yourself.
+- Patches plus childhood cancer, related parents or bowel polyps: think constitutional mismatch repair deficiency (CMMRD).
+- Jagged edge that stops at the midline: McCune-Albright syndrome.
+- Until the cause is clear, follow a child with six or more patches as if they had NF1.
+## B
+About 1 in 4 people have one patch. Three or more are found in under 1 in 100 people of white European background. They are more frequent in people with darker skin, where up to 5 can be normal. NF1 affects about 1 in 2,500 to 3,000.
+## T
+| Gene | Condition | Pathway |
+| NF1 | Neurofibromatosis type 1 | RAS |
+| SPRED1 | Legius | RAS |
+| PTPN11, RAF1 | Noonan with lentigines | RAS |
+| GNAS (mosaic) | McCune-Albright | Hormone signal |
+| MLH1, MSH2, MSH6, PMS2 (two copies) | CMMRD | DNA repair |
+| FANC genes | Fanconi anaemia | DNA repair |
+| BLM, NBN, ATM | Bloom, Nijmegen, AT | DNA repair |
+| KITLG, KIT | Familial patches; piebald | Pigment |
+| 11p15, UPD7 | Silver-Russell | Growth |
+CMMRD can cause patches because the NF1 gene is itself damaged in skin cells.
+## H
+- When did each patch appear? NF1 patches come in the first 2 years.
+- Sight, squint, headache.
+- Learning, attention, sleep.
+- Growth, early puberty, periods.
+- Bone breaks, bowed shin.
+- Lumps, pain.
+- Cancers: leukaemia, brain tumour, bowel, in the child and the family.
+- Related parents.
+- Infections, sun sensitivity, bruising.
+- Parents: skin, height, school, tumours.
+## E
+### Measure and map
+Use good light and a Wood lamp in fair skin. Count those over 5 mm (over 15 mm after puberty).
+| Feature | Suggests |
+| Smooth edge, even colour, oval | NF1, Legius |
+| Jagged edge, large, stops at midline | McCune-Albright |
+| One region only | Mosaic NF1 |
+| Fuzzy, with pale patches too | CMMRD, Fanconi |
+| Hundreds of small dark spots | Lentigines: PTPN11 |
+| Many patches, freckles, no lumps ever in the family | Legius |
+### Then check
+- Freckles in armpits and groin (usually from age 3 to 5).
+- Lumps, soft thick areas with hair or pigment.
+- Eyes: vision, colour, pupil, bulging.
+- Bones: shin bowing, spine.
+- Head size, height, puberty stage, blood pressure.
+- Thumbs and forearms (Fanconi).
+- Both parents, undressed enough to see the trunk.
+## I
+- Eye exam with OCT or near-infrared imaging, if available, for Lisch nodules and choroid change.
+- R222 (NF1 and SPRED1) when it will help care, end doubt or guide pregnancy plans.
+- R376 for one-region or unusual disease; test affected skin cells.
+- CMMRD: use the scoring system (3 or more points), then R210.
+- Fanconi: blood count, R260 breakage test.
+- McCune-Albright: hormones, bone scan or X-rays; test affected tissue.
+- MRI only for signs. Harmless bright spots are common in NF1 and cause worry.
+### If the test is negative
+Yield of NF1 testing depends on the method. In 1,917 Korean people with suspected NF1, DNA tests with dosage and tissue testing found a variant in 82%. Labs that add RNA report over 95% in people who meet full criteria. So a negative test does not exclude NF1 in a child with clear signs.
+## V
+| Number and age | Next step |
+| 1 to 2 | Nothing, if the rest is normal |
+| 3 to 5 | Examine parents; review at 12 months, then at about 5 |
+| 6 or more | Treat as NF1; offer R222 |
+| 6 or more, over 6 years, no freckles | Consider Legius strongly |
+| Any number with childhood cancer | Exclude CMMRD |
+## X
+### Child with 6 or more patches, no other sign, parents clear
+| Cause | Share, about |
+| NF1 | 80 to 90% |
+| Legius | 2 to 8% |
+| Mosaic NF1, CMMRD, other | The rest |
+By age 8, almost all children with NF1 show a second sign.
+### Worked example: a boy of 9, patches only
+He has 8 patches, no freckles and a normal eye exam. Start with NF1 85%, Legius 5%, others 10%. If only 3% of children with NF1 have patches alone at 9, but 50% with Legius do, and 60% of the others:
+| Cause | Prior | After |
+| NF1 | 0.85 × 0.03 = 0.026 | 23% |
+| Legius | 0.05 × 0.5 = 0.025 | 23% |
+| Others | 0.10 × 0.6 = 0.06 | 54% |
+So NF1 falls from 85% to about 1 in 4. Age changes everything. The inputs are for teaching.
+### Mild cases are missed
+In a large US volunteer study, 47% of people with a harmful NF1 variant had no diagnosis in their records. Their features were milder on average. So examine parents, whatever the history.
+## D
+- Normal variant.
+- Post-inflammatory marks, mastocytosis (itch, raised when rubbed).
+- Congenital naevus, Becker naevus.
+- Ash-leaf (pale) patches: tuberous sclerosis.
+- Pigment along Blaschko lines: chromosome mosaic.
+## N
+Harmless patches stay the same. In NF1, the first 6 years carry the main risk of optic glioma. In Legius syndrome, there are no neurofibromas and no known rise in tumours that needs screening. CMMRD has a very high cancer risk in childhood.
+## M
+| Diagnosis | Plan |
+| NF1 or likely NF1 | Follow the <a href="#ref-neurofibromatosis-type-1">NF1 chapter</a>: yearly review, eyes, blood pressure, development |
+| Legius | Learning support; discharge from tumour checks |
+| Mosaic NF1 | Examine the region; advice about children |
+| CMMRD | Urgent cancer genetics; intensive scans |
+| McCune-Albright | Hormone and bone team |
+| 3 to 5 patches | Review as above, with symptom advice |
+Laser treatment gives mixed results, and patches often return.
+## G
+- “Patches themselves do no harm. They are a clue that tells us what to look for.”
+- NF1: 1 in 2 from an affected parent. If the child’s variant is new: about 1%, for hidden mosaicism.
+- Mosaic NF1 in a parent: up to 1 in 2, and the child would have it in all cells.
+- CMMRD: 1 in 4 for siblings, and both parents have Lynch syndrome. Say this before you test.
+- Take care with testing SPRED1 and NF1: a clear name lets families stop tumour checks.
+## P
+- Known variant: CVS or PGT-M. Neither predicts severity.
+- An affected pregnant woman: blood pressure, and growth of neurofibromas.
+- Baby of an affected parent: skin check at birth and at 12 months, eye check, or cord blood test if the variant is known.
+## Q
+? A baby has 7 patches. The parents’ skin is clear. What do you tell them?
+= NF1 is most likely. Offer eye checks and R222, and see the child yearly.
+? A child of cousins has 6 fuzzy patches and a brain tumour. What must you exclude?
+= CMMRD, before chemotherapy choices if possible.
+? A girl of 4 has a large jagged patch on one side and vaginal bleeding. Diagnosis?
+= McCune-Albright syndrome.
+? A family has patches and freckles in three generations, with no lumps or Lisch nodules. Which gene?
+= SPRED1.
+? A man has patches and neurofibromas on his left arm only. What is the risk to his children?
+= Up to 1 in 2, if eggs or sperm carry it. An affected child would have full NF1.
+## W
+- Change in vision, bulging eye or early puberty: urgent MRI.
+- Hard, painful or fast-growing lump: sarcoma pathway.
+- Bowed shin in a baby: orthopaedic referral before it breaks.
+## S
+Nerve Tumours UK, Childhood Tumour Trust, Bowel Cancer UK (CMMRD).
+## R
+- [Kim 2026: NF1 testing in 1,917 people](https://doi.org/10.1016/j.jmoldx.2026.01.008)
+- [Felker 2026: NF1 found by genotype first](https://doi.org/10.1016/j.gim.2025.101650)
+- [Legius 2021: revised criteria](https://doi.org/10.1038/s41436-021-01170-5)
+
+@approach-collapsed-newborn
+## K
+- Treat first: airway, breathing, circulation, glucose, antibiotics.
+- Could it be the heart? Start prostaglandin if in doubt.
+- Send ammonia, gas, glucose, lactate and ketones in the first hour.
+- Stop feeds and give 10% glucose while you wait.
+- Call the metabolic team early. High ammonia harms the brain within hours.
+- Send R14 and store samples. If the baby dies, samples taken now may be the family’s only answer.
+## B
+Around 1 in 800 to 1,000 babies has an inherited metabolic disease. Most collapsed babies have infection, lack of oxygen or heart disease. But metabolic disease and sepsis often occur together.
+## T
+| Mechanism | When | Examples |
+| Toxic build-up | After hours or days of feeding | Urea cycle, organic acids, maple syrup urine disease |
+| Not enough energy | Hours, or at birth | Mitochondrial, PDH, fat oxidation |
+| Brain chemistry | First day fits | Vitamin B6, non-ketotic hyperglycinaemia |
+| Hormone | 1 to 3 weeks | Adrenal hyperplasia |
+| Duct closure | 1 to 7 days | Left heart blocks |
+| Structure or muscle | Birth | SMA type 0, myopathy, Zellweger |
+## H
+- Well at first? For how long?
+- Feeds: type, amount, day of change.
+- Sleepy, vomiting, hiccups, odd cry, fits.
+- Pregnancy: fluid, movement, mother’s liver illness (HELLP, fatty liver).
+- Waters broken, fever, group B streptococcus.
+- Drugs in labour.
+- Infant deaths, above all boys on the mother’s side.
+- Related parents.
+- Blood spot: done yet?
+## E
+| Look for | Think of |
+| Fast deep breathing | Acid, or ammonia |
+| Weak leg pulses, blue | Heart |
+| Large liver | Fat oxidation, galactosaemia, heart failure |
+| Jaundice, bleeding | Galactosaemia, tyrosinaemia, GALD |
+| Cataract | Galactosaemia |
+| Sweet or sweaty smell | Maple syrup urine disease; isovaleric |
+| Dark or unusual genitals | Adrenal hyperplasia |
+| High forehead, floppy | Zellweger |
+| Large tongue, heart | Pompe |
+| Bruises, bulging soft spot | Bleed; injury |
+## I
+### First hour
+Blood sugar, gas, lactate, ammonia (free-flowing, on ice), sodium, potassium, calcium, ketones, liver tests, clotting, blood count, cultures, cortisol. Urine for ketones and storage. ECG and echo.
+### Same day
+Acylcarnitines, amino acids, urine organic acids, insulin, galactose tests (before transfusion), biotinidase, very long chain fatty acids. Repeat the blood spot.
+### Reading the results
+| Ammonia | Other results | Suggests |
+| High | Alkaline, no ketones | Urea cycle |
+| High | Acid, high ketones | Organic acid |
+| A little high | Low glucose, low ketones | Fat oxidation |
+| Normal | High lactate | Mitochondrial, PDH, poor blood flow |
+| Normal | High ketones, no acid | Maple syrup urine disease |
+| Normal | Low glucose, low ketones | High insulin |
+### Genetics
+- R14: trio rapid genome. Send EDTA from baby and both parents.
+- Ask for SMN1, DMPK or methylation tests by name if the baby is weak.
+- Keep pre-transfusion blood.
+### If the baby may die
+Store: EDTA blood, plasma and urine (frozen), blood spots, skin biopsy in culture medium, and muscle or liver if advised. Offer a post-mortem.
+## V
+| Timing | Lead causes |
+| First 24 hours | Lack of oxygen, sepsis, PDH, non-ketotic hyperglycinaemia, B6, structural heart |
+| Days 2 to 5 | Urea cycle, organic acid, duct-dependent heart, sepsis |
+| Days 5 to 14 | Galactosaemia, maple syrup urine disease, adrenal hyperplasia, late sepsis |
+| Weeks 2 to 6 | SMA, Pompe, Menkes, heart failure, injury |
+## X
+### What does ammonia mean?
+| Level, µmol/l | Action |
+| Under 100 | Often normal in a sick newborn; repeat |
+| 100 to 200 | Repeat now; think metabolic |
+| Over 200 | Call metabolic team; start treatment |
+| Over 500 | Prepare for dialysis now |
+A squeezed or slow sample reads falsely high. Repeat, but do not wait to act if the baby is drowsy.
+### How useful is rapid genome testing?
+At a US children’s hospital, wider first-line testing in children’s and heart intensive care cut the time to diagnosis from 23 to 12 days in heart babies and from 33 to 16 days in the general unit. About one third of children tested had a genetic diagnosis. These were not all newborns.
+### Worked example: boy with high ammonia
+A boy of 3 days has ammonia of 900, no acid, and low citrulline. His mother’s brother died at 4 days.
+- OTC deficiency is very likely. With an affected brother and son, the mother is a definite carrier.
+- Next pregnancy: 1 in 4 for an affected boy, 1 in 4 for a carrier girl, who may also become ill.
+- If there were no family history, about 2 in 3 or more of mothers of affected boys are carriers.
+## D
+- Sepsis, meningitis, herpes simplex (fits, liver failure, any rash or none).
+- Congenital heart disease.
+- Lack of oxygen at birth.
+- Bleed, low blood volume, anaemia.
+- Twisted bowel.
+- Injury.
+- Drug withdrawal.
+- Floppy from muscle or nerve disease.
+## N
+Outcome depends on how high and how long ammonia or acid stayed up. Prolonged coma often means lasting harm. Some disorders have normal outcome if treated in time, such as galactosaemia and biotinidase deficiency (survival is good; galactosaemia may still affect speech and ovaries).
+## M
+### Now
+| Step | Detail |
+| Airway, fluid | Normal steps; avoid too much fluid if heart |
+| Heart in doubt | Prostaglandin |
+| Infection | Antibiotics; aciclovir if fits, liver failure or unclear |
+| Low glucose | 10% glucose 2.5 ml/kg, then infusion |
+| Stop protein | 24 to 48 hours; give glucose at a high rate |
+| Ammonia over 200 | Benzoate, phenylbutyrate, arginine by protocol; dialysis |
+| Fits that go on | Pyridoxine, then pyridoxal phosphate; folinic acid; biotin |
+| Salt loss, dark skin | Hydrocortisone and saline |
+| Jaundice, liver failure | Stop lactose |
+Doses come from BIMDG guidelines and the metabolic consultant.
+### Then
+Transfer to a centre with dialysis. Name one person to update the parents.
+## G
+- “Your baby is very ill. We are treating several possible causes at once.”
+- Talk about genetic testing in simple steps: what, when, what it may not show.
+- Take the family tree at the bedside. It may give the answer.
+- Get parents’ blood before they travel.
+- If a baby has died without a cause: see the family at 6 to 8 weeks. Go through stored samples and choices.
+- Siblings and cousins may be at risk now. Check well babies in the family.
+## P
+- Known variant: CVS, PGT-M.
+- Unknown: ask for urgent sequencing of stored DNA.
+- Next birth: plan the place, feeds, ammonia at set times and early blood tests.
+- Pregnant OTC carriers: risk of high ammonia, mostly after birth. Give a plan.
+- A woman with acute fatty liver: test the baby for LCHAD deficiency.
+## Q
+? Day 3, drowsy, fast breathing, alkaline gas, ammonia 700. What is it, and what now?
+= Urea cycle disorder. Stop protein, glucose, ammonia drugs, dialysis team.
+? Day 6, jaundiced, E. coli in the blood, cataract. What do you stop?
+= All milk with lactose. Test for galactosaemia.
+? A baby boy on day 10 has sodium 118 and potassium 7.8. What do you give?
+= Saline, hydrocortisone and glucose, for adrenal hyperplasia.
+? Fits from birth do not respond to two drugs. What vitamin?
+= Pyridoxine, then pyridoxal phosphate if there is no response.
+? The baby dies before tests are back. Which samples matter most?
+= DNA, frozen plasma and urine, blood spots, and skin for culture.
+## W
+- Do not wait for proof of metabolic disease before stopping protein in a sick baby with high ammonia.
+- Normal blood spot screening does not exclude urea cycle disease.
+- Do not blame sepsis alone if the baby does not fit the picture.
+## S
+Metabolic Support UK, Bliss, Sands, Child Bereavement UK.
+## R
+- [BIMDG emergency guidelines](https://www.bimdg.org.uk/)
+- [Keefe 2026: rapid sequencing in intensive care](https://doi.org/10.1002/ajmg.a.70088)
+
+@werner-syndrome
+## K
+- Adult early ageing. Signs start after puberty, not in childhood.
+- Clues: no teenage growth spurt, grey hair in the 20s, cataracts in both eyes by 30, hoarse high voice, leg ulcers.
+- WRN, recessive. Helicase that protects DNA.
+- Main causes of death: heart attack and cancer.
+- Cancers are unusual: sarcoma, thyroid, melanoma of soles and nose, meningioma.
+- Care is about vessels, diabetes, ulcers and early cancer checks.
+## B
+Fewer than 1 in 200,000 to 1 million worldwide. In Japan it is about 1 in 100,000, and in Sardinia it is also commoner, because of founder variants. In Japan, about 1 in 150 people carry c.3139-1G>C. Diagnosis often comes 10 years or more after the first signs.
+## T
+WRN belongs to the RecQ family of helicases, with BLM and RECQL4. It unwinds unusual DNA shapes, helps repair breaks and looks after telomeres (chromosome ends). Without it, connective tissue cells stop dividing early and lose chunks of DNA.
+Nearly all harmful variants cut off the protein before the signal that takes it into the nucleus.
+### Not to be confused
+WRN is also a drug target: tumours with mismatch repair loss depend on it. WRN inhibitors are in cancer trials. This is separate from Werner syndrome.
+## H
+- Height at 12, and did you grow after that?
+- First grey hair, hair loss, voice change.
+- Cataract operations: age, both eyes?
+- Ulcers: ankles, heels, elbows. How long to heal?
+- Diabetes, cholesterol, chest pain, leg pain on walking.
+- Breaks, bone pain.
+- Periods, menopause (often in the 30s), children.
+- Lumps, moles on soles, nose bleeds.
+- Related parents. Siblings of small height.
+## E
+| Area | Sign |
+| Build | Short, thin arms and legs, thick trunk |
+| Face | Pinched nose, tight skin, “bird-like” (avoid this phrase with patients) |
+| Hair | Grey, thin, with loss of brows |
+| Skin | Tight, shiny, over hands and feet; corns; ulcers |
+| Tendons | Hard Achilles (calcium) |
+| Feet | Flat, fixed toes |
+| Eyes | Past cataract surgery |
+| Voice | High, hoarse |
+| Neck | Thyroid lump |
+| Soles, palms, nails, nose | Dark patch: melanoma |
+## C
+### Main signs (all after age 10)
+- Cataract on both sides
+- Skin signs: tight, shiny skin, ulcers, bird-like face
+- Short stature
+- Early grey or thin hair
+- Parents related, or affected sibling
+### Further signs
+Diabetes; small gonads; thin bones; bone changes at finger or toe tips on X-ray; soft tissue calcium; early artery disease; unusual or multiple tumours; voice change; flat feet.
+Definite: all main signs plus two further signs. Probable: first three main signs plus any two others.
+## I
+- WRN sequencing with dosage. R158 lists a group that includes early ageing with lipodystrophy; check the best route with the laboratory.
+- If only one variant is found: ask about deep intronic changes and rearrangements. Long-read sequencing has solved such cases.
+- WRN protein test on cells, in special laboratories.
+- LMNA and POLD1 if WRN is clear.
+- Baseline: glucose, HbA1c, lipids, liver, kidney, thyroid scan, ECG, DEXA, foot X-ray (Achilles calcium), eye exam, full skin check.
+## V
+No clear link between variant and severity. In people of Japanese descent, sarcoma types and thyroid cancer patterns differ from those of European descent. People with LMNA variants (“atypical Werner”) tend to start younger and have severe lipodystrophy.
+## X
+| Feature | How often, about |
+| Cataracts, both eyes | Nearly all |
+| Tight or shiny skin | Over 95% |
+| Grey or thin hair | Nearly all |
+| Diabetes | 60 to 70% |
+| Skin ulcers | 65 to 75% by the 40s |
+| Any cancer | 25 to 45% |
+| More than one cancer | About 1 in 5 of those with cancer |
+In the Japanese registry, 67% of 51 people with a mean age of 49 had ulcers. Higher blood pressure went with ulcers.
+### Worked example: carrier partner
+A man with Werner syndrome asks about children. His partner is Japanese (carrier chance about 1 in 150).
+Risk: 1 × 1/150 × 1/2 = 1 in 300. With a partner of UK European background (1 in 500 or fewer): about 1 in 1,000. Fertility may be low.
+### Sibling
+A sister of 16 is well. This does not tell you much: signs start later. Her risk is still close to 1 in 4 until DNA is tested.
+## D
+| Condition | Tells it apart |
+| LMNA, POLD1 | Dominant; deafness and small jaw in POLD1 |
+| Hutchinson-Gilford progeria | Starts in infancy |
+| Systemic sclerosis | Nail fold vessels, antibodies, Raynaud |
+| Rothmund-Thomson | Childhood rash |
+| Familial partial lipodystrophy | Fat loss at puberty, muscular limbs |
+| Myotonic dystrophy | Cataract, grip |
+| Flynn-Aird, mandibuloacral dysplasia | Rare |
+## N
+Childhood is normal. Growth stops early. Grey hair in the 20s, cataract around 30, ulcers, diabetes and early menopause in the 30s, thin bones and artery disease in the 40s. Older series gave a mean age at death of about 46 to 54. Survival has improved, and many now live into their late 50s or beyond. Thinking stays clear for most.
+## M
+| Area | Plan |
+| Artery | Statin, blood pressure, no smoking; yearly review |
+| Diabetes | Insulin sensitisers often work well |
+| Ulcers | Soft shoes, padding, foot care; treat infection; surgery with care |
+| Eyes | Cataract surgery; watch wound healing |
+| Bones | DEXA, vitamin D, treatment |
+| Muscle | Protein and exercise |
+| Cancer | Yearly skin (soles, nose), thyroid, nervous system; act on any lump |
+### Early trial
+A 2025 Japanese trial compared nicotinamide riboside (a vitamin B3 form) with placebo, each for 26 weeks. There were no serious harms. Artery stiffness improved and ulcer area fell. The trial was small, and the drug company supplied the capsules. It is not standard care.
+### X-rays and chemotherapy
+Cells are not strongly sensitive to X-rays, but watch for extra toxicity with some drugs.
+## G
+- Autosomal recessive: 1 in 4 for siblings.
+- Children are carriers. Risk of disease is very low unless the partner is related or from a high-carrier group.
+- Carriers: no proven illness.
+- Offer adult siblings testing. For teenagers, discuss pros and cons: early diabetes, lipid and cancer checks help, but signs are years away.
+- “Your body ages faster in some ways, not all. Your mind is not affected in this way.”
+- Talk about looks, work, money and life insurance.
+## P
+- Fertility falls early. Discuss timing and egg or sperm storage.
+- Pregnancy: higher risk of early birth, pre-eclampsia and weak cervix.
+- Prenatal test or PGT-M with known variants.
+## Q
+? A man of 34 had cataracts at 29, has grey hair and an ankle ulcer. Which gene?
+= WRN.
+? Why is Werner syndrome not found in children?
+= Signs begin after puberty, starting with a missed growth spurt.
+? One WRN variant is found in a classic case. What next?
+= Dosage, long-read or RNA testing for the second one.
+? Which skin cancer needs a look at the soles?
+= Acral melanoma.
+? What are the two leading causes of death?
+= Heart attack and cancer.
+## W
+- Chest pain at any age: treat as heart disease.
+- New lump or dark patch: urgent referral.
+- Spreading foot infection: same-day care.
+## S
+Contact, Gene People, International Registry of Werner Syndrome.
+## R
+- [Shoji 2025: nicotinamide riboside trial](https://doi.org/10.1111/acel.70093)
+- [Aono 2024: ulcers in the Japanese registry](https://doi.org/10.18632/aging.206161)
+- [Miller 2022: long-read sequencing](https://doi.org/10.1136/jmedgenet-2022-108485)
+- [GeneReviews: Werner syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1514/)
+
+@rothmund-thomson-syndrome
+## K
+- Red cheeks at 3 to 6 months that turn into a lifelong mottled skin pattern (poikiloderma).
+- Two main genes: RECQL4 (bone cancer risk) and ANAPC1 (early cataract).
+- RECQL4 disease: about 1 in 3 or more develop osteosarcoma, often around 10 to 12.
+- Bone pain, limp or swelling: X-ray the same week.
+- Learning is usually normal.
+- Recessive, 1 in 4. Test siblings.
+## B
+About 300 to 500 people are reported worldwide. All ancestries. RECQL4 accounts for about two thirds of cases and ANAPC1 for about 1 in 10. Rare genes with a similar look include CRIPT and DNA2.
+## T
+| Gene | Role | Notes |
+| RECQL4 | Starts DNA copying; repairs breaks | Type 2 |
+| ANAPC1 | Part of the machine that lets cells finish dividing | Type 1; a deep intronic variant is common |
+| CRIPT | Unclear | Adds delay and seizures |
+| DNA2 | Trims and repairs DNA | Very short, eye defects |
+RECQL4 is a cousin of WRN and BLM. It also causes RAPADILINO (short arms, joints, diarrhoea; Finnish) and Baller-Gerold (early skull suture fusion with thumb defects).
+## H
+- When did the rash begin? Cheeks first, then arms and legs, sparing the trunk?
+- Blisters, sun reaction.
+- Feeding, vomiting, diarrhoea in infancy.
+- Growth.
+- Hair, brows, nails, teeth.
+- Eyes: cataract, age.
+- Bones: pain, limp, breaks.
+- Infections, bruising.
+- Development, seizures (CRIPT).
+- Related parents.
+## E
+| Area | Sign |
+| Skin | Patches of light, dark, thin skin and fine red vessels |
+| Skin later | Thick skin on soles; warty spots |
+| Hair | Sparse scalp hair, brows and lashes |
+| Size | Small, in proportion |
+| Hands, arms | Small or absent thumb, short forearm |
+| Face | High forehead, flat nose bridge, small jaw |
+| Teeth, nails | Small, missing, ridged |
+| Eyes | Cataract |
+Press along long bones for tenderness, above all round the knee.
+## I
+- RECQL4 and ANAPC1: R236 for pigment and skin disorders, or R27 if there are wider features. Check that ANAPC1 deep intronic change (c.2705-198C>T) is covered.
+- Skeletal survey by age 5. It shows defects and gives a baseline.
+- Eye exam yearly.
+- Blood count.
+- If RECQL4 and ANAPC1 are clear: CRIPT, DNA2, USB1 (low neutrophils).
+- Skin biopsy is rarely needed.
+### Reading the result
+- Two RECQL4 variants: check that they are on different copies by testing both parents.
+- One RECQL4 variant only: ask about deletions and splice changes. RECQL4 has many very short introns, so small deletions there can spoil splicing and be missed by filters.
+- No variant and a clear picture: ask for whole genome data to be looked at again after a year or two, as new genes are still being found.
+## V
+| Feature | RECQL4 | ANAPC1 |
+| Osteosarcoma | High risk | Not reported at a raised rate |
+| Cataract | Uncommon | Very common, before 10 |
+| Bone defects | Common | Uncommon |
+| Skin cancer in adults | Raised | Possible |
+| Growth | Small | Small |
+Two truncating RECQL4 variants carry the highest osteosarcoma risk.
+## X
+### Osteosarcoma with RECQL4
+| Fact | Figure, about |
+| Risk with RECQL4 variants | 30% or more by adulthood |
+| Median age | 11 (range 4 to 41) |
+| Median in others | 15 to 17 |
+| Skin cancer | About 5%, median age 34 |
+Figures come from a few dozen patients, so they are uncertain.
+### Worked example: sibling
+A girl of 7 has RECQL4 disease. Her brother is 2 months old with clear skin.
+- Prior: 1 in 4.
+- Clear skin at 2 months does not lower this much, as the rash starts at 3 to 6 months.
+- At 2 years with clear skin: nearly all affected children would show signs. If 2% would not, risk is 0.25 × 0.02 ÷ (0.25 × 0.02 + 0.75) = under 1%.
+DNA testing settles it at any age.
+## D
+| Condition | Tells it apart |
+| Bloom | Rash in sun areas only, very small, infections |
+| Dyskeratosis congenita | Nails, white mouth patches, low counts |
+| Fanconi anaemia | Low counts, breakage test |
+| Kindler (FERMT1) | Blisters from birth, gum disease |
+| Xeroderma pigmentosum | Freckles after sun, early skin cancer |
+| Poikiloderma with neutropenia (USB1) | Low neutrophils, infections |
+| Lupus in children | Antibodies |
+| Werner | Starts after puberty |
+## N
+The acute red phase settles over months to years into the fixed pattern. Growth stays low. Feeding problems improve. Without cancer, life span appears normal. Osteosarcoma outcome is similar to that in other children, if found and treated in time. A second bone cancer can occur.
+## M
+| Area | Plan |
+| Skin | Strong sun protection; laser for red vessels if wanted; yearly check |
+| Bone | Teach pain, swelling and limp; X-ray fast; yearly examination |
+| Eyes | Yearly until 15 or longer |
+| Growth, food | Dietitian; growth hormone is debated because of cancer risk |
+| Teeth | Regular dental care |
+| Thumbs | Hand surgery |
+| Blood | Count if unwell |
+### Should well children have regular bone scans?
+There is no proof that routine scans help. Some experts suggest them in RECQL4 disease. Discuss with a sarcoma centre, and explain false alarms and radiation.
+### Cancer treatment
+Care is at a bone cancer centre, with genetics told early. Standard drugs are used. Some patients had severe reactions, so start with care and report them.
+## G
+- Autosomal recessive: 1 in 4. Carriers are well, with no proven cancer risk.
+- Test the exact gene: it decides whether bone cancer is a concern.
+- Do not frighten: “Most children with this do not get bone cancer. But pain in a bone always needs an X-ray.”
+- Write a one-page plan for school and GP.
+- Support body image and bullying.
+- Tell adults that skin checks and bone advice go on for life, as cancers have been seen into the 40s.
+- Explain the two types by gene, not by number. Families read older pages that mix them.
+## P
+- CVS or PGT-M with known variants.
+- Scan may show short forearms or missing thumbs.
+- Adults have had healthy pregnancies; fertility may be lower in some.
+## Q
+? A baby of 5 months has red cheeks that spread to the limbs and spare the trunk. What do you suspect?
+= Rothmund-Thomson syndrome.
+? A child with RECQL4 disease has knee pain at night. What do you do?
+= X-ray now, and refer to the bone tumour service if in doubt.
+? Cataracts at 4 with poikiloderma. Which gene?
+= ANAPC1.
+? RECQL4 with thumb defects and fused skull sutures. What is the name?
+= Baller-Gerold syndrome.
+? What makes USB1 disease different?
+= Low neutrophils with repeated infections.
+## W
+- Bone pain lasting over 2 weeks, night pain, or a lump: urgent X-ray.
+- New sore or warty growth that does not heal: skin cancer check.
+- Do not use tanning or strong light treatment.
+## S
+Rothmund-Thomson Syndrome Foundation, Bone Cancer Research Trust, Gene People.
+## R
+- [GeneReviews: Rothmund-Thomson syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1237/)
+- [Martins 2023: review of genes](https://doi.org/10.3389/fragi.2023.1296409)
+- [Averdunk 2023: CRIPT](https://doi.org/10.1016/j.gim.2023.100836)
+- [Ho 2025: RECQL4 and osteosarcoma](https://doi.org/10.1016/j.cancergen.2025.02.013)
+
+@inherited-leukaemia-and-lymphoma-risk
+## K
+- DDX41 is the commonest inherited cause of myeloid blood cancer in adults. It usually starts after 60, often with no family history.
+- Low platelets for life plus leukaemia: RUNX1, ANKRD26 or ETV6.
+- GATA2: warts, infections, swollen legs, deafness and early marrow failure.
+- Test skin fibroblasts, not blood or saliva, in someone with blood cancer.
+- Find out fast before a transplant. A related donor may carry the same variant.
+- UKCGG: no proven screening for well carriers. Give symptom advice and a contact.
+## B
+About 5 to 10% of adults with myeloid cancer have an inherited variant. In children with acute leukaemia, a 2026 Swedish national study of 181 found 3.3% with a leukaemia syndrome and 1.6% with a solid tumour syndrome.
+## T
+| Gene | Main blood cancer | Other signs |
+| DDX41 | MDS, AML after 60 | Mild low counts |
+| CEBPA | AML, any age | None |
+| RUNX1 | MDS, AML, some ALL | Low platelets, bruising, eczema |
+| ANKRD26 | MDS, AML | Low platelets |
+| ETV6 | ALL, some myeloid | Low platelets |
+| GATA2 | MDS, AML in youth | Infection, lymph swelling, lungs, deafness |
+| PAX5, IKZF1 | ALL | IKZF1: low antibodies |
+| TP53 | Low hypodiploid ALL; therapy-related AML | Li-Fraumeni |
+| SAMD9, SAMD9L | MDS with monosomy 7 | Adrenal, ataxia |
+| TERT, TERC | MDS, AML | Lung scarring, grey hair |
+### Lymphoma
+Most familial lymphoma has no single gene. Think of ATM, ITK, MAGT1, CTLA4, SH2D1A (EBV), and KDR or POT1 in rare Hodgkin families.
+### How a second hit works
+DDX41: the inherited change is on one copy. The leukaemia then gains a change on the other copy, often p.Arg525His. Seeing both in a blood test is a strong clue.
+## H
+- Blood cancer in relatives: type and age. “Low blood count”, “bone marrow trouble”.
+- Bruising, long bleeding after teeth or birth, before the cancer.
+- Old blood counts: how far back were platelets low?
+- Infections: warts, mycobacteria, chest.
+- Lung scarring, liver disease, early grey hair (telomere).
+- Swollen leg, deafness (GATA2).
+- Earlier cancers and treatment.
+- Bad reaction to chemotherapy.
+- Possible donors in the family. When is the transplant?
+## E
+Bruises, pinpoint red spots, spleen, lymph nodes, warts, leg swelling, nails and mouth patches (telomere), short stature, thumbs and patches (Fanconi), eczema, hearing.
+## I
+### When to suspect
+| Finding in a tumour test | Action |
+| DDX41 likely harmful variant at 35% or more, with a second lower-level driver | Presume inherited for immediate care (UKCGG 2026) |
+| CEBPA: two variants, one near 50% | Test germline |
+| RUNX1, GATA2, ETV6, ANKRD26 near 50% | Test germline if likely harmful |
+| TP53 | Usually acquired in blood; confirm on skin before saying Li-Fraumeni |
+| Still there in remission | Test germline |
+### Sample
+- Cultured skin fibroblasts (R322) are best. This takes 3 to 6 weeks, so start early.
+- Remission blood is second best, as old clones can persist.
+- Saliva and cheek swabs contain blood cells.
+### Codes
+R347 for myeloid leukaemia, R366 for lymphoblastic leukaemia, R90 for platelet disorders, R258 or R260 for Fanconi anaemia.
+### Relatives
+Blood count and film. A normal count does not exclude the variant.
+## V
+| Gene | Lifetime risk of blood cancer | Usual age |
+| DDX41 | Up to about 45% (UKCGG) | Mean 68; nearly all after 40 |
+| CEBPA (first part of the gene) | Over 80% | Mean 25 |
+| RUNX1 | 35 to 45% | Mean 33 to 38 |
+| GATA2 | About 75 to 80% | Teens to 30s |
+| ANKRD26 | About 8 to 10% | Middle age |
+| ETV6 | About 30% | Childhood on |
+Most come from families chosen because several people were ill, so true risks may be lower. For DDX41, truncating variants carry more risk than missense, and men more than women.
+## X
+### Donor question
+A man of 62 has AML with DDX41 p.Asp140fs. His sister of 58 is a perfect tissue match. The chance that she carries it is 1 in 2. UKCGG 2026 says to avoid related donors with the variant where possible, because leukaemia can start in donor cells. So test her urgently, with counselling, or use an unrelated donor.
+### Worked example: remaining risk
+A well man of 75 has a parent with a DDX41 variant. Lifetime risk for a carrier is 45%, and half of cases have shown by 68. Say 65% have shown by 75.
+| Step | Carrier | Not carrier |
+| Prior | 0.5 | 0.5 |
+| Well at 75 | 1 - 0.45 × 0.65 = 0.71 | 1 |
+| Joint | 0.355 | 0.5 |
+Carrier chance: 0.355 ÷ 0.855 = 42%. Being well at 75 changes little, as most carriers stay well.
+### Childhood leukaemia study
+In Sweden, 9 of 181 children had a harmful inherited finding. Six of the nine were not known before. It changed follow-up in 8 and treatment in 4.
+## D
+- Acquired variants with age (clonal haematopoiesis).
+- Previous chemotherapy or radiotherapy.
+- Immune low platelets (ITP): check old counts and family before steroids or spleen removal.
+- Fanconi anaemia, telomere disease, Shwachman-Diamond, Diamond-Blackfan.
+- Down syndrome; NF1 and Noonan (JMML).
+- Bloom, AT, Nijmegen: lymphoma.
+- Lynch and CMMRD.
+## N
+DDX41 leukaemia often starts slowly with low counts, and responds well to treatment. CEBPA leukaemia responds well, but new separate leukaemias can occur years later. GATA2 disease moves from infections to marrow failure, and early transplant may be best. RUNX1 and ETV6 cause mild to moderate bleeding for life.
+## M
+### Well carriers
+| Item | UK position |
+| Regular tests | No clinical practice guideline; some haematology services offer age-based blood counts |
+| Symptoms | Tiredness, infections, bruising, weight loss, sweats: blood count within days |
+| Register | NICPR, as advised by UKCGG |
+| Lifestyle | No smoking; tell doctors before chemotherapy or radiotherapy |
+Nordic advice for DDX41 is a yearly blood count from about 50. It is stricter than UKCGG.
+### Bleeding types (RUNX1, ETV6, ANKRD26)
+Haemophilia centre card, tranexamic acid plan for teeth, surgery and birth. Avoid aspirin and NSAIDs. Counts may look near normal while platelets work poorly.
+### GATA2
+Immune, lung, hearing and skin checks; HPV vaccine; plan for transplant.
+### At transplant
+Joint meeting: haematology, genetics, laboratory, donor team. The donor is a patient too.
+## G
+- Autosomal dominant: 1 in 2, with reduced penetrance.
+- Two people need care: the patient, who is ill now, and the relative, who may learn a risk while deciding to donate. See them apart.
+- DDX41: not usually tested before adulthood. CEBPA, RUNX1, ETV6, GATA2 and ANKRD26 can affect children, so discuss age case by case.
+- “More than half of people with this DDX41 change never get leukaemia.”
+- If the patient may die, store DNA from skin.
+- UKCGG has patient leaflets for each of the six genes (2026).
+## P
+- Platelet genes: plan birth. Avoid forceps and ventouse if the baby may be affected. Check cord platelets.
+- Some carriers wish to discuss PGT-M. Talk about age at onset and penetrance.
+- Chemotherapy: discuss fertility storage. Offer variant advice before embryos are used.
+## Q
+? A man of 70 has AML with two DDX41 variants, at 48% and 9%. What does this suggest?
+= The 48% one is inherited, and the other is the second hit.
+? Why not use saliva?
+= It contains white blood cells, so it may show the leukaemia’s DNA.
+? A girl was treated for ITP for years. Her aunt had AML. Which genes?
+= RUNX1, ANKRD26 and ETV6.
+? Warts, a swollen leg, deafness and low monocytes. Which gene?
+= GATA2.
+? A TP53 variant is found at 45% in AML blood. Is it Li-Fraumeni syndrome?
+= Not proven. Test skin fibroblasts first.
+## W
+- Transplant planned: send germline tests the same day.
+- Fever with low neutrophils: emergency.
+- Do not start predictive testing in relatives on a tumour result alone, unless UKCGG rules for this are met.
+## S
+Blood Cancer UK, Leukaemia Care, Anthony Nolan, RUNX1 Research Program.
+## R
+- [UKCGG 2026: DDX41 guideline](https://www.ukcgg.org/media/12638/ddx41_management_2026.pdf)
+- [Speight 2026: UK consensus](https://doi.org/10.1111/bjh.70404)
+- [Speight 2023: first UK consensus](https://doi.org/10.1111/bjh.18675)
+- [Taylan 2026: childhood leukaemia](https://doi.org/10.1038/s41467-026-78170-z)
+
+@neuroblastoma
+## K
+- Cancer of the developing sympathetic nerves and adrenal gland, mostly under 5.
+- Only 1 to 2% have a family history. ALK is the main gene; PHOX2B is the next.
+- Test the germline if there is a family history, more than one tumour, both adrenals, or a linked syndrome.
+- Neuroblastoma with Hirschsprung disease or weak breathing in sleep: PHOX2B.
+- ALK carriers: scans and urine tests from birth to 10.
+- Some tumours in babies vanish without treatment.
+## B
+About 100 UK children a year, or 1 in 7,000 to 8,000 children. Median age is about 18 months. It is the commonest solid tumour outside the brain in young children.
+## T
+| Gene | Inherited role | Notes |
+| ALK | Switched on; dominant | p.Arg1275Gln commonest; p.Phe1174 and p.Phe1245 are strong, new, with brain effects |
+| PHOX2B | Dominant | Breathing control, bowel nerves |
+| TP53, NF1, PTPN11, HRAS | Syndromes | Low absolute risk |
+| CDKN1C | Beckwith-Wiedemann | Raised compared with other types |
+| BARD1 | Low to moderate risk | Under study |
+| KIF1B, LIN28B, LMO1 | Weak | Not for clinic use |
+### In the tumour
+MYCN copies (about 20%), 11q loss, extra 17q, ATRX change. ALK is changed in the tumour in about 8 to 14%, and most of these are not inherited. A tumour result with ALK should lead to a blood test when the level or story fits.
+## H
+- Age, belly swelling, pain, limp, pale skin, tiredness.
+- Bruised eyes without injury.
+- Weak legs, change in bladder: spinal cord.
+- Sweating, diarrhoea that will not stop.
+- Dancing eyes and jerky limbs.
+- Constipation since birth (Hirschsprung).
+- Pauses or blue spells in sleep.
+- Family: childhood tumours, “tumour that went away”, sudden infant death, Hirschsprung.
+## E
+| Sign | Meaning |
+| Hard belly mass that crosses the midline | Primary |
+| Bruise-like rings round the eyes, bulging | Spread to the skull |
+| Blue skin lumps in a baby | Stage MS |
+| Small pupil, drooping lid | Horner: neck or chest |
+| Weak legs | Cord |
+| High blood pressure | Kidney vessels, hormones |
+| Large tongue, one side larger | Beckwith-Wiedemann |
+| Brown patches; Noonan look | NF1, RASopathy |
+| Coarse face, loose skin | Costello |
+## I
+### Tumour (cancer centre)
+Urine HVA and VMA, scan, mIBG scan, marrow, biopsy with MYCN, ALK, 11q and ploidy.
+### Germline
+| Situation | Test |
+| Family history, two or more primaries, both adrenals | R456: ALK and PHOX2B |
+| Breathing control problem | R333: PHOX2B |
+| ALK change in tumour near 50% | Germline ALK |
+| Syndrome signs | Its own test |
+### PHOX2B types
+| Change | Picture |
+| Alanine repeat 20/24 to 20/25 | Breathing problem; tumour rare |
+| Repeat 20/28 to 20/33 | Severe breathing problem; tumour in about 4 to 5% |
+| Other changes (NPARM) | Hirschsprung in most; tumour in up to 40 to 50% |
+## V
+Children with p.Phe1174 or p.Phe1245 ALK change from new variants may have severe early feeding and breathing problems and brainstem signs, with many tumours.
+Familial cases start younger (about 9 months) and more often have several tumours.
+## X
+### Risk with an ALK variant
+| Source | Lifetime risk |
+| Families with several affected | 40 to 60% |
+| p.Arg1275Gln | About 50% |
+| Found by chance in tumour screening | Probably lower |
+### Recurrence
+| Situation | Sibling risk |
+| One child, one tumour, germline tests clear | Under 1% |
+| ALK found in child and parent | 1 in 2 inherit; about 1 in 4 affected |
+| ALK new in child | About 1% |
+### Worked example: well child in an ALK family
+A boy of 5 has a father with ALK p.Arg1275Gln. The boy is well and was never tested. Prior carrier chance is 1 in 2. If 50% of carriers get a tumour and 90% of these by 5, then 45% of carriers would have had one.
+Risk of being a carrier now: 0.5 × 0.55 ÷ (0.5 × 0.55 + 0.5) = 35%. But a DNA test at birth would have been far better: if clear, no scans are needed.
+## D
+- Wilms tumour: smooth, stays on one side, child is well.
+- Lymphoma, rhabdomyosarcoma, Ewing sarcoma.
+- Adrenal bleed in a newborn: shrinks on repeat scan.
+- Phaeochromocytoma, paraganglioma (older).
+- Bone infection; leukaemia.
+- Injury, for bruised eyes. Follow safeguarding, but scan.
+## N
+| Group | Long-term survival, about |
+| Low risk | Over 95% |
+| Intermediate | 85 to 95% |
+| High risk | 50 to 60% |
+Stage MS in babies under 12 to 18 months often shrinks by itself. Survivors may have hearing loss, growth, thyroid, fertility and second cancer problems.
+## M
+### Surveillance for ALK and high-risk PHOX2B
+International advice, updated in 2024.
+| Age | Plan |
+| Birth to 6 | Belly scan and urine HVA and VMA every 3 months; chest X-ray every 6 to 12 months; examination |
+| 6 to 10 | Every 6 months |
+| After 10 | Stop |
+UK practice should be agreed with a children’s cancer centre. False positives are common: urine changes with diet and age.
+Not routine: PHOX2B with short alanine repeats, NF1, most RASopathies. Costello syndrome and CDKN1C-related Beckwith-Wiedemann syndrome may need their own plan.
+### Treatment
+- Low risk: watch or surgery.
+- High risk: chemotherapy, surgery, stem cell support, radiotherapy, anti-GD2 antibody, retinoid.
+- ALK inhibitor (such as lorlatinib) for ALK-changed tumours, in trials or by specialist access.
+### Breathing
+PHOX2B: lifelong night ventilation plan, heart rhythm checks, bowel review.
+## G
+- “In 98 of 100 children this is not inherited.”
+- Test at birth for a known ALK variant. This is one of the few childhood tests that are clearly urgent.
+- Parents may carry ALK and never have had a tumour. Others had one that vanished.
+- Discuss scan anxiety. A named contact helps.
+- PHOX2B: a parent can be mosaic or mildly affected. Test parents, including their sleep and heart rhythm if positive.
+## P
+- CVS or PGT-M for known variants. Uptake is low, as risk is not certain.
+- Late scan can show an adrenal mass. Most fetal cases do well.
+- Known carrier baby: plan the first scan in the first weeks.
+- Mother with high blood pressure late in pregnancy may rarely have a baby with a hormone-making tumour.
+## Q
+? A baby has Hirschsprung disease and stops breathing in sleep. Which gene, and what cancer?
+= PHOX2B, neuroblastoma.
+? A child of 2 has bruised eyes and a limp. What must be considered along with injury?
+= Neuroblastoma that has spread.
+? The tumour shows ALK p.Arg1275Gln at 48%. What next?
+= Germline ALK test. If positive, test parents and siblings.
+? How long do ALK carriers have scans?
+= Birth to age 10.
+? Why does a well parent with ALK matter?
+= Penetrance is incomplete. Each child still has a 1 in 2 chance to inherit.
+## W
+- Weak legs or bladder change: emergency MRI and steroids.
+- Bruised eyes without a clear cause: same-day blood count and scan.
+- Dancing eyes: search for a hidden tumour.
+## S
+Neuroblastoma UK, Solving Kids’ Cancer UK, CCLG, CCHS Family Network.
+## R
+- [Kamihara 2024: predisposition and surveillance](https://doi.org/10.1158/1078-0432.CCR-24-0237)
+- [GeneReviews: ALK-related neuroblastoma](https://www.ncbi.nlm.nih.gov/books/NBK24599/)
+- [GeneReviews: congenital central hypoventilation](https://www.ncbi.nlm.nih.gov/books/NBK1427/)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

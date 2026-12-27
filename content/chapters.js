@@ -1721,7 +1721,7 @@ S Rothmund-Thomson Syndrome Foundation, Gene People.
 B About 5 to 10% of myeloid cancers arise on an inherited variant, more in children and young adults. DDX41 is the commonest gene in adults. Some genes also affect platelets (RUNX1, ETV6, ANKRD26) or immunity (GATA2).
 H Blood cancer or low counts in relatives, easy bruising before the diagnosis, infections, warts, swelling, deafness and lung disease. • Severe reactions to chemotherapy.
 E Bruises, warts, limb swelling, nails, mouth patches, short stature, thumbs, spleen and nodes.
-I Germline panel (R347 or R366; R322 for a known variant). • Use cultured skin fibroblasts, not blood or saliva. • Suspect a germline variant if a tumour panel shows it at near 50%, or if DDX41 or CEBPA has two variants. • Previous blood counts.
+I Germline panel (R347 or R366). • Use cultured skin fibroblasts (R322), not blood or saliva. • Suspect a germline variant if a tumour panel shows it at near 50%, or if DDX41 or CEBPA has two variants. • Previous blood counts.
 D Fanconi anaemia, telomere disease, Li-Fraumeni syndrome, Shwachman-Diamond syndrome, Down syndrome and immune platelet disease.
 N DDX41: myeloid cancer mostly after 60, and more in men. RUNX1: lifetime risk about 35 to 45%. CEBPA: near complete for N-terminal variants, with new separate leukaemias but good survival. GATA2: onset from the teens, with high lifetime risk. ETV6: mostly childhood lymphoblastic leukaemia.
 M UKCGG: no evidence-based malignancy surveillance, but give symptom advice and register on NICPR. • Some haematology services offer a blood count and review every 6 to 12 months. • RUNX1, ETV6, ANKRD26: Haemophilia Centre registration and a bleeding plan. • GATA2: immune, lung and hearing review.

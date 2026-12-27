@@ -331,6 +331,15 @@ cherry red spot = a red dot at the centre of a pale retina, seen in some storage
 downbeat nystagmus = eyes that drift up and jerk down again and again. It points to the lower cerebellum.
 Pierre Robin sequence = a small jaw pushes the tongue back, which can block the airway and leave a cleft palate.
 VACTERL = a group of birth defects seen together: spine, anus, heart, windpipe and gullet, kidneys and limbs.
+poikiloderma = a mottled skin pattern with pale areas, dark areas, thinning and fine red vessels.
+helicase = an enzyme that unwinds DNA so that it can be copied or repaired.
+telomere; telomeres = the protective caps at the ends of chromosomes. They shorten with age.
+rhizomelic; rhizomelia = shortening that is most marked in the upper arm and thigh.
+submucous cleft = a hidden gap in the palate muscle under normal lining. It can cause nasal speech.
+osteosarcoma = a bone cancer, most often near the knee in children and teenagers.
+skin fibroblasts; fibroblasts; fibroblast = cells grown from a small skin sample. They show inherited DNA without blood cells.
+prostaglandin = a drug that keeps a vital heart vessel open in some newborns with heart disease.
+MDS; myelodysplastic syndrome = a bone marrow disease with poor quality blood cells. It can turn into acute leukaemia.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
