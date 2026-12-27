@@ -297,5 +297,4 @@ const CODE_NAMES = {
  "R468": "Possible sex chromosome aneuploidy or structural rearrangement – Targeted Chromosome Analysis",
  "R470": "T21, T18, and T13 aneuploidy testing - NIPT NHS Fetal Anomaly Screening Programme (FASP)",
  "R471": "Neurodegenerative Disorders, adult onset – Prenatal Exclusion Testing",
- "R472": "Spinal muscular atrophy - rapid diagnostic testing to support access to NICE approved medicines"
-};
+ "R472": "Spinal muscular atrophy - rapid diagnostic testing to support access to NICE approved medicines", R290: 'Mucopolysaccharidosis type VI', R292: 'Mucopolysaccharidosis type IIIB', R308: 'NIPD for FGFR2 craniosynostosis syndromes', R417: 'Multi locus imprinting disorder', R433: 'Monogenic diabetes, glucokinase - NIPT'};

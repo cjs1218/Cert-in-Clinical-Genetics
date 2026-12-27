@@ -58,7 +58,7 @@ function home() {
     <img src="img/hero.jpg" width="1267" height="950" alt="Five trainee doctors reading, talking and climbing on a DNA double helix"></div></section>
     <div class="in"><h2>Choose an area</h2><ul class="tiles">${AREAS.map(a => `<li><a href="#${a.id === 'risk' ? 'risk' : 'area-' + a.id}">${pic(a.id, 120)}<b>${a.name}</b><span>${Math.round(areaMastery(a) * 100)}%</span></a></li>`).join('')}</ul><div class="two"><section><h2>Learn</h2><ul class="list">
       <li><a href="#topics"><b>All topics</b><span>${TOPICS.length} topics, ${SBA.length} questions, ${CASES.length} cases</span><i>${Math.round(mastery(SBA) * 100)}%</i></a></li>
-      <li><a href="#reference"><b>Reference</b><span>${BOOK.length} short entries on conditions and clinic problems</span></a></li>
+      <li><a href="#reference"><b>Reference</b><span>${BOOK.length} conditions and clinic problems, ${BOOK.filter(b => b.full).length} with full chapters</span></a></li>
       <li><a href="#risk"><b>Pedigree risk sums</b><span>${RISK.length} types, with new numbers each time</span><i>${Math.round(riskMastery() * 100)}%</i></a></li>
       <li><a href="#curriculum"><b>Curriculum checklist</b><span>Find where each condition is covered</span></a></li>
       <li><a href="#europe"><b>European syllabus</b><span>All 24 groups of conditions for the ECMGG</span></a></li></ul></section>
@@ -86,6 +86,7 @@ function topicsPage() {
   };
   $('#find').oninput = draw; draw();
 }
+const noteList = (id, full) => { const l = BOOK.filter(b => b.topic === id && !!b.full === full); return l.length ? `<h2>${full ? 'Full notes' : 'Short notes'}</h2><ul class="${full ? 'list' : 'chips'}">${l.map(b => `<li><a href="#ref-${b.id}">${full ? `<b>${b.name}</b><span>${b.genes || b.think}</span>` : b.name}</a></li>`).join('')}</ul>` : ''; };
 function topicPage(id) {
   const t = topic(id); if (!t) return topicsPage();
   const extra = [...CASES.filter(c => c.t === id).map(c => [c.id, 'Case: ' + c.title]), ...SAQ.filter(c => c.t === id).map(c => [c.id, 'Short answer: ' + c.title])];
@@ -94,8 +95,9 @@ function topicPage(id) {
     <p class="draft">${t.reviewed ? `Reviewed by ${t.reviewed.by}, ${t.reviewed.on}` : 'Draft, waiting for clinician review'}. ${t.reviewed ? 'Updated' : 'Written'} ${dt}.</p>
     <dl>${t.points.map(p => `<dt>${p[0]}</dt><dd>${p[1]}</dd>`).join('')}</dl>
     <div class="trap"><p><b>Exam trap:</b> ${t.trap}</p></div>
+    ${noteList(id, true)}
     <div class="row"><a class="btn pri" href="#practice-${id}">Practise ${plural(inTopic(id).length, 'question')}</a>${extra.map(e => `<a class="btn" href="#${e[0]}">${e[1]}</a>`).join('')}</div>
-    ${BOOK.some(b => b.topic === id) ? `<h2>In the reference</h2><ul class="chips">${BOOK.filter(b => b.topic === id).map(b => `<li><a href="#ref-${b.id}">${b.name}</a></li>`).join('')}</ul>` : ''}
+    ${noteList(id, false)}
     <div class="two">${t.codes.length ? `<section><h2>Tests on GeneRoute</h2><ul class="links">${t.codes.map(c => `<li><a href="${GR + c}" target="_blank" rel="noopener">${c}: criteria and genes</a></li>`).join('')}</ul></section>` : ''}
     <section><h2>Further reading</h2><ul class="links">${t.refs.map(k => `<li>${src([k])}</li>`).join('')}</ul></section></div>`);
 }
@@ -236,8 +238,21 @@ function oral(id) {
 }
 
 /* ---------- Risk sums ---------- */
+const bayesTable = p => { const b = p.bayes; if (!b) return ''; const row = (l, v, c) => `<tr${c ? ` class="${c}"` : ''}><td>${l}</td>${v.map(x => `<td>${neat(x)}</td>`).join('')}</tr>`; return `<div class="tw"><table><thead><tr><th></th>${p.who.map(w => `<th>${w}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => row(r[0], r.slice(1))).join('')}${row('Joint', b.j)}${row('Posterior', b.posts, 'tot')}</tbody></table></div>`; };
+const answerLine = p => `${p.ans[1] > 9999 ? '' : show(p.ans) + ' ('}${val(p.ans) > .5 ? '' : oneIn(p.ans) + ', '}${pc(p.ans)}${p.ans[1] > 9999 ? '' : ')'}`;
+const hasBayes = g => !!g.make(g.levels[0]).bayes;
 function riskList() {
-  page(`<div class="head">${pic('risk', 96)}<h1>Pedigree risk sums</h1></div><p>The numbers change every time. Work it out on paper, then check each step.</p><div class="row"><a class="btn pri" href="#risk-mix">Give me a random one</a></div><ul class="list">${RISK.map(g => { const r = db.risk[g.id]; return `<li><a href="#risk-${g.id}"><b>${g.name}</b><span>${g.skill}</span><i>${r ? `${r.ok}/${r.n} right` : 'New'}</i></a></li>`; }).join('')}</ul>`);
+  const list = l => `<ul class="list">${l.map(g => { const r = db.risk[g.id]; return `<li><a href="#risk-${g.id}"><b>${g.name}</b><span>${g.skill}</span><i>${r ? `${r.ok}/${r.n} right` : 'New'}</i></a></li>`; }).join('')}</ul>`, B = RISK.filter(hasBayes);
+  page(`<div class="head">${pic('risk', 96)}<h1>Pedigree risk sums</h1></div><p>The numbers change every time. Work it out on paper, then check each step.</p><div class="row"><a class="btn pri" href="#bayes">Learn Bayes with worked examples</a><a class="btn" href="#risk-mix">Give me a random sum</a></div><h2>Bayes sums</h2>${list(B)}<h2>Other sums</h2>${list(RISK.filter(g => !B.includes(g)))}`);
+}
+function bayesPage() {
+  const B = RISK.filter(hasBayes), one = RISK.find(g => g.id === 'x-linked-sons').make(2);
+  page(`<p class="crumb"><a href="#risk">Risk sums</a></p><h1>Bayes with worked examples</h1><p>Bayes updates a risk when you learn something new, such as a clear test or a healthy son.</p>
+    <ol><li><b>Write the possibilities as columns.</b> Usually “carrier” and “not a carrier”.</li><li><b>Prior.</b> The chance of each from the family tree alone, ignoring the new clue.</li><li><b>Conditional.</b> In each column, ask: if this were true, how likely is what we have seen? Add a row for each independent clue.</li><li><b>Joint.</b> Multiply down each column.</li><li><b>Posterior.</b> Divide each joint by the sum of the joints.</li></ol>
+    <div class="trap"><p><b>Common mistakes:</b> using the population risk when there is a family history, using the same clue twice, or stopping at the carrier risk when the question asks about a child.</p></div>
+    <h2>First example</h2><p>${one.text}</p>${pedigree(one)}${bayesTable(one)}<ol>${one.steps.map(s => `<li>${s}</li>`).join('')}</ol><p class="fb">Answer: ${answerLine(one)}</p>
+    <h2>${B.length} types of Bayes question</h2><p>Try each one before you open the working. Then practise it with new numbers.</p>
+    ${B.map(g => { const p = g.make(g.levels[Math.min(1, g.levels.length - 1)]); return `<section class="wx"><h3>${g.name}</h3><p>${p.text}</p>${pedigree(p)}<details><summary>Show the working</summary>${bayesTable(p)}<ol>${p.steps.map(s => `<li>${s}</li>`).join('')}</ol><p class="fb">Answer: ${answerLine(p)}</p></details><a class="btn" href="#risk-${g.id}">Practise this type</a></section>`; }).join('')}`);
 }
 const lastLevel = {};
 function risk(id) {
@@ -249,8 +264,8 @@ function risk(id) {
     <div class="row" id="help"><button id="hint">Hint</button><button id="show">Show working</button></div><div id="out" aria-live="polite"></div></div>`);
   const note = t => { $('#out').innerHTML = `<p>${t}</p>`; };
   const work = msg => {
-    $('#help').hidden = true; $('#f button').disabled = true; const b = p.bayes;
-    $('#out').innerHTML = `${msg}<h2>Working</h2>${b ? `<table><thead><tr><th></th><th>${p.who[0]}</th><th>${p.who[1]}</th></tr></thead><tbody>${b.rows.map(r => `<tr><td>${r[0]}</td><td>${show(r[1])}</td><td>${show(r[2])}</td></tr>`).join('')}<tr><td>Joint</td><td>${show(b.j1)}</td><td>${show(b.j0)}</td></tr><tr class="tot"><td>Posterior</td><td>${show(b.post)}</td><td>${show(comp(b.post))}</td></tr></tbody></table>` : ''}<ol>${p.steps.map(s => `<li>${s}</li>`).join('')}</ol><p class="fb">Answer: ${show(p.ans)} (${oneIn(p.ans)}, ${pc(p.ans)})</p><div class="row"><button class="pri" id="more">Another one</button><a class="btn" href="#risk">All risk sums</a></div>`;
+    $('#help').hidden = true; $('#f button').disabled = true;
+    $('#out').innerHTML = `${msg}<h2>Working</h2>${bayesTable(p)}<ol>${p.steps.map(s => `<li>${s}</li>`).join('')}</ol><p class="fb">Answer: ${answerLine(p)}</p><div class="row"><button class="pri" id="more">Another one</button><a class="btn" href="#risk">All risk sums</a></div>`;
     $('#more').onclick = () => { risk(id); scrollTo(0, 0); };
   };
   const log = ok => { if (done) return; done = 1; const r = db.risk[g.id] = db.risk[g.id] || { n: 0, ok: 0 }; r.n++; r.ok += ok; active(); save(); };
@@ -263,11 +278,11 @@ const gene = b => `https://www.ncbi.nlm.nih.gov/books/NBK1116/?term=${encodeURIC
 const codeList = cs => cs.length ? `<ul class="links">${cs.map(k => `<li><a href="${GR + k}" target="_blank" rel="noopener">${k}: ${CODE_NAMES[k]}</a></li>`).join('')}</ul>` : '';
 let refState = { q: '', a: '' };
 function reference() {
-  page(`<h1>Reference</h1><p>Short entries on ${BOOK.filter(b => b.kind === 'c').length} conditions and ${BOOK.filter(b => b.kind === 'a').length} common clinic problems.</p><p class="draft">Draft, waiting for clinician review</p>
+  page(`<h1>Reference</h1><p>${BOOK.filter(b => b.kind === 'c').length} conditions and ${BOOK.filter(b => b.kind === 'a').length} common clinic problems. ${BOOK.filter(b => b.full).length} have full chapters, and the rest are short notes for now.</p><p class="draft">Draft, waiting for clinician review</p>
     <label for="find"><b>Find a condition, gene, sign or R code</b></label><input type="text" id="find" autocomplete="off">
     <label for="pick"><b>Area</b></label><select id="pick"><option value="">All areas</option>${AREAS.filter(a => BOOK.some(b => b.area === a.id)).map(a => `<option value="${a.id}">${a.name}</option>`).join('')}</select><div id="found" aria-live="polite"></div>`);
   $('#find').value = refState.q; $('#pick').value = refState.a;
-  const row = b => `<li><a href="#ref-${b.id}"><b>${b.name}</b><span>${b.kind === 'c' ? b.genes : 'Look for: ' + b.think}</span></a></li>`;
+  const row = b => `<li><a href="#ref-${b.id}"><b>${b.name}</b><span>${b.kind === 'c' ? b.genes : 'Look for: ' + b.think}</span>${b.full ? '<i>Full</i>' : ''}</a></li>`;
   const draw = () => {
     const q = refState.q = $('#find').value.trim().toLowerCase(), a = refState.a = $('#pick').value, w = q.split(/\s+/).filter(Boolean);
     const text = b => Object.values(b).flat(2).join(' ').toLowerCase();
@@ -278,14 +293,18 @@ function reference() {
   };
   $('#find').oninput = draw; $('#pick').onchange = draw; draw();
 }
+const PARTS = { B: 'Background', H: 'History', E: 'Examination', I: 'Investigations', D: 'Differential diagnosis', N: 'Natural history', M: 'Management and surveillance', G: 'Genetic advice', P: 'Pregnancy and prenatal diagnosis', S: 'Support groups', W: 'Do not miss' };
+const partBody = x => { const l = x.split(' \u2022 '); return l.length > 1 ? `<ul>${l.map(y => `<li>${y}</li>`).join('')}</ul>` : `<p>${x}</p>`; };
 function refPage(id) {
   const b = BOOK.find(x => x.id === id); if (!b) return reference();
   const t = topic(b.topic), rows = b.kind === 'c' ? [['Genes', b.genes], ['Inheritance', b.inh], ['Key features', b.key], ['Diagnosis', b.dx], ['Management', b.mx], ['Family and recurrence', b.fam]] : [['Ask about', b.ask], ['Look for', b.look], ['Think of', b.think], ['Tests', b.test], ['Do not miss', b.warn]];
-  page(`<p class="crumb"><a href="#reference">Reference</a></p><h1>${b.name}</h1><p class="draft">Draft, waiting for clinician review. Written 27 December 2026.</p>
-    <dl>${rows.map(r => `<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl>
+  const dl = r => `<dl>${r.map(x => `<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join('')}</dl>`;
+  page(`<article class="ref"><p class="crumb"><a href="#reference">Reference</a></p><h1>${b.name}</h1><p class="draft">Draft, waiting for clinician review. Written 27 December 2026.</p>
+    ${b.full ? `${b.kind === 'c' ? dl(rows.slice(0, 3)) : ''}<div class="jump" role="group" aria-label="Jump to a section">${b.full.map(p => `<button data-to="s-${p[0]}">${PARTS[p[0]]}</button>`).join('')}</div>${b.full.map(p => `<section id="s-${p[0]}"${p[0] === 'W' ? ' class="trap"' : ''}><h2 tabindex="-1">${PARTS[p[0]]}</h2>${partBody(p[1])}</section>`).join('')}` : dl(rows)}
     ${b.upd.length ? `<section class="upd"><h2>Recent guidance</h2>${b.upd.map(u => `<p>${u[0]} <a href="${u[1]}" target="_blank" rel="noopener">${u[2]}</a></p>`).join('')}</section>` : ''}
     <div class="two">${b.codes.length ? `<section><h2>Tests</h2>${codeList(b.codes)}<p class="small">Codes match Test Directory v9.2, November 2026. GeneRoute shows the full criteria.</p></section>` : ''}
-    <section><h2>Learn more</h2><ul class="links"><li><a href="#topic-${t.id}">Revise and practise: ${t.name}</a></li>${b.gene ? `<li><a href="${gene(b)}" target="_blank" rel="noopener">Search GeneReviews</a></li>` : ''}${t.refs.filter(k => b.area === 'cancer' && /UKCGG/.test(REFS[k][0])).map(k => `<li>${src([k])}</li>`).join('')}</ul></section></div><p class="small">${report(b.name)}</p>`);
+    <section><h2>Learn more</h2><ul class="links"><li><a href="#topic-${t.id}">Revise and practise: ${t.name}</a></li>${b.gene ? `<li><a href="${gene(b)}" target="_blank" rel="noopener">Search GeneReviews</a></li>` : ''}${t.refs.filter(k => b.area === 'cancer' && /UKCGG/.test(REFS[k][0])).map(k => `<li>${src([k])}</li>`).join('')}</ul></section></div><p class="small">${report(b.name)}</p></article>`);
+  main.querySelectorAll('.jump button').forEach(x => { x.onclick = () => { const h = $('#' + x.dataset.to + ' h2'); h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true }); }; });
 }
 
 /* ---------- Curriculum checklist ---------- */
@@ -314,11 +333,11 @@ function about() {
 function route() {
   stopClock(); const h = location.hash.slice(1) || 'home', [a, ...r] = h.split('-'), id = r.join('-');
   if (h === 'main') return;
-  const V = { home, topics: topicsPage, curriculum, europe, exams, reference, ref: () => refPage(id), progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), paper: () => paper(id), risk: () => id ? risk(id) : riskList(),
+  const V = { home, bayes: bayesPage, topics: topicsPage, curriculum, europe, exams, reference, ref: () => refPage(id), progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), paper: () => paper(id), risk: () => id ? risk(id) : riskList(),
     daily: () => runSBA(dailySet(), { title: 'Daily five', daily: 1 }), mistakes: () => runSBA(shuffle(due()).slice(0, 15), { title: 'Mistakes', empty: 'Nothing is due today. Missed questions come back the next day.' }),
     practice: () => runSBA(shuffle(id === 'all' ? SBA : areaOf(id.slice(3)) && id.startsWith('in-') ? inArea(id.slice(3)) : inTopic(id)), { title: id === 'all' ? 'All topics' : id.startsWith('in-') ? (areaOf(id.slice(3)) || {}).name : (topic(id) || {}).name || 'Practice', empty: 'There are no questions here yet.' }) };
   (V[a] || home)(); scrollTo(0, 0);
-  const sec = a === 'risk' ? 'risk' : ['reference', 'ref'].includes(a) ? 'reference' : ['exams', 'mock', 'saq', 'paper', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'europe', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
+  const sec = ['risk', 'bayes'].includes(a) ? 'risk' : ['reference', 'ref'].includes(a) ? 'reference' : ['exams', 'mock', 'saq', 'paper', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'europe', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
   document.querySelectorAll('nav a').forEach(n => n.getAttribute('href') === '#' + sec ? n.setAttribute('aria-current', 'page') : n.removeAttribute('aria-current'));
 }
 addEventListener('hashchange', () => { route(); main.focus({ preventScroll: true }); }); route();

@@ -6,7 +6,7 @@ const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'ut
 const N = 3e6, R = Math.random; let bad = 0;
 const ok = (c, m) => { if (!c) { bad++; console.log('FAIL', m); } };
 // Each simulation returns [counted, hits] from first principles.
-const sim = f => { let n = 0, h = 0; for (let i = 0; i < N; i++) { const r = f(); if (r !== null) { n++; h += r; } } return h / n; };
+const sim = f => { let n = 0, h = 0; for (let i = 0; i < N; i++) { const r = f(); if (r !== null) { n++; h += r; } } return [h / n, n]; };
 const coin = () => R() < .5 ? 1 : 0;
 const S = {
   'recessive-sib': c => () => { const g = coin() + coin(); if (g === 2) return null; const p = R() < 1 / c ? 1 : 0; return g && p && coin() && coin() ? 1 : 0; },
@@ -17,10 +17,24 @@ const S = {
   'penetrance': p => () => { const c = coin(); if (c && R() < p / 100) return null; return c && coin() && R() < p / 100 ? 1 : 0; },
   'age-onset': p => () => { const c = coin(); if (c && R() < p / 100) return null; return c && coin() ? 1 : 0; },
   'cousins': k => () => { let z = 2; if (k !== 'affected') { z = coin() + coin(); if (z === 2) return null; } const cousin = coin() && coin(); return (z === 2 || (z && coin())) && cousin && coin() ? 1 : 0; },
-  'residual': ([p, n]) => () => { const c = R() < p / 100; for (let i = 0; i < n; i++) if (c && coin()) return null; return c ? 1 : 0; }
+  'residual': ([p, n]) => () => { const c = R() < p / 100; for (let i = 0; i < n; i++) if (c && coin()) return null; return c ? 1 : 0; },
+  'recessive-kids': n => () => { const g = coin() + coin(); if (g === 2) return null; const f = () => g && coin() && coin(); for (let i = 0; i < n; i++) if (f()) return null; return f() ? 1 : 0; },
+  'both-siblings': n => () => { const a = coin() + coin(), b = coin() + coin(); if (a === 2 || b === 2) return null; const f = () => a && b && coin() && coin(); for (let i = 0; i < n; i++) if (f()) return null; return f() ? 1 : 0; },
+  'sib-clear-test': s => () => { const g = coin() + coin(); if (g === 2 || (g && R() < s / 100)) return null; return g && R() < 1 / 25 && coin() && coin() ? 1 : 0; },
+  'sma-two-copies': s => () => { const c = R() < 1 / 50; if (c && R() >= s / 100) return null; return c && coin() && coin() ? 1 : 0; },
+  'xl-ck': n => () => { const c = coin(); if (c && R() < 2 / 3) return null; for (let i = 0; i < n; i++) if (c && coin()) return null; return c; },
+  // Weights: a woman is a carrier at 4m, a new variant in a girl is 2m, and in a boy 1m.
+  'aunt': n => () => { const w = R() * 7, gran = w < 4, mum = gran ? coin() : w < 6; if (w < 6 && !(mum && coin())) return null; for (let i = 0; i < n; i++) if (gran && coin()) return null; return gran && coin() ? 1 : 0; },
+  'penetrance-kids': ([p, n]) => () => { const c = coin(); if (c && R() < p / 100) return null; for (let i = 0; i < n; i++) if (c && coin() && R() < p / 100) return null; return c; },
+  'two-generations': ([p, q]) => () => { const m = coin(), s = m && coin(); if ((m && R() < p / 100) || (s && R() < q / 100)) return null; return s ? 1 : 0; },
+  'marker': ([t, n]) => () => { const v = coin(), b = R() < t / 100 ? !v : v; if (!b) return null; for (let i = 0; i < n; i++) if (v && coin()) return null; return v; },
+  'clear-panel': p => () => { const c = R() < p / 100; if (c && R() < .9) return null; return c ? 1 : 0; },
+  'nipt': ([, r]) => () => { const a = R() < 1 / r; if (R() >= (a ? .99 : .001)) return null; return a ? 1 : 0; },
+  'variant-class': ev => () => { const a = R() < .1; for (const e of ev) if (!a && R() >= 1 / { Strong: 18.7, Moderate: 4.33, Supporting: 2.08 }[e]) return null; return a ? 1 : 0; },
+  'twins': n => () => { const m = R() < 1 / 3; if (!m) { for (let i = 0; i <= n; i++) if (coin()) return null; } return m ? 1 : 0; }
 };
 for (const g of RISK) for (const l of g.levels) {
-  const a = val(g.make(l).ans), s = sim(S[g.id](l)), se = Math.sqrt(a * (1 - a) / (N * .3));
+  const a = val(g.make(l).ans), [s, n] = sim(S[g.id](l)), se = Math.sqrt(a * (1 - a) / n);
   ok(Math.abs(a - s) < 5 * se + (g.id === 'hardy-weinberg' ? a * .03 : 0), `${g.id} ${l}: ${a} vs simulated ${s}`);
 }
 for (const [t, v] of [['1/150', 1 / 150], ['1 in 150', 1 / 150], ['0.67%', .0067], ['.5', .5], ['1,000', null], ['abc', null], ['1/0', null], ['2 / 3', 2 / 3]]) ok(parseAnswer(t) === v || Math.abs(parseAnswer(t) - v) < 1e-9, 'parse ' + t);
@@ -45,12 +59,16 @@ console.log(`${items} curriculum items mapped; ${noQ.length} without the word in
 for (const a of C.AREAS) ok(a.id === 'risk' || C.TOPICS.some(t => (t.area || 'cancer') === a.id), 'area ' + a.id);
 const long = C.SBA.filter(q => q.o.slice(1).every(o => o[0].length < q.o[0][0].length));
 console.log(`${C.TOPICS.length} topics, ${C.SBA.length} SBA, ${C.SAQ.length} SAQ, ${C.CASES.length} cases, ${C.ORAL.length} oral; right answer longest in ${long.length}: ${long.map(q => q.id)}`);
-const bid = new Set();
+const bid = new Set(), UNLISTED = [];
 for (const b of C.BOOK) {
   ok(!bid.has(b.id), 'duplicate reference ' + b.id); bid.add(b.id); ok(C.TOPICS.some(t => t.id === b.topic), 'reference topic ' + b.id);
   ok(b.codes.every(k => C.CODE_NAMES[k]), 'reference code ' + b.id); ok((b.kind === 'c' ? [b.genes, b.inh, b.key, b.dx, b.mx, b.fam] : [b.ask, b.look, b.think, b.test, b.warn]).every(Boolean), 'reference text ' + b.id);
 }
 console.log(C.BOOK.length + ' reference entries');
+const full = C.BOOK.filter(b => b.full);
+for (const b of full) { const k = b.full.map(p => p[0]), need = b.kind === 'c' ? 'BHEIDNMGPS' : 'BHEDIGW'; ok(new Set(k).size === k.length && [...need].every(x => k.includes(x)), 'chapter sections ' + b.id); const cs = JSON.stringify(b.full).match(/\bR\d{2,3}\b/g) || []; ok(cs.every(c => C.CODE_NAMES[c] || UNLISTED.includes(c)), 'chapter codes ' + b.id + ' ' + cs.filter(c => !C.CODE_NAMES[c])); }
+ok(C.BOOK.slice(0, C.BOOK.findIndex(b => b.id === 'moebius-sequence')).every(b => b.full), 'every UK curriculum entry has a full chapter');
+console.log(full.length + ' full chapters');
 ok(C.EURO.length === 24, 'European syllabus has 24 groups');
 for (const g of C.EURO) for (const [label, to] of g.items) { const [k, ...x] = to.split('-'), id = x.join('-'); ok(k === 'ref' ? bid.has(id) : k === 'topic' && T.has(id), `European syllabus: ${label} > ${to}`); }
 console.log(C.EURO.reduce((a, g) => a + g.items.length, 0) + ' European syllabus items linked');

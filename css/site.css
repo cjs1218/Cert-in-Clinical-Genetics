@@ -69,3 +69,7 @@ select{margin-bottom:8px;min-height:48px}#find{margin-bottom:16px}.upd{backgroun
 .hero{background:#1f7e90}.hero .key{color:#fff}
 @media(min-width:761px){.hero .in{padding-block:0}}
 .eu{border-top:1px solid var(--line);padding:14px 0}.eu>summary{cursor:pointer}.eu .chips{margin-top:14px}
+.ref section{scroll-margin-top:12px}.ref section>h2{margin-top:32px;scroll-margin-top:12px}.ref section>h2:focus{outline:none}.ref section>p,.ref section>ul:not(.links){max-width:68ch;line-height:1.65}.ref section>ul:not(.links){padding-left:22px}.ref section>ul:not(.links) li{margin:8px 0}.ref section.trap h2{margin-top:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.jump button{font-size:15px;padding:8px 14px;min-height:44px}
+.wx{margin:28px 0;padding-top:20px;border-top:1px solid currentColor;border-top-color:color-mix(in srgb,currentColor 18%,transparent)}.wx h3{margin:0 0 8px}.wx details{margin:12px 0}.wx summary{cursor:pointer;padding:12px 0;font-weight:600}.tw{overflow-x:auto}
+[hidden]{display:none!important}
