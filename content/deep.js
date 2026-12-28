@@ -5217,7 +5217,7 @@ Weight rises in the first years. Night blindness begins at about 7 to 8, and mos
 Blood pressure, kidney function, urine, HbA1c, lipids, liver tests, weight, vision and mood, ideally in the national clinic.
 ### Weight
 - Family-based support, food structure and activity suited to low vision. Avoid blame: hunger is driven by biology.
-- Setmelanotide activates MC4R below the block. NICE (HST31) recommends it for obesity and excess hunger in genetically confirmed disease when started between 6 and 17, with continuation into adult life if it works.
+- Setmelanotide activates MC4R below the block. NICE HST36 (November 2026) replaced HST31. It recommends the drug for obesity and excess hunger in genetically confirmed disease from age 6, and adults can now start it. The UK licence is from age 2, and the maker says NHS England funds ages 2 to 5 separately.
 - In a comparison of 29 trial participants with 58 matched people from a registry, 59% met the weight target at 1 year, against 7%. This was not a randomised comparison, and the maker funded it. Skin darkening and nausea are common.
 ### Sight and learning
 Teach mobility, touch typing and assistive technology before sight is lost. Give school a plan for low vision. Driving advice early.
@@ -5251,7 +5251,7 @@ Testosterone or oestrogen when needed, dental care, transplant planning, and avo
 BBS UK.
 ## R
 - [Argente 2026: setmelanotide against a matched registry](https://doi.org/10.1002/oby.70125)
-- [NICE HST31: setmelanotide](https://www.nice.org.uk/guidance/hst31)
+- [NICE HST36: setmelanotide](https://www.nice.org.uk/guidance/hst36)
 - [GeneReviews: Bardet-Biedl syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1363/)
 
 @fabry-disease

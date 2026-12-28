@@ -5010,7 +5010,7 @@ The drug effect does not progress, but learning and behaviour needs may show lat
 ## M
 ### Before pregnancy
 - Review all medicines. Aim for the fewest drugs and lowest effective dose.
-- Folic acid 400 micrograms. 5 mg for epilepsy drugs, diabetes, high BMI, previous neural tube defect, coeliac or sickle disease.
+- Folic acid 400 micrograms. 5 mg for epilepsy drugs, diabetes, a previous neural tube defect, or sickle disease or thalassaemia. High BMI alone no longer needs 5 mg (NICE NG247, 2025).
 - MHRA: valproate and topiramate need a pregnancy prevention programme. Two specialists must agree to start valproate under 55.
 - Isotretinoin, thalidomide and mycophenolate have their own rules.
 - Rubella and varicella immunity.
@@ -22021,4 +22021,1112 @@ dsdfamilies, DSD Teens, Living with CAH.
 - [Gonçalves 2022: HSD17B3 variants](https://doi.org/10.3390/ijms231710026)
 - [Błaszczyk 2026: exome testing](https://doi.org/10.1186/s13023-026-04453-9)
 - [Ahmed 2021: UK guidance](https://doi.org/10.1111/cen.14528)
+
+@seckel-syndrome
+## K
+- Very small before birth and after it, with a head even smaller than the height would suggest.
+- One of a family called microcephalic primordial dwarfism. The commonest member is MOPD II (gene PCNT).
+- Find out which type it is. In MOPD II, disease of blood vessels is the main threat to life, and it can be looked for.
+- Genes control how cells copy their DNA and divide. Fewer cells are made, so the whole body is small.
+- Use R88 (severe microcephaly). R453 is for short stature with a normal head size, so it does not fit.
+- Autosomal recessive, 1 in 4.
+## B
+Rare: a 2021 review found 253 people described with the label Seckel syndrome. Many old reports had no gene test, and some would now be called MOPD II or another type.
+## T
+### Two themes
+- Copying DNA safely: ATR, ATRIP, RBBP8, DNA2, TRAIP, NSMCE2 and WDHD1. When copying stalls, the cell cannot recover, so it stops or dies.
+- Building the centrosome (the hub that pulls chromosomes apart): PCNT, CENPJ, CEP152 and CEP63.
+### The family of conditions
+| Condition | Gene | Clue |
+| Seckel syndrome | ATR, CENPJ, CEP152, RBBP8 and others | Head smallest of all; sloping forehead; big nose |
+| MOPD II | PCNT | Milder learning problems; tiny teeth; vessel disease |
+| MOPD I | RNU4ATAC | Brain malformation; often early death |
+| Meier-Gorlin | ORC1, ORC4, ORC6, CDT1, CDC6 and others | Small ears; no kneecaps |
+| LIG4 disease | LIG4 | Low immunity; harmed by radiation |
+### Same gene, different label
+CENPJ and CEP152 also cause <a href="#ref-primary-microcephaly">primary microcephaly</a> with near-normal height. The remaining gene function decides the picture.
+## H
+- Scans in pregnancy: when did growth fall away? Head and body together?
+- Birthweight, length and head size, with the weeks of pregnancy.
+- Feeding, development and speech.
+- Bruises, pallor, many infections, any cancer.
+- Headache, brief weakness, fits, a drop in school work. These may mean a stroke.
+- Chest pain in a young adult (MOPD II).
+- Thirst, dark velvety skin (insulin resistance).
+- Are the parents related? Other small siblings?
+## E
+| Sign | How to check |
+| Head against height | Plot both. Work out how many SD below average each one is. In this group the head is as low as the height, or lower |
+| Sloping forehead and small chin | Look from the side |
+| Large, beaked nose | From the side. It looks large as the face around it is small |
+| Teeth | Tiny, loose or missing teeth point to MOPD II |
+| Voice | High and squeaky in MOPD II |
+| Ears and knees | Small ears and no kneecap to feel: Meier-Gorlin |
+| Skin | Café-au-lait marks; dark velvety folds |
+| Blood pressure | Use a small enough cuff |
+| Pulses and tummy | Listen for a bruit over the kidneys |
+## I
+### Genetic tests
+- R88: head more than 3 SD below average. It holds ATR, CENPJ, CEP152, RBBP8, DNA2, TRAIP, PCNT, CDK5RAP2, LIG4, RNU4ATAC, ORC1 and CDT1.
+- CEP63 is not on R88. It is on R27 and R21.
+- We did not find ATRIP, WDHD1, NSMCE2 or NIN on any Test Directory panel when checked. If R88 is normal and the picture is strong, ask the lab about looking wider in the genome data.
+### Other tests
+- Blood count, and chromosome breakage if the count is low or the picture suggests <a href="#ref-fanconi-anaemia">Fanconi anaemia</a>.
+- Immunoglobulins and lymphocyte types if infections.
+- Skeletal X-ray.
+- MRI brain with vessel images.
+- HbA1c, lipids, liver and kidney tests.
+- Echocardiogram.
+## V
+### Vessels in MOPD II (2021)
+Records of 47 people aged 3 to 41 were studied.
+| Finding | Share |
+| Moyamoya, aneurysm or both | 64% |
+| High blood pressure | 43% |
+| Diabetes or insulin resistance | 38% |
+| Chronic kidney disease | 32% |
+| Heart attack | 17% |
+Vessels to the heart and kidneys were affected too, not only the brain. The authors suggest 110/70 as a first upper limit for blood pressure.
+### Aneurysms (2021)
+A review of 24 people with 71 aneurysms: half came with bleeding, and 46% died. People who were screened were found younger.
+### Vessels in Seckel syndrome (2021)
+Only 8 of 253 (about 3%) had known vessel disease, at 6 to 19 years. Most had never been scanned, so the true figure may be higher.
+### New genes
+- WDHD1 (2026): 17 people in 14 families. Some had sudden liver failure.
+- ATRIP (2025): two people, with low lymphocytes and repeated infections.
+- NSMCE2 (2026): one more boy, with severe insulin resistance, testis failure and an aneurysm.
+### Growth hormone
+In Meier-Gorlin syndrome it did not help most (9 treated). Two with very low IGF-1 did respond.
+## X
+### Sum 1: a well brother
+Seckel syndrome in a child. Her well brother asks if he is a carrier. Three of the four equal outcomes are unaffected, and two of these three are carriers: 2/3.
+### Sum 2: he marries his first cousin
+- He is a carrier: 2/3.
+- His parent on the shared side carried the family variant for certain. The parent’s sibling has it with chance 1/2, and passes it to the cousin with chance 1/2. So the cousin’s chance is 1/4.
+- Child affected: 2/3 × 1/4 × 1/4 = 1/24, about 4%.
+Offer both a gene test. It turns 1 in 24 into 1 in 4 or almost nil.
+## D
+| Condition | Difference |
+| <a href="#ref-primary-microcephaly">Primary microcephaly</a> | Height near normal |
+| <a href="#ref-nijmegen-breakage-syndrome">Nijmegen breakage syndrome</a> | Low immunity; lymphoma |
+| <a href="#ref-bloom-syndrome">Bloom syndrome</a> | Sun rash on the face; less severe small head |
+| <a href="#ref-fanconi-anaemia">Fanconi anaemia</a> | Thumbs, marrow, breakage test |
+| <a href="#ref-silver-russell-syndrome">Silver-Russell syndrome</a> | Head size is spared |
+| Infection or alcohol in pregnancy | History; scan pattern |
+## N
+- Adult height is often about 100 to 130 cm, and about 100 cm in MOPD II.
+- Learning problems are moderate to severe in classic Seckel syndrome. In MOPD II they are mild or absent.
+- In MOPD II, life is shortened by strokes, aneurysms and heart attacks. Vessel risk stays through life.
+- Marrow failure and leukaemia are described, but are rare in people with a proven gene.
+## M
+### If PCNT is found
+- MRI with vessel images at diagnosis. Then every 12 to 18 months, by long-standing expert advice.
+- Blood pressure at every visit; kidney tests; heart and kidney vessel review.
+- HbA1c and lipids each year.
+- An emergency letter: headache, weakness or chest pain needs same-day hospital care, however young the person.
+- Surgery to the brain vessels is possible in expert centres.
+### All types
+- Feeding support. Weight targets must suit the condition. Overfeeding causes harm and will not add height.
+- Use growth charts made for the condition where they exist.
+- Limit X-rays if the gene affects DNA repair. Warn the anaesthetist: a small airway, and a small tube.
+- Teeth, eyes, hearing and spine checks.
+- Small chairs, steps and clothes that suit real age. Speak to the person’s age, not size.
+## G
+- Autosomal recessive, 1 in 4. Test parents to prove that they each carry one variant.
+- Two variants in ATR or PCNT are needed. A single one does not explain it.
+- Brothers and sisters: offer carrier testing when old enough to choose.
+- Give the gene name in the letter. “Primordial dwarfism” is a medical term that some families dislike; ask which words they prefer.
+## P
+- Severe growth restriction with a small head from the second trimester, and normal placental blood flow.
+- CVS or amniocentesis for known variants. PGT-M is possible.
+- If no variant is known, consider R21, and think of infection.
+- Women with these conditions can be fertile. Pregnancy carries real risk and needs expert planning.
+## Q
+? A girl of 5 has a head and height 7 SD below average, tiny teeth and near-normal learning. What next?
+= Think of MOPD II. Send R88, and arrange brain MRI with vessel images at once.
+? Why is R453 wrong here?
+= It asks for a normal head size. Use R88.
+? A man of 24 with MOPD II has chest pain. The team think he is too young for heart disease.
+= Treat as a heart attack until proved otherwise. In one series 17% had one.
+? How does Silver-Russell syndrome look different?
+= The head is close to normal size, so it looks large for the body.
+## W
+- Do not stop at “Seckel syndrome”. The gene decides the follow-up.
+- Do not call the first MRI enough. New aneurysms can form later.
+- Do not promise growth hormone will work.
+## S
+Walking With Giants Foundation. Contact. Unique.
+## R
+- [Duker 2021: vessel disease in MOPD II](https://doi.org/10.1186/s13023-021-01852-y)
+- [Monteiro 2021: aneurysms in primordial dwarfism](https://doi.org/10.1136/neurintsurg-2020-016069)
+- [Khojah 2021: vessels in Seckel syndrome](https://doi.org/10.1007/s00381-021-05284-8)
+- [Tibbe 2026: WDHD1](https://doi.org/10.1016/j.ajhg.2026.03.010)
+- [de Munnik 2012: Meier-Gorlin growth](https://doi.org/10.1002/ajmg.a.35681)
+
+@aarskog-syndrome
+## K
+- X-linked condition of face, hands and genitals, caused by FGD1 variants.
+- Clues: wide-set eyes, widow’s peak, short broad hands, and a fold of scrotum that runs over the top of the penis (“shawl scrotum”).
+- Learning disability is rare. ADHD and specific learning problems are common.
+- Short stature is less common than the old books say. Many men reach the low end of normal.
+- Only about 1 in 5 boys with the clinical label prove to have an FGD1 variant.
+- X-ray the neck before a general anaesthetic.
+## B
+Often quoted as about 1 in 25,000 or rarer. The true figure is not known. The largest study of proven cases has 111 males.
+## T
+### From gene to disease
+FGD1 switches on a small protein called CDC42. This helps cells to shape their skeleton and to lay down bone and matrix. FGD1 is active in growing bone. Most variants stop it working. No clear link has been found between the type of variant and how severe it is.
+### Why boys are affected
+Boys have one X. In girls the second X covers for it, so they have few or no signs.
+## H
+- Growth: small at birth? Slow from 1 to 3 years, then catch-up?
+- Hernias or testis operations.
+- Attention, reading and writing.
+- Late, missing or crowded teeth.
+- Sore knees or elbows (a loose bit of joint bone, called osteochondritis).
+- Any heart murmur, squint or cleft.
+- Men on the mother’s side with a similar face or hands, or who were short as boys.
+- Mother: widow’s peak, short height, short hands.
+## E
+| Sign | How to check |
+| Widow’s peak | Hair comes down to a point in the middle of the forehead |
+| Wide-set eyes | Measure between the pupils and plot it |
+| Droopy lids | Lid covers more than the top edge of the coloured part |
+| Short nose, nostrils tipped up | From the front you can see into the nostrils |
+| Ear lobes | Thick and square |
+| Crease below the lower lip | Look with the mouth at rest |
+| “Swan neck” fingers | Ask him to hold the fingers out straight. The middle joint bends back and the end joint stays bent |
+| Webbing | Skin between the fingers comes up too far |
+| Shawl scrotum | Scrotal skin meets above the penis, like a scarf. Best seen in young boys, and it fades with age |
+| Feet | Broad and flat, with toes turned in and round toe tips |
+| Belly button | Sticks out |
+Look at photos of the man as a boy. The face becomes less typical in adult life.
+## I
+- FGD1 is on R27, and on R21 for a scan finding.
+- A targeted FGD1 test is worth asking about if the picture is clear.
+- Array, if there is learning disability or if FGD1 is normal.
+- X-rays: hands (short bones) and neck (flat, looking up and down).
+- Echocardiogram once.
+- Eye, hearing and dental review.
+- Growth hormone tests only if growth is slow beyond what the condition explains.
+## V
+### The largest study (2025)
+111 males with a proven variant. Old descriptions came from small series with no gene test.
+| Old teaching | What was found |
+| Always short | Less often, with catch-up in the first ten years |
+| Starts after birth | Over half were already small before birth |
+| Learning disability is common | It is rare |
+| Behaviour normal | ADHD and specific learning problems are common |
+### Adults and rarer signs (2025)
+14 males in Turkey. Eye signs in 6, heart defects in 4, kidney defects in 2. Two men came to clinic because of infertility with few or no sperm. Six of 11 had signs in pregnancy.
+### How often is the label right? (2010)
+60 people in Europe with a clinical diagnosis: 11 (18%) had an FGD1 variant.
+## X
+### Sum 1: one affected boy, no family history
+GeneReviews (2026) says about 10% of affected boys have a new variant. So before testing, the mother has a 90% chance of being a carrier.
+- Next son affected: 0.9 × 1/2 = 45%.
+- Next pregnancy, sex not known: 0.9 × 1/4 = 22.5%.
+### Sum 2: she has two more, healthy, sons
+- Carrier: 0.9 × 1/2 × 1/2 = 0.225.
+- Not a carrier: 0.1 × 1 = 0.1.
+- Carrier now: 0.225 / 0.325 = 69%.
+- Next son affected: about 35%.
+Test the mother. A sum is only for when you cannot test.
+### Sum 3: an affected man
+All his daughters are carriers. None of his sons has it. Each grandson through a daughter has a 1 in 2 chance.
+## D
+| Condition | Difference |
+| <a href="#ref-noonan-syndrome">Noonan syndrome</a> | Heart, low-set ears turned back, bleeding |
+| Robinow syndrome (ROR2, WNT5A) | Small penis; short forearms; flat face |
+| Teebi or Opitz type (SPECC1L, MID1) | Cleft; opening of the penis low; swallowing trouble |
+| <a href="#ref-shox-deficiency">SHOX deficiency</a> | Bowed forearms; no genital signs |
+| Alcohol in pregnancy | Smooth lip groove; small head |
+| Autosomal or unsolved “Aarskog-like” | No FGD1 variant; do not quote X-linked risks |
+SPECC1L and MID1 are on R27 too.
+## N
+Growth picks up through childhood, and puberty may be late. Life span is thought to be normal. Hands and joints may be stiff or sore. Most adults live and work with no special help. Fertility is usually normal, but some men have a low sperm count.
+## M
+### At diagnosis
+- Heart scan, eye check, hearing test, dental review.
+- Feel for both testes and for hernias. Refer undescended testes by 6 months.
+- Neck X-ray before anaesthesia, somersaults, diving or neck manipulation. This is GeneReviews advice (2026). Loose or fused neck bones are described.
+### Follow-up
+- Growth and hernias at each visit.
+- Joints once a year.
+- Eyes and hearing each year in childhood.
+- Teeth from the first tooth, with orthodontics later.
+- Ask about attention and school at each visit.
+### Growth hormone
+Useful if there is true lack of growth hormone, or for a child born small who does not catch up. The gain in others is not proven. There has been no large trial.
+### School
+Ask for tests of reading, writing and attention. Do not assume low ability from the face or height.
+## G
+- X-linked. A carrier mother: 1 in 2 for each son to be affected, and 1 in 2 for each daughter to carry it.
+- Offer testing to the mother, then her sisters and brothers.
+- Carriers may have a widow’s peak, short hands or be a little short.
+- Test brothers, even well ones: a heart defect or neck problem may be found.
+- If no FGD1 variant is found, look again at the diagnosis before you quote risks.
+## P
+- Scans may show short bones, growth restriction, club foot, extra fluid at the neck or genitals that are hard to read.
+- Carrier women can have CVS or PGT-M. Many choose newborn checks only.
+- Free fetal DNA for fetal sex is an option for a carrier.
+## Q
+? A boy of 4 has wide-set eyes, a shawl scrotum and normal learning. FGD1 is normal. What next?
+= Review the diagnosis. Most clinical cases have no FGD1 variant. Look at the wider R27 result for SPECC1L, MID1 and ROR2, and send an array.
+? His uncle “had it as a boy” but looks normal now. Is that likely?
+= Yes. The face and scrotal fold fade with age. Look at childhood photos.
+? He needs hernia surgery next week. What do you tell the anaesthetist?
+= He may have an unstable or fused neck. Take flexion and extension X-rays first.
+? What will you say about his height?
+= Many catch up in the first ten years, and adult height is often low-normal.
+## W
+- Do not make the diagnosis on the scrotal fold alone. It is seen in other conditions and in healthy boys.
+- Do not say that learning disability is expected.
+- Do not miss ADHD. It can be treated.
+## S
+Child Growth Foundation. Unique.
+## R
+- [Jeanne 2025: 111 males and care advice](https://doi.org/10.1136/jmg-2022-108868)
+- [Turgut 2025: cohort with adults](https://doi.org/10.1111/cge.14744)
+- [Orrico 2010: yield in clinical cases](https://doi.org/10.1002/ajmg.a.33199)
+- [GeneReviews: FGD1](https://www.ncbi.nlm.nih.gov/books/NBK620763/)
+
+@acth-resistance
+## K
+- The adrenal gland cannot answer ACTH, the pituitary signal to make cortisol. Also called familial glucocorticoid deficiency.
+- Clues: low glucose, fits, bad infections and dark skin, with normal sodium and potassium.
+- Cortisol is low and ACTH is very high.
+- MC2R is the top single cause in UK children with unexplained primary adrenal failure (19%).
+- No tears plus trouble swallowing means triple A syndrome (AAAS).
+- Test very long chain fatty acids in every boy with primary adrenal failure. Do not miss adrenoleukodystrophy.
+- It is treatable, and it can kill if missed. Check brothers and sisters at once.
+## B
+Rare: well under 1 in 100,000. It is commoner in families where parents are related. Among all children with adrenal failure, congenital adrenal hyperplasia is much more common.
+## T
+### Three ways to fail
+| Fault | Genes | Extra signs |
+| The ACTH receptor does not work | MC2R, MRAP | Tall (MC2R); very early onset (MRAP) |
+| Cells cannot handle oxygen damage | NNT, TXNRD2 | Heart muscle disease; testis or thyroid problems |
+| Other cell faults | AAAS, MCM4, SGPL1 | Nerves; low natural killer cells; kidneys |
+MRAP carries the receptor to the cell surface. Mild variants in STAR or CYP11A1 can look just the same, so they must be tested too.
+### Why is salt normal?
+Aldosterone is driven by renin, not by ACTH. So salt balance is usually kept. This helps to tell it from <a href="#ref-x-linked-adrenal-hypoplasia">X-linked adrenal hypoplasia</a>.
+### Why is the skin dark?
+ACTH is made from a long protein (POMC) that also stimulates pigment cells. High ACTH darkens the skin.
+## H
+- Newborn: low glucose, jaundice, poor feeding, fits.
+- Child: collapse with minor illness; slow recovery; “always tanned”.
+- Fast growth.
+- Triple A: cries with no tears (often from birth), food sticks, vomiting, clumsy, nasal speech.
+- Kidney disease with swelling; deafness (SGPL1).
+- Unexplained deaths of babies or children in the family.
+- Related parents. Irish Traveller background (MCM4).
+## E
+| Sign | How to check |
+| Dark skin | Look at gums, palm creases, scars, knuckles and nipples. Compare with parents |
+| Height | Plot against parents. Tall for family suggests MC2R |
+| Blood pressure | Lying and standing. It is often normal |
+| Tears | Ask about crying. A paper strip under the lid stays dry (Schirmer test) |
+| Nerves | Reflexes brisk or lost; thin hand muscles; unequal pupils |
+| Skin of palms | Thick in triple A |
+| Testes | Lumps in NNT disease (adrenal rests) |
+## I
+### In an emergency
+Take cortisol, ACTH, glucose, sodium, potassium and renin. Then give hydrocortisone at once. Do not wait for results.
+### Later
+- Synacthen test: cortisol does not rise.
+- Renin and aldosterone: usually normal. Repeat, as they can change.
+- 17-hydroxyprogesterone (17-OHP) and a urine steroid profile, to rule out <a href="#ref-congenital-adrenal-hyperplasia">congenital adrenal hyperplasia</a>.
+- Very long chain fatty acids in every boy.
+- Adrenal antibodies.
+### Genetic test
+- R150. It holds MC2R, MRAP, NNT, AAAS, STAR, CYP11A1, SGPL1, NR0B1, ABCD1, SAMD9, CDKN1C and others.
+- MCM4 is on R15 only (immune panel). TXNRD2 was on no Test Directory panel when checked. Ask the lab if the picture fits.
+### If triple A
+Barium swallow and pressure study of the gullet, eye review, nerve tests.
+## V
+### UK: 25 years of cases (2021)
+155 young people. Adrenal hyperplasia, autoimmune and metabolic causes had been removed first. A gene was found in 66.5%.
+| Gene | Share |
+| MC2R | 19.4% |
+| NR0B1 | 7.7% |
+| CYP11A1 | 7.7% |
+| AAAS | 7.1% |
+| NNT | 6.5% |
+| MRAP | 4.5% |
+| TXNRD2 | 4.5% |
+| STAR | 3.9% |
+In five children the adrenal failure went away, and no gene was found.
+### Turkey (2016)
+95 children in 19 clinics. A gene was found in 81%, and MC2R led again (25).
+### A trap: “benign” CYP11A1 (2019)
+p.Glu314Lys is found in about 1 in 200 people, and computer tools call it benign. With a second harmful variant it causes adrenal failure, because it spoils splicing. It was found in 19 people from 13 families.
+### Triple A (2018)
+14 people in France. Salt hormones were normal in all. After the age of 10, adrenal function did not get worse. Nerve disease did.
+## X
+### Sum 1: a well sibling
+Child with MC2R disease. Her newborn brother’s risk is 1 in 4. Check cortisol, ACTH and glucose now, and test the variants. Do not wait for signs.
+### Sum 2: an older well sister
+Suppose 80% of affected children show signs by the age of 5 (example figure). She is 5 and well.
+- Affected and still well: 1/4 × 0.2 = 0.05.
+- Not affected: 3/4 = 0.75.
+- Risk now: 0.05 / 0.80 = 6%.
+This is still too high to leave. A blood test settles it.
+### Sum 3: an affected adult has children
+Carrier rate in the general population, example 1 in 300. Risk = 1 × 1/300 × 1/2 = 1 in 600. If the partner is a cousin it is far higher, so test the partner.
+## D
+| Condition | Difference |
+| <a href="#ref-congenital-adrenal-hyperplasia">Congenital adrenal hyperplasia</a> | High 17-OHP; genital signs |
+| <a href="#ref-x-linked-adrenoleukodystrophy">X-linked adrenoleukodystrophy</a> | High very long chain fatty acids; brain white matter |
+| <a href="#ref-x-linked-adrenal-hypoplasia">X-linked adrenal hypoplasia</a> | Salt loss; no puberty |
+| Autoimmune Addison disease | Antibodies; vitiligo; thyroid |
+| Pituitary or TBX19 disease | ACTH is low; skin is pale |
+| POMC deficiency | Low ACTH; red hair; severe obesity |
+| Long steroid treatment, inhalers too | Drug history |
+## N
+Life is close to normal with good treatment. Late diagnosis can leave brain damage from low glucose. Illness, surgery and teenage years are the danger times. Some people with NNT or MRAP disease later lose salt control too. In triple A, nerve disease goes on slowly.
+## M
+### Every day
+Hydrocortisone in three or four doses. The aim is to replace cortisol, not to bring ACTH to normal. Chasing a normal ACTH gives too much steroid, and stops growth.
+### Sick-day rules
+- Fever or illness: raise the dose at once, by the plan.
+- Vomiting, drowsy or major injury: hydrocortisone injection, then 999.
+- Surgery: extra cover. Tell the anaesthetist.
+- Every family needs an emergency kit, training to give it, and an NHS steroid emergency card.
+### By gene
+| Gene | Also check |
+| NNT, TXNRD2 | Heart scan; thyroid; testes |
+| AAAS | Tears, gullet, nerves, learning |
+| SGPL1 | Urine protein, nerves, immunity |
+| MCM4 | Growth; infections |
+| Any | Renin each year |
+In triple A with partly working adrenals, steroid may be needed only for illness. An endocrinologist should decide.
+## G
+- Autosomal recessive, 1 in 4. ABCD1 and NR0B1 are the X-linked ones to exclude.
+- Test all siblings at once, including well ones.
+- Carriers are well.
+- Look back at early deaths in the family, and at stored samples.
+## P
+- CVS or PGT-M if the variants are known.
+- Low oestriol in the mother can be a clue, as the baby’s adrenal helps to make it.
+- Plan the birth: check glucose and cortisol early, and have hydrocortisone ready.
+- A woman with the condition needs more hydrocortisone in late pregnancy and in labour.
+## Q
+? A dark-skinned child of white parents has a fit with glucose 1.4. Sodium is normal. What is your first step?
+= Take cortisol and ACTH, then give glucose and hydrocortisone at once.
+? R150 reports one harmful CYP11A1 variant and p.Glu314Lys “benign”. What do you do?
+= Do not accept it as a carrier result. The pair can cause adrenal failure. Discuss it with the lab.
+? Which test must every boy have?
+= Very long chain fatty acids, for adrenoleukodystrophy.
+? He cries without tears. What else will you ask?
+= About swallowing and walking. Think of triple A syndrome.
+## W
+- Normal sodium does not rule out adrenal failure.
+- Do not use skin colour alone. Compare with the family and look at the gums.
+- Do not send a family home without an injection kit and teaching.
+## S
+Addison’s Disease Self-Help Group. Contact.
+## R
+- [Buonocore 2021: 25 years in the UK](https://doi.org/10.1210/jendso/bvab086)
+- [Guran 2016: 95 children in Turkey](https://doi.org/10.1210/jc.2015-3250)
+- [Maharaj 2019: “benign” CYP11A1 variants](https://doi.org/10.1210/js.2018-00130)
+- [Roucher-Boulez 2018: triple A](https://doi.org/10.1530/EJE-17-0642)
+- [Capalbo 2025: practical approach](https://doi.org/10.1093/ejendo/lvaf229)
+
+@x-linked-adrenal-hypoplasia
+## K
+- The adrenal glands do not form properly in boys. The gene is NR0B1, also called DAX1.
+- About 60% collapse in the first weeks with salt loss (average age 3 weeks). About 40% come at age 1 to 9.
+- The second part comes later: puberty does not start, or stops half way.
+- Sperm are not made, even with hormone treatment.
+- If the deletion is large it takes in glycerol kinase and dystrophin too. Check CK and triglycerides.
+- Test at-risk baby boys in the first days of life. It saves lives.
+## B
+Very rare; no good count exists. In the UK, 51 boys had an NR0B1 variant found through clinical laboratories in the years up to 2018, besides those in research. It made up about 8% of unexplained primary adrenal failure in UK children.
+## T
+### From gene to disease
+DAX1 is a switch protein (a nuclear receptor) in the adrenal, hypothalamus, pituitary and testis. Without it, the fetal zone of the adrenal stays and the adult zone does not form. So cortisol, aldosterone and adrenal androgens all fail.
+### One gene, two opposite effects
+| Change | Effect |
+| NR0B1 lost or faulty (46,XY) | Adrenal hypoplasia; no puberty; male body |
+| Xp21 duplicated (46,XY) | Testis may not form: <a href="#ref-gonadal-dysgenesis">gonadal dysgenesis</a> |
+Duplication does not always do this. A 2024 report found it in three healthy males in two families, picked up by prenatal screening. One adult had fertility problems.
+### Neighbours on Xp21
+| Gene | If lost |
+| NR0B1 | Adrenal failure |
+| GK (glycerol kinase) | Falsely high triglycerides; glycerol in urine; drowsy when fasting |
+| DMD | <a href="#ref-duchenne-and-becker-muscular-dystrophy">Duchenne muscular dystrophy</a> |
+| IL1RAPL1 | Learning disability |
+Further away lie OTC (high ammonia) and others.
+## H
+- Baby: poor feeding, vomiting, weight loss, collapse at 1 to 4 weeks.
+- Child: tired, dark skin, salt craving, collapse with illness.
+- Early signs of puberty in a baby or toddler (it can happen).
+- Teenager: no puberty by 14, or it stalls.
+- Man: infertility, or late adrenal failure.
+- Mother’s side: baby boys who died, “gastroenteritis” or “cot death”, men with adrenal failure or no children.
+- Development and age of walking.
+## E
+| Look at | Find |
+| Skin | Darkening of gums, scars, scrotum |
+| Hydration | Weight loss, low pressure, slow capillary refill |
+| Genitals | Normal male. Testes may be undescended |
+| Muscles | Large calves; pushes up with the hands from the floor (Gowers sign) |
+| Puberty | Testis size with beads; 4 ml or more means it has begun |
+| Growth | Plot height and weight |
+## I
+### Emergency bloods
+Glucose, sodium (low), potassium (high), cortisol, ACTH, renin, 17-hydroxyprogesterone (17-OHP) and blood gas. Then treat. In the first days cortisol can still look normal, so repeat.
+### Look for a large deletion
+- CK. If it is high, think of dystrophin.
+- Triglycerides. If very high but the blood is clear, not milky, think of glycerol kinase.
+- Ammonia.
+### Genetics
+- R150: sequencing and copy number.
+- Array, if the child has any extra sign or if NR0B1 fails to amplify.
+- NR0B1 is on R146 (differences of sex development) and R21 too. It is not on R148 (low gonadotrophins). So a boy with absent puberty and any adrenal sign needs R150 as well.
+## V
+### When does it start? (GeneReviews, 2026)
+| First sign | Share of males |
+| Baby | About 60% |
+| Age 1 to 9 | About 40% |
+| Adult | Rare |
+### Fertility (2022)
+Five males with NR0B1 variants had FSH and hCG injections, four of them from age 13 to 15. Testes grew from 8 to 12 ml. No sperm were seen in any semen sample. Three had a biopsy, and no mature sperm were found. So early treatment did not rescue fertility. The study is small. Rare successes with sperm taken from the testis are described elsewhere.
+### Range of signs (India, 2019)
+Six boys. Unusual ones had late adrenal failure and early puberty. One had a 7 Mb deletion with DMD and GK.
+## X
+### Sum 1: is the mother a carrier?
+One affected boy and no family history. For an X-linked condition where affected males do not have children, about 1/3 are new variants. So the mother’s chance is 2/3.
+- Next son affected: 2/3 × 1/2 = 1/3.
+- Next pregnancy: 2/3 × 1/4 = 1/6.
+### Sum 2: she also has one healthy adult son
+- Carrier: 2/3 × 1/2 = 1/3.
+- Not a carrier: 1/3 × 1 = 1/3.
+- Carrier now: 1/3 ÷ 2/3 = 1/2.
+- Next son affected: 1/2 × 1/2 = 1/4.
+Check that the “healthy” son really is. Some men have no signs until adult life. Test him.
+### Sum 3: mother tests negative
+She may still have the variant in some egg cells. The figure is not known for this gene; a few per cent is a fair guide. Offer testing in the next pregnancy.
+## D
+| Condition | Difference |
+| <a href="#ref-congenital-adrenal-hyperplasia">Congenital adrenal hyperplasia</a> | High 17-OHP. In boys, genitals can look normal in both |
+| <a href="#ref-x-linked-adrenoleukodystrophy">Adrenoleukodystrophy</a> | Not in babies; fatty acids high |
+| IMAGe syndrome (CDKN1C) | Small baby, short bones, genital changes |
+| MIRAGE syndrome (SAMD9) | Infections, low blood counts, bowel disease |
+| <a href="#ref-acth-resistance">ACTH resistance</a> | Salt is normal |
+| Adrenal bleed | Difficult birth; seen on scan |
+| Pseudohypoaldosteronism | Cortisol is normal, aldosterone very high |
+| Pyloric stenosis | Low potassium, not high |
+## N
+With early treatment, boys grow and learn as others do. The risk of crisis is lifelong. Puberty needs hormone treatment in most. If DMD is lost too, the outlook is that of the muscle disease, and steroids for muscle must be planned with the endocrine team.
+## M
+### In crisis
+Saline, glucose and hydrocortisone. Treat high potassium. Intensive care.
+### Long term
+- Hydrocortisone and fludrocortisone. Salt by mouth in babies.
+- Sick-day rules, injection kit and NHS steroid emergency card.
+- Growth, blood pressure and renin at each clinic.
+### Puberty
+- Watch for it from 11 or 12. Check LH, FSH, testosterone and inhibin B if nothing by 14.
+- Testosterone, in rising doses.
+- If it starts by itself, check each year, as it may stop.
+### Fertility
+Be honest and kind, in stages, from the early teens. Donor sperm and adoption are the main ways to have children. An andrology opinion is reasonable.
+## G
+- X-linked. Son of a carrier: 1 in 2. Daughters: 1 in 2 are carriers.
+- Test the mother first, then her sisters and mother.
+- Test all at-risk males on the mother’s side, well adults too.
+- Carrier women are nearly always well. A few have adrenal or puberty problems.
+- With a large deletion, carriers may also have the heart risk of a dystrophin carrier.
+- Look again at old deaths of baby boys. A diagnosis can lift years of blame.
+## P
+- Low oestriol in the mother on screening may be a clue. <a href="#ref-x-linked-ichthyosis">Steroid sulphatase deficiency</a> is a far more common cause.
+- CVS or PGT-M with a known variant.
+- If the couple choose no test, plan the birth. Check a boy’s sodium, potassium, glucose, cortisol and ACTH in the first days, and send the gene test urgently.
+## Q
+? A boy of 3 weeks has sodium 118, potassium 7.9 and normal genitals. 17-hydroxyprogesterone is normal. What is likely?
+= X-linked adrenal hypoplasia. Treat now and send R150.
+? His triglycerides are 9 and CK is 14,000. What does that mean?
+= A contiguous Xp21 deletion with GK and DMD. Send an array.
+? He is now 14 with no puberty. The parents ask if injections will make him fertile.
+= They may enlarge the testes, but sperm have rarely been found. Explain gently, and offer andrology.
+? Is R148 enough for his cousin of 15 with no puberty?
+= No. NR0B1 is not on it. Test the known family variant.
+## W
+- Do not label a sick baby boy with high potassium as having gastroenteritis.
+- Do not trust one early normal cortisol.
+- Do not forget the muscle enzyme.
+## S
+Addison’s Disease Self-Help Group. Muscular Dystrophy UK if DMD is involved.
+## R
+- [GeneReviews: NR0B1, updated November 2026](https://www.ncbi.nlm.nih.gov/books/NBK1431/)
+- [Buonocore 2021: UK adrenal failure](https://doi.org/10.1210/jendso/bvab086)
+- [Teoli 2022: fertility treatment](https://doi.org/10.3389/fendo.2022.855082)
+- [Veyt 2024: NR0B1 duplications](https://doi.org/10.1038/s41431-023-01522-6)
+- [Gupta 2019: range of signs](https://doi.org/10.1515/jpem-2018-0440)
+
+@pseudohypoparathyroidism-and-albright-osteodystrophy
+## K
+- The body cannot respond to parathyroid hormone (PTH). Calcium is low, phosphate is high, and PTH is high.
+- The gene is GNAS. Which parent it comes from decides the picture.
+- From the mother: hormone resistance and early obesity, with the body features (type 1a).
+- From the father: body features, but normal hormones (pseudopseudohypoparathyroidism).
+- Type 1b is a change in methylation, not in the coding sequence. Hormone resistance is the main sign.
+- Severe obesity in a young child may be the only clue.
+- One test order covers it all: R293.
+## B
+About 1 in 100,000 or fewer. Mild cases are missed.
+## T
+### The signal
+Many hormones work through a protein called Gs-alpha, made by GNAS. PTH, TSH, the hormone that releases growth hormone, LH and FSH all use it. So does the brain’s MC4R, which limits hunger.
+### Why the parent matters
+In most tissues both copies of GNAS work. In a few (kidney tubule, thyroid, pituitary and parts of the brain) the father’s copy is almost silent. If the mother’s copy is lost there, nothing is left.
+### The types
+| Type | Cause | Picture |
+| 1a | GNAS variant on the mother’s copy | Body features, hormone resistance, obesity |
+| Pseudopseudo | GNAS variant on the father’s copy | Body features only |
+| 1b, familial | Mother’s copy lacks a control piece, often in STX16 | PTH resistance, sometimes TSH; usually normal looks |
+| 1b, sporadic | Methylation lost across GNAS; cause mostly unknown | As above |
+| Progressive osseous heteroplasia | GNAS, mostly father’s copy | Bone spreads into muscle |
+| Acrodysostosis | PRKAR1A, PDE4D | Very short hands, flat nose |
+A few sporadic 1b cases have both chromosome 20q copies from the father.
+### New name
+Experts now also use “iPPSD” (inactivating PTH/PTHrP signalling disorder) with numbers. GNAS variants are iPPSD2, and methylation changes are iPPSD3. You will see both names.
+## H
+- Weight gain in the first two years. Big birthweight in 1b.
+- Raised TSH on newborn screening.
+- Cramps, tingling, fits, or “epilepsy” that does not respond.
+- Hard lumps in the skin, even in a baby.
+- Short, or stopped growing early.
+- Learning, speech, sleep and snoring.
+- Hearing.
+- Relatives with short fingers, short height or skin lumps. On which side?
+## E
+| Sign | How to check |
+| Short fourth and fifth hand bones | Make a fist. A dimple shows where a knuckle should stand (Archibald sign). A ruler laid across the knuckles touches the short one |
+| Short, wide thumb tip | Nail wider than long |
+| Bone under the skin | Feel for hard grains on tummy, limbs and feet |
+| Round face, stocky build | Plot height and BMI |
+| Low calcium | Tap in front of the ear: the lip twitches (Chvostek). Many healthy people have this |
+| Teeth | Thin enamel, late or stuck teeth |
+| Tunnel signs | Tingling thumb and fingers (carpal tunnel) |
+Fingers may look normal before the age of about 5.
+## I
+### Blood
+- Calcium, phosphate, PTH, vitamin D, magnesium, kidney function.
+- TSH and free T4; IGF-1; sex hormones in teenagers.
+- HbA1c and lipids.
+PTH must be read with vitamin D. Lack of vitamin D also raises PTH, but phosphate is then low or normal.
+### Genetic tests
+- R293.1: sequencing of GNAS, PDE4D and PRKAR1A.
+- R293.2: GNAS methylation and STX16 copy number.
+- Ask for both if the type is not clear.
+- GNAS and STX16 are also on R149 (severe obesity before age 5).
+- PTHLH and PDE3A (other short-finger disorders) are on R27 and R104.
+### Scans
+Hand X-ray; brain CT only if needed (calcium in the basal ganglia); sleep study; hearing test.
+## V
+### Obesity can be the only sign (2021)
+A UK-led study: 2,548 children with severe obesity were sequenced, and 22 had GNAS variants. Almost all the variants weakened MC4R signals. Growth differed with the variant, and only 1 of 10 at final height was short.
+### Hearing (2024)
+44 people in Paris, middle age 15.6. Hearing loss in 17 (39%). It was more likely with short stature or skin bone. Ask about it and test.
+### Consensus (2018)
+First world statement. Main criteria: PTH resistance, bone in the wrong place, short hand bones, and early obesity. Confirm by a gene or methylation test.
+## X
+### Sum 1: mother has type 1a
+Each child has a 1 in 2 chance of the variant. Every child who has it gets it from the mother, so gets type 1a.
+### Sum 2: father has type 1a
+Again 1 in 2. But his affected children have the body features only. His affected daughter’s children can then have type 1a. The type changes with the parent, not with the parent’s own signs.
+### Sum 3: a mother with only short fingers
+She has pseudopseudohypoparathyroidism. Risk of a child with full type 1a is 1 in 2. This surprises families. Say it clearly.
+### Sum 4: STX16 deletion
+A man with it on his father’s side is well. His children will be well too, even if they inherit it. His sister carries the same deletion: each of her children has a 1 in 2 risk of type 1b.
+## D
+| Condition | Difference |
+| Hypoparathyroidism | PTH is low |
+| Lack of vitamin D | Low phosphate or normal; bone signs |
+| <a href="#ref-turner-syndrome">Turner syndrome</a> | Short fourth hand bone too; check chromosomes |
+| 2q37 deletion | Short hand bones, obesity, autism; normal calcium |
+| <a href="#ref-monogenic-obesity">Monogenic obesity</a> | No hormone resistance |
+| <a href="#ref-congenital-hypothyroidism">Congenital hypothyroidism</a> | TSH high, but check calcium later |
+| Fibrodysplasia ossificans progressiva | Short big toe; bone after injury; from muscle, not skin |
+## N
+- TSH resistance is often first, in infancy. PTH resistance comes at about 3 to 8 years.
+- Children grow well at first, then stop early.
+- Learning disability affects about half of those with type 1a, and few with 1b.
+- Adults: weight, diabetes, sleep apnoea and high blood pressure.
+- Type 1b usually does well once calcium is treated.
+## M
+### Calcium
+- Active vitamin D (alfacalcidol or calcitriol), with calcium if needed.
+- Aim for normal calcium, and PTH near the top of normal. High PTH for years harms bone.
+- Watch urine calcium, though the risk of stones is lower than in hypoparathyroidism.
+### Other hormones
+- Thyroxine for TSH resistance.
+- Test for lack of growth hormone early, as the growth plates close soon.
+- Sex hormones if needed.
+### Weight
+Start in infancy. Explain that the child burns less energy and feels full less. Avoid blame. Drugs that act on MC4R are being studied. They are not licensed for GNAS disease, as far as we found when checked.
+### Skin bone
+Leave small lumps alone. Remove large or painful ones. Avoid needless injury. Bone that goes deep needs an expert centre.
+### Checks for all
+Hearing, teeth, sleep, eyes, school support, blood pressure and mood.
+## G
+- GNAS variant: 1 in 2, and the type depends on the parent who passes it on.
+- Test both parents. If one is found to have it, offer tests to that side of the family.
+- Familial 1b: 1 in 2 through a mother with the deletion.
+- Sporadic 1b with broad methylation loss: low risk to brothers and sisters.
+- Ask about other imprinting signs, as a few have changes in several places (R417).
+## P
+- CVS can find a GNAS variant or an STX16 deletion. Methylation tests on CVS are not reliable.
+- A mother with the condition: check calcium and thyroid each month or so, and adjust.
+- Test the newborn: TSH early, then calcium and PTH through childhood.
+## Q
+? A girl of 2 has BMI over the 99.6th centile and a slightly raised TSH. Calcium is normal. Could this be GNAS disease?
+= Yes. Calcium falls later. Look for skin bone, check PTH, and send R149 or R293.
+? A man has short fingers and normal blood tests. His daughter has inherited his variant. Will she have low calcium?
+= No, as it comes from her father. But her own children could have full type 1a.
+? PTH is high and calcium low. How do you know it is not lack of vitamin D?
+= Phosphate is high here. Check vitamin D and kidney function.
+? GNAS sequencing is normal in a boy with normal looks and PTH resistance. What next?
+= GNAS methylation and STX16 copy number.
+## W
+- Do not give a low-calcium child an “epilepsy” label without a blood test.
+- Do not reassure a mother who has only the body features.
+- Do not wait for short fingers in a toddler.
+## S
+Parathyroid UK. Contact.
+## R
+- [Mantovani 2018: international consensus](https://doi.org/10.1038/s41574-018-0042-0)
+- [Mendes de Oliveira 2021: GNAS and obesity](https://doi.org/10.1056/NEJMoa2103329)
+- [Jüppner 2021: the molecular types](https://doi.org/10.1210/clinem/dgab060)
+- [Djian 2024: hearing](https://doi.org/10.1186/s13023-024-03299-3)
+- [Bastepe 2018: bone in the wrong place](https://doi.org/10.1016/j.bone.2017.09.002)
+
+@monogenic-obesity
+## K
+- Severe obesity that starts before the age of 5, with strong hunger, may come from one gene.
+- The pathway runs from leptin (fat) to MC4R (brain). It tells the brain that enough has been eaten.
+- MC4R is the commonest cause: about 1 in 340 people in a UK birth cohort.
+- LEP, LEPR, POMC and PCSK1 disease is rare and recessive, but has its own treatment.
+- R149 is the test: BMI over 3 SD, onset before 5, and no strong sign of a syndrome.
+- Hunger is a symptom. It is not poor parenting.
+## B
+In UK studies about 5% of children with severe early obesity have a change in MC4R. Fewer than 1 in 1,000 have leptin or leptin receptor disease, unless parents are related.
+## T
+### The pathway, step by step
+- Fat makes leptin (LEP).
+- Leptin binds its receptor (LEPR) in the hypothalamus.
+- Nerve cells make POMC. The enzyme PCSK1 cuts it into active parts, such as MSH.
+- MSH switches on MC4R. Hunger falls, and more energy is burned.
+- SIM1, BDNF and its receptor NTRK2 lie further along.
+### The genes
+| Gene | Copies needed | Clue |
+| MC4R | One (two is worse) | Tall, strong bones, high insulin |
+| LEP | Two | Infections, no puberty; leptin is nil |
+| LEPR | Two | As LEP, milder; leptin is high |
+| POMC | Two | Low cortisol; red hair and pale skin in some |
+| PCSK1 | Two | Severe diarrhoea as a baby; many hormone problems |
+| SIM1, NTRK2, BDNF, PHIP | One | Development and behaviour |
+| SH2B1 (16p11.2 deletion) | One | High insulin; speech delay |
+| GNAS | One, from the mother | Skin bone, high TSH and PTH |
+### Where the drug acts
+Setmelanotide switches on MC4R itself. It helps when the fault is above MC4R (POMC, PCSK1, LEPR, <a href="#ref-bardet-biedl-syndrome">Bardet-Biedl syndrome</a>). It should do little if MC4R itself is broken.
+## H
+- Weight chart from birth. When did it cross the lines?
+- Food seeking: wakes for food, hides it, eats from bins, upset if refused.
+- Low glucose or jaundice as a newborn (POMC).
+- Watery diarrhoea and drip feeding as a baby (PCSK1).
+- Infections (LEP, LEPR).
+- Puberty and periods.
+- Development, autism, sight at night, sleep.
+- Drugs: steroids, valproate, antipsychotics.
+- Family: weight from childhood on one side (MC4R), or related parents.
+## E
+| Sign | How to check |
+| Height | Tall suggests MC4R or simple obesity. Short suggests a hormone problem, a syndrome or GNAS |
+| BMI | Plot it. Use the SD score |
+| Hair | Red hair unlike the family (POMC). It may be dark in other groups |
+| Hands and feet | Extra digits or scars; short fingers |
+| Skin | Dark, velvety folds (insulin); stretch marks; hard grains |
+| Eyes | Side vision, squint, jerky eyes |
+| Blood pressure | Often low for weight in MC4R |
+| Genitals and puberty | Small penis; late stage |
+## I
+- R149. It holds LEP, LEPR, POMC, PCSK1, MC4R, SIM1, NTRK2, ADCY3, GNAS, STX16, PHIP and the Bardet-Biedl and Alström genes.
+- BDNF, SH2B1 and KSR2 were on no panel when checked.
+- Array, for 16p11.2 and others. Do this in every child with delay or autism.
+- Methylation for <a href="#ref-prader-willi-syndrome">Prader-Willi syndrome</a> if floppy as a baby.
+- Leptin, insulin, HbA1c, lipids, liver tests, TSH, PTH, calcium.
+- Morning cortisol and ACTH if POMC is possible.
+- Very low leptin for the amount of fat points to LEP. A few variants give a normal level of leptin that does not work.
+## V
+### MC4R in ordinary children (2021)
+5,724 people in the Bristol children’s cohort. 1 in 337 had a variant that stops MC4R. At age 18 they were on average 18 kg heavier, with BMI 4.8 higher. So it is common, and the effect is large but varies.
+### Less heart disease than expected (2025)
+People with MC4R loss had lower cholesterol and triglycerides than others of the same weight. In UK Biobank they had less heart disease, once weight was allowed for.
+### Setmelanotide
+| Study | People | Result at about 1 year |
+| Two trials, age 6 up (2020) | 10 POMC, 11 LEPR | At least 10% weight loss in 80% and 45% |
+| VENTURE, age 2 to 5 (2025) | 7 POMC or LEPR, 5 Bardet-Biedl | BMI fell 26% and 10% |
+| Paris clinic, adults (2025) | 17 | 20% loss from highest weight |
+None of these had a comparison group for the full year. The maker paid for the first two. Skin darkening is almost universal.
+### Tirzepatide in MC4R (2025)
+In a large trial, 32 of 2,291 people had harmful MC4R variants. Those on the drug lost 18% of weight, against 20% in others. The maker ran it. It shows that the drug works without MC4R.
+### Protective variants (2019)
+Some MC4R variants raise its signal, and carriers are thinner. The gene works like a dial.
+## X
+### Sum 1: two copies of MC4R loss
+Carriers are 1 in 337. Chance that both parents carry it: 1/337 × 1/337 = 1 in 113,569. Each child then has a 1 in 4 chance: about 1 in 450,000 births. Related parents raise this a lot.
+### Sum 2: MC4R in one parent
+Each child has a 1 in 2 chance of the variant. If 60% of those with it have obesity as adults (example figure), then the risk from this gene is 30%. Add the family’s shared genes and habits. Do not say “will be obese”.
+### Sum 3: LEPR
+Parents are first cousins with one affected child. Next child: 1 in 4. Test siblings, thin ones too, if they are babies.
+## D
+| Condition | Difference |
+| <a href="#ref-prader-willi-syndrome">Prader-Willi syndrome</a> | Floppy, poor feeding first |
+| <a href="#ref-bardet-biedl-syndrome">Bardet-Biedl syndrome</a> | Digits, eyes, kidneys |
+| Alström syndrome | Jerky eyes, heart, hearing |
+| <a href="#ref-pseudohypoparathyroidism-and-albright-osteodystrophy">GNAS disease</a> | Short fingers, TSH, PTH |
+| <a href="#ref-smith-magenis-syndrome">Smith-Magenis syndrome</a> | Sleep turned round; self-harm |
+| <a href="#ref-cohen-syndrome">Cohen syndrome</a> | Low neutrophils; eyes |
+| <a href="#ref-16p11-2-deletion-and-duplication">16p11.2 deletion</a> | Speech delay; autism |
+| Cushing syndrome | Weight up, height stops |
+| Hypothalamic tumour | Sudden onset, headache, thirst |
+## N
+- MC4R: hunger is worst in childhood and eases with age. Puberty and fertility are normal.
+- LEP: remarkable response to leptin.
+- LEPR, POMC, PCSK1: very severe without treatment.
+- Weight brings type 2 diabetes, sleep apnoea, fatty liver and joint pain.
+## M
+### For everyone
+A family food plan, regular meals, locked food if needed, sleep and activity. Write to school and, if involved, to social care. State that the cause is biological. Wrongful blame has led to child protection cases.
+### By gene
+| Gene | Treatment |
+| LEP | Metreleptin, daily injection |
+| POMC, PCSK1, LEPR | Setmelanotide (NICE HST21) |
+| Bardet-Biedl | Setmelanotide (NICE HST36, 2026) |
+| MC4R | Usual weight drugs; surgery can work |
+| POMC | Hydrocortisone too |
+### Setmelanotide in the UK, December 2026
+- Licensed from age 2 for POMC, PCSK1 and LEPR disease and for Bardet-Biedl syndrome.
+- NICE HST21 covers POMC, PCSK1 and LEPR disease. Check the age limit in the current text.
+- HST36 replaced HST31 in November 2026. It now lets adults with Bardet-Biedl syndrome start, not only children aged 6 to 17.
+- It is also licensed for obesity after damage to the hypothalamus, from age 4. In a randomised trial of 120 people, BMI fell 16.5% and rose 3.3% with placebo. NICE was still deciding when checked.
+- Two harmful copies must be proven, in the same gene, on opposite chromosomes. A single variant or one of unknown meaning is not enough.
+### Watch
+Skin colour and moles before and during treatment, mood, nausea, and long erections.
+## G
+- MC4R: 1 in 2 for each child, with variable effect. Two copies: more severe.
+- LEP, LEPR, POMC, PCSK1: 1 in 4. Test parents and siblings.
+- Single variants in POMC or PCSK1 are common and may add a little weight. Do not call them the diagnosis.
+- Testing a well, thin sibling for MC4R: discuss with care. It may help early habits, or cause worry.
+## P
+- Women with MC4R obesity: early glucose test and anaesthetic review. High BMI alone does not need 5 mg folic acid. NICE (NG247, 2025) advises 400 micrograms unless there is another reason.
+- Weight drugs should be stopped before pregnancy.
+- Recessive disease: CVS or PGT-M. Check cortisol and glucose at birth if POMC.
+## Q
+? A boy of 3 has BMI +4.5 SD, red hair in a dark-haired family, and low glucose at birth. What test is urgent?
+= Morning cortisol and ACTH, for POMC deficiency. Then R149.
+? R149 shows one MC4R variant that stops function. Mother asks for setmelanotide.
+= It acts through MC4R and is not licensed for this. Other weight drugs work well.
+? The report shows one PCSK1 variant. Is this the cause?
+= No. Two are needed for the severe disease.
+? Social services ask if the parents are to blame. What do you write?
+= State the gene result and that strong hunger is part of it. Give the support plan.
+## W
+- Do not wait for a “failed diet” before testing a very heavy toddler.
+- Do not use R149 for a child with clear syndromic signs. Think R27, array or the specific test.
+- Short and heavy is a hormone problem until proved otherwise.
+## S
+GOOS study, Cambridge. Obesity UK. Contact.
+## R
+- [Wade 2021: MC4R in a UK birth cohort](https://doi.org/10.1038/s41591-021-01349-y)
+- [Clément 2020: setmelanotide trials](https://doi.org/10.1016/S2213-8587%2820%2930364-8)
+- [Argente 2025: children aged 2 to 5](https://doi.org/10.1016/S2213-8587%2824%2900273-0)
+- [Bhatnagar 2025: tirzepatide and MC4R](https://doi.org/10.1038/s41591-025-03913-2)
+- [Zorn 2025: MC4R, lipids and heart risk](https://doi.org/10.1038/s41591-025-03976-1)
+- [NICE HST36](https://www.nice.org.uk/guidance/hst36)
+
+@hypopituitarism
+## K
+- One or more pituitary hormones are missing. It may be there at birth, or build up over years.
+- Newborn clues: low glucose, long jaundice, a very small penis, and a midline defect.
+- Lack of cortisol can kill. Treat that first, before thyroxine.
+- MRI helps to point to the gene: thin stalk, small gland, bright spot in the wrong place.
+- A gene is found in about 1 in 10.
+- R159 needs at least two missing hormones, starting in the newborn period or in childhood.
+- Hormones can fail later. Keep checking for life.
+## B
+Often quoted as about 1 in 4,000 to 1 in 10,000 births. Most cases are single in the family.
+## T
+### How the gland forms
+The front part grows up from the roof of the mouth. The back part grows down from the brain. Genes switch on in order. Early genes affect eyes, brain and midline too. Late genes affect only the gland.
+### Genes and clues
+| Gene | Inheritance | Clue |
+| PROP1 | Recessive | GH, TSH, LH, FSH; late cortisol lack; gland may look large at first |
+| POU1F1 | Recessive or dominant | GH, TSH, prolactin; LH and FSH normal |
+| LHX3 | Recessive | Stiff neck; hearing loss |
+| LHX4 | Dominant, variable | Small gland; Chiari |
+| HESX1 | Either | Optic nerves; midline |
+| GLI2 | Dominant, variable | Extra digits; thin stalk |
+| SOX2, OTX2 | Dominant, often new | Very small or absent eyes |
+| SOX3 | X-linked | Boys; growth hormone lack |
+| TBX19 | Recessive | ACTH only; newborn crisis |
+| IGSF1 | X-linked | Low TSH; large testes |
+| RNPC3 | Recessive | GH and prolactin low; early ovary failure |
+## H
+- Birth: breech, difficult, low glucose, jaundice, fits.
+- Growth from birth. Fast fall in height after 1 year suggests lack of growth hormone.
+- Thirst and heavy nappies (lack of vasopressin).
+- Tired, cold, slow recovery from illness.
+- Eyes, smell, cleft, hearing.
+- Puberty, periods, erections, fertility.
+- Head injury, brain tumour, radiotherapy, meningitis.
+- Related parents; relatives with short height, one front tooth or extra digits.
+## E
+| Look at | Find |
+| Growth | Height well below parents; chubby trunk |
+| Midline | Cleft, single front tooth, close-set eyes, small nose |
+| Eyes | Jerky movement, small eyes, pale optic nerve |
+| Penis | Measure stretched, from the bone. Under 2.5 cm in a term baby is small |
+| Testes | Undescended |
+| Neck | Turns less than normal (LHX3) |
+| Hands and feet | Extra digits or a scar (GLI2) |
+| Skin | Pale; unlike primary adrenal failure |
+## I
+### Hormones
+- Newborn: take blood when glucose is low, for cortisol, growth hormone and insulin. Then free T4 with TSH.
+- LH, FSH and testosterone in a boy at 1 to 3 months, in the natural early surge.
+- Child: IGF-1, cortisol at 8 to 9 am, free T4, prolactin, sodium and urine strength.
+- Stimulation tests in a specialist unit. Glucagon and insulin tests carry risk in small children.
+TSH alone can look normal. Always ask for free T4. The newborn heel-prick test measures TSH, so it misses this.
+### MRI
+Ask for thin slices through the pituitary: size, stalk, bright spot at the back, optic nerves, midline.
+### Genetics
+- R159: 30 genes. It holds PROP1, POU1F1, LHX3, LHX4, HESX1, GLI2, SOX2, SOX3, OTX2, GH1, GHRHR, TBX19, IGSF1, RNPC3, FGFR1, PROKR2 and CHD7.
+- ROBO1 is not on it (it is on R27). EIF2S3, linked with X-linked cases and changing glucose, is on R88.
+- Array, for a child with other signs.
+- One missing hormone: think of R148 (LH and FSH). Ask the lab about growth hormone or ACTH alone.
+## V
+### London cohort (2023)
+1,765 people with or at risk of these conditions. Variants were found in 178 (10%). Genes were chosen by the picture.
+| Gene | Found / tested |
+| GH1 or GHRHR | 51 / 414 |
+| SOX2 | 13 / 59 |
+| POU1F1 | 15 / 139 |
+| LHX3 or LHX4 | 8 / 110 |
+| PROP1 | 17 / 253 |
+| GLI2 | 7 / 106 |
+| HESX1 | 8 / 724 |
+The MRI was abnormal in everyone with PROP1, GLI2, SOX3, HESX1, OTX2 or LHX variants. It was often normal with GH1, GHRHR, POU1F1 and SOX2.
+### GLI2 (2025)
+717 unrelated patients with pituitary failure. Clear GLI2 variants in 17. All had a thin stalk or signs outside the pituitary. 45% were new. Extra digits in 27%; learning or behaviour problems in 38%. Two had Kallmann syndrome. Heart and kidneys were affected in some, so scan them.
+### Overlap with Kallmann syndrome (2012)
+FGFR1, FGF8 or PROKR2 variants in 8% of 103 people with pituitary failure or <a href="#ref-septo-optic-dysplasia">septo-optic dysplasia</a>.
+## X
+### Sum 1: a recessive gene
+Two PROP1 variants: brother or sister risk is 1 in 4. A child’s risk is low unless the partner is a carrier. With a carrier rate of 1 in 200 (example), it is 1/200 × 1/2 = 1 in 400.
+### Sum 2: GLI2 with low penetrance
+Father carries the variant and is well. Each child has a 1 in 2 chance of it. If 40% of carriers get pituitary disease (example figure), risk is 0.5 × 0.4 = 20%.
+### Sum 3: no gene found
+The parents are not related. Before testing, use a family figure of 3%. R159 is normal and finds perhaps 60% of recessive causes (example). The risk drops a little, but not to nil. Say “low, about 2 to 3 in 100”, and offer an early check of any new baby.
+## D
+| Condition | Difference |
+| <a href="#ref-septo-optic-dysplasia">Septo-optic dysplasia</a> | Small optic nerves; missing midline |
+| <a href="#ref-holoprosencephaly">Holoprosencephaly</a> | Brain not split; GLI2, SHH |
+| <a href="#ref-kallmann-syndrome">Kallmann syndrome</a> | LH and FSH only; no smell |
+| <a href="#ref-charge-syndrome">CHARGE syndrome</a> | Ears, coloboma, choanae |
+| Tumour, such as craniopharyngioma | Headache, sight loss, later onset |
+| <a href="#ref-prader-willi-syndrome">Prader-Willi syndrome</a> | Floppy; growth hormone and LH low |
+| Primary adrenal failure | Dark skin; ACTH high |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Palate, heart, calcium |
+## N
+With treatment, most have a normal life. Untreated low glucose or cortisol lack can harm the brain or kill. New losses can appear over decades. In PROP1 disease, cortisol may fail in the 20s to 40s or later.
+## M
+### The order matters
+Hydrocortisone first. Thyroxine speeds up the loss of cortisol, and can bring on a crisis if given alone.
+### Each hormone
+| Missing | Treatment |
+| ACTH | Hydrocortisone, sick-day rules, injection kit, steroid card |
+| TSH | Thyroxine; follow free T4, not TSH |
+| Growth hormone | Daily or weekly injection; adult review at end of growth |
+| LH and FSH | Short testosterone course for a small penis in infancy; sex hormones at puberty; FSH and hCG for fertility |
+| Vasopressin | Desmopressin; watch sodium |
+Hydrocortisone can unmask lack of vasopressin. Watch for new thirst.
+### Follow-up
+Growth clinic every 3 to 6 months. In adults, yearly blood tests with cortisol, bone density and heart risk. Eye review if optic nerves are small. Plan the move to adult care with care.
+## G
+- Work out the inheritance from the gene, not from the family tree alone.
+- Dominant genes here (GLI2, LHX4, OTX2, HESX1, FGFR1) often skip people. A well parent may carry the variant.
+- Test both parents. Examine them: hands, teeth, smell, height.
+- One variant in a gene such as PROKR2 is common in healthy people. Take care before calling it the cause.
+- Offer brothers and sisters a growth check and a morning cortisol, even with no gene.
+## P
+- Scans may show a midline brain defect, cleft, small penis or extra digits.
+- CVS or PGT-M if the variant is clear.
+- At birth: glucose checks, then cortisol and free T4 in the first days. Have hydrocortisone at hand.
+- A mother with the condition: raise hydrocortisone late in pregnancy and in labour; adjust thyroxine by free T4.
+## Q
+? A baby boy has glucose 1.1, a penis of 1.5 cm and long jaundice. The heel-prick test is normal. What do you do?
+= Take cortisol, growth hormone and free T4, then give hydrocortisone. A normal TSH screen does not rule this out.
+? Why not start thyroxine first?
+= It can set off an adrenal crisis.
+? A woman with PROP1 disease has had normal cortisol for years. Can you stop testing?
+= No. ACTH may fail late.
+? A child has a thin stalk and a scar from a removed extra finger. Which gene?
+= GLI2. Check heart, kidneys and both parents.
+## W
+- “Normal TSH” is not a thyroid test here.
+- Do not call the MRI normal without thin slices through the pituitary.
+- Do not order R159 for one missing hormone without a talk with the lab.
+## S
+The Pituitary Foundation. Child Growth Foundation.
+## R
+- [Gregory 2023: 1,765 people in London](https://doi.org/10.1016/j.gim.2023.100881)
+- [Aouchiche 2025: GLI2](https://doi.org/10.1093/ejendo/lvaf015)
+- [Akin 2022: RNPC3](https://doi.org/10.1016/j.gim.2021.09.019)
+- [Raivio 2012: shared genes with Kallmann syndrome](https://doi.org/10.1210/jc.2011-2938)
+- [Dayno 2026: newborns](https://doi.org/10.1542/neo.27-4-002)
+- [GeneReviews: PROP1](https://www.ncbi.nlm.nih.gov/books/NBK1347/)
+
+@kallmann-syndrome
+## K
+- Puberty does not come, because the brain does not send its signal (GnRH). In Kallmann syndrome the sense of smell is missing too.
+- With normal smell it is called congenital hypogonadotropic hypogonadism (CHH). The two are one spectrum.
+- Clues in a baby boy: very small penis and undescended testes.
+- Other clues: mirror movements, one kidney, cleft, missing teeth, deafness.
+- A gene is found in about 1 in 3. FGFR1 and ANOS1 lead.
+- Treatment brings puberty, and most can have children.
+- About 1 in 10 men recover later, so test again off treatment.
+## B
+Often quoted as about 1 in 8,000 males and 1 in 40,000 females. Women are under-diagnosed. About half of all people with CHH have no sense of smell.
+## T
+### A shared journey
+GnRH nerve cells start in the nose of the embryo. They travel along the smell nerves into the hypothalamus. If the path fails, both smell and puberty are lost.
+### Genes
+| Gene | Inheritance | Clue |
+| ANOS1 (KAL1) | X-linked | One kidney; mirror movements; small testes from birth |
+| FGFR1 | Dominant, variable | Cleft, missing teeth, split hand |
+| FGF8 | Dominant, variable | As FGFR1 |
+| CHD7 | Dominant | Ears, balance, coloboma |
+| SOX10 | Dominant | Deafness; pale patches |
+| PROK2, PROKR2 | One or two copies | Sleep; often other genes too |
+| GNRHR, KISS1R, TAC3, TACR3 | Two copies | Smell is normal |
+In a few families, variants in two genes add up. This is called oligogenic disease.
+## H
+- Smell: can you smell coffee, burnt toast, gas? Many have never noticed the lack.
+- Puberty: first signs, voice, shaving, periods. Did it start and stop?
+- As a baby: testis operations, small penis.
+- Cleft, missing adult teeth, hearing, balance.
+- Clumsy hands: one copies the other.
+- Family: late puberty, no smell, no children, one kidney, cleft.
+- Weight loss, heavy exercise, long illness, opioids, steroids.
+## E
+| Sign | How to check |
+| Testis size | Compare with beads (orchidometer). Under 4 ml means no puberty |
+| Arm span | Longer than height by over 5 cm: growth plates closed late |
+| Smell | Use a smell kit. Asking is not enough |
+| Mirror movements | Ask him to tap one thumb and finger. The other hand copies |
+| Mouth | Cleft, notch in the uvula, missing teeth |
+| Ears and eyes | Cup-shaped ears; coloboma; test hearing |
+| Hands and feet | Missing or joined digits (FGFR1) |
+| Skin and hair | Pale patches or white forelock (SOX10) |
+| Breast stage | Record the Tanner stage |
+## I
+### Hormones
+- Morning testosterone or oestradiol: low. LH and FSH: low or “normal”, when they should be high.
+- Prolactin, free T4 with TSH, cortisol, IGF-1 and iron studies, to rule out pituitary disease and <a href="#ref-haemochromatosis-hfe">haemochromatosis</a>.
+- Inhibin B: a very low level points to CHH rather than simple delay.
+- Chromosomes if LH and FSH are high (<a href="#ref-klinefelter-syndrome">Klinefelter</a> or <a href="#ref-turner-syndrome">Turner syndrome</a>).
+### Scans
+MRI of pituitary and olfactory bulbs. Kidney ultrasound. Bone density. Hearing test.
+### Genetics
+- R148. It holds ANOS1, FGFR1, FGF8, CHD7, SOX10, SOX11, PROK2, PROKR2, GNRHR, KISS1R, TAC3, TACR3, GNRH1, IL17RD, WDR11, FEZF1, NDNF, LEP and LEPR.
+- SEMA3A is not on R148 (it is on R27). SMCHD1 is on R27 and R82. NR0B1 is on R150.
+- Array, if there is learning disability, short stature or <a href="#ref-x-linked-ichthyosis">scaly skin</a>. A deletion at Xp22.3 can take ANOS1 and STS together.
+## V
+### How often is a gene found? (2022)
+522 people with Kallmann syndrome in several studies. An answer in 31%, but from 17% to 72% by centre.
+| Gene | Share |
+| FGFR1 | 9.8% |
+| ANOS1 | 7.5% |
+| PROKR2 | 6.1% |
+| CHD7 | 5.4% |
+| Two or more genes | 2.1% |
+### New and mosaic variants (2020)
+60 trios. 10 (17%) had a new variant. Three of these ten were mosaic: only some of the cells had it. So look at the read ratio.
+### Recovery (2026)
+Review of 31 papers: about 10% of men recover. It happened in men with and without smell, and only after testosterone had been normal on treatment. Testes that grow while on testosterone are the clue. GNRHR variants make it more likely. ANOS1 almost rules it out. It may not last.
+## X
+### Sum 1: ANOS1
+The mother of an affected man is a carrier. Each brother: 1 in 2. His sons: nil. All his daughters are carriers. This matters now, as treatment lets him have children.
+### Sum 2: FGFR1
+The child of an affected parent has a 1 in 2 chance of the variant. If 80% of those with it have some sign (example figure), risk is 0.5 × 0.8 = 40%. Signs may be only lack of smell or a missing tooth.
+### Sum 3: a mosaic father-to-be
+He has FGFR1 in 30% of blood reads. A variant in all cells would show 50%. So about 60% of blood cells carry it. The risk to a child lies between nil and 1 in 2, and blood cannot tell you. Offer sperm testing if the lab can do it, or a prenatal test.
+### Sum 4: no gene found
+Without a family history, the risk to a child is low but not nil. Offer to check a baby boy’s penis and testes at birth, and hormones at 1 to 3 months.
+## D
+| Condition | Difference |
+| Late but normal puberty | Family history; smell normal; testes start to grow; inhibin B higher |
+| <a href="#ref-charge-syndrome">CHARGE syndrome</a> | Ears, balance, heart, coloboma |
+| <a href="#ref-hypopituitarism">Hypopituitarism</a> | Other hormones low |
+| <a href="#ref-x-linked-adrenal-hypoplasia">X-linked adrenal hypoplasia</a> | Adrenal failure |
+| <a href="#ref-klinefelter-syndrome">Klinefelter syndrome</a> | LH and FSH high |
+| Low weight, heavy exercise, illness | Improves when the cause is treated |
+| <a href="#ref-bardet-biedl-syndrome">Bardet-Biedl syndrome</a> | Eyes, digits, kidneys |
+| Prolactin tumour or craniopharyngioma | MRI; headache; sight |
+## N
+Life span is normal. Without treatment there are weak bones, low energy, low mood and infertility. Late diagnosis harms confidence and relationships. Many people say this was the worst part.
+## M
+### Baby boy
+Check LH, FSH and testosterone at 1 to 3 months. Specialists may give a short course of testosterone or of FSH and LH. Bring testes down by 12 months.
+### Teenager
+- Boys: testosterone, low dose first, raised over about two years.
+- Girls: oestrogen patches, low dose first. Add progesterone later.
+- Some centres use FSH before or with hCG, to grow the testes. Long-term benefit is still being studied.
+### Fertility
+| Person | Treatment | Outcome |
+| Man | hCG, with FSH | Sperm in most, over 6 to 24 months. Harder if testes were very small or undescended |
+| Man or woman | GnRH by pump | Works well; few centres |
+| Woman | FSH with LH, or pump | Good results |
+Testosterone alone does not bring fertility. It is not a contraceptive either, as some recover.
+### Always
+- Pause treatment now and then to look for recovery.
+- Bone density, vitamin D, mood, sexual health.
+- Safety without smell: smoke and gas alarms, and food dates.
+- ANOS1: kidney scan. CHD7: hearing, balance canals, heart.
+## G
+- Give risks by gene. If no gene is found, draw the tree with care and ask about smell and late puberty.
+- Penetrance is variable. The same variant may give full disease, no smell alone, or nothing.
+- One variant in a “recessive” gene may not be enough. Ask what else was found.
+- Explain that treatment can bypass infertility, and so pass the variant on.
+- Peer support helps. Offer it on the first visit.
+## P
+- CVS or PGT-M is possible, but few ask.
+- CHD7: a child could have full CHARGE syndrome, even if the parent has only Kallmann syndrome. Discuss this before pregnancy, and offer detailed scans.
+- FGFR1: look for cleft and limb defects.
+## Q
+? A boy of 15 has testes of 2 ml, had surgery for undescended testes, and cannot smell. Is it simple delay?
+= Unlikely. Undescended testes and no smell point to Kallmann syndrome. Send hormones, MRI and R148.
+? A man has a CHD7 variant and only Kallmann syndrome. What do you say about children?
+= 1 in 2 will inherit it, and a child may have full CHARGE syndrome.
+? His testes have grown from 4 to 10 ml on testosterone. What does it mean?
+= Recovery. Stop treatment and test again. He may be fertile.
+? R148 shows one PROKR2 variant, also in his well father. Is it the answer?
+= Not by itself. It may add to risk. Keep looking.
+## W
+- Do not accept “my smell is fine”. Test it.
+- Do not tell a teenager to wait and see for years. Look for the red flags.
+- Do not forget the kidneys.
+## S
+Kallmann syndrome patient groups online. The Pituitary Foundation. RoCHHeS (European network).
+## R
+- [Boehm 2015: European consensus](https://doi.org/10.1038/nrendo.2015.112)
+- [Young 2019: clinical management](https://doi.org/10.1210/er.2018-00116)
+- [Patil 2022: genes in 522 people](https://doi.org/10.1111/cen.14822)
+- [Dwyer 2026: recovery](https://doi.org/10.1210/clinem/dgaf610)
+- [Acierno 2020: mosaic variants](https://doi.org/10.1038/s41436-020-0896-0)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

@@ -2482,7 +2482,7 @@ D Meckel-Gruber syndrome, amniotic bands, Walker-Warburg syndrome (encephalocele
 N Anencephaly is lethal. Open spina bifida: hydrocephalus needing a shunt in up to 80%, lower limb weakness by level, and bladder and bowel problems. Most have normal or near normal learning. Encephalocele outcome depends on brain content.
 M Fetal surgery before 26 weeks in selected cases reduces shunts and may improve walking. • Closure within 48 hours of birth. • Kidney and bladder protection for life. • Orthopaedics, skin care and continence. • Latex precautions. • Tethered cord review.
 G One affected child: about 3 to 4% (2 to 3% in low-prevalence areas). Two: about 10%. An affected parent: about 3 to 4%. Second-degree relative: about 1%. Folic acid lowers recurrence by about 70%. UK law has required folic acid in non-wholemeal wheat flour since 13 December 2026, but tablets are still needed.
-P Folic acid 5 mg from before conception to 12 weeks if there is a previous affected pregnancy, personal or family history, diabetes, epilepsy drugs, sickle cell disease or high body weight. 400 micrograms for others. Detailed scan at 16 to 20 weeks.
+P Folic acid 5 mg from before conception to 12 weeks if there is a previous affected pregnancy, personal or family history, diabetes, epilepsy drugs, or sickle cell disease. 400 micrograms for others, including those with a high BMI alone (NICE NG247, 2025). Detailed scan at 16 to 20 weeks.
 S Shine.
 
 @hypochondroplasia
@@ -3134,10 +3134,10 @@ P Tell families early that a baby’s genital appearance may not show chromosoma
 S dsdfamilies.
 
 @seckel-syndrome
-B Faults in centrosomes and the DNA damage response limit cell number from early fetal life. Genes include ATR, RBBP8, CENPJ, CEP152 and CEP63. PCNT causes MOPD II, a related and commoner condition.
+B Faults in centrosomes and the DNA damage response limit cell number from early fetal life. Genes include ATR, RBBP8, CENPJ, CEP152 and CEP63 (CEP63 is on R27, not R88). PCNT causes MOPD II, a related and commoner condition.
 H Very low birthweight, feeding, development, bruising, strokes. • Related parents.
 E Head smaller than height would suggest, receding forehead and chin, beaked nose, large eyes, curved little fingers and missing earlobes.
-I R88 or R453. • Chromosome breakage and blood count. • MRI with vessel imaging in MOPD II. • Skeletal X-ray. • Glucose and lipids (insulin resistance).
+I R88 (R453 needs a normal head size, so does not fit). • Chromosome breakage and blood count. • MRI with vessel imaging in MOPD II. • Skeletal X-ray. • Glucose and lipids (insulin resistance).
 D MOPD I (RNU4ATAC) and II, Meier-Gorlin syndrome (small ears, absent kneecaps), Nijmegen and LIG4 syndromes, Fanconi anaemia, Bloom syndrome and primary microcephaly.
 N Adult height is about 100 to 130 cm. Learning disability is moderate to severe in Seckel syndrome but mild in MOPD II, where strokes and aneurysms are the main danger. Marrow failure is rare in proven cases.
 M Feeding and development support. • MOPD II: brain vessel imaging at diagnosis and every 12 to 18 months, plus blood pressure and glucose. • Limit X-rays if DNA repair is affected. • Dental care.
@@ -3149,16 +3149,16 @@ S Contact, Walking With Giants Foundation.
 B FGD1 guides skeletal growth through CDC42. About 1 in 25,000 to 100,000 males are affected. Only about 20 to 25% with the clinical label have a variant, so the diagnosis is often made too freely.
 H Short stature from 1 to 3 years, hernias, attention, teeth, joint pain. • Similar men on the mother’s side.
 E Widow’s peak, wide-set eyes, droopy lids, long philtrum, crease under the lower lip, short broad hands with webbing, fingers bent at the middle joint and overextended, scrotal fold, broad feet.
-I R27. • Hand and neck X-ray. • Eye examination and dental review.
+I R27. • Hand X-ray, and neck X-ray before any anaesthetic. • Eye examination and dental review.
 D Noonan syndrome, Robinow syndrome, Teebi hypertelorism (SPECC1L), Opitz G/BBB syndrome, fetal alcohol spectrum disorder and SHOX deficiency.
-N Final height is usually about 160 to 170 cm with late puberty. Learning is usually normal, with ADHD in some. The face becomes less typical with age.
+N Many catch up to a low-normal adult height, with late puberty. Learning disability is rare, but ADHD and specific learning problems are common. The face becomes less typical with age.
 M Surgery for hernia and testes. • Eye and dental care. • Growth review; growth hormone may help modestly. • Learning support.
 G X-linked. Sons of a carrier: 1 in 2. All daughters of an affected man carry it. Carriers may be short with a widow’s peak. Mostly inherited, so test mothers.
 P Not usually requested.
 S Child Growth Foundation, Unique.
 
 @acth-resistance
-B The adrenal cannot respond to ACTH. MC2R and MRAP cause about 45%. NNT and TXNRD2 add oxidative stress. AAAS causes triple A syndrome. MCM4 is found in Irish Travellers.
+B The adrenal cannot respond to ACTH. MC2R and MRAP cause about 45%. NNT and TXNRD2 add oxidative stress. AAAS causes triple A syndrome. MCM4 is found in Irish Travellers. MCM4 is on R15, and TXNRD2 is on no panel, so R150 does not cover them.
 H Low glucose, fits, infections, darkening skin, tall growth. • No tears, swallowing trouble, unsteadiness (AAAS). • Unexplained infant deaths; related parents.
 E Pigment, height (often tall in MC2R), blood pressure, tears, reflexes, tongue, thick palms.
 I Morning cortisol, ACTH, renin, sodium, potassium. • Synacthen test. • R150. • Schirmer tear test and barium swallow for triple A.
@@ -3200,7 +3200,7 @@ E Height (tall in MC4R), head size, hair colour, development, digits, eyes, bloo
 I R149 for severe obesity starting before 5. • Leptin, insulin, cortisol, thyroid. • Array for 16p11.2 (SH2B1). • Methylation if Prader-Willi signs.
 D Prader-Willi, Bardet-Biedl, Alström, Cohen and Smith-Magenis syndromes, pseudohypoparathyroidism, SIM1 and BDNF disorders, Cushing syndrome and hypothalamic tumour.
 N MC4R: less marked hunger with age, normal puberty. LEP: responds dramatically to replacement. LEPR: high adult disability. Family blame is common and unfair.
-M Metreleptin for LEP deficiency. • Setmelanotide for LEPR, POMC and PCSK1 disease under NICE criteria. • GLP-1 drugs may help MC4R. • Steroid replacement in POMC disease. • Tell school and social care that the cause is biological.
+M Metreleptin for LEP deficiency. • Setmelanotide for LEPR, POMC and PCSK1 disease (NICE HST21). It is licensed from age 2. • GLP-1 drugs may help MC4R. • Steroid replacement in POMC disease. • Tell school and social care that the cause is biological.
 G MC4R: 1 in 2, codominant with incomplete penetrance. Others: 1 in 4. Test siblings.
 P Plan for gestational diabetes. Test at-risk newborns with recessive disease.
 S Obesity UK, GOOS study, Cambridge.
@@ -3209,7 +3209,7 @@ S Obesity UK, GOOS study, Cambridge.
 B The pituitary fails to form or loses hormones. Inborn disease affects about 1 in 4,000 to 10,000. A gene is found in about 10 to 15%, more in families. PROP1 is the commonest in many populations.
 H Newborn low glucose, jaundice, breech or difficult birth, growth, thirst, puberty, sight. • Relatives; related parents.
 E Growth chart, midface, single front tooth, cleft, eyes, small penis, undescended testes, neck movement (LHX3) and digits.
-I Cortisol, free T4 with TSH, IGF-1, prolactin, LH, FSH, sodium. • Stimulation tests. • MRI: small gland, thin stalk, bright spot in the wrong place. • R159.
+I Cortisol, free T4 with TSH, IGF-1, prolactin, LH, FSH, sodium. • Stimulation tests. • MRI: small gland, thin stalk, bright spot in the wrong place. • R159, if two or more hormones are missing.
 D Septo-optic dysplasia, tumour, head injury, radiation, Kallmann syndrome, GH1 deficiency, GLI2 (extra digits), PITX2 and OTX2 disease, and ROBO1.
 N Hormones may be lost over years, so keep checking. PROP1 can cause a temporary enlarged gland and late cortisol lack. Outlook is good with treatment.
 M Hydrocortisone first, then thyroxine. • Growth hormone. • Sex steroids at puberty. • Desmopressin for thirst. • Emergency steroid plan.
@@ -3223,11 +3223,11 @@ H No puberty by 14 (boys) or 13 (girls), smell since birth, undescended testes, 
 E Testis volume, penis size, breast stage, arm span, mirror movements, digits, palate, ears, eyes and colour vision.
 I Low LH, FSH and sex hormones; other pituitary tests normal. • Smell test. • MRI of olfactory bulbs and pituitary. • Kidney scan. • R148. • Bone density and hearing.
 D Constitutional delay, pituitary tumour, Klinefelter syndrome, CHARGE, X-linked adrenal hypoplasia, eating disorder and chronic illness.
-N Needs treatment to enter puberty. About 10 to 20% recover hormone function later, so pause treatment at times. Life span is normal.
+N Needs treatment to enter puberty. About 10% of men recover hormone function later (older reviews say up to 20%), so pause treatment at times. Life span is normal.
 M Testosterone or oestrogen, built up slowly. • Gonadotrophins or pump GnRH for fertility. • Bone, mood and psychosexual support. • CHD7: check heart, hearing and semicircular canals.
 G ANOS1: X-linked, sons of a carrier 1 in 2. FGFR1, CHD7: 1 in 2, variable penetrance. PROKR2, TACR3, GNRHR: often recessive. Successful treatment means the variant may be passed on.
 P Fertility treatment works for most. Give babies a check for testes and penis size, as early treatment may help.
-S Kallmann Syndrome support group UK, The Pituitary Foundation.
+S The Pituitary Foundation, and Kallmann patient groups online.
 
 @congenital-hypothyroidism
 B About 1 in 2,000 to 3,000 UK babies are affected. Failure of the gland to form or move accounts for most, and faults in hormone making for the rest (TPO, DUOX2, TG, SLC5A5, SLC26A4, IYD).

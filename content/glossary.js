@@ -505,6 +505,22 @@ mini-puberty = a rise in sex hormones in the first months of life. It is a good 
 dihydrotestosterone; DHT = a strong form of testosterone that shapes the male outer genitals before birth.
 undescended testis; undescended testes = a testis that has not moved down into the scrotum.
 ovotesticular = having both ovary and testis tissue.
+primordial dwarfism = very small size that starts before birth and lasts for life. It is a medical term, and some families prefer other words.
+centrosome = the hub in a cell that pulls the chromosomes apart when the cell divides.
+shawl scrotum = a fold of scrotal skin that meets above the penis, like a scarf.
+widow’s peak = a point of hair in the middle of the forehead.
+Synacthen test = a test that gives man-made ACTH and measures how much cortisol the adrenal makes.
+alacrima = having no tears, often noticed when a baby cries.
+renin = a kidney hormone. A high level is a sign that the body is short of salt.
+mineralocorticoid = a hormone, such as aldosterone, that keeps salt in the body.
+glucocorticoid = a hormone, such as cortisol, that supports glucose, blood pressure and the response to illness.
+hormone resistance = the hormone is made, but the body cannot respond to it.
+leptin = a hormone made by fat. It tells the brain how much energy is stored.
+hyperphagia = very strong hunger that is hard to satisfy.
+olfactory bulb; olfactory bulbs = the part of the brain, just above the nose, that receives smell signals.
+anosmia; anosmic = having no sense of smell. Many people born with it have never noticed.
+inhibin B = a hormone made by the testis and ovary. A very low level in a boy suggests that the testis has not been switched on.
+oligogenic = caused by variants in a few genes acting together.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
