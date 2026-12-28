@@ -11002,7 +11002,7 @@ European C4CMMRD network, Lynch Syndrome UK, Children’s Cancer and Leukaemia G
 - Biallelic pathogenic variants give a very high risk of colorectal cancer without colonoscopy.
 - Colorectal cancer can occur with few or no polyps.
 - A heterozygous pathogenic variant: a small increase in risk, with no extra screening.
-- UKCGG: offer testing to the partner, with full gene sequencing.
+- UKCGG: offer full gene sequencing to the partner of a person with two variants, but not routinely to the partner of a person with one.
 ## B
 About 1 to 2% of people of European ancestry carry one variant [@McVeigh 2024]. Estimates of how many have two run from 1 in 20,000 to 1 in 40,000 [@GeneReviews]. The condition is probably under-recognised: a carrier rate of 1 in 50 would predict 1 in 10,000. Biallelic variants explain about 0.7% of colorectal cancer [@GeneReviews].
 ## T
@@ -11014,6 +11014,9 @@ Oxygen damages guanine. The damaged base (8-oxoG) pairs wrongly with adenine. MU
 | p.Gly396Asp | G382D | Milder |
 | p.Glu480* | E466X | Commoner with Indian (Gujarati) heritage |
 | p.Pro405Leu | P391L | Dutch families |
+| c.934-2A>G | – | East Asian, mainly Japanese |
+| p.Glu480del | – | Italian families |
+| p.Glu410GlyfsTer43 | – | Spanish, Portuguese and North African families [@McVeigh 2024] |
 Test the whole gene, not only the two common variants.
 ## H
 - Number of adenomas in life, age, and type. Ask for reports.
@@ -11066,7 +11069,7 @@ A 2026 UK study found a 1.4-fold colorectal cancer risk [@Sherwood 2026]. The tu
 Adenomas usually number 10 to a few hundred, from the 30s to 50s. Cancer before 30 is rare. Many cancers are on the right side, and more than one may be present. Survival after colorectal cancer is better than in sporadic disease. With good surveillance, cancer is mostly preventable.
 ## M
 ### Bowel
-- Colonoscopy yearly from 18 to 20 (UK). Longer gaps are used when few polyps are found, by specialist decision.
+- Colonoscopy yearly from 18 to 20 [@Monahan 2020]. The 2024 UKCGG paper says “biannual” when citing this guideline, but the guideline itself says yearly. Longer gaps are used when few polyps are found, by specialist decision.
 - Remove polyps by endoscopy when possible.
 - Surgery: colectomy with ileorectal join in most. Rectum removal if there are many rectal polyps.
 - After surgery: check the rectum or pouch yearly.
@@ -11079,9 +11082,9 @@ Not proven in this condition. Discuss it case by case.
 Follow family history. Do not offer extra screening for the variant alone.
 ## G
 - Offer testing to brothers and sisters first.
-- Offer the partner full MUTYH sequencing, whatever their ancestry. If this cannot be done, offer full testing to the adult children.
+- Two variants: offer the partner full MUTYH sequencing, whatever their ancestry. If the other parent is not available, full testing can be offered directly to the children [@McVeigh 2024].
 - Children: predictive testing at about 18, when screening starts.
-- A person with one variant: explain the small risk, reassure, and do not test their partner unless there is relatedness, polyposis or early colorectal cancer in the partner’s family.
+- A person with one variant: explain the small risk, reassure, and do not test their partner unless they are related, or there is a personal or family history of polyposis or colorectal cancer [@McVeigh 2024].
 - Avoid the word “carrier” without saying what it means.
 - Write to relatives in plain terms: “this runs across a generation, not down it”.
 - When a person with two variants has young children, record a date to revisit testing at 18, unless the partner’s result settles it first.
@@ -11542,6 +11545,7 @@ Likely with several skin leiomyomas, one proven by biopsy. Suspect with a single
 - Tumour: loss of FH stain, or positive 2SC stain. FH stain can look normal with some missense variants, so 2SC adds value.
 - MRI of kidneys with contrast and thin slices. Ultrasound misses small lesions.
 - Uncertain variant: FH enzyme activity in cells, in expert centres.
+- Fibroid histology: prominent orangeophilic nucleoli with a perinuclear halo.
 - FH-deficient fibroid under a microscope: 30 of 2,060 women (1.4%) in one screening study [@GeneReviews]. Most are not inherited, but offer germline testing by criteria.
 ## V
 There is no reliable link between most HLRCC variants and the number of lesions. Severity varies in one family. A mother may have only fibroids, while her son has cutaneous nodules or renal cancer. So ask about all three organs in every relative. Two pathogenic variants cause fumarase deficiency: hypotonia, seizures, cerebral malformation and early death.
@@ -11552,6 +11556,12 @@ There is no reliable link between most HLRCC variants and the number of lesions.
 | Large US health system, 2026 (111 people in the HLRCC group) | 7% (95% CI 2 to 15) [@Hoffman 2026] |
 | Recessive-only variants, same study | 2.6% (0 to 7), similar to usual risk [@Hoffman 2026] |
 Risk before 25 was negligible in that study, though childhood cases are reported.
+### Other lesions (UKCGG)
+| Lesion | Lifetime risk | Mean age |
+| Renal cancer | 15 to 20% | Early 40s |
+| Cutaneous leiomyomas | 45 to 80% | 30s |
+| Uterine fibroids | 40 to 60% | 30s [@UKCGG FH] |
+A raised risk of cutaneous or uterine leiomyosarcoma has been reported in families but is not established [@UKCGG FH].
 ### Fibroids: review of 410 women (2026)
 | Feature | Result |
 | Mean age at diagnosis | 32 |
@@ -11573,20 +11583,22 @@ Child 1 in 2. If both parents carry FH variants: 1 in 4 for fumarase deficiency.
 Cutaneous nodules start in the 20s and increase. Fibroids start 10 years earlier than usual. Renal cancer is mostly single, at about 40, and can metastasise from tumours under 1 cm. Parathyroid adenoma and phaeochromocytoma occur in a few.
 ## M
 ### Kidney
-- MRI yearly from about 10 to 75 (UKCGG). The 2026 US data question the need in children. Follow UK advice until it changes.
+- MRI yearly from 10 to 75, with 3 mm slices and immediate review of any abnormality [@UKCGG FH]. The 2026 US data question the need in children. Follow UK advice until it changes.
 - Any solid lesion: remove promptly with a wide margin. Do not wait for 3 cm. NICE NG256 treats HLRCC as a higher-risk syndrome, with more frequent imaging and wider surgery.
 - Spread: bevacizumab with erlotinib gives good response rates. Discuss immunotherapy in a specialist centre.
 ### Fibroids
-- Yearly review from about 20. Offer ultrasound for symptoms.
+- Consider yearly gynaecology review and ultrasound from 20 [@UKCGG FH].
 - Hormone treatment, myomectomy or hysterectomy.
 - Ask the pathologist for FH and 2SC stains.
 ### Skin
 Removal, laser or freezing. For pain: avoid cold; nifedipine, gabapentin or a nerve block may help.
+### Phaeochromocytoma and paraganglioma
+Routine surveillance is not advised. Teach the symptoms and investigate early [@UKCGG FH].
 ### Smoking
 Stop.
 ## G
 - Dominant, 1 in 2, with varied penetrance.
-- Predictive testing: by 8 to 10, when imaging starts, or later after discussion of the new data.
+- Predictive testing: from around 10, when imaging starts [@UKCGG FH], or later after discussion of the new data.
 - Chance finding on a panel: check the variant’s group before giving HLRCC advice.
 - Recessive-only carrier: no cancer surveillance. Offer partner testing if related, or if they wish.
 - Tell women that knowing early may protect fertility choices.
@@ -12301,7 +12313,7 @@ New missense variants in the active site cause Kury-Isidor syndrome: development
 | Sign | How to look |
 | BAP1-inactivated moles | Skin-coloured to pink-brown domes, 2 to 10 mm, smooth, from the teens. May number 1 to over 50 |
 | Skin cancers | Full skin check |
-| Nails | Long red or white streak with a lifted tip in several nails (onychopapilloma): reported as a clue |
+| Nails | Long red or white streak with a lifted tip in several nails (onychopapilloma): seen in 39 of 47 carriers (83%) in one study [@Lebensohn 2024] |
 | Eyes | Needs dilated slit lamp and retinal view |
 | Chest and abdomen | Fluid, mass |
 ## C
@@ -12327,6 +12339,15 @@ Consider testing when a person has two or more of the core tumours, or one core 
 | Lung cancer [@Lamure 2026] | Uncertain | 10% (7 to 56%) |
 | Breast cancer [@Lamure 2026] | Uncertain | 59% (19 to 92%) |
 The French study had 26 families and 90 carriers. The ranges are so wide that these figures should not change practice alone. The breast result needs confirmation before adding screening.
+UKCGG gives an overall lifetime cancer risk of up to 85%, but says this may be too high because of how families were found [@UKCGG BAP1].
+### Age at diagnosis (UKCGG)
+| Cancer | Mean | Range |
+| Mesothelioma | 50s to 60s | 40 to 70 |
+| Uveal melanoma | 50s | 15 to 80 |
+| Skin melanoma | 40s to 50s | 20 to 80 |
+| Renal cancer | Early 40s | 35 to 70 [@UKCGG BAP1] |
+### Meningioma
+UKCGG does not list meningioma as a core tumour. In a 2026 US series, 16 of 237 carriers (6.8%) had one, and 8 of 13 with pathology were grade 2 or 3 [@Ramsey 2026]. The authors suggest craniospinal imaging, but UK guidance does not include it.
 ### How to say it
 “Many carriers develop a linked cancer, but we do not know the exact number. We offer checks for those where early finding may help.”
 ## D
@@ -12343,10 +12364,10 @@ Moles appear first, often in the teens or 20s. Uveal melanoma occurs at about 50
 ## M
 ### Surveillance (European advice with UK experts, 2023)
 | Site | Plan |
-| Eyes | Yearly dilated examination by an ophthalmologist from about 16 to 18 |
+| Eyes | Yearly dilated examination from 16 to 18, by an ocular oncologist or an ophthalmologist with expertise in uveal melanoma [@UKCGG BAP1] |
 | Skin | Yearly review from about 18 to 20, with photographs |
-| Kidney | Yearly imaging from about 30, MRI preferred |
-| Mesothelioma | No proven screening. Ask about dyspnoea, abdominal distension and pain |
+| Kidney | Yearly imaging from 30, MRI preferred. Use MRI, not ultrasound, to follow a known lesion [@UKCGG BAP1] |
+| Mesothelioma | Only in a research study: chest X-ray and MRI have not been shown to find it early [@UKCGG BAP1]. Ask about dyspnoea, abdominal distension and pain |
 | Breast | National programme and family history, until risk is clearer |
 Evidence that surveillance saves lives is limited. Say so.
 ### Avoid
@@ -12355,7 +12376,7 @@ Asbestos (including home renovation), welding without eye protection, sunbeds, s
 Remove changing moles, not all. Uveal melanoma: plaque, proton beam or eye removal in one of the national centres. Tebentafusp prolongs life in metastatic disease for people with HLA-A*02:01. Kidney: treat promptly, as BAP1 tumours can be high grade.
 ## G
 - Autosomal dominant, 1 in 2.
-- Predictive testing from about 16, when ophthalmic surveillance begin.
+- Predictive testing from about 16, when ophthalmic surveillance begins.
 - Give the older and newer figures, and say why they differ.
 - Take an asbestos history, as compensation may apply even when a variant is found.
 - Think about work: builders, welders, plumbers and electricians.
@@ -12382,6 +12403,8 @@ Remove changing moles, not all. Uveal melanoma: plaque, proton beam or eye remov
 ## S
 OcuMel UK, Mesothelioma UK, Melanoma UK.
 ## R
+- [Lebensohn 2024: nail changes in BAP1 carriers](https://doi.org/10.1001/jamadermatol.2024.1804)
+- [Ramsey 2026: meningioma in BAP1 carriers](https://doi.org/10.1007/s11060-026-05445-2)
 - [Lamure 2026: corrected risk estimates](https://doi.org/10.1016/j.gim.2026.102780)
 - [Lalloo 2023: European guideline](https://doi.org/10.1038/s41431-023-01448-z)
 - [GeneReviews: BAP1 tumour predisposition](https://www.ncbi.nlm.nih.gov/books/NBK390611/)
@@ -12392,7 +12415,7 @@ OcuMel UK, Mesothelioma UK, Melanoma UK.
 @dicer1-syndrome
 ## K
 - A lung tumour in babies, goitre in girls, and ovarian tumours in teens point to DICER1.
-- Most carriers stay well: about 5% have cancer by 10 and 16% by 50.
+- Most carriers stay well: about 5% have a DICER1-related tumour by 10 and 16 to 20% by 50 [@UKCGG DICER1][@Golmard 2026].
 - Test at-risk babies at birth, because pleuropulmonary blastoma (PPB) starts early.
 - A pulmonary cyst in a baby may be a tumour, not a benign malformation.
 - Each tumour has a second, very specific change in the gene.
@@ -12424,7 +12447,7 @@ Mosaic hotspot variants cause more severe disease, often with several tumours in
 - R364, with dosage and splice review.
 - Tumour DNA: a hotspot plus a second change suggests the syndrome, or a purely tumour event. Always test blood.
 - If blood is clear and disease is severe, test other tissues for mosaicism.
-- Chest X-ray at birth. A planned low-dose CT at 3 to 6 months finds small cysts.
+- Chest X-ray at birth. A low-dose CT may be considered in the first year [@UKCGG DICER1].
 - Kidney and pelvic ultrasound; thyroid ultrasound from 8.
 ## V
 Loss-of-function type and position do not predict the tumour. Germline missense variants outside the hotspots are often uncertain. Hotspot variants in the germline (new or mosaic) are severe.
@@ -12433,9 +12456,11 @@ Loss-of-function type and position do not predict the tumour. Germline missense 
 | Age | Any cancer, French study 2026 (170 relatives) |
 | 10 | 4.8% (2 to 9%) [@Golmard 2026] |
 | 50 | 15.8% (9 to 25%) [@Golmard 2026] |
-An earlier US study gave about 5% by 10 and 19% by 50.
+An earlier US study of 102 relatives gave 5.3% by 10 and 19.3% by 50 (26.5% in females, 10.2% in males) [@Stewart 2019]. UKCGG quotes about 5% and 20% [@UKCGG DICER1].
 ### Thyroid
-About a third of women and an eighth of men have goitre or thyroid surgery by 20. By 40 it is three quarters of women and one in six men. Thyroid cancer is less common, usually well behaved.
+By 40, 75% of women and 17% of men have multinodular goitre or thyroid surgery. Thyroid cancer is about 16 times more common than usual (95% CI 4.3 to 41) [@Khan 2017], but is usually well differentiated.
+### Other tumours
+Cumulative risk, including index cases: cystic nephroma about 7% by 6, and ovarian Sertoli-Leydig tumour about 7% by 60. About 95% of Sertoli-Leydig tumours are diagnosed before 40 [@Bakhuizen 2021].
 ### Yield of testing
 In the same French centre, 16% of 584 people tested because of suspicious tumours had an inherited variant. Another 5% had changes in the tumour only [@Golmard 2026].
 ### PPB types
@@ -12454,15 +12479,22 @@ In the same French centre, 16% of 584 people tested because of suspicious tumour
 - SMARCA4: small cell ovarian cancer.
 - DGCR8 disease: goitre and schwannomas.
 ## N
-PPB is a disease of the first 7 years. Type I can shrink, or grow into type II or III. Cystic nephroma peaks before 4. Ovarian Sertoli-Leydig tumour peaks at 10 to 25. Goitre builds up through the teens. After 40, new problems are uncommon. The 2026 study added a rare brain tumour of infancy and testicular Sertoli cell tumour to the list, and schwannoma as a possible addition.
+Almost all clinically relevant PPB presents in the first 6 years [@UKCGG DICER1]. Type I can shrink, or grow into type II or III. Cystic nephroma peaks before 4. Ovarian Sertoli-Leydig tumour peaks at 10 to 25. Goitre builds up through the teens. After 40, new problems are uncommon. The 2026 study added a rare brain tumour of infancy and testicular Sertoli cell tumour to the list, and schwannoma as a possible addition.
 ## M
-### Core surveillance (European, with CanGene-CanVar)
+### Core surveillance (UKCGG 2024)
 | Check | When |
-| Clinical review | Birth to 20, yearly |
-| Chest X-ray | Every 6 months from birth to 6 |
-| Renal ultrasound | Every 6 months from birth to 6 |
-| Thyroid ultrasound | Every 3 years from 8 to 40 |
-Some programmes add a chest CT in the first year, and again at 2.5 to 3 years, and pelvic ultrasound in girls. Explain the options, radiation and sedation. Check the 2024 UKCGG guideline for present UK ages.
+| Clinical review | Yearly from birth to 20: paediatric oncology to 8, then usually endocrinology |
+| Fetal ultrasound | Third trimester, if the fetus carries the variant or is at 1 in 2 risk |
+| Chest X-ray | Every 6 months from birth to 6. CT if suspicious |
+| Low-dose chest CT | May be considered in the first year and at 2.5 to 3 years |
+| Abdominal ultrasound | Every 6 months from birth to 6 |
+| Thyroid ultrasound | Every 3 years from 8 to 40, if the baseline shows no suspicious nodule |
+| Ovaries, 8 to 40 | Mainly clinical review. Yearly surveillance can be considered after discussing benefits and harms |
+| Diagnosed after 6 | Consider one chest X-ray and one abdominal ultrasound |
+| Diagnosed at 40 to 50 | One thyroid ultrasound can be done [@UKCGG DICER1] |
+Explain radiation and sedation. Ultrasound has not been shown to find early ovarian tumours. Routine ophthalmoscopy is not advised, as ciliary body tumours are hard to see early; teach the symptoms instead [@UKCGG DICER1].
+### Imaging features that suggest PPB
+Pneumothorax, more than one separate cystic lesion, a large unilocular cyst over 2 cm, thick or irregular septa, or a pleural effusion [@UKCGG DICER1].
 ### Pulmonary cysts
 Discuss any cyst in a carrier with a specialist surgeon. Early removal of type I PPB can prevent type II and III.
 ### Thyroid
@@ -12470,14 +12502,15 @@ Follow usual nodule rules. Avoid overtreatment.
 ### Teach
 Give a symptom card: cough and dyspnoea in a toddler, abdominal mass, voice change, periods stopping, eye or nose signs.
 ## G
-- Autosomal dominant with moderate penetrance: 1 in 2. About 80% are inherited, often from a well parent.
+- Autosomal dominant with moderate penetrance: 1 in 2. About 80% are inherited, often from a well parent [@?].
 - Test babies at or soon after birth. A negative result avoids months of scans.
-- Test brothers and sisters under 7 promptly.
+- Test brothers and sisters aged 6 or under promptly.
 - Adult carriers: reassure, offer thyroid checks to 40, and discuss children.
 - Avoid the phrase “cancer gene” without the numbers: most carriers never have cancer.
 ## P
 - Offer a third trimester scan for large pulmonary cysts. Plan birth in a unit with neonatal care if any are seen.
 - Prenatal testing is possible. Some prefer testing on cord blood.
+- Monitor thyroid function in pregnancy [@UKCGG DICER1].
 - Hormonal symptoms or a pelvic mass in pregnancy: think of a Sertoli-Leydig tumour.
 ## Q
 ? A baby has a pulmonary cyst found at 20 weeks. Her mother had her thyroid removed at 17. What do you suspect?
@@ -12487,7 +12520,7 @@ Give a symptom card: cough and dyspnoea in a toddler, abdominal mass, voice chan
 ? A well carrier of 35 is pregnant. What do you plan?
 = Discuss prenatal or cord blood testing, a third trimester lung scan, and a newborn chest X-ray.
 ? A boy of 9 tests positive after his sister’s PPB. Does he need chest X-rays?
-= No. PPB risk is very low after 7. Start thyroid ultrasound from 8 and give symptom advice.
+= No. PPB is rare after 6. If this is his first assessment, consider one baseline chest X-ray and abdominal ultrasound. Start thyroid ultrasound from 8 and give symptom advice.
 ? A tumour shows only a DICER1 hotspot change. Is it inherited?
 = Not proven. Test blood. If clear, consider mosaicism when the picture is severe.
 ## W
@@ -12497,12 +12530,17 @@ Give a symptom card: cough and dyspnoea in a toddler, abdominal mass, voice chan
 ## S
 International PPB/DICER1 Registry, Children’s Cancer and Leukaemia Group.
 ## R
+- [Khan 2017: goitre and thyroid cancer](https://doi.org/10.1210/jc.2016-2954)
+- [Stewart 2019: tumour risk in relatives](https://doi.org/10.1200/JCO.2018.78.4678)
+- [UKCGG DICER1 guideline, 2024](https://www.ukcgg.org/media/12633/ukcgg_dicer1_guideline_v1_26012024.pdf)
 - [Kim 2019: how common in cancer](https://doi.org/10.1002/mgg3.555)
 - [Salvador 2025: how common](https://doi.org/10.1016/j.gim.2025.101385)
 - [Messinger 2015: 350 cases of pleuropulmonary blastoma](https://doi.org/10.1002/cncr.29032)
 - [Golmard 2026: refined tumour risks](https://doi.org/10.1016/j.ejca.2026.117765)
 - [Bakhuizen 2021: European surveillance advice](https://doi.org/10.1007/s10689-021-00264-y)
 - [GeneReviews: DICER1 tumour predisposition](https://www.ncbi.nlm.nih.gov/books/NBK196157/)
+## F
+2026-12-28
 
 @wt1-disorders-and-wilms-tumour
 ## K

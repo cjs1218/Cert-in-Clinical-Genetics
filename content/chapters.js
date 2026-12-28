@@ -441,9 +441,9 @@ H Painful cutaneous nodules, worse in the cold. • Menorrhagia, fibroids or hys
 E Firm skin-coloured or brown papules on trunk and limbs, often in clusters or a band.
 I R365 or R224. • Biopsy of skin or uterine lesions; loss of FH staining or 2SC positivity helps. • Distinguish pathogenic variants for recessive disease only.
 D Sporadic fibroids, other renal cancer syndromes, and Birt-Hogg-Dube syndrome.
-N Skin leiomyomas appear at a mean of about 25 to 30. Fibroids affect most women, in the 20s and 30s. Renal cancer risk is about 15 to 21% in families and may be lower otherwise. It is often a single, fast-growing tumour that metastasises when small.
+N UKCGG lifetime risks: cutaneous leiomyomas 45 to 80% and fibroids 40 to 60%, both at a mean age in the 30s, and renal cancer 15 to 20%, at a mean in the early 40s (2 to 4% before 20). Renal risk may be lower outside clinic families. It is often a single, fast-growing tumour that metastasises when small.
 M Yearly renal MRI with thin slices from 10 to 75. • Remove any solid lesion promptly with wide margins, not by watchful waiting. • Consider yearly gynaecology review and ultrasound from 20. • Pain control for cutaneous nodules.
-G Autosomal dominant, 1 in 2. Two variants cause fumarase deficiency, with severe cerebral disease: 1 in 4 if both parents are carriers. Test children by about 8 to 10.
+G Autosomal dominant, 1 in 2. Two variants cause fumarase deficiency, with severe cerebral disease: 1 in 4 if both parents are carriers. Test children from around 10, when MRI starts.
 P Discuss fertility early because of fibroids. Consider partner testing for recurrent disease risk or related parents.
 S HLRCC family groups through Renal Cancer UK.
 
@@ -525,9 +525,9 @@ H Uveal melanoma, mesothelioma (with or without asbestos), skin melanoma, renal 
 E Pink or tan dome-shaped papules (BAP1-inactivated melanocytic tumours), moles and skin cancers.
 I R422. • Loss of nuclear BAP1 staining in tumours, though this is common as an acquired change in mesothelioma and uveal melanoma.
 D CDKN2A disease, POT1, MITF, VHL and sporadic tumours.
-N Up to 85% of known carriers develop a linked cancer. Uveal melanoma affects about 25 to 30%, at a mean age near 50 and with a poorer outcome. Mesothelioma affects about 20%, is more often peritoneal, and may survive longer than sporadic disease. Skin melanoma and renal cancer each affect about 10%.
+N Up to 85% of known carriers develop a linked cancer, which is likely an overestimate. Uveal melanoma affects about 25%, at a mean age near 50 and with a poorer outcome. Mesothelioma affects about 20%, is more often peritoneal, and may survive longer than sporadic disease. Skin melanoma affects about 20% and renal cancer 5 to 10%.
 M Dilated ophthalmic examination yearly from 16 to 18. • Dermatology review yearly from 18 to 20 with photography. • Renal imaging yearly from 30, MRI preferred. • Avoid asbestos, arc welding without protection, and smoking. • No proven mesothelioma screening outside research.
-G Autosomal dominant, 1 in 2. Predictive testing from about 16, when ophthalmic surveillance start.
+G Autosomal dominant, 1 in 2. Predictive testing from about 16 to 18, when ophthalmic surveillance starts.
 P No specific pregnancy risk. PGT may be considered.
 S OcuMel UK, Mesothelioma UK.
 
@@ -537,7 +537,7 @@ H Pulmonary cysts or pneumothorax in infancy, childhood goitre, early virilisati
 E Thyroid, chest, abdomen, signs of excess androgens, and head circumference (often large).
 I R364. • Chest X-ray, with CT if abnormal or for a planned infant baseline. • Pelvic ultrasound with symptoms. • GLOW syndrome, a mosaic form with overgrowth, needs tissue testing.
 D CPAM, PTEN disease, hereditary Wilms tumour, familial goitre and Li-Fraumeni syndrome.
-N Pleuropulmonary blastoma (PPB) is the most serious tumour. Type I (cystic) appears before 2 and can become types II and III (solid), with worse survival. Risk falls sharply after 7. About a third of women and an eighth of men have goitre or thyroid surgery by 20, rising with age. Overall cancer risk is about 5% by 10 and 20% by 50 in non-index carriers.
+N Pleuropulmonary blastoma (PPB) is the most serious tumour. Type I (cystic) appears before 2 and can become types II and III (solid), with worse survival. Almost all present by 6. By 40, 75% of women and 17% of men have goitre or thyroid surgery. Overall tumour risk is about 5% by 10 and 20% by 50 in non-index carriers.
 M Chest X-ray every 6 months from birth to 6; consider low-dose CT in the first year and at 2.5 to 3 years. • Abdominal ultrasound every 6 months to 6. • Thyroid ultrasound every 3 years from 8 to 40. • Yearly review to 20, with teaching about hormonal symptoms. Pelvic ultrasound can be individualised.
 G Autosomal dominant with low penetrance, 1 in 2. About 80% are inherited. Test at-risk babies at or soon after birth because PPB starts early.
 P Third trimester scan for pulmonary cysts in an at-risk pregnancy. Prenatal testing is possible.
