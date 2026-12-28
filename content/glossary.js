@@ -774,6 +774,14 @@ foot drop = weakness in lifting the front of the foot, so that the toes catch wh
 fasciculation; fasciculations = a brief flicker under the skin caused by a few muscle fibres firing.
 pseudoexon = a stretch of intron that the cell wrongly reads as an exon.
 clozapine = a drug for schizophrenia that is used when others have not worked.
+drusen = yellow deposits under the retina, a sign of macular degeneration.
+achromatopsia = absent or very poor cone function from birth, with little colour, poor sight and light sensitivity.
+photophobia = discomfort or pain in the eyes in ordinary daylight.
+enlarged vestibular aqueduct = a widened bony channel of the inner ear that is linked with sudden drops in hearing.
+cochlear implant = a device placed in the inner ear that sends sound signals straight to the hearing nerve.
+Dutch lipid score = a points score for familial hypercholesterolaemia from cholesterol, signs and family history.
+naloxone = a drug that quickly reverses an opioid overdose.
+mania = a period of very high or irritable mood with little sleep and risky behaviour.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

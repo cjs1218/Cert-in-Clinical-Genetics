@@ -44089,4 +44089,994 @@ Rethink Mental Illness. Mind. Max Appeal (22q11.2). Unique.
 - [Kirov 2014: penetrance](https://doi.org/10.1016/j.biopsych.2013.07.022)
 - [Lawrence 2016: concerns about testing](https://doi.org/10.1080/23294515.2015.1084553)
 - [22q11.2 deletion, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1523/)
+
+@bipolar-disorder-and-depression
+## K
+- Both conditions are common, run in families, and are caused by many genes together with life events.
+- Bipolar disorder is much more heritable than depression.
+- There is no genetic test for either. Polygenic scores are not used in NHS care.
+- Risk overlaps: relatives of a person with bipolar disorder also have more schizophrenia and depression.
+- The weeks after birth are the most dangerous time for a woman with bipolar disorder. Plan before conception.
+- Valproate must not be used in pregnancy, and has strict rules for everybody under 55.
+- Look for a rare cause when mood change comes with movement, liver, kidney, learning or skin signs.
+## B
+Bipolar disorder affects about 1 to 2% of people, usually starting between 15 and 30. Type 1 has full mania; type 2 has milder highs with deep lows. Depression affects about 1 in 6 people at some time, and women twice as often as men. In 9 million Swedes, a full sibling of a person with bipolar disorder had about eight times the usual risk, and a half-sibling two to four times.
+## T
+### How much is genetic?
+| Condition | Heritability | Source |
+| Bipolar | 59% | Swedish families |
+| Bipolar | 60 to 85% | Twin studies |
+| Depression | 37% | Twin studies |
+| Schizophrenia | 64 to 80% | Families, twins |
+Heritability describes differences in a population. It does not say what will happen to one person.
+### Shared roots
+In the Swedish study, 63% of the overlap between bipolar disorder and schizophrenia was due to genes that act in both. Labels in a family tree may therefore differ from person to person.
+### Rare changes
+Large deletions and duplications play a smaller part than in schizophrenia. 22q11.2 deletion and 16p11.2 duplication are linked to mood disorders, but most carriers have other problems too.
+## H
+- Age at first low or high, number of episodes, hospital stays.
+- Highs: less sleep, fast talk, spending, risk, big plans. Ask a relative too.
+- Mood after childbirth, in the person and her mother and sisters.
+- Steroids, thyroid disease, stimulants, alcohol.
+- Learning, seizures, movement, kidney or liver disease, skin.
+- Suicide attempts, and suicide in relatives. Ask directly and kindly.
+- Which relatives respond to lithium? (Response may run in families.)
+- What is the real question: children, my own risk, or blame?
+## E
+| Look for | How | Suggests |
+| Thyroid | Neck, pulse, tremor | Over- or under-active |
+| Face, skin | Round face, wide purple marks | Cushing syndrome |
+| Movement | Fingers, gait, tongue | Huntington disease |
+| Eyes | Slit lamp | Wilson disease |
+| Reflexes, thinking | Slow, brisk | CADASIL, leukodystrophy |
+| Skin, nails | Greasy bumps, notched nails | Darier disease (ATP2A2) |
+| Heart, palate, voice | Scars, nasal speech | 22q11.2 deletion |
+| Hearing, sugar, sight | Tests | Wolfram, m.3243A>G |
+| Tremor, thirst | Ask | Lithium effect |
+## I
+- Thyroid, calcium, glucose, kidney function, B12, HIV if relevant.
+- MRI if onset is after 50, there are neurological signs, or the pattern is unusual.
+### Genetic tests
+- No NHS test for bipolar disorder or depression alone.
+- R28 microarray if there are features of a chromosomal cause.
+- R68 for Huntington disease when movement signs or a family history are present.
+- R337 for CADASIL and R458 for dementia, only if their own criteria are met.
+- Drug response genes (CYP2D6, CYP2C19) affect levels of some antidepressants. Routine testing is not standard in the NHS.
+## V
+| Picture | Think of |
+| Depression, clumsy, irritable, father in care at 50 | Huntington disease |
+| Migraine with aura, mood change, white matter change | CADASIL |
+| Mood change, tremor, abnormal liver tests | Wilson disease |
+| Low mood, diabetes, deafness, short | m.3243A>G |
+| Mood attacks with belly pain | Porphyria |
+| Greasy skin bumps in a dominant family | Darier disease |
+| Severe mood swings, diabetes, optic atrophy | Wolfram syndrome |
+| New mania at 60 | Scan, drugs, dementia |
+## X
+### Sum 1: usually quoted risks of bipolar disorder
+| Affected relative | Lifetime risk |
+| None | 1 to 2% |
+| Parent or sibling | 5 to 10% |
+| Both parents | 25 to 40% or more |
+| Identical twin | 40 to 70% |
+### Sum 2: depression in relatives of a person with depression
+Odds about 2.8 times the usual. If the background is 15%, odds are 0.18. Multiply by 2.8 = 0.49, a risk of about 33%. Repeated episodes in the relative raise it further.
+### Sum 3: a child of one parent with bipolar disorder
+About 5 to 10% for bipolar disorder, and about double the usual risk of depression. So 9 in 10 will not have bipolar disorder.
+### Sum 4: relapse after birth
+In a review of 5,700 deliveries, 35% of women at high risk relapsed. For women with bipolar disorder: 23% with preventive medicine in pregnancy and 66% without. The groups were not randomised, so the gap may be partly due to other differences.
+## D
+- Thyroid disease, Cushing syndrome, steroids.
+- Borderline personality disorder, ADHD, trauma.
+- Schizophrenia, schizoaffective disorder.
+- Dementia, especially frontotemporal.
+- Stroke, multiple sclerosis, epilepsy.
+- Grief, which is not an illness.
+## N
+Most people have several episodes. Between them many are well, but low-level symptoms are common. Lithium lowers relapse and suicide. Suicide risk is highest early in the illness and soon after leaving hospital. Physical health is worse than average, so heart and weight checks matter.
+## M
+- Bipolar disorder: lithium first for many; also quetiapine, olanzapine, lamotrigine. Talking therapy and regular sleep.
+- Lithium: check levels, kidney, thyroid and calcium. Avoid dehydration and anti-inflammatory drugs.
+- Valproate: UK rules say that it should not be started in anyone under 55 unless two specialists agree that nothing else will do. Girls and women who could become pregnant need the Pregnancy Prevention Programme. Men are told about possible risk to children.
+- Depression: therapy, medicine, or both, by severity and choice.
+- Safety plan, with crisis numbers for the person and family.
+- Your role: explain risk, look for rare causes, and link with perinatal mental health.
+## G
+- “Genes set how sensitive the mood system is. They do not write the story.”
+- Many parents feel guilt. Say that this is not caused by poor parenting.
+- Give both frames: 1 in 10 affected, 9 in 10 not.
+- Useful steps for relatives: sleep, avoiding cannabis and heavy drinking, asking for help early.
+- Shop-bought DNA scores should not be used to decide about children or treatment.
+- If a person is low or high at the visit, delay complex risk talk and check safety first.
+## P
+- Refer to perinatal mental health before conception or as soon as pregnant.
+- Valproate: never without specialist review; do not stop suddenly.
+- Lithium: a small rise in heart defects, mostly at higher doses. Weigh this against relapse. See the lithium page.
+- After birth: protect sleep, daily contact in the first two weeks, and a plan to stay with the baby in a mother and baby unit if ill.
+- Previous postpartum psychosis: about 3 in 10 have a severe relapse. Preventive medicine can start straight after birth.
+## Q
+? Heritability of depression in twin studies?
+= About 37%.
+? Risk of bipolar disorder in a child of one affected parent?
+= About 5 to 10%.
+? What does stopping preventive medicine in pregnancy do to relapse after birth?
+= In one review, 66% relapsed without it and 23% with it.
+? Which skin disorder is linked with mood disorder?
+= Darier disease (ATP2A2).
+? Which mood drug has an age rule at 55 in the UK?
+= Valproate.
+## W
+- New confusion, no sleep or odd beliefs in the first weeks after birth: emergency, same day.
+- Suicidal thoughts: ask about a plan and safety, and contact the crisis team today.
+- Vomiting, shaking and unsteadiness on lithium: check the level now.
+## S
+Bipolar UK. Mind. Action on Postpartum Psychosis. Samaritans 116 123.
+## R
+- [Lichtenstein 2009: 9 million Swedes](https://doi.org/10.1016/S0140-6736%2809%2960072-6)
+- [Sullivan 2000: genetics of depression](https://doi.org/10.1176/appi.ajp.157.10.1552)
+- [Wesseloo 2016: relapse after birth](https://doi.org/10.1176/appi.ajp.2015.15010124)
+
+@addictive-behaviour
+## K
+- Addiction is a health condition with genetic and social causes. It is not a weakness of will.
+- About half of the difference in risk between people is genetic; the figure varies by substance.
+- Most children of a parent with addiction do not become dependent.
+- Two alcohol genes have large effects: ALDH2 and ADH1B, mostly in East Asian populations.
+- People who flush after alcohol and still drink have a much higher risk of gullet cancer.
+- There is no predictive test. Do not offer one.
+- In pregnancy, do not stop opioids or heavy alcohol suddenly.
+## B
+Addiction means continued use despite harm, with craving and loss of control. Alcohol and tobacco cause the most deaths in the UK. Genes affect how a drug feels, how fast it is cleared, and how a person handles stress and reward. Adverse childhood experience, poverty, pain and mental illness matter just as much.
+## T
+### Genes with known effects
+| Gene | Effect |
+| ALDH2 (*2) | Slow clearing of acetaldehyde; flushing; less dependence |
+| ADH1B (*2) | Fast alcohol breakdown; less dependence |
+| CHRNA5 | Number of cigarettes smoked |
+| CYP2A6 | Speed of nicotine breakdown |
+| OPRM1 | Small effect on opioid response |
+| CYP2D6 | Codeine and tramadol effect |
+### Cancer of the gullet
+In a review of 18 studies, one ALDH2*2 copy raised the odds about 2.5 times overall and 7 times in heavy drinkers. The drink causes the harm; the gene makes it worse.
+### Genes and home together
+In a Swedish study of 18,115 adopted children, having a birth parent with drug abuse doubled the odds. An adoptive sibling with drug abuse also doubled them. A difficult home did more harm to those with higher genetic risk.
+## H
+- Which substances, how much, how often, how taken. Ask as you would about any symptom.
+- Age at start, periods off, what helped.
+- Withdrawal: shaking, sweating, fits.
+- Trauma, mood, ADHD, pain, sleep.
+- Flushing with alcohol.
+- Children at home; anyone at risk.
+- Family: alcohol, drugs, gambling, liver disease, mental illness.
+- Effect of codeine: none, or too strong?
+- Why ask now? Often the person is pregnant, or worried about a child.
+## E
+| Look for | How | Suggests |
+| Liver | Red palms, spider marks, belly | Alcohol liver disease |
+| Eyes, walk | Eye wobble, wide steps, confusion | Wernicke: treat now |
+| Nerves | Feeling in the feet | Alcohol, B vitamins |
+| Pupils | Pin or wide | Opioid or stimulant |
+| Skin | Injection marks, infection | Blood-borne virus risk |
+| Weight, teeth | Look | Poor nutrition |
+| Face, growth (child) | Eye slits, lip, plot | FASD |
+| Mood, safety | Ask | Suicide risk |
+| Pulse, tremor | Hands out | Withdrawal |
+## I
+- Liver tests, blood count, B vitamins, hepatitis B and C, HIV, as agreed with the person.
+- Liver disease out of proportion to drinking: ferritin and transferrin saturation, alpha-1 antitrypsin, caeruloplasmin, autoimmune tests.
+### Genetic tests
+- None for addiction.
+- R95 for raised iron measures that suggest HFE disease.
+- Alpha-1 antitrypsin level first, then genotype if low.
+- Child with delay after alcohol exposure: microarray (R28) or R27 by the usual criteria. Exposure does not exclude a genetic cause.
+## V
+| Picture | Think of |
+| Flushes with one drink, East Asian ancestry | ALDH2*2 |
+| Liver failure in a light drinker, bronze skin | HFE haemochromatosis |
+| Codeine does nothing | CYP2D6 poor metaboliser |
+| Drowsy on a normal codeine dose | CYP2D6 ultra-rapid |
+| Confused, eye wobble, unsteady | Wernicke encephalopathy |
+| Impulsive, gambling, new at 55 | Frontotemporal dementia |
+| Gambling or shopping after a new tablet | Dopamine agonist |
+| Child, small, smooth lip groove | FASD, or a look-alike |
+## X
+### Sum 1: child of a parent with alcohol dependence
+Usually quoted as three to four times the usual risk. If the background is about 5%, this gives 15 to 20%: at least 8 in 10 will not be dependent.
+### Sum 2: adopted child, birth parent with drug abuse
+Odds doubled. If the background is 3%, the risk is about 6%.
+### Sum 3: ALDH2*2, both parents with one copy
+1 in 4 children have two copies and nearly always avoid alcohol; 1 in 2 have one copy and flush.
+### Sum 4: CYP2D6 and codeine
+About 5 to 10% of white Europeans are poor metabolisers and get little pain relief. A few per cent are ultra-rapid, with risk of overdose.
+## D
+- Dependence on prescribed drugs for pain.
+- Bipolar disorder, ADHD, trauma.
+- Frontotemporal dementia.
+- Drug effects: dopamine agonists.
+- Overactive thyroid, low glucose (shaking, sweating).
+- Inherited metabolic disease with confusion.
+## N
+Relapse is common and is part of recovery, not failure. Many people stop or cut down for good, often after several attempts. Death from overdose is most likely after a break, such as leaving prison or hospital, because tolerance has gone.
+## M
+- Refer to local drug and alcohol services; self-referral is usual.
+- Alcohol: planned withdrawal with medicine when dependent; thiamine; drugs that reduce craving.
+- Opioids: methadone or buprenorphine. Offer a naloxone kit to the person and family.
+- Smoking: nicotine replacement, varenicline or vapes, with support.
+- Treat depression, trauma and pain at the same time.
+- Codeine is not given to children under 12, or to breastfeeding women.
+- Flushers: advise little or no alcohol, no smoking, and prompt review of swallowing trouble.
+- Safeguard children, with the parent as partner where possible.
+## G
+- Use person-first words: “a person with alcohol dependence”.
+- “Genes load the scales. What happens around you matters just as much, and that part can change.”
+- Adopted adults may ask about their birth family. Give broad risk and practical advice, not a verdict.
+- Protective steps for children: delay first use, a steady adult, treatment of ADHD or anxiety.
+- Praise the step of asking. For many, this visit is the first time that a doctor has explained rather than judged.
+- Confidentiality matters. Ask what may be written in letters copied to relatives.
+## P
+- Specialist midwife, no blame. Fear of losing the baby keeps women away.
+- Opioids: stay on methadone or buprenorphine. Sudden stopping risks loss of the pregnancy.
+- Alcohol: no safe level is known. Dependent drinkers need supervised withdrawal.
+- Smoking: carbon monoxide test, nicotine replacement.
+- Tell the newborn team, so that the baby can be watched for withdrawal. See the fetal alcohol and cocaine pages.
+## Q
+? Which gene variant causes flushing?
+= ALDH2*2.
+? How much does it raise gullet cancer odds in heavy drinkers?
+= About seven times.
+? What did the Swedish adoption study show?
+= Both birth family genes and adoptive home affect risk, and they multiply each other.
+? Which gene explains why codeine may not work?
+= CYP2D6.
+? Is there a predictive gene test for addiction?
+= No.
+## W
+- Confusion, eye wobble or unsteadiness: give thiamine and admit.
+- Fits or seeing things after stopping alcohol: emergency.
+- Very sleepy with pinpoint pupils: naloxone and 999.
+## S
+NHS alcohol and drug services. With You. Adfam (families). Nacoa (children of drinkers). NOFASD-UK.
+## R
+- [Kendler 2012: adoption study](https://doi.org/10.1001/archgenpsychiatry.2011.2112)
+- [Yang 2010: ALDH2, ADH1B and gullet cancer](https://doi.org/10.3748/wjg.v16.i33.4210)
+- [Goldman 2005: genetics of addiction](https://doi.org/10.1038/nrg1635)
+
+@age-related-macular-degeneration
+## K
+- The commonest cause of severe sight loss in older people. Side vision is kept.
+- Risk comes from age, smoking and many genes, above all CFH and ARMS2/HTRA1.
+- Dry disease is slow. Wet disease is fast and treatable: straight lines that look bent need urgent review.
+- Onset under 50, or a dominant family, suggests a single gene disorder that looks similar.
+- No routine genetic test. It would not change treatment.
+- Stopping smoking is the best advice for the patient and the family.
+- Beta-carotene supplements raise lung cancer risk in smokers and ex-smokers.
+## B
+Macular degeneration affects about 1 in 20 people over 65 in the UK, and rises steeply after 75. Yellow deposits (drusen) collect under the retina. Later, cells die in patches (geographic atrophy, dry) or new vessels leak (wet). Heritability in twins is about 45 to 70%.
+## T
+### Main pathways
+| Gene | Role | Point |
+| CFH | Calms complement | Drusen; large common effect |
+| ARMS2, HTRA1 | Matrix under retina | Wet disease, bleeding |
+| CFI, C3, C9 | Complement | Rare variants, larger effect |
+| TIMP3 | Matrix | Sorsby dystrophy overlap |
+| MMP9 | Matrix | Wet disease only |
+### The largest study
+In 16,144 patients and 17,832 others, 52 variants at 34 places in the genome were linked to the disease. Wet and dry types share most of them. Very rare coding variants in CFH, CFI and TIMP3 point to those genes as true causes.
+### Same genes, other diseases
+Faults in CFH and CFI also cause atypical haemolytic uraemic syndrome and C3 kidney disease. Ask about kidneys if a rare variant is found.
+## H
+- Blurred centre, trouble with faces and reading. One eye or both?
+- Bent or wavy lines, sudden change: when?
+- Age at onset. Under 50 is unusual.
+- Smoking, blood pressure, heart disease.
+- Night vision trouble, colour vision, glare.
+- Drugs: hydroxychloroquine, pentosan, tamoxifen.
+- Diabetes and deafness (m.3243A>G). Skin or gut bleeding (pseudoxanthoma elasticum).
+- Relatives: age, one or both eyes, injections, registration.
+- Low mood; seeing patterns or people that are not there.
+## E
+| Look for | How | Suggests |
+| Near and far sight | Each eye alone | Centre loss |
+| Grid | Look at the dot, one eye | Bent lines: wet |
+| Drusen | Retinal photograph | Soft, large: AMD |
+| Egg-yolk lesion | Photograph | Best disease |
+| Flecks | Photograph | Stargardt |
+| Drusen in rays from the disc | Photograph | EFEMP1 |
+| Streaks from the disc | Photograph | PXE (ABCC6) |
+| Neck, armpits | Yellow bumps, loose skin | PXE (ABCC6) |
+| Hearing | Ask, test | m.3243A>G, Usher |
+## I
+- OCT scan of the macula: fluid, blood, loss of layers.
+- OCT angiography or dye test if wet disease is likely.
+- Autofluorescence, which shows atrophy and single gene patterns.
+- Electrical tests if the picture is widespread.
+### Genetic tests
+- None for typical late disease.
+- R32 for retinal disease likely to be single gene: young onset, a dominant pattern, or an unusual look.
+- R64 when diabetes and hearing loss are present.
+- Private risk panels do not guide care and are not advised.
+## V
+| Picture | Think of |
+| Age 78, soft drusen, smoker | AMD |
+| Age 40, bleeding at the macula, father the same | TIMP3 (Sorsby) |
+| Age 35, drusen in rays | EFEMP1 (Malattia Leventinese) |
+| Age 25, flecks, centre loss | ABCA4 (Stargardt) |
+| Egg-yolk lesion | BEST1 |
+| Pattern of pigment, 50, dominant | PRPH2 |
+| Streaks, neck skin, leg pain on walking | ABCC6 |
+| Patchy atrophy, deaf, diabetes | m.3243A>G |
+| Patchy loss, bladder drug for years | Pentosan toxicity |
+## X
+### Sum 1: child or sibling of an affected person
+About three times the usual risk. If 5 in 100 people of 65 or over have it, a relative’s risk is about 15 in 100 by later life. Most stay free of it.
+### Sum 2: smoking on top
+Smoking multiplies risk by about two to four. In a relative, stopping may do more than any test.
+### Sum 3: dominant look-alike (TIMP3)
+1 in 2. This is why age at onset must be asked for every relative.
+### Sum 4: one eye already wet
+The second eye is at risk: about 1 in 4 within five years is often quoted. Check the grid weekly.
+## D
+- Single gene macular dystrophies, as above.
+- Central serous retinopathy.
+- Diabetic macular disease, vein blockage.
+- High myopia with new vessels.
+- Macular hole, epiretinal membrane.
+- Optic nerve disease: colour loss, pupil sign.
+## N
+Early disease may never progress. In the AREDS2 trial, about 3 in 10 people at risk reached advanced disease within five years, even while taking supplements. Dry atrophy grows slowly over years. Untreated wet disease can take central sight in weeks to months. Total blindness is rare.
+## M
+- Wet: refer within one working day. Injections into the eye, usually started within 14 days, then at spaced intervals.
+- Dry: no treatment is routine in the NHS. Complement-blocking injections slow the growth of atrophy in trials, but do not improve sight. Check their current status.
+- Supplements (AREDS2 formula) are considered for intermediate disease or when one eye is advanced. Adding lutein and zeaxanthin gave no clear extra benefit, but they are a safer choice than beta-carotene: lung cancer occurred in 2.0% with beta-carotene and 0.9% without.
+- Stop smoking, eat greens and fish, treat blood pressure.
+- Low vision clinic, lighting, phone tools, sight registration.
+- Driving: tell the DVLA if both eyes are affected or the standard is not met.
+## G
+- “You may lose the centre of the picture, but you will keep the edges, and you will find your way around.”
+- Seeing faces or patterns (Charles Bonnet syndrome) is not dementia. Tell people before it happens.
+- Relatives: eye test every one to two years from 40 to 50, and at once if lines bend.
+- A gene result would not change the advice, so testing adds worry without gain.
+- Falls, low mood and loneliness follow sight loss. Ask who helps at home, and offer the Macular Society.
+- Families often ask whether “bad eyes” run in the family. Get the name of the condition from the eye clinic letter, as glaucoma, cataract and macular disease need different advice.
+## P
+Not usually relevant. For a dominant dystrophy such as Sorsby, discuss 1 in 2 risk and reproductive choices if asked.
+## Q
+? Which two gene regions carry most common risk?
+= CFH and ARMS2/HTRA1.
+? What symptom needs urgent referral?
+= Straight lines that look bent, or sudden central loss.
+? Why avoid beta-carotene in smokers?
+= It was linked with more lung cancer.
+? Dominant macular bleeding at 40: which gene?
+= TIMP3.
+? How many genome regions were found in the largest study?
+= 34.
+## W
+- Sudden distortion: macular clinic within one working day.
+- Pain, redness or falling sight after an eye injection: same-day eye casualty.
+- Under 50 with drusen: think single gene.
+## S
+Macular Society. RNIB. Esme’s Umbrella (Charles Bonnet syndrome).
+## R
+- [Fritsche 2016: 34 gene regions](https://doi.org/10.1038/ng.3448)
+- [AREDS2 2013: supplements trial](https://doi.org/10.1001/jama.2013.4997)
+- [van Asten 2018: genes and features](https://doi.org/10.1016/j.ophtha.2017.09.023)
+
+@colour-vision-disorders
+## K
+- Red-green colour deficiency affects 8% of European men and about 0.4% of women. It is X-linked, stable and harmless.
+- Poor sight, light sensitivity and wobbling eyes from birth mean something more: achromatopsia or blue cone monochromacy.
+- Achromatopsia is recessive: CNGA3 and CNGB3 cause up to 90%.
+- Blue cone monochromacy is X-linked: a boy with poor sight, myopia and little colour.
+- New colour loss is never “colour blindness”. Look for optic nerve or macular disease.
+- All daughters of a man with red-green deficiency are carriers. None of his sons get it from him.
+- Tell school and check career rules early.
+## B
+We have three cone types: long (red), medium (green) and short (blue). The red and green genes, OPN1LW and OPN1MW, sit side by side on Xq28 and are nearly identical, so they often swap pieces. In men of Chinese and Japanese origin the rate is 4 to 6.5%. Achromatopsia affects about 1 in 30,000.
+## T
+### Types
+| Type | Gene | Pattern |
+| Red-green | OPN1LW, OPN1MW | X-linked |
+| Blue-yellow (tritan) | OPN1SW | Dominant, rare |
+| Blue cone monochromacy | OPN1LW, OPN1MW, control region | X-linked |
+| Achromatopsia | CNGA3, CNGB3, GNAT2, PDE6C, PDE6H, ATF6 | Recessive |
+### Names
+Protan: red cone. Deutan: green cone. “-anomaly”: shifted. “-anopia”: missing. Deuteranomaly is the commonest, in about 5% of men.
+### Blue cone monochromacy
+Either the shared control region is deleted, or one hybrid gene is left and it carries a second fault such as p.Cys203Arg. Some rare exon 3 combinations are spliced wrongly and give a milder picture with high myopia.
+## H
+- Since birth, or new? One eye or both?
+- Confusion of red with brown, green with orange; blue with purple.
+- Light hurts? Screws up eyes, wears a cap?
+- Better sight at dusk? (Cones are not working.)
+- Eye wobble in the first months.
+- Myopia, night vision.
+- Drugs: ethambutol, digoxin, sildenafil.
+- Mother’s father and brothers. Related parents.
+- Job plans: driver, pilot, electrician, armed forces.
+## E
+| Look for | How | Suggests |
+| Plates | Ishihara, daylight, each eye | Red-green only |
+| Arrangement test | Coloured caps in order | Type and severity |
+| Sight | Letter chart | Normal in red-green |
+| Wobble | Watch at rest | Achromatopsia, BCM |
+| Light | Response to a bright room | Screwing up: cones |
+| Iris, hair | Light shines through | Albinism |
+| Pupil | Swinging torch | Optic nerve disease |
+| Discs, macula | Retinal exam, OCT | Pale disc, macular loss |
+| Refraction | Optician record | High myopia: BCM |
+## I
+- Red-green type with normal sight: plates are enough. No scan or gene test.
+- Poor sight from birth: electroretinogram (cone response absent or tiny, rods normal), OCT, autofluorescence.
+- New loss: urgent eye review, visual field, MRI of optic nerves as needed.
+### Genetic tests
+- R32 for retinal disease likely to be single gene, such as achromatopsia.
+- Ask whether the opsin gene cluster is covered. Standard sequencing reads it poorly, and deletions of the control region are easily missed.
+- Isolated red-green deficiency: not eligible and not needed.
+## V
+| Picture | Think of |
+| Boy confuses red and brown crayons, sees well | Red-green deficiency |
+| Baby, wobble, hates light, 6/60 | CNGB3 or CNGA3 |
+| Boy, 6/24, myopia, uncle the same | Blue cone monochromacy |
+| Teen, fading colour and sight | Cone dystrophy, Stargardt |
+| Fading red in one eye, pain on moving | Optic neuritis |
+| Man of 25, colour then sight, both eyes | LHON |
+| On tuberculosis treatment | Ethambutol |
+| Pale skin, wobble | Albinism |
+| Wobble, good sight, X-linked | FRMD7 |
+## X
+### Sum 1: woman whose father is red-green deficient
+She is a carrier. Sons 1 in 2 affected. Daughters 1 in 2 carriers.
+### Sum 2: affected man and unrelated woman
+About 15% of European women are carriers (2 x 0.08 x 0.92). Risk for a son: 0.15 x 0.5 = about 7%, much the same as for any boy. His own status does not matter for sons.
+### Sum 3: why fewer than expected affected women
+8% squared is 0.64%, but 0.4% are found. A woman with a protan gene on one X and a deutan gene on the other sees normally, because she still has both cone types.
+### Sum 4: achromatopsia
+1 in 4 for siblings. An affected person’s child: carrier rate about 1 in 90, so 1/90 x 1/2 = about 1 in 180.
+## D
+- Optic neuropathy: inherited (OPA1, LHON) or acquired.
+- Cone and cone-rod dystrophy: gets worse.
+- Albinism, FRMD7, congenital stationary night blindness.
+- Leber congenital amaurosis: much worse sight.
+- Cortical colour loss after stroke.
+- Cataract dulls blue.
+## N
+Red-green deficiency never changes. Achromatopsia is mostly stable, with sight at about 6/60, though cones may slowly be lost. Blue cone monochromacy is usually stable, but some develop macular thinning in later life.
+## M
+- Red-green: tell teachers; label crayons; avoid colour-only charts; phone apps. Tinted glasses add contrast but do not restore colour, and are not allowed for work tests.
+- Careers: test before choosing. Rules exist for pilots, train drivers, seafarers and some electrical and armed forces roles. Car driving is allowed.
+- Achromatopsia: dark red-tinted lenses or contacts, hats, large print, seat with back to the window, glasses for refraction, sight registration.
+- Gene therapy: an early trial for CNGA3 in nine adults was safe over three years. Gains were small and mostly not clearly better than in the untreated eye. No product is approved. Ask about trials.
+- Good design helps everyone: symbols as well as colours.
+## G
+- “Your eyes are healthy. You sort some colours into fewer boxes than other people do.”
+- Families find it helpful to see a simulation picture.
+- Avoid the word “blind” with children; say “sees colour differently”.
+- Parents of a baby with achromatopsia fear total blindness. Say early that this is not expected.
+- Carriers of blue cone monochromacy usually see well.
+- Write the exact type in the letter. “Colour blind” in the notes can close or open careers wrongly years later.
+## P
+Prenatal testing is not offered for red-green deficiency. It is technically possible for achromatopsia or blue cone monochromacy with known variants, but is seldom requested. Plan an eye review by three months in at-risk babies.
+## Q
+? What percentage of European men are red-green deficient?
+= About 8%.
+? Which two genes cause most achromatopsia?
+= CNGA3 and CNGB3.
+? A boy has poor sight, myopia, little colour and an affected uncle. Diagnosis?
+= Blue cone monochromacy.
+? Can a man pass red-green deficiency to his son?
+= No, because he gives him his Y.
+? What does new colour loss in one eye suggest?
+= Optic nerve disease.
+## W
+- New colour loss: urgent eye review.
+- Ethambutol with colour change: stop it and call the TB team the same day.
+- A wobble that starts after six months: brain scan.
+## S
+Colour Blind Awareness. Achromatopsia Network. Nystagmus Network. RNIB.
+## R
+- [Birch 2012: how common worldwide](https://doi.org/10.1364/JOSAA.29.000313)
+- [Michalakis 2022: achromatopsia genes and therapy](https://doi.org/10.1007/s40291-021-00565-z)
+- [Reichel 2022: CNGA3 trial at three years](https://doi.org/10.1136/bjophthalmol-2021-319067)
+- [Achromatopsia, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1418/)
+
+@gjb2-connexin-26-deafness
+## K
+- The commonest genetic cause of deafness from birth in many populations.
+- Recessive, non-syndromic: hearing parents, a deaf child, and everything else normal.
+- c.35delG in Europeans, c.235delC in East Asians, p.Val37Ile (mild) in East and South East Asia.
+- Two truncating variants usually mean severe to profound loss. Milder variants mean milder loss.
+- About 1 in 6 cases progress or differ between ears, so keep testing hearing.
+- One variant only is often a chance finding. Check the GJB6 deletions and look for other causes.
+- Many Deaf people do not see deafness as a disease. Ask before you assume.
+## B
+Hearing loss affects 1 in 650 newborns or more. GJB2 explains up to half of recessive non-syndromic deafness in some countries. A 2026 review of 18,968 patients in 24 countries found GJB2 variants in 26%, from 39% in the Middle East to 11% in Africa. The high carrier rate in Europe (about 1 in 50 for c.35delG) is thought to come from an ancient founder, and possibly from Deaf partners choosing each other over generations.
+## T
+### What it does
+Connexin 26 forms channels between support cells of the inner ear. They pass potassium and small molecules. Without them, the hair cells lose their power supply. The balance organ still works.
+### Variants to know
+| Variant | Where | Effect |
+| c.35delG | Europe, Mediterranean | Profound with two copies |
+| c.235delC | East Asia | Severe |
+| c.167delT | Ashkenazi | Severe |
+| p.Trp24Ter | South Asia, Roma | Severe |
+| p.Val37Ile | East Asia | Mild, may progress |
+| p.Met34Thr | Europe | Mild, or no loss |
+| GJB6 deletions | Spain, others | Act as a second hit |
+### Dominant forms
+A few missense variants spoil the whole channel: p.Arg75Trp, p.Asp50Asn. Skin is often involved: thick palms, KID syndrome (keratitis, ichthyosis, deafness), Vohwinkel syndrome, Bart-Pumphrey syndrome.
+## H
+- Newborn hearing screen: passed or not? A pass does not exclude a mild or later loss.
+- Reaction to sound, speech, school. Any change?
+- Walking age: normal here. Late walking suggests Usher type 1 or an inner ear malformation.
+- Pregnancy: infection, CMV. Birth: prematurity, jaundice, gentamicin.
+- Night vision, fainting, goitre, kidney problems, white forelock: signs of a syndrome.
+- Skin of palms and soles.
+- Three generations of hearing; related parents; ancestry.
+- Language used at home, including British Sign Language.
+## E
+| Look for | How | Suggests |
+| Ears | Pits, tags, shape | BOR if present |
+| Neck | Pits, lump | BOR, Pendred |
+| Eyes | Colour, distance between, retina | Waardenburg, Usher |
+| Hair | White streak | Waardenburg |
+| Palate, face | Small jaw, flat face | Stickler |
+| Palms, soles | Thick, honeycomb | Dominant GJB2 |
+| Balance | Stand on one leg, eyes closed | Should be normal |
+| Head size, growth | Plot | CMV |
+| Parents | Hearing test for both | Dominant or mild loss |
+## I
+- Audiogram: usually both ears, flat or sloping, stable.
+- CMV: saliva or urine within 21 days of birth, or the stored newborn blood spot.
+- ECG for severe loss from birth (long QT). Eye review for all.
+- MRI or CT: normal inner ear in most. Needed before a cochlear implant.
+### Genetic tests
+- R67 for confirmed hearing loss in both ears that is likely or possibly single gene. One-sided loss is accepted with syndromic features or a fitting family history.
+- Check that GJB6 deletions (del D13S1830 and others) are included.
+- One GJB2 variant, no second: the person may be a carrier with another cause. Read the whole panel, and check CMV.
+- R65 is for aminoglycoside exposure or planned repeated use.
+## V
+| Picture | Think of |
+| Failed newborn screen, normal baby, hearing parents | GJB2 |
+| Passed screen, mild loss at 4, East Asian family | GJB2 p.Val37Ile |
+| Walks at 20 months, later night blindness | Usher type 1 |
+| Steps down after a head knock | SLC26A4 |
+| Faints, profound loss | KCNQ1, KCNE1 |
+| Absent brainstem response, emissions present | OTOF |
+| Moderate loss, stable, GJB2 negative | STRC |
+| Thick palms, dominant family | Dominant GJB2 |
+| Loss in boys, wide inner ear canal | POU3F4 |
+## X
+### Sum 1: hearing parents, child with two variants
+1 in 4 for each pregnancy.
+### Sum 2: affected person, hearing partner, untested
+Partner’s carrier chance 1 in 50. Risk = 1/50 x 1/2 = 1 in 100. If the partner tests negative on full GJB2 and GJB6 testing, the risk is very low.
+### Sum 3: both parents deaf from GJB2
+All children will be deaf, though the degree may vary with the variants.
+### Sum 4: both deaf, different genes
+All children hear, and are carriers for both. This surprises many couples. Test both before quoting.
+### Sum 5: deaf child, GJB2 and full panel negative, no cause
+Often quoted at about 1 in 10 for a sibling. Give a range, and note that tests improve.
+## D
+- Congenital CMV: the commonest non-genetic cause; may come later and get worse.
+- Usher syndrome type 2, STRC, OTOF, Pendred.
+- Jervell and Lange-Nielsen syndrome.
+- Glue ear, which can be added to nerve loss.
+- Aminoglycoside damage.
+- Prematurity, meningitis, severe jaundice.
+## N
+Most have stable loss. In 1,531 people, two truncating variants gave much worse hearing than two milder ones. Progression, a difference between ears or a scan abnormality was seen in 14 to 19% of cases in a world review. Learning, balance and life span are normal.
+## M
+- Early help: hearing aids within weeks of diagnosis, and a Teacher of the Deaf.
+- Cochlear implants for severe to profound loss, ideally in the first year or so. Results in GJB2 deafness are among the best, as the nerve is healthy.
+- Offer spoken language, sign language, or both. Early rich language matters most.
+- Hearing tests through childhood. Treat glue ear quickly.
+- No need for thyroid, kidney or repeated heart tests once two clear variants are confirmed.
+- Research: gene therapy has helped children with OTOF deafness in trials. GJB2 is earlier in development.
+## G
+- Use an interpreter if needed, face the person, and do not talk through relatives.
+- Neutral words: “deaf”, “chance”, “cause”. Avoid “risk of”, “defect” and “affected” with Deaf families.
+- “Both of you carry one quiet copy. When two meet, the ear works differently.”
+- Hearing parents often need time to grieve. Deaf parents may be glad.
+- Explain that finding the gene removes the worry about hidden syndromes.
+## P
+- Prenatal testing is possible but seldom requested, and opinions differ strongly. Explore reasons without judgement.
+- Many couples want early knowledge after birth. Arrange a cord blood or early test and quick audiology.
+- Avoid aminoglycosides only when there is a separate mitochondrial risk.
+## Q
+? Commonest GJB2 variant in Europeans?
+= c.35delG.
+? Risk for a GJB2-deaf person with an untested hearing partner?
+= About 1 in 100.
+? Two Deaf parents have different recessive genes. What do you expect?
+= Hearing children who carry both.
+? Which nearby gene’s deletions must be checked?
+= GJB6.
+? Which feature argues against GJB2: late walking or a normal scan?
+= Late walking.
+## W
+- Any faint or seizure in a deaf child: ECG now.
+- Deaf newborn: CMV sample before 21 days, as treatment may help.
+- Fever and headache after a cochlear implant: think of meningitis.
+## S
+National Deaf Children’s Society. RNID. British Deaf Association.
+## R
+- [Snoeckx 2005: variant and hearing level](https://doi.org/10.1086/497996)
+- [Chan 2014: world review](https://doi.org/10.1002/lary.24332)
+- [Feng 2026: how common in 24 countries](https://doi.org/10.1097/MD.0000000000048877)
+- [GJB2 hearing loss, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1272/)
+
+@mitochondrial-deafness
+## K
+- Deafness passed only by mothers. Two main causes: MT-RNR1 (m.1555A>G) and m.3243A>G.
+- m.1555A>G: one course of gentamicin can cause sudden, permanent, profound deafness.
+- About 1 in 330 people in the UK carry an MT-RNR1 risk variant, according to the 2026 UK guideline.
+- Without the antibiotic, many carriers hear normally or lose hearing slowly.
+- m.3243A>G: deafness in early adult life with diabetes. Check the heart and kidneys.
+- In sepsis, never delay treatment to wait for a gene result.
+- A result matters for the whole maternal line. Write to them all.
+## B
+Mitochondria have their own DNA, inherited from the mother. The hair cells of the ear need a great deal of energy, so they fail early. Two studies in 2009 found m.1555A>G in about 1 in 500 children and adults of European origin, which is far more common than was thought.
+## T
+### Variants
+| Variant | Gene | Picture |
+| m.1555A>G | MT-RNR1 | Drug-induced or slow loss |
+| m.1494C>T | MT-RNR1 | The same |
+| m.1095T>C | MT-RNR1 | Weaker evidence |
+| m.7445A>G | MT-TS1 | Deafness, thick palms |
+| m.3243A>G | MT-TL1 | Diabetes, MELAS |
+| Large deletion | Many | Kearns-Sayre |
+### Why gentamicin harms
+Aminoglycosides kill bacteria by binding to their ribosome. m.1555A>G changes the shape of the human mitochondrial ribosome so that it looks bacterial. The drug sticks to it, and hair cells die. Damage can follow a single dose at normal blood levels.
+### Same or mixed copies
+m.1555A>G is usually in every copy (homoplasmic). All children inherit it. m.3243A>G is mixed (heteroplasmic), so severity varies and blood levels fall with age. Test urine.
+## H
+- Date hearing changed. Any antibiotic by drip in the weeks before? Eye or ear drops are not usually the cause.
+- Neonatal unit stay, cystic fibrosis, tuberculosis, urine infections.
+- Noise, chemotherapy (cisplatin).
+- Diabetes, especially in a slim person.
+- Stroke-like attacks, migraine, seizures, muscle fatigue, palpitations.
+- Pregnancy losses, early births, diabetes in pregnancy.
+- Mother, her siblings, her sisters’ children: hearing, diabetes, heart.
+- Skin of palms and soles.
+## E
+| Look for | How | Suggests |
+| Hearing | Audiogram; high notes first | Typical of both |
+| Balance | Eyes closed, head thrust | Gentamicin damages balance too |
+| Height, weight | Plot, BMI | Slim, short: m.3243A>G |
+| Eyelids, eye movements | Look up, follow finger | CPEO, Kearns-Sayre |
+| Retina | Photograph | Patchy macular atrophy: m.3243A>G |
+| Strength | Rise from a chair ten times | Myopathy |
+| Heart | ECG, murmur | Thick muscle, WPW |
+| Palms | Feel | Thick: m.7445A>G |
+| Walk | Heel to toe | Ataxia |
+## I
+- HbA1c, lactate, CK, kidney function and urine albumin.
+- ECG and echocardiogram for m.3243A>G; not needed for isolated m.1555A>G.
+- MRI if there are neurological signs.
+### Genetic tests
+- R65 for significant aminoglycoside exposure: people likely to need these drugs (such as cystic fibrosis, bronchiectasis or repeated urine infections), or with hearing loss after exposure.
+- R64 for adult-onset hearing loss with diabetes, a fitting family history, or a MELAS picture. Send urine and blood.
+- R67 when the cause is unclear.
+- Some neonatal units use a rapid cheek swab for m.1555A>G. Ask what is available locally.
+## V
+| Picture | Think of |
+| Deaf two weeks after a drip for sepsis | m.1555A>G |
+| Slim woman, diabetes at 35, deaf at 38, mother the same | m.3243A>G |
+| Mother’s line deaf in middle age, no drugs | m.1555A>G, m.7445A>G |
+| Deaf, thick palms, maternal | m.7445A>G |
+| Drooping lids, heart block, deaf, 18 | Kearns-Sayre deletion |
+| Diabetes, optic atrophy, deaf child | Wolfram syndrome (WFS1) |
+| Sudden sight loss, man of 25 | LHON |
+| Deaf from birth, recessive | GJB2 |
+## X
+### Sum 1: children of a woman with homoplasmic m.1555A>G
+All inherit it. The chance of deafness is separate: high if given aminoglycosides, lower otherwise.
+### Sum 2: children of a man with m.1555A>G or m.3243A>G
+None inherit it. Say this clearly, as it is a relief.
+### Sum 3: how many babies might be harmed?
+Suppose 90,000 babies a year are given gentamicin and 1 in 500 carries m.1555A>G. That is 180 babies a year whose risk could be avoided.
+### Sum 4: m.3243A>G in a mother at 20% in blood
+Children may have none, some or a high level. Blood in a 40-year-old underestimates the true level. Do not turn a blood figure into a risk figure.
+## D
+- Noise, ageing, Ménière disease.
+- Aminoglycoside damage without a variant: usually high doses or poor kidneys.
+- Cisplatin, loop diuretics, quinine.
+- Dominant late deafness (COCH, KCNQ4, WFS1).
+- Alport syndrome: kidneys and hearing.
+- Autoimmune inner ear disease.
+- Type 1 diabetes in m.3243A>G.
+## N
+After aminoglycosides, loss in carriers is often severe, comes within days to weeks, and does not recover. Without them, some carriers lose hearing in middle age, and many do not. In m.3243A>G, hearing loss is slow, starts with high notes, and usually affects both ears. It can speed up during illness.
+## M
+### m.1555A>G
+- Avoid gentamicin, tobramycin, amikacin and streptomycin when an effective choice exists. UK guidance advises this at any detectable level.
+- If the infection threatens life and no other drug will do, use it, and explain why.
+- Alert on all records, plus a card and letter for maternal relatives.
+- Protect from noise. Hearing tests if there is any change.
+### m.3243A>G
+- Diabetes: avoid metformin when possible, as lactate may rise. Take specialist advice.
+- Yearly ECG, urine albumin, eye and hearing checks. See the MELAS page.
+### Both
+- Hearing aids; cochlear implants work well, as the nerve is spared.
+## G
+- “This is a safety message for your whole family on your mother’s side.”
+- A mother may feel that she gave this to her child. Remind her that nobody could have known, and that telling others now prevents harm.
+- Draw the tree and circle everyone at risk: mother, siblings, sisters’ children, aunts and their children.
+- Give a letter that relatives can hand to their own doctor.
+- Do not frighten: with the drugs avoided, most hear for decades.
+## P
+- m.1555A>G: tell maternity and neonatal teams before birth. Write the antibiotic plan in the notes, because gentamicin is often given within an hour.
+- m.3243A>G: screen early for diabetes, heart check, watch for high blood pressure and early birth. Discuss mitochondrial donation and other options in a specialist clinic.
+- No prenatal test is needed for homoplasmic m.1555A>G, since all children have it.
+## Q
+? Why does m.1555A>G make gentamicin harmful?
+= The mitochondrial ribosome becomes more like a bacterial one, so the drug binds.
+? How common are MT-RNR1 risk variants in the UK guideline?
+= About 1 in 330.
+? Which sample is best for m.3243A>G?
+= Urine.
+? A deaf man with m.1555A>G asks about his children. What do you say?
+= They will not inherit it.
+? Which diabetes drug needs caution in m.3243A>G?
+= Metformin.
+## W
+- Septic baby, no result: treat now with the unit’s plan.
+- Ringing or hearing change during gentamicin: stop and test hearing the same day.
+- Headache, vomiting and a stroke-like attack with m.3243A>G: emergency.
+## S
+RNID. National Deaf Children’s Society. The Lily Foundation. NHS Rare Mitochondrial Disorders Service.
+## R
+- [McDermott 2026: UK guideline on MT-RNR1](https://doi.org/10.1002/bcp.70712)
+- [Bitner-Glindzicz 2009: UK children](https://doi.org/10.1056/NEJMc0806396)
+- [Vandebona 2009: adults](https://doi.org/10.1056/NEJMc0806397)
+- [Mitochondrial hearing loss, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1422/)
+
+@pendred-syndrome
+## K
+- Deafness with a widened inner ear channel (enlarged vestibular aqueduct), and later a goitre.
+- Gene: SLC26A4, recessive. Without the goitre it is called DFNB4. They are one spectrum.
+- Hearing drops in steps, often after a head knock, a fever or a pressure change.
+- The goitre appears in later childhood or adult life. Many keep normal thyroid blood tests.
+- MRI or CT of the inner ear gives the clue; it can come before the gene test.
+- One variant only is common. A hidden stretch of DNA called CEVA is often the second.
+- Advise against contact sport, and check the thyroid every year.
+## B
+Pendred syndrome was first described in 1896 in two Irish sisters. SLC26A4 accounts for about 5 to 10% of inherited deafness and is the second most common cause in many countries, especially in East Asia. An enlarged vestibular aqueduct is the most common scan abnormality in children with nerve deafness. In white children with it, about a quarter have two SLC26A4 variants, a quarter have one, and half have none.
+## T
+### What pendrin does
+It swaps chloride for bicarbonate or iodide. In the ear it keeps the fluid at the right acidity. In the thyroid it moves iodide to where hormone is made. In the kidney it handles bicarbonate, with little effect day to day.
+### Reading the result
+| Result | Meaning | Outlook |
+| Two coding variants | Pendred or DFNB4 | Worse hearing; goitre likely |
+| One variant plus CEVA | DFNB4 | Milder; thyroid normal |
+| One variant, no CEVA | Uncertain | Look further; may still be recessive |
+| None | Often not genetic | Lower sibling risk |
+### CEVA
+This is a set of 12 uncommon variants near the gene, carried by about 1 in 18 white people. It lay on 7 of 10, and then 6 of 6, chromosomes where no coding variant had been found.
+### Other genes
+FOXI1 and KCNJ10 were once said to combine with SLC26A4. The evidence is weak.
+## H
+- Newborn screen result. Many pass, then lose hearing.
+- Each drop: what happened that week? Head knock, cold, flight, diving?
+- Dizzy spells, vomiting, unsteadiness.
+- Ups and downs in hearing from day to day.
+- Neck swelling, tightness, voice change, swallowing.
+- Tiredness, growth, school (low thyroid).
+- Vomiting illness or poor growth in infancy (renal tubular acidosis).
+- Neck pits, kidney problems (BOR). Siblings’ hearing. Related parents.
+## E
+| Look for | How | Suggests |
+| Hearing | Low and high notes; air-bone gap | Mixed loss is typical |
+| Neck | Watch while swallowing water; feel from behind | Goitre |
+| Neck pits, ear pits | Look at skin | BOR |
+| Balance | Heel to toe, eyes closed | Often poor |
+| Eye wobble | During an attack | Inner ear |
+| Growth, pulse | Plot | Low thyroid; acidosis |
+| Palate, eyes, hair | Look | Another syndrome |
+| Sibling | Same checks | May be silent |
+## I
+- MRI (best for the sac and nerve) or CT (bone). The channel is wide: more than about 1.5 mm at its middle. The cochlea may have too few turns.
+- TSH and free T4 yearly; thyroid ultrasound if enlarged. Antibodies, since common thyroid disease can coexist.
+- Bicarbonate once, if unwell or growing poorly.
+- Perchlorate test: historical.
+### Genetic tests
+- R67 for confirmed hearing loss likely to be single gene. Add the scan result to the form.
+- One variant found: ask about CEVA and copy number.
+- R145 is for thyroid hormone production disorders without deafness.
+- A child with goitre and no hearing loss does not have Pendred syndrome.
+## V
+| Picture | Think of |
+| Hearing falls after football, wide channel | SLC26A4 |
+| Same, plus neck lump at 14 | Pendred syndrome |
+| Wide channel, neck pits, small kidney | EYA1 (BOR) |
+| Wide channel, vomiting, acid blood, infant | ATP6V1B1, ATP6V0A4 |
+| Boy, gusher at surgery | POU3F4 |
+| Goitre, deafness from birth, no wide channel | Low thyroid at birth, or two conditions |
+| Attacks of dizziness, adult, low notes | Ménière disease |
+| White forelock, missing canals | SOX10 |
+## X
+### Sum 1: child with two coding variants
+1 in 4 for siblings. Test them all, because a normal hearing test today does not exclude it.
+### Sum 2: one variant plus CEVA
+Check the parents to show that the two are on different copies. Then 1 in 4, with a milder outlook.
+### Sum 3: no variants, one affected child
+In a US family study, families with one variant behaved like those with two. Families with none had a clearly lower chance of an affected sibling. Give a low but not zero figure.
+### Sum 4: affected adult, unrelated white partner
+Coding variants are carried by roughly 1 in 60 to 1 in 100, and CEVA by 1 in 18. Risk with a coding variant: about 1/80 x 1/2 = 1 in 160. Risk through CEVA: 1/18 x 1/2 = 1 in 36, usually for a milder form.
+## D
+- GJB2 deafness: stable, normal scan.
+- CMV: also progressive; scan of the brain may help.
+- BOR syndrome, distal renal tubular acidosis, POU3F4, CHARGE, Waardenburg.
+- Autoimmune thyroid disease with deafness of another cause.
+- Perilymph leak after injury.
+- Autoimmune inner ear disease.
+## N
+Many reach severe or profound loss by the teens, but the course varies widely, even between siblings. Vertigo affects a good number. Goitre develops in roughly half to three quarters of people with two coding variants, usually after age 10; about half have low or borderline thyroid function. Thyroid cancer is rare. Learning and life span are normal.
+## M
+- Hearing aids early; retest every three to six months in young children. Cochlear implant when aids are not enough: results are good. Warn the surgeon that fluid may leak.
+- Sudden drop: same-day audiology. Steroids are often tried; proof is limited.
+- Protect the head: avoid boxing, rugby, heading, and trampolining without care. Helmets for cycling and riding. Balance this against a normal childhood.
+- Avoid scuba diving. Flying is usually fine; treat colds first.
+- Thyroid: hormone tablets if TSH is raised. Surgery only for pressure or suspicion.
+- Enough iodine in the diet, but no supplements without advice.
+- Balance physiotherapy.
+- Teach sign language early if the family wishes, as loss may be sudden.
+## G
+- “The inner ear has a channel that is too wide. A jolt can upset the fluid, and hearing may drop.”
+- Parents may blame a fall. Explain that the weak spot was already there.
+- Plan for change: “Hearing today is not a promise for next year. We will be ready.”
+- Teenagers: agree which sports to keep, rather than a list of bans.
+## P
+- Check thyroid before and during pregnancy. Low thyroid harms the baby’s development.
+- Prenatal testing is possible with known variants, and rarely requested.
+- Test newborn siblings early: gene, hearing and later thyroid.
+## Q
+? Which scan finding suggests SLC26A4?
+= An enlarged vestibular aqueduct.
+? What is CEVA?
+= A common stretch of variants near SLC26A4 that acts as a mild second hit.
+? When does the goitre usually appear?
+= After about 10 years of age.
+? Wide channel with acid blood: which genes?
+= ATP6V1B1 or ATP6V0A4.
+? What sport advice do you give?
+= Avoid contact sports and scuba diving; wear a helmet.
+## W
+- Sudden hearing drop: same-day hearing test.
+- Neck lump with noisy breathing: urgent airway review.
+- Fever and stiff neck with an inner ear malformation: treat as meningitis.
+## S
+National Deaf Children’s Society. RNID. British Thyroid Foundation.
+## R
+- [Chattaraj 2017: the CEVA haplotype](https://doi.org/10.1136/jmedgenet-2017-104721)
+- [Chao 2019: CEVA and severity](https://doi.org/10.1186/s12881-019-0853-4)
+- [Choi 2009: sibling patterns](https://doi.org/10.1136/jmg.2009.067892)
+- [SLC26A4 disorders, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1467/)
+
+@early-coronary-artery-disease
+## K
+- Early means before 55 in men and before 65 in women.
+- Most is due to many genes plus smoking, blood pressure, diabetes and cholesterol.
+- Always ask: could this be familial hypercholesterolaemia (FH)? It is treatable and dominant.
+- FH variants multiply risk: about 22 times with very high LDL and a variant, against 6 times with very high LDL alone.
+- Measure lipoprotein(a) once. It is inherited, common and often missed.
+- A healthy lifestyle nearly halves risk, even in people with high genetic risk.
+- In young women with no risk factors, think of an artery tear (SCAD).
+## B
+Coronary disease is still a leading cause of early death in the UK, though rates have fallen. Family history roughly doubles risk, and more if relatives were young or several. Twins show how age matters: when one identical male twin died of coronary disease before 55, the other had 8 times the usual risk; for women before 65 it was 15 times. The effect faded with age.
+## T
+### Single gene causes
+| Disorder | Gene | Clue |
+| FH | LDLR, APOB, PCSK9 | LDL over 4.9; tendon lumps |
+| FH, two copies | LDLR; LDLRAP1 | Heart attack in childhood |
+| Type III | APOE e2/e2 | Orange palm creases |
+| Sitosterolaemia | ABCG5, ABCG8 | Low platelets, odd red cells |
+| Smooth muscle | ACTA2 | Livedo, aorta |
+| Pseudoxanthoma elasticum | ABCC6 | Neck bumps, streaks in retina |
+| Homocystinuria | CBS | Tall, lens, clots |
+| Fabry | GLA | Kidney, thick heart |
+### Lipoprotein(a)
+A particle like LDL with an extra protein. The LPA gene sets the level, which hardly changes through life. High levels raise the risk of heart attack and narrowing of the aortic valve. A 2022 European statement advises one test in every adult.
+### Polygenic risk
+In 55,685 people, those in the top fifth of a gene score had 91% more events than the bottom fifth. This is not yet standard NHS care.
+## H
+- Exact event, age, angiogram: blocked, torn or normal arteries?
+- Smoking, vaping, cocaine, blood pressure, diabetes, weight.
+- Highest cholesterol ever, before treatment.
+- HIV, lupus, rheumatoid arthritis, radiotherapy, Kawasaki disease.
+- Women: early menopause, pre-eclampsia, polycystic ovaries, recent birth.
+- South Asian ancestry (higher risk).
+- Family over three generations: event, age, cholesterol, sudden death, aorta.
+- Did relatives have a post-mortem? Sudden death may be muscle or rhythm disease.
+## E
+| Look for | How | Suggests |
+| Achilles, knuckles | Feel for thickening | Tendon lumps: FH |
+| Eyes | Ring round the iris under 45 | FH |
+| Eyelids | Yellow patches | Raised lipids, or none |
+| Palms | Orange creases | Type III |
+| Neck skin | Yellow bumps | Pseudoxanthoma elasticum |
+| Skin | Net pattern on legs | ACTA2, antiphospholipid |
+| Heart | Murmur of the aortic valve | High lipoprotein(a), FH |
+| Pulses, neck | Listen, feel | Wider artery disease |
+| Blood pressure, waist | Measure | Treatable risk |
+## I
+- Full lipids (not in the days after a heart attack, or note the date), repeated. HbA1c, thyroid, kidney, liver, urine protein.
+- Lipoprotein(a) once.
+- Homocysteine if there are clots, lens problems or a very early event.
+- Echocardiogram; check that death or collapse was coronary and not cardiomyopathy.
+### Genetic tests
+- R134 for FH: Dutch or Welsh score over 5, or Simon Broome possible FH, after assessment in a lipid or FH clinic.
+- R125 or R140 only if aortic features fit their criteria.
+- Early coronary disease with normal lipids: no gene test.
+- A sudden death with normal arteries is a different pathway: see sudden unexplained death.
+## V
+| Picture | Think of |
+| Heart attack at 42, LDL 7, thick Achilles | FH |
+| Child with skin lumps, LDL 15 | FH, two copies |
+| LDL normal, father and brother at 48 | Lipoprotein(a), smoking |
+| Woman of 38, two weeks after birth | SCAD |
+| Orange palm creases, high triglycerides | APOE type III |
+| Young, livedo, dilated aorta | ACTA2 |
+| Leg pain at 30, retinal streaks | ABCC6 |
+| Tall, clots, lens displaced | CBS |
+| Wide coronary arteries after childhood fever | Kawasaki disease |
+## X
+### Sum 1: child of a parent with FH
+1 in 2. In the UK, test by age 10. Untreated, about half of men have coronary disease by 50, and about 30% of women by 60.
+### Sum 2: LDL very high, no FH features
+In US cohorts, only 1.7% of people with LDL of 4.9 mmol/L or more carried an FH variant. High LDL still needs treatment. A clinical score picks out those worth testing.
+### Sum 3: brother had a heart attack at 50, lipids normal
+Risk is about doubled. If your ten-year risk is 5%, think of about 10%. That may be enough to discuss a statin.
+### Sum 4: does lifestyle still help if genes are bad?
+In one cohort, ten-year events in the high genetic risk group were 10.7% with poor habits and 5.1% with good ones.
+## D
+- SCAD, coronary spasm, embolism.
+- Inflammation of heart muscle; Takotsubo.
+- Cardiomyopathy or rhythm disease as the cause of family sudden death.
+- Aortic dissection.
+- Abnormal origin of a coronary artery.
+- Cocaine.
+## N
+Highly preventable. After an event, risk falls quickly with statins, stopping smoking and rehabilitation. People with FH who are treated from childhood can expect a near normal life span. SCAD usually heals by itself; it can recur in 1 to 2 in 10 people.
+## M
+- Statin at high dose after an event; add ezetimibe, bempedoic acid, inclisiran or PCSK9 antibodies by target and NICE rules.
+- FH: aim for at least a 50% fall in LDL.
+- High lipoprotein(a): no licensed drug to lower it yet. Treat every other risk harder. Trials are running.
+- Blood pressure, glucose, weight, sleep, exercise. Smoking support.
+- SCAD: usually no stent; scan other arteries for fibromuscular dysplasia.
+- Relatives: lipids, blood pressure and smoking check from early adult life; formal risk score from 40, or earlier.
+- FH cascade testing through the regional FH service.
+## G
+- “Your family history is a warning light, not a sentence. Most of the risk is in things that we can change.”
+- Many people wait for the age at which a parent died. Name that fear.
+- Give one or two actions, not ten.
+- With FH, explain why diet alone is not enough, so that nobody feels blamed.
+- Ask who else in the family should hear today.
+## P
+- Statins: stop before conception or as soon as pregnant, unless a specialist advises otherwise (as in severe FH). A short accidental exposure is not a reason to end a pregnancy.
+- Women with FH, a past heart attack or SCAD: joint heart and maternity clinic before conception.
+- Pre-eclampsia and diabetes in pregnancy raise later heart risk. Check yearly.
+## Q
+? What ages define early coronary disease?
+= Under 55 in men and under 65 in women.
+? How much does an FH variant add when LDL is very high?
+= About 22 times the risk, compared with 6 times without a variant.
+? Which inherited lipid should be measured once in every adult?
+= Lipoprotein(a), by European advice.
+? Heart attack two weeks after birth with no risk factors?
+= Spontaneous coronary artery dissection.
+? What do orange palm creases suggest?
+= Type III disease, APOE e2/e2.
+## W
+- Chest pain now: 999.
+- Sudden death in a relative under 40: do not assume coronary disease. Ask for the post-mortem.
+- LDL over 13, or skin lumps in a child: urgent lipid clinic.
+## S
+British Heart Foundation. HEART UK. Beat SCAD.
+## R
+- [Khera 2016: FH variants and risk](https://doi.org/10.1016/j.jacc.2016.03.520)
+- [Khera 2016: genes and lifestyle](https://doi.org/10.1056/NEJMoa1605086)
+- [Marenberg 1994: twins](https://doi.org/10.1056/NEJM199404143301503)
+- [Kronenberg 2022: lipoprotein(a)](https://doi.org/10.1093/eurheartj/ehac361)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
