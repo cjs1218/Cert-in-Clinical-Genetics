@@ -694,7 +694,20 @@ viraemia = virus present in the bloodstream, which is how it reaches the placent
 familial colorectal cancer type X = A family that meets the Amsterdam criteria but whose tumours have working mismatch repair.
 unexplained dMMR = A tumour with lost mismatch repair where no inherited or acquired cause has been found.
 first-degree kinship = A group of relatives who are each first-degree relatives of one another, such as a parent and two of their children.
-
+seroconversion = the moment when antibody to an infection first appears in the blood.
+sensorineural = describing hearing loss that comes from the inner ear or the hearing nerve.
+retinochoroiditis = inflammation and scarring of the retina and the layer behind it.
+cerebral aqueduct = the narrow channel carrying fluid between the third and fourth chambers of the brain.
+adducted thumb = a thumb held bent across the palm, which the child cannot straighten.
+spiramycin = an antibiotic given in pregnancy to reduce the chance of toxoplasma reaching the baby.
+valaciclovir = an antiviral taken by mouth, used in high dose to reduce CMV reaching the baby.
+valganciclovir = an antiviral given to newborn babies with symptomatic CMV infection.
+dried blood spot = the heel-prick card taken from every newborn, which can be tested again later.
+vertical transmission = passing of an infection from mother to baby in pregnancy, at birth or in milk.
+deterministic effect = harm that only happens above a threshold dose, and then gets worse with dose.
+stochastic effect = harm whose chance rises with dose but which has no threshold, such as cancer.
+milligray; mGy = the unit of absorbed radiation dose used for the fetus.
+aganglionosis = absence of the nerve cells that make the bowel move, as in Hirschsprung disease.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

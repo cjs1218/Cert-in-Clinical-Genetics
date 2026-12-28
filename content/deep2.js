@@ -34468,10 +34468,10 @@ In 13 fetuses examined after death, the flat nose was present in 11, but X-ray s
 A European teratology network followed 666 exposed pregnancies against 1,094 controls. Major birth defects were raised, with an odds ratio of 3.9, but only two babies, 0.6%, had the recognisable embryopathy, both after phenprocoumon. Miscarriage reached 42% against 14%. Preterm birth was 16% against 8%, and term babies were about 250 g lighter. The authors concluded that ending a wanted pregnancy after accidental exposure is not justified, and that a detailed scan is the right response.
 ### Mother against baby
 A systematic review of pregnancies with mechanical heart valves compared three strategies.
-| Strategy | Mother dies | Clot in valve or vessel | Live birth |
-| Vitamin K antagonist throughout | 0.9% | 2.7% | 64.5% |
-| Heparin in the first trimester, then the antagonist | 2.0% | 5.8% | 79.9% |
-| Low molecular weight heparin throughout | 2.9% | 8.7% | 92.0% |
+| Strategy | Mother: death, then clot | Live birth |
+| Vitamin K antagonist throughout | 0.9%, 2.7% | 64.5% |
+| Heparin first trimester, then the antagonist | 2.0%, 5.8% | 79.9% |
+| Low molecular weight heparin throughout | 2.9%, 8.7% | 92.0% |
 Anticoagulant-related harm to the baby was 2.0%, 1.4% and 0% across the three. This is the table to show a woman. There is no option that is best for both.
 ### Dose matters
 In the same review, first trimester warfarin at 5 mg a day or less gave live births in 83.6% against 43.9%, and fetal anomalies in 2.3% against 12.4%, compared with higher doses. A separate meta-analysis of 494 pregnancies kept throughout on 5 mg or less found embryopathy in 0.9% and no maternal deaths, and lower fetal loss when the INR target was 1.5 to 2.5 rather than 2.5 to 3.5. Those lower targets are not standard UK practice: quote them as evidence, not as advice.
@@ -35415,4 +35415,983 @@ Sense. National Deaf Children’s Society. Antenatal Results and Choices. UKHSA 
 - [Lebo 2025: what happens without the vaccine](https://doi.org/10.15585/mmwr.mm7418a3)
 - [Toizumi 2019: the range of disability](https://doi.org/10.1016/j.vaccine.2018.11.046)
 - [Medu 2024: cases after elimination](https://doi.org/10.14745/ccdr.v50i78a05)
+
+@congenital-toxoplasmosis
+## K
+- The two curves run opposite ways: transmission rises through pregnancy, severity falls.
+- Early infection transmits rarely but damages badly. Late infection transmits readily and usually does little.
+- Most infected babies look completely normal at birth. The problem is the eye, years later.
+- The classic triad is hydrocephalus, calcium scattered through the brain, and scars at the back of the eye.
+- The UK does not screen in pregnancy, so cases are found by chance on a scan or after a symptomatic mother is tested.
+- Spiramycin is started as soon as maternal infection is suspected, to reduce transmission.
+- If the fetus is infected, treatment changes to pyrimethamine, a sulfonamide and folinic acid.
+- Treated babies still need eye checks for life. Retinal disease can first appear in adult life.
+- This is not genetic. Your job is to exclude the genetic mimics, above all Aicardi-Goutieres syndrome.
+## B
+Toxoplasma gondii infects people worldwide. The cat is the definitive host, but most human infection comes from undercooked or cured meat and from soil on unwashed vegetables. Infection in a woman who was already immune before pregnancy carries no risk, apart from severe immune suppression. In the UK congenital infection is rare, in the order of 1 in 10,000 births or fewer, and most UK clinicians will see very few cases.
+## T
+### Why timing changes everything
+The placenta becomes easier to cross as it grows and thins. Early in pregnancy it is a good barrier, so few parasites get through; but an embryo that is infected is building its brain and eye, so the damage is severe. Late in pregnancy the barrier is poor and most fetuses are infected, but the organs are already formed.
+| Timing of maternal infection | Transmission | Severity if infected |
+| First trimester | Low | Severe: hydrocephalus, brain calcium, eye disease |
+| Second trimester | Intermediate | Intermediate |
+| Last weeks | Up to about 90% | Usually no signs at birth |
+### What the parasite does
+It forms cysts in brain and retina that persist for life. Local reactivation of a retinal cyst, often years later, is what causes the new scars and the sight loss that follow a child into adult life. That is why a normal eye examination in infancy settles nothing.
+## H
+- Weeks of pregnancy at the time of any illness: fever, swollen neck glands, tiredness.
+- Food: undercooked or cured meat, unwashed salad, unpasteurised goat milk.
+- Cats, cat litter, gardening without gloves.
+- Travel: infection is far commoner in parts of France, South America and Africa.
+- Previous serology, if any exists.
+- Immune suppression: HIV, transplantation, chemotherapy.
+## E
+| Look for | How, and meaning |
+| Head size | Large with hydrocephalus, or small; plot it |
+| Fontanelle | Tense if pressure is raised |
+| Eyes | Dilated examination by an ophthalmologist: scars at the macula are the classic sign |
+| Skin | Rash, jaundice |
+| Liver and spleen | Enlarged |
+| Tone and movement | Fits, poor feeding |
+| Hearing | Formal test |
+| Growth | Small for dates |
+Over 7 in 10 infected newborns have nothing to find. That is the point to remember.
+## I
+### The mother
+- IgG and IgM, then IgG avidity, at the reference laboratory. High avidity early in pregnancy means infection was long before conception, which is reassuring.
+- Repeat and compare samples: a single IgM is a poor test, as it can persist for a year or more.
+- Note that several widely used serological kits have been withdrawn in recent years, so laboratories have had to adopt new algorithms. Ring the reference laboratory rather than interpreting a kit result alone.
+### The fetus
+- PCR on amniotic fluid, after 18 weeks and at least 4 weeks after the estimated maternal infection.
+- Detailed scans: ventricles, brain calcium, liver, growth, fluid.
+### The baby
+- PCR on blood, urine and spinal fluid; IgM and IgA; paired serology with the mother.
+- Brain imaging, dilated eye examination, hearing test, full blood count and liver tests.
+- IgG that persists beyond 12 months confirms infection if earlier tests were equivocal.
+### Genetics
+- No gene test for the infection.
+- R28 array and R27 where the picture is atypical, the serology is negative, or there are features outside the usual pattern.
+- Think of the interferonopathies if calcium is present with a normal infection screen.
+## V
+### What treatment achieves
+Treatment is given on the reasoning that it reduces transmission and limits damage, but the evidence base is weak and almost entirely observational. European reviews conclude that screening programmes, where they exist, lead to earlier diagnosis and treatment and probably reduce transmission and severity. There has never been a randomised trial in pregnancy, and there will not be one.
+### The drugs and their problems
+| Drug | Role | Problem |
+| Spiramycin | Given once maternal infection is suspected; concentrates in the placenta | Does not cross well to the fetus, so it does not treat an infected baby |
+| Pyrimethamine with a sulfonamide | For confirmed fetal or newborn infection | Bone marrow suppression, rash; needs folinic acid and blood counts |
+| Folinic acid | Protects the marrow | Must not be replaced by folic acid |
+| Cotrimoxazole | A better tolerated alternative under study | Few data; not standard |
+A 2026 review calls the toxicity of pyrimethamine and sulfonamide the main limitation of current treatment and names cotrimoxazole as the alternative worth studying.
+### Why screening differs between countries
+France and Austria screen monthly or near-monthly in pregnancy. The UK does not. The arguments against are the low UK prevalence, the poor specificity of a single IgM, the anxiety and invasive testing generated, and the weak evidence that treatment changes outcome. The arguments for are that infection is preventable and that late eye disease is serious. Know both sides: this is a standard exam discussion.
+## X
+### Sum 1: maternal infection at 8 weeks
+Transmission is low, perhaps 1 in 10 or less, but a transmitted infection is likely to be severe. Offer amniocentesis after 18 weeks.
+### Sum 2: maternal infection at 34 weeks
+Transmission is high, perhaps 2 in 3 or more, but the baby will probably look well. Treat and follow the baby closely.
+### Sum 3: amniotic PCR is negative
+Reassuring, but not perfect, particularly if taken too soon after infection. Keep scanning and test the baby after birth.
+### Sum 4: the next pregnancy
+No risk, because she is now immune. Say this plainly: it is the one piece of good news in the consultation.
+### Sum 5: how good is avidity?
+If 1 in 3 women with a positive IgM truly seroconverted in pregnancy, and high avidity is found in almost none of those but in most women with old infection, a high avidity result in the first trimester moves the odds strongly towards old infection. Quote it as reassuring, not as proof.
+## D
+| Condition | Difference |
+| <a href="#ref-congenital-cytomegalovirus">Congenital cytomegalovirus</a> | Calcium around the ventricles; deafness; commoner |
+| <a href="#ref-congenital-rubella">Congenital rubella</a> | Heart defect, cataract, deafness |
+| <a href="#ref-interferonopathies-aicardi-goutieres">Aicardi-Goutieres syndrome</a> | Mimics infection exactly; inherited; interferon signature |
+| COL4A1 and COL4A2 disease | Bleeding, porencephaly, eye and kidney signs |
+| <a href="#ref-tuberous-sclerosis">Tuberous sclerosis</a> | Tubers and nodules, not scattered calcium |
+| <a href="#ref-congenital-zika-syndrome">Congenital Zika syndrome</a> | Travel history, collapsed skull |
+| Congenital syphilis | Bones, rash, snuffles |
+| Pseudo-TORCH syndromes | Recessive; recurs in families |
+A family with two affected children and a normal infection screen is not toxoplasmosis. Think again.
+## N
+Severely affected babies may have hydrocephalus needing a shunt, epilepsy, visual loss and learning disability. Most infected babies are well at birth, and with treatment most develop normally. The lasting risk is to vision: new retinal scars can appear in childhood, adolescence and adult life, and a scar at the macula destroys central vision. Lifelong follow-up by an ophthalmologist is the single most important part of the plan.
+## M
+- Mother: spiramycin as soon as infection is suspected, without waiting for confirmation.
+- Fetal infection confirmed: change to pyrimethamine, a sulfonamide and folinic acid, under specialist supervision.
+- Baby: treat for up to a year, with regular blood counts.
+- Hydrocephalus: neurosurgical assessment and shunt if needed.
+- Eyes: examine at birth, then at intervals through childhood, and teach the family the symptoms of recurrence.
+- Hearing and development review.
+## G
+- Say clearly that this is not inherited and that later pregnancies are safe.
+- Correct the cat story: meat and soil matter more, and the cat need not be rehomed.
+- Avoid blame. Many women have eaten cured meat in pregnancy.
+- If no infection is confirmed and the picture persists, hand the family back to genetics for a full workup.
+## P
+- Prevention: cook meat thoroughly, wash salad and hands, wear gloves for gardening and cat litter, avoid unpasteurised milk.
+- The UK offers no antenatal screening. Testing follows symptoms or scan findings.
+- Amniocentesis after 18 weeks and 4 weeks after infection.
+- Serial scans for ventricles, calcium and growth.
+## Q
+? A woman seroconverts at 10 weeks. Which is higher, the chance the baby is infected or the chance it is damaged if infected?
+= The chance of damage if infected. Transmission early is low.
+? Her baby is born and looks entirely normal. What must still happen?
+= Confirmatory testing, treatment if infected, and eye examinations for life.
+? Which drug does not reach the fetus, and why is it still given?
+= Spiramycin; it concentrates in the placenta and reduces transmission.
+? A child with brain calcium has a negative infection screen and an affected sibling. What next?
+= Think Aicardi-Goutieres syndrome and send genetic testing.
+## W
+- Do not act on a single IgM result.
+- Do not call a normal newborn examination reassurance about the eyes.
+- Do not give folic acid in place of folinic acid.
+- Do not forget the genetic mimics.
+## S
+Tommy’s. Contact. The Toxoplasma Reference Unit (Swansea) for advice on serology.
+## R
+- [Bollani 2022: state of the art](https://doi.org/10.3389/fped.2022.894573)
+- [Nguyen 2026: diagnosis and treatment today](https://doi.org/10.1080/14787210.2026.2673215)
+- [Maldonado 2017: American Academy of Pediatrics guidance](https://doi.org/10.1542/peds.2016-3860)
+@congenital-cytomegalovirus
+## K
+- The commonest congenital infection, and the commonest non-genetic cause of childhood deafness.
+- About 1 in 200 babies in high-income countries is born infected. About 1 in 8 of them has signs at birth.
+- Deafness can begin or worsen after infancy, so a passed newborn hearing screen does not settle it.
+- The sample must be taken in the first 21 days. After that you cannot tell congenital from postnatal infection.
+- A dried blood spot can be tested later but misses some cases, so a negative spot does not exclude it.
+- Valaciclovir at high dose after primary infection in the first trimester reduces transmission to the fetus.
+- Valganciclovir for the baby, started within the first month, improves hearing and some developmental outcomes.
+- The UK does not screen in pregnancy or at birth. The screening committee looked again in 2026 and said no.
+- Prevention is hygiene around toddlers, which works and is rarely taught.
+## B
+Cytomegalovirus is a herpesvirus that persists for life. The usual source for a pregnant woman is the saliva and urine of a young child, which is why nursery workers and mothers of toddlers are at highest risk. The Royal College guidance puts congenital infection at 1 in 200 live births in high-income countries and 1 in 71 in low- and middle-income countries.
+## T
+### Primary and non-primary infection
+A woman who has never had CMV can have a primary infection. A woman already infected can reactivate, or be infected by a different strain. Both can transmit, which is why high seroprevalence populations still have congenital infection. Primary infection in the first trimester carries by far the greatest risk, and the risk after 12 weeks appears very low.
+### What it damages
+| Target | Result |
+| Inner ear | Sensorineural deafness, often progressive and sometimes one-sided at first |
+| Brain | Calcium around the ventricles, migration abnormalities, small head, cysts |
+| Eye | Scarring of the retina |
+| Liver and marrow | Jaundice, large liver and spleen, low platelets |
+| Growth | Small for dates |
+### Why the first 21 days matter
+CMV is shed in breast milk, so a baby can acquire it after birth. A positive urine or saliva test after 21 days cannot distinguish that from congenital infection, and postnatal infection in a term baby is usually harmless. This single fact drives the whole diagnostic pathway.
+## H
+- Contact with toddlers at home or at work. Ask directly.
+- Any flu-like, glandular-fever-like or hepatitis-like illness in pregnancy, and when.
+- Scan findings: small head, bright bowel, growth restriction, brain changes.
+- Newborn hearing screen result.
+- Feeding, jaundice, bruising in the first days.
+- Later: speech delay, hearing concerns, school progress.
+## E
+| Look for | How, and meaning |
+| Growth and head size | Plot both |
+| Skin | Petechiae, jaundice, the blueberry muffin rash |
+| Liver and spleen | Enlarged |
+| Eyes | Retinal scarring; refer |
+| Tone and fits | Neurological signs predict outcome |
+| Hearing | Newborn screen, then repeated tests |
+| Development | Speech and language above all |
+## I
+### In pregnancy
+- Mother: IgG, IgM and IgG avidity. Low avidity suggests recent infection.
+- Amniocentesis for PCR, after 20 to 21 weeks and at least 6 to 8 weeks after infection.
+- Confirmed fetal infection: scans every 2 to 3 weeks with detailed brain views, and fetal brain MRI at 28 to 32 weeks, sometimes repeated.
+### The baby
+- Urine or saliva PCR within 21 days of birth. Saliva can give false positives from milk, so confirm a positive saliva result on urine.
+- Blood count, liver tests, brain imaging, eyes, hearing.
+- Stored newborn blood spot for a child diagnosed late: a positive spot proves congenital infection, a negative one does not exclude it.
+### Genetics
+- No gene test for the infection.
+- R67 if deafness is the only feature and CMV is not confirmed within 21 days: inherited deafness is the main alternative.
+- R27 or R28 if the brain is malformed rather than damaged, since migration disorders have genetic causes.
+## V
+### Treating the mother
+A randomised trial and then pooled analyses showed that 8 g a day of valaciclovir, started after primary infection around conception or in the first trimester, cuts transmission. An individual patient data meta-analysis of 3 studies and 527 women found the odds of fetal infection reduced by about two thirds, with severe side effects in 2.1%.
+A separate systematic review of 8 studies and 620 women found the same direction of effect, with adverse events in 3.2% of women, including acute kidney injury in 1.7%, which resolved on stopping. It rated the quality of evidence as very low.
+So: a real effect, a demanding dose, and a drug that needs renal monitoring. Say all three.
+### Treating the baby
+Six months of oral valganciclovir is given for moderate or severe symptomatic disease, started within the first 4 weeks. The Royal College summary states that it reduces hearing loss in 5 out of 6 babies and improves long-term brain development in some. Neutropenia is the main problem, so blood counts are needed.
+Treatment of babies with no symptoms, or with isolated hearing loss, is not established and is the subject of current trials.
+### Screening: why not?
+The UK National Screening Committee reviewed newborn screening again and did not recommend it. Its reasoning was that saliva and dried blood spot tests can identify most infected babies, but that it remains unclear which of them will develop problems, so screening everyone could cause worry and follow-up for babies who would never have been affected. It asked for studies comparing screening with usual care, and for a formal review of the antenatal evidence.
+Many units already run targeted screening: testing babies who fail the newborn hearing screen. That is a pragmatic middle path and is recommended in several countries.
+## X
+### Sum 1: primary infection at 8 weeks
+About 30 to 40% of babies are infected. Of those, about 1 in 8 has signs at birth, and roughly half of that group has lasting problems. Offer valaciclovir and fetal medicine referral.
+### Sum 2: infection at 30 weeks
+Transmission is common but damage is very unlikely. Reassure, and still test the baby in the first 21 days.
+### Sum 3: a well baby with confirmed infection
+About 1 in 10 develops hearing loss, sometimes after infancy. Hearing tests to school age.
+### Sum 4: the next pregnancy
+Risk is low after primary infection, though reinfection with another strain is possible. Give hygiene advice rather than a number.
+### Sum 5: a child of 3 with deafness and a positive blood spot
+This proves congenital infection and settles the cause, which spares a genetic workup. A negative spot would not have.
+## D
+| Condition | Difference |
+| <a href="#ref-congenital-toxoplasmosis">Congenital toxoplasmosis</a> | Calcium scattered, not periventricular; eye scars |
+| <a href="#ref-congenital-rubella">Congenital rubella</a> | Heart defect, cataract |
+| <a href="#ref-interferonopathies-aicardi-goutieres">Aicardi-Goutieres syndrome</a> | Inherited, recurs, interferon signature |
+| <a href="#ref-gjb2-connexin-26-deafness">GJB2 deafness</a> | Deafness alone, recessive, stable |
+| <a href="#ref-primary-microcephaly">Primary microcephaly</a> | No calcium; inherited |
+| Polymicrogyria genes | Malformation rather than destruction |
+| <a href="#ref-congenital-zika-syndrome">Congenital Zika syndrome</a> | Travel, collapsed skull |
+| RNASET2 disease | Cysts and white matter change; mimics CMV |
+## N
+Of babies with signs at birth, roughly half have lasting problems: deafness, learning disability, cerebral palsy, epilepsy or visual loss. Of those without signs, about 10 to 15% develop deafness, and most develop normally otherwise. Deafness may be unilateral at first and may progress, which is why serial testing matters more than any single result.
+## M
+- Confirm the diagnosis within 21 days.
+- Classify as symptomatic or not: imaging, bloods, eyes and hearing.
+- Valganciclovir for moderate or severe disease, with blood counts.
+- Audiology to school age, with cochlear implant assessment where loss is severe.
+- Ophthalmology, developmental follow-up, and early speech and language support.
+- Tell the family about late-onset deafness before they leave, and write it down.
+## G
+- Genetics is usually asked to exclude a genetic cause of deafness or of a brain malformation. Finding CMV ends that search; not finding it does not.
+- Explain that this is not inherited, and that other children in the family are not at risk from it.
+- Hygiene advice is the main prevention: wash hands after nappies, do not share cutlery or food, avoid kissing a toddler on the mouth.
+## P
+- Testing in pregnancy is offered after symptoms or abnormal scan findings, not routinely.
+- Valaciclovir after confirmed first trimester primary infection.
+- Amniocentesis after 20 to 21 weeks.
+- Serial scans and a third trimester brain MRI where infection is confirmed.
+## Q
+? A baby fails the newborn hearing screen on day 2. What test, and by when?
+= Urine or saliva PCR for CMV, within the first 21 days.
+? The result comes back on day 30 and is positive. What is the problem?
+= It cannot distinguish congenital from postnatal infection. Check the stored blood spot.
+? A woman has confirmed primary CMV at 9 weeks. What can be offered?
+= High-dose valaciclovir, which reduces transmission, with kidney monitoring.
+? Her baby is infected but well at birth. What is the main risk?
+= Hearing loss, in about 1 in 10, sometimes appearing later.
+## W
+- Do not rely on a negative dried blood spot.
+- Do not let the 21-day window pass while waiting for a clinic appointment.
+- Do not reassure after a passed newborn hearing screen.
+- Do not forget to confirm a positive saliva test on urine.
+## S
+CMV Action. National Deaf Children’s Society. Contact.
+## R
+- [Khalil 2025: RCOG Scientific Impact Paper 56](https://doi.org/10.1111/1471-0528.17966)
+- [Chatzakis 2024: valaciclovir, patient data meta-analysis](https://doi.org/10.1016/j.ajog.2023.07.022)
+- [D’Antonio 2023: valaciclovir systematic review](https://doi.org/10.1002/uog.26136)
+- [Schleiss 2025: should we screen every newborn?](https://doi.org/10.1016/S2352-4642%2824%2900237-2)
+@herpes-simplex-and-the-newborn
+## K
+- Rare, rising, and often fatal if missed. UK surveillance found 6.9 per 100,000 live births in 2019 to 2022, against 1.65 per 100,000 in 1986 to 1991.
+- About half the cases are HSV-1 now, not HSV-2. Cold sores matter as much as genital herpes.
+- Most mothers have no history at all. A negative history is not reassurance.
+- The danger is a first infection late in pregnancy: the mother has no antibody to pass on, and transmission reaches about 4 in 10.
+- Recurrent herpes carries a very low risk, because maternal antibody crosses the placenta.
+- Three patterns: skin, eye and mouth; brain; and widespread disease. Only the first has a good outcome untreated.
+- Nearly half of babies with brain or widespread disease have no blisters at all.
+- Think of it in any baby who is unwell at day 5 to 21, and start aciclovir before the result comes back.
+- Long oral suppression after treatment improves outcome.
+## B
+Neonatal herpes is one of the conditions where delay kills. UK incidence is roughly half that of other European countries and the United States. Infection is acquired at birth in most cases, before birth in a few, and after birth from a kiss or a touch by someone with a cold sore in the rest.
+## T
+### The three patterns
+Each accounts for roughly a third of cases.
+| Pattern | Timing | Outcome treated |
+| Skin, eye and mouth | Days 5 to 14 | Excellent |
+| Brain, with or without skin | Days 10 to 21 | Many survive with disability |
+| Widespread, with liver and clotting failure | Days 5 to 10 | Worst: many die |
+### Why first infection is so dangerous
+Antibody to HSV crosses the placenta and protects the baby. A woman who catches HSV for the first time in the third trimester has not made antibody yet, sheds a large amount of virus, and her baby meets it unprotected. UK guidance quotes a transmission risk of about 41% in this situation. A woman with recurrent herpes has antibody, sheds less, and the risk is under 3%.
+### After birth
+HSV-1 from a cold sore, passed by a kiss or on hands, causes a real share of cases. Visitors and staff with cold sores should not kiss or handle the baby.
+## H
+- Day of life when the baby became unwell. Write it down.
+- Mother and partner: genital ulcers, cold sores, any first episode in this pregnancy and when.
+- Was there a first episode in the third trimester, and was there a plan?
+- Mode of delivery, rupture of membranes, instruments, fetal scalp electrode.
+- Cold sores in anyone who has held the baby.
+- Feeding, temperature, irritability, fits, apnoea.
+## E
+| Look for | How, and meaning |
+| Skin | Vesicles anywhere, including the scalp where an electrode was; absent in many |
+| Eyes | Redness, watering, corneal haze |
+| Mouth | Ulcers |
+| Neurology | Irritability, fits, bulging fontanelle, poor feeding |
+| Breathing | Grunting, apnoea |
+| Liver | Jaundice, enlarged liver, bruising or oozing |
+| Temperature | Fever or low temperature |
+A baby with no blisters and a fit at day 14 still needs aciclovir.
+## I
+- PCR from skin or vesicle swab, eye, mouth or throat, blood and cerebrospinal fluid. Take all of them.
+- Full blood count, clotting, liver function. A rising transaminase is an early clue to widespread disease.
+- Lumbar puncture in every suspected case.
+- Brain MRI and EEG where there are neurological signs.
+- Repeat the spinal fluid PCR at the end of treatment: if it is still positive, treat longer.
+### Genetics
+- The usual case is not genetic.
+- Severe or recurrent HSV encephalitis beyond the newborn period raises the question of a defect in the interferon pathway, such as TLR3, UNC93B1, TRAF3 or IRF3. That is a specialist referral, not a first move.
+- A baby with widespread blistering and a different cause in the differential may need R164 for epidermolysis bullosa or testing for incontinentia pigmenti.
+## V
+### UK surveillance
+A British Paediatric Surveillance Unit study of infants under 90 days, carried out from 2019 to 2022, is the current UK source. It found an incidence of 6.9 per 100,000 live births and described presentation and outcome. UK guidance based on it notes that roughly 52% of cases are HSV-1 and 48% HSV-2.
+### Outcome
+Even with treatment, brain and widespread disease carry high rates of death and of moderate or severe neurological problems. Skin, eye and mouth disease treated promptly has an excellent outcome, but a quarter or more of untreated cases progress to brain or widespread disease, which is the whole argument for early treatment.
+### The suppression trial
+Six months of oral aciclovir after intravenous treatment improved neurodevelopmental outcome after brain disease and reduced skin recurrences. This is now standard, with blood counts because of neutropenia.
+## X
+### Sum 1: first episode genital herpes at 36 weeks
+Transmission risk about 40% with vaginal birth. Caesarean is recommended, with maternal aciclovir.
+### Sum 2: recurrent herpes, lesions present in labour
+Risk is under 3%. Vaginal birth is usually reasonable; discuss and document.
+### Sum 3: the baby of a mother with a first episode near term, born vaginally
+Treat: full testing and intravenous aciclovir while awaiting results.
+### Sum 4: no maternal history at all, baby unwell at day 12
+Most cases look exactly like this. Treat first.
+### Sum 5: recurrence in the family
+No inherited risk. If a sibling also had severe HSV encephalitis, think about the interferon pathway.
+## D
+| Condition | Difference |
+| Bacterial sepsis | Blood culture; treat for both |
+| Enterovirus | Summer and autumn; similar picture; PCR |
+| <a href="#ref-incontinentia-pigmenti">Incontinentia pigmenti</a> | Blisters in lines, girls, eosinophils |
+| <a href="#ref-epidermolysis-bullosa-simplex">Epidermolysis bullosa</a> | Blisters where handled; no fever |
+| Haemophagocytic lymphohistiocytosis | Fever, ferritin, cytopenias |
+| Metabolic disease | Acidosis, ammonia |
+| <a href="#ref-congenital-cytomegalovirus">Congenital cytomegalovirus</a> | Signs from birth, not day 10 |
+| Neonatal lupus | Rash in light-exposed areas, heart block |
+## N
+With treatment, skin, eye and mouth disease has a near-normal outlook, provided the eye is treated and recurrences are suppressed. Brain disease leaves a high rate of epilepsy, learning disability and cerebral palsy. Widespread disease still kills a substantial minority despite treatment. Eye involvement can scar the cornea and needs ophthalmology from the first day.
+## M
+### The baby
+- Intravenous aciclovir at once, at high dose, without waiting for confirmation.
+- 14 days for skin, eye and mouth disease; 21 days for brain or widespread disease, with a repeat spinal fluid PCR before stopping.
+- Oral aciclovir suppression for 6 months afterwards, with blood counts.
+- Ophthalmology, neurology, audiology and developmental follow-up.
+### In pregnancy
+- First episode in the first or second trimester: aciclovir, then daily suppression from 36 weeks, and vaginal birth is usually possible.
+- First episode in the third trimester, above all within 6 weeks of delivery: caesarean, and treat the baby as exposed.
+- Recurrent disease: suppression from 36 weeks reduces lesions and the need for caesarean.
+### Everyone else
+No kissing a newborn with a cold sore. Say it to visitors, and put it in the discharge letter.
+## G
+- Genetics is rarely involved at the acute stage. The question that comes later is whether a child with devastating HSV encephalitis has an inherited susceptibility.
+- Reassure families that the usual case carries no recurrence risk.
+- Where a sibling is affected, or the child has other unusual infections, refer to immunology.
+## P
+- Type-specific serology in the third trimester can tell a true first infection from a first recognised recurrence, and changes the delivery plan.
+- Avoid fetal scalp electrodes and instrumental delivery where there are lesions.
+- Suppression from 36 weeks is the single most useful obstetric measure.
+## Q
+? A baby is irritable and feeding poorly on day 11. Mother has no history of herpes. What do you do?
+= Full septic screen including HSV PCR and a lumbar puncture, and start intravenous aciclovir.
+? What transmission risk follows a first episode of genital herpes near term?
+= About 40%.
+? How long is treatment for brain disease, and what follows it?
+= 21 days intravenously, then 6 months of oral suppression.
+? Which virus type now causes about half of UK cases?
+= HSV-1.
+## W
+- Do not wait for blisters.
+- Do not be reassured by a negative maternal history.
+- Do not stop treatment for brain disease without repeating the spinal fluid PCR.
+- Do not let a visitor with a cold sore kiss the baby.
+## S
+Herpes Viruses Association. Kit Tarka Foundation. Meningitis Now.
+## R
+- [Pinninti 2018: neonatal HSV infections](https://doi.org/10.1053/j.semperi.2018.02.004)
+- [Samies 2021: updates and continued challenges](https://doi.org/10.1016/j.clp.2021.03.003)
+- [De Rose 2023: from maternal infection to child outcome](https://doi.org/10.1002/jmv.29024)
+@congenital-zika-syndrome
+## K
+- A mosquito-borne flavivirus that infects neural stem cells and stops the brain growing.
+- The look is specific: a small head with a collapsed, overlapping skull and loose folds of scalp skin, because the brain shrank after the skull formed.
+- Calcium sits at the junction of cortex and white matter, not around the ventricles as in cytomegalovirus.
+- Severe cases have joint contractures from damaged motor neurones, and swallowing and eye problems.
+- First trimester infection carries the highest risk. Overall, defects follow a minority of infected pregnancies.
+- It is also sexually transmitted, which is why condom advice applies to men as well as women.
+- Many exposed babies look normal at birth, and some of them still fall behind later. This remains contested.
+- There is no treatment and no vaccine. Everything is prevention and support.
+- In the UK this is a travel question: take a travel history in any baby with an unexplained small head.
+## B
+Zika was a little-known virus until the Brazilian outbreak of 2015 and 2016, when a sharp rise in babies born with small heads in the north-east of the country forced its recognition as a teratogen within months. Transmission is by Aedes mosquitoes, with sexual and blood-borne spread as well. Most infected adults have no symptoms or a mild illness with rash, red eyes, fever and joint pain.
+## T
+### How it damages the brain
+The virus has a particular affinity for neural progenitor cells. It kills them and halts division, so the cortex is thin, migration is disturbed and the brain is small. Because the loss happens after the skull has formed, the skull collapses inwards: that is the overlapping sutures and the redundant scalp skin, a sign that distinguishes this from a brain that was always small.
+### What it causes
+| Feature | Detail |
+| Small head | Often severe, with a sloping forehead |
+| Skull | Overlapping sutures, loose scalp skin |
+| Brain | Thin cortex, calcium at the grey-white junction, enlarged ventricles, small cerebellum and brainstem |
+| Eyes | Scarring and pigment changes at the macula, optic nerve damage |
+| Joints | Contractures from damaged anterior horn cells |
+| Later | Epilepsy, irritability, swallowing problems, deafness, hip dislocation |
+### Timing
+First trimester infection carries the greatest risk, as with other teratogens that act on the growing brain. Infection later in pregnancy can still cause damage, but severe cases cluster early.
+## H
+- Travel by the woman or her partner: where, when, and in which weeks of pregnancy.
+- Illness: rash, red eyes, fever, joint pain, and the week it happened.
+- Sexual exposure to a partner who travelled, and whether condoms were used.
+- Scan findings and when they first appeared.
+- Feeding, irritability, fits, vision, hearing.
+## E
+| Look for | How, and meaning |
+| Head | Measure and plot; feel the sutures for overlap |
+| Scalp | Redundant folds of skin |
+| Face | Sloping forehead |
+| Tone | Stiffness, contractures, early hand preference |
+| Joints | Fixed hips, knees, feet |
+| Eyes | Dilated examination: macular scarring is common |
+| Swallowing | Choking, aspiration |
+| Hearing | Formal test |
+| Development | At every visit |
+## I
+- Follow the national health agency algorithm, which changes with the outbreak map. PCR on blood and urine is useful early; antibody tests cross-react with dengue and yellow fever, including after vaccination, so interpretation needs a reference laboratory.
+- Serial scans every 2 to 4 weeks after exposure.
+- Fetal or neonatal MRI: calcium at the grey-white junction, thin cortex, abnormal gyral pattern.
+- Eye examination and hearing test in every exposed baby.
+### Genetics
+- No gene test for the infection.
+- R88 or R27 where the travel history does not fit, or where the brain looks malformed rather than destroyed.
+- Recessive primary microcephaly and the fetal brain disruption sequence are the main genetic mimics, and the second looks almost identical.
+## V
+### How often does exposure cause harm?
+Estimates vary widely with the definition used and with how pregnancies were found. Reported figures for birth defects after confirmed infection in pregnancy cluster in the range of roughly 5 to 15%, higher for first trimester infection. Give a range and say why it is a range.
+### The argument about children who looked well
+A Brazilian cohort followed children exposed before birth and reported that a substantial proportion had below-average neurodevelopmental scores at around 2 years, including children without microcephaly. Other groups challenged this, pointing to the comparison group, the tools used and the social circumstances of the families.
+Cohorts elsewhere have been more reassuring. A Nicaraguan study of exposed children and a Puerto Rican study of infants found smaller or no differences.
+The honest summary for a family is that children who are clearly affected do badly; that children who look normal at birth mostly do well; and that a small effect in that second group has not been settled.
+### What this teaches
+Zika is the clearest recent example of a new teratogen being identified from an epidemic. The sequence is worth knowing: a cluster, a case definition, cohort studies, animal models, and finally proof of causation.
+## X
+### Sum 1: a woman travelled to an outbreak area at 9 weeks and had a rash
+Refer to fetal medicine and the national algorithm. The risk of a serious defect is of the order of 1 in 10, higher if infection is confirmed early.
+### Sum 2: her partner travelled, she did not
+Sexual transmission is possible. Advise condoms and testing by the algorithm.
+### Sum 3: a normal detailed scan at 22 weeks
+Reassuring but not conclusive, because brain growth can fail later. Continue scanning.
+### Sum 4: the next pregnancy
+Once the infection has cleared there is no ongoing risk, and immunity is expected. Advise on travel.
+### Sum 5: a UK baby with a small head and no travel
+This is a genetics referral, not an infection one. Array first, then the microcephaly genes.
+## D
+| Condition | Difference |
+| <a href="#ref-congenital-cytomegalovirus">Congenital cytomegalovirus</a> | Calcium around the ventricles; deafness |
+| <a href="#ref-congenital-toxoplasmosis">Congenital toxoplasmosis</a> | Scattered calcium, eye scars, hydrocephalus |
+| <a href="#ref-primary-microcephaly">Primary microcephaly</a> | Inherited, no calcium, skull not collapsed |
+| Fetal brain disruption sequence | Looks the same; often no cause found |
+| <a href="#ref-interferonopathies-aicardi-goutieres">Aicardi-Goutieres syndrome</a> | Inherited; recurs; interferon signature |
+| <a href="#ref-fetal-alcohol-spectrum-disorder">Fetal alcohol spectrum disorder</a> | Face, growth, no calcium |
+| <a href="#ref-diabetic-embryopathy">Maternal diabetes</a> | Different pattern |
+| Pseudo-TORCH syndromes | Recessive, family history |
+## N
+Severely affected children have profound disability, epilepsy that is hard to control, visual and hearing loss, feeding difficulty and a shortened life. Children who were exposed and look normal at birth usually develop normally, though follow-up should continue. There is no treatment that alters the brain injury.
+## M
+- Feeding and nutrition: many need tube feeding.
+- Seizure control.
+- Vision and hearing services.
+- Physiotherapy and orthopaedic care for contractures and hips.
+- Irritability and sleep are major problems for families: address them.
+- Palliative care alongside active care in the most severe cases.
+- Developmental follow-up for every exposed child, affected or not.
+## G
+- Take a travel history. It is the question that is forgotten in a UK clinic.
+- Explain that this is not inherited and that later pregnancies are not at risk once the infection has gone.
+- Where no infection is confirmed, hand back to genetics: the mimics are inherited and the recurrence risks differ completely.
+## P
+- Advice is to avoid non-essential travel to outbreak areas during pregnancy.
+- Condoms during pregnancy, and for a period after return from travel, for both partners.
+- Scans every 2 to 4 weeks after exposure, with attention to head growth over time rather than a single measurement.
+- Check current national travel advice, which changes.
+## Q
+? Which single feature on examination separates this from a brain that was always small?
+= The collapsed, overlapping skull with loose scalp skin.
+? Where does the calcium sit, and how does that help?
+= At the junction of cortex and white matter; cytomegalovirus is periventricular.
+? A woman’s partner returned from an outbreak area. She is 10 weeks pregnant. What do you advise?
+= Condoms for the rest of the pregnancy and testing by the national algorithm.
+? A UK baby has a small head, overlapping sutures and no travel history anywhere in the family. Next step?
+= Genetic testing: array, then microcephaly genes.
+## W
+- Do not rely on a single antibody test: dengue cross-reacts.
+- Do not reassure on one normal scan.
+- Do not forget the father’s travel.
+- Do not diagnose this without an exposure history.
+## S
+Contact. NaTHNaC travel advice. Antenatal Results and Choices.
+## R
+- [Wheeler 2018: what to expect in infancy](https://doi.org/10.1542/peds.2017-2038D)
+- [Lopes Moreira 2018: neurodevelopment after exposure](https://doi.org/10.1056/NEJMc1800098)
+- [Vouga 2019: a critical reading of those outcomes](https://doi.org/10.1038/s41591-019-0630-0)
+- [Stringer 2021: a Nicaraguan cohort](https://doi.org/10.1093/cid/ciaa1833)
+@hiv-in-pregnancy
+## K
+- This is a success story. Untreated, 15 to 45% of babies are infected. In the UK the rate is now about 1 in 500 pregnancies.
+- Nearly all of that gain comes from three things: antenatal testing, maternal treatment to an undetectable viral load, and treatment for the baby.
+- Risk falls to almost zero when treatment started before conception, the viral load stayed undetectable, the baby had prophylaxis and there was no breastfeeding.
+- With a viral load under 50, vaginal birth is as safe as caesarean.
+- Breastfeeding is no longer forbidden in the UK: a woman with a sustained undetectable viral load can be supported to feed, with close monitoring.
+- Testing is offered to every pregnant woman in the UK, and uptake is very high. Keep it that way.
+- The genetics in this chapter is pharmacogenetic: HLA-B*57:01 before abacavir.
+- CCR5 delta 32 in two copies gives near-complete resistance to most strains, and is the reason the first cures were possible.
+- The baby of an untested mother who presents in labour is an emergency, not a routine admission.
+## B
+Between 600 and 800 pregnancies a year in the UK are in women living with HIV. Reported vertical transmission is around 0.2%. Antenatal screening has been offered universally in England since 2000 and uptake is among the highest of any antenatal test.
+## T
+### When transmission happens
+| Route | Share without treatment |
+| Across the placenta, mostly late | A minority |
+| At delivery, through blood and secretions | The largest share |
+| Breastfeeding | Up to a third of all transmissions where it continues |
+Treatment works by reducing the amount of virus the baby meets. That is why the viral load, not the CD4 count or the drug regimen, is the number that matters.
+### The two genetic angles
+HLA-B*57:01 predicts a severe hypersensitivity reaction to abacavir. Testing before prescribing is standard, and it is the textbook example of a pharmacogenetic test in routine use.
+CCR5 is the co-receptor most strains use to enter cells. A 32-base-pair deletion, carried in two copies by about 1% of people of northern European ancestry, removes it and gives strong resistance. Donor cells carrying it produced the first lasting remissions after transplantation.
+## H
+- When was HIV diagnosed, and is she on treatment?
+- Current viral load and CD4 count, and the trend.
+- Which drugs, and any adherence difficulty.
+- Previous pregnancies and their outcomes.
+- Partner’s status, and whether he knows hers.
+- Co-infections: hepatitis B and C, tuberculosis, syphilis.
+- Feeding intentions, and what she has been told before.
+- Who knows, and who must not know. Confidentiality here is not routine.
+## E
+| Look for | How, and meaning |
+| Mother’s general health | Weight, mouth, skin, lymph nodes |
+| Signs of co-infection | Jaundice, cough, rash |
+| The baby at birth | Usually entirely normal |
+| Baby’s growth and development | Follow routinely |
+| Baby’s blood counts | Anaemia and neutropenia from prophylaxis |
+There is no fetal syndrome associated with HIV itself.
+## I
+### In pregnancy
+- Viral load at booking, through pregnancy, and at 36 weeks, which decides the delivery plan.
+- Resistance testing where the virus is not suppressed.
+- HLA-B*57:01 before abacavir.
+- Hepatitis B and C, syphilis, tuberculosis screening.
+### The baby
+- PCR for proviral DNA or RNA at birth, then at the ages set by national guidance, with a final antibody test at around 18 to 24 months to confirm clearance.
+- Full blood count while on prophylaxis.
+### Genetics
+- No genetic test for the infection.
+- Genetics is involved when an infant has recurrent or unusual infections and HIV has been excluded: then consider inborn errors of immunity.
+- Remember maternal antibody persists in the baby for up to 18 months, so antibody tests cannot diagnose infection early.
+## V
+### What the UK figures show
+National guidance states that published cohort data from the UK and Europe show vertical transmission under 0.5% in women with a viral load under 50 taking treatment, whatever the mode of delivery. Transmission falls to almost zero where treatment began before conception, the viral load remained undetectable, the infant received prophylaxis and there was no breastfeeding.
+### Infant prophylaxis
+Guidance divides babies by risk. Very low and low risk babies receive a short course of zidovudine alone, for two or four weeks depending on the circumstances. Higher risk situations, such as a detectable or unknown maternal viral load at delivery, need combination treatment started within hours and a specialist discussion.
+### Feeding
+UK guidance now supports a woman with a sustained undetectable viral load who chooses to breastfeed, with monthly maternal viral load testing and close follow-up of the baby, while making clear that formula feeding removes postnatal risk entirely. This is a genuine change from earlier advice and women will have heard the old rule.
+### Drugs in pregnancy
+Modern antiretroviral drugs have not been shown to raise the risk of congenital anomalies in a way that changes practice, and dolutegravir, once the subject of a neural tube defect signal, is now considered acceptable in pregnancy after larger datasets. Quote the current national guidance rather than remembered figures, as this area moves.
+## X
+### Sum 1: diagnosed before pregnancy, undetectable throughout, no breastfeeding
+Close to zero. Say it that way, and then say what has to stay true for it.
+### Sum 2: diagnosed at booking, treatment started at 20 weeks, undetectable by 36
+Under 0.5%. Vaginal birth is appropriate.
+### Sum 3: presents in labour, status unknown
+Urgent point-of-care testing, maternal and infant treatment immediately, and no breastfeeding until the result is known.
+### Sum 4: the child’s own risk of HIV later
+None from this. Normal life expectancy for the uninfected child.
+### Sum 5: a partner who is positive and the woman is not
+Treatment that keeps his viral load undetectable means he does not transmit. Pre-exposure prophylaxis is not needed where that is established.
+## D
+| Situation | Thought |
+| Infant with recurrent infections, HIV excluded | Inborn error of immunity; refer to immunology |
+| Infant with low platelets and large liver | Consider congenital infection screen |
+| Unexplained failure to thrive | Test for HIV: it is still missed |
+| Abacavir reaction | Was HLA-B*57:01 done? |
+| Severe anaemia on prophylaxis | Zidovudine; discuss with the paediatric team |
+| Positive infant antibody at 9 months | Maternal antibody, not infection; use PCR |
+## N
+An uninfected baby has a normal outlook. An infected child who starts treatment early has a near-normal life expectancy and attends school normally. The problems that remain are social: disclosure, stigma, immigration and housing, and the practical difficulty of taking medicine every day for life.
+## M
+- Lifelong antiretroviral treatment for the mother, continued after pregnancy.
+- Monthly viral load, more often if feeding.
+- Mode of delivery by viral load at 36 weeks.
+- Infant prophylaxis started within hours of birth.
+- Feeding plan agreed and written down, whichever choice is made.
+- Testing of other children who may be undiagnosed.
+- Contraception and preconception planning afterwards: the best outcome follows a planned pregnancy.
+## G
+- Confidentiality is the dominant issue. Ask who knows before you write to anyone.
+- Do not disclose a woman’s status to her partner or family without her agreement.
+- Genetics sees these families for pharmacogenetics and for immune questions, not for the infection itself.
+- Where a child has already been infected, support the family through disclosure to the child at an appropriate age, with the paediatric team.
+## P
+- Preconception planning with the HIV team gives the lowest risk of all.
+- Offer the test to every pregnant woman, and repeat it later in pregnancy where there is ongoing risk.
+- Invasive prenatal testing is possible with an undetectable viral load, after discussion.
+- Vaginal birth where the viral load is under 50.
+## Q
+? What single number decides the mode of delivery?
+= The viral load at about 36 weeks.
+? A baby of 10 months has a positive HIV antibody test. Is the baby infected?
+= Not necessarily. Maternal antibody persists; use PCR.
+? Which pharmacogenetic test is standard before abacavir?
+= HLA-B*57:01.
+? A woman with an undetectable viral load wants to breastfeed. What do you say?
+= UK guidance supports that choice with monthly monitoring, while explaining that formula removes postnatal risk.
+## W
+- Do not use antibody tests to diagnose infection in an infant.
+- Do not assume a woman cannot breastfeed: the guidance has changed.
+- Do not disclose to relatives.
+- Do not delay infant prophylaxis while waiting for results.
+## S
+Terrence Higgins Trust. Positively UK. Children’s HIV Association (CHIVA). The local HIV specialist midwife.
+## R
+- [BHIVA: HIV in pregnancy and the postpartum period, 2025](https://www.bhiva.org/)
+- [Byrne 2025: BHIVA guidelines in HIV Medicine](https://doi.org/10.1111/hiv.70091)
+@radiation-in-pregnancy
+## K
+- Nearly every question in this chapter has the same answer: the dose was far too low to matter.
+- Deterministic harm to the fetus needs about 100 mGy or more. Almost no diagnostic test reaches that.
+- A chest X-ray delivers under 0.01 mGy to the fetus. An abdominal CT delivers tens of mGy.
+- The most sensitive window for the brain is 8 to 15 weeks.
+- Below 100 mGy there is no measurable rise in malformation or miscarriage. Say that clearly and early.
+- Childhood cancer risk rises slightly and in proportion to dose, with no threshold.
+- Never delay an urgently needed maternal scan because of pregnancy. A missed pulmonary embolism kills.
+- Radioiodine is different: after about 10 to 12 weeks it is taken up by the fetal thyroid and can destroy it.
+- No inherited effect of radiation has been shown in human offspring, including the children of atomic bomb survivors.
+## B
+Questions about radiation reach genetics clinics by two routes: a woman scanned before she knew she was pregnant, and a woman who needs imaging now. Both are answered with a dose estimate from medical physics, not with a guess.
+## T
+### Two kinds of effect
+| Type | Behaviour |
+| Deterministic: malformation, brain effects, growth | A threshold, around 100 mGy, below which it does not happen |
+| Stochastic: cancer | No threshold; probability rises with dose |
+This distinction is the heart of the subject and is worth being able to explain in one sentence.
+### Timing
+| Weeks after conception | Main risk |
+| 0 to 2 | All or nothing: loss, or no effect |
+| 3 to 8 | Malformation, at high dose |
+| 8 to 15 | Greatest risk to the developing brain |
+| 16 to 25 | Less brain sensitivity |
+| After 25 | Mainly cancer risk |
+At very high doses, the historic data from the atomic bombings showed loss of intelligence in proportion to dose for exposure at 8 to 15 weeks. Those doses are not approached by diagnostic imaging.
+### Typical fetal doses
+| Test | Approximate fetal dose |
+| Dental, chest, limb X-ray | Negligible, under 0.01 mGy |
+| Abdominal X-ray | A few mGy |
+| CT of the chest for pulmonary embolism | Well under 1 mGy |
+| CT of the abdomen or pelvis | Tens of mGy |
+| Barium enema or fluoroscopy | Tens of mGy |
+| Nuclear medicine scans | Varies greatly; ask physics |
+Note the counterintuitive one: a CT for pulmonary embolism delivers a tiny fetal dose, because the uterus is not in the beam, while a ventilation-perfusion scan delivers more to the fetus and less to the breast.
+## H
+- Which test, on which date, how many times.
+- Dates of the pregnancy, and whether conception had occurred.
+- Nuclear medicine or radioiodine, and the activity given.
+- Radiotherapy: site, dose and shielding.
+- Occupation: radiographer, nuclear industry, aircrew.
+- What she has already been told, which is often alarming and wrong.
+## E
+Usually nothing to examine. Where the dose was genuinely high, the follow-up is a detailed scan and then growth and head circumference measurements.
+| Look for | How, and meaning |
+| Head size | Only relevant after a high dose at 8 to 15 weeks |
+| Growth | Plot |
+| Development | Routine review |
+| The mother | Her anxiety is the main finding; address it directly |
+## I
+- Ask medical physics for a fetal dose estimate. This is the key investigation and it is free.
+- Detailed scan only if the dose was high.
+- No chromosome test is useful. Chromosome analysis of blood measures recent high-dose exposure in radiation accidents, not diagnostic imaging.
+### Genetics
+- No genetic test is indicated for the exposure.
+- Where a baby has an anomaly after a low dose exposure, investigate as you would any anomaly: array and the usual pathway. Do not attribute it to the X-ray.
+## V
+### What the human evidence is
+Nearly all of it comes from three sources: the atomic bomb survivors, people treated with radiotherapy, and the children of nuclear accidents. Diagnostic doses have been studied mainly for childhood cancer, where a small excess risk is estimated rather than observed directly.
+### Childhood cancer
+The conventional estimate is an additional childhood cancer risk of roughly 1 in 13,000 per mGy of fetal dose, against a background of about 1 in 500 children. So a 10 mGy exposure adds something of the order of 1 in 1,300 to a background of 1 in 500. Put both numbers in the same sentence, because the relative figure sounds frightening and the absolute figure does not.
+### Heritable effects
+No increase in congenital anomalies or genetic disease has been shown in the children of irradiated people, including the extensively studied children of atomic bomb survivors. This is a common question in clinic and the answer is reassuring and evidence-based.
+### Radioiodine
+The fetal thyroid takes up iodine from about 10 to 12 weeks. Radioiodine given after that point can ablate it, causing permanent congenital hypothyroidism. Before that, the concern is the whole-body dose. Pregnancy must be excluded before treatment, and conception is deferred afterwards: conventionally about 6 months for women and 4 to 6 months for men.
+## X
+### Sum 1: chest X-ray at 5 weeks, before she knew
+Fetal dose under 0.01 mGy. No measurable risk. Written reassurance and nothing else.
+### Sum 2: abdominal CT at 10 weeks, 25 mGy
+Below the deterministic threshold. Quote a small added cancer risk, of the order of 1 in 500 above a background of 1 in 500, and offer a detailed scan for reassurance.
+### Sum 3: radiotherapy to the chest for lymphoma, with shielding
+Ask physics. Scattered dose may be low. This needs a joint discussion, not a clinic letter.
+### Sum 4: radioiodine at 14 weeks, given before pregnancy was known
+Urgent endocrine referral: the fetal thyroid may be destroyed. Plan for neonatal thyroid testing and treatment.
+### Sum 5: she asks whether her grandchildren are at risk
+No heritable effect has been demonstrated in people.
+## D
+| Concern raised | What it usually is |
+| Small head after low-dose imaging | Coincidence or a genetic cause; investigate properly |
+| Miscarriage after an X-ray | Background risk; 1 in 5 pregnancies |
+| Anomaly after a CT | Background 2 to 3 in 100 |
+| Anxiety that persists after reassurance | Needs a second appointment, not a second scan |
+| Occupational exposure worry | Dose badge records answer it |
+| MRI in pregnancy | No ionising radiation; gadolinium is avoided |
+## N
+Where the dose was low, outcome is that of any pregnancy. Where it was genuinely high, outcome depends on the dose and the timing, and is a specialist discussion with medical physics and fetal medicine. The commonest lasting harm in this area is an unnecessary termination after wrong advice.
+## M
+- Get the dose estimate first, before saying anything definite.
+- Give the reassurance in writing. Families reread letters.
+- For future imaging: ultrasound and MRI first where they answer the question, but never withhold a needed CT.
+- Shield where it does not degrade the image, though modern practice relies more on collimation and dose settings.
+- Nuclear medicine or radioiodine exposure: refer to endocrinology and physics.
+## G
+- The task is almost always reassurance delivered with authority. Vague answers do harm here.
+- Use absolute numbers and the background rate.
+- Never suggest termination for diagnostic-level exposure. There is no justification for it.
+- Record the dose estimate in the notes so that the next clinician does not start again.
+## P
+- Where imaging is needed in pregnancy, choose ultrasound or MRI first if they answer the question.
+- Avoid gadolinium.
+- Exclude pregnancy before radioiodine and before planned radiotherapy to the abdomen or pelvis.
+- Advise the standard interval before conception after radioiodine.
+## Q
+? A woman had a chest X-ray at 6 weeks. What do you tell her?
+= The fetal dose is a tiny fraction of a mGy, and there is no measurable risk.
+? What dose is conventionally taken as the threshold for deterministic harm?
+= About 100 mGy.
+? Which weeks carry the greatest risk to the brain?
+= 8 to 15 weeks after conception.
+? Why is radioiodine treated differently from X-rays?
+= The fetal thyroid concentrates it from about 10 to 12 weeks and can be destroyed.
+## W
+- Do not delay an urgent maternal CT.
+- Do not quote relative risks alone.
+- Do not order chromosome tests after imaging.
+- Do not forget to ask about nuclear medicine, which people do not call a scan.
+## S
+UK Teratology Information Service. The hospital medical physics department. Public health radiation advice services.
+## R
+- [UKTIS: bumps leaflets on diagnostic imaging](https://www.medicinesinpregnancy.org/)
+- [Health Protection Agency and partners: protection of pregnant patients during diagnostic medical exposures](https://www.gov.uk/)
+@l1cam-hydrocephalus
+## K
+- The commonest inherited cause of hydrocephalus, and the one to think of in a boy with large ventricles.
+- L1CAM is on the X chromosome, so the family pattern is affected boys with carrier women.
+- The sign to look for is the thumb held bent across the palm. It is present in about half.
+- The MRI shows a narrow aqueduct, an absent or thin corpus callosum and a small corticospinal tract.
+- One gene, four old names: hydrocephalus with stenosis of the aqueduct, MASA syndrome, X-linked spastic paraplegia type 1, and X-linked absent corpus callosum. They are the same condition.
+- Truncating variants in the extracellular part give the severe end; missense variants in the fibronectin domains are usually milder.
+- A shunt treats the pressure. It does not treat the learning disability, which comes from the malformation.
+- Hirschsprung disease occurs in some families, and L1CAM may act as a modifier for it.
+- A boy with aqueduct stenosis, no variant and no family history still carries a recurrence risk of a few per cent.
+## B
+L1 syndrome affects roughly 1 in 30,000 boys. It accounts for a minority of all congenital hydrocephalus, most of which follows bleeding, infection or a malformation with no single-gene cause. More than 200 genes have now been linked to congenital hydrocephalus in research series, but L1CAM remains the one with a clear clinical pathway.
+## T
+### What the protein does
+L1CAM is a cell adhesion molecule on the surface of growing axons. It lets axons stick to one another and to the surfaces they grow along, and it signals back into the cell to steer them. Without it, long tracts fail to cross the midline or to find their targets, which explains the thin corpus callosum, the small pyramids in the brainstem and the spasticity.
+### Why the ventricles are large
+Two mechanisms are argued. The older view is that the aqueduct is blocked. The newer view is that the aqueduct narrows secondarily because the surrounding tracts are thin, and that the ventricles are large partly because the brain itself is poorly formed. The practical consequence is the same: shunting lowers pressure but does not restore the brain.
+### The four phenotypes
+| Old name | Features |
+| HSAS | Hydrocephalus, narrow aqueduct, adducted thumbs, severe disability |
+| MASA | Mental retardation, aphasia, shuffling gait, adducted thumbs |
+| SPG1 | Spastic paraplegia, milder learning difficulty |
+| X-linked ACC | Absent corpus callosum with variable disability |
+These names persist in old notes. Use L1 syndrome and describe the features.
+## H
+- Scan findings: when were the ventricles first large, and how fast did they grow?
+- Birth: head size, delivery, shunt and when.
+- Thumbs: were they ever held across the palm? Ask for baby photographs.
+- Walking, stiffness, speech, school.
+- Bowels: constipation from birth, Hirschsprung disease.
+- Family: boys with hydrocephalus, learning disability, stiff legs or early death, on the mother’s side. Ask about terminations and stillbirths.
+## E
+| Look for | How, and meaning |
+| Thumbs | Held flexed and adducted across the palm, often fixed |
+| Head | Size, shunt scars, sutures |
+| Legs | Increased tone, brisk reflexes, scissoring, toe walking |
+| Speech | Often very limited |
+| Eyes | Squint, poor downgaze |
+| Spine | Secondary scoliosis |
+| Abdomen | Distension, constipation |
+| Mother | Examine her thumbs too: some carriers have subtle signs |
+## I
+- MRI: aqueduct, corpus callosum, septum pellucidum, brainstem size, white matter.
+- R86 for hydrocephalus, including copy number analysis, which matters because deletions occur.
+- Exclude acquired causes: congenital infection screen, platelet antibodies if there was bleeding, and a history of prematurity.
+- Rectal biopsy where Hirschsprung disease is suspected.
+### Genetics
+- R86 in the affected boy. If no variant is found, consider wider analysis: AP1S2, MPDZ, CCDC88C and others cause overlapping pictures.
+- Test the mother once a variant is found. A clear result in her does not exclude gonadal mosaicism.
+- In a family with no variant, carrier testing is not possible and advice rests on the pedigree.
+## V
+### Genotype and phenotype
+Variants that truncate the protein, and those affecting the extracellular domains, give the severe end: hydrocephalus at birth, profound disability, early death in some. Missense variants in the fibronectin type III domains, and variants affecting only the intracellular part, tend to give the milder end, with walking and moderate learning disability. The correlation is real but not reliable enough to predict an individual, and brothers with the same variant can differ.
+### Carrier women
+About 5% of carriers have mild signs, typically an adducted thumb or a thin corpus callosum found incidentally. Most are entirely well. This is useful when examining a mother who is worried about herself.
+### Hirschsprung disease
+L1CAM variants have been reported in families where hydrocephalus and intestinal aganglionosis occur together, and the gene has been proposed as a modifier that raises the chance of Hirschsprung disease in a child who already carries risk at RET. Ask about bowels in every L1 family.
+## X
+### Sum 1: a carrier mother
+1 in 2 of her sons inherit it and are affected. 1 in 2 of her daughters are carriers. Overall 1 in 4 of pregnancies is an affected boy.
+### Sum 2: an isolated affected boy, mother tests negative
+Most such variants are new, but the mother may be a gonadal mosaic. Quote a small but real recurrence risk, often given as a few per cent, and offer prenatal testing.
+### Sum 3: an isolated boy with aqueduct stenosis and no variant found
+This is the common clinic situation. The usual figure quoted for a brother is about 4%. Say that it is an empiric figure, not a gene-based one.
+### Sum 4: an affected man who survives to have children
+All his daughters are carriers. None of his sons is affected.
+### Sum 5: a female fetus in a known family
+Not affected in the great majority. Discuss the small chance of mild signs rather than offering termination.
+## D
+| Condition | Difference |
+| Post-haemorrhagic hydrocephalus | Prematurity, bleeding on scan |
+| Post-infectious hydrocephalus | Infection screen, calcium |
+| Dandy-Walker malformation | Cerebellar vermis, posterior fossa cyst |
+| AP1S2 and MPDZ disease | Overlapping; found on a wider panel |
+| <a href="#ref-vacterl-association">VACTERL with hydrocephalus</a> | FANCB; limb and vertebral anomalies |
+| Tubulin and dystroglycan genes | Cortical malformation dominates |
+| <a href="#ref-achondroplasia">Achondroplasia</a> | Short limbs; large head with mild ventriculomegaly |
+| <a href="#ref-neural-tube-defects">Open spina bifida</a> | Chiari II; the spine lesion is the diagnosis |
+## N
+The severe end causes death around birth or profound disability. The milder end allows walking with stiffness, limited speech and moderate learning disability. Shunt complications, infection and blockage, are a lifelong issue. Intelligence is determined by the malformation and not by how well the shunt works, which families find hard and must be told gently and repeatedly.
+## M
+- Neurosurgery for shunting, with a clear plan for suspected blockage.
+- Physiotherapy and spasticity management, including orthoses and botulinum toxin.
+- Communication support: many children understand far more than they can say.
+- Orthopaedics for thumbs, hips and spine.
+- Constipation management, and investigation for Hirschsprung disease where it is severe from birth.
+- Education support and a transition plan to adult services.
+## G
+- Draw the pedigree back three generations and ask specifically about boys who died young.
+- Offer carrier testing to sisters and maternal aunts once a variant is known, with discussion of timing.
+- Warn that a shunt will not change learning, before surgery rather than after.
+- Document the exact variant: families move, and the information is needed decades later.
+## P
+- Known variant: chorionic villus sampling from 11 weeks, or preimplantation genetic testing.
+- Fetal sexing by cell-free DNA from 9 weeks narrows the question quickly.
+- No variant known: offer serial scans, but warn that the ventricles may look normal until after 20 weeks, so a normal 20-week scan is not conclusive.
+- Where the head is very large, plan the mode of delivery with obstetrics.
+## Q
+? A boy has hydrocephalus and his thumbs are held across his palms. Which gene?
+= L1CAM.
+? His mother tests negative for the familial variant. What recurrence risk do you quote?
+= A small one, because of possible gonadal mosaicism; offer prenatal testing.
+? Why does shunting not improve learning?
+= The disability comes from the malformed tracts, not from the pressure.
+? Which bowel condition should you ask about in these families?
+= Hirschsprung disease.
+## W
+- Do not reassure on a normal 20-week scan.
+- Do not forget copy number analysis.
+- Do not call a carrier mother unaffected without examining her thumbs and asking about her schooling.
+- Do not promise that a shunt will change the outcome.
+## S
+Shine (spina bifida, hydrocephalus and related conditions). Contact. Unique.
+## R
+- [Stumpel and Vos: L1 syndrome, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1484/)
+- [Liu 2024: genetics of congenital hydrocephalus](https://doi.org/10.1186/s40779-024-00560-5)
+- [Parisi 2002: L1CAM and Hirschsprung disease](https://doi.org/10.1002/ajmg.10185)
+@periventricular-nodular-heterotopia
+## K
+- Neurones that never finished their journey sit in lumps along the ventricle wall.
+- The classic form is bilateral nodules along both ventricles in a woman with epilepsy and normal intelligence.
+- FLNA is the gene: X-linked, and lethal before birth in most affected males.
+- So the pedigree is women with epilepsy, miscarriages of male pregnancies, and no father-to-child transmission.
+- Look beyond the brain. FLNA also causes aortic dilatation, valve disease, joint laxity, easy bruising and, in some, severe infant lung disease.
+- Everyone with FLNA heterotopia needs an echocardiogram with aortic measurement, repeated over time.
+- One-sided nodules are usually not FLNA and are usually not inherited, but they carry the hardest epilepsy.
+- Seizures usually start in the teens and are often focal, with normal learning.
+- The nodules are made of grey matter, so they can generate seizures themselves.
+## B
+Periventricular nodular heterotopia is found increasingly often as MRI improves, and many cases are picked up when someone has a scan for another reason. FLNA explains nearly all familial bilateral cases and around a quarter of apparently sporadic bilateral cases. ARFGEF2 causes a recessive form with a small head, and copy number changes, particularly at 22q11.2 and 5q, account for others.
+## T
+### What filamin A does
+Filamin A cross-links actin filaments into a branching network under the cell membrane. A migrating neurone needs that network to change shape and to grip the fibre it travels along. Without it the neurone cannot leave the germinal zone, so it stays where it was born: against the ventricle wall. The same protein is needed in blood vessel walls, heart valves, lung and gut, which explains the problems outside the brain.
+### Why males are usually absent
+Complete loss of filamin A is lethal to a male fetus. Affected families therefore show male miscarriages, and surviving males usually have a milder, often mosaic or hypomorphic variant. A man with FLNA heterotopia is unusual and the family should be re-examined.
+### Patterns on MRI
+| Pattern | Typical associations |
+| Bilateral, lining both ventricles | FLNA; women; epilepsy; normal intelligence |
+| Bilateral posterior | Often with cerebellar and hippocampal changes; more neurological signs |
+| Unilateral | Usually sporadic; most likely to have hard-to-treat epilepsy |
+| With small head | ARFGEF2, recessive |
+A large series of 100 patients found that classical bilateral cases were mostly female, more often had arachnoid cysts and cardiac abnormalities, and were often seizure-free; that bilateral asymmetrical or posterior cases more often had hippocampal and cerebellar abnormalities and neurological deficits; and that unilateral cases were the ones most likely to develop drug-resistant epilepsy.
+## H
+- Seizures: age at onset, type, warning, frequency, drugs tried.
+- Reading and school performance: specific reading difficulty is reported.
+- Headache, which is common.
+- Breathlessness, and any lung disease in infancy.
+- Bruising, bleeding, joint dislocations, hernias.
+- Family: epilepsy in women, miscarriages, sudden death, aortic surgery, heart valve disease.
+- Any previous scan done for another reason.
+## E
+| Look for | How, and meaning |
+| General | Usually entirely normal |
+| Heart | Murmur of valve disease; blood pressure in both arms |
+| Joints | Hypermobility, scars, stretchy skin |
+| Skin | Easy bruising |
+| Chest | Breathlessness on exertion |
+| Neurology | Usually normal between seizures |
+| Gut | Constipation, obstruction in severe FLNA disease |
+## I
+- MRI is the diagnosis: nodules of grey matter signal lining both ventricles, not enhancing, not calcified.
+- R87 for the malformation panel, which includes FLNA; array as well, because 22q11.2 and other copy number changes cause it.
+- Echocardiogram with aortic root measurement at diagnosis, then at intervals.
+- Lung function or CT where there is breathlessness or a history of infant lung disease.
+- EEG, and video telemetry if surgery is being considered.
+### Genetics
+- A woman with bilateral nodules: test FLNA first.
+- Small head with nodules, consanguinity: ARFGEF2.
+- Unilateral nodules alone: the yield is low; array is still reasonable.
+- Remember that calcified periventricular lesions are infection, not heterotopia.
+## V
+### Seizures
+Epilepsy affects the large majority of people with the classical bilateral form, usually starting in adolescence, and is often focal with secondary spread. Intelligence is typically normal, which surprises people who expect a brain malformation to cause learning disability. Surgery is difficult because the nodules are multiple and may be connected to normal cortex; laser and stereotactic approaches have been used in selected cases.
+### The heart and vessels
+Aortic dilatation, patent ductus arteriosus and valve disease are reported in a substantial minority, with figures up to a third or more in some series. This is the part most often missed when the referral came from neurology. One review of a newborn with a novel FLNA variant describes the combination of cardiovascular, brain and lung involvement in a single child.
+### Lungs
+A severe infantile lung disease, with emphysema-like change, occurs in some children with FLNA variants and can be fatal. It is more often seen in boys with hypomorphic variants.
+## X
+### Sum 1: an affected woman’s pregnancies
+Each pregnancy: 1 in 2 chance of passing on the variant. Male fetuses who inherit it usually miscarry. Among live births, roughly a third are affected daughters, a third unaffected daughters and a third unaffected sons.
+### Sum 2: a woman with nodules and no family history
+About half of FLNA cases are new. Her own children still face the 1 in 2 transmission risk.
+### Sum 3: recurrent male miscarriage in the pedigree
+This is the clue that makes the diagnosis before the MRI does. Ask about it directly.
+### Sum 4: unilateral nodules in a man
+FLNA is unlikely. Recurrence risk is low. Array and reassurance.
+### Sum 5: ARFGEF2 confirmed
+Recessive: 1 in 4 for each pregnancy, and prenatal testing is possible.
+## D
+| Condition | Difference |
+| <a href="#ref-tuberous-sclerosis">Tuberous sclerosis</a> | Nodules calcify and enhance; skin signs; TSC1 or TSC2 |
+| <a href="#ref-congenital-cytomegalovirus">Congenital cytomegalovirus</a> | Calcification, deafness, not grey matter signal |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Heart, palate; array finds it |
+| ARFGEF2 disease | Small head, recessive, progressive |
+| Subcortical band heterotopia | DCX or PAFAH1B1; a band, not nodules |
+| <a href="#ref-classical-ehlers-danlos-syndrome">Ehlers-Danlos syndromes</a> | Joint and skin signs without nodules |
+| NEDD4L disease | Nodules with cleft palate and toe anomalies |
+| Grey matter heterotopia from any cause | Check the MRI sequence before calling it anything |
+## N
+Most people with the classical form live normal lives with treated epilepsy and normal intelligence. The epilepsy can be difficult, particularly in unilateral disease. The risks that shorten life are vascular: aortic dilatation and dissection, and, in a few infants, lung disease. Reading difficulty is reported and worth asking about in children.
+## M
+- Epilepsy care, with assessment for surgery where seizures resist medication.
+- Echocardiogram at diagnosis and at intervals agreed with cardiology, with aortic imaging.
+- Advice on blood pressure, and caution with heavy isometric exercise where the aorta is dilated.
+- Lung assessment if breathless; avoid smoking absolutely.
+- Review before pregnancy, as the aorta needs monitoring through it.
+- Antiepileptic drug choice in women of childbearing age: avoid valproate.
+## G
+- The pedigree is the test here: ask about miscarriage of male pregnancies.
+- Make sure the heart is imaged. Neurology referrals often arrive without it.
+- Explain that normal intelligence is usual, since families expect the worst from the words brain malformation.
+- Offer testing to daughters and sisters; discuss timing with respect to pregnancy.
+## P
+- Known FLNA variant: prenatal diagnosis or preimplantation genetic testing are possible.
+- Fetal MRI in the third trimester can show nodules but is not sensitive enough to exclude them.
+- Discuss the pattern of pregnancy loss openly: it is often the family’s main concern.
+- Plan delivery with cardiology where the aorta is dilated.
+## Q
+? A woman of 25 has her first seizure and an MRI shows nodules lining both ventricles. Which gene, and which non-brain test?
+= FLNA; an echocardiogram with aortic measurement.
+? Her mother had three miscarriages, all male. Why?
+= Loss of filamin A is usually lethal in male fetuses.
+? Which pattern carries the hardest epilepsy?
+= Unilateral heterotopia.
+? A child has nodules and a small head, and the parents are cousins. Which gene?
+= ARFGEF2.
+## W
+- Do not confuse these with the calcified nodules of tuberous sclerosis.
+- Do not stop at the brain.
+- Do not assume learning disability.
+- Do not overlook a family history of aortic disease.
+## S
+Epilepsy Action. Epilepsy Society. Contact. Unique.
+## R
+- [Chen and Walsh: FLNA deficiency, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1213/)
+- [Liu 2017: 100 patients classified by pattern](https://doi.org/10.1016/j.eplepsyres.2017.03.005)
+- [Mandelstam 2013: bilateral posterior heterotopia](https://doi.org/10.3174/ajnr.A3427)
+- [Meliota 2022: heart, brain and lung in one newborn](https://doi.org/10.1097/ANC.0000000000000878)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

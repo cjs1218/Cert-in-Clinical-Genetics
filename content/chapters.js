@@ -4298,7 +4298,7 @@ P Check MMR before pregnancy; avoid conception for 1 month after. Accidental MMR
 S Sense.
 
 @congenital-toxoplasmosis
-B The parasite comes from undercooked meat, soil or cat faeces. Transmission rises with gestation (about 5 to 15% in the first trimester to 60 to 70% or more in the third), while severity falls. About 1 in 10,000 UK births or fewer.
+B The parasite comes from undercooked meat, soil or cat faeces. Transmission rises with gestation (about 5 to 15% in the first trimester, reaching up to 90% in the last days), while severity falls. About 1 in 10,000 UK births or fewer.
 H Meat, gardening, cats, fever, nodes, weeks.
 E Head size, eyes (scars at the macula), liver, spleen, seizures, tone.
 I IgG, IgM, avidity at the reference laboratory (Swansea). • Amniotic PCR after 18 weeks and 4 weeks after infection. • Baby: PCR, IgM, brain imaging, eye check.
@@ -4310,19 +4310,19 @@ P Spiramycin early; combination treatment if the fetus is infected. Prevention: 
 S Tommy’s, Contact.
 
 @congenital-cytomegalovirus
-B CMV affects about 1 in 200 UK births and causes up to a quarter of childhood deafness. First infection in the first trimester carries the most harm, with about 30 to 40% transmission.
+B CMV affects about 1 in 200 births in high-income countries (1 in 71 in low- and middle-income countries) and causes up to a quarter of childhood deafness. First infection in the first trimester carries the most harm, with about 30 to 40% transmission; risk after 12 weeks appears very low. About 1 in 8 infected babies has signs at birth.
 H Toddlers at home, work with children, flu-like illness. • Newborn hearing result.
 E Growth, head, petechiae, liver, spleen, eyes, tone.
 I Baby: urine or saliva PCR by day 21; later, stored blood spot (misses some). • Blood count, liver tests, brain imaging, eyes, hearing. • Mother: IgG avidity. • Amniotic PCR after 20 to 21 weeks.
 D Aicardi-Goutières syndrome, toxoplasmosis, Zika, rubella, RNASET2 disease, primary microcephaly, polymicrogyria genes, connexin 26 deafness.
 N About 10 to 15% have signs at birth; about half of them have lasting problems. Of well babies, 10 to 15% develop deafness, sometimes years later.
-M Valganciclovir for 6 months in moderate or severe disease, started within 4 weeks (some benefit to 12 weeks). • Hearing tests to school age. • Vision and development review.
+M Valganciclovir for 6 months in moderate or severe disease, started within 4 weeks (some benefit to 12 weeks): RCOG summarises this as reducing hearing loss in 5 of 6 babies. Check blood counts for neutropenia. • Hearing tests to school age. • Vision and development review.
 G No genetic risk. Later pregnancies: low risk (about 1% or less).
-P Hygiene: wash hands after nappies, do not share cutlery or kiss toddlers on the mouth. High-dose valaciclovir after early first infection lowers transmission.
+P Hygiene: wash hands after nappies, do not share cutlery or kiss toddlers on the mouth. High-dose valaciclovir (8 g a day) after early first infection lowers transmission by about two thirds, with acute kidney injury in about 1 in 60 women.
 S CMV Action.
 
 @herpes-simplex-and-the-newborn
-B Newborn herpes affects about 1 in 6,000 to 30,000 UK births, more often in recent years. First genital infection near birth carries about 40% risk; recurrent infection under 3%. HSV-1 can also come from cold sores after birth.
+B UK surveillance (BPSU, 2019 to 2022) found 6.9 cases per 100,000 live births, against 1.65 per 100,000 in 1986 to 1991. About 52% are now HSV-1. First genital infection near birth carries about 40% risk; recurrent infection under 3%. HSV-1 can also come from cold sores after birth.
 H Genital or oral herpes in either parent (often none known), cold sores in visitors, fever, poor feeding at days 5 to 21.
 E Blisters (absent in many), eyes, seizures, liver, breathing, bleeding.
 I PCR from skin, eye, mouth, blood and spinal fluid. • Liver tests, clotting. • MRI and EEG.
@@ -4346,13 +4346,13 @@ P Avoid non-essential travel to outbreak areas when pregnant. Condoms: 2 months 
 S Contact, NaTHNaC travel advice.
 
 @hiv-in-pregnancy
-B Without treatment, 15 to 45% of babies are infected. In the UK this is now about 0.3% or lower with treatment. CCR5 Δ32 (two copies, about 1% of northern Europeans) gives strong resistance to most strains.
+B Without treatment, 15 to 45% of babies are infected. In the UK it is now about 0.2%, and close to zero where treatment began before conception, the viral load stayed undetectable, the baby had prophylaxis and there was no breastfeeding. CCR5 Δ32 (two copies, about 1% of northern Europeans) gives strong resistance to most strains.
 H Treatment, viral load, partner, previous children, other infections.
 E Baby is usually normal.
 I Offer antenatal test to all. • Viral load at 36 weeks. • Baby: PCR at birth, 6 and 12 weeks, and antibody at 22 to 24 months.
 D Inborn immune disease in an infant with recurrent infection.
 N Uninfected babies do well. Infected children on early treatment have near normal life span.
-M Lifelong treatment for the mother. • Baby: 2 to 4 weeks of zidovudine, longer or combined if high risk.
+M Lifelong treatment for the mother. • Baby: zidovudine alone for 2 weeks (very low risk) or 4 weeks (low risk); combination treatment started within hours where the maternal viral load is detectable or unknown.
 G Not inherited. HLA-B*57:01 testing before abacavir is a classic pharmacogenetic example.
 P Vaginal birth if viral load is under 50. Drugs: no clear rise in anomalies; dolutegravir is now considered safe. Formula milk is safest; supported breastfeeding is possible with full suppression.
 S Terrence Higgins Trust, CHIVA, Positively UK.
@@ -4387,7 +4387,7 @@ H Seizures from the teens, headaches, reading difficulty, breathlessness, bruisi
 E Usually normal. Joints, skin, heart murmur, chest, digits.
 I MRI: nodules lining both ventricles. • R87. • Echocardiogram with aorta. • Lung CT or function if breathless. • Array.
 D Tuberous sclerosis nodules, one-sided scattered nodules (usually sporadic), CMV, microcephaly with heterotopia (ARFGEF2), and 22q11.2 or 5q changes.
-N Women: normal learning, seizures in about 80 to 90%, often hard to control. Aortic dilatation or valve disease in up to a third or more. Infant lung disease in some.
+N Women: normal learning, seizures in about 80 to 90%. Unilateral nodules carry the highest chance of drug-resistant epilepsy; classical bilateral cases are often seizure-free. Aortic dilatation or valve disease in up to a third or more. Infant lung disease in some.
 M Seizure care, surgery assessment. • Heart and aorta imaging at diagnosis, then every few years. • Avoid smoking.
 G FLNA: X-linked. Affected mother: 1/3 affected daughters, 1/3 clear daughters, 1/3 clear sons among live births. About half new. ARFGEF2: 1 in 4.
 P Fetal MRI in the third trimester shows some. Heart review before pregnancy.
