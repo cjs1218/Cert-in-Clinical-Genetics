@@ -3230,7 +3230,7 @@ P Fertility treatment works for most. Give babies a check for testes and penis s
 S The Pituitary Foundation, and Kallmann patient groups online.
 
 @congenital-hypothyroidism
-B About 1 in 2,000 to 3,000 UK babies are affected. Failure of the gland to form or move accounts for most, and faults in hormone making for the rest (TPO, DUOX2, TG, SLC5A5, SLC26A4, IYD).
+B About 1 in 2,000 UK babies are affected. Failure of the gland to form or move accounts for most, and faults in hormone making for the rest (TPO, DUOX2, TG, SLC5A5, SLC26A4, IYD).
 H Screening result, jaundice, feeding, constipation, sleepiness, deafness, breathing, chorea. • Mother’s thyroid disease, drugs, iodine. • Related parents.
 E Soft spot, tongue, goitre, hernia, tone, growth, heart, palate and hair.
 I Venous TSH and free T4 at once. • Thyroid ultrasound or isotope scan, without delaying treatment. • R145. • Hearing test. • Array if other anomalies.
@@ -3248,7 +3248,7 @@ E Muscular build, no fat in cheeks or buttocks, large liver, dark skin folds, um
 I Very low leptin, high triglycerides and insulin, liver tests. • R158. • Echocardiogram, kidney scan, liver scan. • CK.
 D Familial partial lipodystrophy (LMNA, PPARG), insulin receptor disease, progeroid syndromes, HIV or autoimmune lipodystrophy, and cachexia.
 N Diabetes in the teens, fatty liver to cirrhosis, pancreatitis, cardiomyopathy and kidney disease. BSCL2 is more severe, with learning disability in most. Average life span is reduced.
-M National severe insulin resistance service (Cambridge). • Low-fat diet, medium-chain fats in infancy. • Metreleptin under NICE criteria. • Insulin, metformin. • Yearly heart, liver, kidney and eye checks.
+M National severe insulin resistance service (Cambridge). • Low-fat diet, medium-chain fats in infancy. • Metreleptin (NICE HST14: from age 2 in generalised disease). • Insulin, metformin. • Yearly heart, liver, kidney and eye checks.
 G Autosomal recessive, 1 in 4. Partial lipodystrophy is usually dominant: 1 in 2.
 P Women have reduced fertility; pregnancies need specialist diabetes and lipid care. Prenatal testing by known variants.
 S Lipodystrophy UK.
@@ -3272,13 +3272,13 @@ E Clubbing, crackles, hair, nails, mouth patches, skin pigment, spleen.
 I High-resolution CT, lung function. • R421. • Blood count, liver tests. • Telomere length. • Connective tissue disease antibodies.
 D Idiopathic fibrosis, hypersensitivity pneumonitis, rheumatoid lung, sarcoidosis, Hermansky-Pudlak syndrome, and drug effects.
 N Telomere disease presents at about 50 to 60 and declines quickly. Later generations may be younger as telomeres shorten. Surfactant A2 variants add lung cancer risk.
-M Antifibrotic drugs by NICE criteria, oxygen, rehabilitation. • No smoking. • Care with immune suppression in telomere disease. • Transplant with blood and liver assessment. • Vaccines.
+M Antifibrotic drugs by NICE criteria (nerandomilast is licensed, but NICE draft guidance says no), oxygen, rehabilitation. • No smoking. • Care with immune suppression in telomere disease. • Transplant with blood and liver assessment. • Vaccines.
 G Autosomal dominant with reduced penetrance, 1 in 2 to inherit. Predictive testing is possible in adults, with limited proven benefit beyond smoking and exposure advice. Short telomeres can be inherited without the variant.
 P RTEL1 or PARN from both parents can cause severe childhood telomere disease.
 S Action for Pulmonary Fibrosis.
 
 @asthma
-B Asthma affects about 1 in 12 UK adults and 1 in 11 children. Heritability is about 60 to 70%. The 17q21 region matters most in childhood onset. Filaggrin variants add risk when there is eczema.
+B Asthma affects about 1 in 12 UK adults and 1 in 11 children. Heritability is about 60 to 80% (82% in Swedish child twins). The 17q21 region matters most in childhood onset. Filaggrin variants add risk when there is eczema.
 H Pattern, triggers, eczema, smoking, work. • Wet cough daily, newborn breathing trouble, sinus or ear disease, poor growth, bowel symptoms: think again.
 E Often normal. Clubbing, chest shape, nasal polyps and heart position suggest another cause.
 I Lung function, exhaled nitric oxide and eosinophils by national guidance. • No genetic test. • If atypical: sweat test, immune tests, ciliary tests, alpha-1 antitrypsin.
@@ -3290,13 +3290,13 @@ P Continue inhalers in pregnancy: poor control is the greater danger.
 S Asthma + Lung UK.
 
 @heritable-pulmonary-arterial-hypertension
-B BMPR2 variants are found in about 70 to 80% of familial and 10 to 20% of “idiopathic” disease. Others include ACVRL1, ENG, SMAD9, CAV1, KCNK3, TBX4, SOX17 and GDF2. EIF2AK4 causes veno-occlusive disease.
+B BMPR2 variants are found in about 70 to 80% of familial and 10 to 20% of “idiopathic” disease. Others include ACVRL1, ENG, SMAD9, KCNK3, TBX4, SOX17, GDF2, and CAV1 (not on R188). EIF2AK4 causes veno-occlusive disease.
 H Breathlessness, fainting on exertion, chest pain. • Appetite suppressants, stimulants. • Nosebleeds, congenital heart disease, knee problems (TBX4). • Sudden deaths, especially after birth.
 E Loud second heart sound, raised neck vein, ankle swelling, clubbing (EIF2AK4), telangiectases, small kneecaps and toe gap.
 I Echocardiogram, then right heart catheter. • CT, lung perfusion scan, HIV and antibody tests. • R188. • Low gas transfer suggests EIF2AK4.
 D Clots, lung disease, left heart disease, scleroderma, portal hypertension, HHT, congenital heart disease.
 N Average onset is in the 30s to 40s, earlier with BMPR2. Survival has improved with drug combinations but remains reduced. EIF2AK4 disease does badly and can worsen with vasodilators.
-M National pulmonary hypertension centres. • Combination drugs, sotatercept by current guidance, transplant. • Avoid pregnancy, high altitude and dehydration. • EIF2AK4: early transplant referral.
+M National pulmonary hypertension centres. • Combination drugs, sotatercept by NICE TA1161, transplant. • Avoid pregnancy, high altitude and dehydration. • EIF2AK4: early transplant referral.
 G BMPR2: 1 in 2 to inherit; lifetime risk about 42% in women and 14% in men. Offer testing to adults, then yearly review with echocardiogram in carriers. EIF2AK4: recessive, 1 in 4.
 P Pregnancy carries high maternal mortality: offer effective contraception and specialist advice. Well carriers need assessment before pregnancy. PGT is available.
 S PHA UK.
@@ -3309,7 +3309,7 @@ I Split bilirubin the same day. • Ultrasound, GGT, clotting. • Biopsy or cho
 D Alagille syndrome, alpha-1 antitrypsin deficiency, cystic fibrosis, choledochal cyst, PFIC, infection, galactosaemia and panhypopituitarism.
 N Fatal by about 2 without surgery. Bile flow returns in about half to 60% after Kasai. About half keep their own liver at 5 years. It is the commonest reason for liver transplant in children.
 M Refer the same day to King’s College London, Birmingham or Leeds. • Vitamin K. • Kasai, then vitamins, nutrition and antibiotics for cholangitis. • Transplant.
-G Isolated: recurrence under 1%. Laterality type: consider PKD1L1 (1 in 4) or other laterality genes.
+G Isolated: recurrence under 1%. Laterality type: R139, and consider PKD1L1 (1 in 4) or other laterality genes.
 P Rarely seen on scan as a cyst. No prenatal test.
 S Children’s Liver Disease Foundation.
 
@@ -3317,10 +3317,10 @@ S Children’s Liver Disease Foundation.
 B UGT1A1 joins bilirubin to glucuronic acid. Type 1 has none, and type 2 has under 10% activity. Incidence is about 1 in a million.
 H Jaundice from the first days, lasting beyond weeks, drowsiness, arching. • Related parents.
 E Jaundice only. Tone, hearing, eye movements and reflexes for brain injury.
-I Unconjugated bilirubin: over 340 µmol/l in type 1, about 100 to 340 in type 2. • Normal blood film and liver enzymes. • Phenobarbital trial lowers type 2 by over 25 to 30%. • UGT1A1 testing within R171.
+I Unconjugated bilirubin: over 340 µmol/l in type 1, about 100 to 340 in type 2. • Normal blood film and liver enzymes. • Phenobarbital trial lowers type 2 by over 25 to 30%. • UGT1A1 is on R171 and R98; speak to the lab, as R171 is worded for conjugated jaundice.
 D Haemolysis, breast milk jaundice, hypothyroidism, Gilbert syndrome with G6PD deficiency or spherocytosis.
 N Type 1: brain damage risk for life, worse with illness. Phototherapy loses effect in the teens as skin thickens. Type 2: usually normal life.
-M Type 1: phototherapy 10 to 12 hours daily, calcium phosphate, rapid care of illness, liver transplant. Gene therapy is in trials. • Type 2: phenobarbital if needed. • Avoid drugs that displace bilirubin, such as sulfonamides and ceftriaxone.
+M Type 1: phototherapy 10 to 12 hours daily, calcium phosphate, rapid care of illness, liver transplant. Gene therapy is in trials, with 4-year results in three people. • Type 2: phenobarbital if needed. • Avoid drugs that displace bilirubin, such as sulfonamides and ceftriaxone.
 G Autosomal recessive, 1 in 4. Parents may have Gilbert syndrome, which also affects risk of jaundice in other children.
 P Prenatal testing with known variants. Plan phototherapy from birth.
 S Children’s Liver Disease Foundation.

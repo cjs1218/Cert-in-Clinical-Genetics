@@ -521,6 +521,22 @@ olfactory bulb; olfactory bulbs = the part of the brain, just above the nose, th
 anosmia; anosmic = having no sense of smell. Many people born with it have never noticed.
 inhibin B = a hormone made by the testis and ovary. A very low level in a boy suggests that the testis has not been switched on.
 oligogenic = caused by variants in a few genes acting together.
+thyroglobulin = the large protein on which the thyroid gland builds its hormones.
+dysgenesis = an organ that did not form properly, such as a missing or misplaced thyroid gland.
+dyshormonogenesis = a fault in making thyroid hormone when the gland itself is present.
+lipodystrophy = a disease with too little body fat. Fat then builds up in the liver, muscle and blood.
+triglycerides = the main type of fat carried in the blood. Very high levels can cause pancreatitis.
+surfactant = a soap-like film in the lungs that stops the small air sacs from closing.
+interstitial lung disease = a group of diseases that thicken or scar the lung tissue between the air sacs.
+gas transfer = a breathing test that shows how well oxygen can pass from the lungs to the blood.
+antifibrotic; antifibrotics = a drug that slows scarring, such as nintedanib or pirfenidone.
+missing heritability = the gap between how much twin studies say genes matter and how much known variants explain.
+right heart catheter = a thin tube passed through a vein to measure pressures in the heart and lung arteries.
+veno-occlusive disease = narrowing of the small veins of the lung. Usual lung pressure drugs can flood the lungs.
+conjugated bilirubin; unconjugated bilirubin = bilirubin is conjugated when the liver has made it able to dissolve and pass into bile. Before that it is unconjugated.
+Kasai operation = an operation that joins a loop of bowel to the liver to let bile drain in biliary atresia.
+kernicterus = brain damage from very high unconjugated bilirubin.
+phototherapy = blue light treatment that changes bilirubin in the skin so that the body can remove it.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

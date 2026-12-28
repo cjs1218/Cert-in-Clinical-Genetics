@@ -23129,4 +23129,1121 @@ Kallmann syndrome patient groups online. The Pituitary Foundation. RoCHHeS (Euro
 - [Patil 2022: genes in 522 people](https://doi.org/10.1111/cen.14822)
 - [Dwyer 2026: recovery](https://doi.org/10.1210/clinem/dgaf610)
 - [Acierno 2020: mosaic variants](https://doi.org/10.1038/s41436-020-0896-0)
+
+@congenital-hypothyroidism
+## K
+- The commonest hormone problem at birth. It is treatable, and untreated it harms the brain.
+- UK babies are screened on day 5 with TSH. A result of 8 or more needs action.
+- TSH screening misses hypothyroidism from pituitary disease. If a baby looks ill, test free T4 whatever the screen said.
+- Most cases are a gland that did not form or did not move into place. A gene is found in only about 7% of these.
+- If the gland is in the right place, think of a fault in making hormone. This is often recessive, 1 in 4.
+- Start thyroxine first. Do not wait for scans or genes.
+## B
+In UK surveillance in 2011 to 2012, lasting disease was found in 5.3 per 10,000 babies, about 1 in 1,900. Lower TSH cut-offs find more mild cases. Girls outnumber boys, mainly when the gland is misplaced.
+## T
+### Four groups
+| Group | What fails | Genes |
+| Gland missing, small or misplaced | Forming or moving | PAX8, NKX2-1, FOXE1, TSHR, GLIS3 |
+| Gland in place, often large | Making hormone | TPO, TG, DUOX2, DUOXA2, SLC5A5, SLC26A4, SLC26A7, IYD |
+| Pituitary | TSH signal | TSHB, TRHR, IGSF1, TBL1X, IRS4 and wider pituitary genes |
+| Tissues | Moving or sensing hormone | SLC16A2, THRA, THRB |
+### Making the hormone
+Iodine enters by SLC5A5 and SLC26A4. DUOX2 makes hydrogen peroxide. TPO uses it to fix iodine on to thyroglobulin (TG). IYD saves unused iodine.
+### Why most cases are not inherited
+Identical twins usually differ. In French screening data, 2% of those with a gland that did not form well had an affected relative. This is over 15 times more than chance. So genes matter, but rarely act alone.
+## H
+- Screening result and the age when it was taken. Was the baby preterm?
+- Jaundice over 2 weeks, poor feeding, constipation, sleepy, cold.
+- Mother: thyroid disease, antibodies, carbimazole, amiodarone, iodine or contrast, seaweed or kelp.
+- Parents related? Goitre or hearing loss in the family?
+- Baby: breathing trouble at birth, floppy, odd movements (NKX2-1).
+## E
+| Look at | Why |
+| Soft spots | Wide back fontanelle |
+| Tongue, cry, skin | Large tongue; hoarse cry; dry, cold skin |
+| Neck | Goitre: look from the side with the head back |
+| Heart | Defects in about 8% |
+| Palate and hair | Cleft palate with spiky hair: FOXE1 |
+| Movement | Chorea or low tone: NKX2-1 |
+| Penis, midline | Pituitary disease |
+| Face | Signs of <a href="#ref-down-syndrome">Down syndrome</a> |
+Most babies found by screening look well.
+## I
+### Same day
+Venous TSH and free T4. Then start treatment.
+### Within days, if it causes no delay
+- Thyroid ultrasound, with or without an isotope scan. Isotope scans work best while TSH is high.
+- X-ray of the knee, in some units: shows how long the problem lasted.
+- Hearing test.
+### Genetics
+- R145. Use it when the gland is missing or small, when hormone making is faulty, or when TSH is raised with a goitre or with no antibodies.
+- Array or R27 if there are other signs. NKX2-1, SLC5A5 and FOXE1 are on R27.
+- If other pituitary hormones are low, R159.
+- TUBB1, CDCA8 and JAG1 have been linked with thyroid disease, but are not on R145.
+### Reading the pattern
+| TSH | Free T4 | Think of |
+| High | Low | Primary disease |
+| High | Normal | Mild or temporary; repeat |
+| Low or normal | Low | Pituitary |
+| Normal or high | Low or normal, with high T3 | SLC16A2 (boys) or THRA |
+## V
+### UK screening cut-off
+A UK study (2018) followed 629 babies with a positive screen for 3 years. A cut-off of 8 did better than 10. UK laboratories have used 8 since April 2018. Preterm babies under 32 weeks need a second test at 28 days, or at discharge if sooner.
+### Gene testing when the gland did not form (France, 2025)
+292 patients had a 78-gene panel. A clear cause was found in 20 (6.8%). In 16 more (5.5%) two genes seemed to act together: one for gland building, and DUOX2 or DUOXA2. Heart defects were found in 7.7% and kidney defects in 3.9%.
+### DUOX2: may be temporary (China, 2025)
+28 children with two DUOX2 variants stopped thyroxine after age 3.
+| Result | Children |
+| Needed treatment again | 7 (25%) |
+| Fully normal | 6 (21%) |
+| Mildly raised TSH only | 15 (54%) |
+The gland grew in many, so they still need checks.
+### Where you come from matters
+In a Chinese study 52% had two variants in hormone-making genes, mostly DUOX2. In Europe, gland formation problems lead.
+## X
+### Sum 1: gland missing, no gene found
+Brother or sister: about 1 in 50 or less. The baby will be screened, but ask for venous bloods early too.
+### Sum 2: TPO disease
+Parents are carriers. Next baby 1 in 4.
+- The well sister asks about her children. She is a carrier with chance 2/3.
+- About 1 in 230 people carry a TPO variant (0.44%).
+- Risk to her child: 2/3 × 1/230 × 1/4 = about 1 in 1,400. This is near the usual risk for any baby.
+### Sum 3: an affected adult with two DUOX2 variants
+About 1.8% of people carry a DUOX2 variant. Child risk = 1 × 0.018 × 1/2 = 0.9%, about 1 in 110. But signs may be mild or short-lived.
+## D
+| Condition | Difference |
+| Temporary raised TSH | Iodine, antibodies, drugs, prematurity |
+| <a href="#ref-hypopituitarism">Hypopituitarism</a> | Low glucose; TSH not raised |
+| <a href="#ref-pendred-syndrome">Pendred syndrome</a> | Deafness; goitre comes later |
+| <a href="#ref-pseudohypoparathyroidism-and-albright-osteodystrophy">GNAS disease</a> | Mildly high TSH; calcium falls later |
+| <a href="#ref-other-choreas">NKX2-1 disorder</a> | Chorea; lung disease |
+| Bamforth-Lazarus (FOXE1) | Cleft; spiky hair |
+| Allan-Herndon-Dudley (SLC16A2) | Boy, very floppy, high T3 |
+| Biotin given to the baby or mother | Can upset the blood test |
+## N
+Treated early, children grow and learn as others do. Severe disease before birth can still leave small gaps in learning or memory. Hearing problems are commoner. Most with a missing gland need treatment for life. Up to a third with a gland in place can stop.
+## M
+### Thyroxine
+- Start as soon as blood is taken, and by 14 days at the latest for a positive screen.
+- Usual start is 10 to 15 micrograms per kg each day, set by the specialist team.
+- Crush the tablet or use a licensed liquid. Give it away from iron, calcium and soya.
+### Blood tests
+At 1 to 2 weeks, then every 2 weeks until stable, then every 1 to 3 months in the first year. Aim for normal TSH and free T4 in the upper half of normal. In pituitary disease follow free T4 only, and give hydrocortisone first if cortisol is low.
+### At about age 3
+If the gland is in place, stop or halve treatment for 4 to 6 weeks and test again.
+### Extra care
+Hearing, learning and speech checks. Move to adult care with a plan, above all in women.
+## G
+- Gland not formed: usually low risk, about 2% or less.
+- Hormone-making fault: 1 in 4.
+- PAX8, NKX2-1: 1 in 2 to pass on. Effects vary, and a parent may be only mildly affected. Test parents’ TSH.
+- One DUOX2 variant can give a short-lived raised TSH.
+- IGSF1, SLC16A2: X-linked.
+- Tell the lab about related parents.
+## P
+- A fetal goitre can block swallowing and raise the fluid. A specialist can treat with thyroxine into the fluid in rare cases.
+- Women on thyroxine need a dose rise as soon as they are pregnant, and tests every 4 to 6 weeks.
+- For the next baby: do not rely on the day 5 screen alone. Take venous bloods if the risk is 1 in 4.
+## Q
+? A baby of 3 weeks has jaundice, low glucose and a small penis. The thyroid screen was normal. What do you test?
+= Free T4 with TSH, cortisol and growth hormone. The UK screen misses pituitary disease.
+? A baby has hypothyroidism, breathing trouble and is floppy. Which gene?
+= NKX2-1. Later look for chorea.
+? The gland is in place and large. What does this suggest?
+= A hormone-making fault. Send R145, and quote 1 in 4 if two variants are found.
+? The mother asks if he will need tablets for life.
+= If the gland is missing, yes. If it is in place, test off treatment at about 3.
+## W
+- Never delay thyroxine for a scan.
+- Do not start thyroxine alone if cortisol may be low.
+- Do not call a DUOX2 child cured. The gland may enlarge.
+## S
+British Thyroid Foundation. Contact.
+## R
+- [van Trotsenburg 2021: European guideline](https://doi.org/10.1089/thy.2020.0333)
+- [Knowles 2018: UK screening cut-off](https://doi.org/10.1210/jc.2018-00658)
+- [Stoupa 2025: two-gene inheritance](https://doi.org/10.1210/clinem/dgaf004)
+- [Sun 2025: DUOX2 after stopping treatment](https://doi.org/10.1177/10507256251372195)
+- [Castanet 2001: family cases](https://doi.org/10.1210/jcem.86.5.7501)
+- [UK laboratory guide to screening](https://www.gov.uk/government/publications/congenital-hypothyroidism-screening-laboratory-handbook/a-laboratory-guide-to-newborn-blood-spot-screening-in-the-uk-for-congenital-hypothyroidism)
+
+@berardinelli-seip-lipodystrophy
+## K
+- Almost no body fat from birth. Fat goes to the liver and muscle instead.
+- Clues: a muscular-looking baby with sunken cheeks, a big liver, a big appetite and very high triglycerides.
+- Main genes are AGPAT2 and BSCL2. Both are recessive, 1 in 4.
+- BSCL2 is worse: learning disability and heart muscle disease are common.
+- Leptin is very low. Metreleptin replaces it. NICE recommends it from age 2 for generalised disease.
+- It is not neglect. These babies are hungry and thin, but have large muscles.
+## B
+Often quoted as 1 in 1 to 10 million. All types of lipodystrophy together were about 3 per million in Spain. It is much commoner in parts of Brazil, Lebanon and where parents are related.
+## T
+### Why fat fails
+AGPAT2 makes building blocks for fat. Seipin (BSCL2) helps a cell form its fat droplet. Without droplets there are no proper fat cells, and so little leptin. Low leptin gives constant hunger. Fat then builds up in the liver, muscle and blood, and insulin stops working.
+### Types
+| Type | Gene | Extra signs |
+| 1 | AGPAT2 | Pads of the palms, soles and joints keep some fat; bone cysts |
+| 2 | BSCL2 | No fat even there; learning disability; heart muscle disease |
+| 3 | CAV1 | Very rare; short; low calcium |
+| 4 | CAVIN1 | Muscle disease, rhythm problems, neck instability, gullet or bowel narrowing |
+### One gene, very different diseases
+Certain single BSCL2 variants (p.Asn88Ser, p.Ser90Leu) cause a dominant nerve disease with weak hands and spastic legs. Fat is normal. Other BSCL2 variants with exon 7 skipping cause a severe childhood brain disease.
+## H
+- Baby: thin face, always hungry, fast growth, big tummy.
+- Heat intolerance and sweating.
+- Milestones and learning.
+- Tummy pain (pancreatitis).
+- Thirst, passing much urine.
+- Periods; heavy hair growth.
+- Fainting or palpitations, above all in types 2 and 4.
+- Related parents; early deaths.
+## E
+| Sign | How to check |
+| No fat under the skin | Pinch the skin on arm, tummy and buttock. It is thin like paper |
+| Cheeks | Hollow, though the baby is well |
+| Palms and soles | Press: is there any pad? If yes, think AGPAT2 |
+| Muscles and veins | Stand out |
+| Muscle ripples | Tap the muscle. A lump rises and lasts a few seconds (CAVIN1) |
+| Skin folds | Dark and velvety on the neck and armpits |
+| Bumps | Small yellow spots on the elbows or buttocks: triglycerides are very high |
+| Tummy | Large liver; belly button bulges |
+| Hands, feet, jaw | Large, as in excess growth hormone |
+| Genitals | Clitoris may be large |
+## I
+- Fasting triglycerides, glucose, insulin, HbA1c, liver tests.
+- Leptin (very low) before any leptin treatment.
+- CK: high in CAVIN1.
+- Urine albumin and kidney scan.
+- Liver scan, and stiffness measure.
+- ECG and echocardiogram. Holter monitor for CAVIN1.
+### Genetics
+- R158. It holds AGPAT2, BSCL2, CAV1, CAVIN1, LMNA, PPARG, PLIN1, PCYT1A and others.
+- BSCL2 is also on R143 (diabetes before 9 months) and R27.
+- CAVIN1 is also on R381 and R79 for muscle disease.
+- The Cambridge severe insulin resistance service will advise.
+## V
+### Life span (Brazil, 2018)
+20 people who died between 1997 and 2017 were studied. Average age at death was 27.
+| Cause | Deaths |
+| Infection | 7 |
+| Liver disease | 7 |
+| Kidney failure | 3 |
+| Sudden or heart | 2 |
+| Pancreatitis | 1 |
+Average life span for the whole group was worked out as 63. Most had no leptin treatment.
+### Spain (2023)
+140 people, 23% with generalised disease. Diagnosis was late in both groups. Metabolic problems came earlier when fat loss was general.
+### Leptin
+The 2016 guideline by several societies says that metreleptin works for metabolic problems in generalised disease with low leptin, and in chosen people with partial disease. There are no large randomised trials.
+### Tirzepatide
+A 2025 letter in a major journal described its use in congenital generalised disease. This is very early evidence.
+## X
+### Sum 1: the next child
+Both parents are carriers: 1 in 4. A well brother is a carrier with chance 2/3.
+### Sum 2: he marries an unrelated woman
+If the disease affects 1 in 4 million, the gene frequency is 1/2,000 and carriers are 1 in 1,000. His child’s risk: 2/3 × 1/1,000 × 1/4 = 1 in 6,000.
+### Sum 3: he marries his first cousin
+Her chance of the family variant is 1/4. Risk = 2/3 × 1/4 × 1/4 = 1 in 24. Test both.
+## D
+| Condition | Difference |
+| Partial lipodystrophy (LMNA, PPARG) | Dominant; limbs thin from puberty; face may be full |
+| Insulin receptor disease (Donohue, Rabson-Mendenhall) | Small baby; triglycerides normal; leptin low |
+| <a href="#ref-hutchinson-gilford-progeria">Progeria</a> and similar | Hair loss; skin and bone changes |
+| Neonatal progeroid (FBN1, POLR3A) | Aged face at birth |
+| Acquired lipodystrophy | Fat lost later; immune disease |
+| Poor feeding or neglect | Muscle is lost too; insulin is low |
+| Diencephalic (Russell) syndrome | Thin and lively; brain tumour |
+## N
+- Growth is fast at first; puberty may be early in girls.
+- Diabetes usually comes in the teens. It can need very large insulin doses.
+- Fatty liver starts in infancy and can lead to cirrhosis.
+- Pancreatitis comes when triglycerides pass about 10 mmol/l.
+- Heart muscle thickens, more in type 2.
+- With modern care and leptin, the outlook should be better. Long-term proof is limited.
+## M
+### Food
+- Low in fat, with even meals. In babies, medium-chain fats lower triglycerides.
+- Limit calories only with a dietitian. Hunger is severe.
+### Metreleptin
+- NICE HST14: age 2 and over with generalised disease. For partial disease: age 12 and over, with HbA1c above 58 mmol/mol or fasting triglycerides above 5 mmol/l, despite standard care.
+- Daily injection. Antibodies can form. Lymphoma has been reported in acquired disease.
+- Do not stop suddenly: triglycerides can jump and cause pancreatitis.
+### Other
+- Metformin, insulin, statins or fibrates. Oestrogen by mouth is not safe, as it raises triglycerides.
+- Yearly check: diabetes, lipids, liver, kidneys and heart.
+- Vaccines, as infection was a leading cause of death.
+- Support for looks, bullying and hunger.
+## G
+- Autosomal recessive, 1 in 4.
+- Test young siblings: disease shows early, so look at triglycerides and liver too.
+- Carriers are well.
+- If a single BSCL2 variant is found, check if it is a nerve variant before you say “carrier”.
+- Partial forms are mostly dominant, 1 in 2.
+## P
+- CVS or PGT-M with known variants.
+- Pregnancy is possible, but diabetes and pancreatitis are real risks. Plan with diabetes, lipid and heart teams.
+- Metreleptin in pregnancy: single reports only. Decide in the national service.
+- Contraception: avoid oestrogen by mouth.
+## Q
+? A baby looks muscular with hollow cheeks and a big liver. Serum looks like milk. What is it?
+= Generalised lipodystrophy. Check triglycerides, glucose and leptin. Send R158.
+? How do you tell AGPAT2 from BSCL2 at the bedside?
+= Fat pads of the palms and soles are kept in AGPAT2. Learning and heart problems suggest BSCL2.
+? An R158 report shows one BSCL2 p.Asn88Ser variant in a man with weak hands.
+= This is a dominant motor nerve disease, not lipodystrophy.
+? She wants to stop metreleptin for a holiday. Advice?
+= No sudden stop. It can cause pancreatitis. Speak to the team.
+## W
+- Do not accuse parents of neglect before checking lipids and liver.
+- Do not give oestrogen tablets.
+- Do not forget the heart in types 2 and 4.
+## S
+Lipodystrophy UK. Contact.
+## R
+- [Brown 2016: practice guideline](https://doi.org/10.1210/jc.2016-2466)
+- [Lima 2018: causes of death](https://doi.org/10.1371/journal.pone.0199052)
+- [Fernández-Pombo 2023: Spain](https://doi.org/10.3389/fendo.2023.1250203)
+- [Ten 2025: tirzepatide letter](https://doi.org/10.1056/NEJMc2413871)
+- [NICE HST14: metreleptin](https://www.nice.org.uk/guidance/hst14)
+
+@surfactant-disorders
+## K
+- Surfactant is the soap-like film that stops air sacs from closing. Gene faults cause lung failure in term babies or lung scarring later.
+- Think of it when a term baby has severe breathing failure with no cause and does not improve in a week.
+- Main genes: SFTPB and ABCA3 (recessive), SFTPC and NKX2-1 (dominant, often new).
+- SFTPB loss is fatal in infancy without lung transplant.
+- Two ABCA3 variants that stop the protein: all had died or had a transplant by age 1.
+- NKX2-1: brain, thyroid and lung. All three may not be there at the start.
+- Send the test early. The result guides kind and honest care.
+## B
+Each gene is rare. Together they cause a few cases per million births in severe form. Childhood interstitial lung disease in all forms is itself rare.
+## T
+### What each gene does
+| Gene | Job | Inheritance |
+| SFTPB | Protein that spreads the film | Recessive |
+| ABCA3 | Pumps fat into the storage body | Recessive |
+| SFTPC | Protein; faulty forms clog the cell | Dominant |
+| NKX2-1 | Switches on the others | Dominant |
+| CSF2RA, CSF2RB | Clearing of old surfactant | Recessive (CSF2RA sits on X and Y) |
+| SFTPA1, SFTPA2 | Protein; adult scarring and lung cancer | Dominant |
+### Why early or late?
+If no surfactant works, the lungs fail in hours. If a faulty protein builds up, cells die slowly and scar.
+## H
+- Weeks of pregnancy, first breath, ventilation, response to surfactant (short-lived).
+- Babies in the family who died of “immature lungs” though born at term.
+- Related parents.
+- Later: fast breathing, cough, poor weight gain, tired with feeds, clubbing.
+- Thyroid result; floppy; late walking; jerky movements (NKX2-1).
+- Adults with lung scarring, chorea or thyroid disease on one side.
+## E
+| Sign | How to check |
+| Fast breathing | Count for a full minute asleep |
+| Drawing in of the chest | Look under the ribs and at the neck |
+| Oxygen level | At rest, asleep and feeding |
+| Clubbing | Put two nails back to back. The small gap is lost |
+| Crackles | Listen at the bases |
+| Growth | Plot; weight falls first |
+| Movement | Low tone in infancy; chorea from about age 2 |
+## I
+- Chest X-ray: hazy lungs, like prematurity. CT: ground-glass haze, thick lines, later cysts.
+- Echocardiogram for lung artery pressure.
+- Venous thyroid tests.
+- Exclude infection, heart disease, cystic fibrosis and immune disease.
+### Genetics
+- R14 for a very ill baby.
+- R462 (childhood interstitial lung disease): needs low oxygen, a CT that fits and age of at least 37 weeks corrected. CT is waived if the child is too ill.
+- R462 holds ABCA3, SFTPB, SFTPC, SFTPA1, SFTPA2, NKX2-1, CSF2RA, CSF2RB, FOXF1, FLNA, TBX4 and others. STING1 is listed under its old name, TMEM173, and MARS1 as MARS.
+- R330 is for FOXF1 only: severe lung pressure in the first 2 days with other defects.
+- Array: NKX2-1 deletions at 14q13.
+- Lung biopsy only if genes give no answer, or a decision cannot wait.
+## V
+### ABCA3: 185 children (2014)
+| Two variants | Failure at birth | Died or transplant by age 1 |
+| Both stop the protein | All | All |
+| Any other pair | 75% | 62% |
+### ABCA3: France (2025)
+36 children. 75% died, at a middle age of 3 months. Survival at 5 years was 25%. Early onset and high lung pressure were bad signs.
+### NKX2-1 (2013)
+21 people found through lung disease. Only 57% had all three parts. 24% had lung signs alone at first.
+### Compared (China, 2025)
+22 children. SFTPC did best, and most improved. NKX2-1 got worse over time.
+### Does hydroxychloroquine work? (2022)
+The only randomised trial in childhood interstitial lung disease. 35 entries, 4 to 12 weeks. No clear benefit. The study was small and short, so it does not settle the matter for each gene.
+### One ABCA3 variant (2026)
+48 babies with breathing distress and a single variant. 17% went home on oxygen, and half of these were off it by 10 months. p.Glu292Val was the commonest in this group.
+### Transplant
+44 children in one US centre had lung transplants. Death and illness stay high, and did not improve much over time.
+## X
+### Sum 1: SFTPB, next baby
+1 in 4. Offer CVS.
+### Sum 2: healthy brother of a child with ABCA3 disease
+Carrier 2/3. Carriers in the population: about 1 in 60 (example). Child’s risk = 2/3 × 1/60 × 1/4 = 1 in 360.
+### Sum 3: SFTPC, new variant in the child
+Both parents test negative. The parent could carry it in some egg or sperm cells. Quote about 1%, and offer a test in the next pregnancy.
+### Sum 4: NKX2-1 from the father, who only has chorea
+Each child has a 1 in 2 chance. Lung disease cannot be predicted from his signs.
+## D
+| Condition | Difference |
+| Prematurity | Improves in days with surfactant |
+| Alveolar capillary dysplasia (FOXF1) | High lung pressure at once; gut and kidney defects |
+| <a href="#ref-primary-ciliary-dyskinesia">Primary ciliary dyskinesia</a> | Runny nose from birth; one lobe collapse; organs swapped |
+| <a href="#ref-cystic-fibrosis">Cystic fibrosis</a> | Screen, sweat test |
+| Filamin A (FLNA) lung disease | Heart valve; nodes on brain MRI |
+| STING1 or COPA disease | Rash, joints, bleeding into the lung |
+| Alveolar proteinosis | “Crazy paving” on CT |
+| Heart disease, infection | Echo; cultures |
+## N
+- SFTPB: death within about 3 to 6 months without transplant.
+- ABCA3: from death in weeks to an adult with scarring.
+- SFTPC: often starts in the first year or two. Many improve slowly.
+- NKX2-1: chorea often eases in teenage years. The lungs may not.
+- Raised lung cancer risk in adults with SFTPA variants and possibly NKX2-1. No smoking.
+## M
+### Baby in intensive care
+- Test at once. Agree what will happen with each result.
+- Repeated surfactant helps only for a short time.
+- Talk early about transplant and about comfort care. Lung transplant in babies is done in very few centres.
+- Involve palliative care alongside active care.
+### Older child
+- Oxygen, food support, vaccines, RSV protection.
+- Steroids, hydroxychloroquine or azithromycin are tried, on weak evidence. Agree a stop date.
+- Refer to a national childhood interstitial lung disease service.
+- No smoke, vape or mould.
+### NKX2-1
+Thyroxine; movement clinic; hearing; learning support.
+## G
+- SFTPB, ABCA3: 1 in 4. Prove one variant in each parent, as a deletion can hide.
+- SFTPC: 1 in 2. About half are new. Signs vary greatly in one family.
+- NKX2-1: 1 in 2. Many are new.
+- A single ABCA3 variant is a risk factor, mostly for babies born early. Do not call it the full disease.
+- Check adult relatives of SFTPC, SFTPA and NKX2-1 families for lung scarring.
+## P
+- CVS or PGT-M with known variants.
+- If a couple continue with an affected pregnancy, plan the birth and write down their wishes.
+- Lungs look normal on scan. No scan rules it out.
+- If a baby died with no test, ask for stored DNA, a blood spot card or tissue.
+## Q
+? A term baby is still ventilated at day 8. X-ray looks like prematurity. What do you send?
+= R14 if very ill, or R462. Ask about earlier deaths and related parents.
+? The result shows one ABCA3 variant. What do you tell the parents?
+= It may add to the problem, but does not prove the severe disease. Ask the lab to look for a second, hidden change.
+? A child has chorea, treated thyroid disease and chest infections. One gene?
+= NKX2-1.
+? Two ABCA3 stop variants are found. What does this mean?
+= In published cases all had died or had a transplant by 1 year. Discuss comfort care and transplant openly.
+## W
+- Do not wait for a biopsy before sending genes.
+- Do not reassure from a good first response to surfactant.
+- Do not offer unproven drugs with no plan to review.
+## S
+ChILD Lung Foundation. Bliss. Together for Short Lives.
+## R
+- [Wambach 2014: ABCA3 types and outcome](https://doi.org/10.1164/rccm.201402-0342OC)
+- [Fleury 2025: ABCA3 in France](https://doi.org/10.1002/ppul.71324)
+- [Hamvas 2013: NKX2-1 and the lung](https://doi.org/10.1378/chest.12-2502)
+- [Griese 2022: hydroxychloroquine trial](https://doi.org/10.1186/s13023-022-02399-2)
+- [Ramírez 2026: one ABCA3 variant](https://doi.org/10.1002/ppul.71695)
+
+@familial-pulmonary-fibrosis
+## K
+- Lung scarring in two or more close relatives. Up to 1 in 5 people with pulmonary fibrosis have such a family.
+- Look beyond the lungs: early grey hair, low blood counts, liver disease. These mean short telomeres.
+- Telomere genes (TERT, TERC, RTEL1, PARN) are the commonest single-gene cause.
+- A common MUC5B variant raises risk 7 to 20 times, but most carriers stay well. It is not a family test.
+- Strong immune suppression harms people with short telomeres.
+- R421 is the test. A single person under 50 can also have it.
+- Relatives: no smoking, avoid dusts, and think about a check.
+## B
+Idiopathic pulmonary fibrosis affects several tens per 100,000 people, mostly over 60. A gene is found in roughly a quarter to a third of families.
+## T
+### Two main routes
+| Route | Genes | Clue |
+| Telomeres too short | TERT, TERC, RTEL1, PARN, NAF1, TINF2, DKC1, NHP2, NOP10, ZCCHC8 | Hair, blood, liver |
+| Faulty surfactant | SFTPC, SFTPA1, SFTPA2, ABCA3, NKX2-1 | Childhood disease; lung cancer |
+Telomeres are the caps on chromosomes. Cells that line the lung run out of divisions and scar.
+### Shorter with each generation
+Children inherit the short caps as well as the variant. So disease may come earlier in each generation. A child without the variant can still have shorter telomeres than usual.
+### Common variants
+MUC5B rs35705950 is carried by about 1 in 6 people of European descent. It turns up mucus protein in the small airways.
+## H
+- Age at start; breathless on stairs; dry cough.
+- Smoking and vaping. Dusts, metal, wood, farming, birds, mould, hot tubs.
+- Drugs: amiodarone, methotrexate, nitrofurantoin, chemotherapy.
+- Grey hair before 30. In whom?
+- Anaemia, low platelets, big red cells, leukaemia.
+- Cirrhosis with no cause; early weak bones.
+- Joint pain, dry eyes, cold white fingers.
+- Easy bruising with pale skin and poor sight (Hermansky-Pudlak syndrome).
+Draw three generations. Ask for scan reports, not only “bad chest”.
+## E
+| Sign | How to check |
+| Crackles | Listen low at the back. They sound like Velcro |
+| Clubbing | Nail beds feel spongy |
+| Hair | Ask before dye. When did it start? |
+| Nails | Ridged, thin or splitting |
+| Mouth | White patch that does not rub off |
+| Skin | Net-like brown colour on neck and chest |
+| Liver and spleen | Palms red; spleen felt |
+| Joints and hands | Tight skin; rough “mechanic’s” hands |
+Mouth patches, net-like skin colour and poor nails together point to dyskeratosis congenita.
+## I
+- High-resolution CT and full lung function with gas transfer.
+- Blood count and film, liver tests, antibodies for joint and muscle disease.
+- Telomere length by flow-FISH where available. It supports the diagnosis, but does not replace the gene test.
+- Lung MDT in every case.
+### R421: who qualifies
+- Lung scarring with no known cause, under age 50; or
+- a family history of it, whatever the cause; or
+- scarring plus unexplained low counts, large red cells, early grey hair or abnormal liver tests; or
+- being considered for a lung transplant.
+### What is on it
+TERT, TERC, RTEL1, PARN, NAF1, TINF2, DKC1, ZCCHC8, SFTPC, SFTPA1, SFTPA2, ABCA3, NKX2-1, HPS1, HPS4, AP3B1, MARS and MUC5B. KIF15 and SPDL1 are not. Ask how the lab reports MUC5B.
+## V
+### MUC5B (2011)
+| Copies | Odds of familial disease | Odds of single cases |
+| One | 6.8 times | 9 times |
+| Two | 21 times | 22 times |
+Risk allele in 34 to 38% of patients’ genes and 9% of others’. In a later study, patients with it lived longer than those without.
+### Telomeres and steroids (2019)
+People with idiopathic disease had blood telomeres measured. In those below the 10th centile, prednisolone with azathioprine went with about 3 times more death, transplant or decline. This was seen in three groups. In the two trials, over half were below the 10th centile.
+### Relatives (2020)
+105 first-degree relatives with no diagnosis had a CT. 31% had early changes, and 18% had signs of real disease. Rates were alike in family and single cases. The relatives were older and chose to take part.
+### European statement (2023)
+Offer gene testing and counselling in families and in young patients. Relatives’ screening plans are based on opinion.
+### New drug
+Nerandomilast (2025): 1,177 people. Lung volume fell by 115 ml in a year, against 184 ml with placebo. Diarrhoea in 41%. A later analysis of two trials found fewer deaths. The maker paid for these. Family disease was not studied on its own.
+## X
+### Sum 1: child of a man with a TERT variant
+1 in 2 for the variant. If 60% of carriers have lung scarring by 70 (example), the risk is 30%.
+### Sum 2: she is 60 and well
+Suppose 40% of carriers are ill by 60 (example).
+- Carrier and well: 0.5 × 0.6 = 0.3.
+- Not a carrier: 0.5.
+- Carrier now: 0.3 / 0.8 = 38%.
+### Sum 3: MUC5B
+Say lifetime risk is 1 in 200 with no copies (example). With one copy, 7 to 9 times higher is about 4%. So 96% of carriers stay well. This is why we do not test relatives for it.
+## D
+| Condition | Difference |
+| Hypersensitivity pneumonitis | Birds or mould; upper lobes; can also run in families |
+| Rheumatoid or scleroderma lung | Joints, antibodies; MUC5B is common in rheumatoid lung |
+| Sarcoidosis | Nodes; upper lobes |
+| Drug or radiation damage | History |
+| Hermansky-Pudlak syndrome | Pale skin, jerky eyes, bruising |
+| <a href="#ref-surfactant-disorders">Surfactant disorders</a> | Began in childhood |
+| Asbestos lung | Work; plaques |
+## N
+- Telomere disease: average start in the 50s to 60s, and loss of lung function is quick, whatever the CT pattern.
+- SFTPA variants: scarring and lung cancer.
+- Without treatment, average survival in idiopathic disease is about 3 to 5 years. Antifibrotic drugs slow it.
+- Bone marrow and liver disease may appear first in a relative.
+## M
+### Treatment
+- Nintedanib or pirfenidone by NICE criteria. They seem to work in telomere disease too.
+- Nerandomilast was licensed in the UK in July 2026. NICE has twice proposed not to fund it. The second consultation closes on 14 January 2027, so check.
+- Avoid long-term prednisolone with azathioprine in short telomere disease.
+- Oxygen, rehabilitation, vaccines, reflux care, and palliative care early.
+### Before transplant
+Look at blood, marrow and liver. People with short telomeres get low counts on transplant drugs. Tell the team the gene result.
+### Relatives who carry the variant
+- Stop smoking and vaping. Avoid dusts and birds.
+- Baseline lung function and CT, often from about 40, or 10 years before the first case. This is opinion.
+- Blood count and liver tests each year in telomere disease.
+- No drug is proven to prevent disease.
+## G
+- Mostly dominant, 1 in 2, with reduced penetrance.
+- DKC1 is X-linked. Some need two copies.
+- Predictive testing: adults only, with full counselling. Gains are advice on smoking, work, surveillance and family planning. Talk about insurance.
+- Do not test children in adult-onset families.
+- If no gene is found, first-degree relatives still have a raised risk. Give the same lifestyle advice.
+## P
+- If both parents carry variants in RTEL1 or PARN, a child may have severe disease: marrow failure, small brain, poor growth.
+- PGT-M is possible for clear dominant variants.
+- Men and women with telomere disease may have lower fertility, and need advice before chemotherapy or danazol.
+## Q
+? A man of 48 has lung scarring, low platelets and went grey at 22. What test, and what drug worries you?
+= R421. Avoid azathioprine with prednisolone, as he may have short telomeres.
+? His sister asks for a MUC5B test.
+= Not useful. It is common, and most carriers stay well.
+? His daughter does not have the TERT variant. Is she in the clear?
+= Mostly. She can still have inherited short telomeres, but the lung risk is thought to be low.
+? What will you look for before transplant?
+= Marrow and liver disease.
+## W
+- Do not miss the family history because relatives died of “chronic bronchitis”.
+- Do not send telomere length alone.
+- Do not promise that screening relatives saves lives. It has not been shown.
+## S
+Action for Pulmonary Fibrosis. Telomere patient groups such as DC Action.
+## R
+- [Borie 2023: European statement](https://doi.org/10.1183/13993003.01383-2022)
+- [Newton 2019: telomeres and immune suppression](https://doi.org/10.1164/rccm.201809-1646OC)
+- [Seibold 2011: MUC5B](https://doi.org/10.1056/NEJMoa1013660)
+- [Hunninghake 2020: relatives](https://doi.org/10.1164/rccm.201908-1571OC)
+- [Richeldi 2025: nerandomilast](https://doi.org/10.1056/NEJMoa2414108)
+
+@asthma
+## K
+- Common, and caused by many genes plus the world around us. No gene test is used in the NHS.
+- Heritability is high in children: 82% in a Swedish twin study. That is about a population. It is not a person’s risk.
+- Genes matter more when asthma starts in childhood than in adult life.
+- One affected parent: about 1 in 4 children. Both: about 1 in 2.
+- Your job in genetics clinic is to spot the child who does not have asthma.
+- Red flags: wet cough every day, trouble from birth, clubbing, poor growth, swapped organs.
+## B
+About 1 in 11 children and 1 in 12 adults in the UK are treated for asthma. It often comes with eczema, hay fever and food allergy.
+## T
+### Main regions
+| Region | Likely gene | Note |
+| 17q12 to q21 | GSDMB, ORMDL3 | Strongest in childhood onset; virus-led wheeze |
+| 1q21 | FLG (filaggrin) | Skin barrier; asthma after eczema |
+| 2q12 | IL1RL1, IL18R1 | Allergy signals |
+| 5q22 | TSLP | Target of tezepelumab |
+| 9p24 | IL33 | Alarm signal from the lining |
+| 6p21 | HLA | Immune response |
+Each has a small effect. The biggest, near FLG, about doubles the odds of childhood asthma.
+### Genes that guide treatment?
+ADRB2, GLCCI1 and FCER2 have been studied. None is used in routine care. HSD3B1 may affect the need for steroids. This needs more proof.
+### Genes and place
+The effect of 17q21 is stronger if a child wheezed with a cold virus, or lived with smoke. Farm life protects some children. So risk is not fixed.
+## H
+- When did it start? Any trouble in the first days of life?
+- Does it vary: night, exercise, cold air, pets, pollen?
+- Wet or dry cough? Every day?
+- Ear, nose and sinus trouble all year?
+- Weight, stools, fevers, admissions.
+- Eczema and food allergy.
+- Smoke, vape, damp, work.
+- Does the inhaler help? Is it used well?
+- Family: asthma, but also infertility, early lung disease and deaths.
+## E
+| Look at | Asthma | Something else |
+| Chest | Normal or wheeze on both sides | Wheeze on one side; crackles |
+| Fingers | Normal | Clubbing |
+| Nose | Pale lining | Polyps in a child: <a href="#ref-cystic-fibrosis">cystic fibrosis</a> |
+| Growth | Normal | Falling |
+| Heart | Left side | Right side: <a href="#ref-primary-ciliary-dyskinesia">ciliary disease</a> |
+| Skin | Eczema, extra palm lines | Rash of other disease |
+| Joints, uvula | Normal | Split uvula: <a href="#ref-loeys-dietz-syndrome">Loeys-Dietz syndrome</a> |
+| Noise | Wheeze out | Harsh noise in: upper airway |
+## I
+### For asthma
+Follow the joint NICE, BTS and SIGN guideline (NG245, 2024). Exhaled nitric oxide or blood eosinophils come first, then breathing tests with reversibility.
+### No genetic test for asthma
+There is no Test Directory code. FLG sits on R165 and R166, which are skin panels.
+### If the picture does not fit
+| Clue | Test |
+| Wet cough from birth, ears, swapped organs | Nasal nitric oxide, ciliary study, R189 |
+| Poor weight, greasy stools, salty | Sweat test, R184 |
+| Many or odd infections | Immunoglobulins, vaccine responses, R15 |
+| Early emphysema or liver disease | <a href="#ref-alpha-1-antitrypsin-deficiency">Alpha-1 antitrypsin</a> level |
+| Low oxygen, haze on CT | R462 |
+| Stridor, noisy since birth | Airway scope; vascular ring |
+| High eosinophils with rash or nerve signs | Vasculitis tests |
+## V
+### Twins (Sweden, 2016)
+25,306 twins aged 9 or 12. Heritability of childhood asthma was 82%. Hay fever, eczema and food allergy were 60 to 80%.
+### Child and adult onset differ (UK Biobank, 2019)
+| Measure | Childhood | Adult |
+| People with asthma | 9,433 | 21,564 |
+| Regions found only here | 23 | 1 |
+| Regions shared | 37 | 37 |
+| Share explained by common variants | 33% | 10% |
+A second study found much the same. Weight and smoking weighed more in adult onset.
+### Why 82% and 33% do not match
+Twin studies count all genetic effects. Common-variant studies count only what the chip can see. The gap is called missing heritability. Rare variants, gene and place working together, and twin study limits all play a part.
+### Can we predict?
+Polygenic scores move risk a little. They do not beat a good history. Most studies used people of European descent, so scores work less well for others.
+## X
+### Sum 1: use the family figure
+Mother has asthma; father does not. Child’s risk is about 1 in 4, against 1 in 11. Three out of four such children will not have it.
+### Sum 2: a gene region with an odds ratio of 1.4
+Usual risk 9%: odds = 0.09 / 0.91 = 0.099. Times 1.4 = 0.138. Risk = 0.138 / 1.138 = 12%. So 9 in 100 becomes 12 in 100. This is why no one tests for it.
+### Sum 3: is it ciliary disease?
+In a clinic for “difficult asthma” suppose 1 in 100 children have ciliary disease (example). Wet cough from birth is seen in 80% of those and 5% of the others.
+- 0.01 × 0.80 = 0.008; 0.99 × 0.05 = 0.0495.
+- Chance now = 0.008 / 0.0575 = 14%.
+One question has raised it from 1% to 14%. Test.
+## D
+| Condition | Difference |
+| <a href="#ref-cystic-fibrosis">Cystic fibrosis</a> | Growth, stools, clubbing |
+| <a href="#ref-primary-ciliary-dyskinesia">Primary ciliary dyskinesia</a> | Newborn breathing trouble; ears |
+| Immune deficiency | Severe or strange infections |
+| Inhaled object | Sudden start; one side |
+| Vascular ring | Noisy since birth |
+| <a href="#ref-surfactant-disorders">Lung scarring in children</a> | Fast breathing; low oxygen |
+| Habit cough or vocal cord spasm | Stops in sleep |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Heart, palate, infections |
+| Hyper-IgE syndromes | Boils, eczema, fractures, high IgE |
+| Eosinophilic vasculitis | Nerves, skin, sinuses |
+## N
+Many children lose their symptoms by the teens. Some return in adult life. Severe disease, eczema, being female and smoking make this more likely. People still die of asthma in the UK, and most of these deaths could be prevented.
+## M
+### Usual care
+- An inhaler that contains a steroid for everyone with asthma. A reliever alone is no longer advised.
+- Many people use one combined inhaler, for both regular and relief doses.
+- Check technique. Give a written plan. Review after each attack.
+- Severe disease: specialist clinic and antibody drugs, by NICE criteria.
+### Prevention
+- No smoke or vape in pregnancy or at home.
+- Breastfeeding has other gains; its effect on asthma is small.
+- Do not avoid allergy foods without advice.
+### In genetics clinic
+Do not change treatment. Write to the GP if you see poor control: reliever used often, waking at night, or a recent course of steroid tablets.
+## G
+- Multifactorial. Use family figures, not gene tests.
+- Risk is somewhat higher if the mother is affected.
+- Identical twin: roughly 1 in 2 to 3 in 4.
+- Home tests that offer “asthma risk” should not change care.
+- Give one clear message: what a family can change is smoke, damp, and steady inhaler use.
+## P
+- Go on with inhalers in pregnancy. Poor control harms mother and baby more than the drugs do.
+- Steroid tablets should be used if needed.
+- Asthma may get better, worse or stay the same: about a third each.
+- No prenatal test exists or is wanted.
+## Q
+? A mother with asthma asks for a gene test for her baby. What do you say?
+= There is none that helps. Three in four children like hers do not get asthma. No smoke is the best step.
+? Heritability is 82%. Does this mean 82% of her child’s risk is genetic?
+= No. It describes differences between people in one group, not one person.
+? A boy of 6 with “asthma” has had a wet cough since birth, glue ear and his heart on the right. What next?
+= Refer for ciliary tests. Send R189.
+? Why do people with eczema and asthma often share an FLG variant?
+= A weak skin barrier lets allergens in, so the immune system reacts, first in the skin and later in the lungs.
+## W
+- Clubbing is never due to asthma.
+- Do not accept “asthma” in a child who does not respond to well-taken treatment.
+- Do not tell people heritability is fate.
+## S
+Asthma + Lung UK. Allergy UK.
+## R
+- [Ullemar 2016: twins](https://doi.org/10.1111/all.12783)
+- [Pividori 2019: child and adult onset](https://doi.org/10.1016/S2213-2600%2819%2930055-4)
+- [Ferreira 2019: partly distinct genetics](https://doi.org/10.1016/j.ajhg.2019.02.022)
+- [NICE NG245: asthma](https://www.nice.org.uk/guidance/ng245)
+
+@heritable-pulmonary-arterial-hypertension
+## K
+- The small lung arteries narrow, and the right side of the heart fails.
+- BMPR2 is the main gene. In the UK cohort it was found in 15% of people with idiopathic or family disease.
+- Lifetime risk for a BMPR2 carrier is about 42% in women and 14% in men.
+- Well carriers need yearly checks. New disease appeared in 2.3% per year in one study.
+- EIF2AK4 (two copies) means vein disease. Usual drugs can flood the lungs. Refer early for transplant.
+- Pregnancy is dangerous in anyone with the disease.
+- Sotatercept targets the same pathway as BMPR2. NICE recommended it in June 2026.
+## B
+About 4,000 people in the UK have pulmonary arterial hypertension of any cause. The idiopathic and heritable forms are a part of these.
+## T
+### The brake and the accelerator
+BMPR2 is a brake on growth of vessel wall cells. Activin signals are the accelerator. With half the BMPR2, the balance tips towards growth. Sotatercept mops up activins.
+### Genes
+| Gene | Clue | Inheritance |
+| BMPR2 | Young adult; severe | Dominant, reduced penetrance |
+| ACVRL1, ENG | Nosebleeds: <a href="#ref-hereditary-haemorrhagic-telangiectasia">HHT</a> | Dominant |
+| TBX4 | Small kneecaps; wide first toe gap; lung growth | Dominant |
+| SOX17 | Heart defect; children | Dominant |
+| GDF2, SMAD9, KCNK3, ATP13A3, KDR | Few extra signs | Mostly dominant |
+| EIF2AK4 | Clubbing; very low gas transfer | Recessive |
+### Why only some carriers fall ill
+A second hit is needed: female hormones, drugs, inflammation, other genes.
+## H
+- Breathless on effort, often called asthma or anxiety for months.
+- Fainting on effort, chest pain, ankle swelling.
+- Appetite drugs, methamphetamine, dasatinib, contraceptive pill, HIV, liver disease.
+- Nosebleeds; stroke; heart defect.
+- Pregnancy: did it start then?
+- Solvents or chemotherapy (vein disease).
+- Family: sudden death in a young woman, death after childbirth, “heart failure” at 30.
+## E
+| Sign | How to check |
+| Loud second heart sound | Left of the breastbone, second space |
+| Heave | Heel of the hand to the left of the breastbone lifts |
+| Neck vein | Raised at 45 degrees |
+| Swelling, big liver | Ankles, tummy |
+| Red spots | Lips, tongue, finger tips: HHT |
+| Clubbing | EIF2AK4 or heart defect |
+| Knees and toes | Small or absent kneecap; sandal gap: TBX4 |
+| Hands | Tight skin: scleroderma |
+## I
+- ECG, NT-proBNP, echocardiogram.
+- Right heart catheter proves it: mean pressure above 20 mmHg, normal wedge, resistance above 2 units.
+- Lung perfusion scan to rule out clots.
+- CT: thick lines and nodes suggest vein disease.
+- Gas transfer (KCO): very low in EIF2AK4.
+- HIV, liver, thyroid and joint antibodies.
+### Genetics
+- R188: idiopathic, or suspected family disease. It holds BMPR2, ACVRL1, ENG, SMAD9, KCNK3, TBX4, SOX17, GDF2, EIF2AK4, ATP13A3, KDR, ABCC8 and SARS2.
+- CAV1 is not on R188 (it is on R158).
+- BMPR2 deletions of whole exons are common, so check that copy number was done.
+- Array or R27 in children with other signs.
+## V
+### UK cohort (2017)
+880 people. BMPR2 variants in 130 (15%). Nine people thought to have ordinary disease had two EIF2AK4 variants. Their KCO was 33% of normal and they were young, about 29. CT alone did not find them all.
+### BMPR2 and outcome (2016)
+1,550 people in eight groups.
+| Measure | BMPR2 | No BMPR2 |
+| Average age at diagnosis | 35 | 42 |
+| Respond to vasodilator test | 3% | 16% |
+| Death or transplant | 1.4 times higher | Reference |
+### Screening carriers: DELPHI-2 (2021)
+55 well adult carriers. Two had mild disease at the first catheter, although the echocardiogram and NT-proBNP looked normal. Three more fell ill over 119 person-years. That is 3.5% a year in women and 1% in men. All five stayed low risk on tablets.
+### A warning (Netherlands, 2024)
+28 carriers were followed for 4 years. Two fell ill, and both had a normal echocardiogram and NT-proBNP at the time. So normal tests do not fully rule it out.
+### Sotatercept
+| Study | Finding |
+| STELLAR (2023), 323 people | Walked 41 m further at 24 weeks than with placebo |
+| PULSAR gene analysis (2025), 76 people | Worked as well with BMPR2 as without |
+Side effects: nosebleeds, red spots on the skin, thick blood, low platelets. The maker paid for both.
+## X
+### Sum 1: child of a man with BMPR2 disease
+- Daughter: 1/2 × 42% = 21%.
+- Son: 1/2 × 14% = 7%.
+### Sum 2: a well woman of 55, whose mother had it
+Say half of the women who will fall ill have done so by 55 (example). So 21% of carriers are ill by then.
+- Carrier and well: 0.5 × 0.79 = 0.395.
+- Not a carrier: 0.5.
+- Carrier now: 0.395 / 0.895 = 44%.
+Being well at 55 tells you very little. Test her for the sake of her children.
+### Sum 3: a man with no family history
+BMPR2 is still found in 10 to 20%. If found, his sister has up to a 1 in 2 chance.
+### Sum 4: EIF2AK4
+Brother or sister: 1 in 4. Nearly all with two variants fall ill, so test siblings.
+## D
+| Condition | Difference |
+| Clots in the lung | Perfusion scan; may be curable |
+| Left heart disease | High wedge pressure |
+| Lung disease | CT; lung function |
+| Scleroderma, lupus, HIV, liver disease | Blood tests |
+| Heart defect | Murmur; bubble echo |
+| <a href="#ref-hereditary-haemorrhagic-telangiectasia">HHT</a> with liver shunts | High flow, not high resistance |
+| <a href="#ref-congenital-hypothyroidism">Thyroid disease</a> | Common alongside |
+| Persistent newborn hypertension | TBX4, FOXF1, surfactant genes |
+## N
+Without treatment, average survival was about 3 years in the 1980s. Now more than half live beyond 5 to 7 years. BMPR2 disease starts younger and is more severe. EIF2AK4 disease is the worst.
+## M
+### Refer
+To a national pulmonary hypertension centre. Do not start drugs locally.
+### Drugs
+- Two or more drugs from the start, for most.
+- Few with BMPR2 respond to calcium blockers.
+- Sotatercept, NICE TA1161 (June 2026): adults in functional class 2 or 3, added to other treatment. Start when risk is intermediate-low at follow-up. NICE did not support starting at higher risk.
+- EIF2AK4 or vein disease: drugs only with great care, as the lungs can fill with fluid. List early for transplant.
+### Live well
+No pregnancy, no hard isometric effort, vaccines, oxygen on flights if advised, support for mood.
+### Well carriers
+- Yearly visit to an expert centre: symptoms, ECG, NT-proBNP, echo, gas transfer; exercise test in some.
+- Tell them to report breathlessness at once. Do not wait for the yearly visit.
+- Avoid appetite drugs and stimulants. Discuss oestrogen.
+## G
+- BMPR2: 1 in 2 to inherit. Most carriers never fall ill.
+- Offer predictive testing with counselling. Children: talk with the family and centre, as disease can start in childhood.
+- Non-carriers can be let go from follow-up. This is a real gain.
+- Skipped generations are usual.
+- ACVRL1 or ENG: check for HHT in the whole family, with a lung bubble echo.
+- TBX4: look at knees and feet of relatives.
+## P
+- Disease present: pregnancy has a high risk of death for the mother. Newer reports still give at least 1 in 20 to 1 in 10. Offer sure contraception and early expert talk about all choices.
+- Some drugs harm the baby (bosentan, ambrisentan, macitentan, riociguat). Sotatercept should not be used either.
+- Well carrier: echo and advice before pregnancy, each trimester and for months after birth.
+- PGT-M is an option.
+## Q
+? A woman of 28 has breathlessness, clubbing and very low gas transfer. CT shows thick lines. What gene, and what danger?
+= EIF2AK4. Vasodilators can cause lung oedema. Refer for transplant early.
+? A well BMPR2 carrier had a normal echo last month and is now breathless on stairs. Can she wait?
+= No. Echo and NT-proBNP can be normal in early disease. Refer now.
+? A man has pulmonary hypertension and nosebleeds. Which genes?
+= ACVRL1 or ENG. Look for HHT.
+? His sister does not carry the family variant. What follow-up?
+= None. Her risk is that of anyone else.
+## W
+- Do not call effort fainting in a young woman “anxiety”.
+- Do not say BMPR2 “skips” people safely. Their children are still at risk.
+- Do not start calcium blockers without a catheter test.
+## S
+PHA UK. HHT charities such as cureHHT for ACVRL1 and ENG.
+## R
+- [Montani 2021: screening BMPR2 carriers](https://doi.org/10.1183/13993003.04229-2020)
+- [Tóth 2024: carriers in depth](https://doi.org/10.1183/13993003.00442-2024)
+- [Evans 2016: BMPR2 and survival](https://doi.org/10.1016/S2213-2600%2815%2900544-5)
+- [Hadinnapola 2017: EIF2AK4](https://doi.org/10.1161/CIRCULATIONAHA.117.028351)
+- [Hoeper 2023: STELLAR](https://doi.org/10.1056/NEJMoa2213558)
+- [NICE TA1161: sotatercept](https://www.nice.org.uk/guidance/ta1161)
+
+@biliary-atresia
+## K
+- The bile ducts scar and close in the first weeks of life. Without surgery it is fatal by about 2.
+- Jaundice after 14 days with pale stools: take a split bilirubin the same day.
+- Time matters. Bile drains better if surgery is early.
+- Three centres treat all children in England and Wales: King’s in London, Birmingham and Leeds.
+- Most cases are isolated and not inherited. Risk to the next baby is under 1%.
+- About 1 in 10 have swapped organs or several spleens. Think of PKD1L1.
+- A gene test does not diagnose it. Its use is to find diseases that look the same.
+## B
+1 in 17,000 births in England and Wales (1999 to 2006). It is commoner in the south-east than the north-west, and commoner still in Taiwan and French Polynesia.
+## T
+### What may cause it
+No single cause is known. Ideas are a fault in duct growth before birth, a virus such as CMV, a toxin, and an immune attack. Genes add a little risk (ADD3, GPC1, EFEMP1). These are not used in clinic.
+### The groups
+| Group | Share | Signs |
+| Isolated | About 75 to 80% | Well at birth; stools fade |
+| With spleen and side defects | About 10% | Several spleens, gut turned, heart, vein differences |
+| Cystic | About 5 to 10% | Cyst under the liver on scan |
+| CMV linked | Some | Later; older at diagnosis |
+### Genes with a clearer link
+- PKD1L1: guides left and right in the embryo, and works in cilia of bile duct cells.
+- Cat eye syndrome (extra piece of 22) and <a href="#ref-kabuki-syndrome">Kabuki syndrome</a>: a definite but uncommon link.
+## H
+- When did jaundice start? Did it ever clear?
+- Stool colour now. Show a colour card. Urine should be clear: yellow urine is a sign.
+- Bruising, bleeding from the cord, a bleed in the head (lack of vitamin K).
+- Was vitamin K given? By which route?
+- Pregnancy: diabetes, drugs, scan with a cyst or missing gallbladder.
+- Related parents; siblings with liver disease.
+## E
+| Sign | How to check |
+| Stool | Open the nappy yourself. Clay, cream or pale yellow is not normal |
+| Urine | Stains the nappy yellow |
+| Jaundice | Press the skin in daylight; look at the eyes |
+| Liver | Firm; may cross the midline |
+| Spleen | Late sign |
+| Heart | Murmur; heart on the right |
+| Face | Broad forehead, pointed chin: <a href="#ref-alagille-syndrome">Alagille syndrome</a> |
+| Growth | Often normal at first |
+## I
+### Same day
+Total and conjugated bilirubin. Conjugated above 25 micromol/l is abnormal in a baby. Clotting, glucose, liver tests with GGT. Give vitamin K.
+### Next, in days
+- Ultrasound after a fast: small or absent gallbladder, scar at the duct (“triangular cord”), spleens, veins.
+- Alpha-1 antitrypsin type, thyroid, cortisol, galactosaemia test, infection tests, sweat test.
+- Liver biopsy, and X-ray of the ducts in theatre. This is the proof.
+### Genetics
+- R171 (cholestasis) for jaundice with raised conjugated bilirubin once common causes are out. It holds JAG1, NOTCH2, ABCB11, ATP8B1, ABCB4, SERPINA1, CFTR and many others.
+- R139 (laterality) with swapped organs or several spleens. It holds PKD1L1 and ZIC3.
+- Array for cat eye syndrome or other defects.
+- ADD3, GPC1, EFEMP1, KIF3B and TTC17 are not on these panels for this use.
+Never delay surgery for a gene result.
+## V
+### England and Wales, three centres (2011)
+443 babies, 1999 to 2009.
+| Measure | Result |
+| Average (middle) age at surgery | 54 days |
+| Jaundice cleared | 55% |
+| Own liver at 5 years | 46% |
+| Own liver at 10 years | 40% |
+| Alive at 10 years | 89% |
+Babies with other defects did worse: at 5 years 72% were alive, against 94%.
+### PKD1L1 (2019)
+67 children with the spleen type. Five (7%) had two rare variants in PKD1L1. Three more had one. Studies in mice and fish (2023 and 2024) support a role.
+### Steroids after surgery
+A US study of 504 babies (2026) found no gain in keeping the liver at 2 years. Trials point the same way, though practice differs between centres.
+### Screening
+Stool colour cards led to earlier surgery in Taiwan. The UK has no national programme. We rely on parents, midwives and health visitors.
+## X
+### Sum 1: next baby, isolated type
+Usual risk is 1 in 17,000. Risk after one affected child is not well known, and is well under 1%. Identical twins nearly always differ. This is strong proof that genes alone do not cause it.
+### Sum 2: PKD1L1, two variants proven
+1 in 4 for side defects. Not every child will have biliary atresia.
+### Sum 3: why test early?
+Suppose 1 in 50 babies still jaundiced at 2 weeks have liver disease (example). In a town with 3,000 births and 10% jaundiced at 2 weeks, 300 need a split bilirubin to find 6. A blood test is cheap. A missed case costs a liver.
+## D
+| Condition | Difference |
+| <a href="#ref-alagille-syndrome">Alagille syndrome</a> | Heart, spine, eyes, face. Kasai surgery may do harm |
+| <a href="#ref-alpha-1-antitrypsin-deficiency">Alpha-1 antitrypsin deficiency</a> | Low level; PiZZ. Stools can be pale |
+| <a href="#ref-progressive-familial-intrahepatic-cholestasis">PFIC</a> | GGT low in types 1 and 2; itch |
+| <a href="#ref-cystic-fibrosis">Cystic fibrosis</a> | Screen; thick bile |
+| Choledochal cyst | Large cyst; can be removed |
+| <a href="#ref-hypopituitarism">Pituitary failure</a> | Low glucose; small penis |
+| <a href="#ref-galactosaemia">Galactosaemia</a> | Ill; infection; stop milk |
+| Niemann-Pick C, bile acid defects | Big spleen; treatable |
+| Feeding through a drip | Preterm; gut problem |
+| Breast milk jaundice | Unconjugated; normal stools |
+## N
+- Without surgery: cirrhosis in months, death by about 2.
+- With surgery: about half clear their jaundice. These may keep their liver for years, but most still have some scarring.
+- About half need a transplant by 5, many in the first 2 years.
+- After transplant, over 90% are alive at 5 years.
+- Adults need lifelong liver follow-up, and care in pregnancy.
+## M
+### Before surgery
+Same-day call to one of the three centres. Vitamin K by injection. Special milk with medium-chain fats.
+### Kasai operation
+The scarred ducts are removed and a loop of bowel is joined to the liver.
+### After
+- Antibiotics to prevent infection of the ducts. Fever with paler stools needs admission.
+- Fat-soluble vitamins A, D, E and K. Extra calories.
+- Ursodeoxycholic acid in most centres.
+- Watch for bleeding from large veins, itch and poor growth.
+- Vaccines on time or early. Live vaccines before transplant.
+### Transplant
+Refer early if bilirubin stays high 3 months after surgery. Parents can give part of their liver. Check the donor for any family gene first.
+## G
+- Isolated: not inherited. Say clearly that nothing the parents did caused it.
+- Spleen type: test R139. If PKD1L1 is proven, 1 in 4.
+- If the final answer is Alagille syndrome, it is dominant with a very variable picture. Look at the parents.
+- A living donor who carries JAG1 or ABCB4 variants may have poor ducts. Test before surgery.
+## P
+- A cyst under the liver on the 20 week scan may be cystic biliary atresia or a choledochal cyst. Plan early newborn review.
+- A gallbladder that cannot be seen is usually normal. It can point to cystic fibrosis or, rarely, biliary atresia. Repeat the scan; offer CFTR testing.
+- There is no prenatal test for the isolated type.
+- For the next baby: look at every nappy, and take a split bilirubin at 2 weeks if there is any jaundice.
+## Q
+? A breast-fed baby is 3 weeks old, thriving and jaundiced. The mother says stools are “a bit pale”. What do you do?
+= Look at the stool and take a split bilirubin today. Growing well does not rule it out.
+? Conjugated bilirubin is 90. The baby has a heart murmur and butterfly bones in the spine. What next?
+= Think of Alagille syndrome. Send R171 fast, and tell the liver team before any Kasai surgery.
+? She has several spleens. Which test?
+= R139, which includes PKD1L1.
+? The parents ask about the next baby.
+= Risk is well under 1% for the isolated type. Offer early stool checks and a blood test.
+## W
+- Prolonged jaundice is not “breast milk jaundice” until bilirubin has been split.
+- Normal stools early on do not rule it out. They can fade later.
+- Do not wait for genes to operate.
+## S
+Children’s Liver Disease Foundation.
+## R
+- [Davenport 2011: England and Wales outcomes](https://doi.org/10.1016/j.jpedsurg.2011.04.013)
+- [Livesey 2009: how common](https://doi.org/10.1136/adc.2009.159780)
+- [Berauer 2019: PKD1L1](https://doi.org/10.1002/hep.30515)
+- [Davenport 2025: syndromic types](https://doi.org/10.1136/wjps-2025-001040)
+- [Liang 2026: steroids](https://doi.org/10.1007/s00383-026-06401-x)
+
+@crigler-najjar-syndrome
+## K
+- The liver cannot make bilirubin safe to pass in bile. The gene is UGT1A1.
+- Type 1: no enzyme. Bilirubin over about 340 micromol/l. The brain is at risk for life.
+- Type 2: a little enzyme. Bilirubin about 100 to 340. Phenobarbital lowers it.
+- <a href="#ref-gilbert-syndrome">Gilbert syndrome</a> is the mild end of the same line.
+- Type 1 needs 10 to 12 hours of blue light every day. Liver transplant cures it.
+- Gene therapy has worked for 4 years in three people in a trial. It is not licensed.
+- Fever, fasting, surgery and some drugs can cause sudden brain damage.
+## B
+About 1 in a million births. Around 500 people are known in Europe. It is commoner where parents are related, and in some Amish and Mennonite groups.
+## T
+### The pathway
+Old red cells release bilirubin. It sticks to albumin in the blood. In the liver, UGT1A1 adds a sugar (glucuronic acid). Now it dissolves, and goes out in bile. With no UGT1A1, it stays in the blood as unconjugated bilirubin. If albumin is full, the free part enters the brain.
+### One gene, three levels
+| Condition | Enzyme left | Typical variants |
+| Type 1 | None | Two that stop the enzyme |
+| Type 2 | Under about 10% | At least one with weak function |
+| Gilbert | About 30% | UGT1A1*28 (extra TA in the promoter), two copies |
+### A sliding scale
+In 163 Japanese patients, bilirubin ran in a smooth line from Gilbert to type 2. Many people had several variants. So the borders are set by us, not by nature.
+### Why light works
+Blue light changes the shape of bilirubin in the skin, so it can pass out without the enzyme. In teenagers skin is thicker and there is less skin for each kilogram. So light works less well.
+## H
+- Jaundice from the first day or two, very high, and it did not go.
+- Exchange transfusion?
+- Sleepy, poor feeding, high cry, arched back.
+- Deafness, eye movement problems, stiff or writhing movements.
+- Do stools look normal? Yes in this condition.
+- Related parents; other jaundiced babies; Gilbert syndrome in parents.
+- Hours of light each day, and sleep.
+- Gallstones: pain after food.
+## E
+| Look at | Find |
+| Skin and eyes | Deep yellow |
+| Liver and spleen | Normal size. If large, think again |
+| Tone | Floppy, then stiff; arched back |
+| Eyes | Cannot look up |
+| Hearing | Test even if well |
+| Movement | Slow writhing |
+| Teeth | Green or stained enamel |
+A well child with yellow eyes and nothing else fits type 2.
+## I
+- Split bilirubin: nearly all unconjugated.
+- Blood count, film, reticulocytes and Coombs test: normal. This rules out red cell breakdown.
+- Liver enzymes: normal.
+- Albumin. Work out bilirubin to albumin ratio.
+- G6PD, thyroid.
+- Phenobarbital trial, by a specialist: falls by over 25 to 30% in type 2, not in type 1.
+- Hearing test, and MRI if signs.
+### Genetics
+- UGT1A1 is on R171 and R98.
+- R171 is written for conjugated jaundice, so this child does not quite fit the text. Speak to the lab first. R98 may suit if a metabolic disease is likely.
+- Ask for the promoter (TA repeat) as well as the exons. Some reports leave it out.
+- Test both parents, to show that the variants are on different copies.
+## V
+### Twenty people cared for at one clinic (2006)
+19 had type 1. Over 200 patient-years, none had new brain damage.
+| Point | Finding |
+| Target for the ratio of bilirubin to albumin | Below 0.5 in newborns and 0.7 later |
+| Rise with age | About 14 micromol/l each year |
+| Gallbladder removed | 50% |
+| Transplant | 4 people; cured |
+Good care works. The danger is illness and delay.
+### Transplant (Germany, 2021)
+13 people, followed for 10 years on average. All lived. But 5 needed a second transplant. Over 45% had scarring in their own liver, which had been thought to be normal.
+### Gene therapy
+| Report | Finding |
+| 2023, five people | The three on the higher dose stopped light therapy. Bilirubin fell from 351 to 149 |
+| 2026, 4 years on | Bilirubin in these three stayed below the danger level |
+Four of five had a rise in liver enzymes and needed steroids. The work was funded by the developer, a charity laboratory. People with antibodies to the virus (AAV8) were left out. One such person was treated after a drug that removes antibodies. A larger trial is under way. We found no licence when checked in December 2026.
+## X
+### Sum 1: next baby
+Both parents carry one variant: 1 in 4. Plan light treatment from birth.
+### Sum 2: an affected adult has a child
+Frequency 1 in a million: gene frequency 1 in 1,000, carriers 1 in 500. Risk = 1 × 1/500 × 1/2 = 1 in 1,000. Partner is a first cousin: 1 × 1/4 × 1/2 = 1 in 8.
+### Sum 3: the Gilbert twist
+Every child of an affected person has one severe variant. About 1 in 3 of other genes in Europeans is UGT1A1*28. So about 1 in 3 of the children will have one severe variant and one *28. They may have marked jaundice as babies and mild jaundice later. Tell the midwife.
+## D
+| Condition | Difference |
+| Red cell breakdown (<a href="#ref-g6pd-deficiency">G6PD deficiency</a>, <a href="#ref-hereditary-spherocytosis">spherocytosis</a>) | Film, reticulocytes; bilirubin rarely stays so high |
+| Rhesus or ABO disease | Coombs test |
+| Gilbert syndrome plus one of these | Can look like type 2 |
+| Breast milk jaundice | Falls by 3 months |
+| <a href="#ref-congenital-hypothyroidism">Hypothyroidism</a> | TSH |
+| Lucey-Driscoll syndrome | Clears in weeks |
+| Dubin-Johnson, Rotor | Conjugated |
+| <a href="#ref-biliary-atresia">Biliary atresia</a> | Conjugated; pale stools |
+| Pyloric stenosis | Vomiting; unconjugated jaundice in some |
+## N
+- Type 1: risk of kernicterus for life. Teenagers struggle most, as light stops working well just as they want freedom.
+- Type 2: usually normal life. Rare brain damage in severe illness.
+- Gallstones are common in both.
+- Slow scarring of the liver is now known. Check for it.
+## M
+### Type 1, every day
+- Blue light for 10 to 12 hours, mostly at night, on as much skin as possible. Eye care, cool room, fluids.
+- Calcium phosphate by mouth binds bilirubin in the gut, in some.
+- Ursodeoxycholic acid in some, to help prevent gallstones.
+### Emergency plan
+Give every family a letter. Go to hospital at once with fever, vomiting, not eating, surgery, injury, or change in tone, sleep or speech. Then: light day and night, fluids and glucose, treat infection, albumin, and exchange transfusion or plasma exchange if needed.
+### Drugs to avoid
+Sulfonamides, ceftriaxone, high-dose aspirin or ibuprofen, and others that push bilirubin off albumin. Check each new drug. Irinotecan and atazanavir need care, as they use UGT1A1.
+### Transplant
+Best done before brain damage. Timing is hard: too early brings long-term drug risks, too late risks the brain. Talk about gene therapy trials before listing.
+### Type 2
+Phenobarbital at night if bilirubin is high or bothers the person. Often no treatment is needed. It causes sleepiness and harms a pregnancy.
+## G
+- Autosomal recessive, 1 in 4.
+- Type 1 and type 2 can both appear in a wider family if different variants are present.
+- Parents and siblings may have Gilbert syndrome. It is harmless.
+- Test newborn siblings on day 1. Take bilirubin every few hours.
+- Give genetic reports to the pharmacist.
+## P
+- CVS or PGT-M with known variants. The liver enzyme cannot be tested in the womb by blood.
+- Woman with type 1 or 2: high unconjugated bilirubin crosses to the baby and can harm the brain. Keep it low with light. Birth in a specialist centre.
+- Phenobarbital: weigh the risk of birth defects; ask UKTIS.
+- One woman in the gene therapy trial has had a healthy baby, by the developer’s report.
+## Q
+? A baby of 10 days has bilirubin 410, all unconjugated. Film and enzymes are normal. What is likely?
+= Crigler-Najjar syndrome. Start full light treatment now and call the liver centre.
+? How can you tell type 1 from type 2?
+= Level of bilirubin, response to phenobarbital, and the two variants.
+? A boy with type 1 has tonsillitis and is not eating. Parents ask if they can wait until morning.
+= No. Illness can cause brain damage in hours. He needs hospital now, and no ceftriaxone or sulfonamides.
+? Why is gene therapy not offered to all?
+= It is still in trials, some people have antibodies to the virus, and long-term effects are not fully known.
+## W
+- Never treat a very high bilirubin at 3 weeks as breast milk jaundice.
+- Do not cut light hours without a specialist plan.
+- Do not give new drugs without checking albumin binding.
+## S
+Children’s Liver Disease Foundation. British Liver Trust for adults.
+## R
+- [D’Antiga 2023: gene therapy](https://doi.org/10.1056/NEJMoa2214084)
+- [D’Antiga 2026: four years on](https://doi.org/10.1056/NEJMc2603129)
+- [Strauss 2006: twenty patients](https://doi.org/10.1007/s00431-005-0055-2)
+- [Schröder 2021: transplant and scarring](https://doi.org/10.1111/ctr.14219)
+- [Maruo 2016: type 2 and Gilbert](https://doi.org/10.1111/jgh.13071)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
