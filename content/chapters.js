@@ -5244,6 +5244,96 @@ D Mowat-Wilson syndrome, Coffin-Siris syndrome, L1CAM, Aicardi syndrome, septo-o
 I MRI, eye and hormone checks. • Array, then exome: R28, R27 or R87; R22 and R21 in pregnancy.
 G Isolated with normal tests: about 2 to 3%. DCC: 1 in 2 to inherit, usually mild.
 W Low glucose may mean pituitary failure.
+
+@approach-nystagmus-in-a-child
+B Nystagmus affects about 6 in 10,000 children. Eye disease causes about 44%, a third are idiopathic, and a fifth have brain disease or a syndrome.
+H Age first seen, sight, light aversion, prematurity, skin colour, bruising. • Men affected through women.
+E Direction, both eyes alike, iris light, pupils, discs, skin and hair.
+D Albinism, FRMD7, aniridia, achromatopsia, Leber congenital amaurosis, septo-optic dysplasia, Pelizaeus-Merzbacher disease and spasmus nutans.
+I Dilated examination, OCT, electroretinogram. • MRI if atypical or unexplained. • R39, R32, R38 or R41.
+G FRMD7 is X-linked, and some women are affected. Oculocutaneous albinism: 1 in 4.
+W One-sided, vertical or late onset: scan. Small discs: check pituitary function.
+
+@approach-cloudy-cornea
+B A cloudy cornea in a baby is glaucoma until the pressure is measured. Clouding that develops later suggests storage disease.
+H Clear at birth? Watering, light aversion, forceps, infection. • Hernias, ear infections, stiff joints.
+E Corneal width, site of opacity, iris, eye size, face, joints, spine and liver.
+D Congenital glaucoma, Peters anomaly, sclerocornea, limbal dermoid, MPS, corneal dystrophy, cystinosis and retinoblastoma.
+I Pressure the same day. • Urine glycosaminoglycans and enzymes. • R36, R262 or R276.
+G CYP1B1 glaucoma and most storage diseases: 1 in 4. Examine parents in Peters anomaly.
+W A white pupil is a different emergency.
+
+@approach-duane-retraction-syndrome
+B The sixth nerve is missing and the third nerve supplies its muscle. Most cases are single, one-sided and unexplained.
+H Head turn since infancy, hearing, thumbs, neck, family squint.
+E Lids narrow and the eye sinks on turning in. Check face, thumbs, forearms, ears and neck.
+D Sixth nerve palsy, Moebius sequence, Goldenhar syndrome, Wildervanck syndrome, SALL4 disease and congenital fibrosis of the eye muscles.
+I Eye assessment and hearing test. • Kidneys and heart with limb signs. • No gene test if truly isolated.
+G Isolated: usually quoted at under 5%. CHN1, MAFB and SALL4: 1 in 2.
+W New double vision is not Duane syndrome.
+
+@approach-retinal-dysplasia-and-folds
+B Retinal vessels or the whole retina did not form normally. Norrie disease and familial exudative vitreoretinopathy share one signalling pathway.
+H Gestation, white pupil, fractures, skin blisters, deafness, blind men in the family.
+E Red reflex, eye size, peripheral retina, head size, feet, skin and teeth.
+D Retinoblastoma, retinopathy of prematurity, Norrie disease, incontinentia pigmenti, persistent fetal vasculature, Coats disease and Stickler syndrome.
+I Urgent eye review with dye photographs. • Parents’ retinas. • R32, R36, R219 or R239.
+G Norrie disease is X-linked. FZD4 and TSPAN12 are often dominant with mild carriers.
+W Exclude retinoblastoma. Never discharge a child with vitreoretinopathy.
+
+@approach-coarse-facial-features
+B Thickened soft tissue may mean storage disease, a growth pathway disorder, a chromatin disorder, low thyroid function or a medicine.
+H Photographs by year, lost skills, ear infections, hernia, snoring, stiffness.
+E Joints, spine, corneas, liver, palms, nails, gums and skin.
+D MPS, mucolipidosis, mannosidosis, Costello syndrome, Coffin-Siris syndrome, Coffin-Lowry syndrome, Pallister-Killian syndrome and congenital hypothyroidism.
+I Urine glycosaminoglycans, oligosaccharides, white cell enzymes, X-rays, thyroid. • R276, a specific MPS code, or R27.
+G All MPS types are recessive except type II, which is X-linked.
+W MPS anaesthetics are dangerous.
+
+@approach-facial-asymmetry
+B Decide whether one side is small, large, weak, or pushed out of shape.
+H From birth or later? Sleeping side, pregnancy, hearing, feeding. • Family ear signs.
+E View from above, sutures, ears, jaw, movement, eyes, skin and spine.
+D Craniofacial microsomia, positional head shape, unicoronal fusion, facial palsy, 22q11.2 deletion, overgrowth, NF1 and Parry-Romberg syndrome.
+I Hearing, eyes, spine, heart, kidneys. • R99, R110, R28 or R222.
+G Single craniofacial microsomia: usually quoted at 2 to 3%.
+W New weakness, a small pupil or a growing mass is urgent.
+
+@approach-wide-set-eyes
+B True hypertelorism means wide sockets. Telecanthus means only the inner corners are wide.
+H Family likeness, nose fluid, swallowing, hypospadias, medicines in pregnancy.
+E Inner corners, pupils, nose tip, hairline, sutures, nails, thumbs and genitals.
+D Frontonasal dysplasia, craniofrontonasal syndrome, Opitz syndrome, Greig syndrome, Noonan syndrome, Waardenburg syndrome, BPES and encephalocele.
+I Plot measurements. • MRI with midline signs. • R27, R28, R99 or R43.
+G EFNB1 affects girls more than boys: an affected father has only affected daughters.
+W Never biopsy a midline lump before MRI.
+
+@approach-ear-differences
+B Tags or pits affect 5 to 10 in 1,000 babies. Microtia affects about 2 in 10,000 births in Wales.
+H Hearing, neck discharge, kidney disease, maternal diabetes, medicines.
+E Position, size, pits, neck, canal, jaw, eyes, thumbs, anus and palate.
+D Isolated, craniofacial microsomia, branchio-oto-renal syndrome, CHARGE syndrome, Townes-Brocks syndrome, Treacher Collins syndrome and Beckwith-Wiedemann syndrome.
+I Hearing test for all. • Kidney scan only with other signs or family history. • R67, R27 or R28.
+G Isolated microtia: usually quoted at 2 to 5%. BOR: 1 in 2.
+W Do not rely on a passed screen if the canal is closed.
+
+@approach-nose-differences
+B Most variation is family likeness. Midline and airway differences are the ones that matter.
+H Blue at rest, feeding, nose fluid, thyroid drugs, warfarin, smell, nosebleeds.
+E Airflow, midline pit or lump, front teeth, ears, eyes, hands and hair.
+D Choanal atresia, CHARGE syndrome, holoprosencephaly, nasal dermoid, trichorhinophalangeal syndrome, chondrodysplasia punctata and HHT.
+I CT or MRI, pituitary tests. • R27, R28, R85, R104 or R186.
+G Isolated one-sided choanal atresia: low. SHH variants: 1 in 2 to inherit, with a wide range.
+W Do not probe or biopsy a midline lump before imaging.
+
+@approach-large-or-late-closing-fontanelle
+B The front fontanelle averages about 2 cm at birth, and half close by about 14 months. Check for pressure first.
+H Head growth, thyroid screen, vitamin D, fractures, teeth, tone.
+E Size, tension, sutures, shoulders, limbs, wrists, tongue and tone.
+D Raised pressure, congenital hypothyroidism, rickets, Down syndrome, achondroplasia, cleidocranial dysplasia, hypophosphatasia, osteogenesis imperfecta and Zellweger syndrome.
+I Thyroid, calcium, phosphate, alkaline phosphatase, vitamin D. • R104, R24, R102 or R154.
+G By cause. Cleidocranial dysplasia: 1 in 2. Zellweger spectrum: 1 in 4.
+W A bulging fontanelle in a drowsy baby is an emergency.
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [id, ...rows] = x.trim().split('\n').filter(Boolean), b = BOOK.find(e => e.id === id.slice(1));
   if (!b) throw Error('No reference entry ' + id);

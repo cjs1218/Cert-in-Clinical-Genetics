@@ -38098,7 +38098,7 @@ Exome sequencing of 381 people with sporadic hydrocephalus needing surgery found
 - Bleeding in the baby, or low platelets in a sibling.
 ## E
 | Look for | How | Suggests |
-| Head | Measure round the widest part three times; plot; measure parents | Crossing centiles upward is the warning |
+| Head | Measure three times; plot; do the same for parents | Crossing lines upward: warning |
 | Fontanelle | Feel with the baby upright and calm | Bulging: raised pressure |
 | Eyes | White showing above the iris; failure to look up | Raised pressure |
 | Discs | Ophthalmoscope | Swelling |
@@ -38106,7 +38106,7 @@ Exome sequencing of 381 people with sporadic hydrocephalus needing surgery found
 | Legs | Tone and reflexes | Stiff: L1CAM or pressure |
 | Spine | Look and feel to the natal cleft | Open or closed spinal defect |
 | Eyes: size, cornea, lens | Small, cloudy | Dystroglycan disease; infection |
-| Body | Short limbs, coarse face, radial anomalies | Achondroplasia; MPS; Fanconi |
+| Body | Short limbs, coarse face, thumbs | FGFR3; MPS; Fanconi |
 ## I
 - Ultrasound through the fontanelle, then MRI with thin midline slices for the aqueduct.
 - Platelets and clotting in a newborn with bleeding. If there was a bleed before birth, test the parents for platelet antibodies.
@@ -38467,4 +38467,1212 @@ Corpal (corpus callosum disorders). ARC. Contact. Unique. Child Growth Foundatio
 - [Lanna 2022: long-term outcome](https://doi.org/10.1002/uog.24898)
 - [Mustafa 2024: pooled exome yield](https://doi.org/10.1002/uog.27440)
 - [Héron 2025: prenatal exome in 352 fetuses](https://doi.org/10.1093/brain/awaf311)
+
+@approach-nystagmus-in-a-child
+## K
+- Nystagmus is a sign of an eye, brain or inherited eye movement problem. Find which before calling it idiopathic.
+- Eye disease is the commonest cause: 44% in a Danish population study, led by albinism and eye malformations.
+- Start with a full eye examination, retinal scan (OCT) and electroretinogram, not with a gene panel.
+- Horizontal, both eyes together, from 2 to 3 months, in a well child: usually infantile nystagmus.
+- New after 6 months, one-sided, vertical, or with vomiting, poor growth or a pale disc: brain MRI soon.
+- Bleeding or infections with pale skin: think of Hermansky-Pudlak or Chediak-Higashi syndrome.
+- R39 needs an MRI with no causative lesion before testing for unexplained congenital nystagmus.
+## B
+Nystagmus is a repeated, involuntary to-and-fro movement that begins with a slow drift. In the Danish study it affected about 6 in 10,000 births: 4 in 10,000 at term and 28 in 10,000 after premature birth. Causes were eye disease (44%), idiopathic (32%), neurological disease or syndromes (20%) and prematurity alone (4%). A clear diagnosis changes sight prognosis, family advice and occasionally survival.
+## T
+### Three groups
+| Group | Examples |
+| Eye | Albinism, aniridia (PAX6), achromatopsia, Leber congenital amaurosis, night blindness, optic nerve hypoplasia, cataract |
+| Brain | Chiari malformation, tumour, PLP1 disease, Joubert syndrome, metabolic disease |
+| Eye movement only | FRMD7 (X-linked), some with no gene found |
+### The fovea is the clue
+OCT shows whether the central pit formed. An absent or shallow pit points to albinism, PAX6 or SLC38A8. A normal fovea and normal electroretinogram point to FRMD7.
+### What genome testing finds
+In 473 people in the 100,000 Genomes Project with nystagmus or albinism, testing gave a finding in 46%, definite in 37%. TYR and OCA2 were commonest. In 45 families the answer lay outside the nystagmus panel. In a small Moorfields series of children labelled idiopathic, 8 of 22 had a genetic diagnosis: 7 in FRMD7 and 1 in GPR143.
+## H
+- Age first seen. Ask for videos. Constant or in spells?
+- Does the child see well? Does light hurt? Trouble in the dark?
+- Head nodding, head tilt, preferred gaze.
+- Prematurity, alcohol, medicines, maternal diabetes.
+- Skin and hair colour compared with the family. Bruises, nosebleeds, infections, bowel or lung disease.
+- Development, growth, vomiting, balance, hearing, kidney disease, weight.
+- Family: men with nystagmus linked through women (FRMD7, GPR143, NYX, CACNA1F, PLP1).
+## E
+| Look for | How | Suggests |
+| Direction | Watch in all gazes | Vertical, or changing: brain |
+| Same in both eyes? | Cover neither; compare | Different: brain or optic pathway |
+| Effect of covering | Cover one eye | Appears or worsens: latent, with early squint |
+| Iris | Shine light from the side or through the lid | Light passes through: albinism |
+| Pupils | Turn lights off | They shrink first: retinal disease |
+| Rubbing the eyes | Observe | Severe retinal disease |
+| Discs | Dilated fundus | Small, pale or swollen |
+| Skin, hair | Compare with parents | Albinism |
+| Mother | Fundus for a mud-splashed pattern | GPR143 carrier |
+## I
+- Refraction, slit lamp, dilated fundus, OCT, electroretinogram, visual evoked potentials for albinism.
+- Colour vision and field when old enough. Eye movement recording in a specialist centre.
+- MRI of brain and optic pathways if atypical, or before R39 when unexplained.
+- Blood count, film and platelet tests if bruising or infection.
+- Baby with poor sight: glucose and pituitary hormones if the optic nerves are small.
+### Genetic tests
+- R39: albinism or generalised pale skin; or unexplained congenital nystagmus with no lesion on MRI.
+- R32 for retinal disease on electroretinogram.
+- R38 for sporadic aniridia and R36 for familial aniridia.
+- R41 for unexplained optic neuropathy. R27 with delay or malformation.
+## V
+| Picture | Think of |
+| Fair, light-sensitive, no foveal pit | Albinism |
+| Boy, normal eye tests, affected uncle | FRMD7 |
+| Boy, near normal skin, no foveal pit | GPR143 |
+| Severe light aversion, no colour vision | Achromatopsia |
+| Roving eyes, eye poking, flat electroretinogram | Leber congenital amaurosis |
+| Same, with later weight gain or kidney disease | Bardet-Biedl, Alström or Senior-Loken |
+| Small discs, low glucose | Septo-optic dysplasia |
+| Boy, low tone then stiffness | PLP1 |
+| Head nodding, fine rapid shimmer, tilt | Spasmus nutans, after excluding chiasm disease |
+## X
+### Sum 1: FRMD7, carrier mother
+Half of sons are affected. Half of daughters inherit it, and some daughters show signs, so expression is not fully recessive.
+### Sum 2: oculocutaneous albinism
+Siblings 1 in 4. An affected person’s child has a low risk unless the partner carries a variant in the same gene. Two parents with albinism in different genes have children who are carriers of both and usually unaffected.
+### Sum 3: test chance after a normal panel
+Suppose half of a clinic group has a genetic cause and the test finds 70%. After a normal result the chance is 0.5 × 0.3 ÷ (0.15 + 0.5), about 23%.
+### Sum 4: no diagnosis, one affected boy
+X-linked, recessive and non-genetic causes are all possible. Give a range and store DNA.
+## D
+- Opsoclonus: chaotic, all directions. Look for neuroblastoma.
+- Roving eyes from very poor sight.
+- Voluntary flutter in an older child: brief and tiring.
+- Drugs: antiseizure medicines, sedatives.
+- Spasmus nutans. In one series of 67 children no tumour was found, and the authors put the risk under 1.4%. Atypical signs still need MRI.
+## N
+Infantile nystagmus lasts for life but often looks calmer with age. Sight depends on the cause. Vision varies with tiredness, stress and gaze, so a clinic chart may flatter or underrate it. Brain causes follow their own course.
+## M
+- Glasses or contact lenses for every refractive error; tinted lenses for light sensitivity.
+- Early referral to vision support and a teacher for visual impairment. Allow extra time, large print and the chosen head position.
+- Medicines or eye muscle surgery help selected people in specialist hands.
+- Sun protection in albinism. Bleeding plan before surgery if platelets are affected.
+- Driving: many cannot meet the standard. Raise it before the teenage years.
+## G
+- Parents often fear blindness. Explain what the eye tests predict.
+- “Idiopathic” should mean that eye, retina and brain have been checked.
+- In X-linked families, offer testing to mothers and sisters.
+- A finding outside the panel may reveal a wider syndrome. Prepare families for that before testing.
+## P
+Prenatal testing is possible for a known variant, but is seldom requested for isolated nystagmus. Baby of an affected parent: eye review by 2 to 3 months.
+## Q
+? What is the commonest group of causes of infantile nystagmus?
+= Eye disease, about 44% in a population study.
+? A boy has nystagmus with normal OCT and electroretinogram. His uncle is the same. Which gene?
+= FRMD7.
+? Which eye scan finding links albinism and PAX6 disease?
+= Foveal hypoplasia.
+? A child with pale skin and nystagmus bruises easily. Which diagnosis changes surgical planning?
+= Hermansky-Pudlak syndrome.
+? What does R39 require in unexplained congenital nystagmus?
+= A brain MRI without a causative lesion.
+## W
+- Do not miss poor pituitary function when the optic nerves are small.
+- One-sided or vertical nystagmus is a brain sign until shown otherwise.
+- A baby who presses the eyes probably has severe retinal disease.
+## S
+Nystagmus Network. Albinism Fellowship. RNIB. Royal Society for Blind Children.
+## R
+- [Hvid 2020: causes in a Danish population](https://doi.org/10.1111/aos.14354)
+- [Self 2020: UK consensus on childhood nystagmus](https://doi.org/10.1038/s41433-019-0741-3)
+- [Fassad 2026: genome sequencing, 473 people](https://doi.org/10.1038/s41525-026-00580-1)
+- [Aychoua 2022: children labelled idiopathic](https://doi.org/10.3389/fgene.2022.977806)
+- [Arnoldi 1995: spasmus nutans and tumours](https://doi.org/10.3928/0191-3913-19950901-07)
+
+@approach-cloudy-cornea
+## K
+- A cloudy cornea in a baby is glaucoma until the pressure is measured. See an eye specialist the same day.
+- Watering, light aversion and a large eye are the glaucoma signs.
+- Peters anomaly was the commonest diagnosis in a US cornea clinic: 53% of eyes with a corneal opacity from birth.
+- Clear at birth, then slowly cloudy: storage disease.
+- Two-sided disease, other anomalies or related parents make a single gene more likely.
+- Sight is lost through amblyopia as well as opacity. Weeks matter.
+## B
+The cornea stays clear because its fibres are regular and its inner layer pumps water out. It turns cloudy when that structure did not form, when pressure stretches it, when material is stored in it, or when it is injured or infected. The age when clouding began, and whether both eyes are affected, sort most of the list.
+## T
+### Remember by mechanism
+| Mechanism | Examples |
+| Pressure | Congenital glaucoma: CYP1B1, LTBP2, TEK |
+| Front of the eye formed wrongly | Peters anomaly, sclerocornea: PAX6, PITX2, FOXC1, B3GLCT |
+| Corneal layers | CHED (SLC4A11), other dystrophies: TGFBI, COL8A2, ZEB1 |
+| Storage | MPS I, IV, VI and VII; mucolipidosis; alpha-mannosidosis; Fabry (whorls) |
+| Growth on the cornea | Limbal dermoid: Goldenhar spectrum |
+| Damage | Forceps, herpes, rubella, vitamin A lack, exposure |
+| Crystals or deposits | Cystinosis, tyrosinaemia type 2, LCAT deficiency |
+### Which MPS types cloud the cornea?
+Types I, VI and VII clearly, IV more mildly. Type II typically does not, and type III little. This is a classic exam distinction between Hurler and Hunter syndromes.
+## H
+- Clear or cloudy at birth? Getting worse?
+- Watering, blinking in light, eye rubbing, large “beautiful” eyes.
+- Forceps, infection or rash in pregnancy, herpes, alcohol, retinoids.
+- Hernias, ear infections, snoring, stiff joints, slowing development (storage).
+- Pain, recurrent erosions, family corneal grafts (dystrophy).
+- Relatedness, family glaucoma, early sight loss.
+- Poor growth, thirst, light aversion (cystinosis).
+## E
+| Look for | How | Suggests |
+| Corneal width | Measure across; over 11 mm in a newborn | Glaucoma |
+| Site | Torchlight from the side | Centre: Peters; edge inwards: sclerocornea |
+| Pattern | Slit lamp | Lines: forceps or stretch; ground glass: CHED or MPS |
+| Yellow-white lump at the edge | Look low and outward | Dermoid: check ears and spine |
+| Iris and pupil | Compare sides | Missing, off-centre or stuck |
+| Eye size | Compare | Small: malformation; large: glaucoma |
+| Face, hands, spine, liver | Whole child | MPS; Peters plus |
+| Ear tags, jaw | Look from the front | Goldenhar spectrum |
+| Parents | Slit lamp | Mild dystrophy or anterior segment signs |
+## I
+- Same day: eye pressure and examination, under anaesthetic if needed. Ultrasound of the back of the eye.
+- Swabs for herpes if there is an ulcer.
+- If not clearly local: urine glycosaminoglycans, white cell enzymes, skeletal X-rays.
+- Heart, kidney, hearing and brain checks when other signs are present.
+- White cell cystine if crystals are seen.
+### Genetic tests
+- R36 for glaucoma from birth (one or both eyes), or two-sided anterior segment malformation without a non-genetic cause.
+- R262 for corneal dystrophy likely to be due to one gene.
+- R276 for lysosomal disease when enzyme or urine tests are abnormal but do not point to one disorder. Use R277, R278, R287 or R290 for a specific MPS type.
+- R28 or R27 with other anomalies. R334 for cystinosis.
+### In the US cornea clinic
+Of 77 eyes: Peters anomaly 53%, limbal dermoid 13%, aniridia with glaucoma 6.5%, small eye 6.5%, sclerocornea 5%, glaucoma 5%, Axenfeld-Rieger 2.6% and Hurler syndrome 2.6%. A glaucoma clinic would see a different mix.
+## V
+| Picture | Think of |
+| Newborn, large hazy eye, tearing | CYP1B1 glaucoma |
+| Central white patch, short limbs, cleft | Peters plus (B3GLCT) |
+| Hazy both eyes from birth, normal pressure, later deafness | SLC4A11 |
+| Clear at birth, cloudy by 1, hernias, large head | MPS I |
+| Cloudy, short stature, normal thinking | MPS IV or VI |
+| Whorls in the cornea, burning feet | Fabry disease |
+| Crystals, thirst, poor growth | Cystinosis |
+| Dermoid, ear tag, small jaw | Craniofacial microsomia |
+| Painful ulcers with thick palms | Tyrosinaemia type 2 |
+## X
+### Sum 1: CYP1B1 glaucoma
+Siblings 1 in 4. Examine newborn siblings within days, whether or not testing is available.
+### Sum 2: Peters anomaly, one eye, nothing else
+Recurrence is usually quoted as low, a few per cent. Examine both parents first, since a mild PAX6 or PITX2 sign makes it 1 in 2.
+### Sum 3: Peters plus
+1 in 4.
+### Sum 4: MPS I
+1 in 4. Ask the metabolic team about testing younger siblings now.
+## D
+- Cataract: the white is behind the pupil, not in front.
+- Retinoblastoma: white reflex through a clear cornea.
+- Keratitis or ulcer: red and painful.
+- Pannus from exposure when lids do not close.
+- Mucus or scar.
+## N
+Glaucoma destroys sight if untreated. Clouding from forceps often clears, leaving astigmatism. Storage clouding increases unless treated early. Grafts in babies fail more often than in adults: in the US series 76% of grafted eyes were clear during follow-up, at one expert centre.
+## M
+- Glaucoma: surgery first, usually opening the drainage angle.
+- Clear the visual axis early if both eyes are affected; patch and correct focus afterwards.
+- MPS I: early stem cell transplant for the severe form; enzyme replacement for several types. Enzyme reaches the cornea poorly.
+- Cysteamine drops for cystinosis.
+- Warn the anaesthetist about MPS: the airway and neck are dangerous.
+- Vision support from diagnosis.
+## G
+- Families notice an eye. You may be about to tell them about a whole-body disease. Say early why you are examining everything.
+- Examine parents before giving a recurrence figure.
+- Give a written plan for the next baby: who examines, where and when.
+## P
+Prenatal testing with known variants. Scans may show small eyes, not corneal clouding. In MPS families, enzyme or DNA testing is available in pregnancy, and treatment planning can start before birth.
+## Q
+? A baby has a large, watering, hazy eye. What must be done today?
+= Eye pressure measured by a specialist. It may be glaucoma.
+? Which common MPS type does not usually cloud the cornea?
+= Type II (Hunter syndrome).
+? A child has Peters anomaly, short limbs and a cleft. Which gene?
+= B3GLCT.
+? A lump at the edge of the cornea with an ear tag suggests which condition?
+= Craniofacial microsomia (Goldenhar spectrum).
+? Which code covers glaucoma from birth in one eye?
+= R36.
+## W
+- Do not reassure parents about “lovely big eyes” that water.
+- A white pupil is a different emergency: exclude retinoblastoma.
+- Check the neck and airway before any anaesthetic in MPS.
+## S
+Glaucoma UK. MPS Society. RNIB. SeeAbility. Unique.
+## R
+- [Karadag 2020: causes in a cornea clinic](https://doi.org/10.5935/0004-2749.20200023)
+- [Nischal 2016: corneal clouding from birth](https://pubmed.ncbi.nlm.nih.gov/28042184/)
+
+@approach-duane-retraction-syndrome
+## K
+- Duane syndrome is a wiring fault from birth: the sixth nerve is missing and a branch of the third nerve supplies the muscle instead.
+- Look for the eye that will not turn out, and narrows and sinks when it turns in.
+- Most cases are single, one-sided and have no gene found.
+- Always examine thumbs and forearms, ears, neck and spine, heart, and hearing.
+- Duane with a thumb or radial anomaly: SALL4.
+- Two-sided or familial, nothing else: CHN1 first, then MAFB with deafness.
+- It is not a sixth nerve palsy. Knowing that can avoid an urgent scan.
+## B
+Duane retraction syndrome is the commonest of the congenital cranial dysinnervation disorders, in which eye muscles are normal but their nerves grew wrongly. It makes up a small percentage of all squints. In a South African series of 120 children, 14% had both eyes affected, 46% had a squint when looking straight ahead, and the balance of types differed between ethnic groups.
+## T
+### The nerve story
+Around 4 to 8 weeks after conception the sixth nerve fails to reach the lateral rectus muscle. A branch of the third nerve takes its place. On looking in, both side muscles pull together, so the eye is drawn back and the lids narrow.
+### Types
+| Type | What the eye cannot do |
+| 1 | Turn out (commonest in most series) |
+| 2 | Turn in |
+| 3 | Turn either way |
+### Genes
+- CHN1: dominant, gain of function. Often both eyes, vertical movement also affected, some relatives very mild.
+- MAFB: dominant, loss of function; inner ear deafness in some.
+- SALL4: dominant; radial ray defects, kidney, heart, deafness. Thalidomide destroys the SALL4 protein, which explains why its effects look alike.
+- HOXA1: recessive; both eyes, deafness, carotid anomalies, delay.
+- 8q13 and 22q11 changes, and extra marker chromosomes from 22: reported.
+### How often is a gene found?
+Rarely in single cases. SALL4 testing found nothing in 72 people in South India. In a Turkish group chosen for family history, two-sided disease or other anomalies, CHN1 was found in 2 of 30. In 12 people with isolated two-sided disease, five genes and an array were all normal.
+## H
+- First photographs: was the head turned from infancy?
+- Double vision? Unusual in Duane; its presence suggests something acquired.
+- Hearing, speech, swallowing, crocodile tears (watering while eating).
+- Thumbs, hand surgery, heart murmur, kidney problems.
+- Neck stiffness, scoliosis.
+- Thalidomide or misoprostol exposure in pregnancy.
+- Family with squint, head turn, deafness, thumb or forearm difference.
+## E
+| Look for | How | Suggests |
+| Turning out | Follow a toy to each side | Limited: Duane or sixth nerve palsy |
+| Lids on turning in | Watch from the front and side | Narrowing and sinking: Duane |
+| Up or down shoot | Turn the eye in | Duane |
+| Head turn | Child watching television | Used to keep single vision |
+| Face | Smile, close eyes tightly | Weak: Moebius sequence |
+| Thumbs and thenar pad | Feel the base of the thumb; oppose it | Flat: SALL4 |
+| Forearm | Turn palms up | Limited: radial ray |
+| Neck | Hairline, turning | Klippel-Feil; Wildervanck |
+| Ears, cornea | Tags, dermoid | Goldenhar spectrum |
+## I
+- Orthoptic and eye assessment with refraction. This is a clinical diagnosis.
+- Hearing test in every child.
+- Kidney ultrasound and heart check if there are limb signs or a syndrome.
+- Spine X-ray if the neck is short or stiff.
+- MRI with thin slices of the sixth nerve only if the diagnosis is in doubt or other nerves are involved.
+### Genetic tests
+- Single, one-sided, nothing else: no test needed.
+- R46 covers suspected congenital fibrosis of the eye muscles, a different member of the group. Ask the laboratory whether CHN1 and MAFB are included before using it.
+- R27 with other anomalies suggesting one gene; R28 if a chromosome pattern is likely.
+- R67 where deafness is confirmed and a gene is likely.
+## V
+| Picture | Think of |
+| Duane and small or absent thumb | SALL4 (Okihiro) |
+| Duane, both eyes, affected parent | CHN1 |
+| Duane and deafness, dominant | MAFB |
+| Duane, fused neck bones, deafness, mostly girls | Wildervanck syndrome |
+| Duane, dermoid, ear tag | Goldenhar spectrum |
+| Both eyes fail to turn out, expressionless face | Moebius sequence |
+| Both eyes, deafness, delay, related parents | HOXA1 |
+| Coloboma, heart, anal anomaly | Cat eye (extra 22) |
+| Eyes fixed downward, droopy lids | Congenital fibrosis (KIF21A, TUBB3) |
+## X
+### Sum 1: isolated, one-sided, parents examined and normal
+Low: usually quoted at under 5%. Ask about squint in relatives first.
+### Sum 2: CHN1
+1 in 2 to inherit. Some carriers have few or no signs, so a normal-looking parent should still be tested.
+### Sum 3: SALL4, parent has a flat thumb pad only
+1 in 2 for each child, with anything from a mild thumb change to an absent radius, heart defect or deafness.
+### Sum 4: HOXA1
+1 in 4.
+## D
+- Sixth nerve palsy: no lid narrowing, larger squint for the amount of limitation, may be new. Needs urgent assessment.
+- Infantile squint with cross-fixation: cover one eye and the other turns out fully.
+- Myasthenia: varies, with droop.
+- Orbital fracture, tumour or inflammation: painful or new.
+- Brown syndrome: cannot look up when turned in.
+## N
+Limitation is stable for life. Most people see single by turning the head, and keep good sight in both eyes. Amblyopia affects a minority: 13% in the South African series. Neck ache from the head turn may appear in adults.
+## M
+- Glasses and patching where needed. Refractive error was found in 79% of the South African group.
+- Surgery for a marked head turn, squint or severe retraction. It improves position but cannot restore the missing nerve. About a third had surgery in that series.
+- Hearing aids, hand surgery, heart and kidney follow-up by diagnosis.
+- School: seat the child so that the board is on the easier side.
+## G
+- Look at both parents’ eyes, thumbs and forearms yourself. The mildest sign is often missed.
+- Say that no test is needed when the sign is truly isolated, and explain why.
+- Invite review if deafness, limb or neck problems emerge.
+## P
+Known SALL4: 20-week scan for the radius, heart and kidneys; DNA testing if wanted. Isolated Duane cannot be seen on scan. Avoid thalidomide and related drugs in pregnancy.
+## Q
+? What happens to the eyelids when an eye with Duane syndrome turns in?
+= They narrow, and the eye sinks back.
+? Duane syndrome with a small thumb suggests which gene?
+= SALL4.
+? Which gene is found most often in familial isolated Duane syndrome?
+= CHN1.
+? How does this differ from a sixth nerve palsy?
+= It is present from birth, the lids narrow on turning in, and the squint is small for the limitation.
+? Which drug copies SALL4 disease, and how?
+= Thalidomide, by causing breakdown of the SALL4 protein.
+## W
+- New double vision or a new squint is not Duane syndrome.
+- Never skip the thumbs, the neck and the hearing test.
+- Do not order an array or panel for every isolated case.
+## S
+Reach (upper limb differences). Contact. National Deaf Children’s Society.
+## R
+- [Steyn 2019: 120 children in Cape Town](https://doi.org/10.3928/01913913-20190416-01)
+- [Biler 2017: CHN1 testing in selected people](https://doi.org/10.1016/j.jaapos.2017.07.208)
+- [Abu-Amero 2016: two-sided isolated disease](https://doi.org/10.1016/j.jaapos.2016.06.008)
+- [Donovan 2018: thalidomide and SALL4](https://doi.org/10.7554/eLife.38430)
+
+@approach-retinal-dysplasia-and-folds
+## K
+- A white pupil means retinoblastoma until an eye specialist has excluded it.
+- Boy with both retinas detached at birth: Norrie disease (NDP). Follow hearing for life.
+- Peripheral retina without vessels, with a fold dragged outwards: FEVR.
+- Look for bone fractures (LRP5), a small head and swollen feet (KIF11), a brain malformation (dystroglycan genes), and the skin and teeth in a girl (incontinentia pigmenti).
+- Examine both parents’ peripheral retina. Many affected parents have no symptoms.
+- Prematurity can give the same picture. Birth weight and gestation are part of the diagnosis.
+## B
+Retinal dysplasia means a retina that never organised normally. In practice, the baby has a detached, folded or scarred retina, a white pupil or roving eyes. Most genetic causes disturb either the growth of retinal blood vessels or the shape of the whole eye and brain.
+## T
+### Vessel growth pathway
+Norrin (NDP) signals through FZD4, LRP5 and TSPAN12. Loss of signal stops vessels reaching the edge of the retina. The edge is starved, sends out new vessels, bleeds and pulls.
+| Gene | Inheritance | Extra clue |
+| NDP | X-linked | Deafness, delay in some |
+| FZD4 | Dominant | Eye only |
+| LRP5 | Dominant or recessive | Low bone density, fractures |
+| TSPAN12 | Dominant or recessive | Eye only |
+| KIF11 | Dominant | Small head, lymphoedema |
+| CTNNB1 | Dominant, new | Delay, stiff legs |
+| ZNF408 | Dominant | Eye only |
+### What a pooled review showed
+Among 3,257 people with FEVR in 32 studies, variants were found in LRP5 (13.6%), FZD4 (11.5%), TSPAN12 (6.7%), KIF11 (5.7%) and NDP (4.6%). That leaves more than half without a gene. NDP and FZD4 disease was more often advanced. Most studies came from specialist centres, so severity is overstated.
+### Whole eye and brain
+- Dystroglycan genes (POMT1, POMGNT1 and others): small eyes, cobblestone cortex, high CK.
+- ATOH7, and genes for small eyes: OTX2, SOX2, VSX2.
+- Trisomy 13. Meckel and other severe ciliopathies.
+- COL2A1, COL18A1 (Knobloch): vitreous disease and detachment.
+- IKBKG: incontinentia pigmenti.
+- CTC1: Coats plus.
+## H
+- Gestation, birth weight, oxygen, retinopathy screening.
+- Who noticed first? Look at flash photographs for a white pupil.
+- One or both eyes? Any family with childhood blindness, detachment, or “lazy eye with a dragged retina”?
+- Boys on the mother’s side who are blind or went deaf as teenagers.
+- Fractures with small falls.
+- Blisters or scars in lines on the skin; missing teeth; miscarriage of boys.
+- Development, seizures, weakness.
+- Puppies, cats, travel (toxocara, toxoplasma).
+## E
+| Look for | How | Suggests |
+| Red reflex | Ophthalmoscope at arm’s length, dim room | White or absent: urgent |
+| Eye size | Compare the corneas | Small: malformation or PFV |
+| Vessels | Dilated eye, edge view, dye photographs | Stop short: FEVR |
+| Fold | Runs from disc to outer edge | FEVR; if to the lens: PFV |
+| Head size | Plot | Small: KIF11, CTNNB1 |
+| Feet | Puffy, pits on pressing | KIF11 |
+| Skin, teeth, hair, nails | Whorls, pegs, bald patch | Incontinentia pigmenti |
+| Muscle, tone | Power, CK | Dystroglycan disease |
+| Hearing | Test and repeat | NDP |
+## I
+- Same-week specialist eye review, ultrasound of the eye, and examination under anaesthetic with wide-angle dye photographs.
+- MRI of eyes and brain if retinoblastoma or a brain malformation is possible. Avoid CT.
+- CK. Hearing. Bone density if there are fractures or an LRP5 variant.
+- Dilated wide-angle examination of both parents and siblings.
+- Toxocara and toxoplasma tests if one eye is scarred.
+### Genetic tests
+- R32 for retinal disease likely to be due to one gene.
+- PFV above means persistent fetal vasculature: blood vessels of the unborn eye that never cleared.
+- R36 for small eyes or two-sided malformation. R219 for retinoblastoma. R239 for incontinentia pigmenti. R45 for Stickler syndrome.
+- R87 or R27 with brain malformation or delay. R79 for congenital muscular dystrophy.
+- One-sided persistent fetal vasculature in a well child rarely has a gene found.
+## V
+| Picture | Think of |
+| Boy, both eyes, grey-yellow mass, normal term birth | Norrie disease |
+| Term baby, dragged retina, parent with bare edge of retina | FEVR |
+| Small head, puffy feet, retinal patches | KIF11 |
+| Girl, line of blisters, retinal vessels stop short | Incontinentia pigmenti |
+| Small eye, stalk to the lens, one side | Persistent fetal vasculature |
+| Both eyes, floppy, high CK, large ventricles | Dystroglycan disease |
+| Boy aged 5, one eye, yellow leak | Coats disease |
+| Fragile bones and poor sight from infancy | LRP5 (both copies) |
+| Very short sight, detachment, scalp gap at the back | Knobloch syndrome |
+## X
+### Sum 1: Norrie disease, carrier mother
+Sons 1 in 2 affected; daughters 1 in 2 carriers, who may have mild retinal signs.
+### Sum 2: FZD4 in an unaffected-looking father
+1 in 2 for each child. Severity varies widely, even between the two eyes, so examine every child in the first weeks.
+### Sum 3: one child with FEVR, no gene found
+If a parent’s retina is abnormal, 1 in 2. If both are normal on dye photographs, lower, but do not say zero.
+### Sum 4: dystroglycan disease
+1 in 4.
+## D
+- Retinoblastoma: usually a normal-sized eye, calcium on ultrasound.
+- Retinopathy of prematurity: fits gestation. A very early baby can also have an FEVR gene.
+- Cataract, endophthalmitis.
+- Head injury with retinal bleeding: consider safeguarding.
+- X-linked retinoschisis: boy, wheel pattern in the macula.
+## N
+FEVR can stay silent for life or detach suddenly at any age, with risk highest in childhood. It may reactivate, so discharge is unsafe. Norrie disease causes blindness from birth, and hearing loss often begins in childhood or the teens. Early laser protects sight when the edge of the retina is bare.
+## M
+- Laser to the area without vessels; surgery for traction, in a paediatric retinal centre.
+- Lifelong eye review. Teach the signs: floaters, flashes, shadow.
+- Norrie: yearly hearing tests and early aids. Dual sensory loss needs a specialist team.
+- LRP5: bone health. KIF11: lymphoedema and learning support.
+- Early vision support, mobility training and communication plans.
+## G
+- Examine relatives before testing them: a retinal photograph can answer the question the same day.
+- Explain that a mild parent can have a severe child, and the reverse.
+- Until retinoblastoma is excluded, keep to one message: this needs seeing now.
+## P
+Known variant: prenatal testing or PGT. Third trimester scans may show a detached retina in severe disease. A baby at risk needs a dilated examination within days, because early laser can save sight.
+## Q
+? A baby boy has two white pupils and was born at term. After excluding retinoblastoma, which gene?
+= NDP.
+? What must be followed in Norrie disease besides sight?
+= Hearing.
+? A child with FEVR has a small head and puffy feet. Which gene?
+= KIF11.
+? A parent has perfect sight. Why examine the retina?
+= Mild FEVR often causes no symptoms, and it changes the risk to 1 in 2.
+? Which FEVR gene also affects bone density?
+= LRP5.
+## W
+- White pupil: urgent referral on the suspected cancer route. Phone the eye team the same day.
+- Never discharge a child with FEVR.
+- Consider non-accidental injury if there is bleeding in the retina.
+## S
+Childhood Eye Cancer Trust. Norrie Disease Foundation. RNIB. Sense, for dual sensory loss.
+## R
+- [Wang 2022: genes and severity in FEVR, 3,257 people](https://doi.org/10.1371/journal.pone.0271326)
+- [Shurygina 2020: small head with retinal disease](https://doi.org/10.1167/iovs.61.13.2)
+- [Tian 2019: FEVR that seems one-sided](https://doi.org/10.1001/jamaophthalmol.2019.1493)
+
+@approach-coarse-facial-features
+## K
+- Coarse means thickened, rounded soft tissue: full lips and cheeks, broad nose, heavy brows, large tongue. Describe each part instead of writing “coarse”.
+- First question: is it getting coarser? Change over time suggests storage. Compare photographs from each birthday.
+- Second question: is the child losing skills?
+- Treatable storage disease must be found early, so send urine glycosaminoglycans and enzymes before genome testing.
+- Normal urine tests do not exclude storage disease. Oligosaccharides and enzymes are separate requests.
+- Ear infections, hernia, snoring and stiff joints together are the everyday clue to MPS.
+- Always compare with the family.
+## B
+Many conditions thicken the face. In storage diseases, partly broken-down sugars or fats collect in soft tissue. In RAS pathway and overgrowth disorders, growth signals are overactive. In chromatin disorders, the pattern is present early and is fairly stable. Thyroid lack and some medicines can do the same, and are easy to miss.
+## T
+| Group | Examples | Main clue |
+| Storage: MPS | I, II, III, VI, VII | Bones, joints, cornea, hearing |
+| Storage: other | ML II, MAN2B1, FUCA1, GM1 | Urine GAG may be normal |
+| RAS pathway | Costello, CFC, Noonan | Heart, feeding, skin |
+| Chromatin | Coffin-Siris, SMARCA2, Kabuki | Nails, sparse scalp hair |
+| Others with delay | ATR-X, Coffin-Lowry, Pallister-Killian | Boys; hands; skin streaks |
+| Over-growth | GPC3, Beckwith-Wiedemann | Large at birth |
+| Skin, vessels | Cantú (ABCC9), Williams (with age) | Body hair, large heart |
+| Hormone | Low thyroid, acromegaly | Slow growth; large hands |
+| Medicine | Phenytoin, ciclosporin | Thick gums, body hair |
+ML II is mucolipidosis II. MAN2B1 causes alpha-mannosidosis and FUCA1 causes fucosidosis. GAG means glycosaminoglycan. CFC is cardiofaciocutaneous syndrome.
+### One rule for MPS genetics
+All are autosomal recessive except type II (Hunter), which is X-linked.
+## H
+- Baby pictures and yearly school photographs.
+- Skills: gained, stuck or lost? Behaviour and sleep (MPS III causes both to deteriorate).
+- Ear infections, grommets, tonsil surgery, hernia repairs, snoring.
+- Stiff fingers, trouble lifting arms, carpal tunnel at a young age.
+- Birth: large, puffy, extra fluid, hydrops.
+- Feeding, heart disease, sweating.
+- Newborn thyroid screen result, medicines.
+- Relatedness; early deaths; affected maternal uncles.
+## E
+| Look for | How | Suggests |
+| Joints | Raise arms straight up; make a fist; press palms flat | Limited without swelling: MPS |
+| Spine | Side view when sitting | Low back hump: MPS I, II, VI |
+| Cornea | Torch from the side | Cloudy: MPS I, VI |
+| Liver, spleen | Feel from the groin up | Storage |
+| Hernia | Umbilicus, groin | Storage, Beckwith-Wiedemann |
+| Head | Plot | Large: MPS, overgrowth |
+| Palms | Deep soft creases | Costello, CFC |
+| Nails | Little finger and toe | Small: Coffin-Siris |
+| Fingers | Taper from thick base to thin tip | Coffin-Lowry |
+| Back skin | Pebbled patches over shoulder blades | MPS II |
+| Gums | Lift the lip | Mucolipidosis II, drugs |
+## I
+### First line
+- Urine glycosaminoglycans (quantity and type), urine oligosaccharides and sialic acid.
+- White cell and plasma lysosomal enzymes. Say what you suspect.
+- Blood film for vacuoles. Thyroid function.
+- X-rays: skull, spine, hands, pelvis, for thick ribs, beaked vertebrae and bullet-shaped finger bones.
+- Echocardiogram, hearing, eyes, sleep study.
+### Genetic tests
+- R276 when the picture or X-rays suggest storage and biochemistry is abnormal but does not point to one disorder.
+- A specific code when it does: R277 (MPS I), R278 (II), R291 and R292 (IIIA, IIIB), R287 (IVA), R290 (VI), R289 (mucolipidosis), R288 (GM1).
+- R27 when biochemistry is normal and delay or malformations are present. R28 for a chromosome pattern.
+- Skin sample for Pallister-Killian syndrome: blood may be normal.
+## V
+| Picture | Think of |
+| Boy of 3, ear infections, stiff, large tongue, clear corneas | MPS II |
+| Girl of 1, cloudy corneas, back hump | MPS I |
+| Mild face, very overactive, stops sleeping, loses speech | MPS III |
+| Coarse from birth, thick gums, tight skin, enzymes high in plasma | Mucolipidosis II |
+| Deep palm creases, poor feeding, thick heart | Costello |
+| Sparse scalp hair, small 5th nails | Coffin-Siris |
+| Boy, small penis, HbH cells, no speech | ATR-X |
+| Bald temples, patchy skin streaks, floppy | Pallister-Killian |
+| Body hair, large heart, thick ribs | Cantú |
+## X
+### Sum 1: MPS II, first affected boy
+Most mothers are carriers, but not all. If she is, 1 in 2 sons are affected. If her blood test is clear, a small risk remains from variants limited to the ovaries.
+### Sum 2: MPS IIIA
+1 in 4. If a younger sibling looks well, discuss testing: early treatment trials are for children before symptoms.
+### Sum 3: Coffin-Siris
+Nearly always new: about 1%.
+### Sum 4: reassurance after tests
+A child has a 10% chance of storage disease. Urine and enzymes together find about 95%. After normal tests: 0.10 × 0.05 ÷ (0.005 + 0.90) = about 0.6%.
+## D
+- Family likeness and ancestry. Do not use one group’s face as the standard.
+- Obesity, steroid treatment, crying or allergy (temporary swelling).
+- Enlarged tongue alone: Beckwith-Wiedemann, Pompe, thyroid.
+- Thick lips alone: ectodermal dysplasia.
+## N
+Storage diseases progress at very different speeds. MPS III shows mild facial change but severe brain disease. Costello and CFC features are striking in infancy and soften. Coffin-Lowry and Williams features become coarser with age without storage.
+## M
+- Metabolic centre within days if storage is likely.
+- MPS I severe: stem cell transplant, best before about 2 to 2.5 years. Enzyme replacement exists for MPS I, II, IVA, VI and VII.
+- Before any anaesthetic: airway, neck stability, heart. Use an experienced centre.
+- Spinal cord and nerve compression checks, hearing aids, sleep breathing support.
+- Costello: tumour awareness and heart rhythm. Follow the condition page.
+## G
+- Never use “coarse” or “gargoyle” in front of families. Say “fuller features”.
+- Ask permission to compare photographs, and explain why.
+- If treatment depends on speed, tell the family that you are testing for rare treatable causes first.
+- Offer carrier testing to sisters and aunts in Hunter families.
+## P
+Hydrops or thick skin on scan can be storage disease: MPS VII, sialic acid disorder, GM1 and others. After repeated unexplained hydrops, test for them. Known family: enzyme or DNA testing on CVS.
+## Q
+? Which question best separates storage disease from a static syndrome?
+= Is the face, or development, changing over time?
+? Which MPS is X-linked?
+= Type II, Hunter syndrome.
+? Urine glycosaminoglycans are normal but the child looks as if he has MPS. What next?
+= Oligosaccharides, sialic acid and white cell enzymes.
+? A baby is coarse at birth with thick gums and high plasma lysosomal enzymes. Diagnosis?
+= Mucolipidosis II.
+? Why might a blood array miss Pallister-Killian syndrome?
+= The extra chromosome is mosaic and may be absent from blood.
+## W
+- Do not start with a genome test when a urine test could lead to treatment.
+- MPS anaesthetics can be fatal.
+- Hyperactivity with lost speech is not simply ADHD.
+## S
+MPS Society. Costello Kids. Unique. Contact. Metabolic Support UK.
+## R
+- [Burton 1998: metabolic disease in infancy, a guide](https://doi.org/10.1542/peds.102.6.e69)
+- [Clarke: MPS I, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1162/)
+- [Scarpa: MPS II, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1274/)
+
+@approach-facial-asymmetry
+## K
+- Ask: is one side too small, too big, weak, or pushed out of shape?
+- Everyone is slightly uneven. Photographs from the front, above and below make true difference clear.
+- Small side with an ear tag or small ear: craniofacial microsomia. Check hearing, eyes, spine, heart and kidneys.
+- Weak side: look at movement, not shape. A baby whose lip does not pull down on one side when crying may have a missing small muscle and, rarely, 22q11.2 deletion.
+- Big side: test affected tissue, not only blood.
+- Flat forehead on one side with a raised eyebrow: rule out fusion of one coronal suture.
+- Change after birth is not a malformation: think of growth, scarring, tumour or nerve disease.
+## B
+Facial asymmetry is a common reason for referral. The commonest causes are head shape from lying on one side, and tight neck muscles. The commonest genetic clinic diagnosis is craniofacial microsomia, also called hemifacial microsomia or Goldenhar syndrome at the severe end. A European guideline (2020) advises care in one coordinated team.
+## T
+### Four questions
+| Problem | Main causes |
+| One side small | Craniofacial microsomia; Parry-Romberg; past radiotherapy |
+| One side large | PIK3CA spectrum; Beckwith-Wiedemann; plexiform neurofibroma; vessel malformation; condyle overgrowth |
+| Weak | Birth nerve injury, Moebius, 22q11.2, CHARGE, middle ear disease |
+| Pushed or fused | Positional head shape, torticollis, unicoronal synostosis |
+### Craniofacial microsomia
+Structures from the first and second arches are small: jaw, ear, soft tissue, eye socket, facial nerve. Most cases are single and probably mixed in cause: vessel disruption, diabetes in pregnancy, twinning and assisted conception are reported associations. A minority have a gene or chromosome cause: SF3B2 and FOXI3 (dominant with mild carriers), 22q11.2, 5p deletion, 14q duplication and mosaic trisomy.
+### What travels with it?
+Reviews report spine anomalies in 8% to 79% and brain anomalies in 2% to 69%. Developmental problems range from 8% to 73%. The huge ranges reflect who was studied and how, so use them to justify examination, not to quote to families.
+## H
+- Present at birth, or appeared later? Compare photographs.
+- Pregnancy: diabetes, twins, bleeding, fertility treatment, retinoids, vessel-active drugs.
+- Forceps, long labour, breech.
+- Which side does the baby lie on? Neck turning?
+- Hearing, feeding, choking, snoring.
+- Eye dryness, dribbling, taste, smile.
+- Birthmarks; growth of the large side; low glucose or large tongue at birth.
+- Family: ear pits or tags, one deaf ear, small jaw, café-au-lait patches.
+## E
+| Look for | How | Suggests |
+| View from above | Compare ears and forehead | Ear pushed forward on the flat side: positional |
+| Ridge | Run a finger along the coronal suture | Fused suture |
+| Eyebrow and nose root | From the front | Raised brow, nose root towards that side: unicoronal |
+| Ear | Size, tags, pits, canal | Craniofacial microsomia; BOR |
+| Jaw | Feel both angles; watch opening | Small side; chin points to it |
+| Movement | Cry, smile, blink, raise brows | Nerve or muscle |
+| Lower lip | Only one corner drops when crying | Absent lip muscle: check the heart |
+| Eye | Yellow-white lump, lid notch | Goldenhar |
+| Tongue, limbs | Compare sides | Overgrowth |
+| Skin | Patches, soft bulk, red mark, groove | NF1, PIK3CA, scleroderma |
+| Neck, spine | Turn, tilt, forward bend | Klippel-Feil, scoliosis |
+## I
+- Craniofacial microsomia: hearing test (both ears), eye examination, spine X-ray at an age when bones show, kidney ultrasound, heart check, sleep and feeding assessment.
+- Suspected fusion: refer to a craniofacial unit. They choose the imaging.
+- Overgrowth: ultrasound or MRI of the part.
+- Later-onset weakness: MRI of the facial nerve and brainstem.
+### Genetic tests
+- Isolated craniofacial microsomia has no code of its own. R28 or R27 is reasonable with other anomalies, both sides affected, delay, or a family history.
+- R28 for suspected 22q11.2 deletion.
+- R99 for unicoronal fusion (one of its listed criteria).
+- R110 on affected tissue for segmental overgrowth. R50 for isolated hemihypertrophy or large tongue. R49 for Beckwith-Wiedemann.
+- R222 or R376 for neurofibromatosis.
+- R67 with confirmed hearing loss: one-sided loss needs syndromic features or a family history.
+## V
+| Picture | Think of |
+| Small jaw and ear, tag, dermoid | Craniofacial microsomia |
+| Same, both sides, parent with ear pits and neck sinus | Branchio-oto-renal syndrome |
+| Lip pulls to one side on crying, heart murmur | 22q11.2 deletion |
+| Weak face, coloboma, abnormal ears | CHARGE |
+| Raised brow one side, small ear crus, soft-tissue webs of fingers | Saethre-Chotzen or Muenke |
+| Large cheek, birthmark, large toe gap | PIK3CA |
+| Boggy swelling near the eye, patches | Plexiform neurofibroma |
+| Groove down the forehead from age 8 | Localised scleroderma or Parry-Romberg |
+## X
+### Sum 1: single case of craniofacial microsomia, parents examined and normal
+Usually quoted at about 2 to 3%.
+### Sum 2: parent has an ear tag and one deaf ear
+Treat as possibly dominant: up to 1 in 2 to inherit, with very variable signs.
+### Sum 3: PIK3CA in skin only
+Not inherited in practice. Recurrence is close to the background risk.
+### Sum 4: unicoronal fusion, FGFR3 p.Pro250Arg found in the mother
+1 in 2 for each child to inherit. Not all carriers have a fused suture.
+## D
+- Both sides small and similar: Treacher Collins, Nager.
+- Swelling: infection, dental abscess, haemangioma, tumour.
+- Dental crossbite, jaw joint arthritis.
+- Horner syndrome: small pupil and droopy lid. New in a child: exclude neuroblastoma.
+- Stroke or Bell palsy.
+## N
+Positional shape improves. Craniofacial microsomia is stable or becomes slightly more obvious with growth. Mosaic overgrowth may continue through puberty. Intelligence is usually normal in isolated disease.
+## M
+- Airway and feeding first when the jaw is very small.
+- Hearing help before 6 months. One good ear still needs school support.
+- Protect a dry eye.
+- Jaw, ear and soft tissue surgery planned over years by one team, with a psychologist and the child’s own views.
+- Physiotherapy for torticollis, tummy time and varied positions for head shape.
+- Beckwith-Wiedemann: tumour surveillance by subtype.
+## G
+- Do not say “deformity”. Ask what the family has noticed and what worries them.
+- Show parents their own minor signs with care.
+- Explain why a blood test can be normal in mosaic disease.
+- Appearance matters to children: offer support before the age when teasing begins.
+## P
+A detailed scan can show a small jaw, small ear or one small eye. Look at the heart, spine and kidneys, and offer array. Severe jaw disease needs an airway plan for birth.
+## Q
+? A baby has a small left ear, small jaw on that side and an eyelid lump. What else do you examine?
+= Hearing, eyes, spine, heart and kidneys.
+? One side of the lower lip fails to drop on crying. Which organ and which chromosome region?
+= Heart; 22q11.2.
+? Why test skin in one-sided overgrowth?
+= The variant is mosaic and is often absent from blood.
+? A flat forehead with a raised brow on the same side suggests what?
+= Fusion of one coronal suture.
+? Which R code covers unicoronal craniosynostosis?
+= R99.
+## W
+- New facial weakness, small pupil or growing mass: urgent.
+- Fused suture: refer in the first months of life.
+- Test hearing in both ears, since the “normal” side may also be affected.
+## S
+Changing Faces. Microtia UK. Headlines Craniofacial Support. Goldenhar UK. National Deaf Children’s Society.
+## R
+- [ERN CRANIO 2020: European guideline](https://doi.org/10.1097/SCS.0000000000006691)
+- [ERN CRANIO 2022: version for families](https://doi.org/10.1097/SCS.0000000000007987)
+- [Renkema 2017: spine anomalies](https://doi.org/10.1016/j.ijom.2017.04.025)
+- [Renkema 2018: brain anomalies and development](https://doi.org/10.1016/j.ijom.2017.06.009)
+
+@approach-wide-set-eyes
+## K
+- Measure before you name it. True hypertelorism means the bony sockets are far apart. Telecanthus means only the inner corners are.
+- Pupil distance is the fairest bedside guide. Use charts for age and ancestry.
+- A wide nose bridge, skin folds or a squint can make normal eyes look wide apart.
+- Midline signs (grooved nose tip, widow’s peak, cleft, lump at the nose root) mean MRI before anyone touches it.
+- Never biopsy or probe a lump at the root of the nose without a scan. It may contain brain.
+- Boy with wide-set eyes, hypospadias and swallowing trouble: MID1 (Opitz syndrome).
+- Girl worse than her father, with a fused coronal suture and split nails: EFNB1.
+## B
+Hypertelorism is a sign in several hundred syndromes, so on its own it rarely makes a diagnosis. Its value lies in the company it keeps. In the embryo the eyes begin at the sides and move forward. They stay wide apart if something sits between them, if skull sutures fuse early, or if midline cells fail to move.
+## T
+### Mechanisms
+| Mechanism | Examples |
+| Something in the way | Encephalocele, dermoid, glioma |
+| Midline face forms wide | Frontonasal dysplasia (ALX1, ALX3, ALX4), EFNB1, ZSWIM6 |
+| Skull sutures fuse | Apert, Crouzon, Pfeiffer, Saethre-Chotzen |
+| Growth signalling | Noonan group; GLI3; PTCH1 (Gorlin) |
+| Midline of whole body | MID1, SPECC1L (Opitz G/BBB, Teebi) |
+| Chromosome | 4p deletion, 22q11.2, 11q deletion, tetrasomy 12p |
+### Telecanthus only
+Waardenburg syndrome type 1 (PAX3): inner corners set out, pupils normal distance apart. BPES (FOXL2): short lid openings, droop, skin fold from below.
+## H
+- Family photographs: is this a family feature?
+- Clear fluid from the nose, or meningitis more than once.
+- Lump that swells when the baby cries.
+- Choking with drinks, hoarse cry (laryngeal cleft in Opitz syndrome).
+- Operations for hypospadias, anus, cleft, extra digits.
+- Smell, puberty, pituitary problems.
+- Development, seizures, sight, squint.
+- Valproate, fluconazole or alcohol in pregnancy.
+- Jaw cysts or skin cancers in relatives (Gorlin).
+## E
+| Look for | How | Suggests |
+| Inner corners | Ruler, straight ahead | Wide alone: telecanthus |
+| Pupils | Light reflex to light reflex | Wide: true hypertelorism |
+| Outer corners | Same line | Helps to check short lids |
+| Nose tip | Groove, split, broad | Frontonasal, EFNB1 |
+| Hairline | Peak in the middle | Midline or frontonasal |
+| Nose root | Lump; does it grow with crying? | Encephalocele |
+| Sutures, head shape | Feel ridges | Synostosis |
+| Nails | Split lengthways | EFNB1 |
+| Thumbs, toes | Broad, extra, webbed | GLI3, Apert, Pfeiffer |
+| Eye colour, hair | Pale blue, white lock | Waardenburg |
+| Genitals, anus, palate | Full check | MID1 |
+## I
+- Measurements of the child and both parents, plotted.
+- MRI of brain and nose when there is a midline sign, lump, fluid leak or pituitary problem.
+- Skull imaging as advised by a craniofacial unit if a suture may be fused.
+- Eye assessment: squint, amblyopia, discs.
+- Heart, kidney and hearing checks with other anomalies. Pituitary hormones with midline brain change.
+### Genetic tests
+- Isolated, family feature, normal development: no test. The directory excludes isolated facial differences from R27 unless clinical genetics agrees.
+- R27 with delay, malformation or organ disease. R28 for a chromosome pattern.
+- R99 for a recognisable suture syndrome, including EFNB1; R100 if that is negative.
+- R43 only if all four BPES signs are present: short lid opening, droop, reverse fold and telecanthus.
+- R214 for Gorlin syndrome. R67 with confirmed hearing loss.
+## V
+| Picture | Think of |
+| Split nose tip, widow’s peak, normal learning | Frontonasal dysplasia |
+| Girl, one coronal suture, split nails, curly hair | EFNB1 |
+| Boy, hypospadias, choking, high forehead | MID1 |
+| Broad thumbs and big toes, extra digits, large head | GLI3 (Greig) |
+| Short neck, low ears, pulmonary stenosis | Noonan syndrome |
+| Helmet-like brow, small head, seizures | 4p deletion |
+| Wide inner corners, blue eyes, deaf | Waardenburg type 1 |
+| Large head, jaw cysts, pits on palms | Gorlin syndrome |
+| Short, shawl scrotum, stubby hands | Aarskog syndrome |
+## X
+### Sum 1: EFNB1, affected mother
+Half of daughters inherit and are usually clearly affected. Half of sons inherit and are often mild. This reversal is due to a mixture of two cell types in girls, as in PCDH19.
+### Sum 2: EFNB1, mildly affected father
+All daughters inherit; no sons do.
+### Sum 3: frontonasal dysplasia, no gene, parents normal
+Usually single: a few per cent. ALX genes are recessive, so 1 in 4 if related parents or an affected sibling.
+### Sum 4: Greig syndrome in a parent
+1 in 2. If the child also has delay, look for a deletion that includes GLI3.
+## D
+- Epicanthic folds and flat bridge in infancy.
+- Outward squint.
+- Telecanthus from injury.
+- Prominent eyes from shallow sockets: Crouzon syndrome.
+- Large cheeks or swelling.
+## N
+Eye spacing itself is harmless. Single vision with both eyes may be harder when the sockets are far apart. Outlook follows the cause, the brain and the skull. Mild spacing becomes less obvious with growth.
+## M
+- Squint and amblyopia treatment.
+- Skull and midface surgery in a craniofacial centre. Surgeons usually plan correction of the sockets between 5 and 8 years.
+- Repair of an encephalocele. Tell parents the signs of meningitis if there is a skull base gap.
+- Feeding and airway assessment in MID1 disease.
+- Psychology support around appearance and surgery.
+## G
+- Say what you measured, and what is normal for the family.
+- Avoid listing hundreds of possibilities. State whether the child has a syndrome pattern or not.
+- In X-linked EFNB1 families, warn that girls are usually more affected.
+## P
+A measured wide eye distance on scan needs a detailed look at the brain, face, heart, hands and genitals, fetal MRI, and array, then exome if not isolated. A frontal encephalocele changes the plan for birth.
+## Q
+? What is the difference between telecanthus and hypertelorism?
+= In telecanthus only the inner corners are far apart; in hypertelorism the bony sockets and pupils are too.
+? A baby has a soft lump at the nose root that swells with crying. What must not be done?
+= Biopsy or needle it before MRI. It may be an encephalocele.
+? Which X-linked disorder affects girls more than boys and causes wide-set eyes?
+= Craniofrontonasal syndrome (EFNB1).
+? Wide-set eyes, hypospadias and laryngeal cleft: which gene?
+= MID1.
+? Which four signs does R43 require?
+= Blepharophimosis, ptosis, epicanthus inversus and telecanthus.
+## W
+- Clear nasal fluid or repeated meningitis: skull base defect.
+- Do not miss a fused suture and raised pressure.
+- Check the airway and swallow in a boy with midline signs.
+## S
+Headlines Craniofacial Support. Changing Faces. Unique. CLAPA. Contact.
+## R
+- [Reddy 2023: principles and management](https://doi.org/10.1007/s12663-023-02057-5)
+- [Shakir 2019: management](https://doi.org/10.1016/j.cps.2018.11.004)
+- [Zhang 2020: SPECC1L and Teebi syndrome](https://doi.org/10.1016/j.ejmg.2020.103851)
+
+@approach-ear-differences
+## K
+- Every baby with an ear difference needs a reliable hearing test, even after passing the newborn screen if doubts arise.
+- Ear tags or pits: permanent hearing loss was found in 8 per 1,000 newborns, against 1.5 per 1,000 without them.
+- Isolated tags or pits in a well baby: controlled studies do not support routine kidney scans.
+- Pits plus neck sinuses, deafness or a family history: branchio-oto-renal syndrome. Scan the kidneys.
+- Small ear with a small jaw on that side: craniofacial microsomia.
+- Low-set ears are often normal ears on a small-jawed or tilted head. Measure.
+- Small ears with no lobe and a heart defect after pregnancy exposure: think of retinoids or mycophenolate.
+## B
+Minor ear differences are common: tags or pits occur in about 5 to 10 per 1,000 births. Microtia, a small and poorly formed ear, was found in 2.1 per 10,000 births in Wales. In a registry of over a million Italian births, two thirds of babies with microtia had no other anomaly, 28% had several anomalies, and 6% had a known syndrome. Both ears were affected in 12% of isolated cases and in half of syndromic ones.
+## T
+### Sort by what you see
+| Sign | Genes and conditions |
+| Tags | Isolated; craniofacial microsomia; 22q11.2; Townes-Brocks (SALL1) |
+| Pits in front of the ear | Isolated dominant; BOR (EYA1, SIX1) |
+| Pits behind or on the helix | Beckwith-Wiedemann |
+| Cup or lop ear | BOR, Townes-Brocks, Treacher Collins, 22q11.2, Kabuki (large) |
+| Microtia | FOXI3, SF3B2, HOXA2, TCOF1; mostly unknown |
+| Square, missing lobe, triangular concha | CHARGE (CHD7) |
+| Crumpled at birth | Congenital contractural arachnodactyly (FBN2) |
+| Swollen, then cauliflower | Diastrophic dysplasia (SLC26A2) |
+| Creases in the lobe | Beckwith-Wiedemann |
+| Uplifted fleshy lobe | Mowat-Wilson (ZEB2) |
+### Isolated microtia
+Exome testing of 201 Chinese families found many candidate variants. FOXI3 was the most frequent established gene. Most families remain unexplained, and the result rarely changes care.
+## H
+- Which ear, and has it changed since birth?
+- Newborn hearing result; speech; one-sided deafness.
+- Neck discharge or a swelling that gets infected.
+- Kidney disease, dialysis or transplant in relatives.
+- Diabetes, retinoids, mycophenolate, alcohol or thalidomide in pregnancy. Twins.
+- Feeding, breathing, heart, thumbs, anus.
+- Family ear pits. Look for yourself: people do not know they have them.
+## E
+| Look for | How | Suggests |
+| Position | Line from the outer eye corner to the back of the head, head level | Low if the top of the ear lies below it |
+| Tilt | More than about 15 degrees backwards | Rotated |
+| Size | Longest length, on a chart | Small: Down, Noonan, CHARGE; large: fragile X, Kabuki |
+| Pits | Front of the ear and helix, both sides | BOR, familial, BWS |
+| Neck | Tiny openings along the front of the neck muscle | BOR |
+| Canal | Look inside | Closed: conductive loss |
+| Face | Jaw, eyelids, movement | Microsomia, Treacher Collins |
+| Eyes | Coloboma, lump | CHARGE, Goldenhar |
+| Thumbs, anus | Check | Townes-Brocks |
+| Palate, heart | Check | 22q11.2 |
+## I
+### Hearing
+Diagnostic hearing test for microtia, closed canal, or any syndrome. For isolated tags or pits, make sure the newborn screen was done and clear, and act on later concerns.
+### Kidneys: what does the evidence say?
+| Study | Kidney anomalies |
+| Israel, 92 babies with tags or pits | 2.2%, same as controls |
+| Chile, 100 babies with tags | 2%, same as controls |
+| US hospital clinic, 69 scanned | 34.8% |
+The US figure comes from selected hospital patients: only 69 of 109 were scanned, there was no control group, and mild hydronephrosis was the usual finding. Scan when there are other anomalies, deafness, a family history of deafness or kidney disease, or maternal diabetes.
+### Genetic tests
+- Isolated tag, pit or one small ear: none routinely.
+- R67 for confirmed hearing loss. One-sided loss is accepted with syndromic features such as BOR or CHARGE, or a family history.
+- R27 or R28 with malformations or delay. R49 for Beckwith-Wiedemann.
+- R199 for familial kidney anomalies.
+## V
+| Picture | Think of |
+| Pits, neck sinuses, deafness, small kidney | Branchio-oto-renal |
+| Closed anus, extra or odd thumb, lop ears | Townes-Brocks |
+| Down-slanting eyes, no lower lashes, small jaw, both ears | Treacher Collins |
+| Short wide ear, no lobe, facial palsy, coloboma | CHARGE |
+| Small ear one side, tag, dermoid | Craniofacial microsomia |
+| Creased lobe, large tongue | Beckwith-Wiedemann |
+| Crumpled ears, long fingers that will not straighten | FBN2 |
+| Small ears, tiny kneecaps, short | Meier-Gorlin syndrome |
+| Small ears, tooth and tear duct problems | LADD syndrome |
+## X
+### Sum 1: isolated microtia, one ear, parents examined
+Usually quoted at about 2 to 5%.
+### Sum 2: BOR in a parent
+1 in 2 to inherit. Nearly all have some sign, but severity in the parent does not predict the child’s kidneys.
+### Sum 3: tags and hearing
+In the study above, a low-risk baby with a tag or pit had about a 3 in 1,000 chance of permanent hearing loss, against 0.5 in 1,000 without. The increase is real, but 997 of 1,000 hear normally.
+### Sum 4: TCOF1, new variant
+About 1%. Examine the parents’ cheekbones and lower lids first, as mild signs are easily missed.
+## D
+- Moulding from pressure in the womb: improves in weeks and can be splinted.
+- Accessory tragus compared with a skin tag: same meaning.
+- Preauricular abscess: infected pit.
+- Relapsing polychondritis, injury.
+- Prominent ears: a normal variation.
+## N
+Tags and pits are harmless apart from infection. Hearing loss with microtia is mainly conductive and stable, on the affected side. In BOR, hearing may worsen and kidneys may fail in a minority. Ear shape does not predict intelligence.
+## M
+- Splints in the first weeks can correct many ear shape problems without a gap in cartilage.
+- Bone conduction hearing device early for two-sided closed canals. Consider help for one-sided loss.
+- Microtia: choices include nothing, ear built from rib cartilage (usually from about 9 or 10), or a prosthesis. In Wales, children had cartilage surgery at a median age of 9.
+- Remove a pit only if it is infected repeatedly.
+- BOR: kidney follow-up, blood pressure, hearing checks.
+## G
+- Parents ask “Was it something I did?” Answer it directly. For most, no.
+- Explain why you are, or are not, scanning the kidneys.
+- Children with one good ear learn speech normally but struggle in noise. Write to the school.
+- Meet other families and adults with microtia before deciding on surgery.
+## P
+Ears are hard to assess on a routine scan. A small or absent ear with a small jaw needs a detailed scan and an airway plan. If a parent has BOR, offer kidney scans and amniotic fluid checks.
+## Q
+? A well newborn has one ear tag and a clear hearing screen. Kidney scan?
+= Not routinely, if there are no other anomalies or relevant family history.
+? Which three signs suggest branchio-oto-renal syndrome?
+= Ear pits, neck sinuses or cysts, and hearing loss, with or without kidney anomalies.
+? Which ear shape suggests CHARGE?
+= Short, wide, with little or no lobe.
+? What share of isolated microtia affects both ears?
+= About 12%.
+? A US study found kidney anomalies in a third of children with ear lesions. Why be cautious?
+= Selected hospital patients, incomplete scanning and no controls.
+## W
+- Never assume that hearing is normal because the newborn screen was passed, if the canal is closed or speech is late.
+- Facial palsy with abnormal ears: look for CHARGE and heart disease.
+- Mycophenolate: stop and change before pregnancy, with specialist advice.
+## S
+Microtia UK. National Deaf Children’s Society. Changing Faces. CHARGE Family Support Group. Kidney Care UK.
+## R
+- [Roth 2008: tags, pits and hearing in 68,484 babies](https://doi.org/10.1542/peds.2008-0606)
+- [Kugelman 2002: kidney scans, controlled study](https://doi.org/10.1067/mpd.2002.126600)
+- [Lizama 2007: kidney scans, case-control](https://doi.org/10.1007/s00467-006-0395-9)
+- [Patel 2026: kidney scans in a US hospital](https://doi.org/10.1177/22925503261419803)
+- [Mastroiacovo 1995: microtia in a million births](https://doi.org/10.1136/jmg.32.6.453)
+- [Jovic 2021: microtia in Wales](https://doi.org/10.3389/fped.2021.630036)
+
+@approach-nose-differences
+## K
+- A newborn who turns blue at rest and pinks up when crying has two-sided choanal atresia. Secure the airway.
+- Choanal atresia: look for CHARGE syndrome every time.
+- A lump, pit or hair on the midline of the nose may connect to the brain. Scan first.
+- Single central front tooth with a narrow nose opening: holoprosencephaly spectrum. Check hormones.
+- Flat nose with short fingers and dotted joints: chondrodysplasia punctata; ask about warfarin and maternal lupus.
+- Nosebleeds with red spots on lips: hereditary haemorrhagic telangiectasia.
+- The shape of the nose is mainly family likeness. Look at the parents first.
+## B
+The nose forms from the frontonasal process and two pairs of side swellings between about 4 and 10 weeks. Because it is a midline structure, serious differences may reflect the brain beneath. Choanal atresia or stenosis was recorded in 0.92 per 10,000 births in Texas, and 0.37 per 10,000 as an isolated finding, so more than half had something else.
+## T
+### By part
+| Part | Differences and conditions |
+| Opening at the back | Choanal atresia: CHARGE, Treacher Collins, Pfeiffer, Apert, Antley-Bixler |
+| Opening at the front | Pyriform stenosis: SHH and holoprosencephaly spectrum |
+| Tip | Split: frontonasal dysplasia, EFNB1; bulbous: trichorhinophalangeal (TRPS1), 22q11.2 |
+| Sides (alae) | Notched or thin: Johanson-Blizzard (UBR1), Hallermann-Streiff, GJA1 |
+| Bridge | Flat: achondroplasia, chondrodysplasia punctata, Stickler, Down; high: Wolf-Hirschhorn |
+| Partition | Long below the alae: Rubinstein-Taybi, Mowat-Wilson, Floating-Harbor |
+| Absent nose | SMCHD1 (Bosma) |
+| Midline lump or pit | Dermoid, glioma, encephalocele |
+### Choanal atresia: causes outside the genes
+Carbimazole or methimazole in early pregnancy. In a case-control study, 10 of 61 mothers of affected babies had treated thyroid overactivity, compared with 2 of 183 controls. The authors could not separate the effect of the drug from the disease.
+## H
+- Breathing and feeding from birth: colour change, relief on crying, snoring, one-sided discharge.
+- Clear fluid or repeated meningitis.
+- Thyroid treatment, warfarin, retinoids, alcohol, phenytoin in pregnancy.
+- Low glucose, small penis, thirst, slow growth (pituitary).
+- Smell and puberty (CHARGE, Kallmann).
+- Nosebleeds, strokes, anaemia in the family.
+- Hair, sweating, teeth, nails (ectodermal).
+- Fatty stools, deafness (Johanson-Blizzard).
+## E
+| Look for | How | Suggests |
+| Airflow | Mirror or cotton wisp under each nostril, mouth closed | Blocked side |
+| Catheter | Trained staff pass a soft tube on each side | Stops at about 3 to 4 cm: atresia |
+| Midline | Pit, hair, lump from tip to brow | Dermoid tract |
+| Lump on crying | Watch and compress neck veins gently, specialist only | Encephalocele |
+| Teeth | Count upper front teeth | One central: midline disorder |
+| Ears, eyes, face | Look for coloboma, facial palsy | CHARGE |
+| Hands | Broad thumbs, short fingers, cone joints | Rubinstein-Taybi, TRPS1 |
+| Hair | Sparse, slow-growing | TRPS1, ectodermal dysplasia |
+| Lips, fingertips | Red spots that blanch | HHT |
+| Parents | Side and front view | Family nose |
+## I
+- CT of nose and skull base for choanal or front-opening stenosis. MRI for midline lumps, to see any link to the brain.
+- For choanal atresia: eyes, hearing, heart, kidneys, inner ear scan, and calcium if 22q11.2 is possible.
+- One central tooth or front-opening stenosis: brain MRI and pituitary tests.
+- X-ray of heels and spine for stippling in a newborn with a flat nose.
+### Genetic tests
+- R27 for suspected CHARGE or another syndrome. R28 for a chromosome pattern.
+- R85 for holoprosencephaly, once a chromosome cause is excluded or unlikely.
+- R99 for suture syndromes. R104 for skeletal dysplasia.
+- R186 for HHT. R163 for ectodermal dysplasia. R148 for absent smell with absent puberty.
+- One-sided choanal atresia with a normal whole-body examination: no routine test.
+### Dermoids
+Up to 10% of midline nasal dermoids extend inside the skull. That is why imaging comes before surgery.
+## V
+| Picture | Think of |
+| Choanal atresia, coloboma, odd ears, heart defect | CHARGE |
+| Pear-shaped nose, thin hair, short curved fingers | TRPS1 |
+| Low partition, broad thumbs, down-slanting eyes | Rubinstein-Taybi |
+| Tiny sides of nose, pancreas failure, deafness | Johanson-Blizzard |
+| Beaked thin nose, cataract, small eyes, sparse hair | Hallermann-Streiff |
+| Thin nose, webbed 4th and 5th fingers, tiny teeth | Oculodentodigital dysplasia |
+| Triangular face, low partition, short, speech delay | Floating-Harbor |
+| Flat nose, stippled heels | Chondrodysplasia punctata |
+| No nose, small eyes, no puberty | Bosma |
+## X
+### Sum 1: isolated one-sided choanal atresia
+Low risk for siblings, usually quoted at a few per cent or less.
+### Sum 2: CHARGE, new CHD7 variant
+Usually quoted at about 1 to 2%. Examine parents’ ears, balance and sense of smell first, since mild parents exist.
+### Sum 3: single central tooth, SHH variant found in a well mother
+1 in 2 to inherit. Of those who inherit, about a third may have serious brain involvement, a third mild signs and a third none. The published figures vary, so give a range.
+### Sum 4: HHT in a parent
+1 in 2. Nosebleeds may not start until the teens.
+## D
+- Broken nose or forceps moulding: improves in days.
+- Foreign body: one-sided smelly discharge.
+- Swollen turbinates, reflux or rhinitis of the newborn.
+- Syphilis from birth: snuffles, saddle nose.
+- Destruction later: vasculitis, cocaine, relapsing polychondritis.
+## N
+One-sided atresia may not be found until school age. Repeat narrowing after surgery is common: in a German series of 29 patients, surgery was successful in 88% of one-sided and 75% of two-sided cases, and babies under 3 kg needed more operations. Nose shape often becomes more distinctive in the teens, which helps late diagnosis.
+## M
+- Two-sided: oral airway at once, then surgery after stabilising. Consider heart and swallowing before anaesthesia.
+- One-sided: planned surgery, usually after 6 months.
+- Dermoid or encephalocele: joint ENT and neurosurgical care.
+- Pituitary replacement; steroid cover for surgery if deficient.
+- HHT: lung scan for vessel malformations, iron, nosebleed care.
+- Do not offer cosmetic surgery until growth ends, except to improve breathing.
+## G
+- With an isolated family nose, say it is normal and stop there.
+- In CHARGE, focus on balance, senses and communication; early figures for learning disability were too gloomy.
+- Ask about thyroid treatment without blame. Untreated disease is dangerous too.
+## P
+A missing or short nasal bone at 11 to 14 weeks raises the chance of Down syndrome, though it also varies with ancestry. A flat profile later on may be chondrodysplasia punctata: check vitamin K problems, warfarin, lupus and sterol tests. Plan carbimazole or propylthiouracil choice before conception.
+## Q
+? A newborn is blue when quiet and pink when crying. Diagnosis?
+= Two-sided choanal atresia.
+? Which syndrome must you exclude?
+= CHARGE.
+? Why image a small pit on the bridge of the nose?
+= It may be a dermoid running into the skull.
+? A child has one central upper front tooth. Which two checks?
+= Brain MRI and pituitary function. Consider the SHH pathway.
+? Which thyroid drugs are linked with choanal atresia?
+= Carbimazole and methimazole.
+## W
+- Do not pass tubes through the nose if an encephalocele is possible.
+- Do not miss adrenal failure in midline disorders.
+- Bleeding, stroke or brain abscess with nosebleeds: HHT.
+## S
+CHARGE Family Support Group. Changing Faces. HHT UK. Headlines. Contact.
+## R
+- [Benjamin 2024: choanal atresia in Texas](https://doi.org/10.1002/ajmg.a.63549)
+- [Barbero 2008: maternal thyroid treatment](https://doi.org/10.1002/ajmg.a.32497)
+- [van Schaik 2022: outcome of surgery](https://doi.org/10.1016/j.ijporl.2022.111240)
+- [Purnell 2019: dermoids reaching the skull](https://doi.org/10.3171/2019.9.PEDS19132)
+
+@approach-large-or-late-closing-fontanelle
+## K
+- Size varies widely. The front fontanelle averages about 2 cm at birth, and half have closed by about 14 months.
+- The first question is pressure: measure the head and feel the baby upright and calm.
+- Commonest causes: achondroplasia, low thyroid, Down syndrome, raised pressure and rickets.
+- Check thyroid function and bone chemistry in any baby with a clearly large fontanelle. Both are cheap and treatable.
+- Large fontanelle, floppy baby and high forehead: Zellweger spectrum.
+- Shoulders that meet in front, and late teeth: cleidocranial dysplasia.
+- A soft skull with fractures: osteogenesis imperfecta or low phosphatase.
+## B
+Fontanelles are the soft gaps where skull bones meet. They let the head mould at birth and the brain grow. They stay large if bone forms slowly, if the brain or fluid pushes the bones apart, or if growth in general is delayed. A small or early closed fontanelle is usually normal when head growth is normal.
+## T
+### Three mechanisms
+| Mechanism | Conditions |
+| Bone forms slowly | RUNX2 (cleidocranial), osteogenesis imperfecta, ALPL (hypophosphatasia), rickets, CTSK (pycnodysostosis) |
+| Pushed apart | Hydrocephalus, bleed, tumour, achondroplasia, storage disease, Alexander or Canavan disease |
+| General delay | Thyroid lack, Down syndrome, trisomy 13 and 18, prematurity, poor growth, Zellweger |
+### Others worth knowing
+- Holes that persist either side of the midline at the back: MSX2, ALX4 (parietal foramina).
+- Cutis laxa (ATP6V0A2, PYCR1), FLNA (otopalatodigital), Schinzel-Giedion (SETBP1), Silver-Russell, Rubinstein-Taybi, 1p36 deletion.
+- Large fontanelle with fused sutures elsewhere: Apert and Pfeiffer.
+- Fluconazole at high dose, ACE inhibitors, methotrexate and phenytoin in pregnancy.
+## H
+- Head sizes since birth. Any vomiting, sleepiness or change in behaviour?
+- Newborn blood spot: thyroid result.
+- Feeding, constipation, sleep, cold skin (thyroid).
+- Vitamin D: skin colour, covering, breastfeeding without drops, maternal lack.
+- Fractures, late teeth, bone pain.
+- Floppiness, seizures, jaundice.
+- Pregnancy medicines, growth on scan.
+- Family: short stature, missing collarbones, extra teeth, holes in the skull, short parents with large heads.
+## E
+| Look for | How | Suggests |
+| Size | Finger tips to opposite bone edges, front to back and side to side; average the two | Compare with charts |
+| Tension | Upright, calm; look for pulsation | Bulging: pressure; sunken: dehydration |
+| Third fontanelle | Feel between front and back on the midline | Down syndrome, hypothyroidism |
+| Suture gap | Run a finger along each | Wide: pressure or poor bone |
+| Skull feel | Press gently behind the ear | Ping-pong: rickets |
+| Shoulders | Try to bring them together | RUNX2 |
+| Limbs | Proportions; bent legs | Achondroplasia, OI, rickets |
+| Wrists, ribs | Feel for swelling | Rickets |
+| Sclerae, teeth | Colour, eruption | OI; RUNX2; pycnodysostosis |
+| Tongue, navel, skin | Large, hernia, mottled | Hypothyroidism |
+| Tone, liver, eyes | Full check | Zellweger |
+## I
+### Everyone with a clearly large or very late fontanelle
+TSH and free T4 (do not rely on the newborn result alone if there are signs), calcium, phosphate, alkaline phosphatase, vitamin D and parathyroid hormone.
+### Read the alkaline phosphatase
+| Result | Suggests |
+| High | Rickets |
+| Low for age | Hypophosphatasia: check vitamin B6 and urine phosphoethanolamine |
+| Normal | Look at growth, skeleton and tone |
+### By picture
+- Ultrasound through the fontanelle if the head grows fast or tension is raised.
+- Skeletal survey for short limbs, fractures or missing collarbones.
+- Very long chain fatty acids if floppy.
+- Copper and caeruloplasmin in a boy with kinky hair.
+### Genetic tests
+- R104 for skeletal dysplasia, including cleidocranial. R24 for achondroplasia. R102 for osteogenesis imperfecta.
+- R154 for low phosphate, or low alkaline phosphatase with bone signs or early tooth loss.
+- R26 for Down syndrome. R28 or R27 with malformation or delay.
+- R145 for congenital hypothyroidism. R98 or R14 for a metabolic picture.
+- Isolated, well child, normal bloods and growth: no gene test.
+## V
+| Picture | Think of |
+| Sleepy, jaundiced, constipated, large tongue | Hypothyroidism |
+| Short limbs, large head, trident hands | Achondroplasia |
+| Drooping shoulders, extra teeth, short | Cleidocranial dysplasia |
+| Floppy, high forehead, seizures, large liver | Zellweger spectrum |
+| Short, fractures, dense bones, blunt finger ends | Pycnodysostosis |
+| Soft skull, breathing trouble, low phosphatase | Perinatal hypophosphatasia |
+| Loose wrinkled skin, slow growth | Cutis laxa |
+| Boy, sparse steely hair, seizures | Menkes disease |
+| Two smooth holes at the back of the skull | MSX2 or ALX4 |
+## X
+### Sum 1: cleidocranial dysplasia, affected mother
+1 in 2. She may need a caesarean because of a narrow pelvis.
+### Sum 2: Zellweger spectrum
+1 in 4.
+### Sum 3: hypophosphatasia, severe infant
+Usually recessive: 1 in 4. Parents may have mildly low alkaline phosphatase, bone pain or dental problems, and can be affected themselves.
+### Sum 4: parietal foramina, ALX4 or MSX2
+1 in 2. If there is also delay and bony lumps, look for 11p11.2 deletion (Potocki-Shaffer).
+## D
+- Normal variation, especially in babies with African ancestry, who tend to have larger fontanelles.
+- Premature baby: use corrected age.
+- Bulge from crying, lying flat, or a viral illness.
+- Subdural bleed: safeguarding.
+- Scalp swelling hiding the edges.
+## N
+Most isolated large fontanelles close without harm; the usual range for closure is about 4 to 26 months. Rickets and thyroid lack improve with treatment. In cleidocranial dysplasia the gap may last into adult life. Skull holes shrink with age.
+## M
+- Raised pressure: neurosurgery the same day.
+- Thyroxine: start at once when thyroid lack is confirmed. Delay costs IQ.
+- Vitamin D and calcium for rickets, with cause found.
+- Hypophosphatasia: asfotase alfa in a specialist centre for eligible patients; do not give vitamin D or bisphosphonates blindly.
+- Cleidocranial: dental plan from age 5 to 6, hearing, sinuses; head protection only for large gaps and contact sport.
+- Reassure about washing and touching. The membrane is tough.
+## G
+- Tell the parents your measurement and when you will repeat it.
+- Avoid a long list of rare diseases if the child is well and growing.
+- Parents with short stature or dental problems may learn their own diagnosis. Offer time.
+## P
+A poorly mineralised skull on scan, which dents under the probe, suggests osteogenesis imperfecta type II, severe hypophosphatasia or achondrogenesis. Offer skeletal review, parental alkaline phosphatase and R21 after specialist review. ACE inhibitors in later pregnancy can cause poor skull bone.
+## Q
+? Name five common causes of a large fontanelle.
+= Achondroplasia, hypothyroidism, Down syndrome, raised pressure and rickets.
+? Which blood result separates hypophosphatasia from rickets?
+= Alkaline phosphatase: low in hypophosphatasia, high in rickets.
+? A child can bring both shoulders together in front. Which gene?
+= RUNX2.
+? A floppy baby has a huge fontanelle and seizures. Which test?
+= Very long chain fatty acids.
+? How should you feel for tension?
+= With the baby upright and calm.
+## W
+- Bulging and drowsy: emergency.
+- Normal newborn thyroid screen does not exclude later or pituitary thyroid lack.
+- A tense fontanelle with bruising: think of injury.
+## S
+Restricted Growth Association. Brittle Bone Society. British Thyroid Foundation. Soft Bones UK. Contact.
+## R
+- [Kiesler 2003: the abnormal fontanelle](https://pubmed.ncbi.nlm.nih.gov/12825844/)
+- [Machol: cleidocranial dysplasia, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1513/)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

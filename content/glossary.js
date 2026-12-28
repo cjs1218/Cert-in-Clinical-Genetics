@@ -729,6 +729,14 @@ aqueduct stenosis = narrowing of the channel between the third and fourth chambe
 porencephaly = a hole in the brain left by a stroke or bleed, usually before or around birth.
 arachnoid cyst = a pocket of fluid in the lining of the brain, usually found by chance and harmless.
 cavum septi pellucidi = a small fluid space in the middle of the fetal brain, used as a landmark on the 20-week scan.
+telecanthus = inner corners of the eyes set far apart although the eye sockets are normally placed.
+choanal atresia = a blocked opening at the back of the nose, present from birth.
+limbal dermoid = a harmless yellow-white lump at the edge of the cornea, linked with Goldenhar syndrome.
+leukocoria = a white pupil, which needs urgent checks for retinoblastoma.
+torticollis = a tilted or twisted neck, often from a tight muscle in babies.
+spasmus nutans = fine eye shimmer with head nodding and tilt in a young child, which usually settles.
+sclerocornea = a cornea that is white and blends into the white of the eye.
+cranial dysinnervation disorder = a condition in which nerves to the eye or face muscles grew along the wrong path.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
