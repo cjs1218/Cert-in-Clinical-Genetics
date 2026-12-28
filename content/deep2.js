@@ -6220,7 +6220,7 @@ Rothmund-Thomson Syndrome Foundation, Bone Cancer Research Trust, Gene People.
 - Find out fast before a transplant. A related donor may carry the same variant.
 - UKCGG: no proven screening for well carriers. Give symptom advice and a contact.
 ## B
-About 5 to 10% of adults with myeloid cancer have an inherited variant. In children with acute leukaemia, a 2026 Swedish national study of 181 found 3.3% with a leukaemia syndrome and 1.6% with a solid tumour syndrome [@Taylan 2026].
+About 5 to 10% of adults with myeloid cancer have an inherited variant [@?]. DDX41 accounts for about 3% of MDS and 5% of AML, or 8% of AML in older people [@UKCGG 2026: DDX41]. In children with acute leukaemia, a 2026 Swedish national study of 181 found 3.3% with a leukaemia syndrome and 1.6% with a solid tumour syndrome [@Taylan 2026].
 ## T
 | Gene | Main haematological malignancy | Other signs |
 | DDX41 | MDS, AML after 60 | Mild cytopenias |
@@ -6256,6 +6256,7 @@ Bruises, petechiae, spleen, lymph nodes, warts, leg oedema, nails and mouth patc
 | CEBPA: two variants, one near 50% | Test germline |
 | RUNX1, GATA2, ETV6, ANKRD26 near 50% | Test germline if likely pathogenic |
 | TP53 | Usually acquired in blood; confirm on skin before saying Li-Fraumeni |
+| Any gene that matters, above about 40% | Consider germline testing. Below 35%, a comment on germline origin is not routinely needed without other evidence [@Speight 2026] |
 | Still there in remission | Test germline |
 ### Sample
 - Cultured skin fibroblasts (R322) are best. This takes 3 to 6 weeks, so start early.
@@ -6267,23 +6268,29 @@ R347 for myeloid leukaemia, R366 for lymphoblastic leukaemia, R90 for platelet d
 Full blood count and film. A normal count does not exclude the variant.
 ## V
 | Gene | Lifetime risk of haematological malignancy | Usual age |
-| DDX41 | Up to about 45% (UKCGG) | Mean 68; nearly all after 40 |
-| CEBPA (first part of the gene) | About 90% | Median 25 [@Trottier 2024] |
-| RUNX1 | 30 to 50% | Median 29 to 33 [@Trottier 2024] |
-| GATA2 | About 75% | Median 20 [@Trottier 2024] |
+| DDX41 | MDS or AML: up to about 45%, nearly all after 40 | Mean 68 [@UKCGG 2026: DDX41] |
+| CEBPA, N-terminal | AML: about 80% | Median 24.5, range 1.8 to 50 [@UKCGG 2026: CEBPA] |
+| CEBPA, elsewhere | AML: about 50% | Before 50 [@UKCGG 2026: CEBPA] |
+| RUNX1 | MDS or AML: 25 to 50%. Lymphoid risk not known, but about 25% of families have a member with lymphoid malignancy | Mean 33, from infancy [@UKCGG 2026: RUNX1] |
+| GATA2 | Myeloid malignancy about 75%: MDS 56%, MDS progressing to AML 9%, AML 7% | Median 17 for MDS, 20 for AML [@UKCGG 2023: GATA2] |
 | ANKRD26 | UKCGG: lifetime risk not known. In 222 carriers, 4.9% had AML, 2.2% MDS and 1.3% CML [@UKCGG 2026: ANKRD26]. A review gives 8 to 10% [@Trottier 2024] | 30 to 70 |
-| ETV6 | About 30% | Very variable, from childhood [@Trottier 2024] |
-Most come from families chosen because several people were ill, so true risks may be lower. For DDX41, truncating variants carry more risk than missense, and men more than women.
+| ETV6 | 20 to 30%; about two thirds are B-cell ALL. Solid tumour risk not defined | Median 11, range 2 to 82 [@UKCGG 2026: ETV6] |
+Most come from families chosen because several people were ill, so true risks may be lower. UKCGG gives this warning for DDX41 in particular. Men with DDX41 are affected about three times as often as women [@UKCGG 2026: DDX41].
+### Clues before the diagnosis
+| Gene | Clue |
+| DDX41 | Previous cytopenia in about 50% and family history in only 30%. Hypocellular marrow with a normal karyotype [@UKCGG 2026: DDX41] |
+| RUNX1 | Lifelong easy bruising or bleeding in about 90%; family history of haematological malignancy in 50% [@UKCGG 2026: RUNX1] |
+| ETV6 | Mild to moderate thrombocytopenia in about 90%, with little or no bleeding in many [@UKCGG 2026: ETV6] |
 ## X
 ### Donor question
 A man of 62 has AML with DDX41 p.Asp140fs. His sister of 58 is a perfect tissue match. The chance that she carries it is 1 in 2. UKCGG 2026 says to avoid related donors with the variant where possible, because leukaemia can start in donor cells. So test her urgently, with counselling, or use an unrelated donor.
 ### Worked example: remaining risk
-A well man of 75 has a parent with a DDX41 variant. Lifetime risk for a carrier is 45%, and half of cases have shown by 68. Say 65% have shown by 75.
+A well man of 75 has a parent with a DDX41 variant. Lifetime risk for a carrier is up to 45%, and the mean age is 68 [@UKCGG 2026: DDX41]. Assume 65% of cases have shown by 75.
 | Step | Carrier | Not carrier |
 | Prior | 0.5 | 0.5 |
 | Well at 75 | 1 - 0.45 × 0.65 = 0.71 | 1 |
 | Joint | 0.355 | 0.5 |
-Carrier chance: 0.355 ÷ 0.855 = 42%. Being well at 75 changes little, as most carriers stay well.
+Carrier chance: 0.5 × 0.71 ÷ (0.5 × 0.71 + 0.5) = 42%. Being well at 75 changes little, as most carriers stay well.
 ### Childhood leukaemia study
 In Sweden, 9 of 181 children had a pathogenic inherited finding. Six of the nine were not known before. It changed follow-up in 8 and treatment in 4.
 ## D
@@ -6295,19 +6302,23 @@ In Sweden, 9 of 181 children had a pathogenic inherited finding. Six of the nine
 - Bloom, AT, Nijmegen: lymphoma.
 - Lynch and CMMRD.
 ## N
-DDX41 leukaemia often starts slowly with cytopenias, and responds well to treatment. CEBPA leukaemia responds well, but new separate leukaemias can occur years later. GATA2 disease moves from infections to marrow failure, and early transplant may be best. RUNX1 and ETV6 cause mild to moderate bleeding for life.
+DDX41 leukaemia often starts slowly with cytopenias, and responds well to treatment. More than 90% reach complete remission [@UKCGG 2026: DDX41]. CEBPA leukaemia has a 10-year survival of 67%, but new separate leukaemias can occur, often after more than 2 years in remission [@UKCGG 2026: CEBPA]. GATA2 disease moves from infections to marrow failure, and allogeneic transplant is the only cure. In high-risk disease, the best time is the hypocellular MDS phase, before severe infection or progression [@UKCGG 2023: GATA2]. In RUNX1 disease, chemotherapy alone is not thought to cure malignancy, so transplant is almost always needed if the patient is fit [@UKCGG 2026: RUNX1]. RUNX1 and ETV6 cause mild to moderate bleeding for life.
 ## M
 ### Well carriers
 | Item | UK position |
-| Regular tests | No clinical practice guideline; some haematology services offer age-based full blood counts |
+| Regular tests | No clinical practice guideline, and little evidence. Some haematology services offer a full blood count and review every 6 to 12 months: from 50 for DDX41, and with no set age for the other genes [@UKCGG questions] |
+| Bone marrow | Only if clinical or blood findings suggest it [@UKCGG questions] |
+| When to refer | Any abnormal count or other blood phenotype. In platelet genes, anything other than stable thrombocytopenia |
 | Symptoms | Fatigue, infections, bruising, weight loss, sweats: full blood count within days |
-| Register | NICPR, as advised by UKCGG |
+| Register | NICPR: advised for DDX41, CEBPA, RUNX1, ETV6 and ANKRD26. The 2023 GATA2 page does not mention it |
 | Lifestyle | No smoking; tell doctors before chemotherapy or radiotherapy |
-Nordic advice for DDX41 is a yearly full blood count from about 50. It is stricter than UKCGG.
+For DDX41, UKCGG says that any surveillance should be part of a research study or programme [@UKCGG 2026: DDX41]. Some genetics services review or refer carriers at 50 [@UKCGG questions].
 ### Bleeding types (RUNX1, ETV6, ANKRD26)
-Haemophilia centre card, tranexamic acid plan for teeth, surgery and birth. Avoid aspirin and NSAIDs. Counts may look near normal while platelets work poorly.
+Refer to a haematologist with an interest in haemostasis and register with a UK Haemophilia Centre. Make a tranexamic acid plan for teeth, surgery and birth. Avoid aspirin and NSAIDs. Counts may look near normal while platelets work poorly.
 ### GATA2
-Immune, lung, hearing and skin checks; HPV vaccine; plan for transplant.
+- Examine legs and external genitalia at baseline for lymphoedema and warts, which can precede anogenital dysplasia [@UKCGG 2023: GATA2].
+- Baseline immunodeficiency bloods. Consider pulmonary function tests for alveolar proteinosis. Audiology if there are hearing concerns [@UKCGG questions].
+- Teach infection prevention, offer HPV vaccine, and plan early for transplant.
 ### At transplant
 Joint meeting: haematology, genetics, laboratory, donor team. The donor is a patient too.
 ## G
@@ -6339,12 +6350,19 @@ Joint meeting: haematology, genetics, laboratory, donor team. The donor is a pat
 ## S
 Haematological malignancy UK, Leukaemia Care, Anthony Nolan, RUNX1 Research Program.
 ## R
+- [UKCGG questions and answers on leukaemia gene guidelines](https://www.ukcgg.org/media/12642/faq_management-guidelines-for-ddx41-gata2-cebpa-etv6-runx1-and-ankrd26_v1.pdf)
+- [UKCGG 2023: GATA2 guideline](https://www.ukcgg.org/media/12640/ukcgg_gata2_guideline_v1_14072023.pdf)
+- [UKCGG 2026: CEBPA guideline](https://www.ukcgg.org/media/12637/cebpa_management_2026.pdf)
+- [UKCGG 2026: ETV6 guideline](https://www.ukcgg.org/media/12639/etv6_management_2026.pdf)
+- [UKCGG 2026: RUNX1 guideline](https://www.ukcgg.org/media/12641/runx1_management_2026.pdf)
 - [UKCGG 2026: ANKRD26 guideline](https://www.ukcgg.org/media/12636/ankrd26_management_2026.pdf)
 - [Trottier 2024: inherited blood cancer risk](https://doi.org/10.1016/j.beha.2024.101537)
 - [UKCGG 2026: DDX41 guideline](https://www.ukcgg.org/media/12638/ddx41_management_2026.pdf)
 - [Speight 2026: UK consensus](https://doi.org/10.1111/bjh.70404)
 - [Speight 2023: first UK consensus](https://doi.org/10.1111/bjh.18675)
 - [Taylan 2026: childhood leukaemia](https://doi.org/10.1038/s41467-026-78170-z)
+## F
+2026-12-28
 
 @neuroblastoma
 ## K

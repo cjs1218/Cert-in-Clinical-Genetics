@@ -508,7 +508,7 @@ const DATES = {
 'bernard-soulier-syndrome': ['1qcop26', '2026-12-28'],
 'abo-blood-group': ['au1nje', '2026-12-28'],
 'rhesus-and-other-red-cell-groups': ['1yjtpwr', '2026-12-28'],
-'inherited-leukaemia-and-lymphoma-risk': ['vkbod1', '2026-12-28'],
+'inherited-leukaemia-and-lymphoma-risk': ['9jjv9d', '2026-12-28'],
 'neuroblastoma': ['4wgs7s', '2026-12-28'],
 'familial-pituitary-tumours': ['194joqn', '2026-12-28'],
 'hereditary-papillary-renal-cancer': ['cu68ex', '2026-12-28'],

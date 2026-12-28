@@ -1723,7 +1723,7 @@ H Haematological malignancy or cytopenias in relatives, easy bruising before the
 E Bruises, warts, limb oedema, nails, mouth patches, short stature, thumbs, spleen and nodes.
 I Germline panel (R347 or R366). • Use cultured skin fibroblasts (R322), not blood or saliva. • Suspect a germline variant if a tumour panel shows it at near 50%, or if DDX41 or CEBPA has two variants. • Previous full blood counts.
 D Fanconi anaemia, telomere disease, Li-Fraumeni syndrome, Shwachman-Diamond syndrome, Down syndrome and immune platelet disease.
-N DDX41: myeloid cancer mostly after 60, and more in men. RUNX1: lifetime risk about 35 to 45%. CEBPA: near complete for N-terminal variants, with new separate leukaemias but good survival. GATA2: onset from the teens, with high lifetime risk. ETV6: mostly childhood lymphoblastic leukaemia.
+N UKCGG lifetime risks. DDX41: MDS or AML up to 45%, at a mean of 68, and more in men. RUNX1: 25 to 50%, mean 33. CEBPA: AML in about 80% with N-terminal variants and 50% with others, with new separate leukaemias but good survival. GATA2: about 75%, from the teens. ETV6: 20 to 30%, median 11, mostly B-cell lymphoblastic leukaemia. ANKRD26: not known.
 M UKCGG: no evidence-based malignancy surveillance, but give symptom advice and register on NICPR. • Some haematology services offer a full blood count and review every 6 to 12 months. • RUNX1, ETV6, ANKRD26: Haemophilia Centre registration and a bleeding plan. • GATA2: immune, lung and hearing review.
 G Mostly autosomal dominant, 1 in 2. Test related donors before transplant, urgently if needed. Explain that a clear full blood count does not exclude the variant.
 P Plan for bleeding risk at delivery with platelet disorders. PGT can be discussed.
