@@ -50595,7 +50595,7 @@ Look at nails, eyes, genitals, hair at the temples, and streaky skin.
 | Every case | Fetal heart scan |
 | Severity | Lung area ratio and fetal MRI |
 | Unanswered after birth | R27 if syndromic |
-Isolated hernia alone does not usually meet R21. Ask the laboratory, as rules change.
+Isolated hernia is not listed for R21. Two routes may still apply when a single-gene cause is likely: related parents, or the same anomaly in an earlier pregnancy.
 ### Reading the lung ratio
 It is given as a share of the expected value for the week. Under 25% is severe. 25 to 34.9% is moderate (up to 44.9% with the liver up).
 ## V
@@ -50991,7 +50991,7 @@ Shake hands. Look at the face for thin, long features and droopy lids.
 | Severe, early, normal scan | Bartter genes (R198); ask the team about MAGED2 |
 | Double bubble | R401 for trisomy 21 |
 | Signs of infection | CMV, toxoplasma, parvovirus |
-R21 does not cover excess fluid alone. Exome-type testing in severe, unexplained cases needs a team decision.
+Excess fluid alone is not listed for R21. Two routes may still apply when a single-gene cause is likely: related parents, or the same finding in an earlier pregnancy. That second route fits a family with MAGED2.
 ### Amniotic fluid chemistry
 High chloride supports Bartter syndrome, but the test is not widely offered.
 ## V
@@ -51252,12 +51252,20 @@ Head size against length, one side larger, face, hands, café-au-lait patches.
 | Early or severe | Fetal medicine scan, Dopplers, CMV and toxoplasma tests |
 | Early, severe, or with anomaly | Offer R401 and R22 |
 | Several major anomalies | R21 |
+| All parts tiny, placenta looks healthy | R21, if every rule below is met |
 | Head large for body | R452 (often after birth) |
 | After trisomy 7, 14 or 15 on CVS | UPD test (R263) |
-| Bones very short | R21 for dysplasia, once growth restriction has been excluded |
+| Long bones under 3rd centile, head and belly normal | R21, by the same rules |
 | After birth, height still low | R453 or R27, R452 |
 | After stillbirth | R22, placenta to pathology |
-Growth restriction alone does not meet R21.
+### When R21 is allowed for a small baby
+Directory v9.2 (November 2026) accepts it alone, but needs all of these:
+- every measurement under the 3rd centile, head and belly included
+- dates confirmed by an early scan
+- normal fetal and maternal Dopplers, with evidence sent
+- PAPP-A not low, if measured
+- no previous growth restriction or stillbirth, and no maternal illness such as lupus.
+If the placenta looks to blame, R21 is not allowed unless there are other major anomalies.
 ### What else to send
 The placenta. It is the most useful single test after birth.
 ## V
@@ -51318,8 +51326,8 @@ Placental type: outlook depends on weeks at birth, weight and Doppler. Most catc
 = About 3 to 4%.
 ? Which imprinting conditions should be considered?
 = Silver-Russell and Temple syndromes.
-? Does isolated growth restriction qualify for R21?
-= No.
+? Can isolated growth restriction qualify for R21?
+= Yes, but only if everything measures under the 3rd centile, dates are sure, and there is no sign or history of placental disease.
 ## W
 - Fewer movements: same-day check, always.
 - Headache, visual changes, pain under the ribs: pre-eclampsia.

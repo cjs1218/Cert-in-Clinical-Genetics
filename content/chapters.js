@@ -5693,7 +5693,7 @@ E Pattern of growth, artery flow, fluid, brain, bowel, hands and long bones.
 D Trisomy 18, triploidy, mosaic trisomy 16, CMV, Silver-Russell, Temple, Cornelia de Lange, skeletal dysplasia, healthy small baby.
 I Dopplers and CMV test. • Offer R401 and R22 if early, severe or with an anomaly. • R452 if the head is large for the body. • Placenta to pathology.
 G Array adds about 3 to 4% if isolated and 10% with malformations.
-W Fewer movements need same-day review. Growth restriction alone does not meet R21.
+W Fewer movements need same-day review. R21 is only for babies with every measurement under the 3rd centile and no sign or history of placental disease, or with other major anomalies.
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [id, ...rows] = x.trim().split('\n').filter(Boolean), b = BOOK.find(e => e.id === id.slice(1));
   if (!b) throw Error('No reference entry ' + id);
