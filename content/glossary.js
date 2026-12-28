@@ -613,6 +613,25 @@ Caroli disease = widened bile ducts inside the liver, prone to infection.
 urate = a waste chemical in blood. A high level can cause gout.
 tophi = hard white lumps of urate crystals under the skin in long-standing gout.
 uromodulin = the commonest protein in normal urine, made by the kidney tubes.
+nephrocalcinosis = calcium laid down in the kidney tissue itself, seen as bright areas on a scan.
+oxalate = a waste chemical that joins with calcium to form crystals and stones.
+hyperoxaluria = too much oxalate in the urine, which can lead to kidney stones.
+cystine = two joined units of the amino acid cysteine. It dissolves poorly and can form crystals.
+citrate = a natural chemical in urine that helps to stop stones. It is also given as a medicine to reduce acid.
+tiopronin = a medicine that binds cystine so that it stays dissolved in urine.
+aldosterone = an adrenal hormone that makes the kidney keep salt and lose potassium.
+Fanconi syndrome; renal Fanconi syndrome = the first part of the kidney tube fails, so sugar, phosphate, amino acids and bicarbonate are lost in urine. Not the same as Fanconi anaemia.
+cysteamine = a medicine that clears cystine out of cells.
+band keratopathy = a white strip of calcium across the front of the eye.
+nephrin = a protein in the fine sieve of the kidney filter.
+complement system; complement inhibitor; complement blocker = complement is a set of blood proteins that attack germs. A blocker turns it down.
+eculizumab = an antibody medicine that blocks complement protein C5. It raises the risk of meningococcal infection.
+ravulizumab = a longer-acting form of eculizumab, given about every 8 weeks.
+thrombotic microangiopathy = tiny clots in small blood vessels that break red cells and harm organs.
+haptoglobin = a blood protein that is used up when red cells break.
+chondrocalcinosis = calcium crystals in joint cartilage, which can cause attacks of pain.
+indometacin = a strong anti-inflammatory medicine. In salt-losing kidney disease it lowers urine output.
+optic atrophy = damage to the nerve from the eye to the brain, seen as a pale disc.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

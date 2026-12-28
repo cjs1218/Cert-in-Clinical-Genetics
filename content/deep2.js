@@ -29765,4 +29765,1223 @@ Kidney Care UK. RaDaR register (UK Kidney Association). UK Gout Society.
 - [Olinger 2020: UMOD and MUC1](https://doi.org/10.1016/j.kint.2020.04.038)
 - [Bleyer 2025: review](https://doi.org/10.1053/j.ajkd.2025.05.015)
 - [Ayasreh 2018: Spanish families](https://doi.org/10.1053/j.ajkd.2018.03.019)
+
+@nephrocalcinosis-and-kidney-stones
+## K
+- Stones are common. A single-gene cause is not: about 3 in 100 adults with stones, but 1 in 5 children seen in stone clinics.
+- Suspect a gene if: first stone in childhood, nephrocalcinosis, poor kidney function, stones on both sides, odd stone type, or related parents.
+- Cystine stones always mean cystinuria.
+- Do not miss primary hyperoxaluria type 1 (AGXT). It destroys kidneys, then harms the heart, bones and eyes. There is a drug for it.
+- Dent disease (CLCN5): boys with small protein in the urine and stones.
+- CYP24A1: high calcium made worse by vitamin D.
+- Test: R256. Analyse the stone and the urine first.
+- Test brothers and sisters in hyperoxaluria at once, even if well.
+## B
+About 1 in 10 people form a stone in life. Most have many small risks: diet, weight, heat, low fluid intake and common variants. Nephrocalcinosis means calcium in the kidney tissue itself. In children it nearly always has a cause that can be found.
+## T
+### Four routes to a stone
+| Route | Main genes |
+| Too much oxalate | AGXT, GRHPR, HOGA1 |
+| Cystine not taken back | SLC3A1, SLC7A9 |
+| Too much calcium in urine | CLCN5, OCRL, CLDN16, CLDN19, CYP24A1, SLC34A1, SLC34A3, Bartter genes |
+| Urine that is not acid, low citrate | ATP6V1B1, ATP6V0A4, SLC4A1, CA2 |
+Rare others make stones of waste chemicals: APRT, XDH and HPRT1.
+### Primary hyperoxaluria
+The liver makes too much oxalate. It can only leave through the kidney. It joins with calcium and forms crystals.
+| Type | Gene, and how bad |
+| 1 | AGXT. Worst; about 8 in 10 cases |
+| 2 | GRHPR. Stones; kidney failure in some |
+| 3 | HOGA1. Stones in early childhood; mostly mild later |
+In type 1 the enzyme AGT may work but sit in the wrong place. With p.Gly170Arg it goes to mitochondria instead of peroxisomes. Vitamin B6 can bring some of it back. That is why this variant responds to B6.
+### Cystinuria
+The transporter takes back cystine, ornithine, lysine and arginine. Only cystine forms stones, as it hardly dissolves in normal urine. Remember “COLA”.
+## H
+- Age at first stone; number; sides; operations.
+- Was a stone ever analysed? Ask for the report.
+- Fluids, diet, vitamin C and D pills, calcium pills, topiramate, water tablets.
+- Bowel disease or bowel surgery: enteric oxalate.
+- Born early or given furosemide as a baby.
+- Hearing loss, eye problems, tooth enamel, weak bones.
+- Family: stones, dialysis, related parents, high calcium in pregnancy.
+## E
+| Look for | How, and meaning |
+| Height and weight | Plot. Poor growth: acidosis, Bartter, Dent |
+| Rickets | Wide wrists, bowed legs: Dent, renal tubular acidosis |
+| Teeth | Thin or yellow enamel: FAM20A, CLDN16, CLDN19 |
+| Eyes | Coloboma or high myopia: CLDN19. Cataract: Lowe syndrome. Oxalate on the retina: type 1 |
+| Hearing | Whisper test: ATP6V1B1, ATP6V0A4 |
+| Skin, fingers | Painful, mottled toes: oxalate in vessels |
+## I
+### First tests
+- Stone analysis. This is the best single test.
+- Blood: creatinine, bicarbonate, potassium, calcium, phosphate, magnesium, urate, PTH, vitamin D.
+- Urine: calcium, oxalate, citrate, cystine, pH, small proteins such as retinol-binding protein.
+- Ultrasound. Low-dose CT if needed.
+### Patterns
+| Result | Think of |
+| High oxalate | Hyperoxaluria; bowel disease |
+| Low magnesium, high urine calcium | CLDN16, CLDN19 |
+| High blood calcium, low PTH | CYP24A1, SLC34A1, sarcoidosis |
+| Low phosphate, low PTH | SLC34A3, SLC34A1 |
+| Low bicarbonate, urine pH over 5.5 | Distal renal tubular acidosis |
+| Small proteins in urine, a boy | Dent disease |
+| Red-brown stones not seen on X-ray | APRT, xanthine or urate |
+In kidney failure urine oxalate misleads. Measure plasma oxalate, and test the gene.
+### Genetics
+- R256: stones or nephrocalcinosis, once acquired causes are ruled out. It covers all the genes above.
+- R198 if a salt or acid problem leads the picture.
+- R257 if young with kidney failure and no clear cause.
+## V
+### How often is a gene found?
+| Who was tested | Found |
+| 787 unselected Swiss adults (2024) | 2.9% |
+| 166 adults in stone clinics (2015) | 11.4% |
+| 106 children in the same clinics | 20.8% |
+| 426 families picked for red flags (US-led, 2025) | 34% |
+So the way people are chosen matters more than the panel. Cystinuria was the commonest finding in Swiss adults (13 of 23).
+In the same Swiss study 8% had one variant in a recessive stone gene, against 1.8% of people without stones. One variant is a mild risk, not a diagnosis.
+### UK cystinuria (2015)
+74 people in London: 41 had two SLC3A1 variants, 23 had SLC7A9 variants, and 3 had both genes involved.
+### Lumasiran for type 1
+A small RNA drug, given under the skin. It turns off an enzyme (HAO1) one step before oxalate.
+- ILLUMINATE-A, 39 people, 60 months (2026): urine oxalate fell by 54%. Kidney function held steady. Calcium in the kidney lessened in 21 of 28.
+- ILLUMINATE-C, 21 people with advanced kidney disease (2023): plasma oxalate fell by about 42% in those on dialysis. In the 6 not on dialysis the result was uncertain.
+- Both were paid for by the maker. Only the first 6 months of ILLUMINATE-A had a placebo group.
+- NICE HST25 (2023) recommends it as an option at all ages, with an agreed price.
+Nedosiran is a similar drug. NICE stopped its review in September 2026, as the company is not asking for a UK licence. Neither drug is established for types 2 and 3.
+## X
+### Sum 1: how many adults must be tested?
+At 2.9%, test 1/0.029 = 34 unselected adults to find one. With red flags at 34%, test 3.
+### Sum 2: well sister of a boy with type 1
+1 in 4 affected. If unaffected, 2 in 3 to be a carrier. She needs the test, as the disease can be silent until kidneys fail.
+### Sum 3: child of an affected adult
+Say 1 in 300 people carry AGXT (example). Risk = 1 × 1/300 × 1/2 = 1 in 600.
+### Sum 4: Dent disease
+A carrier mother: each son 1 in 2. An affected man: all daughters carry it, and no son has it.
+## D
+| Condition | Difference |
+| <a href="#ref-familial-primary-hyperparathyroidism">Primary hyperparathyroidism</a> | High calcium with high PTH |
+| <a href="#ref-renal-tubular-acidosis">Renal tubular acidosis</a> | Low bicarbonate, deafness |
+| <a href="#ref-bartter-syndrome">Bartter syndrome</a> | Low potassium, born early |
+| <a href="#ref-williams-syndrome">Williams syndrome</a> | High calcium as a baby, heart |
+| <a href="#ref-lesch-nyhan-syndrome">HPRT1 disorders</a> | Urate stones, gout |
+| Medullary sponge kidney | Scan pattern; mostly not inherited |
+| Bowel disease | Oxalate high, but history gives it away |
+| Low phosphate milk or prematurity | Goes in time |
+## N
+- Type 1: half have kidney failure by the 20s to 30s. The infant form fails in the first year.
+- After failure, oxalate builds up in bone, heart, vessels, nerves and retina.
+- Dent: kidney failure in most men at 30 to 50.
+- CLDN16 and CLDN19: failure often in the teens or twenties.
+- Cystinuria: stones for life. Blood pressure and kidney function need checks.
+- HOGA1: stones often stop after childhood.
+## M
+### Everyone
+Drink enough to keep urine pale: over 2 to 3 litres per m² a day in the inherited types, including at bedtime. Normal calcium in food. Less salt.
+### Hyperoxaluria type 1
+- Start fluids on suspicion. Do not wait for the gene.
+- Vitamin B6 trial, then check urine oxalate.
+- Lumasiran through a specialist centre.
+- Potassium citrate.
+- Ordinary dialysis cannot keep up with oxalate. Plan early.
+- Liver and kidney transplant cured the enzyme fault. The new drugs may let some have a kidney alone.
+### Cystinuria
+Fluids day and night, potassium citrate to keep urine pH above 7.5, less salt and meat. Then a cystine-binding drug such as tiopronin, with checks of urine protein and blood count.
+### Others
+- CYP24A1: no vitamin D pills; care with sun. Tell the GP and midwife.
+- APRT: allopurinol for life. It works very well.
+- Dent: thiazide with care, as salt loss is easy.
+- FAM20A: dentist and kidney scan.
+## G
+- Most are recessive: 1 in 4.
+- SLC7A9: some people with one variant pass cystine and a few form stones.
+- CLCN5 and OCRL: X-linked.
+- Sib tests in type 1 are urgent. Offer them by gene, not by urine alone.
+- Do not use a relative as a kidney donor until tested.
+## P
+- Cystinuria: stop tiopronin or penicillamine before or early in pregnancy, after advice. Keep fluids and citrate.
+- CYP24A1: calcium can climb dangerously. Check it often.
+- Prenatal testing or PGT-M is possible with known variants. It is mostly asked for in type 1.
+## Q
+? A 4-month-old has kidney failure and very bright kidneys on scan. The parents are cousins. What do you test today?
+= Plasma oxalate and AGXT. Infantile type 1 hyperoxaluria needs treatment now.
+? A man of 24 has large stones on both sides. The stone report says cystine. Does he need a gene test to be sure?
+= No. The stone makes the diagnosis. Genetics helps with family advice.
+? A pregnant woman has a calcium of 3.0, low PTH and old stones. Which gene?
+= CYP24A1. Stop vitamin D.
+? A boy of 9 has stones, low phosphate and small proteins in urine. His mother’s father had dialysis at 45. Gene and risk to his sister’s sons?
+= CLCN5. His sister has a 1 in 2 chance to carry it, so each son has 1 in 4.
+## W
+- Do not throw any stone away.
+- Do not trust urine oxalate in kidney failure.
+- Do not call one CLDN16 or SLC34A3 variant the full answer.
+- Do not give vitamin D to a person with stones and high calcium before you know why.
+## S
+Cystinuria UK. Metabolic Support UK. Kidney Care UK. RaDaR register (UK Kidney Association).
+## R
+- [Anderegg 2024: genes in adults with stones](https://doi.org/10.1093/ndt/gfae074)
+- [Halbritter 2015: genes in stone clinics](https://doi.org/10.1681/ASN.2014040388)
+- [Cogal 2025: 426 families](https://doi.org/10.2215/CJN.0000000817)
+- [Groothoff 2023: European hyperoxaluria guidance](https://doi.org/10.1038/s41581-022-00661-1)
+- [Frishberg 2026: lumasiran at 60 months](https://doi.org/10.2215/CJN.0000000916)
+- [Servais 2021: cystinuria guidance](https://doi.org/10.1016/j.kint.2020.06.035)
+- [NICE HST25: lumasiran](https://www.nice.org.uk/guidance/hst25)
+@steroid-resistant-nephrotic-syndrome
+## K
+- Nephrotic syndrome: heavy protein in urine, low albumin, swelling.
+- Steroid resistant: no remission after 4 weeks of full-dose steroid (with up to 2 more weeks to confirm).
+- The younger the child, the more likely a single gene: about 7 in 10 under 3 months, 1 in 4 at age 1 to 6, 1 in 10 in the teens.
+- Main genes: NPHS1 and NPHS2 (recessive), WT1 (new dominant), then PLCE1, LAMB2, INF2, TRPC6, ACTN4 and COL4A3 to COL4A5.
+- A gene result means: stop strong immune drugs, and expect little return after transplant.
+- Two things you can treat: CoQ10 genes, and tumour risk in WT1.
+- Test: R195, before second-line immune drugs or transplant.
+- NPHS2 p.Arg229Gln is common and harmless in most people. It matters only with certain partners.
+## B
+Nephrotic syndrome affects about 2 in 100,000 children a year. Most respond to steroids. About 1 in 10 to 15 do not. The biopsy often shows focal segmental glomerulosclerosis (FSGS). That is a pattern of scar, not a cause.
+## T
+### The filter
+Podocytes wrap round tiny vessels with feet that lock together. Between the feet is a fine sieve, the slit diaphragm. Break the feet, the sieve or the sheet below, and protein pours out.
+| Part | Genes |
+| Sieve | NPHS1 (nephrin), NPHS2 (podocin), CD2AP |
+| Cell skeleton | ACTN4, INF2, MYO1E |
+| Calcium channel | TRPC6 |
+| Sheet below | LAMB2, COL4A3, COL4A4, COL4A5 |
+| Switch genes | WT1, LMX1B |
+| Signals | PLCE1 |
+| CoQ10 supply | COQ2, COQ6, COQ8B, PDSS2 |
+| DNA packing | SMARCAL1 |
+### The immune kind
+Many children with no gene have an immune cause. Antibodies against nephrin have been found since 2022. They are common in the type that responds to steroids.
+### The p.Arg229Gln trap
+About 1 in 15 to 20 Europeans carry this NPHS2 variant. Podocin works in pairs. The mild variant causes harm only if the partner is one of a few changes near the end of the gene, such as p.Ala297Val. Then the partner drags it out of place. Two copies of p.Arg229Gln are not disease.
+## H
+- Age at start. Under 1 year is a genetic question from day one.
+- Pregnancy: large placenta, born early, raised AFP (NPHS1).
+- Response to steroid: none, or lost later. Later loss of response points to an immune cause.
+- Fits, deafness, small eyes, short height, infections, genital differences.
+- Family: kidney failure, deafness, blood in urine, related parents, Finnish roots.
+- Travel, drugs, HIV and hepatitis risk.
+## E
+| Look for | How, and meaning |
+| Swelling | Press the shin for 5 seconds; look round the eyes in the morning |
+| Blood pressure | High in FSGS and WT1 |
+| Genitals | Female or mixed look with XY: WT1 |
+| Nails and kneecaps | Small, split nails; small kneecaps: LMX1B |
+| Eyes | Very small fixed pupils: LAMB2. Lens change: COL4A |
+| Height and trunk | Short trunk, dark spots: SMARCAL1 |
+| Head size | Small, with delay: Galloway-Mowat syndrome |
+| Feet | High arches, weak ankles: INF2 neuropathy |
+## I
+- Blood: albumin, creatinine, lipids, complement C3, antinuclear antibodies, hepatitis, HIV, syphilis in babies.
+- Urine protein to creatinine ratio, and blood.
+- Kidney biopsy in most, unless the gene result comes first.
+- Anti-nephrin antibody where it is offered. It is not yet a routine NHS test in most places.
+- Lactate, hearing and eyes for CoQ10 genes.
+- Chromosomes in every girl with a WT1 variant: she may be XY.
+### Genetics
+- R195 (genome sequencing): steroid-resistant disease at any age, or FSGS without a cause where immune drugs or transplant are planned.
+- Early onset or acutely ill baby: discuss a rapid test such as R14 with the lab.
+- R194 if blood in urine leads.
+- R446 is for APOL1 in possible living donors. APOL1 is not on R195.
+## V
+### Who has a gene?
+International, 1,783 families, starting under 25 (2015): 29.5%.
+| Age at start | Gene found |
+| 0 to 3 months | 69% |
+| 4 to 12 months | 50% |
+| 1 to 6 years | 25% |
+| 7 to 12 years | 18% |
+| 13 to 18 years | 11% |
+The UK panel from Bristol (2017) found a cause in 20% of 220 children and 21% of 47 adults. Many families in the larger study had related parents, so UK clinics should expect less.
+### Drugs in genetic disease
+278 children on ciclosporin or tacrolimus (2025):
+| Result | No gene, then gene found |
+| Full remission | 42%, then 10% |
+| Lasting remission | 24%, then 3% |
+In the gene group protein fell at first, but was back within 9 to 12 months. In those without a gene, children who responded kept their kidneys far more often at 15 years (92% against 42%).
+### Anti-nephrin antibodies (2025)
+| Group | Positive |
+| Steroid sensitive | 68% |
+| Steroid dependent | 28% |
+| Resistant, no gene | 14% |
+| Resistant, gene found | 2% |
+None of 17 children who failed several drugs had them. A positive test hints that immune drugs will work. A negative test says little.
+### New drugs
+Sparsentan and others lower protein in FSGS. We found no proof that they save kidneys in the genetic forms.
+## X
+### Sum 1: negative panel in a child of 5
+Start: 25% have a gene. Say the test finds 90% of them (example). Chance of a hidden gene = 0.25 × 0.1/(0.25 × 0.1 + 0.75) = 3%. It is now sensible to treat as immune.
+### Sum 2: the same negative test in a baby of 6 weeks
+Start: 69%. Now 0.69 × 0.1/(0.69 × 0.1 + 0.31) = 18%. Still high. Look again.
+### Sum 3: parents of a child with NPHS1 disease
+1 in 4 for each later child.
+### Sum 4: affected woman with p.Ala297Val and p.Arg229Gln
+Every child gets one or the other. Children are ill only if the partner gives a matching variant. If the partner has none, risk is near nil.
+### Sum 5: child with a new WT1 variant
+Parents are clear. Risk to the next child is about 1 in 100, from hidden mosaicism.
+## D
+| Condition | Difference |
+| Minimal change disease | Responds to steroid |
+| <a href="#ref-alport-syndrome">Alport syndrome</a> | Blood in urine, deafness |
+| <a href="#ref-wt1-disorders-and-wilms-tumour">WT1 disorders</a> | XY girl, Wilms tumour |
+| <a href="#ref-fabry-disease">Fabry disease</a> | Pain in hands, low sweat |
+| <a href="#ref-congenital-disorders-of-glycosylation">Glycosylation disorders</a> | Many organs |
+| <a href="#ref-melas-and-m-3243a-g">m.3243A>G</a> | Diabetes, deafness, FSGS |
+| Congenital syphilis, CMV | Treatable; test every baby |
+| Lupus, hepatitis B, HIV | Blood tests |
+| Dent disease | Small proteins; albumin normal |
+| Obesity, small kidneys, reflux scars | FSGS on biopsy, but less swelling |
+## N
+- NPHS1: kidney failure in the first years. Some mild variants do better.
+- NPHS2: failure mostly by 10. The p.Arg229Gln type starts in the teens or later.
+- INF2, TRPC6, ACTN4: adults, slow.
+- After transplant: return in about 30 to 50% without a gene, and in few with one. In NPHS1 with no nephrin at all, the body may attack the new nephrin.
+## M
+### Before a gene result
+ACE inhibitor when stable, low salt, vaccines, clot care, vitamin D. International child guidance (IPNA, 2020) advises a gene test early, and ciclosporin or tacrolimus as first choice in those without a gene.
+### With a gene result
+- Taper and stop immune drugs.
+- Keep the ACE inhibitor or similar.
+- Congenital type: albumin by drip as the child needs, feeding, and planned transplant.
+- COQ2, COQ6, COQ8B: oral CoQ10 as early as possible.
+- WT1: Wilms scans in young children; remove streak gonads in XY girls because of tumour risk.
+- SMARCAL1: watch immunity and brain vessels.
+### Transplant
+Test possible donor relatives for the family variant. One NPHS2 variant is mostly fine, but dominant genes rule a donor out.
+## G
+- Recessive: NPHS1, NPHS2, PLCE1, LAMB2, CoQ10 genes, SMARCAL1.
+- Dominant: INF2, TRPC6, ACTN4, WT1, LMX1B. Penetrance is not full.
+- COL4A3 to COL4A5: see Alport syndrome. A common finding in adults with FSGS.
+- Two variants in NPHS2: always check that they sit on different copies.
+## P
+- NPHS1: very high AFP, large placenta, normal scan. Carriers can also have a raised AFP.
+- Prenatal testing and PGT-M with known variants.
+- Women with nephrotic disease: high risk of pre-eclampsia and clots. Stop ACE inhibitors and mycophenolate in time.
+## Q
+? A girl of 2 has steroid resistance. R195 finds a new WT1 variant. Name three next steps.
+= Chromosomes, kidney scans for Wilms tumour, and a plan for gonads if XY. Stop immune drugs.
+? A man has FSGS and one NPHS2 variant, p.Arg229Gln, only. Is it the cause?
+= No. It is common. Look for a second variant and other causes.
+? A boy of 4 improved on steroids at first, and then stopped responding. Panel negative. What does this suggest?
+= An immune cause. It is more likely to come back after transplant.
+? A teenager has high arches, weak ankles and heavy protein in urine. Which gene?
+= INF2.
+## W
+- Do not start a third immune drug before the gene result.
+- Do not treat “FSGS” as a diagnosis.
+- Do not forget chromosomes in a girl with WT1.
+- Do not call p.Arg229Gln pathogenic on its own.
+## S
+Nephrotic Syndrome Trust (NeST). Kidney Care UK. RaDaR register. NephroS study (Bristol).
+## R
+- [Trautmann 2020: IPNA guidance](https://doi.org/10.1007/s00467-020-04519-1)
+- [Sadowski 2015: genes by age](https://doi.org/10.1681/ASN.2014050489)
+- [Sen 2017: UK panel](https://doi.org/10.1136/jmedgenet-2017-104811)
+- [Trautmann 2025: ciclosporin and tacrolimus](https://doi.org/10.1016/j.ekir.2025.07.037)
+- [Hengel 2025: anti-nephrin antibodies](https://doi.org/10.1016/j.kint.2025.01.019)
+@bartter-syndrome
+## K
+- Salt loss in the thick loop of the kidney. It acts like a furosemide drip that never stops.
+- Clue before birth: huge amounts of fluid with a normal baby and no swelling.
+- Blood: low potassium, low chloride, high bicarbonate. Blood pressure normal or low.
+- Urine: high chloride and mostly high calcium.
+- Types: 1 SLC12A1, 2 KCNJ1, 3 CLCNKB, 4 BSND (deaf), 5 MAGED2 (boys; goes away).
+- Type 2 may start with high potassium. Do not be fooled.
+- Treat with salt, potassium chloride and an anti-inflammatory drug.
+- Test: R198. Look for CLCNKB deletions.
+## B
+About 1 in 1 million. First described by Frederic Bartter in 1962. The old split into “antenatal” and “classic” is giving way to naming by gene.
+## T
+### How the loop works
+NKCC2 takes in sodium, potassium and two chlorides. ROMK lets potassium back out to keep the pump going. Chloride leaves on the blood side through ClC-Kb, which needs barttin. The charge this makes pulls calcium and magnesium back too.
+| Type | Gene and part |
+| 1 | SLC12A1: NKCC2 pump |
+| 2 | KCNJ1: ROMK channel |
+| 3 | CLCNKB: ClC-Kb channel |
+| 4a | BSND: barttin, in kidney and ear |
+| 4b | CLCNKA and CLCNKB both lost |
+| 5 | MAGED2: helps pumps reach the surface in the fetus |
+### What follows
+- First, salt is lost, so volume falls.
+- Then renin and aldosterone rise.
+- Potassium and acid are lost.
+- The kidney sensor reads “low chloride” and makes prostaglandin E2. This adds more salt loss. Blocking it helps.
+### Why type 2 looks odd at first
+ROMK also lets potassium out further down. Without it the newborn holds potassium for some days. High potassium with low sodium looks like adrenal failure. Later other channels take over and potassium falls.
+### Why type 5 goes away
+MAGED2 is needed when oxygen is low, as in the womb. After birth other paths do the job.
+## H
+- Pregnancy: excess fluid from 20 to 30 weeks, how many drains, birth week.
+- Newborn: wet nappies, weight loss, fever without infection.
+- Child: thirst, bed-wetting, salt craving, pickles and crisps, poor growth, cramps, vomiting.
+- Hearing.
+- Family: boys lost late in pregnancy (MAGED2), related parents.
+- Drugs: water tablets, laxatives.
+## E
+| Look for | How, and meaning |
+| Dryness | Weight change, sunken soft spot, slow skin refill (press for 5 seconds, count to refill) |
+| Growth | Plot height, weight, head |
+| Face | Thin triangle face, large eyes and ears that stick out in some babies |
+| Blood pressure | Low or normal. If high, think again |
+| Hearing | Newborn screen; type 4 is deaf from birth |
+| Tone, reflexes | Low when potassium is low |
+## I
+### Blood and urine
+| Test | Result |
+| Potassium, chloride | Low |
+| Bicarbonate | High |
+| Magnesium | Normal, or low in type 3 |
+| Renin, aldosterone | High |
+| Urine chloride | High, while blood is low |
+| Urine calcium | High in types 1, 2 and 5; varies in 3 |
+Low urine chloride means loss from gut or skin: vomiting, chloride diarrhoea, cystic fibrosis.
+- Ultrasound: calcium in types 1 and 2; rare in 3 and 4.
+- ECG: QT and rhythm.
+- Stop anti-inflammatory drugs before urine tests if it is safe.
+### Genetics
+- R198 has SLC12A1, KCNJ1, CLCNKB, BSND and MAGED2, with CASR and SLC12A3.
+- CLCNKA was not on it when checked in December 2026. If a deaf child has a CLCNKB deletion only, ask the lab about CLCNKA.
+- In CLCNKB a whole-gene deletion is common. Copy number must be read.
+- BSND is also on R67 (deafness).
+- Fetus with severe excess fluid and a normal scan: ask fetal genetics about testing. MAGED2 is worth a direct request in a boy.
+## V
+### The European consensus (2021)
+The kidney network ERKNet pooled expert advice, as trials hardly exist. Main points:
+- Confirm by gene in all. It guides hearing, scans and family advice.
+- Do not aim for perfect potassium. A level near 3.0 mmol/L is a fair goal; higher may not be possible.
+- Give potassium as chloride, not citrate.
+- Consider an anti-inflammatory drug in symptomatic children, with stomach cover.
+- Do not use potassium-sparing drugs, ACE inhibitors or thiazides as routine. They add to salt loss.
+### Which type leads?
+| Clue | Type |
+| Born before 34 weeks, calcium in kidney | 1 or 2 |
+| High potassium in week one | 2 |
+| Very low chloride, later start | 3 |
+| Deaf | 4 |
+| Boy, most fluid of all, well by 3 months | 5 |
+### Limits
+Series are small and mostly look back at records. We found no trial of gene or enzyme treatment in people when checked in December 2026.
+## X
+### Sum 1: types 1 to 4
+Each later child 1 in 4.
+### Sum 2: mother of a boy with MAGED2
+Sons 1 in 2 affected. Before she knows the baby’s sex: 1 in 4 of all pregnancies. Daughters can carry it and are mostly well.
+### Sum 3: child of an affected adult with type 3
+If the gene pair sums to 1 in 1 million, carriers are about 1 in 500. Risk = 1/500 × 1/2 = 1 in 1,000.
+### Sum 4: one variant found in CLCNKB
+Before calling it a carrier, ask if deletions were tested. If deletions make up half of all disease copies (example), an untested deletion explains many “one hit” results.
+## D
+| Condition | Difference |
+| <a href="#ref-gitelman-syndrome">Gitelman syndrome</a> | Later; low magnesium, low urine calcium |
+| <a href="#ref-cystic-fibrosis">Cystic fibrosis</a> | Low urine chloride; salty sweat |
+| Congenital chloride diarrhoea (SLC26A3) | Watery “urine” is stool; low urine chloride |
+| <a href="#ref-pyloric-stenosis">Pyloric stenosis</a> | Vomiting; low urine chloride |
+| Pseudohypoaldosteronism | High potassium that stays; acidosis |
+| <a href="#ref-congenital-adrenal-hyperplasia">Congenital adrenal hyperplasia</a> | High potassium, high 17-OHP |
+| CASR overactivity | Low calcium, low PTH; dominant |
+| <a href="#ref-hnf1b-disease">HNF1B disease</a> | Cysts, diabetes |
+| HELIX syndrome (CLDN10) | No sweat, dry mouth, high magnesium |
+| Water tablets, laxatives | Drug screen |
+## N
+- Types 1 and 2: the sickest newborns, then steady. Kidney calcium stays. Kidney function falls slowly in some.
+- Type 3: from newborn to adult; may turn into a Gitelman picture.
+- Type 4: often the hardest, with early kidney decline.
+- Type 5: high risk of loss or very early birth. Those who live are well.
+- Growth hormone lack is found in some.
+## M
+### Newborn
+Neonatal unit. Weigh daily. Replace salt and water as measured. Potassium comes second. Do not chase numbers with fast drips.
+### Later
+- Salt: 5 to 10 mmol/kg a day or more. Not in those with nephrogenic diabetes insipidus features and high sodium.
+- Potassium chloride in many small doses.
+- Magnesium if low.
+- Indometacin, ibuprofen or celecoxib. Protect the stomach. Watch creatinine. Be careful in very early babies because of bowel damage.
+- Feeding help, sometimes by tube.
+- Type 4: hearing aids, then implant.
+### Sick days
+Vomiting is an emergency. Give the family a letter: “Needs drip with salt and potassium today. Bloods within the hour.”
+### Drugs and surgery
+Avoid drugs that prolong QT. Tell the anaesthetist.
+## G
+- Types 1 to 4: recessive. Type 5: X-linked. CASR: dominant.
+- Newborn siblings: check salts on days 1, 3 and 7 and send the gene test.
+- Offer carrier tests to sisters and aunts in MAGED2 families before pregnancy.
+## P
+- Excess fluid: drains by a fetal team. Indometacin to the mother is debated, as it can close the fetal duct.
+- Plan birth where there is neonatal intensive care.
+- Amniotic fluid tests of chloride or proteins were used before gene tests. They are not reliable alone.
+- An affected woman needs more potassium and often more magnesium in pregnancy. Avoid anti-inflammatory drugs after 20 weeks unless told otherwise.
+## Q
+? A boy is born at 26 weeks after massive excess fluid. By 10 weeks his salts are normal without treatment. What should his mother be offered?
+= MAGED2 testing. Her next son has a 1 in 2 risk.
+? A newborn has sodium 122 and potassium 7.2. 17-OHP is normal. At 2 weeks potassium is 2.6. Which gene?
+= KCNJ1 (type 2).
+? A 3-month-old has low potassium, high bicarbonate and urine chloride below 10. Is it Bartter syndrome?
+= No. Think of vomiting, cystic fibrosis or chloride diarrhoea.
+? Why does potassium citrate not work well here?
+= The body already has too much base. It needs chloride.
+## W
+- Do not rule it out because potassium is high in week one.
+- Do not withhold salt “to protect the kidneys”.
+- Do not start an ACE inhibitor lightly.
+- Do not forget the hearing test.
+## S
+Kidney Care UK. RaDaR register (UK Kidney Association). Metabolic Support UK.
+## R
+- [Konrad 2021: European consensus](https://doi.org/10.1016/j.kint.2020.10.035)
+@gitelman-syndrome
+## K
+- The commonest inherited salt-losing kidney disease: about 1 in 40,000. About 1 in 100 people carry it.
+- Gene: SLC12A3. Recessive. It acts like a thiazide water tablet for life.
+- Low potassium, low magnesium, high bicarbonate, low urine calcium, normal or low blood pressure.
+- Often found by chance in a teenager or adult.
+- Not “mild”: tiredness, cramps and brain fog can be hard to live with.
+- Joint crystals (chondrocalcinosis) in adults.
+- Salt, magnesium, potassium. Watch QT drugs and vomiting.
+- Test: R198. High blood pressure argues against it.
+## B
+Described by Hillel Gitelman in 1966. Found in all groups, more in East Asia. Many carry the label “eating disorder” or “secret water tablets” for years first.
+## T
+### One pump in the next tube
+NCC sits in the distal convoluted tubule. It takes back about 5 to 10% of filtered salt. When it fails:
+| Loss | Result |
+| Salt | Low volume, high renin and aldosterone |
+| Potassium and acid | Low potassium, high bicarbonate |
+| Magnesium | The tube shrinks, and magnesium channels are lost |
+| Calcium | Less is lost in urine, as more is taken back early on |
+### Gitelman against Bartter
+| Point | Gitelman, then Bartter |
+| Start | Teens or adult, then before birth or early |
+| Magnesium | Low, then mostly normal |
+| Urine calcium | Low, then high |
+| Kidney calcium | No, then often |
+| Like which drug | Thiazide, then furosemide |
+### Look-alikes from other genes
+CLCNKB (type 3 Bartter), HNF1B, KCNJ10 (EAST syndrome), FXYD2 and changes in the mitochondrial genes MT-TI and MT-TF can all give low potassium and low magnesium.
+## H
+- Cramps, tingling round the mouth, spasms in the hands.
+- Tiredness, dizziness, poor sleep, thirst, passing urine at night.
+- Salt craving: ask about pickles, olives, crisps, lemon with salt.
+- Palpitations, faints.
+- Painful knees or wrists.
+- Vomiting, weight worries, laxatives, water tablets: ask kindly and in private.
+- Family: brothers and sisters, related parents, pregnancies with low potassium.
+## E
+| Look for | How, and meaning |
+| Blood pressure | Lying and standing. High: rethink |
+| Chvostek sign | Tap the cheek in front of the ear: face twitches |
+| Trousseau sign | Cuff above systolic pressure for 3 minutes: hand cramps |
+| Joints | Swollen warm knee, sore wrist |
+| Teeth, knuckles | Worn enamel or marks: hidden vomiting |
+| Height | Plot in children |
+## I
+- Potassium, magnesium, bicarbonate, calcium, phosphate, creatinine. Repeat once.
+- Renin and aldosterone: high.
+- Spot urine: chloride, potassium, calcium, creatinine. Chloride stays high.
+- ECG with corrected QT. Longer tracing if faints.
+- Glucose once a year in adults.
+- Water tablet screen if the story does not fit.
+A thiazide challenge test is no longer needed. Gene tests have replaced it.
+### Genetics
+- R198 includes SLC12A3, CLCNKB, HNF1B and KCNJ10.
+- FXYD2 was on no panel when checked in December 2026.
+- About 1 in 10 people with a clear picture have one variant found. Ask about deletions and variants deep in introns.
+## V
+### International consensus (KDIGO, 2017)
+- Diagnosis needs low potassium from the kidney, high bicarbonate, low magnesium and low urine calcium, and is proven by two SLC12A3 variants on different copies.
+- Aims: potassium 3.0 mmol/L or above, and magnesium 0.6 mmol/L or above. Some never get there. Side effects count too.
+- Evidence is weak throughout.
+### 587 people in 13 countries (2025)
+| Finding | How many |
+| SLC12A3 variants, of those tested | 94% |
+| On potassium | 94% |
+| On magnesium | 50% |
+| Joint crystals in adults | 15% |
+| Protein in urine in adults | 28% |
+Children were shorter and lighter than others. Adults had less high blood pressure and less chronic kidney disease than the public. Diabetes was no more common, which differs from some Asian studies. Potassium-sparing drugs raised potassium only a little (3.2 against 3.1). That was not a trial, so people on the drugs may have been worse to start with.
+### 185 people in Japan (2019)
+55% were found by a chance blood test and 33% after spasms. 16% were short. Two common variants there gave higher magnesium.
+## X
+### Sum 1: child of an affected person
+Certain to pass one copy. Partner: 1 in 100 carries, then 1 in 2 passes it. 1 × 1/100 × 1/2 = 1 in 200.
+### Sum 2: check it with Hardy-Weinberg
+Disease 1 in 40,000. q = 1/200. Carriers 2pq = about 1 in 100.
+### Sum 3: niece of an affected woman
+The brother has a 2 in 3 chance to carry it. His child is affected in 2/3 × 1/100 × 1/4 = 1 in 600.
+### Sum 4: one variant found. Carrier by chance, or missed second hit?
+1 in 100 people carry one by chance. Of people with true disease, say 10% show only one (example). If you were already 80% sure on blood results: 0.8 × 0.10 against 0.2 × 0.01 = 40 to 1. It is almost surely Gitelman. Treat it so.
+## D
+| Condition | Difference |
+| <a href="#ref-bartter-syndrome">Bartter syndrome type 3</a> | Younger, lower chloride |
+| <a href="#ref-hnf1b-disease">HNF1B disease</a> | Cysts, diabetes, dominant |
+| EAST syndrome (KCNJ10) | Fits, unsteady, deaf |
+| Hidden vomiting | Low urine chloride |
+| Laxatives | Low urine sodium, normal or low bicarbonate |
+| Water tablets | Urine chloride comes and goes; screen |
+| Proton pump inhibitors | Low magnesium; gets better when stopped |
+| Primary aldosteronism, Liddle syndrome | High blood pressure |
+| Sjögren syndrome | Dry eyes; can copy it |
+| <a href="#ref-mitochondrial-deafness">Mitochondrial disease</a> | Mother’s line; deafness |
+## N
+Life span is near normal. Quality of life falls as much as with some better known long-term diseases. Serious rhythm problems are rare and mostly have a trigger: vomiting, a QT drug or very low potassium. Joint disease starts in the 30s or later.
+## M
+### Food and salt
+Eat salt freely. This is the rare patient whom you ask to have crisps.
+### Magnesium first
+Low magnesium keeps potassium low. Use chloride, lactate or aspartate. Small doses, 3 to 4 times a day, with food. Loose stools are the limit.
+### Potassium chloride
+Split doses, with food. Never on an empty stomach.
+### If not enough
+- Amiloride or eplerenone: with plenty of salt, as they lower pressure.
+- Indometacin or similar: small trials show it raises potassium best, but the stomach and kidneys may suffer.
+### Safety
+- Avoid drugs that prolong QT. Ask the pharmacist about every new antibiotic, antidepressant and anti-sickness drug.
+- Vomiting or diarrhoea: same-day bloods.
+- Surgery: aim for potassium above 3.0 and magnesium above 0.5.
+- Sport: extra salt and drinks. ECG before hard training.
+- Driving and work: no ban, but faints must be looked into.
+- Joints: treat magnesium; colchicine in attacks, with care.
+## G
+- Recessive. Siblings 1 in 4: a simple blood test, then the variants.
+- Carriers are well. They may have slightly lower blood pressure.
+- An affected parent with an affected child: remember 1 in 200. It looks like dominant disease but is not.
+- Symptoms can differ a lot between siblings with the same variants.
+## P
+- Needs rise early. Test every 2 to 4 weeks.
+- Vomiting can be dangerous. Low threshold for a drip.
+- Stop indometacin and eplerenone; amiloride has been used when needed.
+- Labour: ECG and drip plan. Epidural is fine.
+- Babies mostly do well. Some reports tell of low fluid round the baby.
+- Prenatal testing is rarely asked for.
+## Q
+? A woman of 26 has potassium 2.7, magnesium 0.55, blood pressure 98/60 and low urine calcium. She denies vomiting. Urine chloride is 90. Next step?
+= R198. Start magnesium and potassium, and do an ECG.
+? A man of 40 has potassium 2.8 and blood pressure 172/104. Gitelman syndrome?
+= Very unlikely. Test aldosterone and renin.
+? An affected father has an affected daughter. Is it dominant?
+= No. The mother is probably one of the 1 in 100 carriers.
+? A boy of 7 has fits, unsteadiness, deafness and low potassium. Which gene?
+= KCNJ10 (EAST syndrome).
+## W
+- Do not give potassium and forget magnesium.
+- Do not advise a low-salt diet.
+- Do not prescribe erythromycin or citalopram without a check.
+- Do not accuse. Measure urine chloride.
+## S
+Kidney Care UK. RaDaR register (UK Kidney Association).
+## R
+- [Blanchard 2017: KDIGO consensus](https://doi.org/10.1016/j.kint.2016.09.046)
+- [Wieërs 2025: 587 people](https://doi.org/10.1016/j.ekir.2025.09.006)
+- [Fujimura 2019: 185 people in Japan](https://doi.org/10.1016/j.ekir.2018.09.015)
+@renal-tubular-acidosis
+## K
+- The kidney cannot keep blood from turning acid, though it still filters well.
+- Pattern: low bicarbonate, high chloride, normal anion gap.
+- Distal (type 1): cannot push acid out. Urine pH stays above 5.5. Stones, rickets, low potassium.
+- Proximal (type 2): bicarbonate leaks. Mostly part of Fanconi syndrome.
+- Distal genes: ATP6V1B1 and ATP6V0A4 (recessive, often deaf), SLC4A1 (mostly dominant in Europe).
+- Alkali for life, several times a day. It gives normal growth.
+- Alkali does not save hearing.
+- Test: R198. If deafness leads, R67 holds ATP6V1B1.
+- CA2: acidosis plus dense bones plus calcium in the brain.
+## B
+Inherited distal disease is very rare, perhaps 1 in 100,000 to 1 million. It is commoner where parents are often related. In Thailand, Malaysia and nearby lands recessive SLC4A1 disease is a known cause of childhood stones. In adults the usual cause is not a gene but Sjögren syndrome or a drug.
+## T
+### Two places, two faults
+| Type | Where, and fault |
+| Distal | Type A cells of the collecting duct cannot pump acid |
+| Proximal | First tube cannot reclaim bicarbonate |
+| Mixed | CA2: both |
+| Type 4 | Too little aldosterone effect; high potassium |
+### The acid pump
+The cell makes acid and base. A pump (V-ATPase) sends acid to the urine. An exchanger (AE1) sends base to the blood.
+| Gene | Part |
+| ATP6V1B1, ATP6V0A4 | Two pieces of the pump; also in the inner ear |
+| SLC4A1 | AE1; also in red cells |
+| FOXI1 | Switch for these cells; deafness |
+| WDR72 | Moves the pump; tooth enamel |
+| CA2 | Enzyme that makes acid and base |
+| SLC4A4 | Bicarbonate exit in the first tube; also in the eye |
+### Why SLC4A1 can be dominant or recessive
+AE1 works in pairs. In most dominant disease the faulty partner sends the pair to the wrong side of the cell. In South-east Asia milder variants need two hits. One is the 27-base deletion behind ovalocytosis. A single copy gives odd oval red cells and some protection from malaria, but no acidosis.
+### Why stones and rickets?
+Bone gives up calcium to soak up acid. Urine then has much calcium, little citrate and high pH: ideal for calcium phosphate.
+## H
+- Baby: vomiting, dry, poor weight gain, constipation.
+- Child: thirst, bowed legs, short height, hearing aids.
+- Adult: stones on both sides, weak spells from low potassium.
+- Dry eyes and mouth, joint pain (Sjögren).
+- Drugs: topiramate, ifosfamide, lithium, amphotericin, tenofovir. Glue sniffing (toluene).
+- Family: stones, dialysis, deafness, related parents, South-east Asian roots.
+## E
+| Look for | How, and meaning |
+| Growth | Height for age |
+| Rickets | Wide wrists, rib beads, bowed legs |
+| Hearing | Newborn screen, audiogram |
+| Eyes | Band keratopathy (a white strip over the cornea), glaucoma, cataract: SLC4A4 |
+| Teeth | Soft yellow enamel: WDR72 |
+| Spleen, pallor | Red cell disease with SLC4A1 |
+| Strength | Rise from the floor; low potassium |
+## I
+### Step by step
+- Is it real? Repeat on a free-flowing sample. A slow, squeezed sample from a baby gives a false result.
+- Anion gap normal?
+- Diarrhoea ruled out?
+- Urine pH on a fresh sample, during acidosis.
+- Potassium: low in types 1 and 2, high in type 4.
+- Urine calcium, citrate, glucose, phosphate, small proteins.
+| Finding | Distal, then proximal |
+| Urine pH in acidosis | Above 5.5, then below 5.5 when severe |
+| Stones or kidney calcium | Common, then rare |
+| Alkali need | 1 to 3 mmol/kg a day, more in babies; then 10 or more |
+| Other losses | Few, then glucose, phosphate, amino acids |
+- Unsure cases: a furosemide and fludrocortisone test, or an ammonium chloride test. Normal kidneys bring pH below 5.3.
+- Ultrasound, audiogram, eye check, scan of inner ear if deaf (wide vestibular aqueduct).
+### Genetics
+- R198: SLC4A1, ATP6V1B1, ATP6V0A4, CA2, SLC4A4, WDR72 and CTNS.
+- R256 if stones lead. R67 if deafness leads.
+- R92 or R104 if red cells or dense bones lead: SLC4A1 and CA2 sit there too.
+- FOXI1 was not on R198 when checked in December 2026, only on wider panels such as R67.
+## V
+### European register, 214 people (2026)
+| Finding | How many |
+| Gene found | 69% |
+| Bicarbonate still too low | 42% |
+| High urine calcium | 25% |
+| Reduced kidney function (stage 2 or more) | 36% |
+- Early diagnosis and higher bicarbonate went with better height.
+- The authors suggest aiming for a bicarbonate of 24 mmol/L.
+- SLC4A1 carried more risk of kidney decline.
+- Limits: only 22% were over 18, and a register cannot prove cause.
+### Practice points (ERKNet, 2021)
+Good control stops or turns back nearly all problems, bar deafness. Yet only about half of patients reach it. Taste, night doses and cost are the reasons to ask about.
+### Longer-acting alkali
+A twice-daily granule mix of potassium citrate and potassium bicarbonate has a European licence for this disease. Check local NHS funding before you raise hopes.
+## X
+### Sum 1: deaf child with two ATP6V1B1 variants
+Next child 1 in 4.
+### Sum 2: father with dominant SLC4A1 disease
+1 in 2 for each child. Test bicarbonate in the first weeks, and the gene.
+### Sum 3: both parents have ovalocytosis (27-base deletion)
+1 in 4 fetuses have two copies. This causes severe anaemia, hydrops and acidosis; few live without transfusion. 1 in 2 have ovalocytosis alone.
+### Sum 4: one parent has ovalocytosis, the other an SLC4A1 variant such as p.Gly701Asp
+1 in 4 have both, and so recessive acidosis.
+### Sum 5: anion gap
+Sodium 138, chloride 114, bicarbonate 14. 138 − 114 − 14 = 10: normal gap. Acid is not being added; base is being lost or acid kept.
+## D
+| Condition | Difference |
+| Diarrhoea | By far the commonest cause in children |
+| <a href="#ref-cystinosis">Cystinosis</a> | Fanconi syndrome, eye crystals |
+| <a href="#ref-osteopetrosis">CA2 osteopetrosis</a> | Dense bones |
+| <a href="#ref-organic-acidaemias">Organic acidaemia</a> | High anion gap |
+| <a href="#ref-tyrosinaemia-type-1">Tyrosinaemia type 1</a> | Liver, Fanconi syndrome |
+| <a href="#ref-wilson-disease">Wilson disease</a> | Liver, brain, eye rings |
+| <a href="#ref-pendred-syndrome">Pendred syndrome</a> | Deaf with wide aqueduct; mostly high bicarbonate if ill |
+| Pseudohypoaldosteronism | High potassium |
+| Sjögren syndrome | Adults; antibodies |
+| Early kidney failure | Raised creatinine |
+## N
+- Treated early: normal height, no rickets, fewer new stones.
+- Calcium already in the kidney mostly stays.
+- Slow fall in kidney function in adults. Failure is uncommon but does occur.
+- Deafness: ATP6V1B1 from birth or infancy; ATP6V0A4 from infancy to the thirties.
+- A few get many kidney cysts, linked with low potassium.
+## M
+### Alkali
+- Sodium bicarbonate or citrate in babies; potassium citrate later.
+- Split into 3 to 6 doses, with one late at night.
+- Low potassium: correct this first if severe. Alkali alone drives it lower.
+- Check blood 3 to 4 times a year while growing.
+- Aim: normal bicarbonate, normal urine calcium, normal growth.
+### Around it
+- Hearing aids or implant. Teach the school.
+- No vitamin D unless levels are low. It may worsen stones.
+- Yearly ultrasound.
+- Sick day letter: alkali by drip if vomiting.
+- Proximal SLC4A4 disease: large doses; eye clinic for glaucoma.
+### Stopping
+Do not stop at 18. Hand over to an adult kidney team by name.
+## G
+- ATP6V1B1, ATP6V0A4, FOXI1, WDR72, CA2, SLC4A4: recessive.
+- SLC4A1: ask about both patterns. Dominant variants are often new; take bloods from both parents.
+- Adult with stones and a mild dominant variant may never have been diagnosed. Test the parent.
+- One ATP6V1B1 variant: carriers may form a few more stones. Not proven.
+## P
+- Vomiting can bring severe acidosis. Raise the alkali and watch potassium.
+- Potassium citrate and bicarbonate are safe.
+- Newborn of a dominant parent: gas at 1 to 2 weeks and again at 6 weeks.
+- Prenatal tests are mostly used for two copies of the ovalocytosis deletion.
+## Q
+? A boy of 3 has bowed legs, hearing aids, bicarbonate 13, potassium 2.6 and urine pH 7. Which genes?
+= ATP6V1B1 or ATP6V0A4.
+? A short girl has band keratopathy, glaucoma and bicarbonate of 11, but no glucose in urine. Which gene?
+= SLC4A4.
+? Will starting alkali at 4 weeks protect the hearing of a baby with ATP6V1B1 disease?
+= No. Plan hearing support from birth.
+? A child has acidosis, broken bones with dense X-rays and calcium in the brain. What enzyme is missing?
+= Carbonic anhydrase II (CA2).
+## W
+- Do not diagnose from one squeezed sample.
+- Do not call every stone former with a urine pH of 6 “renal tubular acidosis”.
+- Do not give large alkali doses before potassium in a weak child.
+- Do not confuse Fanconi syndrome with <a href="#ref-fanconi-anaemia">Fanconi anaemia</a>.
+## S
+Kidney Care UK. RaDaR register (UK Kidney Association). National Deaf Children’s Society.
+## R
+- [Giaccari 2026: European register](https://doi.org/10.1093/ndt/gfag051)
+- [Trepiccione 2021: practice points](https://doi.org/10.1093/ndt/gfab171)
+- [Wagner 2023: how it happens](https://doi.org/10.1038/s41581-023-00699-9)
+@cystinosis
+## K
+- Cystine is trapped in lysosomes, in every organ.
+- Gene: CTNS. Recessive. About 1 in 100,000 to 200,000.
+- Typical child: well at birth; by 6 to 12 months thirsty, vomiting, not growing. This is renal Fanconi syndrome.
+- Diagnosis: high cystine in white cells, crystals in the cornea, two CTNS variants.
+- The 57 kb deletion is common in northern Europe and is missed if copy number is not read.
+- Cysteamine for life. Start early: weeks matter.
+- Eyes need drops as well. Tablets do not reach the cornea.
+- A kidney transplant does not get the disease back, but the rest of the body still has it.
+- Test: R334. Newborn siblings at once.
+## B
+The commonest inherited cause of renal Fanconi syndrome in children. Three forms:
+| Form | Share, and course |
+| Infant | About 95%; kidney failure in childhood if not treated |
+| Juvenile | Few; protein in urine, slow |
+| Eye only | Rare; crystals and glare, kidneys fine |
+## T
+### A locked door
+Cystinosin lets cystine out of the lysosome. Without it, crystals form. But crystals are not the whole story: cells also lose tube proteins and die too early, partly by faulty clean-up and stress. So cysteamine helps a great deal and still does not fix the tubes.
+### How cysteamine works
+It enters the lysosome and splits cystine. One half joins cysteamine and leaves by another door (PQLC2). The other half leaves as cysteine.
+### Variants
+- 57 kb deletion: takes out most of CTNS, the neighbour gene SHPK and the start of TRPV1. It covers about half to 75% of northern European copies.
+- Two copies with no function: infant form.
+- One milder copy: juvenile or eye-only form.
+### Cystine, cysteine, cystinuria
+Cystinuria is a transport fault with stones. Cystinosis is storage. They are not linked. Exam candidates mix them up.
+## H
+- Thirst: a baby who takes bottles of water all night.
+- Vomiting, constipation, bouts of fever with dryness.
+- Late walking (rickets).
+- Hates bright light from age 3 to 4.
+- Hair lighter than that of the family. In people with dark skin this sign is often absent.
+- Teenagers: doses missed? Ask without blame: the smell is real.
+- Adults: choking on food, weak hands, memory, fertility.
+## E
+| Look for | How, and meaning |
+| Growth | Height falls away from 6 months |
+| Rickets | Wide wrists, bowed legs |
+| Eyes | Slit lamp: fine shiny needles, in all by about 16 months |
+| Neck | Thyroid small; test the blood |
+| Hands | Wasted small muscles in adults |
+| Swallow | Watch them drink; ask a therapist |
+| Skin | Purple or bruised lumps on elbows: too much cysteamine |
+## I
+### The Fanconi pattern
+Lost in urine: glucose with a normal blood sugar, phosphate, amino acids, bicarbonate, potassium, small proteins. So blood shows low phosphate, potassium and bicarbonate.
+### Proof
+- White cell cystine. Needs a special lab and a quick, cooled sample. Units differ between labs: read the lab’s own range.
+- Slit lamp. May be clear under 1 year.
+- Do not biopsy the kidney.
+### Follow-up tests
+Creatinine, thyroid, glucose, testosterone, lung function, swallow, bone scan. White cell cystine every 3 months, taken just before a dose.
+### Genetics
+- R334 is the single-gene test, for people with raised white cell cystine or clear signs. Ask that the 57 kb deletion is covered.
+- CTNS is also on R198 for an unknown Fanconi syndrome.
+- “Homozygous” for a small variant may hide a deletion on the other copy. Test both parents.
+## V
+### Does cysteamine work?
+No large trials exist, as it was plainly better. A review of long-term studies (2019) found later kidney failure, better growth, fewer late problems and longer life in those who began early and kept going. One author worked for a maker.
+| Treatment | Kidney failure |
+| None | By about 10 to 12 |
+| Started early, kept up | Often late teens, 20s or later |
+### Gene therapy (New England Journal of Medicine, 2026)
+- Six adults aged 20 to 46. Their own blood stem cells were given a working CTNS gene by a virus. They first had strong chemotherapy.
+- Followed for 29 to 63 months, off cysteamine tablets.
+- White cell cystine fell in five of six. The sixth had the fewest gene copies.
+- 217 side effects, mostly mild or moderate and from the procedure. No sign of a clone taking over.
+- Phase 1–2, no control group. It does not show that kidneys or life are saved. It is not a licensed treatment.
+### Fatherhood (Germany, 2021)
+18 men and boys aged 15 to 40. Testosterone was mostly normal. About 1 in 5 had sperm in semen. In two without, sperm were found by surgery in the centre of the testis. Freezing sperm in the teens may be the best chance.
+### Pregnancy (Birmingham, 2019)
+Two women had three healthy births and five early losses. Tiny numbers, but it shows that it is possible with expert care.
+### Newborn screening
+Pilot work in Germany has found babies before signs began. The UK does not screen for it.
+## X
+### Sum 1: carriers
+Disease 1 in 150,000. q = 1/387. Carriers 2pq = about 1 in 194.
+### Sum 2: child of an affected woman
+1 × 1/194 × 1/2 = about 1 in 390.
+### Sum 3: child of her healthy brother
+2/3 × 1/194 × 1/4 = about 1 in 1,160.
+### Sum 4: cousins
+An affected man’s partner is his first cousin. Her chance to carry his family variant is 1 in 4 (both his copies come from carriers; one parent is in her family). Child risk: 1/4 × 1/2 = 1 in 8. Offer her a test.
+### Sum 5: a missed deletion
+Ordinary sequencing finds one variant in a child with clear cystinosis. The deletion is over half of all copies, so the second hit is most likely the deletion.
+## D
+| Condition | Difference |
+| <a href="#ref-tyrosinaemia-type-1">Tyrosinaemia type 1</a> | Liver disease, succinylacetone |
+| <a href="#ref-galactosaemia">Galactosaemia</a> | Newborn, jaundice, cataract |
+| <a href="#ref-wilson-disease">Wilson disease</a> | Over 3 years, liver |
+| Lowe syndrome (OCRL) | Boy, cataract at birth, floppy, delay |
+| <a href="#ref-nephrocalcinosis-and-kidney-stones">Dent disease</a> | Boy, stones, mild |
+| Fanconi-Bickel syndrome (SLC2A2) | Big liver, sugar swings |
+| <a href="#ref-single-deletion-syndromes">Mitochondrial disease</a> | High lactate, anaemia |
+| <a href="#ref-renal-tubular-acidosis">Distal renal tubular acidosis</a> | No glucose or phosphate loss |
+| Diabetes insipidus | Thirst alone |
+| Drugs (ifosfamide, tenofovir, valproate) | History |
+## N
+| Age | What may come |
+| 0 to 1 | Fanconi syndrome |
+| 3 on | Glare |
+| 5 to 10 | Low thyroid |
+| 10 to 20 | Late puberty, kidney failure |
+| 20 on | Diabetes, weak hands, poor swallow, lung limits |
+| 30 on | Memory, stroke-like events, liver vein pressure |
+With good treatment many live into their 40s and beyond. School results are mostly normal, with some trouble in drawing and space tasks.
+## M
+### Cysteamine
+- Fast form every 6 hours, also at night. Slow form every 12 hours.
+- Build up over weeks.
+- Side effects: smell of breath and sweat, sick feeling, acid stomach. Stomach tablets and the slow form help some.
+- Eye drops many times a day, or a gel form 4 times a day.
+### Fanconi syndrome
+Water freely. Sodium, potassium, bicarbonate or citrate, phosphate, vitamin D. Indometacin in some. Never fast the child: a stomach bug needs a drip.
+### Growth
+Feed well, often by tube. Growth hormone if still short.
+### Transplant
+Very good results. Carrier parents can give. Go on with cysteamine for the other organs.
+### Growing up
+Joint teenage clinic. Missed doses at 16 cost hands and swallow at 30.
+## G
+- Recessive, 1 in 4.
+- Newborn sibling: cord or day 1 blood for the known variants, and white cell cystine. Start treatment within weeks if affected.
+- Carriers are well.
+- Cascade tests of partners mostly need full sequence and copy number.
+## P
+- Prenatal testing: DNA from CVS once variants are known.
+- Women: cysteamine harmed rat fetuses. Stop before conception with expert advice, and restart after birth. Do not breastfeed on it unless the team agrees.
+- Kidney function sets most of the risk.
+- Men: refer to fertility at 16 to 18.
+## Q
+? An 11-month-old drinks 2 litres a day, is on the 0.4th centile, and has glucose in urine with a blood glucose of 4.8. What blood test makes the diagnosis?
+= White cell cystine.
+? His mother is 34 weeks pregnant. What do you arrange?
+= Test the baby at birth for the family variants. Early cysteamine protects kidneys.
+? A transplant patient of 28 asks to stop cysteamine because “the new kidney is clean”. Advice?
+= Do not stop. Muscles, swallow, brain, eyes and glands still store cystine.
+? Sequencing shows “homozygous” c.18_21del, but the father does not carry it. Why?
+= A 57 kb deletion from the father is likely.
+## W
+- Do not treat as diabetes: blood sugar is normal.
+- Do not label it diabetes insipidus without a urine dip and phosphate.
+- Do not rule it out in a child with dark hair and skin.
+- Do not rule it out by clear eyes under 1 year.
+## S
+Cystinosis Foundation UK. Metabolic Support UK. Kidney Care UK.
+## R
+- [Barshop 2026: gene therapy](https://doi.org/10.1056/NEJMoa2506431)
+- [Ariceta 2019: long-term cysteamine](https://doi.org/10.1007/s00467-017-3856-4)
+- [Rohayem 2021: testes and fertility](https://doi.org/10.1093/humrep/deab030)
+- [Blakey 2019: pregnancy](https://doi.org/10.1093/ckj/sfz047)
+@atypical-haemolytic-uraemic-syndrome
+## K
+- Triad: broken red cells, low platelets, kidney injury.
+- “Atypical” means not caused by Shiga toxin and not TTP. The core group is driven by complement.
+- An emergency. Send ADAMTS13, then treat. Do not wait for genes.
+- Eculizumab or ravulizumab through the National aHUS Service in Newcastle.
+- Genes: CFH, CD46, CFI, C3, CFB. Dominant, with about half of carriers ever ill.
+- DGKE and cobalamin C disease: recessive, and need other treatment.
+- Genes now guide stopping: no relapse in people without a complement variant in two UK studies.
+- Relatives who offer a kidney must be tested.
+- Test: R201.
+## B
+About 0.4 new cases per million a year in the UK. It is seen at any age: under 5, and in young adults, often after a birth. An expert group (2024) argues that the name should go. “Complement-mediated thrombotic microangiopathy” says what it is.
+## T
+### Brakes and pedals
+Complement is always ticking over. Our own cells wear brakes.
+| Gene | Role |
+| CFH | Main brake in blood; holds on to vessel walls |
+| CFI | Cuts C3b, needs a helper |
+| CD46 (also called MCP) | Helper on the cell surface |
+| C3, CFB | Pedals; faults make them too strong |
+| CFHR1 to CFHR5 | Relatives of CFH; swaps between them make hybrid genes |
+Brake lost or pedal stuck: C5 is split, a hole forms in the vessel lining, clots form, and red cells tear.
+### Antibodies to factor H
+About 1 in 10, mostly children aged 5 to 12. Many lack both copies of CFHR3 and CFHR1. That deletion is common in healthy people (about 1 in 20 or more have it twice), so alone it means little.
+### Two hits
+A variant sets the risk. A trigger starts it: infection, pregnancy, surgery, drugs, high blood pressure.
+### Not complement
+DGKE (babies under 1, heavy protein in urine), MMACHC (cobalamin C), and rare RNA genes such as EXOSC3. Blocking C5 does not help these.
+## H
+- Diarrhoea, blood in it, farm visit, others ill? Shiga toxin.
+- Pregnant or just gave birth?
+- Drugs: quinine, tacrolimus, gemcitabine, interferon.
+- Earlier bouts, earlier transplant lost fast.
+- Family: kidney failure, “HUS”, death after childbirth.
+- Baby: poor feeding, delay, floppy (cobalamin C).
+- Vaccines, penicillin allergy.
+## E
+| Look for | How, and meaning |
+| Blood pressure | Often very high. Look at the fundus |
+| Urine | Little or none |
+| Skin | Pallor, small bruises; dead fingertips are rare |
+| Brain | Drowsy, fits: in 1 in 10 or more |
+| Swelling | Heavy protein loss in a baby: DGKE |
+| Belly | Severe pain: Shiga toxin or pancreas |
+## I
+### In the first hour
+- Blood film: broken red cells. Platelets, haemoglobin, LDH, haptoglobin, creatinine, clotting.
+- ADAMTS13 before any plasma. Under 10% means TTP.
+- Stool for Shiga toxin, with PCR.
+- Direct antiglobulin test, B12, homocysteine, HIV, pregnancy test, lupus tests.
+- C3 and C4. A normal C3 does not rule it out.
+- Factor H antibodies.
+### Genetics
+- R201 (small panel). For acute kidney injury with low platelets and broken red cells, where a complement blocker is being considered.
+- It holds CFH, CD46, CFI, C3, CFB, CFHR1, CFHR3, DGKE and MMACHC, and copy number matters for hybrid genes.
+- THBD and ADAMTS13 were not on it when checked in December 2026.
+- Do not delay treatment. Results take weeks.
+- Rapid homocysteine and methylmalonic acid find cobalamin C disease on the day.
+## V
+### UK patients on eculizumab (2023)
+Compared with matched patients from before the drug:
+| Group | Alive without kidney failure at 5 years |
+| Before | 39.5% |
+| Eculizumab | 85.5% |
+- Young age, early drug and lower creatinine went with better kidneys.
+- Meningococcal infection was 550 times the usual rate.
+- After stopping, relapse was 1 per 9.5 person-years with a pathogenic variant, 1 per 10.8 with an uncertain one, and none with no variant.
+### Stopping the drug
+| Study | Relapse |
+| France 2021, 55 people | 13 (23%); 11 of the 13 got back to where they were |
+| SETS, UK 2025, 28 people | 4 (14%), all with a complement fault; 1 (3.6%) had lasting harm |
+| Pooled 2025, 584 people | Lower odds on drug (0.24), but unclear when only cohorts counted |
+- SETS had no random control group and left out some high-risk people.
+- In France, female sex and a rare variant raised the risk.
+- So: stopping is an option in selected people, with home urine dips, quick bloods and the drug ready. It is a decision for the national service.
+### Ravulizumab (2020)
+56 adults, single arm, maker funded: full response in 54% by 26 weeks. Dose every 8 weeks, not 2. NICE recommends both drugs for this disease. Eculizumab copies (biosimilars) are now in use.
+## X
+### Sum 1: child of a man with a CFH variant
+1 in 2 to inherit × 1 in 2 to become ill = about 1 in 4 over a lifetime. Carriers in the public may do better than in known families.
+### Sum 2: well sister aged 45
+Say half of all carriers who fall ill have done so by 45 (example), so 25% of carriers are ill by then. Chance she carries it: 0.5 × 0.75/(0.5 × 0.75 + 0.5) = 43%. Her good health tells you little.
+### Sum 3: DGKE
+Next child 1 in 4, mostly ill in the first year.
+### Sum 4: off treatment
+Relapse 1 per 9.5 person-years is about 10 in 100 a year. Over 2 years: about 19 in 100. This is an average; CFH is higher.
+### Sum 5: uncertain variants
+A rare CFI variant is found in 1 in 100 healthy people (example) and 5 in 100 patients. It favours disease only 5 to 1. Ask for a factor I level.
+## D
+| Condition | Difference |
+| Shiga toxin HUS | Bloody diarrhoea, stool test; 9 in 10 of child cases |
+| TTP (R97 if inherited) | ADAMTS13 under 10%; brain more than kidney |
+| Severe high blood pressure | Can cause it, or be caused by it |
+| HELLP, pre-eclampsia | Gets better within 3 days of birth |
+| DIC | Clotting tests abnormal |
+| <a href="#ref-vitamin-b12-disorders">Cobalamin C disease</a> | High homocysteine; give hydroxocobalamin |
+| Pneumococcal HUS | Child, pneumonia, positive antiglobulin test |
+| Scleroderma, lupus | Skin, antibodies |
+| Antiphospholipid syndrome | Clots; see <a href="#ref-inherited-thrombophilia">thrombophilia</a> |
+| Drugs, transplant, cancer | History |
+## N
+| Gene | Course |
+| CFH | Hardest; relapse and loss of transplants are common without cover |
+| CFI, C3, CFB | High risk in transplants |
+| CD46 | Relapses, but kidneys mostly recover; a donor kidney brings its own CD46 |
+| Factor H antibodies | Responds to plasma exchange and steroid |
+| DGKE | Slow protein loss; failure by about 20; does not return |
+## M
+### Now
+- Call the National aHUS Service. Drug within 24 to 48 hours.
+- Plasma exchange until TTP is ruled out or the drug arrives.
+- Dialysis and pressure control. Avoid platelets unless bleeding.
+### Meningococcus
+- Vaccines against ACWY and B. Do not delay the drug: cover with antibiotics.
+- Penicillin or similar through treatment and for some time after.
+- Vaccines do not give full cover. The patient carries a card and goes to A&E with any fever.
+### Later
+- Review at 6 to 12 months: go on or stop?
+- Transplant: gene result first, blocker cover by risk.
+- Cobalamin C: hydroxocobalamin injections, betaine, folinic acid.
+## G
+- Dominant with low penetrance. Family history is empty in most.
+- About 1 in 20 or more have variants in two genes.
+- Test well relatives if they want to donate, plan a pregnancy or ask. There is no drug to prevent a first attack. A plan and a card are the gain.
+- No live related donor without a full result in both.
+- If no variant is found in the patient, relatives cannot be cleared by a gene test.
+## P
+- Most attacks come after birth.
+- Kidney injury that worsens more than 72 hours after birth is not HELLP until shown otherwise.
+- Eculizumab has been used in pregnancy. Doses may need to rise.
+- Plan with the kidney and obstetric teams, with weekly then post-birth bloods.
+- Prenatal testing is rarely sought, as most carriers stay well.
+## Q
+? A woman has kidney failure, platelets of 40 and broken red cells 4 days after birth. ADAMTS13 is 62%. What now?
+= Complement-driven disease is likely. Call the national service and start a C5 blocker.
+? A man wants to give a kidney to his brother who has a CFH variant. He is well at 38. What test?
+= The family variant. If he carries it, he cannot give: risk to both.
+? A baby of 5 months has HUS, floppy tone and a homocysteine of 180. Treatment?
+= Hydroxocobalamin. Eculizumab will not fix it.
+? A patient has been well on eculizumab for a year. R201 is negative and no antibodies. Can the drug be stopped?
+= Often yes, with close checks, as the national service advises.
+## W
+- Do not wait for the gene test.
+- Do not give plasma before the ADAMTS13 sample.
+- Do not read a normal C3 as reassuring.
+- Do not call a CFHR3 and CFHR1 deletion “the cause” without antibodies.
+- Do not ignore fever in a vaccinated patient.
+## S
+aHUSUK. aHUS Alliance Global Action. National Renal Complement Therapeutics Centre, Newcastle. Kidney Care UK.
+## R
+- [Brocklebank 2023: UK results](https://doi.org/10.1182/blood.2022018833)
+- [Bryant 2025: SETS trial](https://doi.org/10.1016/j.lanepe.2025.101392)
+- [Fakhouri 2021: stopping in France](https://doi.org/10.1182/blood.2020009280)
+- [Hockman 2025: pooled studies](https://doi.org/10.1182/bloodadvances.2025017004)
+- [Rondeau 2020: ravulizumab](https://doi.org/10.1016/j.kint.2020.01.035)
+- [Nester 2024: the name](https://doi.org/10.1016/j.kint.2024.05.021)
+@wolfram-syndrome
+## K
+- Old name DIDMOAD: diabetes insipidus, diabetes mellitus, optic atrophy, deafness.
+- Exam rule: insulin-treated diabetes plus optic atrophy under 16 is Wolfram syndrome until shown otherwise.
+- Middle ages: diabetes 6, optic atrophy 11, diabetes insipidus 14, deafness 16.
+- WFS1, recessive. CISD2 is rare: stomach ulcers and bleeding, no diabetes insipidus.
+- One dominant WFS1 variant causes other things: low-tone deafness, optic atrophy with deafness, or cataract.
+- Tests: R41 if sight leads, R141 if diabetes leads. Both hold WFS1.
+- National clinics in Birmingham.
+- No treatment has been proven to slow it.
+## B
+About 1 in 770,000 in the UK. Many wait years, as each clinic sees one organ.
+## T
+### Protein stress
+Wolframin sits in the wall of the cell’s folding room (endoplasmic reticulum). It keeps calcium steady and calms the stress alarm. Without it, busy cells die: insulin cells, optic nerve, ear and brainstem. It is not an immune disease.
+### Which variants do what
+| Variants | Result |
+| Two with no function | Classic early syndrome |
+| One or two milder | Later, fewer signs; some have only sight loss or diabetes |
+| One dominant missense, end of gene | Low-tone deafness (DFNA6/14/38) |
+| Some dominant missense, such as p.Glu864Lys | Deafness from birth, optic atrophy, diabetes in some |
+| A few new dominant changes | Severe: newborn diabetes, cataract, deafness |
+## H
+- Diabetes: age, antibodies, small insulin needs, few ketones.
+- Sight: colours fade first. “Glasses do not help.”
+- Thirst and night-time urine though glucose is good. This is the clue to diabetes insipidus.
+- Hearing in noisy rooms.
+- Bladder: slow stream, accidents, infections.
+- Balance, choking, loud breathing at night, loss of smell.
+- Mood: low, anxious, thoughts of suicide. Ask plainly.
+- Related parents. A relative with low-tone deafness.
+## E
+| Look for | How, and meaning |
+| Discs | Pale with the ophthalmoscope; no diabetic changes to explain it |
+| Colour vision | Colour plates: poor early |
+| Pupils | Slow to light |
+| Gait | Heel-to-toe walk: falls to the side |
+| Reflexes, vibration | Tuning fork on the big toe: reduced |
+| Bladder | Percuss above the pubic bone after passing urine |
+| Voice, swallow | Watch a drink |
+| Puberty | Late; small testes in some |
+## I
+- Diabetes antibodies (negative), C-peptide, HbA1c.
+- OCT scan: thin nerve fibre layer. Eye photos.
+- Paired blood and urine salts in the morning, with glucose controlled. Then ask endocrinology.
+- Audiogram: high tones first in the recessive type; low tones in the dominant type.
+- MRI: small brainstem and cerebellum, and loss of the bright spot of the back pituitary.
+- Ultrasound of kidneys and bladder, before and after passing urine.
+- Sleep study.
+### Genetics
+- R41 (optic neuropathy): WFS1 and CISD2.
+- R67 (deafness), R141 (monogenic diabetes) and R143 (newborn diabetes). WFS1 is on all three.
+- For diabetes with optic atrophy use R41, and tell the lab “Wolfram”.
+- Prove that two variants lie on different copies: test parents.
+- Large parts of WFS1 vary in healthy people. Expect uncertain variants.
+- R42 and m.3243A>G for look-alikes.
+## V
+### How common is each sign?
+18 young people, mean age 14, in the US (2013): diabetes 94%, pale discs 94%, hearing loss 78%, diabetes insipidus 72%, poor smell 72%. In 45 people in Italy (2020) all four classic signs were present in only 47%. Do not wait for all four.
+### Dominant disease
+| Finding | 86 published cases (2023) |
+| Hearing loss | 94% |
+| Optic atrophy | 87% |
+| Diabetes | 44% |
+| Shorter life | None reported |
+In 37 people in a UK-led eye study (2022), dominant variants caused milder sight loss than recessive ones. A split layer on the OCT scan pointed to the dominant type. In 22 Dutch and Belgian people, it was seen in WFS1 but not in <a href="#ref-approach-sight-loss">OPA1 optic atrophy</a>.
+### Trials
+- Phenylbutyrate with taurursodiol (2026): 12 adults, all on the drug. Insulin output, sight and symptoms held steady or got better. No control group, and the maker paid for it. Sight falls slowly, so a year cannot prove much.
+- Sodium valproate (TREATWOLFRAM): placebo-controlled, 36 months, 42 on drug and 21 on placebo. It was reported to have no clear effect on sight. Valproate also has strict UK rules because of harm to babies and possible risk through fathers.
+- We found no licensed drug when checked in December 2026.
+## X
+### Sum 1: parents of an affected child
+1 in 4.
+### Sum 2: carriers
+1 in 770,000: q = 1/877. Carriers = about 1 in 440.
+### Sum 3: child of an affected person
+1 × 1/440 × 1/2 = about 1 in 880.
+### Sum 4: brother aged 13 with “type 1 diabetes”
+Start: 1 in 4 to be affected. Of affected people say 85% have diabetes by 13 (example). Of others about 1 in 300. 0.25 × 0.85 against 0.75 × 0.0033 = 86 to 1. Assume Wolfram syndrome. Test now, and look at his discs.
+### Sum 5: well sister aged 15, no diabetes, normal sight
+Say 5% of affected people would look this well (example). 0.25 × 0.05/(0.25 × 0.05 + 0.75) = 1.6%.
+### Sum 6: dominant type
+1 in 2. If the variant is new, about 1 in 100 for the next child.
+## D
+| Condition | Difference |
+| Type 1 diabetes | Antibodies; sight normal at first |
+| <a href="#ref-monogenic-diabetes-mody">MODY</a> | No optic atrophy |
+| <a href="#ref-leber-hereditary-optic-neuropathy">LHON</a> | Sudden, painless, young men |
+| OPA1 optic atrophy | Dominant; blue-yellow colour loss |
+| <a href="#ref-melas-and-m-3243a-g">m.3243A>G</a> | Mother’s line; retina speckled |
+| Thiamine-responsive anaemia (SLC19A2) | Anaemia; give thiamine |
+| <a href="#ref-friedreich-ataxia">Friedreich ataxia</a> | Lost reflexes, heart |
+| Alström syndrome (ALMS1) | Retina, obesity, heart |
+| <a href="#ref-bardet-biedl-syndrome">Bardet-Biedl syndrome</a> | Extra digits, retina |
+| <a href="#ref-septo-optic-dysplasia">Septo-optic dysplasia</a> | From birth |
+| Brain tumour near the pituitary | MRI in every case |
+## N
+Sight falls to legal blindness within about 8 years of the first signs in many. Brainstem disease starts in the 20s to 30s. Half die by about 30 to 40, mostly from failure of the breathing drive or kidney problems after bladder trouble. Milder variants can mean a near full life. So do not quote the old figure to a person with mild variants.
+## M
+### Each year, all in one place
+- Diabetes: insulin. Low glucose is a real risk.
+- Diabetes insipidus: desmopressin, with sodium checks.
+- Eyes: low vision aids, register as sight impaired. A teacher for sight loss.
+- Ears: hearing aids, implant.
+- Bladder: timed emptying, tablets, clean catheters.
+- Brain: speech and swallow, physiotherapy, sleep study, breathing support.
+- Mind: ask about mood and suicide at every visit, and act the same day.
+### Avoid
+Drugs that slow breathing, without a plan. Warn the anaesthetist.
+### School
+Large print, front seat, drinks and toilet passes. Losing both sight and hearing needs a deafblind plan.
+## G
+- Recessive in most. Test siblings, above all any with diabetes.
+- Carriers: a small rise in diabetes risk is likely. No extra screening beyond the usual.
+- Predictive tests in a well child: go slowly. Gain: early desmopressin, eye and ear care. Loss: a hard future known early.
+- A variant report must say recessive, dominant or unsure.
+## P
+- Prenatal testing and PGT-M with known variants.
+- Pregnancy has been reported. Plan for diabetes care, desmopressin (needs may rise), bladder and breathing.
+- Fertility may be reduced in men.
+## Q
+? A girl of 12 has had insulin since 5, no antibodies, and now blurred sight with pale discs. HbA1c is good. She passes 5 litres of urine a day. Name the test and the next clinic check.
+= R41 for WFS1. Paired salts for diabetes insipidus.
+? A family has deafness for low tones in four generations. All see well. Which gene, and how is it passed on?
+= WFS1, dominant. It is not Wolfram syndrome.
+? A teenager has diabetes, optic atrophy and a bleeding ulcer, with normal urine volumes. Which gene?
+= CISD2.
+? A woman with p.Glu864Lys asks if she will die young. What do you say?
+= This is the dominant type. A shorter life has not been reported.
+## W
+- Do not blame diabetes for optic atrophy in a child.
+- Do not blame high glucose for all the thirst.
+- Do not read one WFS1 variant as “carrier” without asking about hearing.
+- Do not give a time to live from old papers.
+## S
+Wolfram Syndrome UK. Diabetes UK. RNIB. Deafblind UK. If mood is very low: GP, NHS 111 or Samaritans.
+## R
+- [Urano 2026: phenylbutyrate and taurursodiol](https://doi.org/10.1172/JCI198519)
+- [Majander 2022: WFS1 and sight](https://doi.org/10.1016/j.ajo.2022.04.003)
+- [de Muijnck 2023: dominant disease](https://doi.org/10.1016/j.survophthal.2023.01.012)
+- [de Muijnck 2024: against OPA1](https://doi.org/10.1038/s41598-024-74364-x)
+- [Marshall 2013: early signs](https://doi.org/10.1186/1750-1172-8-64)
+- [Rigoli 2020: Italy](https://doi.org/10.1038/s41390-019-0487-4)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

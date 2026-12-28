@@ -3806,13 +3806,13 @@ P Kidney function sets pregnancy risk.
 S Kidney Care UK, UK rare kidney disease registry (RaDaR).
 
 @nephrocalcinosis-and-kidney-stones
-B A single-gene cause is found in about 15 to 20% of children and up to 10% of adults with stones. Key ones are primary hyperoxaluria (AGXT, GRHPR, HOGA1), cystinuria (SLC3A1, SLC7A9), Dent disease (CLCN5) and distal renal tubular acidosis.
+B A single-gene cause is found in about 1 in 5 children and 1 in 10 adults in stone clinics, but only about 3% of unselected adults (2024). Key ones are primary hyperoxaluria (AGXT, GRHPR, HOGA1), cystinuria (SLC3A1, SLC7A9), Dent disease (CLCN5) and distal renal tubular acidosis.
 H Age at first stone, number, both sides, stone type, vitamin D use, prematurity, diuretics. • Kidney failure, deafness, eye problems. • Related parents.
 E Growth, rickets, teeth, blood pressure, eyes.
 I Stone analysis. • Urine calcium, oxalate, citrate, cystine, low molecular weight protein. • Blood calcium, PTH, vitamin D, gas, urate. • R256.
 D Hyperparathyroidism, medullary sponge kidney, sarcoidosis, vitamin D excess (CYP24A1), Bartter syndrome, FAM20A disease and enteric oxalate.
 N AGXT: half reach kidney failure by the 20s to 30s, then oxalate deposits in heart, bone and eyes. Dent disease: kidney failure in most men at 30 to 50. Cystinuria: lifelong recurring stones.
-M Fluids over 2 to 3 litres per m² a day. • Hyperoxaluria: vitamin B6 trial, RNA interference drug (lumasiran, NICE option), liver transplant in some. • Cystinuria: alkali, tiopronin. • Dent: thiazide with care. • CYP24A1: no vitamin D.
+M Fluids over 2 to 3 litres per m² a day. • Hyperoxaluria: vitamin B6 trial, lumasiran, an RNA drug (NICE HST25 option, type 1 only), liver transplant in some. • Cystinuria: alkali, tiopronin. • Dent: thiazide with care. • CYP24A1: no vitamin D.
 G AGXT, CLDN16, CYP24A1: 1 in 4. CLCN5: sons of a carrier 1 in 2. SLC7A9: carriers may form stones. Test siblings in hyperoxaluria at once.
 P Prenatal testing for hyperoxaluria is available. CYP24A1: high calcium in pregnancy.
 S Cystinuria UK, Metabolic Support UK.
@@ -3823,7 +3823,7 @@ H Age, premature birth with large placenta, seizures, deafness, genital problems
 E Swelling, blood pressure, genitals (WT1), nails and kneecaps (LMX1B), eyes (LAMB2: tiny pupils), head size, diaphragm.
 I Albumin, urine protein, lipids, infection tests. • R195 before second-line immune suppression. • Karyotype in girls with WT1. • CoQ10 genes: lactate, hearing.
 D Minimal change disease, congenital infection, lupus, Alport syndrome (COL4A), mitochondrial disease, Dent disease and Galloway-Mowat syndrome.
-N NPHS1: failure in early childhood. NPHS2: usually by 10. INF2, TRPC6, ACTN4: adult, slow. Genetic disease rarely returns after transplant (under 5 to 10%), against about 30 to 50% of others.
+N NPHS1: failure in early childhood. NPHS2: usually by 10. INF2, TRPC6, ACTN4: adult, slow. Ciclosporin or tacrolimus gave lasting remission in only 3% with a gene (2025). Genetic disease rarely returns after transplant (under 5 to 10%), against about 30 to 50% of others.
 M Stop steroids and strong immune drugs in proven genetic disease. • ACE inhibitor, fluids, clot and infection prevention. • CoQ10 for COQ genes. • WT1: Wilms and gonad surveillance. • Transplant.
 G NPHS1, NPHS2, PLCE1: 1 in 4. INF2, TRPC6, ACTN4, WT1: dominant, 1 in 2 or new. NPHS2 p.Arg229Gln causes disease only with certain partner variants. Test related donors.
 P Raised AFP in NPHS1 pregnancies. Prenatal testing with known variants.
@@ -3833,7 +3833,7 @@ S Nephrotic Syndrome Trust, Kidney Care UK.
 B Salt transport fails in the thick loop of the kidney, like a permanent loop diuretic. It affects about 1 in 1 million. Types: 1 (SLC12A1), 2 (KCNJ1), 3 (CLCNKB), 4 (BSND), 5 (MAGED2, temporary).
 H Severe excess fluid, prematurity, large urine output, vomiting, salt craving, growth, hearing. • Related parents.
 E Dehydration, growth, triangular face, tone, hearing, normal blood pressure.
-I Low potassium and chloride, high bicarbonate, high renin and aldosterone. • Urine chloride high, urine calcium high. • Ultrasound for calcium. • R198. • Type 2: potassium may be high at first.
+I Low potassium and chloride, high bicarbonate, high renin and aldosterone. • Urine chloride high, urine calcium high. • Ultrasound for calcium. • R198 (CLCNKA is not on it). • Type 2: potassium may be high at first.
 D Gitelman syndrome, pyloric stenosis or vomiting (low urine chloride), diuretic use, congenital chloride diarrhoea, cystic fibrosis, and pseudohypoaldosteronism.
 N Good growth and life span with treatment. Kidney calcium and slow decline in some. Type 3 varies and may look like Gitelman syndrome. Type 5 settles in weeks to months.
 M Salt, potassium chloride. • Indometacin or other NSAID with stomach protection. • Illness plan with early drip. • Cochlear implant in type 4. • Avoid ACE inhibitors as routine. • QT check.
@@ -3859,7 +3859,7 @@ H Vomiting, thirst, poor growth, weakness, stones, hearing, sight. • Related p
 E Growth, rickets, hydration, hearing, eyes (band keratopathy in SLC4A4), teeth.
 I Low bicarbonate, normal anion gap, low potassium. • Urine pH above 5.5 in distal type. • Ultrasound for calcium. • R198. • Hearing test. • Wide vestibular aqueduct on scan.
 D Diarrhoea, cystinosis, Sjögren syndrome, drugs (topiramate, ifosfamide), Lowe and Dent disease, mitochondrial disease and pseudohypoaldosteronism.
-N Treated early, growth is normal. Kidney function may fall slowly in adults. Deafness in ATP6V1B1 starts in infancy, and may come later in ATP6V0A4; it is not prevented by alkali.
+N Treated early, growth is normal. Kidney function may fall slowly, more with SLC4A1. Deafness in ATP6V1B1 starts in infancy, and may come later in ATP6V0A4; it is not prevented by alkali.
 M Sodium or potassium citrate several times a day for life; aim for normal bicarbonate and urine calcium. • Hearing aids or implant. • Yearly kidney scan and growth.
 G ATP6V genes: 1 in 4. SLC4A1: dominant in Europe, 1 in 2, about 20% or more new. SLC4A4, CA2: 1 in 4.
 P Alkali needs rise in pregnancy. Check newborn’s gas at 1 to 2 weeks.
@@ -3872,7 +3872,7 @@ E Growth, rickets, dehydration, thyroid, muscle and swallowing in adults, eyes w
 I Urine glucose, phosphate, amino acids; low potassium, bicarbonate, phosphate. • White cell cystine. • R334, with copy number. • Eye crystals, present by 16 months.
 D Other Fanconi causes: tyrosinaemia, galactosaemia, Lowe syndrome (OCRL), Dent disease, mitochondrial disease, Wilson disease, Fanconi-Bickel syndrome (SLC2A2). Diabetes insipidus.
 N Untreated: kidney failure by about 10. With early cysteamine: into the 20s or later. Later problems: thyroid, diabetes, muscle weakness, swallowing, male infertility and brain changes. Juvenile and eye-only types are milder.
-M Cysteamine every 6 hours, or slow release every 12, to white cell targets. • Eye drops many times daily. • Salt, water, phosphate, alkali, indometacin. • Growth hormone. • Transplant: kidney does not relapse, but keep cysteamine.
+M Cysteamine every 6 hours, or slow release every 12, to white cell targets. • Stem cell gene therapy: six adults in a trial (2026), not a licensed treatment. • Eye drops many times daily. • Salt, water, phosphate, alkali, indometacin. • Growth hormone. • Transplant: kidney does not relapse, but keep cysteamine.
 G Autosomal recessive, 1 in 4. Test newborn siblings at once: treatment in the first weeks preserves the kidneys.
 P Prenatal testing by DNA. Women have had healthy babies; stop cysteamine before conception with advice.
 S Cystinosis Foundation UK, Metabolic Support UK.
@@ -3884,7 +3884,7 @@ E Blood pressure, purpura, swelling, neurology.
 I Film with fragments, low platelets, high LDH, creatinine. • ADAMTS13 before plasma. • Stool for Shiga toxin. • C3, C4, factor H antibodies. • R201. • B12 and homocysteine (cobalamin C).
 D TTP, STEC-HUS, malignant high blood pressure, HELLP, lupus, scleroderma, cobalamin C disease, pneumococcal disease, drugs, and DGKE disease (does not respond to complement blockers).
 N Before eculizumab, half had kidney failure or died within a year. Now most recover if treated early. CD46 disease relapses but does well. CFH has highest relapse and transplant risk.
-M Eculizumab or ravulizumab within 24 to 48 hours through the National aHUS Service. • Meningococcal vaccines and antibiotics. • Supervised stopping in selected people. • Complement blocker cover for transplant.
+M Eculizumab or ravulizumab within 24 to 48 hours through the National aHUS Service. • Meningococcal vaccines and antibiotics. • Supervised stopping in selected people: relapse is rare without a complement variant (UK, 2023 and 2025). • Complement blocker cover for transplant.
 G Dominant with about 50% penetrance: 1 in 2 to inherit. DGKE and MMACHC: 1 in 4. Some carry more than one variant. Test relatives considering donation; screening well relatives is a choice.
 P Risk is highest after birth. Plan monitoring and access to complement blocker.
 S aHUSUK, aHUS Alliance.
@@ -3897,7 +3897,7 @@ I R41 or R141. • OCT. • Paired sodium and osmolality. • Audiogram, MRI (sm
 D Type 1 diabetes with other disease, LHON, OPA1 atrophy, mitochondrial disease (m.3243A>G), thiamine-responsive anaemia with diabetes and deafness (SLC19A2), Friedreich ataxia, and Alström syndrome.
 N Diabetes about 6, optic atrophy 11, diabetes insipidus 14, deafness 16. Median survival is about 30 to 40, with death often from central breathing failure. Milder variants live longer.
 M National service in Birmingham (children and adults). • Insulin, desmopressin, bladder care, hearing aids. • Sleep and breathing study. • Mental health support, including suicide risk. • Trials.
-G Autosomal recessive, 1 in 4. Test siblings, including those with “type 1 diabetes”. Dominant WFS1: low-tone deafness, or severe newborn-onset disease. Carriers may have a small rise in diabetes.
+G Autosomal recessive, 1 in 4. Test siblings, including those with “type 1 diabetes”. Dominant WFS1: low-tone deafness, optic atrophy with deafness, or severe newborn-onset disease. Carriers may have a small rise in diabetes.
 P Prenatal testing with known variants. Desmopressin can continue in pregnancy.
 S Wolfram Syndrome UK.
 
