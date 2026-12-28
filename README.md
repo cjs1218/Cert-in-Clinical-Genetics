@@ -52,7 +52,7 @@ The readers are doctors. Use the medical term in chapters, questions and answers
 
 In `content/deep.js` and `deep2.js`, write `[@Yang 2020]` after a figure. It becomes a small numbered link to the reference in `## R` whose label starts with those words. A paper named in the text ("Yang 2020") gets its number automatically. `[@?]` shows "source?" and means that nobody has traced the figure yet.
 
-When every figure in a chapter has a source or an open `[@?]`, add `## F` with the date. The tests then fail if a figure in that chapter has neither. Only write a source that you have read and that gives that figure.
+When every figure in a chapter has a source or an open `[@?]`, add `## F` with the date. The tests then fail if a figure in that chapter has neither. UKCGG figures come first, with the study that UKCGG cites; put other studies after them. Only write a source that you have read and that gives that figure.
 
 ## Add or correct a question
 

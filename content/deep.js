@@ -80,7 +80,7 @@ Cumulative risk by 75, as used in UKCGG guidance (version 5) [@UKCGG gene-specif
 | Small bowel | 8 / 5% | 7 / 4% | About 3% in men | Not clearly raised |
 | Brain | – | 7 / 2% | – | – |
 | Prostate | 16% | 24% | – | – |
-Compare with population risks of about 2 to 3% for colorectal and 1% for ovarian cancer [@?]. In UK Biobank, a population cohort, risk by 70 was much lower: 11.8% for colorectal cancer (1.7% in non-carriers) and 13.4% for endometrial cancer (1.0%) across all four genes [@Fummey 2024]. Estimates differ between studies: an earlier Prospective Lynch Syndrome Database report (Møller 2018) gave 46%, 43% and 15% for colorectal cancer in MLH1, MSH2 and MSH6 [@Møller 2018]. State which source you are using.
+Compare with population risks of about 2 to 3% for colorectal and 1% for ovarian cancer [@?]. In UK Biobank, a population cohort, risk by 70 was much lower: 11.8% for colorectal cancer (1.7% in non-carriers) and 13.4% for endometrial cancer (1.0%) across all four genes [@Fummey 2024]. For PMS2, the largest family study gave 13% for men and 12% for women by 80, against 6.6% and 4.7% in the population [@Ten Broeke 2018]. Estimates differ between studies: an earlier Prospective Lynch Syndrome Database report (Møller 2018) gave 46%, 43% and 15% for colorectal cancer in MLH1, MSH2 and MSH6 [@Møller 2018]. State which source you are using.
 ## D
 - Sporadic MLH1 methylation, usually in older patients.
 - Lynch-like cancer from two acquired variants.
@@ -161,6 +161,7 @@ Lynch Syndrome UK, Colorectal cancer UK, The Eve Appeal.
 - [Latham 2019: microsatellite instability and Lynch syndrome](https://doi.org/10.1200/JCO.18.00283)
 - [Lindor 2005: familial colorectal cancer type X](https://doi.org/10.1001/jama.293.16.1979)
 - [Dominguez-Valentin 2023: deaths from cancer in carriers](https://doi.org/10.1016/j.eclinm.2023.101909)
+- [Ten Broeke 2018: PMS2 cancer risks](https://doi.org/10.1200/JCO.2018.78.4777)
 ## F
 2026-12-28
 @brca1
@@ -214,12 +215,12 @@ Variants in a central region near exon 11 (the ovarian cancer cluster region) ca
 | By 50 | 43% (39 to 48) | 8% (6 to 12) |
 | By 60 | 56% (51 to 61) | 20% (16 to 26) |
 | By 70 | 66% (61 to 72) | 41% (33 to 50) |
-| By 80 | 72% (65 to 79) [@Kuchenbaecker 2017] | 44% (36 to 53) [@Kuchenbaecker 2017] |
+| By 80 | 72% (65 to 79) [@UKCGG BRCA1][@Kuchenbaecker 2017] | 44% (36 to 53) [@UKCGG BRCA1][@Kuchenbaecker 2017] |
 Second primary cancer in the other breast: about 40% at 20 years after the first. Incidence rises steeply to 30 to 40, then stays level [@Kuchenbaecker 2017].
 | Men and other sites | Risk |
-| Male breast cancer | 0.4% by 80 (95% CI 0.1 to 1.5) [@Li 2022]; 1 to 2% in GeneReviews [@GeneReviews] |
-| Prostate | Studies conflict. One prospective study gave 21% by 75 and 29% by 85, but 17% by 85 after allowing for extra PSA testing [@Nyberg 2020]. A larger family study found no clear increase [@Li 2022] |
-| Pancreas | 2.3 to 3.0% by 80, in men and women [@Li 2022] |
+| Male breast cancer | 0.4% by 80 (95% CI 0.1 to 1.5) [@UKCGG BRCA1][@Li 2022]; 1 to 2% in GeneReviews [@GeneReviews] |
+| Prostate | Studies conflict: UKCGG quotes 17% by 85 in one and no clear increase in another [@UKCGG BRCA1][@Nyberg 2020][@Li 2022]. The 17% allows for extra PSA testing; without that it was 29% |
+| Pancreas | About 3% by 80 in men; close to population risk in women [@UKCGG BRCA1]. The study behind this gave 2.3 to 3.0% in both sexes [@Li 2022] |
 ## D
 - BRCA2, PALB2, RAD51C, RAD51D and BRIP1.
 - TP53 with very early or HER2-positive breast cancer; PTEN with macrocephaly and cutaneous signs; CDH1 with lobular cancer; STK11 with pigmentation.
@@ -335,16 +336,16 @@ Not usually needed. In a child with possible Fanconi anaemia, look for short sta
 Variants in the central ovarian cancer cluster region, in exon 11, carry a higher ratio of ovarian to breast cancer. Variants outside it carry relatively more breast cancer. Some reports also place higher prostate cancer risk outside the ovarian region. These patterns are not used on their own to change care.
 ## X
 | Age | Breast cancer | Tubo-ovarian cancer |
-| By 40 | 13% (95% CI 9 to 19) | 0% (0 to 2) |
-| By 50 | 35% (29 to 41) | 0% (0 to 2); no cases were seen from 41 to 50 |
+| By 40 | 13% (95% CI 9 to 19) | Under 0.5% [@UKCGG BRCA2] |
+| By 50 | 35% (29 to 41) | 1 to 2% [@UKCGG BRCA2] |
 | By 60 | 53% (46 to 59) | 7% (4 to 11) |
 | By 70 | 61% (55 to 68) | 15% (10 to 23) |
-| By 80 | 69% (61 to 77) [@Kuchenbaecker 2017] | 17% (11 to 25) [@Kuchenbaecker 2017] |
+| By 80 | 69% (61 to 77) [@UKCGG BRCA2][@Kuchenbaecker 2017] | 17% (11 to 25), possibly an underestimate after 70 [@UKCGG BRCA2][@Kuchenbaecker 2017] |
 Second primary cancer in the other breast: about 26% at 20 years [@Kuchenbaecker 2017].
 | Men and other sites | Risk |
-| Prostate | 27% by 80 (Li 2022). In a prospective study, 27% by 75 and 60% by 85, or 41% by 85 after allowing for extra PSA testing (Nyberg 2020) |
-| Male breast cancer | 3.8% by 80 (95% CI 1.9 to 7.7) [@Li 2022] |
-| Pancreas | 2.3 to 3.0% by 80, in men and women [@Li 2022] |
+| Prostate | 27% by 80 (Li 2022), or 41% by 85 after allowing for extra PSA testing (Nyberg 2020), as quoted by UKCGG [@UKCGG BRCA2]. Without that adjustment, the second study gave 60% by 85 |
+| Male breast cancer | About 4% by 80 [@UKCGG BRCA2] (3.8%, 95% CI 1.9 to 7.7 [@Li 2022]) |
+| Pancreas | About 4 to 5% in men and 2% in women by 80 [@UKCGG BRCA2]. One large study gave 2.3 to 3.0% in both sexes [@Li 2022] |
 | Stomach | About 3.5% by 80 [@Li 2022] |
 Other sources quote slightly different figures, such as 6 to 8% for male breast cancer and 3 to 5% by 70 for pancreatic cancer in GeneReviews [@GeneReviews].
 ### Comparing the two genes
@@ -483,8 +484,8 @@ A TP53 variant is found in about 90% of people with classic criteria and 50% wit
 ## X
 | Group | Risk |
 | Lifetime, classic families | About 90% in women and 70% in men [@GeneReviews] |
-| By 50, 4,028 carriers | 92% in women and 60% in men [@GeneReviews] |
-| Female breast cancer | 80 to 90% lifetime [@GeneReviews]; 54% by 70 in the US National Cancer Institute cohort [@Mai 2016] |
+| By 50, from 146 families | 92% in women and 60% in men [@Fortuno 2024] |
+| Female breast cancer | 80 to 90% lifetime [@GeneReviews]; 63% by 50 (95% CI 36 to 90) after allowing for how families were found [@Fortuno 2024]; 54% by 70 in the US National Cancer Institute cohort [@Mai 2016] |
 | Soft tissue sarcoma by 70 | 15% in women and 22% in men [@Mai 2016] |
 | Brain tumour by 70 | 6% in women and 19% in men [@Mai 2016] |
 | Osteosarcoma by 70 | 5% in women and 11% in men [@Mai 2016] |
@@ -549,6 +550,7 @@ George Pantziarka TP53 Trust, Sarcoma UK, The Brain Tumour Charity.
 - [Mai 2016: cancer risks in the NCI cohort](https://doi.org/10.1002/cncr.30248)
 - [Villani 2016: the Toronto surveillance protocol](https://doi.org/10.1016/S1470-2045(16)30249-2)
 - [Mester 2020: TP53 variants limited to blood](https://doi.org/10.1016/j.jmoldx.2019.12.003)
+- [Fortuno 2024: cancer risks in 146 TP53 families](https://doi.org/10.1200/PO.23.00453)
 ## F
 2026-12-28
 @familial-adenomatous-polyposis
@@ -563,7 +565,7 @@ Registry estimates of frequency run from 1 in 6,850 to 1 in 31,250 [@GeneReviews
 | Form | Features |
 | Classic FAP | Over 100 adenomas, from an average age of 16. Mean age of untreated cancer 39 |
 | Attenuated FAP | Average about 30 adenomas, more on the right side. Cancer at 50 to 55; risk about 70% by 80 [@GeneReviews] |
-| GAPPS | Fundic gland polyposis of the body and fundus, sparing the antrum; few colorectal polyps. True gastric cancer risk is unknown: 30% of 113 reported patients had it, at a median age of 48, but published families are the most affected ones [@Skat-Rørdam 2024] |
+| GAPPS | Fundic gland polyposis of the body and fundus, sparing the antrum; few colorectal polyps. Gastric cancer risk is put at 12 to 25% in the European guideline, which warns that true risk may be much lower [@Zaffaroni 2024]. In a review of 113 reported patients, 30% had it, at a median age of 48 [@Skat-Rørdam 2024] |
 Gardner syndrome (FAP with osteomas and soft tissue tumours) and Turcot syndrome (with medulloblastoma) are old labels for the same condition.
 ## T
 ### Mechanism
@@ -600,10 +602,10 @@ CHRPE is usual with variants in the middle of the gene, from about codon 460 to 
 ## X
 | Complication | Lifetime risk |
 | Colorectal cancer, untreated classic FAP | Close to 100%; 87% by 45 [@GeneReviews] |
-| Duodenal cancer | 4 to 12%; adenomas in 50 to 90% [@GeneReviews]. In a Nordic and Dutch study, 90% had adenomas by 70 and 4.5% had cancer by 57 [@Bülow 2004] |
-| Desmoid | 10 to 30% [@GeneReviews]; 12% in a meta-analysis of 4,625 patients, with 80% of them by 40 [@Sinha 2011] |
+| Duodenal cancer | 5 to 10% without surveillance [@UKCGG APC]; about 5% in the 2019 UK guideline [@Monahan 2020]; adenomas in 50 to 90% [@GeneReviews]. In a Nordic and Dutch study, 90% had adenomas by 70 and 4.5% had cancer by 57 [@Bülow 2004] |
+| Desmoid | About 15% [@UKCGG APC][@Monahan 2020]; 12% in a meta-analysis of 4,625 patients, with 80% of them by 40 [@Sinha 2011] |
 | Papillary thyroid cancer | 1 to 12%, mostly women, often cribriform-morular [@GeneReviews] |
-| Hepatoblastoma | Under 2%, mostly in early childhood [@GeneReviews] |
+| Hepatoblastoma | About 2%, mostly from 1 to 4 years [@Zaffaroni 2024] |
 | Brain tumour, usually medulloblastoma | About 1% [@GeneReviews] |
 | Gastric cancer | Low in Western groups, higher in East Asia and in GAPPS |
 ## D
@@ -671,6 +673,9 @@ FAP Gene Support Group, Polyposis Registry at St Mark’s Hospital, Colorectal c
 - [Sinha 2011: desmoid risk factors](https://doi.org/10.1111/j.1463-1318.2010.02345.x)
 - [Skat-Rørdam 2024: GAPPS systematic review](https://doi.org/10.1186/s13053-024-00284-6)
 - [Forkosh 2022: APC p.Ile1307Lys](https://doi.org/10.3390/cancers14235875)
+- [UKCGG APC guideline, 2023](https://www.ukcgg.org/media/12625/ukcgg_apc_guideline_v1_15092023.pdf)
+- [Monahan 2020: BSG, ACPGBI and UKCGG colorectal cancer guideline](https://doi.org/10.1136/gutjnl-2019-319915)
+- [Zaffaroni 2024: European polyposis guideline](https://doi.org/10.1093/bjs/znae070)
 ## F
 2026-12-28
 @neurofibromatosis-type-1
@@ -2436,11 +2441,11 @@ Not usually needed for carriers. In a child with suspected ataxia-telangiectasia
 - Tumours in both groups are mostly oestrogen receptor positive. Triple negative cancer makes another gene more likely.
 ## X
 | Cancer | ATM | CHEK2 truncating |
-| Female breast | 17 to 30% by 80 from UK incidence [@Breast Cancer]; 40% (31 to 51) by 80 in French families [@Jiao 2026]. c.7271T>G: 52% by 70 (28 to 80) [@Bernstein 2006] | About 23% by 80 for c.1100del, against 11% in the population [@Schmidt 2016]. Higher with family history |
+| Female breast | 21 to 24% by 80 [@UKCGG ATM]. Newer French family data gave 40% (31 to 51) by 80 in French families [@Jiao 2026]. c.7271T>G: 52% by 70 (28 to 80) [@Bernstein 2006] | About 20 to 50% by 80, depending on family history [@UKCGG CHEK2]. Average for c.1100del about 23%, against 11% in the population [@Schmidt 2016] |
 | Breast, odds ratio [@Breast Cancer] | 2.10 (1.71 to 2.57) | 2.54 (2.21 to 2.91) |
-| Pancreas | 9.5% by 80 (5.0 to 14.0), 6.5 times the risk of non-carriers [@Hsu 2021]; 8.1% in women and 5.1% in men in French families [@Jiao 2026] | No clear increase |
-| Prostate | Studies conflict: raised about 2.5 to 4 times in some [@?], but not in the 2026 French family study [@Jiao 2026] | Raised. 1.6 times for c.1100del in a Danish population study; other studies vary [@Hanson 2023] |
-| Male breast | Slightly raised [@?] | Raised about 3 times (OR 3.13, 1.94 to 5.07) [@Hanson 2023] |
+| Pancreas | 9.5% by 80 (5.0 to 14.0), 6.5 times the risk of non-carriers [@UKCGG ATM][@Hsu 2021]; 8.1% in women and 5.1% in men in French families [@Jiao 2026] | No clear increase |
+| Prostate | Studies conflict: raised about 2.6 to 4.4 times in some, often aggressive [@UKCGG ATM], but not in the 2026 French family study [@Jiao 2026] | Raised: OR 3.29 for c.1100del [@UKCGG CHEK2]; 1.6 times in a Danish population study [@Hanson 2023] |
+| Male breast | Slightly raised [@UKCGG ATM] | Raised about 3 times (OR 3.13, 1.94 to 5.07) [@Hanson 2023]; up to 1% [@UKCGG CHEK2] |
 | Ovary | Little or no increase | No clear increase |
 | Bowel | No clear increase | Studies conflict |
 A CHEK2 carrier with two affected first-degree relatives may reach the high-risk group. A carrier with no family history may stay in the moderate or near-population group.
@@ -2567,12 +2572,14 @@ Clinical diagnosis needs three major signs, one of which is macrocephaly, Lhermi
 ## V
 Hendricks and colleagues studied 455 European adults. Truncating variants gave a two to threefold higher breast cancer risk, and variants in the phosphatase domain about a twofold higher risk, than other variants. Missense variants appear more often in people found through autism than cancer. Prediction for one person remains poor, so all carriers follow the same surveillance.
 ## X
-### Cancer risks by 60
-| Cancer | Older studies | Hendricks 2023, range by method |
-| Female breast [@Hendricks 2023] | 67 to 78% | 54 to 76% |
-| Uterus [@Hendricks 2023] | 19 to 28% | 6 to 22% |
-| Thyroid [@Hendricks 2023] | 6 to 38% | 9 to 21% |
-| Bowel, kidney and melanoma | Up to about 30% [@?] | Under 10% each [@Hendricks 2023] |
+### Cancer risks
+| Cancer | UKCGG 2024, lifetime | Hendricks 2023, by 60 |
+| Female breast [@UKCGG PTEN][@Hendricks 2023] | 67 to 85% | 54 to 76% |
+| Uterus [@UKCGG PTEN][@Hendricks 2023] | 2 to 28% | 6 to 22% |
+| Thyroid [@UKCGG PTEN][@Hendricks 2023] | 6 to 38% | 9 to 21% |
+| Kidney [@UKCGG PTEN][@Hendricks 2023] | 2 to 34% | Under 10% |
+| Bowel [@UKCGG PTEN][@Hendricks 2023] | 9 to 20% | Under 10% |
+| Melanoma [@UKCGG PTEN][@Hendricks 2023] | 0 to 6% | Under 10% |
 ### Why the figures differ
 Early studies counted the cancer that led to the diagnosis. That inflates risk. The newer study removed these cancers and also followed people forward. Its lower figures are the better guide, but the confidence intervals are wide. Say this openly in clinic.
 Total cancer risk by 60 was 68 to 86% in women and 16 to 21% in men [@Hendricks 2023].
@@ -10938,8 +10945,8 @@ A 2026 international study of 679 people found that duodenal adenomas were about
 ## X
 ### Two copies
 | Outcome | Figure, about |
-| Colorectal cancer without surveillance, lifetime | 43% to almost 100% in different studies [@GeneReviews] |
-| Colorectal cancer present when diagnosed, in clinic series | 60% [@?] |
+| Colorectal cancer without surveillance, lifetime | 63% by 60 in the UK guideline [@Monahan 2020]; lifetime 43% to almost 100% in different studies [@GeneReviews] |
+| Colorectal cancer present when diagnosed, in clinic series | About 50% [@Zaffaroni 2024] |
 | Duodenal adenoma by 70 | 17 to 64%, by genotype [@Truscott 2026] |
 | Duodenal cancer by 70 | 0.6% [@Truscott 2026] |
 In the 2026 study, 13% had duodenal adenomas at the first endoscopy (median age 53). At least 4 of 5 duodenal cancers were in the third or fourth part, which routine tests may not reach [@Truscott 2026].
@@ -11008,6 +11015,8 @@ Colorectal cancer UK, The Polyposis Registry at St Mark’s.
 - [Sherwood 2026: one variant and colorectal cancer](https://doi.org/10.1038/s41698-026-01425-x)
 - [McVeigh 2024: UKCGG partner testing](https://doi.org/10.1136/jmg-2024-109910)
 - [GeneReviews: MUTYH polyposis](https://www.ncbi.nlm.nih.gov/books/NBK107219/)
+- [Monahan 2020: BSG, ACPGBI and UKCGG colorectal cancer guideline](https://doi.org/10.1136/gutjnl-2019-319915)
+- [Zaffaroni 2024: European polyposis guideline](https://doi.org/10.1093/bjs/znae070)
 ## F
 2026-12-28
 @peutz-jeghers-syndrome
@@ -11781,9 +11790,9 @@ Usually not needed. Note scars, height and weight, since weight affects surgery 
 - CanRisk: enter gene, pedigree, hormone factors, height and weight, and polygenic score when available.
 ## V
 | Gene | Ovarian risk to 80, about | Breast risk to 80, about |
-| RAD51C [@Yang 2020] | 11% (95% CI 6 to 21%) | 21% (15 to 29%) |
-| RAD51D [@Yang 2020] | 13% (7 to 23%) | 20% (14 to 28%) |
-| BRIP1 | 5.8% (3.6 to 9.1%) [@Hanson 2023] | Near average (OR 1.11, 0.80 to 1.53) [@Breast Cancer] |
+| RAD51C [@UKCGG RAD51C][@Yang 2020] | 11% (95% CI 6 to 21%) | 21% (15 to 29%) |
+| RAD51D [@UKCGG RAD51D][@Yang 2020] | 13% (7 to 23%) | 20% (14 to 28%) |
+| BRIP1 | About 5 to 15% lifetime [@UKCGG BRIP1]; 5.8% (3.6 to 9.1%) by 80 [@Hanson 2023] | Near average (OR 1.11, 0.80 to 1.53) [@Breast Cancer] |
 | BRCA1, for contrast [@Kuchenbaecker 2017] | 44% | 72% |
 Family history matters. With two first-degree relatives with ovarian cancer, ovarian risk by 80 may reach 32 to 36%. With two first-degree relatives with breast cancer, breast risk may reach 44 to 46% [@Yang 2020].
 ## X
@@ -11811,8 +11820,8 @@ Ovarian cancer in carriers usually occurs after 50, at a similar age to the gene
 ## M
 ### Ovaries and tubes (UKCGG)
 | Gene | Risk-reducing salpingo-oophorectomy |
-| RAD51C, RAD51D | Consider from about 50 if lifetime risk is 5% or more [@Hanson 2023] |
-| BRIP1 | Consider from about 50 if lifetime risk is 5% or more. Many carriers without a family history fall below this: about 47% in the CanRisk model [@Hanson 2023] |
+| RAD51C, RAD51D | Consider from about 50 if lifetime risk is 5% or more [@UKCGG RAD51C][@UKCGG RAD51D][@Hanson 2023] |
+| BRIP1 | Consider at 50, or earlier after individual assessment [@UKCGG BRIP1]. The UK consensus applies this to a lifetime risk of 5% or more. Many carriers without a family history fall below this: about 47% in the CanRisk model [@Hanson 2023] |
 | Strong family history | Individual assessment for earlier surgery, usually not before 45 |
 | NICE NG241 | Uses 45 for all three genes, if lifetime risk is 5% or more [@NICE NG241] |
 Aim to recontact women near 50 to discuss it. After surgery before the natural menopause, offer hormone replacement unless there is a reason not to. Tube removal first, with ovaries later, is being studied in the PROTECTOR trial and is not standard care.
@@ -11859,6 +11868,9 @@ Ovacome, Target Ovarian Cancer, The Eve Appeal.
 - [Breast Cancer Association Consortium 2021: risk genes in 113,000 women](https://doi.org/10.1056/NEJMoa1913948)
 - [Kuchenbaecker 2017: cancer risks in BRCA1 and BRCA2 carriers](https://doi.org/10.1001/jama.2017.7112)
 - [NICE NG241: ovarian cancer risk](https://www.nice.org.uk/guidance/ng241)
+- [UKCGG RAD51C guideline, 2022](https://www.ukcgg.org/media/12647/ukcgg_rad51c_guideline_v1_13122022.pdf)
+- [UKCGG RAD51D guideline, 2022](https://www.ukcgg.org/media/12648/ukcgg_rad51d_guideline_v1_13122022.pdf)
+- [UKCGG BRIP1 guideline, 2023](https://www.ukcgg.org/media/12630/ukcgg_brip1_guideline_v2_31032023.pdf)
 ## F
 2026-12-28
 @hereditary-diffuse-gastric-cancer

@@ -60,7 +60,7 @@ const TOPICS = [
       ['Pathology', 'BRCA1 tumours are often triple negative. BRCA2 tumours are more often oestrogen receptor positive.'],
       ['Who to test', 'R208 covers breast cancer under 40, triple negative under 60, bilateral with onset under 60, any male breast cancer, and a CanRisk score of 10% or more. With Ashkenazi Jewish ancestry, or a grandparent from Westray or Whalsay, breast cancer at any age is enough.'],
       ['Breast screening', 'BRCA1, BRCA2 and PALB2 carriers join the NHS very high risk programme: annual MRI from 25, with mammography added from 40.'],
-      ['Ovarian surgery', 'UKCGG: discuss once family is complete. Not before 35 to 40 for BRCA1, or 40 to 45 for BRCA2. For PALB2, RAD51C, RAD51D and BRIP1, consider from 50 if lifetime risk is 5% or more.'],
+      ['Ovarian surgery', 'UKCGG: discuss once family is complete. Not before 35 to 40 for BRCA1, or 40 to 45 for BRCA2. For RAD51C, RAD51D and PALB2, consider from 50 if lifetime risk is 5% or more. For BRIP1, consider at 50.'],
       ['Ovarian screening', 'UKCGG does not recommend it. Surgery is the effective way to lower risk.'],
       ['Moderate-risk genes', 'For most ATM and CHEK2 carriers, screening follows a personalised CanRisk estimate, not the gene result alone.']
     ],
