@@ -797,6 +797,17 @@ light chains = parts of antibodies. Raised levels of one kind can cause AL amylo
 sympathetic denervation = an operation that cuts nerves to the heart on the left side to reduce dangerous rhythms.
 pyrophosphate = a natural substance in blood that stops calcium settling in soft tissue.
 anti-VEGF = eye injections that block the growth of new leaking blood vessels.
+chylomicron; chylomicrons = large particles that carry fat from food into the blood after a meal.
+eruptive xanthoma; eruptive xanthomas = crops of small yellow spots caused by very high triglycerides.
+plant sterols = fats from plants that resemble cholesterol. They build up in sitosterolaemia.
+likelihood ratio = how much a result changes the chance of a disease. A value of 1 changes nothing.
+porphobilinogen; PBG = a haem building block that rises in urine during an attack of acute porphyria.
+porphyrins = coloured building blocks of haem. They react with light and can damage skin.
+haem arginate = a drip of haem that calms the liver enzyme behind acute porphyria attacks.
+protoporphyrin = the last building block of haem. It builds up in erythropoietic protoporphyria.
+psychosine = a toxic fat that kills myelin-making cells in Krabbe disease.
+corticospinal tracts = the nerve pathways that carry movement signals from brain to spinal cord.
+xanthine stones = kidney stones that can form when allopurinol lowers urate too far.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

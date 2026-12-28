@@ -4916,7 +4916,7 @@ E Small yellow spots on buttocks and elbows, creamy retinal vessels, liver, sple
 I Fasting triglycerides, HbA1c, thyroid, kidney. • R324. • ApoB low in familial disease. • LPL activity in special laboratories.
 D Partial lipodystrophy, uncontrolled diabetes, alcohol, glycogen storage disease type I, dysbetalipoproteinaemia, glycerol kinase deficiency (falsely high).
 N Main danger is pancreatitis, above about 10 to 20 mmol/l. Heart risk is lower than in other high lipid states.
-M Fat under 10 to 15% of energy, medium-chain oil, no alcohol. • Volanesorsen or newer APOC3 drugs by NICE criteria. • Fibrates and omega-3 in polygenic disease. • Emergency plan.
+M Fat under 10 to 15% of energy, medium-chain oil, no alcohol. • Olezarsen or volanesorsen for confirmed familial disease by NICE criteria. • Fibrates and omega-3 in polygenic disease. • Emergency plan.
 G Familial: 1 in 4. Polygenic: relatives at raised risk; offer lipid tests.
 P Triglycerides rise 2 to 4 times: specialist diet care and plasma exchange if needed.
 S HEART UK, LPLD Alliance.
@@ -4958,14 +4958,14 @@ P CVS by variant. PGT available.
 S Contact, Metabolic Support UK.
 
 @acute-intermittent-porphyria
-B Half-normal HMBS enzyme matters only when the liver’s ALAS1 is induced. About 1 in 2,000 Europeans carry a variant; under 1 in 100 of them have attacks. Active disease affects about 1 in 100,000.
+B Half-normal HMBS enzyme matters only when the liver’s ALAS1 is induced. About 1 in 1,000 Europeans carry a variant; about 1 in 100 of them have attacks. Active disease affects about 1 in 100,000.
 H Severe belly pain for days, constipation, vomiting, dark urine, weakness, anxiety, seizures; mostly women at 20 to 40, before periods. • New drugs, fasting, alcohol.
 E Fast heart, high blood pressure, soft belly, weakness, reflexes, confusion. No skin signs.
 I Random urine porphobilinogen (over 10 times normal) in an attack. • Sodium. • Plasma scan and faecal porphyrins separate types. • R169.
 D Variegate porphyria and coproporphyria (skin signs), appendicitis, Guillain-Barré, lead, FMF, endometriosis, tyrosinaemia.
 N Most have one or a few attacks. A few have frequent attacks. Long term: high blood pressure, kidney disease, liver cancer (raised over 50 to 60).
 M Haem arginate, opioids, glucose, safe anti-sickness drugs. • Givosiran for recurrent attacks by NICE criteria. • Safe drug list (UKPMIS). • Yearly kidney, blood pressure; liver ultrasound every 6 to 12 months over 50.
-G Autosomal dominant, 1 in 2, low penetrance (higher in families with attacks, about 10 to 20%). Test relatives, usually from adolescence, before puberty risks. Two copies: severe childhood disease.
+G Autosomal dominant, 1 in 2, low penetrance (higher in families with attacks, about 23% in France). Test relatives, usually from adolescence, before puberty risks. Two copies: severe childhood disease.
 P Most pregnancies go well. Avoid fasting and metoclopramide by advice; haem arginate can be used.
 S British Porphyria Association.
 
@@ -4985,7 +4985,7 @@ S British Porphyria Association.
 B Low FECH activity lets protoporphyrin build up in red cells. Disease needs one severe variant plus the common intronic c.315-48T>C on the other copy. ALAS2 gain of function causes about 2 to 10%. It affects about 1 in 100,000 or more.
 H Child who screams in the sun, wants cold water, no blisters; delay in diagnosis averages over 10 years. • Gallstones.
 E Swelling, waxy thick skin on knuckles, small scars on nose. Often normal.
-I Red cell protoporphyrin (tube protected from light). • R168; R237 for ALAS2. • Liver tests, blood count, iron, vitamin D.
+I Red cell protoporphyrin (tube protected from light). • R168 (covers FECH and ALAS2). • Liver tests, blood count, iron, vitamin D.
 D Sun allergy, solar urticaria, contact dermatitis, angioedema.
 N Lifelong pain. Mild anaemia. Liver failure in about 1 to 5%. 
 M Clothing, visible light sunscreens (titanium or zinc), window film. • Vitamin D. • Afamelanotide is licensed for adults, but NICE does not recommend it. • Yearly liver tests; special theatre lights in transplant.

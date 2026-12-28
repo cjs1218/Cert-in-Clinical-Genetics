@@ -46284,4 +46284,1069 @@ Association for Creatine Deficiencies. Unique. Metabolic Support UK.
 - [Khaikin 2018: treatment registry](https://doi.org/10.1016/j.ejpn.2018.02.007)
 - [van de Kamp 2013: 101 males](https://doi.org/10.1136/jmedgenet-2013-101658)
 - [Wojcik 2022: New York screening](https://doi.org/10.1016/j.ymgme.2022.01.101)
+
+@severe-hypertriglyceridaemia
+## K
+- Triglycerides over 10 mmol/L mean fat-laden particles (chylomicrons) in fasting blood. The danger is pancreatitis.
+- Two groups: rare recessive familial chylomicronaemia syndrome (FCS), and common multifactorial disease.
+- FCS clues: young, slim, never below 10 mmol/L, no response to fibrates, repeated pancreatitis.
+- Multifactorial clues: adult, overweight or diabetic, alcohol or a drug, levels that swing.
+- R324 needs fasting triglycerides above 20 mmol/L, with secondary causes excluded.
+- A gene result now opens treatment: olezarsen and volanesorsen need a confirmed genetic diagnosis.
+- Belly pain with milky blood is pancreatitis until shown otherwise.
+## B
+Lipoprotein lipase (LPL) sits on the wall of small vessels in muscle and fat, and clears fat from the blood after meals. If it or one of its helpers is missing, chylomicrons stay and blood turns milky. FCS affects about 1 to 2 people in a million. Multifactorial chylomicronaemia is many times more common, at about 1 in 600: a mix of common variants, sometimes one faulty LPL copy, and a trigger such as diabetes. Both groups can have pancreatitis, but it is more frequent in FCS.
+## T
+### The LPL team
+| Gene | Job | Note |
+| LPL | The enzyme | Most FCS |
+| APOC2 | Switches it on | Plasma infusion can help |
+| APOA5 | Steadies it | Variable |
+| GPIHBP1 | Carries and holds it | Severe in children |
+| LMF1 | Folds it | Rare |
+| GPD1 | Liver fat in infants | Often settles |
+### How new drugs work
+The liver makes apoC-III, a brake on fat clearance that works even without LPL. Olezarsen, volanesorsen and plozasiran cut its production.
+### Antibodies
+A few adults make antibodies against GPIHBP1 or LPL. Think of this in late onset with autoimmune disease and no variants.
+## H
+- Age at first high result. Highest and lowest values ever.
+- Attacks of belly pain; hospital stays; intensive care; diabetes after pancreatitis.
+- Colic or poor growth as a baby.
+- Alcohol, weight, diabetes, thyroid, kidney disease.
+- Drugs: oestrogen, retinoids, steroids, thiazides, beta blockers, ciclosporin, some HIV and antipsychotic drugs.
+- Pregnancy: lipids and pancreatitis.
+- Fear of eating, missed school or work, low mood.
+- Related parents; siblings with pancreatitis.
+## E
+| Look for | How | Suggests |
+| Buttocks, elbows, back | Crops of small yellow spots | Eruptive xanthomas |
+| Retina | Pale, creamy vessels | Over about 30 to 40 mmol/L |
+| Belly | Tender; liver, spleen | Pancreatitis, fat storage |
+| Limbs, face | Loss of fat, big muscles | Lipodystrophy |
+| Neck, armpits | Dark velvety skin | Insulin resistance |
+| Palms | Orange creases | APOE type III |
+| Build | Slim | Favours FCS |
+## I
+- Fasting lipids, at least twice. ApoB: low or normal in FCS, raised in multifactorial disease.
+- Leave the tube in the fridge overnight: a cream layer on top is chylomicrons.
+- HbA1c, thyroid, kidney, liver, urine protein, pregnancy test.
+- Amylase can read falsely low and sodium can read low in milky blood. Tell the laboratory.
+- Ultrasound of liver, spleen and gallbladder.
+### FCS score
+It adds points for repeated values over 10 mmol/L, early onset, pancreatitis, no secondary cause and no response to drugs. In the original study, 10 points or more had a sensitivity of 88% and a specificity of 85%.
+### NHS tests
+- R324: fasting triglycerides over 20 mmol/L, after excluding causes such as alcohol and uncontrolled diabetes.
+- R158 if fat loss and severe insulin resistance suggest lipodystrophy.
+- Two variants must be on different copies: test the parents.
+## V
+| Picture | Think of |
+| Slim girl of 9, pancreatitis twice, 35 mmol/L | FCS |
+| Man of 45, obese, alcohol, 24 mmol/L | Multifactorial |
+| Woman of 28 weeks, pancreatitis, 60 mmol/L | FCS or multifactorial, unmasked |
+| Muscular woman, no leg fat, diabetes, 18 mmol/L | Partial lipodystrophy |
+| Baby, low glucose, big liver, lactate high | Glycogen storage type I |
+| Cholesterol and triglycerides both 9, palm creases | APOE type III |
+| Woman of 50 with lupus, new and severe | GPIHBP1 antibodies |
+| Boy, high result but clear serum | Glycerol kinase deficiency |
+## X
+### Sum 1: how far does the score help?
+In a lipid clinic, say 1 in 20 people with severe levels has FCS. Of 100: 5 have it and about 4 score 10 or more. Of the 95 without it, 15%, about 14, also score that high. So about 1 in 4 high scorers has FCS. Gene testing is still needed.
+### Sum 2: next child
+FCS: 1 in 4. A child of an affected person: carriers are about 1 in 500, so 1/500 × 1/2 = 1 in 1,000.
+### Sum 3: relatives in multifactorial disease
+No simple figure. Offer first-degree relatives a fasting lipid test. Many have moderately raised levels.
+### Sum 4: does treatment prevent pancreatitis?
+In the olezarsen trial, 11 attacks occurred in 23 people on placebo over a year, against 2 in 43 on the drug.
+## D
+- Uncontrolled diabetes, alcohol, kidney disease, low thyroid.
+- Lipodystrophy.
+- Dysbetalipoproteinaemia.
+- Glycogen storage disease type I.
+- Glycerol kinase deficiency: free glycerol is measured as triglyceride, and the serum is clear.
+- Other causes of recurrent pancreatitis: gallstones, PRSS1, SPINK1, CFTR, high calcium.
+## N
+Pancreatitis can kill, or lead to diabetes and long-term pain. Risk climbs above 10 mmol/L and is high above 20. Heart disease risk is lower than in FH for FCS, but clearly raised in multifactorial disease. Diet is hard, and quality of life is often poor. The outlook should improve with apoC-III drugs.
+## M
+- Diet is the base: fat below about 10 to 15% of energy, no alcohol, few sugars. Medium-chain oil for calories. Essential fatty acids and vitamins A, D, E, K.
+- Specialist dietitian and psychologist.
+- Stop drugs that raise triglycerides.
+- Multifactorial: weight, glucose control, fibrate, omega-3, statin for heart risk.
+- FCS: fibrates seldom help.
+- Olezarsen: monthly injection. NICE supports it (October 2026) in adults with genetically confirmed FCS when diet and usual drugs are not enough.
+- Volanesorsen: weekly injection, NICE 2020, for high pancreatitis risk. Low platelets are common, so regular counts are essential.
+- Plozasiran: given every three months. Triglycerides fell by 80% in its trial. Check its current NICE status.
+- Pancreatitis: hospital, nil by mouth, fluids; insulin if glucose is high; plasma exchange in some centres.
+- Carry an emergency letter.
+## G
+- “Your blood cannot clear fat after a meal. This is not caused by overeating.”
+- Many people with FCS were accused of drinking. Put the true cause in the notes.
+- For multifactorial disease, explain that genes load the dice and that changes really work.
+- Children: school meals, parties and trips need a plan, not a ban.
+- Siblings: test triglycerides early, before the first attack.
+## P
+- Triglycerides rise two to four times by the third trimester. Pancreatitis threatens mother and baby.
+- Before conception: diet, stop fibrates, statins and apoC-III drugs with specialist advice.
+- Very low fat diet with fat-soluble vitamins and essential fats; monthly levels; plasma exchange if needed.
+- Avoid oestrogen-containing contraception.
+## Q
+? Which enzyme fails in FCS?
+= Lipoprotein lipase, or one of its helpers.
+? What level is needed for R324?
+= Fasting triglycerides above 20 mmol/L, with secondary causes excluded.
+? Why do fibrates fail in FCS?
+= They work mainly by raising LPL activity, which is missing.
+? What is the main side effect of volanesorsen?
+= Low platelets.
+? High triglycerides but clear serum?
+= Glycerol kinase deficiency.
+## W
+- Severe belly pain: emergency department, and say “possible high triglyceride pancreatitis”.
+- Pregnancy with levels over 10 mmol/L: urgent joint care.
+- Bleeding or bruising on volanesorsen: same-day platelet count.
+- Never start oestrogen or a retinoid without a lipid check.
+## S
+HEART UK. LPLD Alliance. Pancreatic support through Guts UK.
+## R
+- [GeneReviews: lipoprotein lipase deficiency](https://www.ncbi.nlm.nih.gov/books/NBK1308/)
+- [Moulin 2018: FCS score](https://doi.org/10.1016/j.atherosclerosis.2018.06.814)
+- [Stroes 2024: olezarsen](https://doi.org/10.1056/NEJMoa2400201)
+- [Witztum 2019: volanesorsen](https://doi.org/10.1056/NEJMoa1715944)
+- [Watts 2025: plozasiran](https://doi.org/10.1056/NEJMoa2409368)
+- [NICE TA1203: olezarsen](https://www.nice.org.uk/guidance/ta1203)
+
+
+@other-lipoprotein-disorders
+## K
+- Six rare disorders with one shared clue: the lipid result does not fit the patient.
+- Very low LDL with fatty stools: abetalipoproteinaemia (ABL). High-dose vitamin E prevents blindness and ataxia.
+- Child with tendon lumps whose parents have normal cholesterol: think of sitosterolaemia, not only FH.
+- Cholesterol and triglycerides equally high with orange palm creases: APOE type III.
+- Slim child with a fatty liver and low HDL: lysosomal acid lipase (LAL) deficiency.
+- Almost no HDL: Tangier disease (orange tonsils) or LCAT deficiency (cloudy corneas, kidney).
+- Most are treatable once named.
+## B
+Fats travel in blood wrapped in protein. ApoB carries LDL and chylomicrons, apoA-I carries HDL, and apoE helps the liver to take up leftovers (remnants). Each disorder breaks one step. APOE type III is not rare, at about 1 in 250 to 1 in 800 people, but is often missed. The others each affect fewer than about 1 in 100,000 people, although sitosterolaemia and LAL deficiency are probably underdiagnosed.
+## T
+### Six disorders
+| Disorder | Gene | Lipids |
+| No beta (ABL) | MTTP | LDL and apoB absent |
+| Low beta | APOB | LDL low; two copies as above |
+| Sitosterolaemia | ABCG5, ABCG8 | High cholesterol, plant sterols |
+| Type III | APOE | Both high, remnants |
+| LAL deficiency | LIPA | LDL high, HDL low |
+| Tangier; LCAT | ABCA1; LCAT | HDL near zero |
+### More on APOE
+E2/E2 is found in about 1 in 150 people. Only about 15% of them get type III disease, and they need a second hit such as weight gain, diabetes, low thyroid or menopause. About 10% of cases are dominant, from rare APOE variants. E2 does not raise Alzheimer risk; E4 does. Do not report E4 by accident: say in advance what will be shared.
+### Not to be confused
+PCSK9 loss and one APOB copy also give low LDL. Such people are well, and have less heart disease. One APOB copy can cause fatty liver.
+## H
+- Stools: pale, oily, foul. Growth. Fat intolerance.
+- Night vision, unsteady walk, clumsiness.
+- Heart attack, angina or leg pain in the family, and age.
+- Gallstones, fatty liver, cirrhosis without alcohol.
+- Anaemia, bruising, large spleen.
+- Joint pains, tendon lumps.
+- Diet: plant sterol spreads can worsen sitosterolaemia.
+- Related parents.
+## E
+| Look for | How | Suggests |
+| Tendons, heels, elbows | Lumps, in childhood | Plant sterols, FH |
+| Palms | Yellow-orange creases | Type III |
+| Tonsils | Large, orange-yellow | Tangier |
+| Corneas | Hazy, ring | LCAT; Tangier |
+| Reflexes, balance | Lost reflexes, sway | Low vitamin E |
+| Retina | Pigment change | ABL |
+| Liver, spleen | Large | LAL deficiency |
+| Feet, hands | Loss of pain sense | Tangier neuropathy |
+## I
+- Full lipids with apoB, apoA-I and lipoprotein(a).
+- Blood film: spiky red cells (acanthocytes) in abetalipoproteinaemia; mouth-shaped cells and large platelets in sitosterolaemia; target cells in LCAT deficiency.
+- Vitamins A, D, E and clotting.
+- Plant sterols by a special laboratory. Routine cholesterol tests cannot tell them apart.
+- LAL enzyme on a dried blood spot.
+- Total cholesterol high with apoB low for it: think of type III.
+- Liver scan for fat and stiffness. Urine protein in LCAT.
+### NHS tests
+- R323: raised sitosterol with xanthomas before 30.
+- R325: LAL deficiency already shown by enzyme test.
+- R134 includes APOE in the FH panel, if FH criteria are met.
+- R98 for the rest when biochemistry points to a gene. R54 or R55 if ataxia leads.
+- R195 or R257 can find LCAT when kidney disease leads and their criteria are met.
+## V
+| Picture | Think of |
+| Baby, oily stools, no LDL, spiky cells | MTTP |
+| Boy of 7, cholesterol 12, parents normal | ABCG5 or ABCG8 |
+| Same boy, falls to 5 on diet alone | Sitosterolaemia |
+| Man of 50, both lipids 9, palm creases | APOE E2/E2 |
+| Girl of 10, slim, fatty liver, LDL 6, HDL 0.7 | LIPA |
+| Baby of 6 weeks, big belly, calcified adrenals | Wolman disease |
+| Woman, HDL 0.1, orange tonsils | Tangier |
+| Hazy corneas, protein in urine, HDL 0.2 | LCAT |
+## X
+### Sum 1: how common is type III?
+E2 makes up about 8% of APOE copies in Europeans. E2/E2: 0.08 × 0.08 = 0.64%, or 1 in 156. Of these, 15% become ill: about 1 in 1,000 people.
+### Sum 2: child of a person with E2/E2
+The child always gets one E2. Chance of a second from an untested partner: 8%. Chance of disease: 0.08 × 0.15 = about 1%.
+### Sum 3: recessive disorders
+1 in 4 for siblings. All siblings of a child with sitosterolaemia, abetalipoproteinaemia or LAL deficiency should be tested now, as treatment works best early.
+## D
+- FH, above all in a child with xanthomas.
+- Coeliac disease, cystic fibrosis, pancreatic failure.
+- Friedreich ataxia; vitamin E deficiency from TTPA.
+- Ordinary fatty liver with obesity; Wilson disease.
+- Low HDL from high triglycerides, anabolic steroids or severe illness.
+- Myeloma protein interfering with the HDL test.
+- Low LDL from cancer, liver disease or overactive thyroid.
+## N
+- Abetalipoproteinaemia: without vitamins, sight and walking fail by the second or third decade. With them from infancy, many stay well.
+- Sitosterolaemia: heart attacks in children have been reported. Good response to treatment.
+- Type III: early heart and leg artery disease; responds very well to treatment.
+- LAL deficiency: Wolman disease was fatal within the first year. The later form leads to cirrhosis; 10 of 32 biopsied trial patients already had it.
+- LCAT: kidney failure, usually in mid-life.
+## M
+- Abetalipoproteinaemia: low-fat diet, essential fats, high-dose vitamin E, with A, D and K by level. Yearly eyes, nerves and liver.
+- Sitosterolaemia: ezetimibe, low plant sterol and shellfish diet, bile resin. Avoid sterol or stanol spreads. Statins do little.
+- Type III: weight, glucose, thyroid; statin, with a fibrate if needed.
+- LAL deficiency: sebelipase alfa enzyme infusions. In a trial of 66 people, liver tests became normal in 31% against 7% on placebo. NICE supports it for Wolman disease (2024) by its criteria. Treat babies as an emergency.
+- LCAT: kidney protection, transplant. Tangier: treat heart risk, foot care.
+- High lipoprotein(a): lower every other risk.
+## G
+- “Your body handles this fat differently. The usual cholesterol advice may be wrong for you.” Plant sterol spreads are the clearest example.
+- Parents of a child with sitosterolaemia may have been told that the diet was poor. Correct it.
+- One low LDL copy is good news. Say so.
+- APOE: explain before testing that the same gene can show Alzheimer risk.
+- Link families with a metabolic centre and a dietitian who knows the condition.
+## P
+- Vitamin A in excess harms the fetus. In abetalipoproteinaemia, halve the dose and check levels, but do not stop.
+- Statins, fibrates and ezetimibe: stop or review before conception.
+- Type III: lipids can rise steeply. Watch for pancreatitis.
+- Prenatal testing is possible for the severe recessive disorders, mainly Wolman disease.
+## Q
+? Which vitamin prevents ataxia in MTTP disease?
+= Vitamin E.
+? High cholesterol in a child that falls sharply on diet?
+= Sitosterolaemia.
+? What share of people with E2/E2 get type III?
+= About 15%.
+? Which enzyme test explains a fatty liver in a slim child?
+= Lysosomal acid lipase.
+? Which disorder gives orange tonsils?
+= Tangier disease (ABCA1).
+## W
+- Baby with vomiting, large liver and adrenal calcium: urgent LAL enzyme.
+- Chest pain in a child with xanthomas: emergency.
+- Bleeding with fat malabsorption: give vitamin K.
+- Do not start high-dose vitamin A in pregnancy.
+## S
+HEART UK. Metabolic Support UK. LAL Solace.
+## R
+- [GeneReviews: abetalipoproteinaemia](https://www.ncbi.nlm.nih.gov/books/NBK532447/)
+- [GeneReviews: sitosterolaemia](https://www.ncbi.nlm.nih.gov/books/NBK131810/)
+- [Koopal 2017: type III](https://doi.org/10.1097/MED.0000000000000316)
+- [Burton 2015: sebelipase alfa](https://doi.org/10.1056/NEJMoa1501365)
+- [NICE HST30: Wolman disease](https://www.nice.org.uk/guidance/hst30)
+
+
+@myoadenylate-deaminase-deficiency
+## K
+- A common gene variant in search of a disease. Most people with two copies are well.
+- About 1 in 5 Europeans carry c.133C>T in AMPD1 (older name c.34C>T, p.Gln12Ter), and 1 to 2 in 100 have two copies.
+- In a study of 401 people, the variant was as common in healthy blood donors as in patients with muscle pain.
+- Finding it does not explain cramps. Keep looking.
+- AMPD1 is not on any NHS panel that we checked, and it should not be requested.
+- The real exam question is how to interpret a common “pathogenic” result.
+- Dark urine or a CK over 20,000 needs a proper search for another cause.
+## B
+When muscle works hard, it burns ATP down to AMP. The enzyme AMP deaminase (AMPD1) turns AMP into IMP and ammonia, and helps to keep the energy balance. Loss of the enzyme was first linked with cramps in 1978, because it was found in muscle biopsies from people with symptoms. Later work showed the same finding in 1 to 2% of everyone. A link was made because only people with symptoms had a biopsy. This is ascertainment bias, and it is a useful lesson for genome results today.
+## T
+### The variant
+| Feature | Detail |
+| Common change | c.133C>T, p.Gln45Ter |
+| Older name | c.34C>T, p.Gln12Ter |
+| Copies in Europeans | About 13 in 100 |
+| In East Asia | Very rare |
+| Effect | Skips an exon; little enzyme |
+### Why is it tolerated?
+Muscle has other ways to rebuild ATP. On exercise bikes, three people with no enzyme lasted as long as others, and their energy stores fell no further. In a sprint test, mean power was about 10% lower. More adenosine may even improve blood flow.
+### Primary and “acquired”
+An acquired form was proposed, in which another muscle disease lowers the enzyme. The 2008 study found no evidence for it.
+## H
+Take a full muscle history as if you had not seen the result.
+- What brings on pain: sprinting or lifting (glycogen), or long walks, fasting, cold, fever (fat burning)?
+- Does it ease after some minutes (second wind)? That is McArdle disease.
+- Stiffness that improves with use: myotonia.
+- Dark urine, kidney injury, hospital stays.
+- Weakness between attacks. Trouble with stairs.
+- Drugs: statins, steroids, alcohol. Vitamin D, thyroid.
+- Sleep, mood, widespread pain, fatigue.
+- Reaction to an anaesthetic in the family.
+- Family: early weakness, pacemakers, sudden death.
+## E
+Normal in people with this variant alone. Look for anything else.
+| Look for | How | Suggests |
+| Power | Rise from floor, heels, toes | Dystrophy if weak |
+| Calves | Large, firm | Dystrophin, LGMD |
+| Grip | Slow release | Myotonia |
+| Muscle ripples | Tap the muscle | Caveolin-3 |
+| Eyelids, eyes | Droop, limited movement | Mitochondrial |
+| Shoulder blades | Winging | FSHD, LGMD |
+| Tender points | Widespread | Fibromyalgia |
+## I
+- CK at rest, twice, a week after hard exercise. Slightly raised values are common in fit and in Black people.
+- Thyroid, calcium, vitamin D, kidney, liver.
+- Acylcarnitines and urine organic acids if fasting or fever is a trigger.
+- Forearm exercise test: normal rise in lactate with no rise in ammonia shows AMPD1 loss. A flat lactate shows McArdle disease. The second is the one that matters.
+- Muscle scan or biopsy if weak or CK stays high.
+### NHS tests
+- R419: CK over 20,000, unless after one bout of unusual exercise that needed no admission. A second episode should prompt testing.
+- R82 if there is limb girdle weakness; R381 for other rare muscle disease.
+- R371 for malignant hyperthermia risk by its own criteria.
+- None of these is a test for AMPD1.
+## V
+| Picture | Think of |
+| Runner, cramps, CK 300, AMPD1 two copies | Chance finding |
+| Pain in first minutes, then second wind | McArdle disease |
+| Dark urine after a long walk while fasting | CPT2 |
+| Dark urine after heat and exercise, muscular build | RYR1 |
+| Man of 30, big calves, CK 3,000 | Dystrophin |
+| Stiff hands in the cold | Myotonia, SCN4A |
+| Pain began on a statin | Statin effect; test CK |
+| Poor sleep, widespread pain, CK normal | Fibromyalgia |
+## X
+### Sum 1: how common are two copies?
+If 13% of gene copies carry the variant: 0.13 × 0.13 = 1.7%, about 1 person in 60. In the UK, that is over a million people. Very few seek help.
+### Sum 2: carriers
+2 × 0.13 × 0.87 = 23%, almost 1 in 4.
+### Sum 3: Bayes
+If two copies are found in 1.7% of people with cramps and in 1.7% of people without, the likelihood ratio is 1. The result leaves the chance of a muscle disease just where it was.
+### Sum 4: can it be disease-causing under the rules?
+For a rare disease, an allele frequency of 13% is stand-alone evidence of benign impact. Older databases may still list it as pathogenic. The label is about the enzyme, not the patient.
+## D
+- McArdle disease and other glycogen disorders.
+- CPT2, VLCAD, LPIN1.
+- RYR1 and CACNA1S.
+- Dystrophin (including carriers), ANO5, FKRP.
+- Myotonia congenita, paramyotonia.
+- Mitochondrial disease.
+- Low thyroid, low vitamin D, statins, alcohol.
+- Fibromyalgia, long-term fatigue after infection, depression.
+## N
+Benign. No shortened life, no progress to weakness, no heart muscle disease shown. Some studies suggested a better outlook in heart failure for carriers, but results conflict and do not guide care.
+## M
+- Remove the label from the problem list, or add “common variant, not a cause of symptoms”.
+- Investigate the symptoms on their merits, once and well.
+- Graded exercise, physiotherapy, sleep, pain service.
+- Review statins: change or lower rather than ban.
+- No special anaesthetic plan for AMPD1. If there was a past reaction or high CK, follow the malignant hyperthermia path.
+- Ribose and creatine have been tried. There is no good evidence, and high sugar doses can upset the gut or glucose.
+## G
+- “We found a variation that 1 in 60 people share. It does not explain your pain, so I do not want us to stop looking because of it.”
+- Some people have lived with this diagnosis for years. Losing it can hurt. Acknowledge that the pain is real.
+- Explain why medicine changed its mind: we now know how common it is.
+- Do not test children or siblings.
+- Private and direct-to-consumer reports often mention it. Offer the same short explanation.
+## P
+No effect on fertility, pregnancy or birth. No prenatal testing. No special pain relief is needed in labour.
+## Q
+? How common are two copies in Europeans?
+= About 1 in 60.
+? What does the forearm test show?
+= Lactate rises but ammonia does not.
+? Why was it first thought to cause disease?
+= Only people with symptoms had biopsies: ascertainment bias.
+? What likelihood ratio does the result carry?
+= About 1, so it changes nothing.
+? Which NHS code fits a CK over 20,000?
+= R419.
+## W
+- Dark urine, severe swelling or weakness: same-day care for rhabdomyolysis.
+- CK persistently over about 1,000, or true weakness: neuromuscular referral.
+- Do not close a muscle case because of an AMPD1 report.
+## S
+Muscular Dystrophy UK for general muscle advice.
+## R
+- [Hanisch 2008: unlikely to be of clinical relevance](https://doi.org/10.1007/s00415-008-0530-6)
+- [Tarnopolsky 2001: exercise in people without the enzyme](https://doi.org/10.1111/j.1469-7793.2001.t01-1-00881.x)
+- [Norman 2008: sprint exercise](https://doi.org/10.1007/s00421-008-0683-0)
+
+
+@lesch-nyhan-syndrome
+## K
+- HPRT1 deficiency, X-linked. Boys have high urate, a severe movement disorder, and compulsive self-injury that they do not want.
+- First clue in many: orange “sand” in the nappy, then floppiness and missed milestones at 3 to 6 months.
+- Allopurinol protects the kidneys and joints. It does not help the brain.
+- Milder variants exist: gout and stones alone, or with clumsiness. None of 46 such patients injured himself.
+- Understanding is better than it looks. Speak to him, not over him.
+- Many are first labelled as cerebral palsy.
+- Mothers of a single affected boy are often carriers.
+## B
+HPRT recycles used purines. Without it, purines are broken down to urate instead, and new ones are made in excess. The brain depends on recycling, and the dopamine system in the basal ganglia fails to develop normally, although the scan looks almost normal. The condition affects about 1 in 380,000. William Nyhan and his student Michael Lesch described two brothers in 1964. It was one of the first metabolic causes of a behaviour to be found.
+## T
+### The spectrum
+| Enzyme left | Name | Picture |
+| Under 1.5% | Lesch-Nyhan disease | All features |
+| 1.5 to 8% | Neurological variant | Movement, no self-injury |
+| Over 8% | Kelley-Seegmiller | Gout and stones |
+### Variants in the gene
+More than 600 are known, spread through the gene. Loss-of-function changes give the full disease. Missense changes with some activity give milder forms. Exceptions occur, so the enzyme in live cells is more helpful than the variant alone.
+### The mild end
+In 46 people with variant forms, 91% had movement signs, from slight clumsiness to disabling dystonia, and 67% had some learning effect, never severe.
+## H
+- Nappies: orange or pink crystals.
+- Milestones: head control, sitting. When was delay first noticed?
+- Age when posturing and jerks began (often before 12 months).
+- Biting of lips or fingers: age, triggers, what helps. Does he ask to be restrained?
+- Behaviours opposite to his wishes: swearing, pushing away people he likes.
+- Vomiting, swallowing, weight.
+- Kidney stones, blood in urine, infections.
+- Mother’s side: early gout, stones, kidney failure, “cerebral palsy” in boys.
+## E
+| Look for | How | Suggests |
+| Tone | Floppy trunk, stiff on action | Dystonia |
+| Movements | Twisting, flinging | Dystonia, chorea |
+| Lips, fingers, tongue | Tissue loss, scars | Self-injury |
+| Teeth | Position, wear | Plan with the dentist |
+| Ears, joints | Chalky lumps | Tophi |
+| Belly | Kidney size, stones | Urate disease |
+| Growth | Weight, testes | Often small |
+| Understanding | Eye pointing, humour | Better than expected |
+## I
+- Urine urate to creatinine ratio, with age ranges. Blood urate can be normal in infants, as their kidneys clear it well.
+- Kidney function and ultrasound. Urate stones do not show on plain X-ray.
+- Blood count: large red cells are common.
+- HPRT activity in red cells or, better, live cells.
+- MRI: normal or mild loss of volume.
+### NHS tests
+- R98: when the enzyme or urate pattern points to HPRT1.
+- R57: childhood dystonia or chorea with a likely single gene cause.
+- R27: delay with features that suggest a single gene.
+- R256: stones or calcium deposits in the kidney, by its criteria.
+- Mother and female relatives: DNA test only. Enzyme levels in blood can look normal, as cells with the working copy take over.
+## V
+| Picture | Think of |
+| Boy of 8 months, floppy, orange crystals | HPRT1 |
+| Boy of 3, dystonia, bitten lips, bright eyes | HPRT1, full form |
+| Man of 22, gout, uncle the same | HPRT1, mild form |
+| Teenage boy, gout, deaf | PRPS1 overactivity |
+| Young woman, gout, small kidneys | UMOD |
+| Bitten fingers, no pain sense, no sweat | NTRK1 |
+| Large-scale self-injury, joined eyebrows | Cornelia de Lange |
+| Dystonia after a febrile crisis, large head | GA1 |
+## X
+### Sum 1: mother of one affected boy
+Affected males very rarely have children. In that setting, about 1 in 3 boys has a new variant, so she is a carrier with a chance of about 2 in 3. Next son: 2/3 × 1/2 = 1 in 3.
+### Sum 2: she then has two healthy sons
+Carrier: 2/3 × 1/4 = 1/6. Not a carrier: 1/3 × 1 = 1/3. Risk that she is a carrier: 1/6 ÷ (1/6 + 1/3) = 1 in 3.
+### Sum 3: she tests negative
+Low but not zero risk from germline mosaicism. Offer prenatal testing.
+### Sum 4: affected man with the mild form
+All his daughters are carriers. None of his sons is affected.
+## D
+- Dyskinetic cerebral palsy: normal urate.
+- Glutaric aciduria type 1, kernicterus, mitochondrial disease.
+- Dopamine synthesis disorders.
+- PRPS1 overactivity.
+- Rett syndrome, Cornelia de Lange, Smith-Magenis, Tourette syndrome for self-injury.
+- Pain insensitivity (NTRK1, SCN9A).
+- High urate from tumour breakdown, or glycogen storage type I.
+- Suspected abuse because of injuries.
+## N
+Most never walk alone. Self-injury starts at 2 to 3 years on average; in 264 published cases, very few began after 14. It comes and goes, with stress and illness. Many live into their twenties to forties. Causes of death include pneumonia, kidney failure and sudden breathing failure. In the mild form, life can be near normal if urate is treated.
+## M
+- Allopurinol with plenty of fluid. Keep urate normal, but avoid too high a dose, as xanthine stones can form. No probenecid.
+- Do not use dopamine blockers first. Baclofen, benzodiazepines or gabapentin for tone.
+- Seating, communication aids, eye-gaze devices, feeding tube.
+- Pain and reflux: look for these when behaviour worsens.
+### Self-injury
+- He cannot stop it by will. He is often relieved to be protected.
+- Protection that he chooses: elbow splints, gloves, mouth guard, straps in the chair.
+- Lower stress; praise other activities; do not react strongly to the biting. Punishment makes it worse.
+- Removing teeth is sometimes needed. Decide with the family and dentist.
+- Early levodopa: three infants treated from about 12 months; two had not injured themselves at 14 and 15 years. This is promising but unproven.
+- Deep brain stimulation: some families report clear gains, but in 14 people results varied and problems were frequent.
+## G
+- “His body does things that his mind does not want.” This helps families, schools and siblings.
+- Meet him as a person with humour and opinions. Ask him about splints.
+- Families have often faced questions about abuse. Write a letter that explains the injuries.
+- Mothers may feel guilt as carriers. No one chooses their genes.
+- Aunts and sisters: offer DNA testing before they plan a family.
+- Palliative care works beside active care.
+## P
+- Prenatal test by DNA, after a sexing blood test if the family wishes. Embryo testing is possible.
+- Female carriers are well. A few develop gout after menopause.
+- A newborn at-risk boy: test early, start allopurinol and discuss levodopa with a specialist centre.
+## Q
+? Which enzyme is missing?
+= HPRT, which recycles purines.
+? What does allopurinol not treat?
+= The movement disorder and self-injury.
+? Why test carriers by DNA?
+= Blood cells with the working copy take over, so the enzyme looks normal.
+? What share of single cases have carrier mothers?
+= About two thirds in theory.
+? Which stones can allopurinol cause?
+= Xanthine stones.
+## W
+- No urine, flank pain or vomiting: urgent scan for stones.
+- Sudden increase in biting: look for pain, reflux, infection, broken splint.
+- Severe continuous spasms: emergency (status dystonicus).
+- Noisy or stopped breathing: 999.
+## S
+Metabolic Support UK. Contact. Lesch-Nyhan Action.
+## R
+- [GeneReviews: HPRT1 disorders](https://www.ncbi.nlm.nih.gov/books/NBK1149/)
+- [Jinnah 2010: milder variants](https://doi.org/10.1093/brain/awq013)
+- [Fu 2014: genotype and phenotype](https://doi.org/10.1093/brain/awt202)
+- [Visser 2024: early levodopa](https://doi.org/10.1016/j.pediatrneurol.2024.03.020)
+- [Visser 2021: deep brain stimulation](https://doi.org/10.1111/dmcn.14852)
+
+@acute-intermittent-porphyria
+## K
+- Severe belly pain for days, a soft belly, fast pulse, low sodium and dark urine. No skin signs.
+- One spot urine for porphobilinogen (PBG), kept out of light and taken during the attack, makes or breaks the diagnosis.
+- Dominant HMBS variants are common (about 1 in 1,000), but only about 1 in 100 carriers in the general population has attacks.
+- In families with known attacks, the figure is higher: about 23% in France.
+- Triggers: some drugs, fasting, alcohol, hormones, infection, stress.
+- Treat early with haem arginate. Weakness can spread to the breathing muscles.
+- Liver cancer risk is raised after 50 in those with active disease: offer liver scans.
+## B
+Haem is made in eight steps. The first enzyme in the liver, ALAS1, sets the speed. HMBS is the third step. With half the normal HMBS, all is well until ALAS1 is driven hard by a drug, hormone or fasting. Then ALA and PBG build up, and nerves are harmed. Attacks affect mostly women aged 20 to 45. Clinical disease affects about 1 in 100,000 to 200,000 people. So for every person with attacks, a hundred or more carry a variant and never know.
+## T
+### The acute porphyrias
+| Type | Gene | Skin |
+| Acute intermittent | HMBS | None |
+| Variegate | PPOX | Fragile, blisters |
+| Coproporphyria | CPOX | Blisters in some |
+| ALAD | ALAD, recessive | None; very rare |
+### Why so few carriers fall ill
+A French study of 602 patients and 1,968 relatives found penetrance of 22.9% in families, against 0.5 to 1% in the population. Relatives share other genes and habits. Variants that destroy the protein carried more risk. The authors suggest that several genes and the environment act together.
+### Two copies
+Rare. Severe childhood disease with delay, cataract, neuropathy and white matter change.
+## H
+- Pain: site, length (days, not minutes), need for opioids. Back and thigh pain are common.
+- Vomiting, constipation, bladder trouble.
+- Weakness, first in shoulders and hips. Tingling.
+- Mood: sleepless, anxious, confused, seeing things.
+- Urine that turns red or brown on standing.
+- Timing with periods; pregnancy; contraceptive hormones.
+- New drugs in the last month; crash diet; alcohol; infection.
+- Past operations with “normal appendix”.
+- Family: porphyria, unexplained paralysis, liver cancer, “nerves”.
+## E
+| Look for | How | Suggests |
+| Belly | Soft, few signs | Nerve pain |
+| Pulse, blood pressure | Fast, high | Autonomic nerves |
+| Power | Shoulders, hips, wrists | Motor neuropathy |
+| Reflexes | Lost | Neuropathy |
+| Breathing | Count aloud, vital capacity | Danger |
+| Mind | Orientation, mood | Brain effect, low sodium |
+| Skin | Backs of hands | Clear in this type |
+## I
+### In an attack
+- Spot urine PBG with creatinine, protected from light. Ten times the upper limit or more supports an attack. Normal PBG in severe pain makes it very unlikely.
+- Sodium, potassium, magnesium, kidney function, CK, ECG.
+- Vital capacity if weak.
+### To find the type
+- Plasma fluorescence scan and faecal porphyrins, in a specialist laboratory.
+- Coproporphyrin raised alone in urine is non-specific: liver disease, alcohol, drugs.
+### NHS test
+- R169 needs clinical features and biochemical results that suggest the diagnosis.
+- Test relatives for the known variant. Urine tests can be normal in carriers.
+### After diagnosis
+Yearly blood pressure, kidney function, liver tests, urine PBG. After 50, liver scan every 6 to 12 months.
+## V
+| Picture | Think of |
+| Woman of 27, premenstrual pain, sodium 121 | AIP |
+| Same with fragile, blistered hands | Variegate or coproporphyria |
+| Weak arms after a week of “appendicitis” | AIP |
+| Baby on no treatment, pain, big liver | Tyrosinaemia type 1 |
+| Painter, colic, wrist drop, anaemia | Lead |
+| Fever, belly pain, 2 days, Turkish roots | Familial Mediterranean fever |
+| Bipolar label, dark urine, pain | AIP |
+| Private genome: HMBS variant, always well | Carrier, low risk |
+## X
+### Sum 1: child of a woman with attacks
+Risk of the variant: 1/2. Penetrance in such families: about 23%. Risk of attacks: about 1 in 9. Daughters have more risk than sons.
+### Sum 2: chance finding in a genome
+No family history: use 1%. The chance of ever having an attack is about 1 in 100, and drug advice is still worthwhile.
+### Sum 3: liver cancer
+In 1,244 Swedish people with acute porphyria followed for about 19 years, 6.7% had liver cancer, against 0.2% of matched people. Over 50 with past high PBG, the rate was 1.8% each year: about 1 in 56 yearly.
+### Sum 4: does givosiran work?
+Attacks fell from 12.5 to 3.2 a year: 74% fewer.
+## D
+- Appendicitis, gallstones, bowel obstruction, pancreatitis.
+- Endometriosis, period pain, ectopic pregnancy.
+- Guillain-Barré syndrome.
+- Lead poisoning, tyrosinaemia.
+- Familial Mediterranean fever, hereditary angio-oedema.
+- Functional pain, opioid withdrawal, panic.
+- Secondary coproporphyrinuria: often mislabelled as porphyria.
+## N
+Most have one or a few attacks. About 5% of women with attacks have frequent ones. Death in attacks is now rare, but paralysis can take months to recover. Swedish data show more high blood pressure, chronic kidney disease, kidney cancer and liver cancer, and a slightly higher death rate. Risk follows high PBG more than the genotype.
+## M
+### The attack
+- Stop trigger drugs. Check every drug on the UK safe list.
+- Pain: opioids, in proper doses. Sickness: ondansetron or prochlorperazine; avoid metoclopramide.
+- Haem arginate daily for 3 to 4 days, given early into a large vein. Call the National Acute Porphyria Service.
+- Glucose by mouth or by vein with enough salt. Avoid plain dextrose water, as sodium can crash.
+- Seizures: correct sodium and magnesium; avoid phenytoin, valproate and barbiturates. Ask for specialist advice.
+- Weakness: high-dependency bed.
+### Prevention
+- Regular meals, no crash diets, little alcohol, no smoking.
+- Hormones: stopping ovulation helps some women with monthly attacks.
+- Givosiran, a monthly injection, for severe recurrent attacks: NICE supports it from age 12 with four or more attacks in 12 months. Watch liver, kidney and homocysteine.
+- Liver transplant cures the attacks, and is now rarely needed.
+- Alert card or bracelet.
+## G
+- “You carry a gene that makes some medicines and fasting risky. Most people who carry it never have an attack.”
+- Test relatives mainly for drug safety. Offer it from the teens, or earlier if a new drug or operation is planned.
+- Avoid scaring carriers. Give a short list of actions.
+- People with real attacks have often been disbelieved. Say that the pain is genuine.
+- “Dominant” misleads here. Explain low penetrance with 100 dots on a page.
+## P
+- Most pregnancies go well. Attacks cluster in early pregnancy with vomiting, and after birth.
+- Treat vomiting early with safe drugs and carbohydrate.
+- More high blood pressure, diabetes and small babies, above all with high PBG. Extra scans.
+- Haem arginate has been used safely. Givosiran: too little data; plan with the specialist.
+- Avoid ergometrine; check every labour drug beforehand. The baby has a 1 in 2 chance of the variant; test later.
+## Q
+? Which urine test proves an acute attack?
+= Porphobilinogen, at least about ten times normal.
+? Penetrance in the general population?
+= About 1%.
+? Which enzyme does givosiran switch off?
+= ALAS1.
+? Which salt problem is typical?
+= Low sodium.
+? Why scan the liver after 50?
+= Liver cancer risk rises with active disease, often without cirrhosis.
+## W
+- Weak arms or legs, weak voice, breathless: emergency, possible ventilation.
+- Sodium under 125 or a seizure: high-dependency care.
+- Any new drug: check the list first. In an emergency, do not withhold a life-saving drug.
+- Pain with a normal PBG: look for another cause.
+## S
+British Porphyria Association. National Acute Porphyria Service. UK Porphyria Medicines Information Service (Cardiff).
+## R
+- [GeneReviews: acute intermittent porphyria](https://www.ncbi.nlm.nih.gov/books/NBK1193/)
+- [Lenglet 2018: penetrance in France](https://doi.org/10.1093/hmg/ddy030)
+- [Chen 2016: penetrance about 1%](https://doi.org/10.1002/humu.23067)
+- [Lissing 2022: liver cancer](https://doi.org/10.1111/joim.13463)
+- [Balwani 2020: givosiran](https://doi.org/10.1056/NEJMoa1913147)
+- [NICE HST16: givosiran](https://www.nice.org.uk/guidance/hst16)
+
+
+@blistering-porphyrias
+## K
+- Fragile skin and blisters on the backs of the hands, not pain within minutes: that is the clue that separates these from protoporphyria.
+- Four to know: cutanea tarda (UROD), variegate (PPOX), coproporphyria (CPOX), congenital erythropoietic (UROS).
+- Cutanea tarda is the commonest and is mostly acquired. Look for iron, alcohol, hepatitis C, HIV, oestrogen and HFE.
+- Variegate and coproporphyria can also cause acute attacks. Get the type right before you reassure.
+- A baby with pink or red nappies that glow under ultraviolet light has UROS disease until shown otherwise.
+- All share the same skin; only laboratory tests tell them apart.
+- Cutanea tarda goes into remission with treatment in about six months.
+## B
+Porphyrins absorb violet light and pass the energy to skin, which breaks at the basement membrane. Water-soluble porphyrins cause blisters; fat-soluble protoporphyrin causes burning instead. In cutanea tarda, iron and other factors make an inhibitor that blocks UROD in the liver. Symptoms begin when activity falls below about 20%. One faulty UROD copy gives about 50%, so even the familial form needs a second hit. It affects about 1 in 10,000 to 25,000 people.
+## T
+### The four side by side
+| Type | Gene, pattern | Attacks |
+| Cutanea tarda | UROD; mostly acquired | No |
+| Variegate | PPOX, dominant | Yes, few |
+| Coproporphyria | CPOX, dominant | Yes, few |
+| Congenital erythropoietic | UROS, recessive | No |
+### Rarer forms
+| Form | Cause |
+| Hepato-erythropoietic | Two UROD variants; childhood |
+| GATA1 | X-linked; like UROS with anaemia |
+| Late-onset | Bone marrow disease |
+| Pseudoporphyria | Naproxen, dialysis; porphyrins normal |
+### Founder
+A PPOX variant, p.Arg59Trp, came to South Africa with Dutch settlers in the 1600s and is common there.
+## H
+- Skin: breaks with small knocks, blisters, milia, slow healing, hair on the cheeks, dark patches.
+- Does it burn within minutes of sun? If so, think of EPP.
+- Season: worse in late summer.
+- Urine: red or tea-coloured.
+- Alcohol, smoking, iron tablets, oestrogen, tamoxifen, dialysis.
+- Risk for hepatitis C and HIV.
+- Belly pain attacks, weakness, mental change.
+- Baby: nappies, first light treatment for jaundice, blisters.
+- Family: skin, iron overload, reactions to anaesthetics. South African roots.
+## E
+| Look for | How | Suggests |
+| Backs of hands, face | Blisters, crusts, scars, milia | Any of the four |
+| Temples, cheeks | Fine extra hair | Cutanea tarda |
+| Neck, chest | Thick, waxy patches | Long-standing |
+| Teeth | Brown; glow red in UV light | UROS |
+| Nose, fingers, ears | Loss of tissue | UROS |
+| Eyes | Scarred cornea | UROS |
+| Spleen, pallor | Large, pale | UROS |
+| Liver, skin tone | Firm liver, bronze | Iron, cirrhosis |
+## I
+### Biochemistry first
+- Send urine, blood and stool protected from light.
+- Plasma fluorescence peak: about 626 nm in variegate; about 620 in the others.
+- Urine PBG: if raised or if there is pain, treat as acute porphyria.
+- Cutanea tarda: uroporphyrin and heptacarboxyl porphyrin in urine; isocoproporphyrin in stool.
+### Then the causes
+Ferritin, transferrin saturation, HFE, liver tests, hepatitis B and C, HIV, glucose, blood count. Liver scan; look for cirrhosis and cancer.
+### NHS tests
+- R168: cutanea tarda, congenital erythropoietic and coproporphyria, with a clinical diagnosis. The panel holds eight genes.
+- R170: variegate porphyria with features and supporting tests.
+- R95: unexplained iron overload.
+- R237 is not for porphyria.
+## V
+| Picture | Think of |
+| Man of 55, alcohol, blistered hands, ferritin 900 | Cutanea tarda |
+| Woman of 30, South African, blisters, belly pain | Variegate |
+| Newborn, pink nappies, blisters under a jaundice lamp | UROS |
+| Dialysis patient, blisters, normal porphyrins | Pseudoporphyria |
+| Fetus with hydrops, brown fluid | UROS |
+| Blisters plus large bruise-like scars, normal porphyrins | Epidermolysis bullosa acquisita |
+| Woman of 60 on oestrogen, brother the same | UROD, familial |
+| Boy, low platelets, blisters | GATA1 |
+## X
+### Sum 1: familial cutanea tarda
+About 1 in 5 patients has a UROD variant. Risk to a child of the variant: 1/2. Of carriers, about 1 in 10 or fewer has symptoms, so the risk of disease is about 1 in 20 or less. Avoiding triggers lowers it.
+### Sum 2: variegate
+A child has a 1 in 2 chance of the variant, and most carriers stay well. The value of testing is drug safety.
+### Sum 3: UROS
+1 in 4 for the next baby. An affected adult and an unrelated partner: well under 1 in 1,000, as carriers are very rare.
+### Sum 4: which treatment for cutanea tarda?
+In 30 treated patients, median time to remission was 6.9 months with venesection and 6.1 with low-dose hydroxychloroquine. This was no real difference, but the study was too small to prove that they are equal.
+## D
+- Pseudoporphyria: naproxen, furosemide, sunbeds, dialysis.
+- Epidermolysis bullosa acquisita and inherited types.
+- Bullous pemphigoid.
+- Hydroa vacciniforme, polymorphic light eruption.
+- Drug light reactions, chemical burns.
+- EPP: pain, few blisters.
+- Variegate mistaken for cutanea tarda: venesection does not help, and wrong drugs can harm.
+## N
+- Cutanea tarda: remission is usual. Relapse in some, more often if alcohol, iron or hepatitis C is not dealt with. Slight rise in liver cancer, mainly with cirrhosis.
+- Variegate and coproporphyria: skin disease comes and goes. Acute attacks are uncommon, but can be fatal if missed. Liver cancer risk rises after 50 as in AIP.
+- UROS: ranges from fetal death to mild adult disease. Severe forms bring transfusion, scars and loss of fingers and features.
+## M
+### All
+- Cover: tight-weave clothes, hats, gloves. Ordinary sunscreens do not stop violet light: use zinc or titanium types.
+- Wound care, vitamin D, amber filters for theatre lights in severe disease.
+### Cutanea tarda
+- Venesection of about 450 mL every two weeks until ferritin is about 20, or
+- Hydroxychloroquine 100 mg twice weekly. Full doses can cause severe liver upset. Eye checks by local rules.
+- Treat hepatitis C; stop alcohol, smoking and oestrogen; stop iron.
+### Variegate and coproporphyria
+Safe drug list, attack plan with haem arginate, givosiran if they meet the NICE rule for severe recurrent attacks. Venesection does not help.
+### UROS
+Total light protection, including through windows. Transfusion, iron removal. Marrow transplant can cure and is considered early in severe disease. Avoid jaundice lamps in at-risk newborns.
+## G
+- Cutanea tarda carries stigma about alcohol. Many patients drink little. Say that iron and genes matter too.
+- Familial and non-familial forms are treated the same way.
+- Variegate: “The most useful thing in your family is knowing who should avoid certain medicines.”
+- UROS: early disfigurement affects the whole family. Offer psychology and contact with others.
+- Give written advice for anaesthetists.
+## P
+- Cutanea tarda: can flare in the first trimester with rising oestrogen. Venesection is possible.
+- Variegate: haem arginate can be used for attacks. Avoid ergot drugs and metoclopramide.
+- UROS: prenatal testing by DNA. Fetal hydrops and dark fluid are clues. Warn the neonatal team: no phototherapy, dim lights.
+- Combined pills are best avoided in all four.
+## Q
+? Commonest porphyria?
+= Porphyria cutanea tarda.
+? Which acquired factors matter?
+= Iron, alcohol, hepatitis C, HIV, oestrogen, smoking.
+? Which peak marks variegate porphyria?
+= About 626 nm on the plasma scan.
+? What must a newborn with UROS disease avoid?
+= Phototherapy lamps.
+? What are the two standard treatments for cutanea tarda?
+= Venesection and low-dose hydroxychloroquine.
+## W
+- Blisters with severe belly pain or weakness: acute porphyria. Emergency, urine PBG.
+- Newborn with red urine: stop phototherapy and call haematology.
+- Infected, deep hand wounds: early treatment to save fingers.
+- Never label as cutanea tarda without excluding variegate.
+## S
+British Porphyria Association. DEBRA for skin care advice in severe disease.
+## R
+- [GeneReviews: familial cutanea tarda](https://www.ncbi.nlm.nih.gov/books/NBK143129/)
+- [Singal 2012: two treatments](https://doi.org/10.1016/j.cgh.2012.08.038)
+- [Leaf 2024: cutanea tarda and iron](https://doi.org/10.1182/hematology.2024000664)
+- [To-Figueras 2024: UROS disease](https://doi.org/10.1111/liv.15958)
+- [GeneReviews: congenital erythropoietic porphyria](https://www.ncbi.nlm.nih.gov/books/NBK154652/)
+
+
+@erythropoietic-protoporphyria
+## K
+- A child who screams in the sun and wants cold water, with little to see on the skin.
+- Pain begins within minutes and lasts for days. Blisters are rare. Ordinary painkillers do not work.
+- FECH: one damaging variant plus a common weak copy (c.315-48T>C) on the other side explains 96%.
+- ALAS2: X-linked gain of function. Women can be as badly affected as men.
+- Ask for red cell protoporphyrin, protected from light. Urine is normal.
+- About 1 in 5 has some liver effect, and about 1 in 25 liver failure.
+- UK Biobank suggests it is two to three times more common than diagnosed.
+## B
+The last step of haem making puts iron into protoporphyrin. FECH does this. When its activity falls below about 30%, protoporphyrin builds up in red cells, leaks into skin vessels, and reacts with violet and visible light. The skin feels as if on fire. UK Biobank data give a prevalence of about 1 in 17,000 (0.0059%). Many adults have never been diagnosed, partly because the skin looks normal by the time of the appointment.
+## T
+### The unusual genetics
+| Copy 1 | Copy 2 | Result |
+| Damaging | Normal | Well carrier |
+| Damaging | c.315-48T>C | EPP |
+| Damaging | Damaging | EPP, more liver risk |
+| c.315-48T>C | c.315-48T>C | Well; slightly small red cells |
+The weak copy is found in about 1 in 10 Europeans (allele frequency 5%), is far more common in Japan and is rare in West Africa. This explains why EPP is seen in some populations more than in others.
+### Genes
+| Gene | Share | Clue |
+| FECH | Most | Metal-free protoporphyrin |
+| ALAS2 | 2 to 10% | Zinc form also raised |
+| CLPX | Single families | Dominant |
+## H
+- Age at first reaction (often 1 to 6 years). Tingling, itching or burning in light: how fast?
+- Cloudy days, water, snow, car windows, strong indoor light.
+- What helps? Cold water, wind, dark room.
+- Days lost from school, work and sport. Clothing. Jobs chosen for shade.
+- Names used: “drama”, “sunburn”, “allergy”.
+- Gallstones, jaundice, dark urine.
+- Tiredness. Iron tablets: some feel worse, others better.
+- Family: parents are usually well.
+## E
+Often normal between attacks.
+| Look for | How | Suggests |
+| Knuckles | Waxy, thick, “old hands” | Long-standing EPP |
+| Nose, lips | Small pits, radial lines | EPP |
+| Hands, face in an attack | Swollen, red, tiny bruises | Acute reaction |
+| Palms | Thick in summer | Recessive FECH form |
+| Eyes, skin | Yellow | Liver failure: urgent |
+| Spleen, liver | Size | Liver disease |
+## I
+- Red cell total protoporphyrin with metal-free and zinc fractions. Plasma fluorescence peak about 634 nm.
+- Protect the tube with foil. A lost result from light is common.
+- Urine and stool are not reliable. Raised zinc protoporphyrin alone is iron deficiency or lead.
+- Blood count, ferritin, liver tests, vitamin D. Mild small-celled anaemia is usual.
+- Liver stiffness scan; ultrasound for stones.
+### NHS test
+- R168, with a clinical diagnosis. The panel holds FECH and ALAS2.
+- Ask that c.315-48T>C is reported. It lies deep in an intron and may be filtered out as common.
+- R237 is for other light-sensitive skin disorders and not for porphyria.
+### Yearly checks
+Liver tests, protoporphyrin, ferritin, vitamin D, blood count.
+## V
+| Picture | Think of |
+| Boy of 3 screams in the garden, skin normal | FECH |
+| Same, and his mother has it too | ALAS2, or weak copy in the partner |
+| Itchy bumps a day after sun | Polymorphic light eruption |
+| Weals within minutes, gone in hours | Solar urticaria |
+| Blisters, fragile hands | Cutanea tarda, variegate |
+| Severe sunburn, freckles by 2 | Xeroderma pigmentosum |
+| Adult onset, abnormal blood film | Marrow disease |
+| EPP, now jaundiced with back pain | Protoporphyric liver failure |
+## X
+### Sum 1: child of an affected person (FECH)
+The affected parent passes the damaging copy with a chance of 1/2. The partner is a carrier of the weak copy with a chance of about 1/10, and passes it with a chance of 1/2. Risk: 1/2 × 1/10 × 1/2 = 1 in 40. Test the partner: if positive, 1 in 4; if negative, very low.
+### Sum 2: sibling
+Usually one parent has the damaging copy and the other the weak one: 1 in 4.
+### Sum 3: ALAS2
+Affected man: all daughters, no sons. Affected woman: 1 in 2 of all children.
+### Sum 4: how rare is it really?
+0.0059% is about 1 in 17,000. In the UK that would be about 4,000 people, many without a diagnosis.
+## D
+- Polymorphic light eruption, solar urticaria.
+- Drug light reactions; lupus.
+- Contact allergy, angio-oedema.
+- Xeroderma pigmentosum, Cockayne syndrome.
+- Erythromelalgia, Fabry disease (burning without light).
+- Behaviour problems or safeguarding worries, wrongly.
+## N
+Lifelong, with near normal life span in most. Quality of life is poor, as people plan every day around light. Low vitamin D and thin bones are common. Gallstones occur in about 1 in 10 or more. Liver failure is rare but can develop over weeks. Recessive FECH disease and very high protoporphyrin carry more risk.
+## M
+- Clothing with tight weave, gloves, hat, visor; window film for car, home and school.
+- Zinc or titanium paste. Usual sunscreens protect against UV light only.
+- Vitamin D. Iron only if clearly low, with checks, as the effect varies.
+- During a reaction: dark, cool, moving air. Opioids and antihistamines help little.
+- School plan: seat away from windows, shaded breaks, no forced outdoor sport.
+- Avoid alcohol excess and liver-toxic drugs. Hepatitis A and B vaccines.
+### Medicines
+- Afamelanotide: an implant that darkens skin. In a European trial, median pain-free time in direct sun was 6.0 hours against 0.8 over nine months. It is licensed, but NICE did not recommend it (2023).
+- Dersimelagon: a daily tablet. In a trial of 102 people, time before warning symptoms rose by about an hour. Not yet standard care; check its status.
+- Bitopertin and others: in trials.
+### Liver failure
+Transfer to a transplant centre. Plasma exchange, transfusion, bile acid binders. Filter theatre lights, as they can burn organs and skin. Marrow transplant treats the cause.
+## G
+- “This is real pain from light. You are not being difficult.” Many cry when they hear this.
+- The average delay to diagnosis is more than ten years.
+- Explain the two-hit pattern with two coloured cards. It surprises families that a common change matters.
+- Parents may have been told that the child was naughty. Offer a letter to school.
+- NICE refused afamelanotide on cost and uncertainty, not because the suffering was doubted. Be ready for anger.
+- Contact with others through the charity is highly valued.
+## P
+- Symptoms often ease in pregnancy. Protoporphyrin tends to fall.
+- Pregnancy and birth are usually normal. Use filtered light for long operations.
+- Prenatal testing is possible but seldom wanted.
+- Test the baby after some months by protoporphyrin, or by DNA at any time. Watch in the first summer.
+- Afamelanotide and dersimelagon: avoid, for lack of data.
+## Q
+? What is the common weak FECH change?
+= c.315-48T>C, in about 1 in 10 Europeans.
+? Which sample makes the diagnosis?
+= Red cell protoporphyrin, protected from light.
+? How do you tell ALAS2 disease by blood test?
+= The zinc protoporphyrin share is raised as well.
+? Risk to a child of an affected person?
+= About 1 in 40 before the partner is tested.
+? What is the feared complication?
+= Liver failure.
+## W
+- Jaundice, rising liver tests or belly pain: same-week liver unit, urgent if clotting is poor.
+- Any long operation: plan the lights.
+- Reaction with severe distress: treat the pain and believe it.
+- Sudden adult onset: check for bone marrow disease.
+## S
+British Porphyria Association. International Porphyria Patient Network.
+## R
+- [GeneReviews: EPP](https://www.ncbi.nlm.nih.gov/books/NBK100826/)
+- [Dickey 2021: UK Biobank](https://doi.org/10.1038/s41436-020-00951-8)
+- [Langendonk 2015: afamelanotide](https://doi.org/10.1056/NEJMoa1411481)
+- [Balwani 2023: dersimelagon](https://doi.org/10.1056/NEJMoa2208754)
+- [NICE HST27: afamelanotide](https://www.nice.org.uk/guidance/hst27)
+
+
+@krabbe-disease
+## K
+- GALC deficiency. Psychosine, a toxic fat, kills the cells that make myelin in brain and nerve.
+- Infant form: a baby who cries without rest, stiffens, stops feeding and loses skills by 6 months. No large liver, no odd face.
+- Fevers without infection are a classic clue.
+- Adult form: slow stiffness of the legs, often one-sided at first, with a tell-tale MRI. It can mimic hereditary spastic paraplegia or motor neurone disease.
+- Low enzyme alone is not enough: common harmless variants lower it. Use genes and psychosine.
+- Transplant helps only before symptoms, or in slow late disease, and it is not a cure.
+- Test newborn siblings in the first days.
+## B
+Knud Krabbe, a Danish neurologist, described it in 1916. Myelin contains galactolipids. GALC breaks these down in lysosomes. Without it, psychosine rises, and myelin-forming cells die. The nerves outside the brain are hit too, which gives stiff limbs with lost reflexes. Reported birth rates range from 0.3 to 2.6 per 100,000. In New York, screening of nearly 2 million babies found infantile disease in only about 1 in 394,000.
+## T
+### By age
+| Form | Onset | Course |
+| Early infantile | 0 to 6 months | Death by about 2 |
+| Late infantile | 7 to 36 months | Years |
+| Juvenile | 3 to 15 years | Varies |
+| Adult | Over 15 years | Decades |
+In 248 published cases, median onset was 4 months, 14 months, 4 years and 32 years for these four groups.
+### Variants
+| Variant | Meaning |
+| 30 kb deletion | Common in Europe; two copies: infantile |
+| p.Gly286Asp | One copy usually gives later onset |
+| p.Ile562Thr | Lowers enzyme; mild alone |
+| PSAP (saposin A) | Same picture, normal GALC gene |
+Work in 2025 suggests that p.Ile562Thr, once called harmless, may add to the harm of certain variants on the same copy.
+## H
+### Infant
+- Crying, startle with sound or touch, feeding and vomiting.
+- Fever with no infection.
+- Clenched fists; stops smiling, loses head control.
+- Vision and hearing.
+- Newborn sibling deaths; related parents.
+### Older
+- Tripping, stiff legs, one side first; weak hands.
+- Burning feet, numbness.
+- Vision loss. Falling school work.
+- Speed: months, years or decades?
+- “Cerebral palsy” or “spastic paraplegia” in relatives.
+## E
+| Look for | How | Suggests |
+| Hands | Fists, thumbs in | Infant form |
+| Posture | Arched back, stiff | Infant form |
+| Reflexes | Brisk first, then lost | Brain and nerve |
+| Eyes | Pale discs, no fixing | Optic nerve |
+| Head size | Small or normal | Large suggests others |
+| Liver, spleen | Normal | Large suggests others |
+| Legs in adults | Stiff, one worse | Late form |
+| Feet | High arches | Nerve involvement |
+## I
+- MRI: early change in thalamus, corticospinal tracts and cerebellum; thick optic nerves; later white matter. In adults, bright corticospinal tracts from the motor strip down.
+- CT: dense thalami in infants.
+- Spinal fluid: protein high in infants. In the 248 cases, a level above about 0.6 g/L went with shorter survival. Often normal in adults.
+- Nerve conduction: slow in infants.
+- White cell GALC enzyme.
+- Psychosine on a dried blood spot: above about 10 nmol/L points to the infant form.
+### NHS tests
+- R280: clinical and laboratory features of GALC deficiency.
+- R281: atypical disease from saposin A deficiency.
+- R109 or R62: unexplained leukodystrophy on MRI, child or adult.
+- R14 in an acutely ill infant with no clear diagnosis. R61 holds GALC for childhood spastic paraplegia.
+- The highly specialised service for inherited white matter disorders reviews scans.
+## V
+| Picture | Think of |
+| 5 months, crying, fever, fists, spinal protein high | Krabbe |
+| Same with large liver and red retinal spot | GM1 gangliosidosis |
+| 18 months, stops walking, low reflexes | Metachromatic, late infantile Krabbe |
+| Large head, frontal white matter | Alexander disease |
+| Large head, high N-acetylaspartate | Canavan disease |
+| Man of 40, stiff legs, bright motor tracts | Adult Krabbe |
+| Baby, crying, chilblains, brain calcium | Aicardi-Goutières |
+| Well baby, enzyme 8%, psychosine normal | Pseudodeficiency |
+## X
+### Sum 1: next baby
+1 in 4. Arrange cord blood enzyme and gene tests before birth, with the transplant team ready.
+### Sum 2: healthy sibling
+2 in 3 chance of being a carrier. With an unrelated partner at about 1 in 150: 2/3 × 1/150 × 1/4 = 1 in 900.
+### Sum 3: a positive newborn screen
+In New York, 348 babies were referred and 5 had infantile disease: about 1 in 70. Adding psychosine to the same blood spot removes most false alarms.
+### Sum 4: transplant
+Of the 5 babies, 4 had a transplant: 2 died of complications and 2 lived with moderate to severe disability. Small numbers, but an honest guide.
+## D
+- Metachromatic leukodystrophy (ARSA).
+- GM1 and GM2 gangliosidosis.
+- Alexander, Canavan and Pelizaeus-Merzbacher disease.
+- Aicardi-Goutières syndrome, congenital infection.
+- Cerebral palsy, reflux, cow’s milk allergy (early crying).
+- Adults: spastic paraplegia, adrenoleukodystrophy, multiple sclerosis, motor neurone disease.
+## N
+Early infantile: most die by 2, though good care can lengthen life. Late infantile: often some years. Juvenile and adult: slow loss of walking over years, with thinking often spared. Siblings with the same variants can differ, mainly in later forms. Fewer than 10% of reported patients are adults, but in Korea, 6 of 18 were.
+## M
+### Infant with symptoms
+- Transplant does not help. Say so clearly and early.
+- Comfort: gabapentin and other nerve pain drugs, baclofen, safe handling, low stimulation.
+- Feeding tube, suction, seizure and bladder care, vaccines.
+- Palliative care from the day of diagnosis. Hospice for the whole family.
+### Before symptoms
+- Transplant within about the first month. Around 10% die in the first 100 days. Survivors often have walking, speech and growth problems.
+- The decision is the family’s, and must be fast and well supported.
+### Late-onset
+- Consider transplant in early, slow disease through the national white matter service.
+- Tone, walking aids, bladder, vision, mood, work.
+- Gene therapy trials: check current status.
+## G
+- For an infant: one clear sentence first. “This is a disease that takes skills away, and we cannot stop it.” Then silence.
+- Many parents were told that it was colic. Relieve guilt.
+- Ask what they want to do with the time they have.
+- Newborn screening: added to the US recommended list in 2024 for the infantile form. It is not part of UK screening. Explain why experts disagree.
+- For adults with a new diagnosis: avoid infant pictures from the internet. Their disease is different.
+- Siblings: test affected-age or at-risk newborns now; carrier tests can wait until they can choose.
+## P
+- Prenatal diagnosis by DNA on a chorionic sample; enzyme if the variants are unknown.
+- Embryo testing is possible.
+- If a pregnancy continues with an affected fetus, plan the birth place, transplant and palliative options in advance.
+- Affected adult women: few pregnancies reported; plan for mobility and anaesthetics.
+## Q
+? What toxic substance builds up?
+= Psychosine.
+? What does a large liver tell you?
+= It is not Krabbe disease.
+? Which European variant with two copies predicts infant disease?
+= The 30 kb deletion.
+? What confirms a low enzyme result?
+= Two disease variants and raised psychosine.
+? When can transplant help?
+= Before symptoms, or in slow late-onset disease.
+## W
+- Newborn sibling of an affected child: test at once; days count.
+- Long seizures, choking or breathing pauses: urgent care by the agreed plan.
+- Distress that will not settle: same-day palliative advice.
+- Do not diagnose from the enzyme alone.
+## S
+Alex TLC (leukodystrophy charity). Together for Short Lives.
+## R
+- [GeneReviews: Krabbe disease](https://www.ncbi.nlm.nih.gov/books/NBK1238/)
+- [Komatsuzaki 2019: 248 patients](https://doi.org/10.1038/s41436-019-0480-7)
+- [Orsini 2016: eight years of screening](https://doi.org/10.1038/gim.2015.211)
+- [Ream 2025: evidence for screening](https://doi.org/10.1542/peds.2024-069152)
+- [Hwang 2024: Korean patients](https://doi.org/10.1111/cge.14523)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
