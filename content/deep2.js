@@ -12852,4 +12852,1207 @@ Child Growth Foundation, Unique, CDH UK, Contact, Children with Cancer UK.
 - [Vaisfeld 2024: clinical review](https://doi.org/10.1002/ajmg.c.32088)
 - [Mokkedem 2026: hidden rearrangement](https://doi.org/10.1002/bdr2.70146)
 - [GeneReviews: Simpson-Golabi-Behmel syndrome type 1](https://www.ncbi.nlm.nih.gov/books/NBK1219/)
+
+@temple-and-kagami-ogata-syndromes
+## K
+- Two mirror imprinting disorders at 14q32. Too little from the father’s copy gives Temple syndrome. Too little from the mother’s copy gives Kagami-Ogata syndrome.
+- Temple: small baby, floppy, tube-fed, then early puberty and weight gain. It looks like Prader-Willi or Silver-Russell syndrome in turn.
+- Kagami-Ogata: huge fluid volume in pregnancy, bell-shaped chest, exomphalos, full cheeks.
+- Test methylation at MEG3, then find the mechanism. The mechanism sets the recurrence risk.
+- Early puberty is common in Temple syndrome and can be treated. Do not miss it.
+- Kagami-Ogata: screen for hepatoblastoma in early childhood.
+## B
+Both are rare and under-diagnosed. Hundreds of people with Temple syndrome and around 100 or more with Kagami-Ogata syndrome are described.
+## T
+| Active copy | Genes | Lost in |
+| Father’s | DLK1, RTL1, DIO3 | Temple |
+| Mother’s | MEG3, RTL1 antisense, MEG8 | Kagami-Ogata |
+### Mechanisms in Temple syndrome (UK and Dutch group, 2026)
+| Mechanism | Share |
+| Both copies from the mother: UPD(14)mat | 52% |
+| Loss of methylation alone | 41% |
+| Deletion on the father’s copy | 6% |
+Older papers gave a much higher share to UPD, because loss of methylation was not tested.
+### Biology
+DLK1 holds back fat cell growth and delays puberty. With no DLK1, fat builds up and puberty comes early. RTL1 is needed by the placenta and muscle. In Kagami-Ogata syndrome RTL1 is too high, because the antisense brake from the mother’s copy is missing. This explains the large placenta, excess fluid and muscle problems.
+### Paternal UPD14
+This is the most common cause of Kagami-Ogata syndrome, at about two thirds. Deletions and gain of methylation make up the rest.
+## H
+| Temple | Kagami-Ogata |
+| Small at birth | Early, severe excess fluid; premature birth |
+| Tube feeding for weeks or months | Breathing support from birth |
+| Late motor steps, clear words later | Long tube feeding |
+| Growth of breast or testicles before 8 or 9 | Chest infections |
+| Rapid weight gain | Abdominal wall surgery |
+Ask in both: miscarriages, a known translocation, and relatives with similar problems.
+## E
+| Look at | Temple | Kagami-Ogata |
+| Size | Small; head less small | Weight often normal |
+| Face | Broad forehead, short nose | Full cheeks, long prominent philtrum |
+| Chest | Normal | Small, bell-shaped |
+| Hands | Small hands and feet | Bent joints |
+| Belly | Round trunk later | Exomphalos or split muscles |
+| Neck | Normal | Short, loose skin |
+How to stage puberty: look for a breast bud in girls. In boys, measure the testicles against a set of beads; 4 ml or more means that puberty has begun.
+## I
+- Temple: R452. This is the same request as Silver-Russell syndrome.
+- Kagami-Ogata: R268.
+- After abnormal methylation: UPD study (R263) and array. Then parents’ chromosomes (R465) if there is UPD or a deletion.
+- Chest X-ray in Kagami-Ogata: ribs rise like a coat hanger.
+- Loss of methylation at several sites: think of a maternal-effect variant (NLRP family) or ZNF445.
+- Temple: bone age, IGF-1, glucose, lipids, thyroid, sleep study.
+- Kagami-Ogata: echocardiogram, airway review, liver scan, AFP.
+## V
+### The largest Temple group (2026)
+Seventy-one people in the UK and the Netherlands were studied.
+| Feature | How often |
+| Early feeding problems | 87% |
+| Short at 1 to 3 years | 73% |
+| Small at birth | 68% |
+| Early puberty | 62% |
+| Obesity | 47% |
+| High blood fats | 38% |
+| Growth hormone deficiency | 27% |
+| Strong hunger | 20% |
+Only 57% met 3 or more points on the Netchine-Harbison score for Silver-Russell syndrome. The authors propose a Temple score of their own. Growth improved more in those given growth hormone, but this was not a trial.
+### Japan (2025)
+In 60 people, early puberty was found in 86% and diabetes in 13% of those over 9. Learning disability was found in 22%. Almost all adults were in college or work. Diabetes and high cholesterol sometimes came before obesity.
+### Adults with Kagami-Ogata syndrome (2024)
+A man of 35 with paternal UPD14 was described, with a review of other adults. Learning varied. Long-term cancer risk is not known.
+## X
+### Worked example: a parent with a 13;14 Robertsonian translocation
+The general risk of UPD14 in a pregnancy with a balanced 13;14 translocation is about 0.5% or less.
+- A couple have a normal scan, and the fetus carries the balanced translocation.
+- Risk of either UPD14 syndrome: under 1 in 200.
+- If the fetus has normal chromosomes with no translocation, the risk is lower still.
+- Offer a UPD test, with a clear account of how small the risk is.
+### Recurrence
+| Mechanism | Chance |
+| UPD, parents’ chromosomes normal | Under 1% |
+| Loss or gain of methylation alone | Low; higher with a maternal-effect variant |
+| Father carries the deletion | 1 in 2 for Temple syndrome |
+| Mother carries the deletion | 1 in 2 for Kagami-Ogata syndrome |
+### Same deletion, two diseases
+A mother had Temple syndrome from a deletion on her father’s copy. She passed the same deletion to her babies. They had Kagami-Ogata syndrome, because it now came from the mother. This was reported in 2024.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-prader-willi-syndrome">Prader-Willi</a> | Weaker cry, stronger hunger, late puberty |
+| <a href="#ref-silver-russell-syndrome">Silver-Russell</a> | Body asymmetry, 11p15 or chromosome 7 |
+| Central early puberty (MKRN3, DLK1) | Normal birth size |
+| Jeune syndrome | Short ribs, short limbs, kidney disease |
+| <a href="#ref-beckwith-wiedemann-syndrome">Beckwith-Wiedemann</a> | Exomphalos with a large tongue, normal chest |
+| Myotubular myopathy | Excess fluid, weakness; normal rib shape |
+## N
+| Stage | Temple |
+| Baby | Low tone, slow feeding |
+| 1 to 5 | Short, thin or normal weight; speech delay |
+| 5 to 9 | Weight rises, puberty starts early |
+| Adult | Short; diabetes and high cholesterol; most live independently |
+Kagami-Ogata syndrome: the first year is the hardest. Older reports found that around a quarter to a third died, mostly from breathing failure or liver cancer. The chest widens with time. Learning disability is moderate in many, and speech is limited.
+## M
+| Temple | Plan (GeneReviews, 2026) |
+| Growth and weight | Every 3 months to 2, then every 6 months |
+| Puberty | Look at each visit from 3; bone age yearly from 5 |
+| Early puberty | GnRH analogue through endocrinology |
+| Growth hormone | After a sleep study; repeat the sleep study at 3 months |
+| Glucose, lipids, liver, blood pressure | Yearly from 6 |
+| Thyroid, hearing | Yearly |
+| Spine | Each visit |
+| Pregnancy | Watch closely for diabetes |
+### Kagami-Ogata syndrome
+| Need | Plan |
+| Breathing | Ventilation; tracheostomy in some |
+| Feeding | Tube, swallow team |
+| Belly wall | Surgery |
+| Liver | Ultrasound and AFP every 3 months to age 3 or 4 |
+| Heart | Echocardiogram yearly |
+| Spine and joints | Physiotherapy, orthopaedics |
+| Infection | Vaccines; early treatment |
+## G
+- “We have two copies of chromosome 14. A few genes on it only work from one parent. Your child has two silent copies, or none that work.”
+- Draw the pair, and cross out the silent copy.
+- Tell families with Temple syndrome that most adults study or work.
+- Always say which parent a deletion came from, and what it would do in the next generation.
+- A person with Temple syndrome from UPD has a low risk for their children.
+## P
+- Kagami-Ogata: excess fluid from about 25 weeks, large placenta, small chest, exomphalos.
+- Array with SNPs, or a UPD study, can find paternal UPD14.
+- Methylation testing on fetal DNA is not recommended by GeneReviews. False negatives occur. If used, say so.
+- Temple: slow growth, or a mosaic trisomy 14 on CVS.
+- Known deletion or translocation: CVS, amniocentesis or PGT.
+- Plan birth of a Kagami-Ogata baby with newborn intensive care and surgery.
+## Q
+? Which syndrome gives a coat-hanger shape to the ribs?
+= Kagami-Ogata syndrome.
+? A floppy baby has normal Prader-Willi testing, then enters puberty at 7. What do you test?
+= Methylation at 14q32 for Temple syndrome.
+? Which gene loss explains early puberty and extra fat?
+= DLK1.
+? Which tumour needs checks in Kagami-Ogata syndrome?
+= Hepatoblastoma.
+? A woman with Temple syndrome has a deletion on her father’s copy. What could her child have?
+= Kagami-Ogata syndrome, with a 1 in 2 chance.
+## W
+- Breathing trouble or infection in Kagami-Ogata syndrome: early hospital care.
+- New belly swelling: same-day liver scan.
+- Breast buds before 8, or testicles of 4 ml before 9: refer to endocrinology.
+- Thirst and weight loss: check glucose the same day.
+## S
+Child Growth Foundation, Unique, Contact, Imprinting disorder groups through Unique.
+## R
+- [Juriaans 2026: 71 people with Temple syndrome](https://doi.org/10.1210/clinem/dgag327)
+- [Ogawa 2025: 60 people in Japan](https://doi.org/10.1210/clinem/dgae883)
+- [Yang 2024: a deletion causing both syndromes](https://doi.org/10.1186/s12920-024-01987-4)
+- [Smith 2024: adults with Kagami-Ogata syndrome](https://doi.org/10.1002/ajmg.a.63625)
+- [GeneReviews: Temple syndrome](https://www.ncbi.nlm.nih.gov/books/NBK621564/)
+- [GeneReviews: Kagami-Ogata syndrome](https://www.ncbi.nlm.nih.gov/books/NBK608430/)
+
+@alagille-syndrome
+## K
+- JAG1 in most, NOTCH2 in a few. Notch signalling builds bile ducts, heart, bones and vessels.
+- Think of a jaundiced baby with a murmur, butterfly vertebrae and a pointed chin.
+- Rule out biliary atresia fast. A wrong Kasai operation can do harm.
+- Severity ranges from a silent parent to liver failure in one family.
+- Only 40% of children with liver disease reach 18 with their own liver.
+- Blood vessels matter: bleeding in the brain is a leading cause of death.
+## B
+About 1 in 30,000 to 50,000 births. Mild cases are missed, so the true number is higher.
+## T
+| Gene | Share, about | Notes |
+| JAG1 variant | Over 90% | Haploinsufficiency |
+| JAG1 whole-gene deletion | Under 10% of these | Larger deletions add delay |
+| NOTCH2 | 2 to 4% | Fewer heart, face, eye and spine signs; same liver outcome |
+### Biology
+Cells use JAG1 to signal to NOTCH2 on the next cell. In the liver this turns early cells into bile ducts. With half the signal there are too few ducts. Bile acids stay in the blood and cause itch.
+## H
+- Jaundice after 2 weeks, pale stools, dark urine.
+- Itch: sleep, broken skin, mood. Itch often starts after 3 to 5 months.
+- Growth, fractures, bruising.
+- Blue spells, heart surgery.
+- Headache, weakness, sudden collapse.
+- Family: murmur, kidney disease, transplant, stroke, odd vertebrae on X-ray.
+## E
+| Look at | Find |
+| Face | Broad forehead, deep-set eyes, straight nose, small pointed chin |
+| Eyes | White ring just inside the cornea edge (posterior embryotoxon) |
+| Skin | Yellow, scratched; fatty lumps (xanthomas) on creases |
+| Heart | Murmur heard over the back and under the arms |
+| Belly | Large liver and spleen |
+| Growth | Short, thin |
+How to hear peripheral pulmonary stenosis: listen over both sides of the chest and the back, not only the front. The murmur travels to these places.
+The adult face looks different. The chin is more prominent, and the triangle shape is less clear.
+## I
+- Split bilirubin in any baby jaundiced after 14 days. Same-day liver advice if the conjugated part is raised.
+- GGT and cholesterol are very high. Bile acids are raised.
+- Echocardiogram, spine X-ray, slit lamp, kidney scan.
+- R171. JAG1 copy number must be included.
+- Liver biopsy is not always needed. Few ducts may not be seen in the first months.
+- MRI and MR angiogram of the head: baseline by about 8 in many centres, before major surgery, and at once with symptoms.
+- Parents: test for the variant, and examine heart and eyes.
+### Clinical diagnosis
+Few bile ducts plus three of these: cholestasis, heart defect, butterfly vertebrae, eye sign, face. Kidney and vessel changes also count in newer lists. A relative with the variant needs only one feature.
+## V
+### Natural history: 1,433 children (2023)
+| Age | Still have their own liver |
+| 10 years | 54% |
+| 18 years | 40% |
+Bilirubin between 6 and 12 months helps to predict. With a middle value under 5 mg/dl (about 85 µmol/l), 79% reached adult life with their own liver.
+### Bile acids (2025)
+In 570 children, a bile acid level under 102 µmol/l went with better liver survival. This was before the new drugs.
+### IBAT inhibitors
+| Drug | Evidence | UK position when checked |
+| Odevixibat | ASSERT trial, 52 children: more itch relief than placebo at 24 weeks; diarrhoea in 29% | NICE appraisal in progress |
+| Maralixibat | Three small trials and long follow-up | NICE guidance TA1205, October 2026: read the final wording |
+These drugs stop bile acids being taken back in the gut. Itch can improve a lot. It is not yet proven that they prevent transplant. An earlier NICE draft did not recommend maralixibat. We could not open the final page, so check it before you quote it.
+### JAG1 against NOTCH2 (2025)
+In 952 people, those with NOTCH2 variants had fewer classic signs. A third of older NOTCH2 variants were moved down to uncertain. So send a gene panel in unexplained cholestasis, even with a normal face and heart.
+## X
+| Feature | How often, about |
+| Cholestasis | 90% of those found through illness |
+| Heart murmur or defect | Over 90% |
+| Eye sign | 60 to 90% |
+| Butterfly vertebrae | 40 to 80% |
+| Kidney problem | 40% |
+| Vessel problem | 15 to 30% |
+### Posterior embryotoxon: use it with care
+About 15% of the general population have this eye sign. In Alagille syndrome it is about 80%.
+- Likelihood ratio = 0.80 ÷ 0.15 = 5.3.
+- A baby with cholestasis has, say, a 10% chance of Alagille syndrome. Odds = 1 to 9.
+- After finding the sign: 5.3 to 9, which is 37%.
+- So it helps, but does not make the diagnosis.
+### Recurrence
+| Setting | Chance |
+| Parent has the variant | 1 in 2; severity unknown |
+| Parents clear in blood | About 1 to 3%; mosaic parents are reported |
+| Chance that a carrier has severe liver or heart disease | Often quoted at 20 to 40% |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-biliary-atresia">Biliary atresia</a> | White stools, normal heart vessels and spine |
+| <a href="#ref-progressive-familial-intrahepatic-cholestasis">PFIC</a> | GGT low in types 1 and 2 |
+| <a href="#ref-alpha-1-antitrypsin-deficiency">Alpha-1 antitrypsin deficiency</a> | Low protein level, PiZZ |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Heart defect, eye sign and vertebrae too; no cholestasis |
+| Hajdu-Cheney syndrome | NOTCH2 last exon; bone loss |
+| <a href="#ref-williams-syndrome">Williams</a> | Aortic narrowing |
+## N
+- First year: jaundice, itch, poor growth, heart surgery.
+- Childhood: jaundice may fade by school age, while itch and high cholesterol go on. Portal hypertension can develop without jaundice.
+- Fractures and slow growth. Growth charts for this syndrome came out in 2025.
+- Teens and adults: kidney disease, high blood pressure, liver cancer, vessel problems.
+- Learning: motor delay early. Mild learning or attention problems in some.
+- Many adults are found only after their baby is diagnosed.
+## M
+| Need | Plan |
+| Nutrition | More calories, medium-chain fat, vitamins A, D, E and K |
+| Itch | Emollients, short nails; ursodeoxycholic acid, rifampicin, colestyramine; IBAT inhibitor by specialist |
+| Liver | Specialist centre. Ultrasound and AFP every 6 months (GeneReviews) |
+| Transplant | For liver failure, severe itch or fractures; heart and vessel study first |
+| Heart | Expert centre for pulmonary artery work |
+| Vessels | Urgent MRI with headache or weakness |
+| Kidneys | Blood and urine tests every 6 months; blood pressure |
+| Bones | Vitamin D, safe activity |
+| Contact sport | Avoid with a large spleen |
+| Living donor | Test and image relatives first |
+| Adults | No alcohol with liver disease; plan pregnancy with heart and liver teams |
+## G
+- “This gene carries a message between cells. With half the message, bile ducts and vessels do not form fully.”
+- About 60% are new and 40% inherited.
+- Examine parents even if they feel well. A murmur or one odd vertebra may be the only sign.
+- The variant does not predict severity. Say this before prenatal testing.
+- A parent found to carry it needs their own heart, liver, kidney and vessel review.
+## P
+- Scan may show pulmonary artery narrowing, tetralogy of Fallot, butterfly vertebrae or slow growth.
+- R21 when the picture fits. Known variant: CVS, amniocentesis or PGT.
+- Normal scans do not rule out severe liver disease.
+- Affected mother: check heart, varices, vitamin K and vessels before pregnancy.
+- Give the newborn vitamin K by injection, and measure split bilirubin early.
+## Q
+? Which gene causes most cases?
+= JAG1.
+? Which operation should be avoided, and in which look-alike is it needed?
+= Kasai surgery. It is needed in biliary atresia.
+? What share of children with liver disease keep their own liver to 18?
+= About 40%.
+? How common is posterior embryotoxon in healthy people?
+= About 15%.
+? A child with this syndrome has a sudden bad headache. What do you do?
+= Emergency brain and vessel imaging.
+## W
+- Jaundice after 14 days: split bilirubin the same day.
+- Sudden headache, weakness or a fit: call 999.
+- Vomiting blood or black stools: emergency.
+- Bruising or nosebleeds: check clotting and give vitamin K.
+## S
+Children’s Liver Disease Foundation, British Liver Trust, Little Hearts Matter, Contact.
+## R
+- [Vandriel 2023: natural history in 1,433 children](https://doi.org/10.1002/hep.32761)
+- [Ovchinsky 2024: odevixibat trial](https://doi.org/10.1016/S2468-1253%2824%2900074-8)
+- [NICE TA1205: maralixibat](https://www.nice.org.uk/guidance/ta1205)
+- [Vandriel 2025: JAG1 and NOTCH2 compared](https://doi.org/10.1111/liv.70251)
+- [Murillo Perez 2025: bile acids and outcome](https://doi.org/10.1111/liv.70423)
+- [GeneReviews: Alagille syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1273/)
+
+@holt-oram-syndrome
+## K
+- TBX5 at 12q24.1. A hand and heart syndrome.
+- The thumb side of the arm is always involved, even if only on X-ray. The left is often worse.
+- Heart: holes in the wall between chambers, and conduction disease.
+- Conduction disease can come with a normal heart structure, and get worse without warning.
+- Legs, kidneys, growth, blood and learning are normal. If not, look for another cause.
+- An arm difference with short stature or skin patches needs a Fanconi test first.
+## B
+About 1 in 100,000 births. It is the most common of the heart-hand syndromes.
+## T
+| Variant | Effect |
+| Stop, frameshift, splice, deletion | Half the TBX5 protein; classic |
+| Missense | Variable; some hit the heart more, some the limb |
+| Gain-of-function (such as p.Gly125Arg) | Atrial fibrillation; mild arm signs |
+| Duplication of TBX5 | Both typical and unusual pictures are reported |
+| Deletion or duplication with TBX3 | Adds ulnar-mammary signs |
+### Biology
+TBX5 switches on genes in the early arm bud and in the heart. It works with NKX2-5 and GATA4 in the wall between the atria and in the conduction tissue. It keeps the atrial rhythm stable in adults. This is why rhythm problems can start late.
+Its neighbour TBX3 shapes the little finger side and the breast. TBX4 does a similar job in the leg, which is why the legs are spared here.
+## H
+- Thumb: missing, extra joint, weak grip.
+- Lifting the arms, turning the palm up.
+- Murmur, heart surgery, pacemaker, age at each.
+- Faints, slow pulse, palpitations, stroke.
+- Relatives with a “funny thumb”, a hole in the heart or sudden death.
+- Medicines in pregnancy (thalidomide, valproate).
+## E
+| Look at | Find |
+| Thumb | Absent, small, finger-like with three bones, or set far back |
+| Palm base | Flat thenar muscle |
+| Forearm | Short; radius small or missing; cannot turn the palm up |
+| Shoulders | Narrow, sloping |
+| Heart | Murmur, slow or irregular pulse |
+| Feet | Normal |
+How to check for a mild sign: ask the person to touch the little finger with the thumb, then turn both palms to the ceiling with elbows at the sides. Compare the thenar bulk from the side. Limited turning may be the only sign.
+A thumb with three bones does not oppose well. It lies in line with the fingers.
+## I
+- X-ray both hands and wrists, and the whole arm if short. Look for extra, fused or odd-shaped wrist bones.
+- ECG at diagnosis and every year. Look at the PR interval.
+- Echocardiogram.
+- R27, with TBX5 copy number.
+- Chromosome breakage test (R260) before gene testing, if there is any sign beyond arm and heart.
+- Clinical diagnosis: thumb-side arm change plus septal defect or conduction disease, in the person or family.
+## V
+### The figures have moved
+| Feature | Older figure | GeneReviews 2025 |
+| Heart malformation | 75% | 90% |
+| Conduction disease | Up to 40% | 30% |
+| No family history | Up to 85% | Up to 60% |
+The difference comes from who was studied. Hand clinics see milder heart disease than heart clinics.
+### No variant found
+Over 70% of people who meet strict criteria have a TBX5 variant. In people with loose criteria the yield is far lower. So check the X-ray and ECG before you doubt the test. SALL4, SALL1 and Fanconi genes are the usual alternatives.
+### A family with a TBX5 and TBX3 duplication (2021)
+Seventeen relatives over six generations had mixed features of the two syndromes. An array found it. This shows why copy number must be tested.
+## X
+| Heart finding | Notes |
+| Atrial septal defect (secundum) | Most common |
+| Ventricular septal defect, often muscular | Next; may be several |
+| Heart block | Can go from first degree to complete |
+| Atrial fibrillation | From the teens or adult life |
+| Complex defects | A minority |
+| Heart muscle disease | Rare |
+### Worked example: does the scan settle it?
+A father has a TBX5 variant. The detailed scan at 20 weeks shows normal arms and heart.
+- Before: 1/2 affected.
+- Say the scan finds changes in 7 of 10 affected babies. A normal scan is seen in 3 of 10 affected and nearly all unaffected.
+- Affected: 1/2 × 0.3 = 0.15. Unaffected: 1/2 × 1 = 0.5.
+- Chance that the baby is affected = 0.15 ÷ 0.65 = 23%.
+So a normal scan lowers the risk, but does not remove it. The detection figure is an example. Use your unit’s own.
+### Recurrence
+| Setting | Chance |
+| Affected parent | 1 in 2 |
+| Parents well, wrists and ECG normal, no variant | Under 1 to 2% |
+| Parents not examined | Unknown; examine them |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-fanconi-anaemia">Fanconi anaemia</a> | Small, skin patches, blood, kidneys |
+| <a href="#ref-tar-syndrome">TAR syndrome</a> | Thumbs present; low platelets |
+| <a href="#ref-vacterl-association">VACTERL</a> | Spine, anus, gullet, kidneys |
+| SALL4 disorder | Eye movement problem, kidneys |
+| <a href="#ref-townes-brocks-syndrome">Townes-Brocks</a> | Ears, anus, extra thumbs |
+| Nager syndrome | Small jaw, cheek bones |
+| Heart-hand syndrome (LMNA) | Short toes and fingers, heart muscle disease |
+| Thalidomide | Both sides equal; exposure |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Palate, calcium |
+## N
+- Hands: function is often good with therapy. Children adapt.
+- Heart defects: many small holes close. Large ones need repair in early childhood.
+- Conduction: first degree block can stay for years, or progress to complete block. A pacemaker may be needed at any age.
+- Atrial fibrillation in young adults brings a stroke risk.
+- With care, life span is near normal. Untreated heart block is the main danger.
+## M
+| Need | Plan |
+| Hand | Specialist hand team in the first months; making a thumb from the index finger is usual at 1 to 2 years |
+| Therapy | Occupational and physiotherapy; school aids |
+| Heart defect | Congenital heart team |
+| ECG | Yearly for all at risk |
+| 24-hour ECG | Yearly with known conduction disease |
+| Echocardiogram | By defect; every 5 years if normal |
+| Heart block | Pacemaker by standard rules |
+| Atrial fibrillation | Rhythm care and clot prevention |
+| Drugs | Care with those that slow the heart |
+| Dental work | Antibiotics only if cardiology advises |
+| Relatives | X-ray, ECG, echo, or gene test |
+| Mind | Peer support for limb difference |
+## G
+- “This gene shapes the arms and the heart at the same stage of early life.”
+- 1 in 2 for each child. A parent with only a small thumb can have a child with a missing arm bone, or the reverse.
+- Do not say that a parent is clear until you have seen wrist X-rays and an ECG.
+- Test children at risk early. A heart block is worth finding.
+- Families may value photographs of children with limb difference who play, write and cook.
+## P
+- Scan at 12 to 16 weeks for the arms where possible, then arms and heart at 18 to 22 weeks. Count bones, and look at the thumbs.
+- Unexpected thumb-side defect: array, R21, and a Fanconi test.
+- Known variant: CVS, amniocentesis or PGT.
+- Affected mother: ECG and echo before pregnancy, and care with a cardiologist.
+- Slow fetal heart rate: fetal cardiology.
+## Q
+? What test finds a mild parent?
+= Wrist X-rays and an ECG.
+? Which gene, and where?
+= TBX5, at 12q24.1.
+? Are the legs involved?
+= No. If they are, think of another diagnosis.
+? How often is an ECG done?
+= Every year.
+? A baby has absent thumbs, small size and café-au-lait patches. Which test comes first?
+= Chromosome breakage for Fanconi anaemia.
+## W
+- Fainting, very slow pulse or breathlessness: emergency ECG.
+- Irregular fast pulse: same-day ECG.
+- Sudden weakness or loss of speech: call 999.
+- Easy bruising with an arm difference: blood count for Fanconi anaemia or TAR.
+## S
+Reach, British Heart Foundation, Children’s Heart Federation, Contact.
+## R
+- [GeneReviews: Holt-Oram syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1111/)
+- [Cenni 2021: TBX3 and TBX5 duplication](https://doi.org/10.1016/j.ejmg.2021.104213)
+
+@vacterl-association
+## K
+- Three or more of: Vertebral, Anal, Cardiac, Tracheo-oesophageal, Renal and Limb defects.
+- It is a label for a pattern. It is not a cause, so rule out syndromes first.
+- Fanconi anaemia is the one not to miss. Ask for a breakage test with thumb or arm defects.
+- Learning is normal. Delay, unusual face or small head means look again.
+- Genital and bladder problems are common, and are often missed.
+- Recurrence is low when it is isolated.
+## B
+About 1 in 10,000 to 40,000 births. In a 2026 US study it was seen in 2.3 of 10,000 babies born after IVF.
+## T
+| Letter | Check |
+| V | Butterfly, half or fused vertebrae; missing sacrum; tethered cord |
+| A | Closed or displaced anus; cloaca in girls |
+| C | Septal defects, tetralogy |
+| TE | Gullet closed, with or without a link to the windpipe |
+| R | One kidney, horseshoe, reflux, dysplasia |
+| L | Thumb and radius |
+Often added: single umbilical artery, genital and ear anomalies.
+### Biology
+These parts form together in weeks 4 to 6. Signals such as sonic hedgehog, HOX genes and retinoic acid shape them. High maternal glucose upsets the same signals. Rare single-gene causes include ZIC3, FANCB, HNF1B, TBXT and HAAO or KYNU (low NAD). No gene explains most cases.
+## H
+- Diabetes before pregnancy; HbA1c around conception.
+- IVF, drugs, infections, twins.
+- Frothy mouth, choking with the first feed.
+- No meconium, or meconium from the wrong place.
+- Wetting, infections, constipation.
+- Parents and siblings: odd vertebra, one kidney, bowel surgery.
+- Bleeding, anaemia, early leukaemia or bone marrow transplant in relatives.
+- Miscarriages.
+## E
+| Look at | Think of |
+| Small size, skin patches, small thumb | Fanconi anaemia |
+| Ear shape, coloboma, blocked nose | CHARGE |
+| Ear tags, extra thumb, anal defect | Townes-Brocks |
+| Short middle bones, small head, joined toes | Feingold |
+| Face, calcium | 22q11.2 deletion |
+| Large head | VACTERL with hydrocephalus |
+| Anaemia, short | Diamond-Blackfan anaemia |
+How to check the anus in a newborn: part the buttocks in a good light. It should lie in the middle of the darker ring of muscle. In girls, count three openings: urethra, vagina and anus.
+## I
+- Pass a feeding tube and take a chest and belly X-ray.
+- Whole spine X-ray. Spinal cord ultrasound before about 3 months, or MRI later.
+- Echocardiogram, kidney and bladder scan.
+- Arm X-rays if there is any thumb or forearm sign.
+- Examine genitals. Pelvic scan in girls with anal or kidney defects.
+- Hearing test.
+- R28 microarray for all. R27 if there is a feature that does not fit, or a family history.
+- R260 breakage test with an arm defect, small size, skin patches or low counts.
+## V
+### Screening babies with a closed gullet (2026)
+An Amsterdam unit studied 240 babies over 24 years. All tests were done in 75%, rising to 100% since 2020.
+| Finding in those fully screened | Share |
+| Spine defect | 32% |
+| Heart defect | 28% |
+| VACTERL or like it | 28% |
+| Known genetic diagnosis | 13%, mostly trisomy 21 |
+### IVF (2026)
+Among 1.56 million births in four US states, IVF was linked with VACTERL (odds ratio 1.86). The absolute risk stayed very low.
+### Cancer (2026)
+Of 2,288 children with three or more defects, 8 had cancer before 18, against a lower rate in others (hazard ratio 3). Most were embryonal tumours. This may partly reflect hidden syndromes. No screening is advised.
+### Genital and bladder problems (2024)
+In 211 patients with two or more features, 34% had a genital anomaly. Most needed surgery or affected function. Bladder problems were also common.
+### A lesson in second looks (2026)
+A family with VACTERL over three generations turned out to have a rare form of Diamond-Blackfan anaemia. So family history changes the question.
+## X
+| Feature in people with VACTERL | How often, about |
+| Spine | 60 to 80% |
+| Heart | 40 to 80% |
+| Gullet and windpipe | 50 to 80% |
+| Kidney | 50 to 80% |
+| Anus | 55 to 90% |
+| Limb | 40 to 50% |
+### Worked example: absolute risk after IVF
+- Rate after IVF: 2.3 in 10,000.
+- Rate with natural conception: 159 of 1,380,775 = 1.15 in 10,000.
+- Extra risk: about 1.2 in 10,000, or 1 extra baby in about 8,700.
+- “Nearly double” is true, but “from 1 to 2 in 10,000” helps more.
+The adjusted odds ratio (1.86) allows for age and twins.
+### Worked example: cancer
+Eight of 2,288 children = 0.35%. So over 99 in 100 did not have cancer in childhood.
+### Recurrence
+| Setting | Chance |
+| Isolated | About 1% |
+| Relative with one feature | 1 to 2%; examine the family |
+| Fanconi anaemia | 1 in 4 |
+| Mother with diabetes | Falls with good control before conception |
+| Child of an affected adult | About 2 to 3% |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-fanconi-anaemia">Fanconi anaemia</a> | Breakage test |
+| <a href="#ref-charge-syndrome">CHARGE</a> | Eyes, balance canals, ears |
+| <a href="#ref-townes-brocks-syndrome">Townes-Brocks</a> | SALL1; dominant |
+| <a href="#ref-holt-oram-syndrome">Holt-Oram</a> | Arm and heart only |
+| <a href="#ref-feingold-syndrome">Feingold</a> | MYCN; fingers and small head |
+| <a href="#ref-hemifacial-microsomia-goldenhar">Goldenhar</a> | One side of the face |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Array |
+| <a href="#ref-mrkh-and-murcs-association">MURCS</a> | Missing uterus, neck vertebrae |
+| <a href="#ref-currarino-syndrome">Currarino</a> | Sacrum, anal narrowing, mass in front of the sacrum |
+| Caudal regression | Maternal diabetes |
+## N
+- Newborn: several operations. Survival is now over 85 to 90%, and depends mostly on the heart, prematurity and lungs.
+- Childhood: reflux, narrow gullet, food sticking, noisy cough, chest infections.
+- Constipation and soiling affect confidence and school.
+- Spine curve in growth. A tethered cord can appear at any age.
+- Adults: reflux and Barrett change, kidney disease, pelvic floor and sexual health needs.
+- Mental health needs are easily missed after many operations.
+## M
+| Need | Plan |
+| Gullet | Dietitian, speech therapy, scope for narrowing |
+| Airway | Look for soft windpipe with a barking cough |
+| Bowel | Bowel plan; specialist nurse |
+| Bladder | Ask about dribbling, infections; bladder tests with anal, sacral or cord defects |
+| Kidneys | Blood pressure, growth, urine protein |
+| Spine | Each year in growth; MRI if gait or bladder changes |
+| Genitals | Gynaecology before puberty in girls with anal or kidney defects |
+| Heart | By defect |
+| Hands | Surgery and therapy |
+| Hearing | Early test |
+| Blood count | If a syndrome was not ruled out |
+| Adult care | Joint handover plan |
+## G
+- “These parts of the body form at the same time. Something disturbed them in the first weeks, before most people know they are pregnant.”
+- Say clearly that nothing the mother did in daily life caused it.
+- Diabetes: speak kindly. Offer pre-conception care, and folic acid 5 mg.
+- Tell families that learning is expected to be normal.
+- Keep the door open. New tests may give an answer later.
+- Before bone marrow or live donor plans, rule out Fanconi anaemia in relatives.
+## P
+- Small or missing stomach bubble with excess fluid, one kidney, half vertebra, short radius, single umbilical artery.
+- The anal defect is hard to see.
+- Array, with R21 by criteria. Breakage test on cultured cells for an arm defect.
+- Fetal heart scan. MRI in some units.
+- Next pregnancy: early detailed scan, fetal heart scan.
+- Birth in a unit with newborn surgery.
+## Q
+? How many features are needed for the usual definition?
+= Three.
+? A baby has a closed gullet and a missing thumb. Which test must not be left out?
+= A chromosome breakage test for Fanconi anaemia.
+? How many openings do you count in a newborn girl?
+= Three.
+? What does maternal diabetes do to the risk?
+= It raises it. Good control before conception lowers it.
+? What recurrence do you quote if it is isolated?
+= About 1%.
+## W
+- Frothing or choking at the first feed: stop feeds, pass a tube, call surgery.
+- Swollen belly and no stool: urgent surgery.
+- New leg weakness, back pain or wetting: urgent spinal MRI.
+- Food stuck and cannot swallow saliva: emergency.
+- Low blood counts: test again for Fanconi anaemia.
+## S
+VACTERL Association Support Group, TOFS, Bladder and Bowel UK, Reach, Contact.
+## R
+- [Tark 2026: IVF and VACTERL](https://doi.org/10.1001/jamanetworkopen.2026.29355)
+- [Tark 2026: cancer risk](https://doi.org/10.1002/ajmga.70031)
+- [Schwarz 2026: screening after a closed gullet](https://doi.org/10.1016/j.jpedsurg.2026.163103)
+- [Leshchynska 2026: a family with Diamond-Blackfan anaemia](https://doi.org/10.1038/s41431-026-02076-z)
+- [Forero 2024: genital anomalies](https://doi.org/10.1002/ajmg.a.63587)
+- [Gomes 2024: bladder problems](https://doi.org/10.1002/ajmg.a.63443)
+
+@fetal-alcohol-spectrum-disorder
+## K
+- Alcohol in pregnancy can harm the brain at any stage. Most affected children look normal.
+- UK diagnosis follows SIGN 156: severe problems in at least three brain areas, with alcohol exposure confirmed or all three facial signs.
+- It is a diagnosis after others are considered. Exposure does not rule out a genetic cause.
+- Send a microarray. In one 2026 clinic, 1 in 4 had a rare copy number change, though most were of uncertain meaning.
+- Ask about alcohol without blame, and in every pregnancy history.
+- The advice is no alcohol when pregnant or trying to conceive.
+## B
+| UK study | Finding |
+| Greater Manchester schools, 2021 | 1.8% had it; 3.6% with possible cases (220 children) |
+| Bristol birth group, 2018 | 6 to 17% screened positive; this is not the same as a diagnosis |
+None of the Manchester children had been diagnosed before. Rates are much higher in children in care and in youth justice.
+## T
+| SIGN 156 term | Meaning |
+| FASD with three facial signs | Alcohol exposure confirmed or unknown |
+| FASD without three facial signs | Alcohol exposure must be confirmed |
+| At risk | Exposure confirmed, but problems do not yet meet the level |
+### Ten brain areas
+Movement; brain structure; thinking; language; school learning; memory; attention; executive function; mood control; daily living and social skills. Three or more must be severely affected (2 or more standard deviations below the mean, or by clinical judgement).
+### Biology
+Alcohol crosses the placenta. The fetus clears it slowly. It kills neural crest and brain cells, upsets migration and changes methylation. Heavy episodes are the most harmful, but no safe amount is known.
+Facial signs come from exposure in about week 3 of development. The brain goes on growing to birth and beyond. So a normal face says nothing about later exposure.
+## H
+- “Before you knew that you were pregnant, how often did you have a drink with alcohol in it? How many on a typical day?”
+- After you knew? Binges? Other drugs, tobacco, valproate?
+- Reliable reports: maternity notes, social care, relatives.
+- Birth size, feeding, sleep.
+- Memory: learns it today, gone tomorrow.
+- Impulse, danger, being led by others.
+- Care moves, neglect, head injury.
+- Family learning problems, miscarriages.
+## E
+| Look at | How |
+| Eye openings | Measure from inner to outer corner with a clear ruler; under the 3rd centile |
+| Philtrum | Compare with the guide: rank 4 or 5 is smooth |
+| Upper lip | Compare with the guide: rank 4 or 5 is thin |
+| Head and growth | Plot; growth is no longer needed for diagnosis |
+| Heart, spine, joints, palms | Look for other defects |
+| Skin | Patches, scars |
+Use the guide that matches the child’s ancestry. Ask the child to relax the face, because a smile thins the lip and smooths the philtrum.
+All three facial signs must be there to count. One or two do not.
+## I
+- Development assessment by a team: paediatrics, psychology, speech and occupational therapy.
+- R28 microarray for all with a severe pattern. Add R27 if there are birth defects, a face that does not fit, fits or more severe disability.
+- Hearing and sight.
+- MRI only with neurological signs or a very small head.
+- Alcohol markers in meconium are research tools, and are not used to test mothers without consent.
+## V
+### Genetics in children with the diagnosis (2026)
+An Australian clinic tested 157 children by microarray. A rare change was found in 38 (24%). Only 4 had a recognised neurosusceptibility syndrome, and 32 had changes of uncertain meaning. So testing sometimes finds a second diagnosis. It often finds uncertainty. Warn families of both.
+### New Australian criteria (2026)
+These set a minimum level of alcohol exposure. The UK guide does not set one. This may change how studies compare.
+### Blood and methylation markers
+Research is active. In 2026 no marker was ready for clinic use.
+### Choline
+Small trials suggest that early choline may help thinking in some children. It is not standard UK care.
+## X
+### Worked example: how sure is 1.8%?
+In Manchester 4 of 220 children had the diagnosis.
+- 4 ÷ 220 = 1.8%, with a published range of 1.0 to 3.4%.
+- With possible cases: 8 ÷ 220 = 3.6%.
+- Three schools cannot stand for the UK. The answer is “common, and mostly missed”.
+### Worked example: alcohol and a syndrome together
+Say 40% of pregnancies involve some alcohol. A child has 22q11.2 deletion.
+- The chance that this child was also exposed is 40%.
+- So exposure in the notes is not proof of cause.
+- Learning problems may have both causes. Record both.
+### Recurrence
+| Setting | Chance |
+| Drinking goes on | High; often worse in later children |
+| No alcohol in the next pregnancy | None from alcohol |
+| Genetic cause also found | By that condition |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Palate, heart, calcium |
+| <a href="#ref-williams-syndrome">Williams</a> | Friendly, full lips, aorta |
+| <a href="#ref-cornelia-de-lange-syndrome">Cornelia de Lange</a> | Joined brows, small hands |
+| <a href="#ref-noonan-syndrome">Noonan</a> | Ptosis, neck, pulmonary valve |
+| <a href="#ref-fetal-valproate-syndrome">Fetal valproate</a> | Medicine history, spina bifida |
+| Maternal PKU | Small head, heart defect; mother’s diet |
+| Toluene misuse | Similar face |
+| 15q24 or 2q37 deletion | Array |
+| ADHD, autism, trauma | May occur together |
+| <a href="#ref-kbg-syndrome">KBG syndrome</a> | Large front teeth |
+## N
+| Age | What to expect |
+| Baby | Poor sleep, slow feeding, jittery |
+| Preschool | Speech and movement delay; no sense of danger |
+| School | Talks well, understands less; memory gaps; tires easily |
+| Teens | Easily led, exclusion, low mood |
+| Adults | Trouble with money, time, jobs and housing |
+Speech can hide the difficulty. A teenager may sound 16, manage money like an 8-year-old and handle feelings like a 6-year-old.
+Protective: early diagnosis, a stable home, no violence, and support that does not stop at 18.
+## M
+| Need | Plan |
+| Daily life | Same routine, few words, one step at a time, show and repeat |
+| Memory | Pictures, checklists, reminders. A lapse is not defiance |
+| School | Education, health and care plan where needed |
+| ADHD | Usual drugs may work differently; start low |
+| Sleep | Routine, melatonin by a specialist |
+| Hearing, sight, teeth | Regular checks |
+| Safety | Online risk, exploitation, substance use |
+| Carers | Training, breaks, peer support |
+| Mother | Kind, practical help. Refer to alcohol services |
+| Adults | Social care, benefits, supported work |
+## G
+- “Alcohol affected how the brain grew. Many women are not told clearly about this, or do not know that they are pregnant. We are here to help, not to judge.”
+- With adoptive parents: explain what is known, what is not, and why a gene test may still matter.
+- With the child: “Your brain works in its own way. These things will help.”
+- Do not write the diagnosis in shared notes before the birth mother’s privacy is considered.
+- Brothers and sisters: offer review.
+## P
+- UK Chief Medical Officers: safest to drink no alcohol in pregnancy or when trying to conceive.
+- A woman who drank before she knew: be honest and calm. For small amounts, the chance of harm is likely to be low. Stopping now helps at any stage.
+- Dependent drinking: urgent specialist help. Sudden stopping can cause fits.
+- Scan cannot diagnose it. Slow growth, small head or heart defect may show.
+- An early termination decision based on light drinking alone is rarely needed. Offer clear facts.
+## Q
+? How many brain areas must be severely affected?
+= Three or more of ten.
+? Name the three facial signs.
+= Short eye openings, smooth philtrum and thin upper lip.
+? Can it be diagnosed with a normal face?
+= Yes, if alcohol exposure is confirmed.
+? Is growth needed for diagnosis in the UK?
+= No.
+? Why send a microarray?
+= A genetic cause can look the same, or be there as well.
+## W
+- Pregnant and dependent on alcohol: same-day specialist advice.
+- Signs of exploitation or neglect: safeguarding now.
+- Teenager with thoughts of suicide: urgent mental health care.
+- Lost skills: this is not typical. Look for another cause.
+## S
+National FASD, FASD Network UK, FASD Hub Scotland, Adoption UK, Contact.
+## R
+- [SIGN 156: children and young people exposed prenatally to alcohol](https://www.sign.ac.uk/media/1092/sign156.pdf)
+- [McCarthy 2021: Greater Manchester](https://doi.org/10.1111/acer.14705)
+- [McQuire 2019: Bristol birth group](https://doi.org/10.1016/j.ypmed.2018.10.013)
+- [Byrnes 2026: copy number changes](https://doi.org/10.1111/acer.70352)
+- [Reid 2026: Australian guideline](https://doi.org/10.5694/mja2.70159)
+
+@autism-spectrum-disorder
+## K
+- Diagnosis is by history and observation. No blood test, scan or gene test makes it.
+- Causes are mostly genetic. Many small common variants act together, with a rare strong variant in some.
+- Look for a rare cause when there is learning disability, birth defects, unusual features, fits, regression or a very large or small head.
+- In a study of 405 people, exome testing gave an answer in 16%.
+- After one autistic child, the chance for the next is about 20%.
+- Paracetamol in pregnancy: large sibling studies show no link.
+## B
+At least 1 in 100 people in the UK. School figures are higher, partly from wider awareness. Boys are diagnosed about 3 times as often. Girls and women are often diagnosed late.
+## T
+| Type of cause | Share, about |
+| Common variants, many together | Most of the inherited risk |
+| New (de novo) gene variants | 5 to 10% |
+| Copy number changes | 5% or so |
+| Known syndromes | 5 to 10% |
+| Environment | Prematurity, valproate, older parents: modest effects |
+### Genes worth knowing
+| Gene or region | Clue |
+| <a href="#ref-fragile-x-syndrome">FMR1</a> | Family pattern, long face, large testicles |
+| <a href="#ref-pten-hamartoma-tumour-syndrome">PTEN</a>, CHD8 | Large head |
+| <a href="#ref-tuberous-sclerosis">TSC1, TSC2</a> | Pale patches, spasms |
+| <a href="#ref-phelan-mcdermid-syndrome">SHANK3</a> | Little speech, low tone |
+| ADNP | Early teeth |
+| SCN2A | Fits, or none with loss of function |
+| SYNGAP1 | Fits set off by eating |
+| <a href="#ref-16p11-2-deletion-and-duplication">16p11.2</a> | Weight, speech |
+| Maternal 15q11-q13 duplication | Low tone, epilepsy |
+### Biology
+Many of these genes shape chromatin or synapses. They act most in the middle months of pregnancy. The female protective effect means that girls seem to need a higher genetic load to be diagnosed. Part of the gap is also missed diagnosis.
+## H
+- Early social play, pointing, response to name.
+- Words gained, words lost, and when.
+- Interests, routines, senses, distress.
+- Fits, sleep, eating, bowels.
+- Learning, daily skills. How does the person want to be described?
+- Family autism, ADHD, learning, epilepsy, miscarriages.
+- Pregnancy: valproate, prematurity, illness.
+- What does the family hope to gain from a test?
+## E
+| Look at | Think of |
+| Head over 3 SD above the mean | PTEN, CHD8 |
+| Head small | Rett, Angelman, many others |
+| Skin under Wood’s lamp | Tuberous sclerosis |
+| Many café-au-lait patches | NF1 |
+| Hands: wringing | Rett |
+| Face, palate, heart | 22q11.2 and other syndromes |
+| Walk, tone | Phelan-McDermid, 15q duplication |
+How to use a Wood’s lamp: dark room, lamp 10 to 20 cm from the skin, look at trunk, limbs and buttocks. Pale patches glow blue-white. Many people have one or two; three or more need thought.
+## I
+| Setting | Test |
+| Autism alone, normal learning and examination | No routine gene test on the NHS |
+| With learning disability, birth defects, unusual features, or regression | R27, with parents |
+| Clear chromosome pattern | R28 |
+| Very large head | PTEN within the panel |
+| Fragile X | Check that it was covered; request it if not |
+| Regression, fits | EEG; metabolic tests by signs |
+| Hearing | Always, if speech is delayed |
+Check the current National Genomic Test Directory for the exact rules. NICE does not advise routine EEG, MRI or metabolic tests without signs.
+## V
+### Exome testing (2024)
+| Finding in 405 people | Result |
+| Overall answer | 16% |
+| Gene variants | 53 people |
+| Copy number changes | 13 people |
+| New in the child | 51 of 55 variants |
+Women and girls had a higher yield. So did people with no autistic brother or sister. Yield rises by about 0.6 percentage points a year when old data are read again. So re-analysis is worth asking for.
+### Affected brothers and sisters may not share a cause
+In 26 families with affected siblings, only one pair shared the same strong variant. So a clear result in one child does not explain the other. Test each.
+### Age at diagnosis (2025)
+A large Nature study found that early and late diagnosed autism have partly different genetic patterns. Later diagnosis overlaps more with ADHD and mental health conditions. This fits the idea of several routes to autism.
+### Paracetamol
+| Study | Finding |
+| Sweden, 2.5 million children (2024) | Tiny link overall (1.05). None when brothers and sisters were compared (0.98) |
+| Review of nine reviews (BMJ, 2025) | Evidence does not clearly show a link |
+Untreated high fever can harm a pregnancy. UK advice still supports paracetamol when needed, at the lowest dose for the shortest time. Vaccines do not cause autism.
+### Treatments with weak evidence
+Folinic acid, special diets, oxygen and stem cells are promoted online. Trials are small or negative. Do not advise them outside research.
+## X
+### Recurrence: 1,605 baby brothers and sisters (2024)
+| Group | Chance |
+| All | 20% |
+| General population | 1 to 3% |
+Higher in boys, when the older affected child is a girl, and when two or more older children are affected (about 1 in 3 or more). Children in these studies were watched closely, so population studies give lower figures, of about 10%.
+### Worked example: a gene is found
+A boy has autism and a new CHD8 variant. Both parents are clear.
+- Risk from CHD8 in the next child: about 1%.
+- But the family still has the ordinary background of 1 to 3%, and may carry common variants.
+- So say “close to the general population, perhaps a little higher”. Do not say 1%.
+### Worked example: what does the 2024 Swedish study mean?
+- By age 10, autism was found in 1.33% with no exposure and 1.53% with exposure.
+- The gap is 0.2%, or 2 in 1,000.
+- When children of the same mother were compared, the gap went away.
+- So family factors, not the drug, are the likely reason.
+## D
+| Condition | Tells it apart |
+| Hearing loss | Test |
+| Learning disability alone | Social skills match general level |
+| Language disorder | Good social interest |
+| Attachment and trauma | History; may occur together |
+| <a href="#ref-rett-syndrome">Rett</a> | Lost hand use |
+| Landau-Kleffner syndrome | Loss of language, sleep EEG |
+| Late-onset metabolic disease | Lost skills, movement signs |
+| <a href="#ref-fetal-alcohol-spectrum-disorder">Alcohol exposure</a> | History |
+| Selective mutism | Speaks at home |
+## N
+- Lifelong. Strengths and needs change with age and setting.
+- Learning disability in about a third. Epilepsy in up to a fifth or so, higher with learning disability.
+- Mental health: anxiety and depression are very common. Suicide risk is raised. Ask.
+- Many adults mask their difficulties, which is tiring.
+- Life expectancy is lower on average, partly from epilepsy, poor access to care and suicide.
+- With the right support, people study, work, love and parent.
+## M
+| Need | Plan |
+| Communication | Speech therapy; signs, pictures or devices |
+| Environment | Quiet rooms, clear plans, warning of change |
+| Clinic visit | Ask what helps; send photographs of the clinic; longer slot |
+| Distress | Look for pain, sleep loss, noise and demand first |
+| Sleep | Routine; melatonin by a specialist |
+| ADHD, anxiety | Treat |
+| Epilepsy | Standard care |
+| Health | Yearly check for those with learning disability |
+| Family | Carer’s assessment, peer groups |
+| Drugs for core features | None are advised |
+## G
+- Ask which words the person prefers. Many say “autistic person”.
+- Some autistic people have worries about gene testing and its aims. Listen. Testing is a choice.
+- “We may find a reason in about 1 or 2 in 10. It can tell us about health risks, and what may happen in a next pregnancy. It will not change who your child is.”
+- A normal result does not mean that autism is not genetic.
+- A low-penetrance copy number change may be a part of the answer and not the whole.
+- Do not blame older parents, vaccines or parenting.
+## P
+- There is no prenatal test for autism. Polygenic scores should not be used on embryos or in pregnancy.
+- Known strong variant in the family: testing is possible. It cannot tell you about severity, or whether the child would be autistic.
+- UK law limits sex selection to serious sex-linked medical conditions.
+- Valproate: follow MHRA rules. Exposure raises the risk of autism and birth defects.
+- A new baby in the family: watch early communication, and refer early if there is concern.
+## Q
+? What share had a gene answer in the 2024 study of 405 people?
+= 16%.
+? What is the recurrence after one autistic child in the baby siblings study?
+= 20%.
+? The head is 4 SD above the mean. Which gene matters for later cancer care?
+= PTEN.
+? A child has a CNV and autism. Does the affected sister need her own test?
+= Yes. Brothers and sisters often do not share the cause.
+? What did the Swedish sibling comparison show for paracetamol?
+= No link with autism.
+## W
+- Thoughts of suicide or self-harm: urgent help. Do not assume that it is part of autism.
+- Lost skills at any age: urgent assessment.
+- Sudden change in behaviour: look for pain, fits, constipation, abuse.
+- Not eating or very narrow diet: weight, vitamins, dietitian.
+## S
+National Autistic Society, Ambitious about Autism, Autistica, Unique, Mencap.
+## R
+- [Ozonoff 2024: recurrence](https://doi.org/10.1542/peds.2023-065297)
+- [Miyake 2024: exome testing in 405 people](https://doi.org/10.1038/s41431-023-01335-7)
+- [Selvanayagam 2025: use of genome results](https://doi.org/10.1136/jmg-2024-110463)
+- [Zhang 2025: age at diagnosis and genetics](https://doi.org/10.1038/s41586-025-09542-6)
+- [Ahlqvist 2024: paracetamol, Sweden](https://doi.org/10.1001/jama.2024.3172)
+- [Sheikh 2025: paracetamol, review of reviews](https://doi.org/10.1136/bmj-2025-088141)
+- [Hendry 2025: autistic views on gene testing](https://doi.org/10.1038/s41431-025-01862-5)
+
+@hypermobility-and-hypermobile-eds
+## K
+- Flexible joints are common, and mostly harmless.
+- Hypermobile Ehlers-Danlos syndrome (hEDS) and hypermobility spectrum disorder (HSD) are clinical diagnoses. No gene is known.
+- Your job in genetics is to spot the rare types that have a gene test: vascular, classical and others.
+- Arteries and organs do not rupture in hEDS or HSD.
+- Classification is in dispute. A December 2026 proposal to merge the two and take hEDS out of EDS was temporarily removed for review. Use the 2017 criteria for now.
+- Take symptoms seriously. Rehabilitation helps more than scans or surgery.
+## B
+In Wales, 194 in 100,000 people had a recorded diagnosis in 2017, or about 1 in 500. Seven in 10 were women. Flexible joints alone are found in 10 to 20% of young adults or more, by age, sex and ancestry.
+## T
+### What happened in December 2026
+| Date | Event |
+| 2 December | Papers proposed one name, HSD, for hEDS and HSD together, outside the EDS group |
+| 16 December | The publisher temporarily removed two of the papers for further review, after strong concern about effects on patients and possible conflicts of interest |
+| When checked, 28 December | No final decision. A separate paper on EDS types with a known gene was still online |
+| 2027 | New criteria are expected in spring |
+So in the exam: know the 2017 criteria, know that change is being argued over, and do not tell a patient that their diagnosis has been removed.
+### Biology
+The condition runs in families, but no single gene has been confirmed. Many reported genes came from one family or small studies, and have not been repeated. Plasma protein patterns and machine learning studies are research only.
+## H
+- Joints: which, how often, with what force? Who put them back?
+- Pain: where, how long, sleep, mood.
+- As a child: party tricks, sprains, late walking, “growing pains”.
+- Dizziness on standing, fast heartbeat, bowel symptoms, bladder, fatigue.
+- Skin: splitting, wide scars, bruising.
+- Red flags in the person or family: aneurysm, dissection, rupture of bowel or womb, collapsed lung, sudden death under 50, lens dislocation, retinal detachment, fractures.
+- Effect on work, study and care of others. What matters most to the person?
+## E
+### Beighton score (out of 9)
+| Test | Points |
+| Little finger bends back past 90 degrees | 1 each side |
+| Thumb touches the forearm | 1 each side |
+| Elbow bends back past 10 degrees | 1 each side |
+| Knee bends back past 10 degrees | 1 each side |
+| Palms flat on the floor, knees straight | 1 |
+Positive: 6 or more before puberty, 5 or more to age 50, 4 or more after 50. One point short can count if two of five history questions are positive.
+### Skin and body
+How to check stretch: pinch the skin on the inside of the forearm, midway along. Over 1.5 cm is more than normal. Look for soft skin, stretch marks, small fatty lumps on the heels when standing, hernias, high palate and long fingers.
+Look for signs that do not fit: thin see-through skin, wide paper-like scars, split uvula, blue sclerae, bent spine from birth, muscle weakness.
+## I
+- No gene test for typical hEDS or HSD. It is not in the Test Directory.
+- R101 only for signs of another EDS type. R125 if the aorta leads.
+- Echocardiogram: murmur, Marfan signs or family aortic disease.
+- Simple blood tests to exclude other causes: blood count, ferritin, thyroid, coeliac, inflammation, vitamin D.
+- Standing heart rate test for dizziness.
+- Avoid repeated MRI, mast cell panels and private gene panels without a clear question.
+## V
+### 2017 criteria for hEDS (adults): all three are needed
+| Criterion | Content |
+| 1 | Generalised joint hypermobility (Beighton) |
+| 2 | Two of: A, five or more body signs; B, a first-degree relative who meets the criteria; C, long-term joint pain or repeated dislocation |
+| 3 | No unusual skin fragility, and other causes excluded |
+The 12 body signs in A include soft skin, mild stretch, unexplained stretch marks, heel lumps, hernias, thin scars at two sites, prolapse, crowded teeth with high palate, long fingers, long arm span, mitral valve prolapse, and wide aortic root.
+People with symptoms who do not meet these have HSD. Care is the same. Children are usually described as having hypermobility, with symptoms, and are not given the hEDS label.
+### New study of signs (2026)
+Researchers compared 142 people with hEDS, 113 with HSD and 71 with other long-term pain. hEDS and HSD overlapped on most measures. Seven groups of features set both apart from the others. These need testing before use.
+### Heart and vessels
+Mild widening of the aortic root and mitral prolapse can occur. GeneReviews found no raised risk of serious heart events.
+## X
+### Worked example: hEDS or vascular EDS?
+A young woman has flexible joints and bruises. She has read about vascular EDS.
+- hEDS and HSD: about 1 in 500.
+- Vascular EDS: about 1 in 100,000.
+- Before you examine her: 200 people have hEDS or HSD for each one with vascular EDS.
+- Large joint laxity makes vascular EDS less likely, not more. With no thin skin, family rupture or typical face, the chance is tiny.
+- A COL3A1 test would more often find an uncertain variant than a true one.
+### Worked example: flexible joints in the clinic
+If 15% of women in their 20s are flexible, and 30% of a pain clinic are flexible, half of the flexible people in that clinic would be so by chance.
+So flexibility alone does not explain pain.
+### Family risk
+| Setting | Chance |
+| Child of an affected parent | Often quoted as up to 1 in 2 for flexible joints; severe symptoms are much less certain |
+| Prenatal test | None |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-vascular-ehlers-danlos-syndrome">Vascular EDS</a> | Thin skin, rupture, small joints only |
+| <a href="#ref-classical-ehlers-danlos-syndrome">Classical EDS</a> | Wide paper-thin scars |
+| TNXB-related EDS | Very stretchy skin, normal scars, recessive |
+| <a href="#ref-marfan-syndrome">Marfan</a> | Lens, aorta, tall |
+| <a href="#ref-loeys-dietz-syndrome">Loeys-Dietz</a> | Split uvula, twisted arteries |
+| <a href="#ref-stickler-syndrome">Stickler</a> | Short sight, cleft, hearing |
+| <a href="#ref-osteogenesis-imperfecta">Osteogenesis imperfecta</a> | Fractures, blue sclerae |
+| Collagen VI or other myopathy | Weakness, tight long finger muscles |
+| Inflammatory arthritis | Swelling, morning stiffness |
+| Fibromyalgia | Widespread pain, normal joints |
+## N
+- Flexibility falls with age, in men more than women.
+- Many people have ups and downs. Stiffness may replace looseness.
+- Loss of fitness makes pain and dizziness worse, and is the part that can be changed.
+- Life span is normal.
+- Some are severely disabled, and need long-term support. They often describe years of not being believed.
+## M
+| Need | Plan |
+| First | Believe, explain, name it. Say what it is not |
+| Exercise | Slow strength and control work with a physiotherapist who knows hypermobility |
+| Daily life | Pacing, occupational therapy, aids where they help |
+| Pain | Pain team approach; avoid long-term opioids |
+| Dizziness | Fluids, salt if safe, compression, graded exercise |
+| Bowel | Standard care; avoid needless tube feeding or surgery |
+| Surgery | High failure rate for loose joints; second opinion |
+| Splints | Short term, for tasks |
+| Sleep and mood | Treat; not a sign that symptoms are “in the mind” |
+| Teeth, pelvic floor | Refer as needed |
+| Unproven care | Caution with neck fusion, prolotherapy, long antibiotic or mast cell treatment |
+Care belongs mainly in local services: GP, physiotherapy, rheumatology and pain teams. The national EDS services in London and Sheffield are for rare types.
+## G
+- “You have very flexible joints that are hard to control. Your pain is real. The good news is that your arteries and organs are not at risk from this.”
+- Explain why there is no gene test. Say that a clear test for another type would not explain the pain.
+- If she asks about the news: “Experts disagree about the name. Your care and your diagnosis do not change today.”
+- Children who are flexible and well need no label.
+- Avoid the word “just”.
+## P
+- Most pregnancies go well. Joint and pelvic pain are common.
+- Labour may be fast. Local anaesthetic may work less well; tell the anaesthetist early.
+- Care with leg position. Tears may heal slowly.
+- Caesarean only for the usual reasons.
+- A 2024 international group wrote advice on pregnancy care. It rests mostly on low-certainty evidence.
+- Some medicines need review before pregnancy.
+## Q
+? Which gene do you test for typical hEDS?
+= None. No gene is known.
+? What Beighton score counts at age 30?
+= 5 or more out of 9.
+? Are the 2017 criteria still in use?
+= Yes, when checked in December 2026.
+? Which sign on the skin points to classical EDS instead?
+= Wide, paper-thin scars.
+? A patient asks if her artery will burst. What do you say?
+= Not from hEDS or HSD, if there are no signs of another type.
+## W
+- Sudden severe chest, back or belly pain: call 999, whatever the label.
+- Family dissection, rupture or sudden death: urgent review for vascular EDS or aortic disease.
+- New weakness, numb saddle area or bladder change: emergency.
+- Fast weight loss: look for eating disorder or gut disease.
+## S
+Ehlers-Danlos Support UK, Hypermobility Syndromes Association, PoTS UK, Versus Arthritis.
+## R
+- [Malfait 2017: classification and criteria](https://doi.org/10.1002/ajmg.c.31552)
+- [BMJ, 21 December 2026: papers removed for review](https://doi.org/10.1136/bmj-2026-101795)
+- [Notice on the steering committee paper](https://doi.org/10.1002/ajmg.c.70056)
+- [Hakim 2026: signs in hEDS and HSD](https://doi.org/10.1002/ajmg.c.70033)
+- [Demmler 2019: how common in Wales](https://doi.org/10.1136/bmjopen-2019-031365)
+- [Pezaro 2024: pregnancy care](https://doi.org/10.1371/journal.pone.0302401)
+- [GeneReviews: hypermobile EDS](https://www.ncbi.nlm.nih.gov/books/NBK1279/)
+
+@classical-ehlers-danlos-syndrome
+## K
+- COL5A1 in most, COL5A2 in some. Type V collagen sets the width of collagen fibres.
+- The clue is on the shins, knees and forehead: wide, paper-thin scars.
+- Skin stretches far, then snaps back. In cutis laxa it hangs.
+- One COL1A1 variant, p.Arg312Cys, gives the same skin with a risk of artery rupture. Read the gene and the variant.
+- Bruises and scars in a toddler can be mistaken for abuse.
+- Tell surgeons before any operation.
+## B
+About 1 in 20,000 to 40,000 people.
+## T
+| Gene | Inheritance | Picture |
+| COL5A1 | Dominant | Most; usually half the normal amount |
+| COL5A2 | Dominant | Fewer; often more severe |
+| COL1A1 p.Arg312Cys | Dominant | Classical skin, vessel rupture |
+| TNXB (both copies) | Recessive | Very stretchy skin, normal scars |
+| AEBP1 (both copies) | Recessive | Classical-like, with thin bones |
+### Biology
+Type V collagen lies inside type I fibres. It starts the fibre and limits its width. With half the amount, there are fewer fibres and some are huge and cauliflower-shaped under the electron microscope. Skin and joint capsules are weak. Vessel walls depend more on type III collagen, so they are mostly spared.
+### Classification
+The 2017 list is the standard. A panel proposed two-part names in December 2026, such as “COL5A1-related classical EDS”. This part of the work was not among the papers known to be removed when checked on 28 December. The gene-based diagnosis does not change.
+## H
+- Skin that split with small knocks. Stitches that tore or left wide scars.
+- Bruising, always in the same places.
+- Premature birth after waters broke early.
+- Late walking, tired legs, dislocations.
+- Hernias, prolapse.
+- Social care referral over bruises.
+- Parents and siblings: look at their shins too.
+- Artery rupture, stroke or sudden death (think of COL1A1 or vascular EDS).
+## E
+| Look at | Find |
+| Skin feel | Soft, velvet or dough-like |
+| Skin stretch | Over 1.5 cm at the forearm or hand, 3 cm at the neck, elbow or knee |
+| Scars | Wide, thin, wrinkled; brown stain |
+| Lumps | Fleshy lumps over elbows and knees; small hard fatty lumps on shins |
+| Eyelids | Extra fold; a flap of skin can be turned out easily |
+| Joints | Beighton 5 or more; flat feet |
+| Face | Scars on forehead and chin |
+How to test stretch: use the inside of the forearm, where there is no scar. Pull until you feel resistance, measure, then let go. It should snap back at once.
+### 2017 criteria
+| Type | Signs |
+| Major | Stretchy skin with thin scars; generalised hypermobility |
+| Minor (any three) | Easy bruising; soft skin; skin splits; fleshy lumps; fatty lumps; hernia; skin folds at the eyes; joint injuries; a close relative |
+Suspect with the skin major sign plus either hypermobility or three minor signs. A gene test confirms it.
+## I
+- R101. Ask that COL5A1 copy number is included.
+- No variant with a strong picture: skin biopsy for RNA or electron microscopy through the national EDS service.
+- Clotting tests are normal. Do them if bleeding is out of proportion, or if abuse is a question.
+- Echocardiogram at diagnosis.
+- COL1A1 p.Arg312Cys: vessel imaging and care as for vascular risk.
+- Bone density if fractures occur, or with AEBP1.
+## V
+### International review of COL5A1 disease (2026)
+Experts agreed on five core signs: stretchy skin, thin scars, fragile skin, bruising and loose joints. A gene result is needed for a firm diagnosis. Data on ageing, pregnancy and long-term outcome are still thin.
+### COL1A1 and COL1A2 (2026)
+A review decided that most mixed EDS and brittle bone pictures should be named by gene, not as EDS. It kept p.Arg312Cys (one copy) and p.Glu684Lys (two copies) as EDS, since they have the full EDS pattern.
+### TNXB (2026)
+About 140 people are known. Skin is very stretchy but heals well. Warning signs are bowel rupture, tear of the windpipe during intubation, and leg swelling. People with one TNXB variant are not counted as having this disease.
+### Vessels
+Artery rupture is reported in a few people with COL5A1 variants. The risk is far lower than in vascular EDS. Take sudden pain seriously all the same.
+## X
+| Feature | How often, about |
+| Stretchy skin | Nearly all |
+| Thin, wide scars | Nearly all |
+| Easy bruising | Nearly all |
+| Generalised hypermobility | Most, not all |
+| Wide aortic root | A few to a quarter; mostly mild |
+| Gene variant found with a full picture | Over 90% |
+### Worked example: parents look clear
+A child has a COL5A1 variant. Neither parent has scars. About half of cases are new.
+- Test both parents. If both are clear, the chance for the next child is about 1%.
+- If one carries it with mild signs, it is 1 in 2.
+- Do not rely on the examination alone. Signs vary widely.
+### Worked example: is it p.Arg312Cys?
+Say 2% of people with a classical picture carry this COL1A1 variant. A panel finds a COL5A1 variant in 90%.
+- If the panel leaves out COL1A1, 1 in 5 of the unsolved 10% could be this variant (2 ÷ 10).
+- These are the people with the greatest vessel risk.
+- So check that COL1A1 was read before you close the case. The 2% is only an example.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-vascular-ehlers-danlos-syndrome">Vascular EDS</a> | Thin see-through skin, not stretchy |
+| <a href="#ref-hypermobility-and-hypermobile-eds">hEDS or HSD</a> | Scars near normal |
+| TNXB-related EDS | No thin scars |
+| Cutis laxa | Skin hangs, slow recoil |
+| <a href="#ref-loeys-dietz-syndrome">Loeys-Dietz</a> | Uvula, arteries |
+| Dermatosparaxis | Severe skin tears, sagging face |
+| Periodontal EDS | Early gum loss, shin stain |
+| Bleeding disorder | Clotting tests, normal skin |
+| Non-accidental injury | Pattern, delay, other injuries. Both can be true |
+| Steroid excess | Thin skin, wide purple marks |
+## N
+- Toddlers: falls cause splits on the forehead, chin and shins.
+- School age: joint sprains, tired hands, worry about scars.
+- Teens and adults: pain, dislocations, varicose veins, hernias.
+- The aortic root may be mildly wide, and seldom gets worse.
+- Healing is slow at every age.
+- Life span is normal.
+## M
+| Need | Plan |
+| Skin protection | Shin, knee and forehead pads; soft helmet when learning to walk or ride |
+| Wounds | Close in two layers without tension, tape the edges, leave stitches in for twice as long |
+| Bruising | Vitamin C may help a little; avoid aspirin if there is no need |
+| Surgery | Letter for surgeon and anaesthetist; careful tape removal |
+| Joints | Physiotherapy; swimming; avoid heavy contact sport |
+| Heart | Echo yearly if wide root or valve prolapse; otherwise not often |
+| Pain | Pain team approach |
+| School | Plan for falls, writing and sport |
+| Safeguarding | Letter for A&E. Still follow child protection rules |
+| Scars | Skin camouflage, psychology if wanted |
+| Sun, piercings, tattoos | Care: poor healing |
+## G
+- “Collagen is like rope. In your skin the rope has fewer and uneven strands.”
+- 1 in 2 for each child. Severity cannot be predicted, even within a family.
+- Reassure about arteries when the gene is COL5A1. Say what to do about sudden pain.
+- Examine relatives with bruises and scars, and offer testing.
+- Families who have faced abuse questions may be angry. Acknowledge it.
+## P
+- Affected mother: early waters breaking, fast labour, large tears, heavy bleeding, prolapse, slow healing.
+- Affected baby: waters may break early too, because the membranes are fetal tissue. Breech and floppy at birth.
+- Birth plan: consultant review, gentle repair, long-lasting stitches, watch for bleeding.
+- Prenatal testing and PGT are possible. Few ask for prenatal testing.
+- Known COL1A1 p.Arg312Cys: treat pregnancy as high risk for vessels.
+## Q
+? Which skin sign best separates classical from hypermobile EDS?
+= Wide, paper-thin scars.
+? What does type V collagen do?
+= It starts type I fibres and controls their width.
+? Which COL1A1 variant looks like classical EDS but carries a vessel risk?
+= p.Arg312Cys.
+? How long are skin stitches left in?
+= About twice as long as usual.
+? Stretchy skin, normal scars, both parents well. Which gene?
+= TNXB, with two faulty copies.
+## W
+- Sudden severe chest, back, belly or head pain: call 999.
+- Deep wound: A&E, with the care letter.
+- Waters breaking early: maternity unit at once.
+- Bruises with no clear story: follow safeguarding rules, whatever the diagnosis.
+## S
+Ehlers-Danlos Support UK, Changing Faces, Contact.
+## R
+- [Malfait 2017: classification and criteria](https://doi.org/10.1002/ajmg.c.31552)
+- [Angwin 2026: COL5A1-related classical EDS](https://doi.org/10.1002/ajmg.c.70048)
+- [van Dijk 2026: COL1A1 and COL1A2](https://doi.org/10.1002/ajmg.c.70049)
+- [Lechner 2026: TNXB](https://doi.org/10.1002/ajmg.c.70040)
+- [Malfait 2026: two-part names for gene-based types](https://doi.org/10.1002/ajmg.c.70042)
+- [GeneReviews: classic EDS](https://www.ncbi.nlm.nih.gov/books/NBK1244/)
+- [GeneReviews: TNXB-related EDS](https://www.ncbi.nlm.nih.gov/books/NBK584019/)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

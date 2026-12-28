@@ -2330,26 +2330,26 @@ P Large size, excess fluid, diaphragm hernia, cystic hygroma or raised AFP. Plan
 S Child Growth Foundation, Unique.
 
 @temple-and-kagami-ogata-syndromes
-B Genes at 14q32 are imprinted. In Temple syndrome, DLK1 and RTL1 from the father are not active: maternal UPD14 (about 70 to 80%), paternal deletion or loss of methylation. In Kagami-Ogata syndrome, the reverse happens: paternal UPD14, maternal deletion or gain of methylation.
+B Genes at 14q32 are imprinted. In Temple syndrome, DLK1 and RTL1 from the father are not active: maternal UPD14 (about half), loss of methylation (about 40%) or paternal deletion. In Kagami-Ogata syndrome, the reverse happens: paternal UPD14, maternal deletion or gain of methylation.
 H Temple: small baby, floppy, tube-fed, early puberty, weight gain. Kagami-Ogata: severe excess fluid, prematurity and ventilation.
 E Temple: small hands and feet, broad forehead, short stature, loose joints. Kagami-Ogata: full cheeks, protruding philtrum, short webbed neck, small bell-shaped chest, exomphalos or split muscles.
 I Methylation at MEG3 (R452, R268 or R263 by presentation). • Then array and UPD study. • Parental karyotype for a translocation of chromosome 14. • Chest X-ray: “coat-hanger” ribs.
 D Temple: Prader-Willi and Silver-Russell syndromes. Kagami-Ogata: skeletal dysplasia (Jeune), Beckwith-Wiedemann syndrome.
-N Temple: IQ is often normal or mildly reduced; puberty comes early, at about 8 to 9; adult height is short with obesity and type 2 diabetes risk. Kagami-Ogata: about a quarter to a third die in infancy; survivors improve in breathing but have learning disability. Hepatoblastoma is reported in Kagami-Ogata.
+N Temple: IQ is often normal or mildly reduced; early puberty in 60 to 85%; adult height is short with obesity and type 2 diabetes risk. Kagami-Ogata: about a quarter to a third die in infancy; survivors improve in breathing but have learning disability. Hepatoblastoma is reported in Kagami-Ogata.
 M Temple: feeding, growth hormone, treat early puberty, weight and glucose checks. • Kagami-Ogata: neonatal ventilation, tube feeding, abdominal wall surgery, and liver ultrasound with AFP in early childhood after specialist advice.
 G UPD with normal parents’ chromosomes: under 1%. Robertsonian translocation: about 1% or less. Deletions: 1 in 2, with effect depending on which parent passes it on.
-P Kagami-Ogata: polyhydramnios, small chest and exomphalos with a large placenta. Offer methylation testing. Consider UPD14 when a parent has a 13;14 or 14;21 translocation.
+P Kagami-Ogata: polyhydramnios, small chest and exomphalos with a large placenta. Use an array with SNPs or a UPD study: methylation tests on fetal samples can miss it. Consider UPD14 when a parent has a 13;14 or 14;21 translocation.
 S Child Growth Foundation, Unique.
 
 @alagille-syndrome
-B JAG1 (over 90%) and NOTCH2 (1 to 2%) carry Notch signals that form bile ducts, heart, spine and vessels. Incidence is about 1 in 30,000 to 50,000.
+B JAG1 (over 90%) and NOTCH2 (2 to 4%) carry Notch signals that form bile ducts, heart, spine and vessels. Incidence is about 1 in 30,000 to 50,000.
 H Jaundice in the first 3 months, pale stools, itch, poor growth, bleeding. • Fractures. • Relatives with murmur, butterfly vertebrae or kidney disease.
 E Broad forehead, deep-set eyes, pointed chin, xanthomas, murmur of peripheral pulmonary stenosis, liver and spleen.
 I Liver tests with GGT, bile acids, cholesterol, clotting. • Echocardiogram, spine X-ray, slit lamp, kidney scan. • R171. • Head MRI with angiogram at baseline, often by about 8 and before major surgery.
 D Biliary atresia (exclude quickly), PFIC, alpha-1 antitrypsin deficiency, cystic fibrosis, 22q11.2 deletion, and isolated tetralogy of Fallot.
-N Liver disease ranges from none to cirrhosis. Only about 25 to 40% keep their own liver to 18 when they present with infant cholestasis. Heart disease is the main early cause of death. Bleeding in the brain causes about 10 to 25% of deaths.
+N Liver disease ranges from none to cirrhosis. Of 1,433 children in one study, 40% kept their own liver to 18. Heart disease is the main early cause of death. Bleeding in the brain causes about 10 to 25% of deaths.
 M Vitamins A, D, E and K, high-energy diet with medium-chain fats. • Itch: rifampicin, IBAT inhibitors under specialist criteria. • Avoid Kasai surgery. • Transplant, after vessel imaging. • Heart, kidney and bone care. • Avoid contact sport with a large spleen.
-G Autosomal dominant, 1 in 2. 50 to 70% are new, with up to 8% germline mosaicism. Parents may have only a heart murmur or eye sign: test them before any living liver donation.
+G Autosomal dominant, 1 in 2. About 60% are new, with up to 8% germline mosaicism. Parents may have only a heart murmur or eye sign: test them before any living liver donation.
 P Severity cannot be predicted by testing. Fetal heart scan. Affected mothers need joint liver and heart care.
 S Children’s Liver Disease Foundation.
 
@@ -2359,9 +2359,9 @@ H Thumb or arm difference, murmur, palpitations, faints, pacemaker. • Family h
 E Thumbs, thenar muscle, wrist rotation, forearm length, sloping shoulders, limited elbow movement. The left side is often worse. Feet are normal.
 I X-ray of hands and wrists: extra or abnormal carpal bones may be the only sign. • ECG, echocardiogram. • R27. • Chromosome breakage if there are other signs.
 D Fanconi anaemia, TAR syndrome, VACTERL association, Townes-Brocks, SALL4 (Duane-radial ray) and Nager syndromes, 22q11.2 deletion and thalidomide.
-N Heart defects affect about 75%: atrial or ventricular septal defects. Heart block and atrial fibrillation can develop even with a normal heart structure. Learning is normal. Gain-of-function variants give more arrhythmia.
+N Heart defects affect about 75 to 90%: atrial or ventricular septal defects. Heart block and atrial fibrillation can develop even with a normal heart structure. Learning is normal. Gain-of-function variants give more arrhythmia.
 M ECG yearly, with 24-hour monitoring if there is conduction disease. • Echocardiogram every 5 years or as needed. • Hand surgery in the first year, such as making a thumb. • Occupational therapy. • Pacemaker when required.
-G Autosomal dominant, 1 in 2, with full penetrance if wrists are X-rayed. Up to 85% may be new in isolated cases. Severity in a parent does not predict the child’s.
+G Autosomal dominant, 1 in 2, with full penetrance if wrists are X-rayed. Up to 60% have no family history. Severity in a parent does not predict the child’s.
 P Detailed limb and heart scan from 16 to 20 weeks. Prenatal testing and PGT are available.
 S Reach (upper limb differences), British Heart Foundation.
 
@@ -2378,7 +2378,7 @@ P Small or absent stomach bubble, excess fluid, kidney or limb anomaly, and sing
 S VACTERL Association Support Group UK, TOFS.
 
 @fetal-alcohol-spectrum-disorder
-B Alcohol harms the developing brain at any stage. UK estimates suggest 2 to 4% of children, higher in looked-after children. No safe amount is known. SIGN 156 and NICE quality standards guide UK diagnosis.
+B Alcohol harms the developing brain at any stage. A Manchester school study found 1.8%, or 3.6% with possible cases, higher in looked-after children. No safe amount is known. SIGN 156 and NICE quality standards guide UK diagnosis.
 H Amount, pattern and timing of drinking, asked without blame, including before the pregnancy was known. • Other drugs, care history, trauma. • Memory, impulse control, school and sleep.
 E Three key signs: short eye openings, smooth philtrum, thin upper lip (use a lip-philtrum guide). Growth, head size, heart, joints and hearing.
 I Neurodevelopmental assessment over ten areas: severe problems in at least three. • Microarray (R28) and consider fragile X. • Hearing, sight, and MRI only for signs.
@@ -2409,12 +2409,12 @@ I Test when there is learning disability, unusual features, seizures, regression
 D Fragile X, tuberous sclerosis, Rett, Angelman and Phelan-McDermid syndromes, 16p11.2, 15q duplication, CHD8, ADNP, SCN2A and SYNGAP1 disorders, PKU, hearing loss, and Landau-Kleffner syndrome.
 N Lifelong, with a very wide range of ability. About a third have learning disability and up to a quarter to a third epilepsy, with peaks in early childhood and the teens. Anxiety and depression are common. Women are diagnosed later.
 M Support communication, environment and family. • Treat sleep, anxiety, epilepsy and ADHD. • No drug treats the core features. • Avoid diets or treatments without evidence. • Physical health checks.
-G Unexplained: about 10 to 20% for a younger sibling, higher if the child at risk is a boy, and about 30% or more after two affected children. A gene result may give a clearer figure, but often only part of the cause.
+G Unexplained: about 20% for a younger sibling in close follow-up studies (about 10% in population studies), higher if the child at risk is a boy, and about 30% or more after two affected children. A gene result may give a clearer figure, but often only part of the cause.
 P No prenatal test for unexplained autism. For a known variant, explain that it cannot predict severity. Paracetamol and vaccines have not been shown to cause autism.
 S National Autistic Society.
 
 @hypermobility-and-hypermobile-eds
-B Joint laxity is a common trait. Hypermobile EDS has no known gene, and overlaps with hypermobility spectrum disorder. Together they are found in an estimated 1 in 500 or more people. The older idea of a single dominant gene has not held up.
+B Joint laxity is a common trait. Hypermobile EDS has no known gene, and overlaps with hypermobility spectrum disorder. Together they are found in an estimated 1 in 500 or more people. The older idea of a single dominant gene has not held up. The 2017 criteria still apply: a December 2026 proposal to merge the two was temporarily removed for review.
 H Dislocations, pain, tiredness, dizziness on standing, bowel symptoms, injuries as a child. • Family aneurysm, dissection, organ rupture, early death, retinal detachment. • Impact on school or work.
 E Beighton score: 5 of 9 after puberty, 6 before puberty, 4 over 50. Skin stretch and scars, palate, arm span, blue sclerae, chest, heart and eyes.
 I None genetic for typical cases: it is not a Test Directory indication. • R101 only for signs of another EDS type. • Echocardiogram only for a murmur, Marfan signs or family aortic disease. • Exclude thyroid disease, coeliac disease, anaemia and inflammatory arthritis.
@@ -2429,7 +2429,7 @@ S Hypermobility Syndromes Association, Ehlers-Danlos Support UK.
 B COL5A1 and COL5A2 variants reduce type V collagen, which controls fibre width. They are found in over 90% who meet criteria. COL1A1 p.Arg312Cys gives a similar picture with arterial risk. Prevalence is about 1 in 20,000 to 40,000.
 H Skin splitting with minor knocks, stitches that tear, bruising, dislocation, hernia, prolapse. • Prematurity from ruptured membranes. • Relatives with the same scars.
 E Velvety, stretchy skin, wide thin “cigarette paper” scars over knees, shins and forehead, fleshy lumps at elbows and knees, small fatty lumps, flat feet and joint laxity.
-I R101. • Major criteria: skin stretch with thin scars, and joint hypermobility. • Skin electron microscopy is rarely needed. • Baseline echocardiogram. • Clotting tests are normal.
+I R101. • Major criteria: skin stretch with thin scars, and joint hypermobility. • Skin electron microscopy is rarely needed. Check that COL1A1 was read. • Baseline echocardiogram. • Clotting tests are normal.
 D Vascular EDS, classical-like EDS (TNXB: no thin scars), cutis laxa, Loeys-Dietz syndrome, osteogenesis imperfecta, non-accidental injury and bleeding disorders.
 N Skin problems are worst in childhood. Aortic root dilatation is mild and seldom progresses; dissection is rare. Life span is normal. Arterial rupture is reported occasionally.
 M Shin and knee guards for children. • Deep and skin stitches without tension, left twice as long, with tape. • Physiotherapy. • Echocardiogram every few years only if abnormal. • Letter for schools and emergency departments.

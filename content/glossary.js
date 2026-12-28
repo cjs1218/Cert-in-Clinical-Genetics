@@ -401,6 +401,18 @@ glypican-3 = the protein made by GPC3. It holds back growth signals at the cell 
 hepatoblastoma = a rare liver cancer of early childhood. Blood AFP is usually high.
 semicircular canals; semicircular canal = three small tubes in the inner ear that sense turning of the head.
 neurosusceptibility = a raised chance of learning, behaviour or mental health problems, with many carriers staying well.
+Notch signalling = a way for touching cells to tell each other what to become. It shapes bile ducts, heart and vessels.
+butterfly vertebra; butterfly vertebrae = a spine bone split down the middle, so that it looks like a butterfly on X-ray.
+IBAT inhibitor; IBAT inhibitors = a drug that stops bile acids being taken back from the gut. It eases itch.
+portal hypertension = high pressure in the veins that feed the liver. It can cause a large spleen and bleeding.
+Beighton score = a nine-point test of joint flexibility: little fingers, thumbs, elbows, knees and spine.
+atrophic scars; atrophic scar; atrophic scarring = scars that are wide, thin and wrinkled like cigarette paper.
+hypermobility spectrum disorder; HSD = flexible joints with symptoms, in someone who does not meet the criteria for hypermobile EDS.
+tethered cord = a spinal cord held down at its lower end. It can cause weak legs and bladder problems as a child grows.
+triphalangeal thumb = a thumb with three bones, like a finger.
+GnRH analogue = a hormone drug that pauses early puberty.
+ursodeoxycholic acid = a bile acid medicine used to help bile flow.
+Wood’s lamp = an ultraviolet light that makes pale skin patches easier to see.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
