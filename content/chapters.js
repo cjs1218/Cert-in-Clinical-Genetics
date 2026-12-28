@@ -3043,8 +3043,8 @@ H Normal at birth, poor growth from the first year, hair loss, stiff joints, hea
 E Large head for face, visible scalp veins, beaked nose, small jaw, thin tight skin, loss of fat, small collarbones, bent joints and horse-riding stance. Blood pressure and murmurs.
 I LMNA testing (R158 or R27). • X-rays: loss of finger ends and collarbones. • ECG, echocardiogram, carotid ultrasound, brain MRI and lipids.
 D Mandibuloacral dysplasia (LMNA, ZMPSTE24), atypical LMNA progeria, Wiedemann-Rautenstrauch syndrome (POLR3A), Cockayne syndrome, Nestor-Guillermo syndrome (BANF1), and restrictive dermopathy.
-N Average survival is about 14 to 15 years untreated, with death from heart attack or stroke. Learning is normal. Cancer risk and cataract are not raised, unlike Werner syndrome.
-M Lonafarnib, which adds about 2.5 to 4 years on average. • Low-dose aspirin, blood pressure control, good hydration. • High-calorie small meals. • Physiotherapy, foot padding, hip review. • Nitroglycerin and emergency plan. • School adaptation and family support.
+N Average survival is about 14 to 15 years untreated. Death is mostly from heart failure, heart attack or stroke. Learning is normal. Cancer risk and cataract are not raised, unlike Werner syndrome.
+M Lonafarnib, which adds years of life. NHS England funds it from 12 months of age (policy of July 2026). Do not give midazolam with it. • Low-dose aspirin, blood pressure control, good hydration. • High-calorie small meals. • Physiotherapy, foot padding, hip review. • Nitroglycerin and emergency plan. • School adaptation and family support.
 G Autosomal dominant but always new in classic disease. Recurrence under 1%, allowing for germline mosaicism, which is reported. Related disorders can be recessive.
 P Offer prenatal testing after one affected child for reassurance.
 S Progeria Research Foundation, Progeria UK groups.
@@ -3053,11 +3053,11 @@ S Progeria Research Foundation, Progeria UK groups.
 B Psoriasis affects about 2% of UK people. Heritability is about 60 to 90%. HLA-C*06:02 accounts for much of early-onset risk. Over 80 common risk regions act on IL-23 and IL-17 pathways, which biologic drugs target.
 H Onset age, triggers (throat infection, stress, lithium, beta blockers), joint stiffness, bowel and eye inflammation, family. • Sudden pustules with fever.
 E Plaques on elbows, knees and scalp, nail pits, swollen fingers, spine, waist and blood pressure.
-I Clinical diagnosis. • R332 for generalised pustular disease, very early or severe disease (IL36RN, CARD14, AP1S3). • Joint screening questionnaire yearly. • HLA typing is not used in care.
+I Clinical diagnosis. • R332 for generalised pustular disease, very early or severe disease (IL36RN, CARD14; AP1S3 is not on the panel). • Joint screening questionnaire yearly. • HLA typing is not used in care.
 D Eczema, fungal infection, pityriasis rubra pilaris (CARD14), lichen planus, syphilis, cutaneous lymphoma, and DIRA (IL1RN).
 N Lifelong and fluctuating. About 20 to 30% develop arthritis. Heart disease, diabetes and depression are commoner. Generalised pustular disease can be life-threatening.
 M Creams, light treatment, methotrexate and biologics by NICE criteria. • Spesolimab is an NHS option for some adults with generalised pustular flares. • Heart risk checks and weight. • Mental health support.
-G Multifactorial. One affected parent: about 10 to 20%. Both: about 40 to 60%. Sibling: about 6 to 15%. Identical twins: about 35 to 70%. IL36RN: two copies, 1 in 4 to siblings, with incomplete penetrance.
+G Multifactorial. One affected parent: about 10 to 20%. Both: about 40 to 60%. Sibling: about 6 to 15%. Identical twins: about 33% in a large Danish study, and higher in clinic studies. IL36RN: two copies, 1 in 4 to siblings, with incomplete penetrance.
 P Often improves in pregnancy and flares afterwards. Methotrexate and acitretin must be avoided, with acitretin for 3 years before.
 S Psoriasis Association.
 
@@ -3070,7 +3070,7 @@ D Complete androgen insensitivity (sparse hair, 46,XY), imperforate hymen, vagin
 N Ovaries work normally and life span is normal. The main effects are infertility and distress at diagnosis.
 M Psychology and peer support from diagnosis. • Dilators when the woman is ready; surgery is seldom first choice. • Check kidneys, spine and hearing. • Treat painful remnants.
 G Most are sporadic, with about 1 to 5% of relatives affected. 17q12 deletion: 1 in 2, variable. Daughters born through surrogacy have rarely been affected.
-P Genetic motherhood through IVF and surrogacy. Uterus transplant is available in UK research.
+P Genetic motherhood through IVF and surrogacy. Uterus transplant is available in UK research, with two births by February 2026.
 S MRKH Connect, Living MRKH.
 
 @hypospadias
@@ -3081,7 +3081,7 @@ I None if mild with both testes down. • If severe, or with an undescended test
 D Congenital adrenal hyperplasia in a 46,XX baby (exclude first), partial androgen insensitivity, 5-alpha-reductase deficiency, 45,X/46,XY, WT1 disease, Smith-Lemli-Opitz, Opitz G/BBB (MID1) and Mowat-Wilson syndromes.
 N Mild forms need little treatment. Severe forms may need several operations and carry fertility and sexual concerns later.
 M Delay circumcision. • Surgery usually between 6 and 18 months, after discussion of timing and choice. • Follow through puberty in severe cases.
-G Isolated: brother about 1 in 10 (7 to 14%), son about 1 in 10. Higher with severe disease or more affected relatives. Single-gene causes follow their own pattern.
+G Isolated: brother or son about 1 in 20 in Danish national data (clinic studies give 7 to 14%). Higher with severe disease or more affected relatives. Single-gene causes follow their own pattern.
 P Severe types may be seen on scan. Check NIPT or karyotype sex if genitals are unclear.
 S Hypospadias UK, dsdfamilies.
 
@@ -3115,7 +3115,7 @@ H Infertility, small testes, breast growth, low libido. • Unclear genitals (mo
 E Male genitals, small testes, gynaecomastia, height near female average.
 I Karyotype, FISH or array for SRY. • Testosterone low, FSH and LH high. • No sperm. • R146 or R466 route.
 D Klinefelter syndrome, 45,X/46,XY, congenital adrenal hyperplasia with full virilisation (46,XX, no testes: do not miss), and ovotesticular DSD.
-N Learning is normal. Testosterone falls after puberty. Infertility is permanent because AZF regions are absent.
+N Learning is in the normal range for most, with slightly lower working memory. Testosterone falls after puberty. Infertility is permanent because AZF regions are absent.
 M Testosterone from puberty or when low, with bone checks. • Breast surgery if wanted. • Fertility counselling: no sperm retrieval. • Psychological support.
 G SRY-positive: new, very low recurrence. SRY-negative: can be familial, dominant (SOX9 duplication) or recessive (RSPO1, WNT4), so test relatives.
 P Found when male genitals are seen with 46,XX. Check SRY and 17-hydroxyprogesterone.

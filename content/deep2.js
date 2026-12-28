@@ -20908,4 +20908,1117 @@ Ectodermal Dysplasia Society, Alopecia UK.
 - [van Steensel 2003: looks like pachyonychia](https://doi.org/10.1046/j.1523-1747.2003.12527.x)
 - [Pietrzak 2016: white cells](https://doi.org/10.1111/ijd.13152)
 - [Sprecher 2025: new names for thick palms and soles](https://doi.org/10.1093/bjd/ljaf054)
+
+@hutchinson-gilford-progeria
+## K
+- Early ageing of skin, bone and blood vessels, but not of the brain.
+- One silent-looking change in LMNA, c.1824C>T, in most. It makes a sticky protein called progerin.
+- Babies look well at birth. Poor growth, hair loss and tight skin start in the first year or two.
+- Without treatment, average life span is about 14 to 15 years. Heart disease is the cause.
+- Lonafarnib is an NHS treatment in England since July 2026, from 12 months of age.
+- Nearly always a new variant. Recurrence is low.
+## B
+About 1 in 4 to 8 million births. NHS England expects 3 or 4 people to have treatment each year.
+## T
+### From gene to disease
+LMNA makes lamin A, part of the mesh that lines the cell nucleus. New lamin A carries a fatty tag (farnesyl). The tag is normally cut off by an enzyme, ZMPSTE24. The variant c.1824C>T does not change the amino acid (p.Gly608=). But it opens a hidden splice site, and 50 amino acids are lost. The cutting point is in the lost part. So the tag stays, and progerin sticks to the nuclear wall. Lonafarnib stops the tag being added.
+### Related conditions
+| Condition | Gene | Clue |
+| Classic progeria | LMNA c.1824C>T | As above |
+| Non-classic progeria | LMNA, near the same splice site | Milder or worse |
+| Atypical progeroid disease | LMNA, other sites, no progerin | Later onset; fat loss |
+| Mandibuloacral dysplasia | LMNA or ZMPSTE24, two copies | Small jaw and collarbones |
+| Restrictive dermopathy | ZMPSTE24, two copies | Tight skin at birth; early death |
+| Nestor-Guillermo syndrome | BANF1, two copies | No heart disease; long life |
+### Why this matters to every trainee
+It is the best example of a “synonymous” variant that causes disease. Never dismiss a silent change close to, or able to make, a splice site.
+## H
+- Growth: when did it fall away?
+- Hair, brows and lashes lost by age 2 to 3?
+- Hard, tight or lumpy skin on the tummy and thighs.
+- Late teeth.
+- Stiff hips and knees; way of walking.
+- Headaches, brief weakness, fits, chest pain, breathlessness.
+- Learning (normal).
+- Father’s age. Any relative with fat loss or heart disease.
+## E
+| Look at | Find |
+| Head | Large for the face; veins show; fontanelle open late |
+| Face | Thin nose with a beak; small jaw; full eyes |
+| Skin | Thin, shiny, spotted; little fat |
+| Hands | Short finger ends; small nails |
+| Chest | Narrow; short collarbones; high voice |
+| Joints | Knees and hips bent (“horse-riding” stance) |
+| Heart | Pressure, pulses, murmurs |
+## I
+- LMNA sequencing, with splicing checked. LMNA is on R158 (with progeroid features) and R27.
+- ZMPSTE24 is on both. BANF1 is on R27 only.
+- X-rays: collarbones, finger ends, hips.
+- ECG, echocardiogram, carotid ultrasound, brain MRI and vessel images at the start.
+- Blood pressure, lipids, bone density, hearing and eye checks.
+## V
+### The gene (2003)
+In 18 of 20 classic cases, the same new variant was found. Two cases with both copies of chromosome 1q from one parent helped to find the place.
+### Lonafarnib and survival (2018)
+| Group, matched | Deaths over about 2 years |
+| Treated, 63 | 4 (6%) |
+| Untreated, 63 | 17 (27%) |
+It was not a randomised trial. Patients were matched with others from a register. The hazard ratio was 0.23, but the range was wide (0.06 to 0.90). When the cause of death was known, it was heart failure in 79%.
+### A blood marker (2023)
+Progerin in blood was 95 times higher than in other people. Lonafarnib lowered it by 35 to 62%. A bigger and longer fall went with longer life. Adding two other drugs did not help.
+### Heart (2018)
+In 27 children, the first sign on echocardiogram was a stiff left ventricle, in 59%. It got worse with age.
+### On the way
+Base editing and splice-blocking drugs work in mice. They have not been proven in people.
+## X
+### Worked example: how strong is the drug effect?
+- Deaths 27% without and 6% with treatment. Difference: about 21%.
+- Number to treat for about 2 years to avoid one death: 100 ÷ 21 = about 5.
+This is a large effect. But remember the wide range, and that there was no randomisation.
+### Recurrence
+| Setting | Chance |
+| Classic, parents clear | Under 1%, for mosaicism in a parent |
+| ZMPSTE24 or other two-copy disease | 1 in 4 |
+| Child of an affected person | 1 in 2 in theory; very rarely arises |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-werner-syndrome">Werner syndrome</a> | Starts in teens; cataract; cancer |
+| <a href="#ref-cockayne-syndrome">Cockayne syndrome</a> | Small head; brain disease; sun reaction |
+| Wiedemann-Rautenstrauch syndrome | Signs at birth; teeth at birth |
+| <a href="#ref-berardinelli-seip-lipodystrophy">Generalised lipodystrophy</a> | Big muscles; large liver; diabetes |
+| Scleroderma | No bone loss; antibodies |
+| <a href="#ref-hypohidrotic-ectodermal-dysplasia">Ectodermal dysplasia</a> | Normal growth; little sweat |
+## N
+- Growth is about 0.4 to 0.5 kg a year after age 2.
+- Silent strokes on MRI are common by school age.
+- Hip dislocation, dry eyes and low-tone hearing loss are common.
+- Cancer, cataract and dementia are not features.
+- With lonafarnib, some live into their late teens and twenties.
+## M
+### Lonafarnib in England (NHS policy, July 2026)
+| Point | Detail |
+| Who | Age 12 months or over; proven LMNA variant that makes progerin |
+| Before | Planning meeting that includes the diagnosing geneticist; ECG for long QT; potassium, calcium, magnesium; drug review |
+| Not with | Strong CYP3A blockers; midazolam; simvastatin, atorvastatin, lovastatin |
+| Checks | Height and weight every 6 months; bloods, ECG and drug review at least yearly |
+| Not covered | ZMPSTE24 disease, although the UK licence includes it |
+Vomiting and diarrhoea are common at the start.
+### General care
+- Low-dose aspirin, and good fluid intake.
+- Heart, neurology and dental checks each year.
+- Extra calories. Physiotherapy and padded shoes.
+- Hip advice: avoid trampolines.
+- Anaesthetic: small jaw and stiff neck. Tell the team about midazolam.
+- School: same class as age group. They learn at the normal rate.
+## G
+- “A single letter changed by chance. Nothing you did caused it.”
+- Give the diagnosis with a plan, on the same day if possible.
+- Offer contact with the Progeria Research Foundation. It runs trials and a register.
+- Ask what the child knows and wants to know.
+- Register with the NHS rare disease register (NCARDRS), as the policy asks.
+## P
+- After one affected child: offer CVS or amniocentesis for reassurance.
+- No signs on scan in the classic type.
+## Q
+? What does c.1824C>T do?
+= It opens a hidden splice site, and so makes progerin.
+? How does lonafarnib work?
+= It stops the farnesyl tag being added.
+? What is the main cause of death?
+= Heart disease, mostly heart failure.
+? Is learning affected?
+= No.
+? Which sedative must not be given with lonafarnib?
+= Midazolam.
+## W
+- Weakness, slurred speech or a new severe headache: 999, stroke pathway.
+- Chest pain or breathlessness: emergency.
+- Sudden hip pain or refusal to walk: X-ray today.
+- Vomiting on lonafarnib: check fluids and salts early.
+## S
+Progeria Research Foundation, Contact.
+## R
+- [NHS England 2026: lonafarnib policy](https://www.england.nhs.uk/wp-content/uploads/2026/07/2402-commissioning-policy-lonafarnib-hgps.pdf)
+- [Gordon 2018: lonafarnib and survival](https://doi.org/10.1001/jama.2018.3264)
+- [Gordon 2023: progerin in blood](https://doi.org/10.1161/CIRCULATIONAHA.122.060002)
+- [Prakash 2018: the heart](https://doi.org/10.1001/jamacardio.2017.5235)
+- [Eriksson 2003: LMNA found](https://doi.org/10.1038/nature01629)
+- [Koblan 2021: base editing in mice](https://doi.org/10.1038/s41586-020-03086-7)
+
+@psoriasis
+## K
+- Common and mostly multifactorial. No gene test is needed for ordinary plaque psoriasis.
+- Genes explain about two thirds of the risk. HLA-C*06:02 is the strongest single factor.
+- The type to know is generalised pustular psoriasis: sudden fever and sheets of pustules. It can kill.
+- IL36RN: two faulty copies remove the brake on IL-36.
+- Test R332 for pustular disease in infancy, or a likely genetic form of pityriasis rubra pilaris (CARD14).
+- Spesolimab blocks the IL-36 receptor. It is an NHS option for flares in adults.
+## B
+| Type | How common |
+| Any psoriasis, UK | About 2 in 100 |
+| Generalised pustular, England | About 3 in 100,000 |
+## T
+### Plaque type
+Over 80 common risk regions are known. Most act in the IL-23 and IL-17 immune pathways, and these are the targets of modern drugs. No single region is enough to cause disease.
+### Single-gene and near single-gene types
+| Gene | Condition | Inheritance |
+| IL36RN | Generalised pustular psoriasis | Two copies in many; one copy in some |
+| CARD14 | Plaque or pustular disease; pityriasis rubra pilaris from early childhood | Dominant, incomplete |
+| AP1S3 | Pustular disease | Risk variant; one copy |
+| IL1RN | DIRA: pustules and bone pain in a newborn | Recessive |
+| ADAM17, others | Newborn skin and bowel inflammation | Recessive |
+IL36RN, CARD14 and IL1RN are on R332 and R413. AP1S3 was on neither when we checked in December 2026.
+## H
+- Age at onset. Before 40 points to stronger inherited risk.
+- Triggers: sore throat, stress, injury to skin, alcohol, smoking.
+- Medicines: lithium, beta blockers, antimalarials. Stopping steroid tablets suddenly.
+- Stiff joints in the morning for more than 30 minutes; heel pain; whole swollen fingers.
+- Fever with pustules, now or before.
+- Bowel and eye inflammation.
+- Family: psoriasis, arthritis, pustules.
+- Mood. Ask directly.
+## E
+| Look at | Find |
+| Elbows, knees, scalp, lower back | Red plaques with silver scale; darker or purple on dark skin |
+| Folds, genitals | Shiny red, no scale |
+| Nails | Pits, lifting, oily spots |
+| Joints | Swollen finger or toe; heel; spine |
+| Whole skin | Tiny pustules on red skin; lakes of pus |
+| Palms, soles | Yellow-brown spots (palmoplantar pustulosis) |
+| General | Weight, blood pressure |
+How to tell pustular psoriasis from infection: swabs of new pustules are sterile, and the person is ill with a high white count. Treat for infection while you wait.
+## I
+- Clinical diagnosis. Biopsy if unsure.
+- R332: pustular disease in infancy, early or severe disease with a strong family history.
+- R413 if fever and inflammation lead.
+- Pustular flare: blood count, kidney, liver, calcium, albumin, cultures.
+- Do not use HLA typing or a polygenic score to diagnose.
+- Joint questionnaire (PEST) once a year.
+## V
+### Twins (Denmark, 10,725 pairs, 2013)
+| Measure | Result |
+| Had psoriasis at some time | 4.1 to 4.2% |
+| Identical twin also affected | 33% |
+| Non-identical twin also affected | 17% |
+| Share of risk due to genes | 68% (range 60 to 75%) |
+So two thirds of identical twins of an affected person had no psoriasis. This is a good fact for families. It used questionnaires.
+### IL36RN (review, 2024)
+In people with generalised pustular disease, two faulty copies were found in up to 73%, and one copy in up to 33%. In plaque psoriasis alone, two copies were never found. HLA-C*06:02 was no more common than in anyone else. So this is a separate disease. The most common variant differs by region. The maker of spesolimab paid for the review.
+### Spesolimab
+| Trial | Result |
+| Flares, 53 adults (2021) | No visible pustules at 1 week in 54%, against 6% |
+| Prevention, 123 people (2023) | Flare within 48 weeks in 10% on the high dose, against 52% |
+Infections were seen in almost half of treated people by week 12 in the first trial. Both trials were paid for by the maker. NICE (TA1070, June 2025) recommends it for moderate to severe flares in adults, with set scores. That guidance covers treatment of flares, and not prevention.
+## X
+### Worked example: a sister’s risk
+In the Danish twins, 4.2% of people were affected, and 17% of non-identical twins of an affected person.
+- Relative risk = 17 ÷ 4.2 = about 4.
+- With a UK rate of 2%, a brother or sister has about 2% × 4 = 8%.
+### Counselling table for plaque psoriasis
+| Affected relative | Rough lifetime risk |
+| None | 2 to 4% |
+| Brother or sister | 6 to 15% |
+| One parent | 10 to 20% |
+| Both parents | 40 to 60% |
+| Identical twin | About 33% in the Danish study; higher in clinic studies |
+### IL36RN
+Two faulty copies: brothers and sisters have a 1 in 4 chance of the same genes. Not all become ill.
+## D
+| Condition | Tells it apart |
+| Eczema | Folds; itch; weeping |
+| Pityriasis rubra pilaris | Orange-red; islands of clear skin; waxy palms |
+| Fungal infection | One-sided; scrapings |
+| Cutaneous T-cell lymphoma | Odd shapes; buttocks; biopsy |
+| Secondary syphilis | Palms and soles; blood test |
+| Drug-induced pustules (AGEP) | Starts days after a drug; clears fast |
+| Netherton syndrome | Baby; bamboo hair; high IgE |
+| <a href="#ref-conradi-hunermann-syndrome">Conradi-Hünermann syndrome</a> | Lines; scars; short bones |
+| Reactive arthritis | Eye, urine and joint signs |
+## N
+- Lifelong, with good and bad spells.
+- Arthritis in about 1 in 5 to 1 in 3. It often starts about 10 years after the skin.
+- More heart disease, diabetes, fatty liver and depression.
+- Pustular flares: heart failure, sepsis, liver and kidney injury.
+## M
+| Severity | Usual steps (NICE) |
+| Mild | Vitamin D cream with steroid cream; moisturiser; coal tar |
+| Moderate | UVB light |
+| Severe | Methotrexate, ciclosporin, acitretin; then biologics or other targeted drugs |
+| Joint disease | Rheumatology early |
+| Pustular flare | Hospital; fluids; spesolimab if criteria are met |
+- Offer help with weight, smoking and alcohol.
+- Check heart risk every 5 years, or sooner in severe disease.
+- Do not stop steroid tablets suddenly.
+## G
+- “Many genes each add a little. They set the scene, and life events light the match.”
+- It is not catching.
+- Predictive testing of children is not useful.
+- For IL36RN: tell brothers and sisters about triggers (infection, sudden stopping of steroids, pregnancy) and to seek help early.
+- Psoriasis on the genitals is common and often not mentioned. Ask.
+## P
+- Plaque type often improves in pregnancy and flares after birth.
+- Pustular psoriasis of pregnancy (impetigo herpetiformis): fever and pustules in late pregnancy. It is a danger to mother and baby.
+- Stop acitretin at least 3 years before, and methotrexate 3 to 6 months before. UK advice for men on methotrexate has changed, so check the current label.
+- Many biologics can be used. Follow specialist advice.
+## Q
+? What share of psoriasis risk is due to genes?
+= About 68% in the Danish twin study.
+? Which gene is linked to generalised pustular psoriasis?
+= IL36RN.
+? Which gene causes early pityriasis rubra pilaris?
+= CARD14.
+? What does spesolimab block?
+= The IL-36 receptor.
+? Is HLA-C*06:02 testing used for diagnosis?
+= No.
+## W
+- Fever with sheets of pustules: same-day hospital.
+- Red skin over most of the body: same-day hospital.
+- Swollen finger or morning stiffness: rheumatology soon, to prevent damage.
+- Newborn with pustules and bone pain: think of DIRA. Anakinra can save life.
+- Low mood with thoughts of self-harm: same-day help.
+## S
+Psoriasis Association, PAPAA.
+## R
+- [Lønnberg 2013: twins](https://doi.org/10.1111/bjd.12375)
+- [Krueger 2024: IL36RN review](https://doi.org/10.1002/ski2.343)
+- [Setta-Kaffetzi 2014: AP1S3](https://doi.org/10.1016/j.ajhg.2014.04.005)
+- [Bachelez 2021: spesolimab for flares](https://doi.org/10.1056/NEJMoa2111563)
+- [Morita 2023: spesolimab for prevention](https://doi.org/10.1016/S0140-6736%2823%2901378-8)
+- [NICE TA1070: spesolimab](https://www.nice.org.uk/guidance/ta1070)
+
+@mrkh-and-murcs-association
+## K
+- Born with no womb and a short vagina. Ovaries, hormones and chromosomes (46,XX) are typical.
+- Usual start: no periods by 15 to 16, with normal breasts.
+- Always scan the kidneys. One in three has a kidney difference.
+- Main other diagnosis: complete androgen insensitivity (46,XY). A karyotype and testosterone separate them.
+- Most cases have no gene found. Look for 17q12 deletion if there are kidney cysts or diabetes.
+- Genetic motherhood is possible by surrogacy. Womb transplant is in UK research.
+## B
+| Point | Figure (Denmark, 2016) |
+| Girls affected | 1 in 4,982 |
+| Womb and vagina only (type 1) | 56.5% |
+| With other differences (type 2, MURCS) | 43.5% |
+## T
+### Development
+The Müllerian ducts form at weeks 5 to 6. They grow down, join and make the tubes, womb and upper vagina. The lower vagina forms from other tissue, so there is a dimple. The kidney ducts guide this growth. This is why kidney and womb problems go together.
+### Known causes
+| Cause | Clue |
+| 17q12 deletion (HNF1B, LHX1) | Kidney cysts, diabetes, low magnesium, autism |
+| 16p11.2 deletion or TBX6 variants | Spine differences |
+| GREB1L | Missing kidneys in the family; deafness |
+| WNT4 | Raised androgens: acne, hair growth. Very rare |
+| PAX8 | Thyroid disease |
+| 22q11.2 change | Heart, palate |
+| Not found | Most |
+### Where the genes are tested
+GREB1L and TBX6 are on R27 and R21. WNT4 is on R27. None of these is on the R146 panel. HNF1B is on R141, R198, R202 and others.
+## H
+- Breast growth, height, pubic hair: when?
+- Monthly pain. A small piece of working womb is found in some.
+- Pain or difficulty with sex. Ask gently, and only when it helps.
+- Hearing, back or neck pain, heart.
+- Kidney disease, diabetes, gout.
+- Family: missing kidney, no periods, infertility, babies lost with no kidneys.
+- How is she? Who has she told?
+## E
+| Look at | Find |
+| Breasts, pubic hair | Typical |
+| Outer genitals | Typical |
+| Neck and back | Short neck, stiffness, curve |
+| Hands | Thumbs, forearms |
+| Hearing | Whisper test, then audiogram |
+| Skin | Acne, hair growth (WNT4) |
+Internal examination is rarely needed for diagnosis. MRI and ultrasound are enough. If it is needed, one expert does it once, with consent.
+## I
+- Ultrasound, then pelvic MRI.
+- Kidney ultrasound for everyone.
+- FSH, LH, oestradiol, testosterone. All are in the female range.
+- Karyotype.
+- Spine X-ray and hearing test if signs, or in type 2.
+- Array when there is a second difference, learning problems or a family history. R27 if there are several differences.
+- R146 if testosterone is raised or chromosomes are 46,XY.
+- HNF1B: glucose and magnesium.
+## V
+### What the Danish study teaches (2016)
+| Finding | Result |
+| Records coded as this condition | 304 checked |
+| Diagnosis confirmed | 168 (55%) |
+| Kidney difference, of those scanned | 38 of 111 (34%) |
+| Never had a kidney scan | One third |
+| Families with more than one case | 3 |
+So check old labels, and check whether the kidneys were ever scanned.
+### GREB1L (2023)
+Rare variants were found in 16 of 590 people (2.7%), equally in types 1 and 2. The same variant can cause missing kidneys in one relative, no womb in another, and nothing in a third.
+### Twins
+Several pairs of identical twins are known where only one is affected. So later events, chance or mosaicism also matter.
+### Womb transplant
+| Place | Result |
+| Dallas, 20 women (2016 to 2019) | 14 grafts worked; 11 women had a baby. This is 55% of all, and 79% of working grafts |
+| UK | First birth in 2025 (living donor). Second in February 2026 (donor who had died). Research only |
+It needs strong drugs against rejection, and the womb is removed after one or two births.
+## X
+### Worked example: will my daughter be affected?
+She plans surrogacy with her own eggs. No gene was found.
+- General risk: 1 in 5,000 girls.
+- Risk in close relatives is quoted as 1 to 5%. Take 2%.
+- For any child: 2% × 1/2 (a girl) = 1%.
+- Sons cannot show it, but could pass on a gene.
+### If a gene is found
+| Cause | Chance to pass on | Notes |
+| 17q12 deletion | 1 in 2 | Kidney disease or diabetes is more likely than no womb |
+| GREB1L | 1 in 2 | Kidneys may be missing in the baby. Scan early |
+Most of these women have never thought that they could pass something on, since they could not carry a baby. Now they can have their own genetic children. So this talk matters.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-androgen-insensitivity-syndrome">Complete androgen insensitivity</a> | 46,XY; little pubic hair; high testosterone |
+| <a href="#ref-gonadal-dysgenesis">Swyer syndrome</a> | Womb present; no breast growth |
+| <a href="#ref-turner-syndrome">Turner syndrome</a> | Short; high FSH; womb present |
+| Imperforate hymen, vaginal septum | Monthly pain; blood behind it; womb present |
+| CYP17A1 deficiency | High blood pressure; no puberty |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Heart, palate, calcium |
+| Fraser syndrome | Fused lids; joined fingers |
+## N
+- Normal life span, hormones and menopause.
+- Distress at diagnosis is often severe. Depression and anxiety are more common.
+- Kidney function depends on the kidney difference.
+- Endometriosis can occur if a womb remnant bleeds.
+## M
+| Need | Plan |
+| First visit | Time, privacy, a psychologist, written facts, peer support |
+| Kidneys | Yearly pressure and kidney test if one kidney |
+| Vagina | Nothing until she wishes. Dilators first, with a specialist nurse. They work for most |
+| Surgery | Only if dilators fail |
+| Painful remnant | Remove by keyhole surgery |
+| Sexual health | Condoms and tests as for anyone. HPV vaccine |
+| Children | Fertility clinic: egg collection and surrogacy; adoption |
+| 17q12 | Diabetes, magnesium and kidney checks |
+Refer to a specialist adolescent gynaecology centre.
+## G
+- Use “born without a womb”. Avoid “abnormal”.
+- “You are a woman with typical chromosomes and working ovaries.”
+- See her alone for part of the visit.
+- Let her choose who is told, and when.
+- Offer a kidney scan to parents, brothers and sisters if GREB1L, 17q12 or a family history is found.
+- Surrogacy law in the UK: the woman who gives birth is the legal mother at first. Advise legal help early.
+## P
+- Surrogate pregnancy: tell the team about the genetic mother’s history. Offer kidney views at 20 weeks.
+- 17q12 deletion or GREB1L: CVS, amniocentesis or PGT are options.
+- After a womb transplant: specialist care and caesarean birth.
+## Q
+? What are the chromosomes and hormones?
+= 46,XX, with typical female hormones.
+? Which organ must be scanned in all?
+= The kidneys.
+? Which deletion links this with diabetes?
+= 17q12 (HNF1B).
+? What is the main other diagnosis?
+= Complete androgen insensitivity.
+? What is first choice to lengthen the vagina?
+= Dilators, when she is ready.
+## W
+- Severe monthly pain: MRI for a blocked or working remnant.
+- Low mood after diagnosis: early psychology; same-day help if at risk.
+- Fever and loin pain with one kidney: same-day care.
+- No breast growth by 13: this is a different condition. Test hormones.
+## S
+Living MRKH, MRKH Connect.
+## R
+- [Herlin 2016: Denmark](https://doi.org/10.1093/humrep/dew220)
+- [Herlin 2020: review](https://doi.org/10.1186/s13023-020-01491-9)
+- [Herlin 2024: genetics](https://doi.org/10.3389/fendo.2024.1368990)
+- [Jolly 2023: GREB1L](https://doi.org/10.1016/j.xhgg.2023.100188)
+- [Johannesson 2021: births after womb transplant](https://doi.org/10.1097/AOG.0000000000004244)
+- [NHS Blood and Transplant 2026: UK birth](https://www.nhsbt.nhs.uk/news/delighted-mum-gives-birth-to-baby-boy-following-groundbreaking-womb-transplant-thanks-to-pioneering-research-programme/)
+
+@hypospadias
+## K
+- The opening of the urine tube is on the underside of the penis.
+- Mild, with both testes in the scrotum: common, and no gene test is needed.
+- Severe, or with a testis that cannot be felt: this is a difference of sex development until proven otherwise.
+- First rule: a baby with no testes felt may be a 46,XX girl with <a href="#ref-congenital-adrenal-hyperplasia">congenital adrenal hyperplasia</a>. This is an emergency.
+- Tell parents not to have the baby circumcised.
+- Risk to a brother or son: about 1 in 20 in Danish data.
+## B
+| Place | Births |
+| 27 birth defect registers, 1980 to 2010 | 21 per 10,000 of all births, about 1 in 240 boys |
+| Denmark, 1973 to 2005 | 1 in 223 boys |
+Rates rose over that time. Better reporting explains part of this.
+## T
+### Development
+From weeks 8 to 14, testosterone from the testis is turned into DHT. This makes the folds under the penis join from base to tip. Too little hormone, poor response or a weak placenta can stop this. Growth after week 14 changes size, and not the opening.
+| Type | Opening |
+| Distal (about 70%) | On or near the head |
+| Middle | Along the shaft |
+| Proximal (about 20%) | Near the scrotum or behind it |
+### Causes
+| Group | Examples |
+| Placenta | Low birth weight; pre-eclampsia; the smaller twin |
+| Hormone and testis genes | <a href="#ref-androgen-insensitivity-syndrome">AR</a>, SRD5A2, HSD17B3, NR5A1, <a href="#ref-wt1-disorders-and-wilms-tumour">WT1</a>, MAMLD1 |
+| Syndromes | <a href="#ref-smith-lemli-opitz-syndrome">Smith-Lemli-Opitz</a>, <a href="#ref-mowat-wilson-syndrome">Mowat-Wilson</a>, Opitz G/BBB (MID1), hand-foot-genital (HOXA13), 4p and 11p13 deletions |
+| Drugs | Valproate; some hormones |
+| Many small effects | Most cases |
+## H
+- Birth weight and gestation. Placenta problems. Twins.
+- Fertility treatment. Hormones, valproate, other drugs.
+- Family: hypospadias, undescended testes, infertility, women with no periods.
+- Related parents.
+- Urine stream direction. Infections.
+- Development, feeding, heart.
+- Low sugar or salt loss (adrenal).
+## E
+| Look at | Find |
+| Opening | Where is it? Watch the stream |
+| Bend | Downward curve |
+| Foreskin | Hooded, missing below |
+| Size | Stretched length. Under 2.5 cm in a term baby is small |
+| Scrotum | Split, or above the penis |
+| Testes | Feel both. In the groin counts as undescended |
+| Whole baby | Toes (webbed 2 to 3), hands, face, heart, eyes |
+How to feel a testis: warm your hands. Slide one hand down the groin to the scrotum. Then feel the scrotum with the other hand.
+## I
+| Baby | Tests |
+| Distal, both testes down | None |
+| Proximal, both down | Karyotype or R314; talk about R146; hormones by specialist advice |
+| Any type, one or both testes not felt | Same-day: electrolytes, sugar; fast sex chromosome test; 17-hydroxyprogesterone after 48 hours; ultrasound |
+| Other signs | Array or R27; sterol test for Smith-Lemli-Opitz |
+| WT1 found or suspected | Urine protein; kidney ultrasound every 3 months |
+R146 asks for under-virilisation in a baby assigned male, or unclear genitals, with sex chromosomes known.
+## V
+### Yield of testing
+| Study | Result |
+| Seattle, 112 boys with proximal type (2019) | Genetic difference in 10% with both testes down, and 33% with an undescended testis |
+| China, 106 boys and parents (2026) | Firm answer in 6.6% (AR, NR5A1, WT1). A wider list of possible variants reached 33% |
+In Seattle, only a third of the boys with both testes down were tested. The wider Chinese figure includes uncertain findings. So quote about 5 to 10% for a firm answer.
+### Families (Denmark, 2008)
+| Relative of an affected boy | Times the usual risk |
+| Twin brother | 51 |
+| Brother or son | 11.6 |
+| Uncle, nephew, half-brother | 3.3 |
+| Cousin | 1.3 |
+Risk came equally through the mother’s and the father’s side. A brother and a son had the same risk. This points to genes more than to the womb.
+## X
+### Worked example: what is the brother’s risk?
+- General risk in Denmark: 5,380 ÷ 1,201,790 = 0.45%.
+- Brother: 0.45% × 11.6 = 5.2%, about 1 in 19.
+- Nephew: 0.45% × 3.3 = 1.5%, about 1 in 70.
+- For any next baby, half are girls. So the chance of an affected child is about 2.6%.
+Older clinic studies give 7 to 14% for a brother. They include more severe cases.
+### Single-gene causes
+| Gene | Risk |
+| AR, carrier mother | 1 in 2 sons |
+| SRD5A2, HSD17B3 | 1 in 4 of 46,XY children |
+| NR5A1 | 1 in 2; very variable |
+## D
+| Condition | Tells it apart |
+| 46,XX with congenital adrenal hyperplasia | No testes felt; womb on scan; salt loss |
+| <a href="#ref-gonadal-dysgenesis">45,X/46,XY</a> | One testis; short stature |
+| <a href="#ref-disorders-of-androgen-synthesis">SRD5A2 deficiency</a> | Small penis; family history |
+| Curve with normal opening | Chordee only |
+| <a href="#ref-vacterl-association">VACTERL</a> | Anus, spine, kidney |
+## N
+- Mild: normal urination, sex and fertility.
+- Severe: more than one operation is common. Narrowing, leaks and a bend can come back.
+- Boys who had severe disease need review in puberty.
+- Testis cancer risk is linked to undescended testes, and not to the opening itself.
+## M
+| Step | Detail |
+| Birth | Reassure; no circumcision; paediatric urology referral |
+| Mild | Surgery is a choice. No surgery is a fair option |
+| Timing | Often 6 to 18 months. Some families wait so that the boy can decide |
+| Severe | Regional team for differences of sex development first |
+| Undescended testis | Surgery by 12 months |
+| Teens | Offer private review: stream, erections, looks |
+## G
+- “The tube stopped a little short as it formed. It is common, and we can help.”
+- Parents often blame themselves. Vegetarian diets and similar claims are not proven.
+- Tell the boy as he grows. Adults are often upset to learn it late.
+- Give the figure of about 1 in 20 for a brother, if no cause is found.
+- Do not order wide gene tests for mild disease. Unclear results cause harm.
+## P
+- Scan: short, bent or “tulip” shape in severe cases. Measure growth and look at the placenta.
+- NIPT shows XY but the scan looks female, or the other way: refer to fetal medicine and genetics.
+- Valproate: a reason to review treatment before pregnancy.
+## Q
+? Which finding makes a baby with hypospadias urgent?
+= A testis that cannot be felt.
+? What is the risk to a brother?
+= About 5% (1 in 20) in Danish data.
+? What must parents avoid?
+= Circumcision before the urology review.
+? Which three genes gave firm answers in the 2026 study?
+= AR, NR5A1 and WT1.
+? Does family risk come more from the mother’s side?
+= No. It is equal on both sides.
+## W
+- No testes felt, or vomiting and poor weight gain in the first 2 weeks: same-day electrolytes and steroid plan.
+- Poor stream or drops only: same-day urology.
+- Protein in urine or swelling: WT1 and kidney team.
+- Belly lump: ultrasound today.
+## S
+Hypospadias UK, dsdfamilies.
+## R
+- [Schnack 2008: family risk](https://doi.org/10.1093/aje/kwm317)
+- [Yu 2019: how common](https://doi.org/10.1016/j.eururo.2019.06.027)
+- [Rowe 2019: testing in severe cases](https://doi.org/10.1016/j.jpurol.2019.07.017)
+- [You 2026: 106 boys and parents](https://doi.org/10.1007/s11427-025-3253-3)
+- [Ahmed 2021: UK guidance](https://doi.org/10.1111/cen.14528)
+
+@persistent-mullerian-duct-syndrome
+## K
+- A boy or man with typical male genitals who also has a womb and tubes.
+- Often found by surprise at a hernia or undescended testis operation.
+- AMH or its receptor AMHR2. Autosomal recessive. Only 46,XY people show it.
+- AMH blood level before puberty tells which gene.
+- At surgery: stop, take pictures and biopsies, and do not remove the womb. The sperm tube runs in its wall.
+- Testis cancer is a real risk if testes stay in the belly.
+- Test: R146.
+## B
+Rare. A few hundred cases are published. Many are likely never found.
+## T
+### Biology
+All embryos have both sets of ducts. The testis makes two hormones. Testosterone keeps the male ducts. Anti-Müllerian hormone (AMH) removes the Müllerian ducts by week 9 to 10. If AMH or its receptor fails, the womb and tubes stay. Testosterone is normal, so the outside looks typical. The womb holds the testes back, so they do not come down.
+| Gene | Chromosome | AMH in a boy |
+| AMH | 19p13.3 | Very low or absent |
+| AMHR2 | 12q13 | Normal or high |
+| Neither found | – | About 12% of cases |
+The receptor gene has a common 27-base deletion, mostly in people of northern European origin.
+## H
+- Undescended testes: one or both?
+- Hernia with an odd finding at surgery. Get the operation note.
+- Lump in the belly (adult).
+- Infertility, blood in urine or semen.
+- Brothers with undescended testes. Related parents.
+- Puberty (normal).
+## E
+| Pattern | What you feel |
+| Both undescended | Empty scrotum |
+| One down with a hernia on that side | The womb is in the hernia |
+| Both testes on one side | One side full, one empty |
+The penis is typical. If there is hypospadias, think of another diagnosis.
+## I
+- Karyotype: 46,XY.
+- AMH before puberty. After puberty it is naturally low, so the test is less useful.
+- Testosterone, LH, FSH: normal before puberty.
+- Ultrasound; MRI for the womb and testes.
+- R146. AMH and AMHR2 are on the panel.
+- Testis biopsy at surgery if the testis looks unusual.
+## V
+### Paris series (157 people and published cases, 2017)
+| Finding | Result |
+| Families with AMH variants | 80; 64 different variants |
+| Families with AMHR2 variants | 75; 58 different variants |
+| 27-base AMHR2 deletion | 30 people |
+| No variant found | 12% |
+| Testis cancer in adults with the condition | 33% |
+Do not quote 33% to the family of a boy found early. Adults are often found because of their cancer, so the figure is too high for others.
+### Cancer in detail (India, 2023)
+Of 49 published adults with testis cancer, only 5 (10%) had proper surgery for undescended testes before. Most came with a large lump in the belly. Early surgery may lower the risk, and it makes checks possible.
+### China, 12 children (2022)
+| Point | Result |
+| Gene | AMH in 9, AMHR2 in 3 |
+| Sperm tube abnormal | Half |
+| Womb kept, 8 boys | 3 later had cysts |
+| Womb partly removed, 3 boys | 1 had damage to the sperm tube; 1 bled |
+There is no trial to say which surgery is best.
+## X
+### Worked example: a brother with both testes down
+An affected boy has a brother aged 3. Both testes are in the scrotum. Say 10% of affected boys have both testes down (an example figure).
+- Affected, testes down: 1/4 × 0.1 = 0.025.
+- Not affected: 3/4 = 0.75.
+- Chance = 0.025 ÷ 0.775 = 3%.
+An AMH level or a gene test can settle it.
+### Recurrence
+| Person | Chance |
+| Brother (46,XY) | 1 in 4 |
+| Any next child to be an affected boy | 1 in 8 |
+| Child of an affected man | Low, unless the partner is a carrier. If he has fertility treatment, offer her a test if they are related |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-gonadal-dysgenesis">45,X/46,XY</a> | Streak gonad on one side; small stature |
+| Ovotesticular difference | Ovary tissue; often hypospadias |
+| <a href="#ref-congenital-adrenal-hyperplasia">46,XX adrenal hyperplasia</a> | No testes at all. Do not miss |
+| Simple undescended testis | No womb |
+| <a href="#ref-hypospadias">Severe hypospadias</a> | Low hormones from the testis |
+## N
+- Normal male puberty and testosterone.
+- Fertility is uncommon but possible, if one testis is in the scrotum and its tube is whole.
+- Testis cancer: higher risk if undescended.
+- Cancer of the womb remnant: rare.
+- Life span normal with checks.
+## M
+| Situation | Plan |
+| Found by surprise | Close. Move no organs. Biopsy both gonads. Refer to the regional team |
+| Planned surgery | Bring testes down, as early as the first year or two |
+| Womb | Options: leave it, split it, or strip its lining. Keep the sperm tubes |
+| Testes cannot come down | Discuss removal after puberty, with hormone treatment |
+| Teens and adults | Monthly self-check; ultrasound plan by the team |
+| Fertility | Semen test; sperm retrieval in some |
+| Womb kept | Report blood in urine, pain or a lump |
+## G
+- “You are male. One hormone signal did not arrive before you were born, so a small extra organ stayed.”
+- Tell the boy over time, in simple steps. Secrecy does harm.
+- Offer psychology at the start.
+- Sisters with two variants have typical bodies. Early loss of eggs has been suggested. It is not proven, so do not alarm them.
+- Name the condition clearly in surgical letters, and send a copy to the GP.
+- Give the family the operation pictures and the gene result. They will be asked for them for years.
+- Ask about money and time: several operations and scans may be needed.
+- Offer to meet him again at about 14 to 16, to talk about fertility, self-checks and any partner.
+- Avoid the word hermaphrodite. It is wrong and hurtful. Correct it if you see it in old notes.
+## P
+- No reliable signs on scan.
+- Prenatal testing is possible, and seldom asked for.
+## Q
+? Which hormone removes the Müllerian ducts?
+= Anti-Müllerian hormone (AMH).
+? AMH is very low in a boy. Which gene?
+= AMH itself.
+? AMH is normal or high. Which gene?
+= AMHR2.
+? Why not remove the womb at once?
+= The sperm tube runs in its wall and can be damaged.
+? How do you explain 33% cancer in adults?
+= Adults are often found because of cancer, so it is too high for others.
+## W
+- Belly lump in a man with undescended testes: urgent scan and tumour markers.
+- Sudden pain in the groin or belly: a twisted testis. Emergency.
+- Blood in urine: MRI of the remnant and urology.
+- Empty scrotum on both sides in a newborn: check for 46,XX and adrenal disease the same day.
+## S
+dsdfamilies.
+## R
+- [Picard 2017: 157 cases](https://doi.org/10.1159/000475516)
+- [Tian 2022: surgery in 12 boys](https://doi.org/10.4103/aja202175)
+- [Philips 2023: testis cancer](https://doi.org/10.1016/j.urolonc.2023.02.008)
+- [Ahmed 2021: UK guidance](https://doi.org/10.1111/cen.14528)
+
+@gonadal-dysgenesis
+## K
+- The gonads did not form fully. They may be thin “streaks” or poorly formed testes.
+- Complete 46,XY type (Swyer syndrome): a girl with a womb, no puberty and high FSH.
+- Streak gonads with Y material can form cancer, even in childhood. In the complete type, remove them early.
+- Partial types vary. Some boys have a normal puberty, so do not rush to remove testes.
+- Genes: SRY, MAP3K1, NR5A1, DHX37, DHH, WT1. Test R146.
+- Check adrenal function (NR5A1) and urine protein (WT1).
+## B
+Complete 46,XY type: about 1 in 80,000 births, a rough figure. 45,X/46,XY is found more often, and most such babies look male.
+## T
+### Three groups
+| Group | Chromosomes | Example |
+| Complete 46,XY | 46,XY | Swyer syndrome |
+| Partial or mixed | 46,XY or 45,X/46,XY | Unclear genitals; one testis |
+| 46,XX | 46,XX | Ovaries do not form; <a href="#ref-turner-syndrome">Turner</a> excluded |
+### How a testis forms
+At week 6, SRY turns on SOX9. SOX9 makes Sertoli cells, which make AMH. Leydig cells then make testosterone. NR5A1, WT1 and GATA4 prepare the ground. MAP3K1 and NR0B1 push the other way if too active.
+| Gene | Inheritance | Extra signs |
+| SRY | Mostly new; some fathers mosaic | None |
+| MAP3K1 | Dominant; shows only in 46,XY | None |
+| NR5A1 | Dominant; very variable | Adrenal failure (rare); early menopause in 46,XX |
+| DHX37 | Dominant | Vanished testes |
+| DHH | Recessive | Nerve damage |
+| WT1 | New or dominant | Kidney disease, <a href="#ref-wt1-disorders-and-wilms-tumour">Wilms tumour</a> |
+| NR0B1 duplication | X-linked | Delay if large |
+| SOX9 | New | <a href="#ref-campomelic-dysplasia">Bent bones</a> |
+| 9p24 deletion (DMRT1) | New or inherited | Delay |
+| GATA4, MYRF | Dominant | Heart, lung, diaphragm |
+In 46,XX: FSHR, BMP15, and the Perrault syndrome genes (with deafness).
+## H
+- Breast growth, periods, height.
+- Genitals at birth, surgery, sex assigned.
+- Hot flushes; growth of the clitoris or deep voice (a tumour can make hormones).
+- Belly swelling or pain.
+- Tiredness, dizzy spells, salt craving.
+- Numb feet. Hearing. Kidney disease.
+- Family: women with no periods, early menopause, infertile men, hypospadias.
+## E
+| Look at | Find |
+| Height | Tall in Swyer syndrome; short with 45,X cells |
+| Breasts | None or little |
+| Genitals | Typical female, unclear, or male with hypospadias |
+| Groin | Testes |
+| Neck, chest | Turner signs |
+| Belly | Mass |
+| Skin | Dark creases (adrenal) |
+| Feet | Weak reflexes, high arch |
+## I
+- Karyotype with enough cells to find mosaicism. Fast SRY test (FISH or PCR).
+- FSH, LH, testosterone, oestradiol, AMH.
+- Morning cortisol, ACTH, electrolytes.
+- Ultrasound and MRI: womb, gonads, kidneys.
+- R146: the panel has SRY, MAP3K1, NR5A1, DHX37, DHH, WT1, SOX9, GATA4 and MYRF. Ask about copy number changes.
+- R314 for unclear genitals. R402 for 46,XX with high FSH under age 30.
+- Tumour markers: AFP, hCG, LDH, inhibin.
+- Urine protein.
+## V
+### How often is a gene found?
+| Study | Result |
+| Brazil, 33 with partial type (2018) | 33%. NR5A1 was most common |
+| Many countries, 145 with no known cause (2020) | DHX37 in 13 (9%) |
+| Poland, 39 with any 46,XY difference (2026) | 8 (21%); more with uncertain variants |
+A normal test is common. Look again at the data after 1 to 2 years.
+### Tumours
+| Study | Result |
+| Poland, 8 girls with the complete type aged 13 to 18 (2007) | 6 had a tumour already |
+| India, 7 people (2024) | 3 had cancer as the first sign |
+| Brazil, 33 with partial type (2018) | 2 had a tumour, both after puberty; one had WT1 disease |
+The first two are small groups from cancer or specialist units, so they are too high for everyone. Textbooks give 15 to 35% for the complete type. The lesson is clear: test chromosomes in any girl with no puberty, or with a dysgerminoma.
+### Puberty and life (Brazil, 2018)
+In the partial type, 57% went through puberty without help. Four of 33 changed gender, two in each direction. All were content with their gender at last review.
+## X
+### Worked example: an aunt’s risk
+A girl has Swyer syndrome from a MAP3K1 variant, which came from her mother. Her mother’s sister is 46,XX and well.
+- The aunt carries it: 1/2.
+- She passes it on: 1/2.
+- The baby is 46,XY: 1/2.
+- Chance = 1/8, before allowing for people who carry it and are well.
+Women carry it with no signs, so a “clear” family tree does not help.
+### Recurrence
+| Cause | Chance |
+| SRY, father clear | About 1 to 2%, for mosaicism |
+| MAP3K1, DHX37, NR5A1, parent carries | 1 in 2 to inherit; 1 in 4 children are 46,XY with it |
+| DHH | 1 in 4 to inherit; 1 in 8 affected with 46,XY |
+| Not found | Low, a few percent |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-androgen-insensitivity-syndrome">Androgen insensitivity</a> | Breasts; no womb; high testosterone |
+| <a href="#ref-disorders-of-androgen-synthesis">SRD5A2 or HSD17B3 deficiency</a> | No womb; testes work |
+| <a href="#ref-mrkh-and-murcs-association">MRKH</a> | Breasts; no womb; 46,XX |
+| CYP17A1 deficiency | High blood pressure; low potassium |
+| <a href="#ref-kallmann-syndrome">Kallmann syndrome</a> | Low FSH; no smell |
+| Early ovarian failure | 46,XX; look for FMR1 |
+## N
+- Complete type: typical life span if the gonads are removed in time.
+- Bones thin without hormones.
+- Pregnancy is possible with donor eggs, as the womb is there.
+- WT1: kidney failure in many.
+- NR5A1: puberty may start and then fade. Freeze sperm or eggs early if possible.
+## M
+| Need | Plan |
+| Complete 46,XY | Remove both gonads soon after diagnosis |
+| Partial, testes in scrotum | Keep; examine; ultrasound yearly; biopsy after puberty in some |
+| Partial, testes in belly | Bring down or remove |
+| Hormones | Oestrogen, slowly raised from about age 11 to 12; add progestogen for the womb |
+| Bones | Vitamin D, exercise, bone scan |
+| NR5A1 | Adrenal test yearly; steroid card if needed |
+| WT1 | Kidney ultrasound every 3 months to age 7 or 8 |
+| Mind | Psychologist from day one; peer support |
+Surgery on genitals for looks alone should wait, where safe, until the person can decide.
+## G
+- “Your body developed as female because the signal to form testes did not work.”
+- Tell the truth in steps, including the chromosomes. Finding out later by chance does great harm.
+- Use the words that the person chooses.
+- Never say that one sex or gender is “real”.
+- Test relatives with a plan: for NR5A1, ask sisters about periods and family plans.
+- NIPT and other home tests now uncover this in pregnancy. Have a leaflet ready.
+## P
+- NIPT says boy, and the scan looks like a girl: check the sample, look for a vanished twin, then offer amniocentesis with karyotype, array and R21.
+- Swyer syndrome: donor egg IVF. Many have caesarean birth.
+- PGT for a known variant.
+## Q
+? How does Swyer syndrome usually show?
+= No puberty, with a womb and high FSH, in a girl who is 46,XY.
+? Why remove streak gonads early?
+= They can form gonadoblastoma and dysgerminoma.
+? Which gene links this with nerve damage?
+= DHH.
+? Which gene needs kidney checks?
+= WT1.
+? Which gene can also cause early menopause in relatives?
+= NR5A1.
+## W
+- Belly mass or pain in a girl with no periods: scan and tumour markers this week.
+- New voice change or clitoral growth: tumour until proven otherwise.
+- Vomiting, low sugar, low sodium: adrenal crisis. Hydrocortisone now.
+- Swelling or protein in urine: kidney team.
+## S
+dsdfamilies, DSD Teens, Turner Syndrome Support Society.
+## R
+- [Ahmed 2025: review](https://doi.org/10.1038/s41572-025-00637-y)
+- [Ahmed 2021: UK guidance](https://doi.org/10.1111/cen.14528)
+- [Gomes 2018: long-term outcome](https://doi.org/10.1111/cen.13717)
+- [McElreavey 2020: DHX37](https://doi.org/10.1038/s41436-019-0606-y)
+- [Zielińska 2007: tumours](https://doi.org/10.1016/j.jpedsurg.2007.05.029)
+- [Misgar 2024: tumours as first sign](https://doi.org/10.4103/ijem.ijem_373_22)
+- [Błaszczyk 2026: exome testing](https://doi.org/10.1186/s13023-026-04453-9)
+
+@46-xx-testicular-dsd-sry-translocation
+## K
+- A person with 46,XX chromosomes and testes. Most are men with typical male bodies.
+- In 80 to 90%, the SRY gene has moved from the Y to an X.
+- Often found in a fertility clinic, or when NIPT and scan do not match.
+- No sperm: the genes for sperm on Yq are missing. Do not offer sperm retrieval.
+- First rule in a newborn: exclude <a href="#ref-congenital-adrenal-hyperplasia">congenital adrenal hyperplasia</a> in a 46,XX baby with no testes felt.
+- SRY-negative types often have unclear genitals and can run in families.
+## B
+Denmark: 3.5 to 4.7 per 100,000 newborn boys who were later diagnosed, about 1 in 21,000 to 29,000. Many are never found. The middle age at diagnosis was 17.
+## T
+### How SRY moves
+X and Y pair at their tips when sperm form. They swap pieces in this shared region. SRY lies just outside it, on Yp. If the swap goes too far, SRY ends up on the X. The most common break is between two look-alike genes, PRKX and PRKY.
+| Type | Cause | Usual look |
+| SRY-positive | SRY on Xp | Typical male |
+| SRY-negative | SOX9 region gain; SOX3 gain | Male, some with hypospadias |
+| SRY-negative | NR5A1 p.Arg92Trp | Testis or mixed gonads |
+| SRY-negative | NR2F2 | Heart defect, diaphragm, eyelids |
+| SRY-negative | WT1, last zinc finger | Mixed gonads |
+| SRY-negative | RSPO1 (recessive) | Thick palms; skin cancer |
+| SRY-negative | WNT4 (recessive) | Kidney, adrenal, lung disease (SERKAL) |
+| SRY-negative | Hidden 46,XY cells | Mixed gonads |
+### Ovotesticular type
+Both ovary and testis tissue are present. The same causes apply. About 60 to 70% are 46,XX.
+## H
+- Infertility; libido; erections.
+- Breast growth in the teens.
+- Undescended testes or hypospadias repair.
+- Puberty: started, then stalled?
+- Growth: shorter than brothers.
+- Learning and work.
+- Family: others with unclear genitals or infertility; related parents.
+## E
+| Look at | Find |
+| Height | Near the female average; limbs not long |
+| Testes | Small and firm |
+| Penis | Typical in most |
+| Breasts | Growth in about a third or more |
+| Hair | Less on face and body |
+| Palms and soles | Thick skin (RSPO1) |
+| Heart, eyelids | NR2F2 |
+## I
+- Karyotype, then FISH or PCR for SRY.
+- Array: SRY on X; SOX9 or SOX3 region gain. Ask the laboratory to look upstream of SOX9.
+- Testosterone, LH, FSH.
+- Semen test: no sperm.
+- SRY-negative: R146. The panel has SRY, SOX9, NR5A1, NR2F2, WT1 and RSPO1. It does not list SOX3 or WNT4. R27 has both.
+- Newborn: 17-hydroxyprogesterone, electrolytes and ultrasound.
+- Bone density in adults.
+## V
+### Health in Denmark (44 men, 2017)
+| Finding | Compared with other men |
+| Illness of all kinds | 2.4 times |
+| Illness, without hormone, urinary and birth defect causes | About the same |
+| Death | Not raised |
+| Education and income | Lower |
+### Thinking skills (25 men, 2025)
+Average scores were in the normal range. Working memory was lower than in matched men (93 against 104). Full IQ was a little lower, but this could be chance. Two men had very low scores. So “learning is normal” is true for most, but ask about school and work.
+### SRY-negative types
+| Study | Result |
+| China, 35 people (2025) | A cause in blood tests in only 3 (NR5A1 in 2, SOX3 in 1). No tumours |
+| France, 16 people (2021) | One had an NR2F2 variant. One woman had a healthy pregnancy |
+| Argentina, 29 people (2025) | Cause in 7: SRY in 2, WT1 in 3, chromosome changes in 2 |
+| Belgium (2017) | NR5A1 p.Arg92Trp in 3 unrelated people |
+So most SRY-negative cases have no answer yet. Tumour risk looks low, unlike in 46,XY dysgenesis.
+## X
+### Worked example: a gain near SOX9
+A healthy 46,XY man carries a gain upstream of SOX9. His daughter-to-be may be 46,XX with testes.
+- He passes on the gain: 1/2.
+- The baby is 46,XX: 1/2.
+- Chance of an affected child = 1/4, if all who have it are affected.
+- His 46,XY children are well, but can pass it on.
+### Recurrence
+| Type | Chance |
+| SRY-positive | Very low, under 1%. It happened in one sperm |
+| SOX9 gain, NR5A1 | Up to 1 in 4 of all children affected |
+| RSPO1, WNT4 | 1 in 8 (1 in 4 of 46,XX children) |
+| Unknown | Low, but not zero |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-klinefelter-syndrome">Klinefelter syndrome</a> | 47,XXY; tall; long legs |
+| Congenital adrenal hyperplasia, 46,XX | No testes; high 17-hydroxyprogesterone |
+| <a href="#ref-gonadal-dysgenesis">45,X/46,XY</a> | Turner signs; Y present |
+| Y microdeletion | 46,XY; no sperm |
+| <a href="#ref-persistent-mullerian-duct-syndrome">Persistent Müllerian duct syndrome</a> | 46,XY; womb |
+| Sample mix-up | Always repeat |
+## N
+- Testosterone falls in early adult life. Bones and mood suffer without treatment.
+- Infertile as a father through his own sperm.
+- Life span normal.
+- Ovotesticular type: fertility has been reported, mostly from ovary tissue.
+## M
+| Need | Plan |
+| Low testosterone | Replace, with blood count and prostate checks |
+| Bones | Scan; vitamin D |
+| Breast growth | Surgery if wanted |
+| Fertility | Donor sperm or adoption. No sperm retrieval |
+| Undescended testes | Bring down early |
+| Ovotesticular type | Keep the tissue that fits the person’s gender, where safe |
+| Newborn raised as a girl | Early hormone blocking has been used |
+| Mind | Psychology; school or work support |
+## G
+- “Your testes formed because one gene moved to a new place. You are a man.” Use the person’s own words if they differ.
+- Many learn this at a fertility visit. Leave time, and see him again within 2 weeks.
+- Do not say “genetically female”.
+- Explain the medical letter: 46,XX may shock him if he reads it alone.
+- SRY-positive: brothers need no tests.
+- SRY-negative: offer tests to the family.
+## P
+- NIPT reports XX, and the scan shows a boy. Repeat the scan, then offer amniocentesis with SRY test and array.
+- SRY-positive with typical male genitals: outlook is good. Explain infertility and testosterone needs.
+- Also check for adrenal hyperplasia, as this needs early treatment.
+## Q
+? What is the usual cause?
+= SRY moved from Y to X during sperm formation.
+? Why is there no sperm?
+= The AZF regions on Yq are missing.
+? What must you exclude in a newborn?
+= Congenital adrenal hyperplasia.
+? Which SRY-negative gene goes with thick palms?
+= RSPO1.
+? What is the recurrence in the SRY-positive type?
+= Very low, under 1%.
+## W
+- Newborn with no testes felt: same-day salts, sugar and 17-hydroxyprogesterone.
+- Heart defect with unclear genitals: think of NR2F2.
+- Thick palms with odd skin sores: RSPO1; skin cancer check.
+- Low mood after the result: early contact.
+## S
+dsdfamilies.
+## R
+- [Berglund 2017: 44 men in Denmark](https://doi.org/10.1093/humrep/dex210)
+- [Hartogsohn 2025: thinking skills](https://doi.org/10.1186/s13023-025-04126-z)
+- [Lambert 2021: SRY-negative, 16 people](https://doi.org/10.1111/cen.14389)
+- [Yang 2025: tumour risk](https://doi.org/10.1159/000548934)
+- [Costanzo 2025: 29 people](https://doi.org/10.1159/000549171)
+- [Baetens 2017: NR5A1](https://doi.org/10.1038/gim.2016.118)
+
+@disorders-of-androgen-synthesis
+## K
+- 46,XY babies with working testes that cannot make enough testosterone or DHT.
+- Two to know: SRD5A2 (no DHT) and HSD17B3 (no testosterone).
+- Many are raised as girls, then develop male features at puberty. More than half later live as men.
+- So do not remove testes before the diagnosis is made and the person can take part in the choice.
+- CYP17A1: high blood pressure and no puberty.
+- All are autosomal recessive. Test R146.
+## B
+Rare. Clusters are known in the Dominican Republic, Turkey, Papua New Guinea and Gaza, and where parents are related.
+## T
+### The pathway
+Cholesterol → pregnenolone → DHEA → androstenedione → testosterone → DHT.
+| Step | Gene | If it fails |
+| Bring in cholesterol | STAR, CYP11A1 | Severe adrenal failure; female genitals |
+| Early steps | HSD3B2 | Salt loss; unclear genitals |
+| Next step | CYP17A1 | High pressure, low potassium, no puberty |
+| Helper enzymes | POR, CYB5A | POR: bone changes; CYB5A: blue-tinged skin |
+| Make testosterone | HSD17B3 | Female genitals; male change at puberty |
+| Make DHT | SRD5A2 | Small penis or female genitals; male change at puberty |
+| LH signal to the testis | LHCGR | No Leydig cells; from small penis to female |
+### Why puberty brings change
+DHT shapes the outer genitals before birth. Testosterone shapes the inner ducts, and later the muscles and voice. In SRD5A2 disease, testosterone is normal, so the voice drops and muscles grow. Face hair stays thin, as it needs DHT. In HSD17B3 disease, other forms of the enzyme elsewhere make some testosterone at puberty.
+AMH is made normally in all of these, so there is no womb.
+## H
+- Genitals at birth. Hernias in a girl.
+- No periods; voice change; growth of the clitoris at 11 to 14.
+- How the person feels about their body and gender. Ask openly.
+- Salt loss, vomiting, collapse as a baby.
+- Blood pressure, weakness.
+- Mother: voice change or hair growth in pregnancy (POR).
+- Related parents. Relatives who changed gender role at puberty.
+## E
+| Look at | Find |
+| Genitals | Record the opening, size and folds; use the external masculinisation score |
+| Groin and folds | Testes |
+| Breasts | HSD17B3: may grow. SRD5A2: do not |
+| Face and body hair | Thin in SRD5A2 |
+| Blood pressure | High in CYP17A1 |
+| Face, elbows, hands | Flat mid-face, stiff elbows (POR) |
+| Skin | Dark creases (adrenal) |
+## I
+- Karyotype. Ultrasound for a womb.
+- Best time for hormones: 1 to 3 months of age (mini-puberty), or after hCG.
+| Ratio | Points to |
+| Testosterone to DHT high (above about 10 to 15 after hCG) | SRD5A2 |
+| Testosterone to androstenedione low (under 0.8) | HSD17B3 |
+- Urine steroid profile by mass spectrometry. Useful from 3 to 6 months for SRD5A2.
+- 17-hydroxyprogesterone, cortisol, ACTH, renin, electrolytes.
+- R146: SRD5A2, HSD17B3, HSD3B2, CYP17A1, STAR, CYP11A1, POR, CYB5A and LHCGR are on the panel. So is AR.
+## V
+### Gender later in life
+| Study | Raised as girls, later lived as men |
+| Review, SRD5A2 (2005) | 56 to 63% |
+| Review, HSD17B3 (2005) | 39 to 64% |
+| Iran, SRD5A2, 20 people (2016) | 10 of 20 |
+How male the genitals looked at birth did not predict the change. Published cases may over-count those who changed. A baby’s future gender cannot be known. This is the main reason for caution about surgery.
+### Late and wrong diagnosis (Italy, 24 people, 2016)
+About 70% had a wrong diagnosis first. It took 9 years on average to find the right one. Eight had their gonads removed before the diagnosis was made. The testosterone to DHT ratio was right in all after hCG, but in only half without it.
+### HSD17B3 variants (2022)
+Seventy different variants are known in 239 people. Two sites (codon 80 and a splice site, c.277+4A>T) each make up 17% of faulty copies.
+### How often does testing work? (Poland, 2026)
+In 39 children with 46,XY differences, a cause was found in 8. AR was most common. So a normal gene panel does not exclude these conditions. Hormones matter.
+### Fertility
+Some men with SRD5A2 disease have had children with help from IVF. Fertility in HSD17B3 disease is not expected.
+## X
+### Worked example: the next baby
+A child has SRD5A2 disease. Both parents are carriers.
+- Next baby has two faulty copies: 1/4.
+- The baby is 46,XY: 1/2.
+- Chance that the next baby is affected = 1/8.
+- 46,XX babies with two copies are well. They may have late periods and thin body hair.
+### Worked example: a cousin marriage
+The healthy brother of an affected person marries his first cousin.
+- He is a carrier: 2/3.
+- She is a carrier: 1/4.
+- Baby has two copies: 2/3 × 1/4 × 1/4 = 1/24.
+- Baby is affected and 46,XY: 1/48.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-androgen-insensitivity-syndrome">Partial androgen insensitivity</a> | High testosterone and LH; breast growth; X-linked |
+| <a href="#ref-gonadal-dysgenesis">Partial gonadal dysgenesis</a> | Womb in some; low AMH; high FSH |
+| <a href="#ref-congenital-adrenal-hyperplasia">21-hydroxylase deficiency, 46,XX</a> | Womb; no testes |
+| <a href="#ref-hypospadias">Isolated hypospadias</a> | Normal hormones |
+| <a href="#ref-smith-lemli-opitz-syndrome">Smith-Lemli-Opitz syndrome</a> | Joined toes; delay |
+| <a href="#ref-mrkh-and-murcs-association">MRKH</a> | 46,XX; breasts |
+## N
+- Tumour risk is lower than in dysgenesis: a few percent, and higher if the testes stay in the belly.
+- SRD5A2: normal bones and strength. Small penis may remain.
+- CYP17A1, HSD3B2, STAR: need steroids for life.
+- Many adults do well with good support. Harm comes from secrecy and unwanted surgery.
+## M
+| Need | Plan |
+| Newborn | Regional team in 24 to 48 hours; no rush to register sex. Up to 42 days are allowed in England |
+| Adrenal types | Hydrocortisone, salt, sick-day rules |
+| Testes | Keep if safe; bring to the scrotum or watch with scans |
+| Raised as a boy | DHT gel or testosterone in infancy may help growth before surgery |
+| Puberty, unsure | Hormone blockers can give time, within a specialist service and current rules |
+| Living as a woman | Oestrogen. No womb, so no progestogen |
+| CYP17A1 | Low-dose steroid; sex hormones; watch pressure |
+| Surgery for looks | Wait for the person’s own choice where safe |
+| Mind | Psychologist for parents and child from the start |
+## G
+- “Your child is healthy. We need some tests before we can advise on the sex to register.”
+- Say “your baby”. Avoid “it”, “he” or “she” until the family is ready.
+- “The testes work, but one step in making the hormone is missing.”
+- Tell the child in stages. Prepare for change before puberty.
+- Respect the person’s own words for gender.
+- Offer tests to brothers and sisters, and to newborns in the family.
+## P
+- Known variants: CVS or PGT.
+- NIPT shows XY and the scan looks female: refer.
+- POR: mother may have voice change and low estriol.
+- Women with SRD5A2 variants can carry pregnancies.
+## Q
+? Which enzyme makes DHT?
+= 5-alpha-reductase type 2 (SRD5A2).
+? Which ratio is low in HSD17B3 deficiency?
+= Testosterone to androstenedione.
+? Is there a womb?
+= No. AMH is normal.
+? Which gene gives high blood pressure and no puberty?
+= CYP17A1.
+? What is the chance that the next baby is affected?
+= 1 in 8 (1 in 4 of 46,XY babies).
+## W
+- Baby with unclear genitals who vomits or is sleepy: salts, sugar, cortisol and hydrocortisone now.
+- Girl with a hernia that holds a firm lump: ultrasound and karyotype before surgery.
+- Voice change in a girl: hormones this week.
+- High pressure with low potassium in a teenager with no puberty: CYP17A1.
+- Distress about gender or body: early specialist help.
+## S
+dsdfamilies, DSD Teens, Living with CAH.
+## R
+- [Cohen-Kettenis 2005: gender change](https://doi.org/10.1007/s10508-005-4339-4)
+- [Mendonca 2016: SRD5A2 review](https://doi.org/10.1016/j.jsbmb.2016.05.020)
+- [Khorashad 2016: 20 people in Iran](https://doi.org/10.1016/j.jsxm.2016.09.011)
+- [Bertelloni 2016: 24 people in Italy](https://doi.org/10.1159/000445090)
+- [Gonçalves 2022: HSD17B3 variants](https://doi.org/10.3390/ijms231710026)
+- [Błaszczyk 2026: exome testing](https://doi.org/10.1186/s13023-026-04453-9)
+- [Ahmed 2021: UK guidance](https://doi.org/10.1111/cen.14528)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

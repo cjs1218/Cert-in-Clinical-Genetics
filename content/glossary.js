@@ -492,6 +492,19 @@ laminin-332 = a thread-like protein that ties the top layer of skin to the layer
 revertant mosaicism = a patch of normal cells in which the faulty gene has corrected itself.
 retinoid; retinoids = drugs related to vitamin A. They thin scale and can cause birth defects.
 palmoplantar = on the palms of the hands and the soles of the feet.
+progerin = a shortened, sticky form of lamin A that damages the wall of the cell nucleus.
+farnesyl = a fatty tag that sticks a protein to a cell membrane. Lonafarnib stops it being added.
+concordance = how often both twins of a pair have the same condition.
+pustule; pustules = a small blister filled with pus. In pustular psoriasis it holds no germs.
+Müllerian ducts; Müllerian duct = the pair of tubes in every embryo that can form the womb, the fallopian tubes and the upper vagina.
+amenorrhoea = no periods. It is called primary if they have never started by 15 to 16.
+streak gonad; streak gonads = a thin strip of tissue where an ovary or testis should be. It makes no hormones.
+dysgerminoma = a cancer of early egg cells. It can start in a streak gonad.
+virilisation = the growth of male features, such as a deep voice or facial hair.
+mini-puberty = a rise in sex hormones in the first months of life. It is a good time to test them.
+dihydrotestosterone; DHT = a strong form of testosterone that shapes the male outer genitals before birth.
+undescended testis; undescended testes = a testis that has not moved down into the scrotum.
+ovotesticular = having both ovary and testis tissue.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
