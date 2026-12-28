@@ -413,6 +413,21 @@ triphalangeal thumb = a thumb with three bones, like a finger.
 GnRH analogue = a hormone drug that pauses early puberty.
 ursodeoxycholic acid = a bile acid medicine used to help bile flow.
 Wood’s lamp = an ultraviolet light that makes pale skin patches easier to see.
+livedo; livedo reticularis = a purple lace pattern on the skin, from slow blood flow in small vessels.
+iris flocculi = small brown lumps at the edge of the pupil. They are a clue to ACTA2 disease.
+moyamoya = narrowing of the main brain arteries, with a web of small new vessels. It can cause stroke.
+type A dissection = a tear in the wall of the aorta near the heart. It needs emergency surgery.
+type B dissection = a tear in the wall of the aorta beyond the arteries to the arms and head.
+fibrous dysplasia = weak, fibrous tissue in place of normal bone. It can bend or break.
+aromatase inhibitor; aromatase inhibitors = a drug that stops the body making oestrogen. Letrozole is one.
+myxoma; myxomas = a soft, harmless lump in muscle or heart. Some are part of a genetic syndrome.
+outer radial glia = stem cells in the outer part of the growing brain. They help to make the large human cortex.
+myelomeningocele = open spina bifida, with nerves and spinal cord in a sac on the back.
+anencephaly = the top of the skull and brain do not form. It is always fatal.
+cellular interference = harm caused by a mix of two cell types that do not work together, when either type alone would do less harm.
+hippocampus = part of the inner temporal lobe that is needed for memory.
+polygraphy = a sleep recording of breathing, effort and oxygen, without brain waves.
+glossoptosis = a tongue that falls back and blocks the airway.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

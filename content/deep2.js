@@ -14055,4 +14055,1229 @@ Ehlers-Danlos Support UK, Changing Faces, Contact.
 - [Malfait 2026: two-part names for gene-based types](https://doi.org/10.1002/ajmg.c.70042)
 - [GeneReviews: classic EDS](https://www.ncbi.nlm.nih.gov/books/NBK1244/)
 - [GeneReviews: TNXB-related EDS](https://www.ncbi.nlm.nih.gov/books/NBK584019/)
+
+@familial-thoracic-aortic-disease-non-syndromic
+## K
+- Aneurysm or dissection of the chest aorta that runs in a family, with no Marfan or Loeys-Dietz signs.
+- ACTA2 is the most common gene. Most people with ACTA2 disease present with a dissection, not a slow aneurysm.
+- Ask about early stroke, early heart attack, moyamoya and a patent duct. These point to a smooth muscle gene.
+- A negative panel does not clear the family. Relatives still need scans.
+- Some genes dissect at a small size. Diameter alone can falsely reassure.
+- Sudden death in a young relative: ask for the post-mortem report and stored tissue.
+## B
+About 1 in 5 people with thoracic aortic aneurysm have an affected close relative. In a Yale group of 3,004 people without a syndrome (2026), 19.5% had a proven family history. Another 12% had a likely or possible one.
+## T
+| Gene group | Examples | Clues |
+| Muscle contraction | ACTA2, MYH11, MYLK, PRKG1 | Patent duct, livedo, stroke, bowel or bladder problems |
+| Matrix | LOX, FBN1 (mild), MFAP5 | Tall build, stretch marks |
+| TGF-beta signalling | SMAD3, TGFBR1, TGFBR2, TGFB2 | Arthritis (SMAD3), other aneurysms |
+| X-linked | BGN | Early disease in males |
+### Mechanism
+Smooth muscle cells in the aortic wall must sense and answer each pulse. Weak contraction, or poor links to the matrix, starts a stress response that breaks down the wall. ACTA2 variants act in a dominant negative way. PRKG1 p.Arg177Gln is a gain of function: the muscle relaxes too much. In MYH11, in-frame deletions matter, while simple loss of one copy does not cause this disease.
+### ACTA2 p.Arg179
+This is a severe multisystem disease. It gives wide fixed pupils, a large patent duct, brain artery disease, low bladder tone and gut malrotation. It is usually new in the child.
+## H
+- Age at each event, type A or B, size of the aorta at the time.
+- High blood pressure, smoking, cocaine, amphetamines.
+- Pregnancy and birth in relation to the event.
+- Bicuspid valve, patent duct, coarctation.
+- Stroke or heart attack before 55.
+- Brain or belly aneurysms.
+- Sudden deaths, drowning, unexplained car crashes, “heart attack” with no post-mortem.
+- Fluoroquinolone antibiotics.
+## E
+| Look at | Finding | Think of |
+| Pupils | Wide, fixed | ACTA2 p.Arg179 |
+| Iris edge | Small brown lumps (flocculi) | ACTA2 |
+| Skin of arms and legs | Purple lace pattern (livedo) | ACTA2 |
+| Uvula, eyes, skull | Split, wide-set | <a href="#ref-loeys-dietz-syndrome">Loeys-Dietz</a> |
+| Lens, chest, hands | Marfan signs | <a href="#ref-marfan-syndrome">Marfan</a> |
+| Neck, height | Webbed, short | <a href="#ref-turner-syndrome">Turner</a> |
+| Pulses and pressure | Uneven between arms | Dissection, coarctation |
+How to check for livedo: look at the forearms and thighs in a cool room. The lace pattern in ACTA2 disease stays when the skin warms up.
+## I
+- ECG-gated CT or MRI of the whole aorta. Echo sees the root well and the arch poorly.
+- Head to pelvis imaging at least once in ACTA2, SMAD3 and TGF-beta genes.
+- R125. Check eligibility: young age, family history or features.
+- Copy number analysis. Read uncertain variants with care.
+- Test the person who has had the event first. If they have died, ask the pathologist for stored tissue.
+- Blood pressure, lipids; syphilis and inflammation tests if the picture fits.
+## V
+### Who has a gene finding? European group of 368 with dissection (2026)
+| Finding | Result |
+| Causative variant | 12.5% |
+| Most common genes | FBN1 13, ACTA2 8, COL3A1 6, TGFBR1 5 |
+| Risk of dissection at any age, against no rare variant | About twice as high |
+| Median age with COL3A1 | 22 |
+All causative variants were in genes that ClinGen rates as definite or strong. So a wide panel adds more uncertainty than answers.
+### ACTA2: 277 people (2015)
+| Outcome | Figure |
+| Aortic event by follow-up | 48% |
+| First event was a dissection | 88% of events |
+| Died at the dissection | 25% |
+| Median age, type A | 36 |
+| Median age, type B | 27 |
+| Lifetime risk to age 85 | 76% |
+Variants at p.Arg179 and p.Arg258 carry more risk. Those at p.Arg185 and p.Arg118 carry less.
+### Testing is underused
+In a US records study of 2026, only 2% of people with aortic disease before 60 had a recorded genetic test.
+## X
+### Worked example: risk to a child
+A man has an ACTA2 variant. His daughter is not tested.
+- Chance that she has the variant = 1/2.
+- Lifetime chance of an event if she has it = 76%.
+- Her lifetime chance = 0.5 × 0.76 = 38%.
+### Worked example: a healthy parent aged 60
+A son has an ACTA2 variant. His father is 60 with a normal aorta, and one parent must carry it. Say 60% of carriers have had an event by 60.
+- Father a carrier and well: 1/2 × 0.4 = 0.2.
+- Mother the carrier: 1/2 = 0.5.
+- Chance that the father carries it = 0.2 ÷ 0.7 = 29%.
+Do not rely on a normal scan. Test him. The 60% is only an example.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-marfan-syndrome">Marfan</a> | Lens, systemic score |
+| <a href="#ref-loeys-dietz-syndrome">Loeys-Dietz</a> | Uvula, twisted arteries |
+| <a href="#ref-vascular-ehlers-danlos-syndrome">Vascular EDS</a> | Rupture without widening, thin skin |
+| Bicuspid valve disease | Valve murmur; usually many genes |
+| High blood pressure | Older age, no family pattern |
+| Giant cell arteritis | Over 50, raised inflammation |
+| Syphilis | Blood test |
+## N
+- Many carriers feel well until the first event.
+- ACTA2: dissection often from the late 20s to the 40s. Type B may come first.
+- MYLK: dissection with little or no widening.
+- PRKG1: often before 45, with small aortas.
+- Women have fewer events in several genes, but pregnancy raises the risk.
+- After one event, the rest of the aorta still needs lifelong checks.
+## M
+| Need | Plan |
+| Blood pressure | Tight control; beta blocker or ARB |
+| Imaging | At diagnosis, again at 6 to 12 months, then yearly if stable |
+| Surgery | About 5 cm in general; about 4.5 cm for ACTA2; individual for MYLK and PRKG1 |
+| Smoking and stimulant drugs | Stop |
+| Exercise | Steady activity is good. No heavy straining |
+| Antibiotics | Avoid fluoroquinolones if there is a choice |
+| Stroke risk | Brain artery imaging and specialist advice in ACTA2 p.Arg179 |
+| Emergency card | Name of condition; “needs CT now” |
+| Work and driving | Check DVLA rules by aortic size |
+Figures for surgery come from ESC 2024 and expert practice. The aortic team decides for each person.
+## G
+- “The wall of the main artery is weaker than usual. We can watch it, lower the strain on it and operate before it tears.”
+- 1 in 2 for each child, with reduced penetrance.
+- Variant found: test relatives. Those without it can stop imaging.
+- None found: scan first-degree relatives from about 25, or 10 years before the youngest event. Repeat about every 5 years.
+- Offer tests to children by gene. ACTA2 is offered in childhood, since events can happen in the teens.
+- Discuss insurance, using the Code on Genetic Testing and Insurance.
+- Grief is common after a sudden death. Do not rush the test.
+## P
+- Image the whole aorta before pregnancy.
+- Stop ARB or ACE inhibitor before or as soon as pregnancy is known. Continue the beta blocker.
+- Risk peaks in the last 3 months and the first weeks after birth.
+- Joint heart and obstetric clinic, with echo each trimester or more.
+- Consider surgery before pregnancy at 4.5 cm, or lower by gene and family history.
+- PGT and prenatal testing are possible.
+## Q
+? Which gene is most common in this group?
+= ACTA2.
+? How does ACTA2 aortic disease usually present?
+= With a dissection.
+? Wide fixed pupils and a large patent duct in a baby. Which variant?
+= ACTA2 p.Arg179.
+? The panel is negative in a clear family. What do relatives need?
+= Regular aortic imaging.
+? When in pregnancy is the risk highest?
+= The third trimester and the weeks after birth.
+## W
+- Sudden severe chest, back or jaw pain: call 999. Say “aortic disease in the family”.
+- New weakness, speech loss or a cold limb: emergency.
+- A normal ECG and chest X-ray do not rule out dissection. Ask for CT.
+- Fast growth of the aorta: same-week aortic team review.
+## S
+Aortic Dissection Charitable Trust, Aortic Dissection Awareness UK and Ireland, Marfan Trust, Cardiac Risk in the Young.
+## R
+- [Regalado 2015: ACTA2 in 277 people](https://doi.org/10.1161/CIRCGENETICS.114.000943)
+- [Velchev 2026: gene testing after dissection](https://doi.org/10.1038/s41431-026-02145-3)
+- [Harling 2026: family patterns at Yale](https://doi.org/10.3390/genes17101205)
+- [ESC 2024: peripheral arterial and aortic diseases](https://doi.org/10.1093/eurheartj/ehae179)
+- [GeneReviews: heritable thoracic aortic disease](https://www.ncbi.nlm.nih.gov/books/NBK1120/)
+
+@mccune-albright-syndrome
+## K
+- A mosaic GNAS change. It arises after conception, so it is not inherited.
+- Bone, skin and glands: fibrous dysplasia, café-au-lait patches with jagged edges, and glands that work without orders.
+- Two or more typical features make the diagnosis. A gene test is not always needed.
+- Early vaginal bleeding from ovarian cysts is a classic start in girls. Do not remove the ovary.
+- Growth hormone excess threatens sight and hearing. Find it and treat it early.
+- A normal blood gene test does not rule it out.
+## B
+Often quoted as 1 in 100,000 to 1 million. A French hospital study in 2026 found 5.4 per million people in care for fibrous dysplasia of any kind. Single bone lesions are far more common, and many are never found.
+## T
+| Point | Detail |
+| Gene | GNAS at 20q13 |
+| Variant | p.Arg201His or p.Arg201Cys in most; p.Gln227 in few |
+| Effect | Gs-alpha stays switched on; cAMP is high |
+| Timing | Early embryo, so skin, bone and glands can all be hit |
+| Lethal if in every cell | So it is never passed on |
+### Biology
+In bone, stem cells make weak, fibrous tissue in place of marrow and hard bone. These cells also make FGF23, which wastes phosphate. In skin, more melanin is made. In glands, cells act as if the pituitary were always calling.
+Loss of GNAS function is a different disease: <a href="#ref-pseudohypoparathyroidism-and-albright-osteodystrophy">pseudohypoparathyroidism</a>.
+## H
+- Vaginal bleeding or breast growth in a young girl, often on and off.
+- Fast growth, large shoe size.
+- Fractures, limp, bone pain, change in face shape.
+- Hearing, sight, blocked nose, headache.
+- Newborn: poor growth, high sugar, high blood pressure (Cushing syndrome).
+- Racing heart, weight loss.
+- Belly pain or pancreatic cysts in adults.
+- Painless lumps in muscle (myxomas).
+## E
+| Look at | How |
+| Skin | Patches with jagged edges, “coast of Maine”. They often stop at the midline and follow swirls. Look at the neck and buttocks |
+| Face | Look down from above for uneven cheeks and brow |
+| Bones | Leg length, bowed thigh bones, spine curve |
+| Puberty | Breast stage; testicle size, which may be uneven |
+| Thyroid | Lumps, pulse |
+| Growth | Height chart: a fast rise can be puberty or growth hormone |
+| Eyes | Sight, colour vision, bulging |
+Patch size does not predict bone disease. In NF1 the edge is smooth, like the coast of California, and there are more patches.
+## I
+- X-rays of painful or bent bones: “ground glass” look; thigh bone like a shepherd’s crook.
+- Whole-body bone scan once, to map the bones. After about age 5 it shows most of the final disease.
+- CT of the skull and face for all with patches or gland disease, as this area is common.
+- Hormones: oestradiol or testosterone with low LH; thyroid; IGF-1 and prolactin; phosphate; alkaline phosphatase.
+- Growth hormone after a glucose drink if IGF-1 is high or growth is fast.
+- Baby: cortisol, glucose, liver, blood pressure.
+- Eye and hearing tests with skull disease.
+- R327 on affected tissue. Sensitive methods matter.
+- One bone lesion only: a GNAS test on tissue helps to separate it from other bone tumours.
+## V
+### New international recommendations (December 2026)
+Thirty-seven experts from 11 countries, working with patient groups, updated the 2019 advice. Changes named in the summary:
+- “Hyperpigmented skin macules” is the preferred term.
+- Muscle myxomas count as a feature, and not as a separate syndrome (Mazabraud).
+- New advice on denosumab, burosumab and types of pain.
+The full text has the detail. Read it before you plan treatment.
+### Skull lesions (2026)
+In 70 people, lesions grew fastest before about age 10 and slowed towards adult life. The frontal bone grew most. Growth hormone excess gave faster growth. Bisphosphonates made no difference to growth.
+### Denosumab for pain: 16 reports, 86 people treated (2026)
+| Outcome | Result |
+| Less pain | 82% |
+| Side effects | 56% |
+| Rebound high calcium after stopping | 9%; half of these were severe |
+These were not controlled trials. Use only in expert centres, with a plan for stopping.
+## X
+| Feature | How often in reported groups, about |
+| Skin patches | Two thirds or more |
+| Early puberty, girls | Half or more |
+| Early puberty, boys | 10 to 20% |
+| Thyroid changes | Half or more; overactive in fewer |
+| Growth hormone excess | 10 to 20% |
+| Low phosphate needing treatment | 10% or so |
+| Newborn Cushing syndrome | Under 5% |
+| Bone cancer | Under 1% |
+### Worked example: a normal blood test
+A girl has typical patches and an ovarian cyst with high oestradiol. You are 95% sure. Say blood testing finds the change in 25% of true cases.
+- True case with normal blood: 0.95 × 0.75 = 0.71.
+- Not a case, normal blood: 0.05.
+- Chance after the test = 0.71 ÷ 0.76 = 93%.
+The result hardly moves you. The clinical picture decides. The 25% is only an example, and depends on the method.
+### Family risk
+No more than the general population, for brothers, sisters and children.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-neurofibromatosis-type-1">NF1</a> | Smooth patches, freckles, Lisch nodules |
+| <a href="#ref-legius-syndrome">Legius syndrome</a> | Patches only |
+| Central early puberty | High LH, brain cause |
+| Ovarian cyst alone | No skin or bone signs |
+| Cherubism (SH3BP2) | Both jaws, settles with age |
+| Hyperparathyroidism-jaw tumour | High calcium, CDC73 |
+| <a href="#ref-osteogenesis-imperfecta">Osteogenesis imperfecta</a> | Thin bones, blue sclerae |
+| Enchondromas (Ollier) | Cartilage lesions on X-ray |
+## N
+- Newborn: rare Cushing syndrome can be fatal, or settle alone.
+- Early childhood: patches, early puberty, first fractures.
+- Fractures peak at about 6 to 10, and are more with low phosphate.
+- By 15 or so, the map of bone disease is set.
+- Adults: pain, stiffness, wear of joints. New skull growth suggests growth hormone excess.
+- Fertility is usual, though ovarian cysts can go on.
+- Breast cancer risk is raised, and starts earlier. Thyroid cancer is rare.
+## M
+| Need | Plan |
+| Early puberty, girls | Letrozole. Add a GnRH analogue if central puberty follows |
+| Early puberty, boys | Specialist combination |
+| Overactive thyroid | Carbimazole, then often surgery |
+| Growth hormone excess | Octreotide-type drug, pegvisomant or both |
+| Low phosphate | Phosphate with calcitriol; burosumab by specialist advice |
+| Bone pain | Simple pain relief, IV bisphosphonate; look for a fracture first |
+| Thigh bone | Early nail through the bone; plates tend to fail |
+| Spine | Watch for curve; surgery may be needed |
+| Skull | Do not open the optic canal unless sight is falling |
+| Radiotherapy | Avoid: cancer risk |
+| Sight and hearing | Yearly with skull disease |
+| Breast checks | Earlier than the general programme: take advice |
+| Vitamin D | Keep normal |
+## G
+- “A single change happened in one cell soon after conception. The patches, bones and glands that came from that cell are affected. Nothing you did caused it.”
+- It is not passed on. No child of an affected person has had it by descent.
+- Relatives need no test.
+- Severity varies a great deal, so avoid frightening pictures from the internet.
+- Discuss body image, pain and school early.
+## P
+- No prenatal test is needed.
+- Bone pain can increase in pregnancy, from hormones.
+- Check pelvis and hips when planning birth.
+- Stop bisphosphonates and similar drugs well before pregnancy, with advice.
+- Treat thyroid and growth hormone problems first.
+## Q
+? Why is it never inherited?
+= A GNAS change in every cell is thought to be lethal, so it exists only as a mosaic.
+? A girl of 3 has vaginal bleeding, a cyst and low LH. What must the surgeon not do?
+= Remove the ovary or cyst without need. Treat with letrozole.
+? What makes skull disease grow faster?
+= Growth hormone excess.
+? Which metal work suits the thigh bone?
+= A nail inside the bone.
+? What can happen after denosumab is stopped?
+= Rebound high calcium.
+## W
+- Sudden loss of vision or colour vision: same-day eye and skull team review.
+- Baby with patches and poor growth, high sugar or high blood pressure: urgent endocrine admission.
+- New swelling or fast-growing pain in a known lesion: exclude fracture and cancer.
+- Vomiting, thirst and confusion after denosumab: check calcium at once.
+## S
+Fibrous Dysplasia Support Society UK, Contact, Changing Faces.
+## R
+- [Appelman-Dijkstra 2026: international recommendations](https://doi.org/10.1093/jbmr/zjag185)
+- [Freeman 2026: growth of skull lesions](https://doi.org/10.1093/jbmr/zjag128)
+- [Yau 2026: denosumab for pain](https://doi.org/10.1111/cen.70133)
+- [Levaillant 2026: how common in France](https://doi.org/10.1210/clinem/dgag209)
+- [GeneReviews: fibrous dysplasia and McCune-Albright syndrome](https://www.ncbi.nlm.nih.gov/books/NBK274564/)
+
+@primary-microcephaly
+## K
+- Head size more than 2 SD below the mean is called microcephaly. More than 3 SD is much more likely to matter.
+- Primary means small by birth. Secondary means that the head stops growing later.
+- ASPM is the most common recessive gene. The child is well, sociable and slow to learn.
+- Always ask about infection, alcohol and maternal PKU before you blame a gene.
+- Short stature, infections or skin signs suggest a DNA repair disorder. These children must avoid extra radiation.
+- Scans in mid-pregnancy can look normal.
+## B
+Severe microcephaly affects about 1 in 10,000 births in Europe. The recessive isolated form is rare, at 1 in 30,000 to 250,000. It is more common where parents are related.
+## T
+| Gene | Share of isolated recessive cases, about | Clue |
+| ASPM | 40 to 50% | Mild signs, simple folds |
+| WDR62 | 10% | Brain malformation, more seizures |
+| MCPH1 | Few | Cells with early chromosome condensation |
+| CDK5RAP2, CENPJ, STIL, CEP135 | Few | Some overlap with Seckel syndrome |
+| KIF11 | Dominant | Retinal folds, swollen feet |
+### Biology
+Stem cells in the early brain first copy themselves, then make neurons. To copy, the cell must split evenly. Many of these genes hold the poles of the spindle in place. If the split tilts too soon, stem cells run out early and the cortex is small but well made.
+A 2026 study of human cells with ASPM changes showed tilted division. Cells left the stem cell layer too early, and did not become proper outer radial glia, the cells that enlarge the human cortex.
+### Other causes
+| Group | Examples |
+| Infection | CMV, toxoplasma, rubella, Zika |
+| Exposure | Alcohol, phenylalanine, radiation |
+| Blood supply | Twin loss, stroke |
+| Chromosome | Trisomies, microdeletions |
+| Metabolic | Serine deficiency, SLC25A19 |
+| Transport | GLUT1 deficiency (often later) |
+## H
+- Head size at birth and since. Ask for the red book.
+- Scan measurements at each stage of pregnancy.
+- Fever, rash, travel, cats, raw meat, alcohol, medicines.
+- Mother’s PKU, diabetes, radiation.
+- Parents related? Same village?
+- Milestones, fits, sleep, very active behaviour.
+- Infections, sunburn, eczema, anaemia.
+- Affected brothers, sisters or cousins.
+## E
+| Look at | Think of |
+| Both parents’ heads | Family trait, or a dominant gene |
+| Height much reduced | <a href="#ref-seckel-syndrome">Seckel</a>, MOPD |
+| Bird-like face | DNA repair or spindle genes |
+| Skin patches, sun reaction | <a href="#ref-nijmegen-breakage-syndrome">Nijmegen breakage</a>, Bloom |
+| Swollen feet, retina | KIF11 |
+| Ears, small jaw | EFTUD2 |
+| Large liver, rash, deafness | CMV |
+| Stiff limbs, chilblains | <a href="#ref-interferonopathies-aicardi-goutieres">Aicardi-Goutières</a> |
+How to measure: use a firm paper tape, above the brows and round the largest part at the back. Measure three times and take the largest. Adjust for prematurity. Hair styles and head shape can mislead.
+Work out both parents’ SD. A child at −2.5 SD with a father at −2 SD and normal skills is probably well.
+## I
+- MRI: simple folds, thin corpus callosum, small cerebellum, or a malformation.
+- CT or ultrasound can show calcium in infection and Aicardi-Goutières syndrome.
+- CMV on the newborn blood spot if the child is older than 3 weeks.
+- R88 for severe microcephaly. R27 with other signs. R28 microarray is part of the work-up.
+- Mother’s phenylalanine.
+- Chromosome breakage and immune tests with short stature, skin signs or infections.
+- Eye examination, hearing test.
+- EEG if fits. Fasting glucose in blood and spinal fluid if GLUT1 deficiency is possible.
+## V
+### Exome testing: 64 families in Turkey (2026)
+| Finding | Share |
+| Any genetic answer | 53% |
+| Isolated microcephaly gene | 17% |
+| Syndrome gene | 36% |
+Most had related parents, so expect a lower yield in others. Learning disability in the isolated group was mild, and did not follow head size.
+### Before birth
+| Study | Finding |
+| China, 301 fetuses with normal array (2026) | Exome answer in 13.6%; 10% if isolated, 16% with other signs, 27% with a family history |
+| France, 55 fetuses (2026) | Small head confirmed at birth in 66%; still microcephaly at 6 months in 47% |
+In the Chinese study, each SD lost about doubled the odds of a poor outcome. In the French study, slowing of head growth between scans was the best clue.
+## X
+| Gene | Learning | Fits |
+| ASPM | Mild to moderate | Uncommon |
+| WDR62 | Mild to severe | Common |
+| MCPH1 | Mild to moderate | Few |
+| KIF11 | Normal to moderate | Few |
+### Worked example: a normal scan at 20 weeks
+A couple have a child with ASPM disease. In the next pregnancy the head looks normal at 20 weeks. Say 70% of affected babies still look normal then.
+- Affected and normal scan: 1/4 × 0.7 = 0.175.
+- Unaffected and normal scan: 3/4 × 1 = 0.75.
+- Chance that the baby is affected = 0.175 ÷ 0.925 = 19%.
+The risk has only gone from 25% to 19%. A DNA test answers the question. The 70% is only an example.
+### Recurrence
+| Setting | Chance |
+| Two recessive variants found | 1 in 4 |
+| Related parents, no gene found | Close to 1 in 4 |
+| Unexplained and isolated | 10 to 20% |
+| New dominant variant | About 1% |
+| Proven infection | Not raised |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-rett-syndrome">Rett</a> | Normal head at birth, lost skills |
+| <a href="#ref-angelman-syndrome">Angelman</a> | Slowing in the first two years, laughter |
+| <a href="#ref-fetal-alcohol-spectrum-disorder">Alcohol exposure</a> | Face, history |
+| <a href="#ref-maternal-phenylketonuria">Maternal PKU</a> | Mother’s blood test |
+| Craniosynostosis | Ridged sutures, odd shape |
+| Cohen syndrome | Eyes, low neutrophils |
+| Family small head | Normal skills, parent the same |
+## N
+- ASPM: sits and walks near the normal time. Speech is late. Many can read simple words and care for themselves.
+- Very active, short attention, often warm and happy.
+- Head stays small, often −4 to −8 SD as an adult. Height is near normal.
+- WDR62: outlook depends on the malformation and fits.
+- Puberty and life span are usual in ASPM disease.
+## M
+| Need | Plan |
+| Development | Early help, speech therapy, education plan |
+| Behaviour | Structure, parent support. Methylphenidate can make activity worse in ASPM disease |
+| Fits | Usual care |
+| Tone | Physiotherapy |
+| Eyes and hearing | Baseline, repeat if needed |
+| KIF11 | Prompt retinal care and lymphoedema clinic |
+| DNA repair disorder | Limit X-rays and CT; immune and cancer care |
+| Transition | Adult learning disability team |
+| Dental work, helmets | Plan small sizes |
+## G
+- “The brain is smaller because the first brain cells did not divide enough times. It is formed in the usual pattern.”
+- Avoid hurtful words. Say “small head size”.
+- Offer carrier tests to relatives, above all to those planning to marry within the family.
+- Carriers of ASPM can have a slightly small head and are well.
+- If parents feel judged about marrying a cousin, explain that most cousin couples have healthy children.
+## P
+- Known variants: CVS, amniocentesis or PGT.
+- No known variant: scans every 3 to 4 weeks from 20 to 32 weeks, and MRI at about 30 to 32 weeks.
+- One small measurement needs a repeat, as errors are common.
+- Small head in pregnancy: array, R21 by criteria, CMV and toxoplasma tests, travel history.
+- Zika: ask about travel by both partners.
+## Q
+? Which gene is most common in isolated recessive cases?
+= ASPM.
+? What do many of these genes control?
+= The spindle and centrosome in dividing brain stem cells.
+? A child has a small head, swollen feet and retinal folds. Which gene?
+= KIF11.
+? Why is a normal 20-week scan not enough?
+= The head may only fall behind later in pregnancy.
+? Which blood test in the mother can explain a small head in all her children?
+= Phenylalanine.
+## W
+- Fits in a baby: same-day care.
+- Small head with infections, bruising or low counts: urgent DNA repair and immune tests before CT.
+- Head size crossing lines downwards after birth: prompt review for Rett, GLUT1 deficiency and metabolic disease.
+- Baby with jaundice, rash and small head: test for CMV before 21 days, as treatment has a time limit.
+## S
+Microcephaly Support UK, Contact, Unique, CMV Action.
+## R
+- [Tuysuz 2026: exome testing in 64 families](https://doi.org/10.1111/cge.70182)
+- [Fu 2026: exome testing before birth](https://doi.org/10.1186/s40246-026-00911-4)
+- [Fournier 2026: what predicts a small head](https://doi.org/10.1016/j.earlhumdev.2026.106497)
+- [Limame 2026: ASPM and brain stem cells](https://doi.org/10.1016/j.devcel.2026.10.007)
+- [GeneReviews: ASPM](https://www.ncbi.nlm.nih.gov/books/NBK555474/)
+- [GeneReviews: WDR62](https://www.ncbi.nlm.nih.gov/books/NBK578067/)
+
+@neural-tube-defects
+## K
+- The neural tube closes by day 28 after conception, before many women know that they are pregnant.
+- Folic acid must start before conception. In the MRC trial it cut recurrence by 72%.
+- From 13 December 2026, UK law requires folic acid in non-wholemeal wheat flour. Tablets are still needed.
+- Isolated spina bifida or anencephaly: multifactorial, about 3 to 4% recurrence.
+- Encephalocele, or any other defect: look hard for a syndrome. The risk may be 1 in 4.
+- Valproate carries a high risk. Follow MHRA rules.
+## B
+About 1 in 1,000 UK pregnancies. Around 1,000 a year in the UK, and most end in termination. Rates were once higher in Wales, Scotland and Northern Ireland.
+## T
+| Type | What fails |
+| Anencephaly | Closure at the head end. Always fatal |
+| Encephalocele | Brain or its covering bulges through the skull, often after closure |
+| Myelomeningocele | Open spine with nerves in the sac |
+| Meningocele | Sac with no nerves |
+| Closed defect | Skin covers it: fatty lump, tethered cord |
+### Causes
+| Group | Examples |
+| Many genes with environment | Most isolated cases. MTHFR c.677C>T has a small effect; do not test for it |
+| Medicines | Valproate, carbamazepine, methotrexate |
+| Mother | Diabetes, high body weight, high fever, low folate or B12 |
+| Chromosome | Trisomy 13 and 18, triploidy, 22q11.2 deletion |
+| Single gene | <a href="#ref-meckel-gruber-syndrome">Meckel-Gruber</a>, dystroglycan disorders, <a href="#ref-currarino-syndrome">Currarino</a> |
+### Biology
+The neural plate folds and zips up from several points. Folate feeds DNA copying and methylation at this fast stage. Genes for flat cell polarity, such as VANGL1 and VANGL2, narrow the plate so that the edges can meet.
+## H
+- Folic acid: dose, start date.
+- Epilepsy drugs, HbA1c, body weight, bowel surgery, coeliac disease.
+- Fever or hot tubs in the first month.
+- Which type of defect, and what else was found?
+- Relatives on both sides: spina bifida, anencephaly, stillbirths, kidney cysts, extra fingers.
+- Post-mortem report.
+## E
+| Look at | Find |
+| Back | Level, size, skin cover |
+| Midline skin | Hair tuft, birthmark, lump, or a deep dimple over 2.5 cm from the anus |
+| Legs | Movement level, club foot, hips |
+| Bladder and anus | Dribble, open anus |
+| Head | Size, soft spot, sunset eyes |
+| Rest of body | Extra fingers, cleft, heart |
+How to judge a dimple: part the skin. A shallow dimple within the crease, with a floor that you can see, is normal. A deep one, high up, or with hair or a lump, needs a spinal scan.
+Spina bifida occulta on X-ray, with normal skin and no symptoms, is a common variant. It does not raise the family risk in a clear way.
+## I
+- Scan at 11 to 14 weeks finds anencephaly. The 20-week scan finds over 90% of open spina bifida.
+- Signs in the head: “lemon” skull and “banana” cerebellum. Closed defects do not show these.
+- Fetal MRI for surgery planning, or if unclear.
+- Array: R22 criteria. R21 if there are other defects or an encephalocele.
+- Post-mortem is worth a great deal. Offer it with care.
+- Newborn: MRI of head and spine, kidney scan, bladder studies.
+## V
+### Fetal surgery: MOMS trial (2011)
+| Outcome | Before birth | After birth |
+| Shunt by 12 months | 40% | 82% |
+| Death or need for a shunt | 68% | 98% |
+Movement and walking were also better. There was more prematurity, and the scar on the womb was weaker. Surgery is offered before 26 weeks in chosen cases. In the UK it is done in a small number of centres.
+### Stem cells with fetal surgery (2026)
+In a first trial, six babies had placenta stem cells placed on the repair. There were no harms from the cells. It does not yet show better movement. A larger trial is under way.
+### Exome testing in isolated defects (2026)
+| Type | Finding in a group of 23 fetuses |
+| All | 26% |
+| Encephalocele | 60% (3 of 5) |
+| Spine | 25% |
+| Anencephaly group | 20% |
+Numbers are tiny, and the authors warn that a variant may not be the cause. But the encephalocele figure fits long experience.
+### Fortified flour
+A pooled review of 14 studies (2026) found 44% fewer defects after countries made it law. The UK adds 0.25 mg per 100 g of flour, and expects about 20% fewer, or 200 a year. The effect is smaller, as the dose is low and wholemeal and gluten-free flour are left out.
+## X
+### Recurrence for isolated defects
+| Relation | Chance, about |
+| One affected child | 3 to 4% |
+| Two affected children | 10% |
+| Affected parent | 3 to 4% |
+| Second-degree relative | 1% |
+| General population | 0.1% |
+### Worked example: what does folic acid do?
+MRC trial, women with a previous affected pregnancy. There were about 600 in each half.
+- Without folic acid: 21 affected = 3.5%.
+- With folic acid: 6 affected = 1.0%.
+- Difference = 2.5%.
+- Number who need to take it to prevent one = 1 ÷ 0.025 = 40.
+So 5 mg lowers a 1 in 28 risk to about 1 in 100. Some defects still happen, so avoid blame.
+### Worked example: encephalocele with cystic kidneys
+- Isolated defect: 3 to 4%.
+- Meckel-Gruber syndrome: 25%.
+- A missed kidney finding makes your advice wrong by about 7 times. Read the post-mortem report yourself.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-meckel-gruber-syndrome">Meckel-Gruber</a> | Encephalocele, cystic kidneys, extra fingers |
+| Dystroglycan disorders | Smooth brain, eye defects |
+| Amniotic bands | Uneven defects, limb loss |
+| <a href="#ref-currarino-syndrome">Currarino</a> | Sickle-shaped sacrum, narrow anus, mass |
+| Caudal regression | Maternal diabetes, missing sacrum |
+| OEIS complex | Bladder open, exomphalos |
+| Knobloch syndrome | Encephalocele, severe short sight |
+| Sacrococcygeal teratoma | Solid mass at the tail end |
+## N
+- Anencephaly: death before or soon after birth.
+- Open spina bifida: most now live to adult life. Kidney failure, shunt blockage and infection are the main dangers.
+- Movement depends on level: sacral lesions usually walk; high lumbar and thoracic lesions often use a wheelchair.
+- Most have normal range intelligence. Attention, planning and maths can be hard.
+- Tethered cord can cause late loss of function.
+- Adults have work, relationships and children. Many fall out of care after 18.
+## M
+| Need | Plan |
+| Birth | Centre with neurosurgery; closure within 48 hours |
+| Pressure in the head | Shunt or endoscopic surgery |
+| Bladder and kidneys | Catheters from early, scans, drugs. Lifelong |
+| Bowel | Regular programme |
+| Bones | Hips, feet, spine curve |
+| Skin | Daily checks of numb areas |
+| Latex | Avoid from birth |
+| Learning | Test skills, not only IQ |
+| Sexual health | Talk early; larger folic acid dose before pregnancy |
+| Adults | Named team |
+## G
+- “The tube that forms the spine zips up in the fourth week. In your baby one part did not close. We rarely find one cause.”
+- Say clearly that missing a tablet did not cause this by itself.
+- Give a true picture of life with spina bifida, from families and Shine, before any decision.
+- Support any choice: continue, fetal surgery, or end the pregnancy.
+- Plan the next pregnancy now: 5 mg folic acid needs a prescription.
+## P
+| Who | Folic acid |
+| Everyone who may conceive | 400 micrograms daily, ideally from 3 months before, to 12 weeks |
+| Previous affected pregnancy, or either partner affected | 5 mg |
+| Family history, diabetes, epilepsy drugs, sickle cell disease, thalassaemia, BMI 30 or more | 5 mg |
+- Stop high doses at 12 weeks, unless there is another reason. Check B12 if there is risk of low levels.
+- Valproate: see MHRA rules for women and for men. Never stop it suddenly.
+- Early scan at 11 to 14 weeks, then a detailed scan.
+## Q
+? By which day does the neural tube close?
+= Day 28 after conception.
+? What dose of folic acid follows an affected pregnancy?
+= 5 mg daily, before conception and to 12 weeks.
+? Which head signs on scan suggest open spina bifida?
+= Lemon-shaped skull and banana-shaped cerebellum.
+? Encephalocele, cystic kidneys and extra fingers. Diagnosis and risk?
+= Meckel-Gruber syndrome, 1 in 4.
+? Does fortified flour replace tablets?
+= No.
+## W
+- Shunt with headache, vomiting or sleepiness: emergency.
+- New weakness, back pain or change in bladder: urgent MRI for tethered cord.
+- Fever in a person who uses catheters: same-day care.
+- Wheeze or rash with rubber: latex allergy; treat as anaphylaxis if severe.
+- Pregnant and taking valproate: urgent specialist review. Do not stop alone.
+## S
+Shine, Antenatal Results and Choices, Bladder and Bowel UK, Contact.
+## R
+- [MRC Vitamin Study 1991](https://pubmed.ncbi.nlm.nih.gov/1677062/)
+- [Adzick 2011: MOMS trial](https://doi.org/10.1056/NEJMoa1014379)
+- [Farmer 2026: stem cells with fetal surgery](https://doi.org/10.1016/S0140-6736%2825%2902466-3)
+- [Botvinik 2026: exome testing by type](https://doi.org/10.1002/pd.70102)
+- [Moges 2026: fortification review](https://doi.org/10.1186/s40795-026-01244-0)
+- [GOV.UK: folic acid in flour](https://www.gov.uk/government/publications/folic-acid/folic-acid)
+
+@hypochondroplasia
+## K
+- FGFR3, milder than achondroplasia. The usual variant is p.Asn540Lys.
+- The clue is a short child with a large head for their height and a normal face.
+- It is often missed. In English records the average age at the first code was 29.
+- The brain matters: a special temporal lobe pattern, fits in babies and learning needs are common.
+- New criteria for diagnosis came out in 2026.
+- Vosoritide raised growth by 2.3 cm a year in a trial. We found no approval for this use when checked in December 2026.
+## B
+Often quoted as 1 in 15,000 to 40,000. The true figure is unknown, as mild cases pass for family short stature.
+## T
+| Variant | Notes |
+| p.Asn540Lys | About 70% of proven cases. More brain signs |
+| p.Lys650Asn, p.Lys650Gln | Milder bones |
+| p.Asn540Ser, p.Ile538Val and others | Milder; can look like short stature alone |
+| None found | Some have another diagnosis. Look at the X-rays again |
+### Biology
+FGFR3 is a brake on bone growth. The variant leaves the brake partly on in the growth plate. The same receptor guides growth of the temporal lobe, so folds there are abnormal. CNP drugs, such as vosoritide, act against this brake inside the cartilage cell.
+### The FGFR3 family
+| Condition | Severity |
+| Hypochondroplasia | Mild |
+| <a href="#ref-achondroplasia">Achondroplasia</a> | Moderate |
+| SADDAN | Severe, with skin and brain signs |
+| <a href="#ref-thanatophoric-dysplasia">Thanatophoric dysplasia</a> | Lethal in most |
+| <a href="#ref-muenke-syndrome">Muenke syndrome</a> | Skull sutures |
+## H
+- Birth length often normal. Growth slows from about 2.
+- Pauses in breathing, blank spells or odd eye movements in a baby: these can be temporal lobe fits.
+- Learning, attention, sleep, snoring.
+- Back or leg pain, tingling.
+- Trousers and sleeves always need to be cut.
+- Parents’ heights, body shape and head size.
+## E
+| Look at | Find |
+| Height and head | Height low, head normal or large |
+| Limbs | Short upper arms and thighs |
+| Hands | Broad, short, no trident gap |
+| Elbows | Do not straighten fully |
+| Spine | Mild curve inwards |
+| Legs | Mild bowing |
+| Face | Normal, or slight bulge of the brow |
+| Build | Stocky, muscular |
+How to check body shape: measure sitting height and divide by height. A high value for age means short legs. Then measure arm span; it is often less than height.
+### Head circumference height index (UK authors, 2026)
+Index = height SD minus half of the head SD. Under −2 is a warning.
+## I
+- X-rays: pelvis, spine, knee, hand. Look for lower spine gaps that do not widen, short thick thigh bone necks and a long fibula.
+- R382.
+- Whole FGFR3 gene if the usual variants are absent and the picture is strong. Consider R104.
+- Brain MRI if there are fits, breathing pauses or delay. Ask the radiologist about the temporal lobes and hippocampus.
+- EEG if there are odd spells.
+- Sleep study if snoring. Neck imaging if there are signs of cord pressure.
+## V
+### International criteria (2026)
+Experts agreed on major and minor criteria that join body signs, measurements, X-rays, brain scan and gene result. A gene test helps, but the diagnosis can be made on signs. The work had an unrestricted grant from the maker of vosoritide.
+### UK children: 44 at the Evelina (2026)
+| Finding | Result |
+| Hippocampus not fully turned, in those scanned | 23 of 25 (92%) |
+| Extra help at school | 71% |
+| Education, health and care plan | 29% |
+| Diagnosed neurodevelopmental disorder | 20% |
+Not all were scanned, so the first figure may be high. But the old line that “learning is normal” is out of date.
+### English health records: 549 people (2026)
+GP visits were about twice as many. Deaths were 2.6 times as frequent, mainly from heart and lung disease after 30. This study was paid for by the maker of vosoritide, and coded diagnoses may be wrong.
+### Vosoritide
+| Study | Result |
+| Phase 3, 81 children, 52 weeks (2026) | 2.3 cm a year more growth than placebo |
+| Phase 2 extension, 13 good responders, 3 years (2026) | Height up by 0.7 SD |
+Effects on adult height, pain, spine and learning are not known. The company has applied in the US.
+## X
+### Worked example: use the index
+A boy of 5 has height −2.8 SD and head +1.0 SD.
+- Index = −2.8 − (0.5 × 1.0) = −3.3.
+- This is well under −2. Ask for X-rays and FGFR3 testing.
+### Worked example: is it a screening test?
+In the study it picked up 78% of children with the condition, and 2.4% of others.
+- Take 20,000 children, with 1 affected.
+- True alarms: 0.78.
+- False alarms: 20,000 × 0.024 = 480.
+- So about 1 in 600 alarms would be right.
+It is a tool for a child who is already short, and not for all children.
+### Recurrence
+| Setting | Chance |
+| One parent affected | 1 in 2 |
+| Parents of average height, new variant | Under 1% |
+| One parent hypochondroplasia, one achondroplasia | 1/4 average, 1/4 each condition, 1/4 both |
+| Both parents hypochondroplasia, same variant | 1 in 4 with two copies; few reports, and often more severe |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-achondroplasia">Achondroplasia</a> | Face, trident hand, clear at birth |
+| <a href="#ref-shox-deficiency">SHOX deficiency</a> | Forearm and shin short, wrist bump |
+| ACAN | Advanced bone age, early joint wear |
+| NPR2 | Similar build, short hands |
+| Pseudoachondroplasia | Normal head, loose joints, waddle |
+| Schmid type | Bowed legs, normal spine |
+| Family short stature | Normal body shape |
+## N
+- Baby: may look normal. Fits can start in the first year.
+- Child: height falls away. Bowed legs often improve.
+- Growth spurt at puberty is weaker.
+- Adult height is about 138 to 165 cm in men and 128 to 151 cm in women in older groups.
+- Spine narrowing is less common than in achondroplasia, but does occur.
+- Low mood, teasing and access problems are real burdens.
+## M
+| Need | Plan |
+| Growth | Charts made for the condition; each visit |
+| Head and neck | Ask about snoring, weakness and clumsiness |
+| Fits | Usual drugs; warn parents of babies |
+| Learning | Check at 2, before school and at 8 or so |
+| Hearing | Test if speech is slow |
+| Legs and spine | Orthopaedic review for pain or bowing |
+| Weight | Healthy eating early |
+| Growth hormone | Small and mixed gains; not routine |
+| Vosoritide | Trials or by licence; check current status |
+| School | Step stools, light doors, PE plan |
+| Adults | Back pain, tingling: MRI. Heart risk checks |
+## G
+- “A gene that slows bone growth is set too high. Your child will be shorter than average, and may need some help with learning.”
+- Most are new variants, linked with older fathers.
+- Ask how parents feel about their own height. A parent may learn their diagnosis in your room.
+- Many people with short stature do not see it as something to fix. Offer facts on drugs without pressure.
+- Use the words that the family prefers.
+## P
+- Short bones may show only after 24 weeks or so, or not at all.
+- Fetal FGFR3 testing can be done on cell-free DNA when the scan raises concern. Ask the laboratory.
+- Affected mother: pelvis and baby’s head size decide the birth plan. Refer to an anaesthetist early, as the spine can be narrow.
+- Couple where both have short stature: test both before pregnancy.
+- CVS, amniocentesis and PGT are possible.
+## Q
+? Name the most common variant.
+= FGFR3 p.Asn540Lys.
+? What does the lower spine X-ray show?
+= The gaps between the pedicles do not widen going down.
+? A baby has breathing pauses and abnormal temporal lobes. Which gene?
+= FGFR3.
+? Work out the index: height −2.0 SD, head +2.0 SD.
+= −3.0, which is a warning.
+? One parent has achondroplasia and one has hypochondroplasia. What is the chance of a child with both?
+= 1 in 4.
+## W
+- Blank spells, blue spells or pauses in a baby: same-day review and EEG.
+- Weak legs, change in gait or bladder: urgent spinal MRI.
+- Loud snoring with pauses: sleep study soon.
+- Limb shortening before 24 weeks with a small chest: think of a lethal type.
+## S
+Restricted Growth Association, Little People UK, Child Growth Foundation, Contact.
+## R
+- [Dauber 2026: diagnostic consensus](https://doi.org/10.1038/s41574-026-01296-z)
+- [Baxter 2026: brain and learning in UK children](https://doi.org/10.1111/dmcn.70426)
+- [Cheung 2026: head circumference height index](https://doi.org/10.1002/ajmg.a.64266)
+- [Dauber 2026: vosoritide trial](https://doi.org/10.1056/EVIDoa2600257)
+- [Del Medico 2026: 3 years of vosoritide](https://doi.org/10.1016/j.gim.2026.102803)
+- [Reddy 2026: English health records](https://doi.org/10.1016/j.bone.2026.118016)
+- [GeneReviews: hypochondroplasia](https://www.ncbi.nlm.nih.gov/books/NBK1477/)
+
+@hypohidrotic-ectodermal-dysplasia
+## K
+- Hair, teeth and sweat glands do not form well. The danger is overheating in a baby who cannot sweat.
+- EDA on the X chromosome is the main gene. Boys are affected; carrier girls vary.
+- Think of it in a baby with unexplained fevers, dry skin and thin hair.
+- Fevers with no sign of infection: cool the baby, and do not only treat infection.
+- Severe infections as well? Test for NEMO deficiency (IKBKG).
+- A trial is testing a protein given into the womb. It works only before birth.
+## B
+Often quoted as 1 in 15,000 to 20,000 for all types. The X-linked form affects about 4 in 100,000 boys.
+## T
+| Gene | Inheritance | Share in 183 solved families (2026) |
+| EDA | X-linked | 85% |
+| WNT10A | Recessive; mild signs with one copy | 9% |
+| EDAR | Dominant or recessive | 6.5% |
+| EDARADD | Dominant or recessive | None in this group; rare |
+This was a Russian group of 261 families. In all, 70% had an answer.
+### Biology
+EDA is a signal from the skin surface. It binds to EDAR, and the message passes through EDARADD to NF-kappa B. This starts the small buds that become hair, teeth and sweat glands. The signal is needed only for a short time before birth. That is why treatment after birth does not work.
+WNT10A acts in tooth buds, so missing teeth can be the only sign.
+## H
+- Fevers in the first year, worse in warm rooms or summer. Fits with fever.
+- Peeling skin at birth. Dark, wrinkled skin round the eyes.
+- When did the first tooth come, and what shape?
+- Eczema, wheeze, chest infections, blocked nose with crusts.
+- Dry eyes, hoarse voice.
+- Mother’s side: men with few teeth, women who cannot bear heat or had milk teeth late.
+- Baby boys who died with fever.
+- Mother: missing teeth, patchy hair, trouble with breast feeding.
+## E
+| Look at | Find |
+| Hair | Fine, pale, sparse; brows and lashes thin |
+| Teeth | Few, late, cone-shaped |
+| Skin | Dry, smooth, warm |
+| Face | Saddle nose, full lips, dark lids |
+| Fingertips | Ridges with few sweat pores |
+| Nails | Usually normal |
+| Breasts and nipples | Small or missing, one or both sides |
+How to see sweat pores: use an otoscope or skin scope on a fingertip. Pores show as a row of white dots along each ridge. They are few or absent here.
+How to test a mother: paint iodine on her back, let it dry and dust with starch. After warming, sweat turns it dark. Carriers show streaks with no sweat, in lines or swirls.
+## I
+- R163.
+- EDA copy number must be included.
+- Jaw X-ray from about 3 to 5, or ultrasound of tooth buds in a baby.
+- Immune tests if there are severe, odd or slow-healing infections: antibodies, response to vaccines.
+- Allergy and lung review for wheeze.
+- Mother: gene test, teeth, sweat pattern.
+## V
+### Treatment before birth
+| Study | Finding |
+| Three babies (2018) | Fc-EDA protein into the womb at 26 weeks, and 31 in the twins. They could sweat |
+| Follow-up to 6 years (2023) | All six treated before birth could sweat, and had more adult teeth than relatives. Three treated after birth could not sweat |
+| EDELIFE trial | Three injections, 3 weeks apart. Results are expected from 2027 |
+Groups are tiny, and some authors hold patents. The main trial compares treated boys with untreated relatives or matched boys. It was listed as recruiting when we checked, and A Cardiff team has worked with this group. Ask about current UK sites early in pregnancy.
+### What carriers think (2025)
+In a survey, 80% were likely to take part in a trial. Of the first 33 women screened, 52% chose a scan of tooth buds and not an invasive test.
+### Women
+Up to 80% of carriers have some sign, most often missing or small teeth. A few are as severe as boys, through skewed X-inactivation.
+## X
+| Feature in boys with EDA variants | How often, about |
+| Missing teeth | Nearly all |
+| Poor sweating | Nearly all |
+| Thin hair | Nearly all |
+| Chest problems or wheeze | Up to half or more |
+| Dry eyes | Up to half or more |
+### Worked example: is the mother a carrier?
+A boy is the only one affected, with an EDA variant. About 70% of mothers in this setting are carriers. She has normal teeth and a normal sweat test. Say 75% of carriers would show a sign.
+- Carrier with no signs: 0.7 × 0.25 = 0.175.
+- Not a carrier: 0.3.
+- Chance that she is a carrier = 0.175 ÷ 0.475 = 37%.
+- Chance that the next child is an affected boy = 37% ÷ 4 = 9%.
+Then test her. Even if she is clear, keep a small risk for a mosaic ovary.
+### Worked example: tooth buds on scan
+In a 2019 study, scans found 19 of 20 affected boys, with no false alarms. A carrier’s male fetus has a normal count.
+- Affected with a normal count: 1/2 × 0.05 = 0.025.
+- Not affected: 1/2 = 0.5.
+- Chance affected = 0.025 ÷ 0.525 = 5%.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-hidrotic-ectodermal-dysplasia-clouston">Clouston syndrome</a> | Thick nails, normal sweat and teeth |
+| <a href="#ref-eec-and-other-tp63-disorders">TP63 disorders</a> | Clefts, split hands |
+| NEMO deficiency | Severe infections |
+| <a href="#ref-incontinentia-pigmenti">Incontinentia pigmenti</a> | Girls, blisters then swirls |
+| Isolated missing teeth | Normal hair and sweat |
+| Ellis-van Creveld | Short, extra fingers, heart |
+| Congenital syphilis | Notched teeth, saddle nose |
+| Ichthyosis | Scale, normal teeth |
+## N
+- First two years: highest risk from heat. Older reports gave deaths of up to 20 to 30%. This is much lower once the family knows.
+- Learning is normal, unless heat has harmed the brain.
+- Growth can be slow in infancy.
+- Hair may thicken at puberty. Beard is often normal.
+- Chest infections ease with age.
+- Life span is normal.
+- Teeth, looks and heat shape daily life.
+## M
+| Need | Plan |
+| Heat | Cool room, fan, wet clothing, cooling vest, water spray, shade |
+| Fever plan | Letter for A&E: cool first, then look for infection |
+| Nursery and school | Air conditioning or cool space; drinks; PE rules |
+| Teeth | Dentist by 1. Build up cone teeth. Dentures from about 3. Implants mostly after growth |
+| Nose | Salt water sprays; ENT to clear crusts |
+| Eyes | Lubricant drops |
+| Skin | Emollients, eczema care |
+| Chest | Asthma care, vaccines |
+| Voice | ENT if hoarse |
+| Hair | Wigs if wanted |
+| Work | Avoid hot kitchens, foundries and heavy kit |
+| Mind | Peer support. Teasing is common |
+Dental treatment on the NHS can be complex. Refer to a children’s dental hospital team early.
+## G
+- “A signal that tells the skin to make hair, teeth and sweat glands is missing. The brain and the rest of the body are normal.”
+- Carrier mother: each son has a 1 in 2 chance of being affected; each daughter has a 1 in 2 chance of being a carrier.
+- Affected man: all daughters are carriers, no sons are affected.
+- About 3 in 10 EDA variants were new in the 2026 group.
+- Test women in the family before pregnancy. Treatment before birth is a new reason to know.
+- WNT10A variants are common in the population. Do not over-read one copy.
+## P
+- Fetal sex from cell-free DNA at about 9 weeks. A female fetus does not need urgent tests.
+- Male: scan of tooth buds at 18 to 28 weeks in an expert unit. Fewer than six in either jaw points to the condition.
+- CVS or amniocentesis by variant. PGT is possible.
+- Ask about a trial as soon as a male fetus is known. Injections start at about 26 weeks.
+- Newborn: keep out of incubators and heated cots if possible, and check temperature often.
+- Affected women: avoid overheating. Breast feeding may need support.
+## Q
+? Which gene explains most cases?
+= EDA, on the X chromosome.
+? Name the three main signs.
+= Sparse hair, few cone-shaped teeth and poor sweating.
+? Why must EDA protein be given before birth?
+= Sweat glands form only in a short window before birth.
+? Which gene do you test with severe infections?
+= IKBKG (NEMO).
+? How do you show a carrier’s patchy sweating?
+= A starch and iodine test on the back.
+## W
+- Temperature over 38 °C: cool at once, and get same-day care. Do not wait for medicine to work.
+- Drowsy, vomiting or fitting in the heat: call 999.
+- Severe or repeated infections: urgent immune tests.
+- Red, painful eye: same-day eye review.
+## S
+Ectodermal Dysplasia Society, Changing Faces, Contact.
+## R
+- [Schneider 2018: treatment before birth](https://doi.org/10.1056/NEJMoa1714322)
+- [Schneider 2023: follow-up to 6 years](https://doi.org/10.3390/ijms24087155)
+- [Schneider 2025: views of carriers](https://doi.org/10.1186/s13023-025-03710-7)
+- [Hammersen 2019: tooth buds on scan](https://doi.org/10.1002/pd.5384)
+- [Kovalskaia 2026: genes in 261 families](https://doi.org/10.1186/s13023-026-04211-x)
+- [ClinicalTrials.gov: EDELIFE](https://clinicaltrials.gov/study/NCT04980638)
+- [GeneReviews: hypohidrotic ectodermal dysplasia](https://www.ncbi.nlm.nih.gov/books/NBK1112/)
+
+@robin-sequence
+## K
+- Small jaw, tongue that falls back, blocked airway. Cleft palate is usual but not required.
+- It is a chain of events and not a diagnosis. Look for the cause.
+- Check the eyes in every baby. Stickler syndrome is common, and sight can be saved.
+- Clinical judgement misses severe airway blockage. Do a sleep study.
+- Face-down sleep helps many but not all, and must be monitored.
+- Outlook follows the cause: isolated cases do well.
+## B
+Usually quoted as 1 in 8,000 to 14,000 births. A US records study gave 1 in 3,700 (2026), using codes, so definitions may be loose.
+## T
+| Cause | Gene or change |
+| <a href="#ref-stickler-syndrome">Stickler syndrome</a> | COL2A1, COL11A1, COL11A2 |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Array |
+| Isolated, sometimes in families | Changes far from SOX9 at 17q24 |
+| <a href="#ref-campomelic-dysplasia">Campomelic dysplasia</a> | SOX9 itself |
+| <a href="#ref-treacher-collins-syndrome">Treacher Collins</a> | TCOF1 and others |
+| Catel-Manzke syndrome | TGDS; extra bone at the index finger |
+| Cerebrocostomandibular syndrome | SNRPB; gaps in ribs |
+| TARP syndrome | RBM10; X-linked, heart defect |
+| SATB2 syndrome | Little speech, large front teeth |
+| Weak movement before birth | <a href="#ref-myotonic-dystrophy-type-1">Myotonic dystrophy</a>, myopathy |
+A 2026 review of 107 studies named SOX9, SNRPB, SATB2, TGDS, RBM10, COL11A1 and COL2A1 most often. The most frequent chromosome changes were deletions of 22q11.2 and 18q.
+### Biology
+The jaw must grow forward by about week 9 so that the tongue can drop. If it does not, the tongue stays between the palate shelves, and they cannot meet. This leaves a wide U-shaped gap. The jaw can be small because of a gene, tight space in the womb or weak muscles.
+## H
+- Noisy breathing: awake, asleep, feeding, on the back.
+- Length of feeds, choking, weight.
+- Excess fluid, few movements, breech.
+- Alcohol, valproate, isotretinoin, maternal diabetes.
+- Family: thick glasses, retinal detachment, early hip replacement, deafness, cleft palate, small chin.
+- Parent with grip that will not let go, or cataracts.
+- Loss of a baby with heart defect or short limbs.
+## E
+| Look at | How |
+| Jaw | Look from the side. Compare chin with upper lip |
+| Tongue | Back and up, into the gap |
+| Palate | Look with a light and feel with a finger. U shape; find a cleft under intact skin |
+| Breathing | Pulling in under the ribs, with or without noise |
+| Eyes and midface | Flat cheeks, short sight |
+| Ears | Shape, tags |
+| Limbs | Short or bent; index fingers; joints |
+| Chest | Rib gaps, narrow |
+| Tone | Weak face, floppy |
+| Parents | Palate, jaw, glasses, hand grip |
+No noise can mean no air. A quiet baby who is pulling hard is in danger.
+## I
+- Oxygen levels in sleep, blood gas and sleep study (polygraphy) within days, on back and front.
+- Scope of the airway: blockage can also be lower down.
+- Eye examination by an eye specialist in the first weeks, and again by 1 year.
+- Hearing screen and follow-up.
+- R28 microarray.
+- R45 if there are eye, joint or family signs. R27 if there are other features.
+- X-ray of limbs, spine and ribs if short, bent or narrow.
+- Heart scan.
+- Myotonic dystrophy test in a floppy baby. It is not found by an exome.
+## V
+### Can staff judge the airway? (2026)
+In 29 babies, staff judged severe blockage correctly in only 56 to 58%. Their guesses were too low by about 13 blockages an hour. Experience did not help. So measure.
+### Does lying face down work? (2025)
+In 21 babies tested in both positions, 13 improved and 8 got worse. Test each baby in each position. Home prone sleep carries a sudden infant death risk, so it needs monitoring and clear advice.
+### What predicts trouble? (2026)
+In 3,863 US babies, death in the first year was linked with prematurity, slow growth, heart or lung defects and brain defects. Airway softness led to more returns to hospital.
+### Jaw plate and jaw lengthening
+Some centres fit a palate plate with a spur that holds the tongue forward. Others lengthen the jaw by surgery. No good trial has shown which is best. UK teams mostly start with position and a nasal airway.
+## X
+| Group | Share, about |
+| Isolated | 40 to 50% |
+| Known syndrome | 30 to 40% |
+| Other defects, no diagnosis | 10 to 25% |
+### Worked example: normal eyes
+Say 20% of babies with this sequence have Stickler syndrome, and 90% of those have eye changes by the first year. A baby has normal eyes at 1 year, and no family signs.
+- Stickler with normal eyes: 0.2 × 0.1 = 0.02.
+- Not Stickler: 0.8.
+- Chance = 0.02 ÷ 0.82 = 2.4%.
+Type 3 (COL11A2) has normal eyes, so check hearing too. The figures are examples.
+### Recurrence
+| Setting | Chance |
+| Isolated, parents examined and clear | Low, 1 to 5% |
+| Stickler, parent affected | 1 in 2 |
+| 22q11.2 deletion, new | About 1% |
+| SOX9 region change in a parent | Up to 1 in 2 |
+| TARP syndrome, carrier mother | 1 in 2 sons |
+## D
+| Condition | Tells it apart |
+| Cleft palate alone | Normal jaw, V shape |
+| <a href="#ref-treacher-collins-syndrome">Treacher Collins</a> | Lower lids, ears, cheeks |
+| Nager syndrome | Thumb side defects |
+| <a href="#ref-hemifacial-microsomia-goldenhar">Goldenhar</a> | One side |
+| Family small chin | No airway trouble |
+| Mandibulofacial dysostosis with microcephaly | EFTUD2, small head |
+## N
+- First weeks: airway and feeding decide everything.
+- Isolated: breathing improves over 6 to 12 months as the jaw and muscle tone grow. The jaw partly catches up.
+- After palate repair, airway problems can return for a time.
+- Speech therapy and glue ear are common needs.
+- Learning is normal in isolated cases.
+- Syndromes: outcome depends on heart, brain and nerves.
+- Teens: some need braces or jaw surgery.
+## M
+| Step | Plan |
+| Birth | Lay on side or front; call airway help |
+| First line | Position, with monitor |
+| Next | Nasal airway tube; parents can learn care at home |
+| Some units | Palate plate, CPAP, high flow oxygen |
+| Few | Jaw lengthening, tongue stitch or tracheostomy |
+| Feeding | Side-lying, soft squeeze bottles, tube. Calories up, as breathing uses energy |
+| Reflux | Treat |
+| Palate | Repair at about 9 to 12 months, later if the airway is poor |
+| Anaesthetic | Difficult airway plan for every operation |
+| Hearing and speech | Cleft team to school age and beyond |
+| Eyes | Yearly in Stickler syndrome; discuss freezing or laser to prevent detachment |
+| Parents | Life support training |
+## G
+- “The lower jaw did not grow forward in time. The tongue stayed up and stopped the roof of the mouth from closing.”
+- Examine both parents. A mild Stickler parent may never have been told.
+- Do not say “isolated” until eyes, hearing, array and family have been checked, and the child is developing well.
+- Look again at 1 to 2 years. SATB2 syndrome shows itself when speech does not come.
+- Feeding and sleeping shifts exhaust parents. Ask how they are.
+## P
+- Small jaw with excess fluid and a small stomach suggests swallowing trouble.
+- Profile view, jaw angle and MRI help. Many are still missed.
+- Array, and R21 if there are other defects.
+- Look at limbs, heart and thymus.
+- Deliver where a newborn airway team is ready.
+- Cleft nurse specialist before birth.
+- Family with Stickler syndrome or a SOX9 change: variant test is possible.
+## Q
+? What shape is the cleft?
+= A wide U.
+? Which common syndrome must every baby be checked for, and how?
+= Stickler syndrome, by eye examination.
+? Which gene region, away from the gene itself, causes familial isolated cases?
+= The region near SOX9 at 17q24.
+? A floppy baby has this sequence and club feet. Which test may an exome miss?
+= The DMPK repeat test for myotonic dystrophy.
+? How well do staff judge the airway without a study?
+= Poorly: right in just over half of severe cases.
+## W
+- Blue, pauses or pulling hard to breathe: turn face down or on the side, pull the jaw forward and call for airway help.
+- Poor weight gain: airway study, not only more milk.
+- Flashes, floaters or a curtain over sight in a family with Stickler syndrome: same-day eye care.
+- Morning headache, sweating or poor sleep in an older child: repeat the sleep study.
+## S
+CLAPA, Stickler Syndrome UK, Contact, Unique.
+## R
+- [van de Velde 2026: genetics review](https://doi.org/10.1111/cge.70088)
+- [Wiechers 2026: judgement against sleep study](https://doi.org/10.1016/j.sleep.2026.109218)
+- [Wiechers 2025: position trial](https://doi.org/10.3390/children12030389)
+- [Lisk 2026: early illness and death](https://doi.org/10.1177/10556656261455165)
+- [Resnick 2025: grading with MicroNAPS](https://doi.org/10.1097/GOX.0000000000006734)
+- [GeneReviews: campomelic dysplasia](https://www.ncbi.nlm.nih.gov/books/NBK1760/)
+
+@craniofrontonasal-syndrome
+## K
+- EFNB1 on the X chromosome, but girls are worse than boys. This is the classic exam exception.
+- The reason is a mix of cells. Cells with and without the protein sort into patches, and boundaries go wrong.
+- Wide-set eyes, split nasal tip, coronal synostosis and split nails in a girl.
+- A mildly affected father will pass it to all his daughters, who may be severe.
+- A severely affected boy is probably mosaic.
+- About 1 in 5 with typical signs have no variant on standard testing.
+## B
+About 1 in 100,000 to 1 in 120,000 births is often quoted. Over 140 variants have been described.
+## T
+| Point | Detail |
+| Gene | EFNB1 at Xq13.1, makes ephrin-B1 |
+| Variants | Mostly loss of function; missense in the outer part |
+| Copy number | Whole gene deletions occur |
+| Hidden changes | Inversions that move the gene from its switch |
+| New variants | Common, most from the father |
+### Cellular interference
+| Person | Cells | Result |
+| Girl with one variant | Half with protein, half without | Severe |
+| Boy with the variant in all cells | All without | Mild |
+| Boy with a mosaic variant | A mix | Severe, like a girl |
+Ephrin-B1 on one cell talks to Eph receptors on its neighbour. In the skull it marks the line where the coronal suture forms. If all cells lack it, other ephrins fill in. If only some lack it, false borders form.
+In 2013 UK and Dutch teams tested six severely affected boys. All six were mosaic, with 15 to 69% mutant cells. This proved the idea.
+Compare with PCDH19 epilepsy, where the same rule applies in the brain.
+## H
+- Head shape at birth, and any skull surgery.
+- Headaches, sight, school.
+- Nails that split along their length.
+- Shoulders: can they lift the arms?
+- One breast smaller than the other.
+- Breathing trouble at birth (diaphragm).
+- Periods, miscarriage, womb shape.
+- Father: wide-set eyes? Ask to see photographs of him as a child.
+## E
+| Look at | Find |
+| Head | Short, broad, uneven |
+| Eyes | Wide-set, often a squint |
+| Nose | Broad root, split tip |
+| Face | One side smaller |
+| Hair | Thick, wiry or curly; widow’s peak; low at the back |
+| Mouth | Cleft lip or palate in some; high palate |
+| Neck and shoulders | Webbed, sloping, collar bone changes |
+| Chest | Sunken; one small breast |
+| Nails | Long ridges and splits |
+| Toes and fingers | Broad big toe, joined skin, curved fifth finger |
+| Boys | Wide-set eyes; undescended testicle or hypospadias in some |
+How to check nails: look at all 20 in a side light, and run your own nail across them. Ridges that run from base to tip with splits are the clue. They may appear after infancy.
+How to measure the eyes: measure from pupil to pupil and inner corner to inner corner, and plot both.
+## I
+- R100. R99 may be used first where a common synostosis syndrome is possible.
+- Sequence and copy number of EFNB1.
+- Severe boy with a normal blood test: deep sequencing on skin, saliva or tissue from surgery.
+- Typical girl with a normal result: genome testing for an inversion or change near the gene.
+- Skull CT with 3D view in a craniofacial unit.
+- Eye examination: squint, optic nerve.
+- Chest X-ray, heart and kidney scan.
+- Womb scan in the teens if there are symptoms, or before pregnancy.
+- Test both parents, even if they look unaffected.
+## V
+### Mild girls (2025)
+In eight Turkish families, two of nine affected females had a mild picture like that of males. So a mild sister still needs a test. One woman with typical signs had no variant.
+### A 43-year search (2025)
+A two-generation family had normal tests for decades. Genome testing found a flipped 2 Mb segment, with its edge about 106 kb beyond EFNB1. In stem cells made from the affected women, the gene was too active on that X. So a mix of levels, and not only a loss, can cause the pattern. A second family with a flip on the X was reported in the same year.
+### Severity
+There is no useful link between variant type and severity in girls. X-inactivation in blood does not predict it.
+## X
+| Sign in girls | How often, about |
+| Wide-set eyes | Nearly all |
+| Split nasal tip | Most |
+| Coronal synostosis | Over half to most |
+| Uneven face | Most |
+| Split nails | Many |
+| Curved spine or shoulder changes | Many |
+| Cleft lip or palate | A minority |
+| Diaphragm hernia | A few |
+| Learning disability | Few; most are normal |
+### Risk to children
+| Parent | Sons | Daughters |
+| Affected mother | 1 in 2 have the variant, mild | 1 in 2 have the variant, often severe |
+| Affected father | None | All have the variant |
+| Clear parents | Low; allow about 1% or so for a mosaic parent | The same |
+### Worked example: affected mother, next child
+- Severe daughter: 1/2 × 1/2 = 1/4.
+- Mildly affected son: 1/4.
+- Without the variant: 1/2.
+### Worked example: a normal test in a typical girl
+You are 90% sure on examination. Standard tests miss 20%.
+- Has it, normal test: 0.9 × 0.2 = 0.18.
+- Does not have it: 0.1.
+- Chance after the test = 0.18 ÷ 0.28 = 64%.
+Do not drop the diagnosis. Ask for genome testing.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-frontonasal-dysplasia">Frontonasal dysplasia</a> | ALX genes; no split nails |
+| <a href="#ref-saethre-chotzen-syndrome">Saethre-Chotzen</a> | TWIST1; low hairline, small ears, ptosis |
+| <a href="#ref-muenke-syndrome">Muenke syndrome</a> | FGFR3 p.Pro250Arg, hearing loss |
+| TCF12 | Coronal synostosis, near-normal face |
+| <a href="#ref-greig-cephalopolysyndactyly">Greig syndrome</a> | Extra digits |
+| Teebi hypertelorism | SPECC1L; both sexes alike |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Heart, palate, calcium |
+## N
+- Baby: skull shape, sometimes breathing trouble.
+- First year: risk of high pressure in the skull if several sutures are closed.
+- Childhood: squint, teasing, several operations.
+- Teens: jaw, breast and spine concerns.
+- Learning is usually normal.
+- Life span is normal, unless there is a severe diaphragm hernia.
+- A girl of 14 who never had skull surgery was reported in 2026. She had a small head and mild learning disability. The authors thought that the closed sutures may have played a part.
+## M
+| Need | Plan |
+| Skull | Designated craniofacial unit (four in England); surgery often at 6 to 18 months |
+| Pressure | Headache, sleep, eye checks; scan or pressure test |
+| Eye spacing | Box or bipartition surgery at about 7 or later |
+| Nose | Final shaping after growth |
+| Squint | Early eye care |
+| Teeth and jaw | Orthodontist |
+| Shoulders and spine | Physiotherapy, orthopaedics |
+| Breast | Plastic surgery advice in the late teens |
+| Nails | Keep short; nail oil |
+| Hearing and speech | Test, more so with a cleft |
+| Mind | Clinical psychologist in the craniofacial team |
+## G
+- “This gene helps cells find their right place. In a girl, some cells follow one plan and some follow another, so borders form in the wrong place.”
+- Draw the three rows: girl, boy, mosaic boy.
+- Explain to a mildly affected father that daughters will be affected, and sons will not.
+- Avoid the word “carrier” for men and women here. Use “has the variant”.
+- Do not promise a mild result for any girl.
+- Some fathers feel guilt. Most did not know.
+## P
+- Scan can show wide-set eyes, odd skull shape, cleft or diaphragm hernia. Many are missed.
+- Fetal sex matters: a girl with the variant may be severe, and a boy is likely mild.
+- CVS, amniocentesis and PGT are possible.
+- Affected mother: check womb shape, pelvis, spine and airway for the anaesthetist.
+- Deliver near newborn surgery if the diaphragm is affected.
+## Q
+? Why are girls worse than boys?
+= Their cells are a mix, with and without ephrin-B1, so false borders form.
+? A boy has the full picture. What do you suspect?
+= A mosaic EFNB1 variant.
+? An affected man asks about his children. What do you say?
+= All daughters will have the variant, and no sons.
+? Which body sign outside the face helps most?
+= Nails with long ridges and splits.
+? A typical girl has a normal panel. What next?
+= Genome testing for structural change near EFNB1.
+## W
+- Headache, vomiting or falling sight: urgent skull pressure check.
+- Newborn with breathing trouble and a flat belly: X-ray for diaphragm hernia.
+- Noisy sleep with pauses: sleep study.
+- Eye that will not close: urgent protection of the cornea.
+## S
+Headlines Craniofacial Support, Changing Faces, CLAPA, Contact.
+## R
+- [Twigg 2013: mosaic boys](https://doi.org/10.1093/hmg/ddt015)
+- [Li 2025: an inversion near EFNB1](https://doi.org/10.1038/s41431-025-01887-w)
+- [Kakadia 2025: a second X inversion](https://doi.org/10.1038/s41431-024-01761-1)
+- [Altunoglu 2025: eight families](https://doi.org/10.5152/TurkArchPediatr.2025.24336)
+- [Assing 2026: a girl who had no skull surgery](https://doi.org/10.1002/mgg3.70216)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

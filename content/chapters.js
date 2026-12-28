@@ -2443,7 +2443,7 @@ H Age and type of dissection, sudden deaths, bicuspid valve, stroke, early coron
 E Marfan and Loeys-Dietz signs should be absent. Look for livedo skin, iris flocculi, fixed wide pupils (ACTA2 p.Arg179), murmur, blood pressure and pulses.
 I Echocardiogram, then MRI or CT of whole aorta and branches. • R125. • Brain vessel imaging for ACTA2 p.Arg179 and some others. • Post-mortem tissue from relatives.
 D Marfan, Loeys-Dietz, vascular EDS and Turner syndromes, bicuspid aortic valve disease, high blood pressure, giant cell arteritis and syphilis.
-N ACTA2: aortic events in about half to three quarters over a lifetime, type A or B. MYLK and PRKG1: dissection with little or no dilatation, PRKG1 often in the 30s. Penetrance is lower in women for several genes.
+N ACTA2: about 3 in 4 have an aortic event by 85, and most first events are dissections, type A or B. MYLK and PRKG1: dissection with little or no dilatation, PRKG1 often in the 30s. Penetrance is lower in women for several genes.
 M Beta blocker or ARB, tight blood pressure control, no smoking. • Imaging yearly at first, then by size and gene. • Surgery at 5 to 5.5 cm; about 4.5 cm for ACTA2, and lower or individual for MYLK and PRKG1. • Avoid heavy isometric exercise and fluoroquinolones. • Emergency plan.
 G Autosomal dominant, 1 in 2, with reduced penetrance. Variant found: cascade test. None found: image first-degree relatives from about 25, or 10 years before the youngest event, repeated about every 5 years.
 P Dissection risk is highest in the third trimester and after birth. Image before pregnancy, continue beta blocker, stop ARB, joint cardiac and obstetric care.
@@ -2455,7 +2455,7 @@ H Vaginal bleeding in a young girl, fast growth, fractures, bone pain, limp, fac
 E Large patches with jagged edges that stop at the midline, bone deformity, facial asymmetry, puberty stage, thyroid, growth and vision.
 I X-rays and a one-off bone scan or CT of skull base. • Oestradiol or testosterone, LH, thyroid, IGF-1, prolactin, cortisol in infants, phosphate and alkaline phosphatase. • R327 on affected tissue. Blood is often negative.
 D NF1 (smooth patches), Legius syndrome, isolated fibrous dysplasia, ovarian cysts, central early puberty, cherubism (SH3BP2), and hyperparathyroidism-jaw tumour syndrome.
-N Skeletal disease is set by about 15. Skull lesions expand into adult life if growth hormone is high. Bone cancer is rare (under 1%). Infant Cushing syndrome can be fatal. Thyroid and breast cancer risks are slightly raised.
+N Skeletal disease is set by about 15. Skull lesions expand into adult life if growth hormone is high. Bone cancer is rare (under 1%). New international advice came out in December 2026. Infant Cushing syndrome can be fatal. Thyroid and breast cancer risks are slightly raised.
 M Letrozole for early puberty in girls. • Treat growth hormone excess early to protect sight and hearing. • Avoid optic nerve decompression without visual loss. • Orthopaedic care with nails, not plates. • Bisphosphonates for pain. • Replace phosphate. • Yearly eye and hearing checks with skull disease.
 G Not inherited: a constitutional variant is lethal, so it survives only as a mosaic. No raised risk to siblings or children. Reassure and do not test relatives.
 P Prenatal testing is not relevant. Fibrous bone may become more painful in pregnancy.
@@ -2481,7 +2481,7 @@ I Fetal scan: lemon-shaped skull and banana-shaped cerebellum. • Fetal MRI. �
 D Meckel-Gruber syndrome, amniotic bands, Walker-Warburg syndrome (encephalocele), Currarino syndrome, OEIS complex, and caudal regression.
 N Anencephaly is lethal. Open spina bifida: hydrocephalus needing a shunt in up to 80%, lower limb weakness by level, and bladder and bowel problems. Most have normal or near normal learning. Encephalocele outcome depends on brain content.
 M Fetal surgery before 26 weeks in selected cases reduces shunts and may improve walking. • Closure within 48 hours of birth. • Kidney and bladder protection for life. • Orthopaedics, skin care and continence. • Latex precautions. • Tethered cord review.
-G One affected child: about 3 to 4% (2 to 3% in low-prevalence areas). Two: about 10%. An affected parent: about 3 to 4%. Second-degree relative: about 1%. Folic acid lowers recurrence by about 70%.
+G One affected child: about 3 to 4% (2 to 3% in low-prevalence areas). Two: about 10%. An affected parent: about 3 to 4%. Second-degree relative: about 1%. Folic acid lowers recurrence by about 70%. UK law has required folic acid in non-wholemeal wheat flour since 13 December 2026, but tablets are still needed.
 P Folic acid 5 mg from before conception to 12 weeks if there is a previous affected pregnancy, personal or family history, diabetes, epilepsy drugs, sickle cell disease or high body weight. 400 micrograms for others. Detailed scan at 16 to 20 weeks.
 S Shine.
 
@@ -2491,8 +2491,8 @@ H Short stature noticed at 2 to 4, parents’ heights, seizures in infancy, lear
 E Stocky build, short limbs mainly near the body, broad short hands without a trident, large or normal head with a mild bulge, limited elbow extension, mild lumbar curve. Face is normal.
 I X-ray: lumbar gaps do not widen, short broad femoral necks, long distal fibula. • R382. • Brain MRI if seizures: temporal lobe folds. • Growth chart with sitting height.
 D Achondroplasia, SHOX deficiency, familial short stature, pseudoachondroplasia, NPR2 and ACAN short stature, and Schmid metaphyseal dysplasia.
-N Adult height is about 138 to 165 cm in men and 128 to 151 cm in women. Learning difficulty affects about 10% or more, and epilepsy about 10%, with p.Asn540Lys. Spinal stenosis is less frequent than in achondroplasia.
-M Growth, spine and leg alignment review. • Seizure awareness in the first years. • Learning support. • Aids at home and school. • Growth hormone has modest, variable effect. • Healthy weight.
+N Adult height is about 138 to 165 cm in men and 128 to 151 cm in women. Learning needs are more common than once thought: 71% of 44 UK children needed extra help at school (2026). Epilepsy affects about 10%, with p.Asn540Lys. Spinal stenosis is less frequent than in achondroplasia.
+M Growth, spine and leg alignment review. • Seizure awareness in the first years. • Learning support. • Aids at home and school. • Growth hormone has modest, variable effect. Vosoritide raised growth in a 2026 trial, but we found no approval for this use in December 2026. • Healthy weight.
 G Autosomal dominant, 1 in 2, full penetrance. New variants come from the father. Partner with achondroplasia: 1 in 4 risk of both, which is usually severe but survivable. Test both partners.
 P Short bones may show only in the third trimester. Prenatal testing if a parent’s variant is known. Women may need caesarean birth.
 S Restricted Growth Association, Child Growth Foundation.
@@ -2516,7 +2516,7 @@ E Fine sparse hair, dark wrinkled skin round the eyes, forehead bulge, saddle no
 I R163. • Dental X-ray. • Sweat test with starch and iodine in mother or child. • Immune tests if infections are severe (IKBKG).
 D Clouston syndrome (GJB6: normal teeth and sweating), TP63 disorders, NEMO deficiency, isolated missing teeth, progeria and Goltz syndrome.
 N Up to 20 to 30% mortality was reported in infancy before diagnosis was common, from overheating and infection. Life span is then normal, with normal learning. Females range from no signs to full disease.
-M Cooling: water, fans, cooling vest, air conditioning at school. • Fever plan. • Dentures from about 3, implants after growth. • Eye drops, nose care, emollients. • Asthma and infection care. • Injected EDA protein before birth is in trials.
+M Cooling: water, fans, cooling vest, air conditioning at school. • Fever plan. • Dentures from about 3, implants after growth. • Eye drops, nose care, emollients. • Asthma and infection care. • EDA protein given into the womb before birth is in trials; it does not work after birth.
 G EDA: X-linked. Carrier mother: sons 1 in 2, daughters 1 in 2 carriers with variable signs. All daughters of an affected man are carriers. EDAR: dominant or recessive. WNT10A: recessive or mild dominant with missing teeth. About 70% of mothers of an isolated boy are carriers.
 P Tooth buds can be counted on scan at 20 weeks or more. Prenatal testing by variant. Affected boys need cooling from birth. Trial enrolment is before birth.
 S Ectodermal Dysplasia Society.
@@ -2525,7 +2525,7 @@ S Ectodermal Dysplasia Society.
 B A small lower jaw keeps the tongue high and back, which blocks the airway and may stop the palate closing. It affects about 1 in 8,000 to 14,000 births. About 40 to 50% are isolated. Stickler syndrome accounts for 10 to 30%, and 22q11.2 deletion is another common cause.
 H Breathing when lying on the back, feeding, choking, weight, sight, hearing. • Family short sight, retinal detachment, cleft or arthritis. • Pregnancy fluid and movement.
 E Jaw, tongue position, palate shape (U), breathing effort, eyes, midface, ears, limbs, joints, heart and tone.
-I Eye examination in every baby and again by 1 year. • Oxygen and sleep study, blood gas. • Microarray (R28). • R45 for Stickler syndrome, or R27 if there are other signs. • Limb X-ray if short (campomelic or type II collagen).
+I Eye examination in every baby and again by 1 year. • Oxygen and sleep study, blood gas. Do not rely on looking: staff miss severe blockage. • Microarray (R28). • R45 for Stickler syndrome, or R27 if there are other signs. • Limb X-ray if short (campomelic or type II collagen).
 D Stickler, 22q11.2 deletion, Treacher Collins, Nager, campomelic dysplasia, cerebrocostomandibular syndrome, TARP syndrome (RBM10), Marshall syndrome, congenital myopathy and myotonic dystrophy.
 N Isolated cases: airway improves over 6 to 12 months, and learning is normal. Syndromic cases have more deaths and disability, mostly from the airway or brain. Speech and hearing problems follow cleft palate.
 M Prone position under monitoring, then nasal airway. Jaw lengthening or tracheostomy for a few. • Upright feeding, special bottles or tube. • Palate repair at about 9 to 12 months. • Hearing and speech follow-up. • Repeat eye check through childhood.
@@ -2549,7 +2549,7 @@ S Alport UK, Kidney Care UK.
 B EFNB1 at Xq13 helps cells sort at boundaries in the developing skull. Females have a mix of cells with and without the protein, which disrupts sorting more than a complete lack. This is why girls are more severely affected.
 H Head shape, eye spacing, nails, shoulder movement, breast shape, hernias. • Relatives with wide-set eyes.
 E Wide-set eyes, broad or split nasal tip, uneven face, thick wiry or curly hair, long ridges and splits in the nails, sloping shoulders, webbed neck, broad big toes and one small breast.
-I R100 (or R99 with synostosis). • Skull CT in the craniofacial unit. • Chest X-ray, echocardiogram and diaphragm if symptoms. • Eye examination.
+I R100 (or R99 with synostosis). About 1 in 5 have a normal test: consider genome testing for a change near EFNB1. • Skull CT in the craniofacial unit. • Chest X-ray, echocardiogram and diaphragm if symptoms. • Eye examination.
 D Frontonasal dysplasia (ALX genes), Saethre-Chotzen syndrome, Greig syndrome, TCF12 synostosis and 22q11.2 deletion.
 N Learning is normal or mildly reduced. Coronal synostosis affects most females. Diaphragmatic hernia, uterine anomalies and scoliosis occur in some. Mosaic males can look like affected females.
 M Craniofacial unit: skull surgery in infancy, and orbit surgery later in childhood. • Watch skull pressure and vision. • Shoulder physiotherapy, spine and breast review.
