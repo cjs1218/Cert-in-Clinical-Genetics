@@ -33234,4 +33234,1157 @@ Reach (upper limb). Steps (lower limb). LimbBo Foundation. Limbless Association.
 - [Donovan 2018: thalidomide and SALL4](https://doi.org/10.7554/eLife.38430)
 - [Vergult 2013: arrays](https://doi.org/10.1038/gim.2012.120)
 - [Adrien 2020: bands and crosswise loss](https://doi.org/10.1002/bdr2.1740)
+
+@poland-sequence
+## K
+- Part of the chest muscle is missing on one side, with a small hand on that side.
+- The missing part is the sternal head of pectoralis major: the fold at the front of the armpit.
+- Right side in about 7 in 10, and more in boys.
+- The hand is short with short, joined middle fingers: symbrachydactyly.
+- One-off in nearly all. Risk to the next child is under 1%.
+- A blocked blood supply at about week 6 is the leading idea. No gene is proven.
+- Look at the other side of the face: Moebius sequence can go with it.
+- The breast and nipple are small or absent on that side in girls.
+- No gene test in a typical case. Examine the parents’ chests before you say “one-off”.
+## B
+About 1 in 20,000 to 30,000 births. Named after Alfred Poland, who described the muscle in 1841 as a student at Guy’s Hospital. The Italian national clinic has seen over 240 patients and has written both a chest and a hand grading system.
+## T
+### The vessel idea
+At about day 42 the artery under the collarbone and its branches form. A short block, a clot or a squeeze would starve the chest wall and the limb bud at exactly the time when the muscle and the hand are being built. The timing fits: later and you get a normal hand, earlier and you get a missing arm.
+### What this explains, and what it does not
+| Fits | Does not fit |
+| One side only | A few two-sided cases |
+| Short middle fingers | Families with more than one case |
+| Link with Moebius sequence, Klippel-Feil anomaly and Sprengel shoulder | No vessel change is seen on scans in many |
+| More on the right, where the artery is shorter | Rare reports of a gene or a copy number change |
+No gene has been accepted. Some papers report changes in single families; none has been confirmed.
+### What is missing
+| Part | How often |
+| Sternal head of pectoralis major | Always, by definition |
+| Pectoralis minor | Often |
+| Latissimus dorsi, serratus | Sometimes |
+| Ribs 2 to 4 | In the severe type, with a dent or a hollow |
+| Breast, nipple | In girls, by degree |
+| Hair in the armpit | Often |
+## H
+- Was the hand noticed at birth, or the chest later, often at puberty?
+- Sport, strength, what the child cannot do.
+- Breathing: only if ribs are missing.
+- Girls: breast growth, bras, feelings about it.
+- Smoking, drugs that tighten vessels, bleeding in early pregnancy. Ask, but add that this is not the mother’s fault.
+- Family: anyone with a small hand, chest dent, joined fingers?
+## E
+| Look for | How, and meaning |
+| Front fold of armpit | Ask the child to press their hands together in front: the fold is missing on that side |
+| Nipple | Higher, smaller, or absent; the areola is small |
+| Chest wall | A hollow or a bulge; feel the ribs |
+| Breast | In girls after 10, compare the two sides |
+| Hand | Short middle fingers, webbed; short middle finger bones on X-ray |
+| Nails | Small on the short digits |
+| Forearm | Slightly shorter on that side |
+| Shoulder blade | High (Sprengel) in some |
+| Face | Weak face, eyes that do not turn out: Moebius |
+| Neck | Short, stiff: Klippel-Feil |
+| Kidneys, heart | Rare; scan if any sign |
+## I
+- Usually none to make the diagnosis.
+- X-ray or MRI of the chest before surgery.
+- Hand X-ray.
+- Kidney scan if there are other signs. Heart scan if there is a murmur or the heart sounds are on the right.
+- Breast imaging is normal practice in adult life, as for anyone.
+### Genetics
+- Typical case, parents normal: a gene test is unlikely to help. Say so plainly.
+- R27 if there are other anomalies, delay, or both sides are affected.
+- R28 array where delay or many anomalies.
+- Moebius with it: still one-off; see the Moebius chapter.
+## V
+### What the Italian series shows
+245 patients, graded by chest, breast and nipple. The authors set out which operation suits which grade. This is a surgical plan, not a cause.
+In 175 patients the hand was graded in 8 groups, from normal to a very small hand. Right side and male predominance were confirmed.
+### Long-term outcome (Iowa, 2022)
+28 adults, mean age 42, mean follow-up 25 years:
+| Finding | Result |
+| Shoulder and grip strength | Clearly weaker on the affected side |
+| Overall arm and hand score (DASH) | Like the general population |
+| Quality of life | Like the general population |
+| Said it was the feature they were most aware of | 68% |
+| Made changes to their life because of it | 36% |
+| Screened positive for depression | 21% |
+So the body adapts well, but how it looks still matters to many. Ask about it.
+### Limits
+These are surgical clinics, so mild cases are under-counted. There is no UK register.
+## X
+### Sum 1: next child after a one-off case
+Under 1%. Examine the parents first.
+### Sum 2: child of an affected adult
+Low, likely a few per cent at most. Most reported families have only one affected person.
+### Sum 3: a parent has a missing armpit fold
+Now think again. A few families follow a dominant pattern with low penetrance. Quote up to 1 in 2 to inherit something, which may be very mild.
+### Sum 4: both sides affected
+Rare, and more often part of something else. Test and look for a syndrome.
+## D
+| Condition | Difference |
+| Amniotic bands | Ring marks; the chest is normal |
+| Symbrachydactyly alone | No chest sign; look at the armpit |
+| <a href="#ref-ulnar-mammary-syndrome">Ulnar-mammary syndrome</a> | Little finger side; both sides; dominant |
+| <a href="#ref-moebius-sequence">Moebius sequence</a> | Face; may coexist |
+| Becker naevus syndrome | Brown hairy patch over the chest |
+| <a href="#ref-tar-syndrome">TAR</a> and <a href="#ref-holt-oram-syndrome">Holt-Oram syndromes</a> | Radius, thumbs, platelets, heart |
+| <a href="#ref-limb-reduction-defects">Limb reduction defects</a> | No chest muscle sign |
+| Muscular dystrophy | Weakness on both sides, gets worse |
+| Chest surgery as a baby | Scar; ask |
+| Scoliosis with rib hump | Spine X-ray |
+## N
+Life span is normal. Function is good, even with clear weakness. Breathing is affected only when several ribs are missing. Breast cancer can arise in the small breast, so usual screening applies, with imaging that fits the breast that is there. The feature people mind most is how it looks.
+## M
+### Hand
+- Therapy first; surgery to separate digits or lengthen bones in the first years.
+- Function is often good without any surgery.
+### Chest
+- Missing ribs with a flail area: a bone or mesh repair, sometimes in childhood.
+- Muscle only: a custom implant, a flap from the back, or fat grafting, after growth.
+### Breast
+Wait until the other breast has finished growing, unless a temporary expander is used. The choice is the woman’s.
+### Mind
+Offer psychology at primary school and again in the teens. Teach a short answer for school.
+### Sport
+No ban. Swimming and climbing build the shoulder.
+## G
+- Say “one-off” only after you have looked at both parents’ chests.
+- Correct the family if they think it was caused by something the mother did.
+- Do not promise that the chest can be made the same as the other side.
+- Written risk: under 1% for siblings in a typical case.
+## P
+- A small hand may be seen at 20 weeks. The chest cannot be judged on a scan.
+- No invasive test is needed for an isolated limb difference with a normal detailed scan.
+- Offer contact with a limb team before birth.
+## Q
+? A girl of 13 has no breast on the right, and a slightly short right hand. Which physical sign confirms the diagnosis?
+= The missing front fold of the armpit on the right.
+? Her mother asks if her next baby will have it. What do you say?
+= Under 1%, once we have looked at both of you.
+? A boy has the same chest sign, a still face and eyes that do not turn outwards. What is the name for the combination?
+= Poland and Moebius together. Both are one-off.
+? What do you say to a 16-year-old who swims well but hates how it looks?
+= Both are normal and both matter. Offer surgery options and psychology, with no pressure.
+## W
+- Do not forget the armpit fold.
+- Do not order a gene panel in a typical case.
+- Do not call the hand “webbed” and stop there: X-ray it.
+- Do not plan breast surgery before growth ends, unless the person is well informed.
+## S
+PIP-UK (Poland Syndrome). Reach. Changing Faces.
+## R
+- [Romanini 2018: a grading system](https://doi.org/10.1053/j.sempedsurg.2018.05.007)
+- [Catena 2012: the hand in 175 people](https://doi.org/10.1097/BPO.0b013e318269c898)
+- [Schippers 2022: adults](https://doi.org/10.1177/1558944720963864)
+@oesophageal-atresia-with-fistula
+## K
+- The gullet ends blind. In most there is also a link to the windpipe: a fistula.
+- Diagnosis is simple: a tube will not pass, and froths of saliva come back.
+- About half have another anomaly. Look for VACTERL and CHARGE on day one.
+- The heart scan comes before surgery: it decides the side of the chest and the risk.
+- Mostly one-off. The next child is at about 1%.
+- Named causes: trisomies 18 and 21, 22q11.2, CHD7, MYCN (Feingold), SOX2, EFTUD2, Fanconi anaemia.
+- Over 9 in 10 survive. The problems that last are reflux, narrowing and chest trouble.
+- Adults have a far higher rate of Barrett’s oesophagus, and rare cancers.
+- Tests: R28 array; R27 if syndromic; R260 if the radius is short.
+## B
+About 1 in 2,500 to 3,500 births. Described in the 1600s; the first survivor of surgery was in 1941. Types are named after Gross:
+| Type | What it is |
+| C | Blind upper pouch, fistula to the lower part. About 85% |
+| A | Both ends blind, no fistula. About 7% |
+| E (H) | Gullet whole, with a fistula. About 4% |
+| B, D | Fistula to the upper pouch, or both. Rare |
+## T
+### One tube becomes two
+In weeks 4 to 6 the front of the foregut buds off to make the windpipe. Growth, not a simple partition, divides them. Signals needed include SHH with its GLI genes, FGF10 and NKX2-1.
+### Why genes are hard to find here
+Most cases are one-off and parents are well. A Dutch group argues that new dominant variants are the likeliest cause in many. In 375 patients, copy number changes explained a small share: new changes were found in 1.6% of isolated and 1.6% of syndromic cases. Three regions came up as risk loci: 15q13.3, 16p13.3 and 22q11.2.
+### Syndromes to know
+| Cause | Clue |
+| Trisomy 18 | Small, clenched hands |
+| Trisomy 21 | Duodenal atresia too |
+| 22q11.2 deletion | Palate, heart, calcium |
+| CHD7 (CHARGE) | Coloboma, ears, choanae |
+| MYCN (Feingold) | Small head, short finger bones |
+| SOX2 | Small eyes, pituitary |
+| EFTUD2 | Small head, small jaw, ears |
+| Fanconi anaemia | Thumbs, small size, skin marks |
+| MID1 (Opitz G/BBB) | Wide eyes, swallowing, hypospadias |
+## H
+- Pregnancy: much fluid, small or absent stomach bubble on the scan.
+- Mother: diabetes, carbimazole or methimazole.
+- At birth: froth, choking with the first feed, blue spells.
+- Family: anyone with surgery as a baby, small thumbs, deafness, kidney problems.
+- Related parents.
+## E
+Do this before the first feed in any at-risk baby.
+| Look for | How, and meaning |
+| Tube | Pass a firm tube: it stops at 9 to 11 cm. X-ray to confirm |
+| Belly | Flat and airless: type A. Gassy: a fistula below |
+| Anus | Position and opening |
+| Thumbs and forearms | Small, absent, three-boned |
+| Spine | Dimple, curve, extra skin |
+| Face | Ears, eyes, jaw, head size |
+| Heart | Murmur; which side are the sounds? |
+| Genitals | Hypospadias |
+Count the VACTERL letters and write down which are present.
+## I
+- X-ray of chest and belly with the tube in place.
+- Heart scan: for defects and for the side of the aortic arch.
+- Kidney scan. Spine X-ray.
+- Hearing test.
+- Bronchoscopy at surgery in many units: it finds an upper pouch fistula.
+### Genetics
+- R28 array for all with another anomaly, and often for all.
+- R27 where a syndrome is likely, with parents.
+- R260 chromosome breakage if the radius or thumb is abnormal, or growth is poor.
+- R21 before birth if several anomalies are seen.
+- Isolated case, normal examination: array only; most tests are negative.
+## V
+### What comes with it
+About half have at least one other anomaly, most often of the heart. VACTERL is the commonest named pattern. A chromosome cause is found in a minority.
+### Survival
+Over 90 to 95% live, with deaths concentrated in those with major heart disease or very low birthweight. A Dutch multi-centre study of babies under 1,500 g (2025) shows that this group still carries much higher mortality and more complications.
+### Life after repair
+| Problem | How common |
+| Reflux | About half or more |
+| Narrowing needing stretching | About a third |
+| Floppy windpipe | Common; barking cough |
+| Food sticking | Lifelong in many |
+| Chest infections and wheeze | Common in the early years |
+Breathing problems are common in the first years and settle in most. Ask about them at every visit.
+### Barrett’s oesophagus
+| Study | Finding |
+| Systematic review, 6,282 patients (2021) | Barrett’s in 5.0% overall, and 12.8% where people were actually scoped |
+| Rotterdam, 151 adults scoped (2018) | Barrett’s in 6.6%; three squamous cancers, about 100 times the expected rate |
+| Helsinki, 71 adults scoped twice (2026) | Barrett’s rose from 15% to 42% between ages 36 and 50. No dysplasia or cancer was found |
+The Helsinki authors conclude that scoping before 50 may not be needed. Others scope earlier. This is unsettled: tell the patient what is known.
+## X
+### Sum 1: next child after an isolated case
+About 1%.
+### Sum 2: children of an affected adult
+About 2 to 4% at most. Most series report very few.
+### Sum 3: a brother also affected, parents well
+Think of a recessive cause or a mosaic parent. Risk rises to 1 in 4 if recessive. Re-test with genome sequencing.
+### Sum 4: how much does a normal array help?
+If arrays find a cause in 1 in 20 of such babies (example), a normal result leaves 19 of 20 unexplained. It does not lower the sibling risk much.
+### Sum 5: Feingold in the family
+1 in 2 to inherit the variant, and about 1 in 4 of children with the variant have atresia: 1 in 8.
+## D
+| Condition | Difference |
+| Laryngeal cleft | Tube passes; chokes with feeds |
+| Floppy windpipe alone | No atresia |
+| Vascular ring | Stridor; swallow study |
+| Duodenal atresia | Tube passes to the stomach |
+| <a href="#ref-vacterl-association">VACTERL association</a> | Three or more of the letters |
+| <a href="#ref-charge-syndrome">CHARGE syndrome</a> | Ears, coloboma |
+| <a href="#ref-feingold-syndrome">Feingold syndrome</a> | Hands, small head |
+| <a href="#ref-fanconi-anaemia">Fanconi anaemia</a> | Thumbs, blood |
+| <a href="#ref-edwards-syndrome">Trisomy 18</a> | Small, clenched hands |
+| <a href="#ref-anophthalmia-and-microphthalmia">SOX2 disorder</a> | Small eyes |
+## N
+Over 9 in 10 babies live. Deaths are concentrated in those with major heart disease or very low birthweight. Swallowing stays slower than normal for many, reflux is common, and chest symptoms settle through childhood. Adults carry a raised risk of Barrett’s oesophagus, and rarely of cancer, so they need named follow-up.
+## M
+### First hours
+Nurse upright, suction tube in the pouch, nil by mouth, warm, antibiotics. Do not feed. Heart scan. Transfer to a surgical unit.
+### Surgery
+Repair in the first days, with the fistula tied and the ends joined. A long gap means waiting and growing the ends, or a graft.
+### After
+- Reflux drugs, and surgery for reflux in some.
+- Stretching for narrowing.
+- Chest physiotherapy, prompt antibiotics.
+- Feeding and speech therapy. Sit the child up; cut food small; water with meals.
+- Give the family a card about swallowed food sticking.
+### Adults
+Hand over to an adult surgeon and gastroenterologist by name. Discuss reflux, swallowing and endoscopy.
+## G
+- Isolated: quote about 1%.
+- Always re-examine the baby at a few months. New signs appear.
+- Trisomy or 22q11.2 found: counsel by that.
+- Re-contact families from years ago who had no array: a test may now give an answer.
+## P
+- Much fluid with a small or absent stomach bubble suggests it, but under half are found before birth.
+- Fetal MRI may show the pouch.
+- Offer an array, and R21 if several anomalies.
+- Plan birth near a surgical unit, and do not feed the baby before a tube is passed.
+## Q
+? A newborn froths and a tube stops at 10 cm. The belly is gassy. Which type, and what comes next?
+= Type C. Heart scan before surgery.
+? The same baby has a short right thumb. Which test must not be missed?
+= Chromosome breakage for Fanconi anaemia (R260).
+? A 30-year-old who was repaired as a baby has heartburn most days. What should you suggest?
+= Refer to a gastroenterologist; discuss endoscopy, as Barrett’s is far more common.
+? A mother with no anomalies had this repaired as a baby. Risk to her child?
+= A few per cent at most.
+## W
+- Do not feed before you have passed a tube.
+- Do not operate before the heart scan.
+- Do not discharge without an anus, spine, kidney and limb check.
+- Do not let adults drift out of follow-up.
+## S
+TOFS (Tracheo-Oesophageal Fistula Support). Contact.
+## R
+- [Brosens 2016: copy number changes](https://doi.org/10.1038/ejhg.2016.86)
+- [Brosens 2021: how it is inherited](https://doi.org/10.3390/genes12101595)
+- [Tullie 2021: Barrett’s review](https://doi.org/10.1093/bjsopen/zrab069)
+- [Vergouwe 2018: adults scoped](https://doi.org/10.1016/j.cgh.2017.11.008)
+- [Koivusalo 2026: repeat endoscopy](https://doi.org/10.1016/j.jpedsurg.2026.163059)
+@congenital-lung-malformation-cpam
+## K
+- A cystic or solid area of lung, nearly always found on the 20-week scan.
+- Most babies are well at birth. Many lesions shrink on later scans but do not vanish.
+- CPAM is the commonest type. Sequestration has its own artery from the aorta: look for it on Doppler.
+- The danger before birth is a large lesion pressing on the heart, which can cause hydrops.
+- Steroids to the mother can shrink a large solid type.
+- CPAM carries a somatic KRAS change in some lesions, found only in the tissue.
+- Pleuropulmonary blastoma looks the same on a scan. Many cysts, both sides or a family history: test DICER1 (R364).
+- Even a shrunken lesion needs a CT after birth. A scan that looks normal does not mean it has gone.
+- Surgery for symptoms is agreed. Surgery for a well baby is not.
+## B
+Congenital lung malformations occur in about 4 per 10,000 live births. CPAM is the commonest, then sequestration. Nearly all are found before birth in countries with scanning.
+## T
+### Types
+| Type | What it is |
+| CPAM | Overgrown airway tissue with cysts; Stocker types 0 to 4 |
+| Sequestration | Lung with no airway link and an artery from the aorta. Inside the lung, or outside it |
+| Lobar overinflation | A lobe traps air |
+| Bronchogenic cyst | A single cyst near the airway |
+| Bronchial atresia | A blocked airway with a plug |
+Mixed lesions are common, so the name on the scan may change after surgery.
+### KRAS
+Some type 1 CPAMs carry a KRAS change in the lesion only, not in the blood. The same change is seen in mucinous growths within them. A London unit (2022) found three newborns whose CPAM already held a mucinous adenocarcinoma, all with KRAS changes. This means a change may begin before birth. It does not mean the child has an inherited cancer gene.
+### DICER1
+A germline DICER1 variant causes pleuropulmonary blastoma, which starts as lung cysts in young children. It also causes kidney cysts, thyroid nodules, ovarian tumours and eye tumours. It can be mistaken for CPAM, and some “CPAM with cancer” reports were likely this.
+### Why some shrink
+The lesion stops growing while the lung around it grows. It looks smaller. Tissue is still there.
+## H
+- Scan findings, by week: size, shift of the heart, fluid round the baby, hydrops.
+- At birth: breathing, oxygen, feeding.
+- Later: chest infections, cough, chest pain, sudden breathlessness (air leak).
+- Family: thyroid lumps, kidney cysts, ovarian tumours, eye tumours in childhood, lung cysts.
+## E
+| Look for | How, and meaning |
+| Breathing | Rate, grunting, drawing-in |
+| Chest | Shape, air entry, where the heart sounds are |
+| Oxygen | In air |
+| Skin, eyes | Pale, blue |
+| Other anomalies | Heart, kidneys, spine |
+| Thyroid | Lumps, if DICER1 is a question |
+Most babies look entirely well.
+## I
+### Before birth
+- Scan every 2 to 4 weeks. Measure the lesion against head size (the volume ratio).
+- Doppler for a feeding artery from the aorta.
+- MRI where the picture is unclear or surgery is planned.
+### After birth
+- Chest X-ray is often normal: it does not rule it out.
+- CT with contrast at about 3 to 6 months, or sooner if unwell. This is the test that defines the lesion.
+### Genetics
+- No gene test for a lone, typical lesion.
+- R364 (DICER1) if the cysts are many or on both sides, if there is a pneumothorax, if a relative has a DICER1 tumour, or if the pathologist raises blastoma.
+- R28 array if there are other anomalies. R21 before birth where several are seen.
+- A KRAS change found in removed tissue is in the lesion only. It does not need family testing.
+## V
+### Outlook before birth
+Most lesions are small and the baby is well. A large volume ratio raises the risk of hydrops, and hydrops is the strongest sign of danger. Steroids given to the mother can shrink large solid lesions. Figures differ between units, so quote the local fetal medicine team.
+### Operate or watch?
+This is the main argument.
+| Side | Case |
+| Operate | Removes the risk of infection and of cancer later; easier in a small child |
+| Watch | Many stay silent; surgery has its own risks |
+A European expert survey (2022) of 55 specialists from 28 centres in 13 countries could agree on only seven outcomes to measure. They could not agree on whether to operate. A US unit found that timing of surgery did not change the rate of problems.
+### Cancer
+A systematic review of adults (2025) collected 980 patients from 653 papers. Nearly 3 in 4 had symptoms, usually infection, and a tumour was found in the lesion in 11.7%. These are the cases that reached print, so this is far higher than the true risk for a baby found on a scan. Thoracic surgeons who see adults argue for removal; children’s surgeons are more cautious. Say this openly.
+### Limits
+No randomised trial exists. Most data come from single units.
+## X
+### Sum 1: next pregnancy after a lone CPAM
+No raised risk. No tests.
+### Sum 2: parent with a DICER1 variant
+1 in 2 to inherit. Penetrance for any tumour is low: most carriers stay well, though the risk is highest in early childhood.
+### Sum 3: should this child have a DICER1 test?
+A single lesion on one side, no family history: the chance is very low. Many cysts on both sides, or a relative with a thyroid or ovarian tumour: test.
+### Sum 4: why does the family history matter so much?
+If 1 in 100 lung-cyst children have DICER1 (example) and a relative has a DICER1 tumour, which happens in 1 in 1,000 families, the odds move by a thousand-fold. A good family tree beats any scan here.
+## D
+| Condition | Difference |
+| Sequestration | Artery from the aorta |
+| Diaphragmatic hernia | Bowel in the chest; stomach up |
+| Lobar overinflation | A bright over-full lobe |
+| Bronchogenic cyst | One cyst, near the airway |
+| Pleuropulmonary blastoma (DICER1) | Many cysts; may be solid; grows |
+| Pneumonia with a cavity | Unwell, fever |
+| FLNA lung disease | Girls; brain lumps |
+| Alveolar capillary dysplasia (FOXF1) | Newborn, severe, R330 |
+| Surfactant disorders | Diffuse, not a lump; R462 |
+## N
+Most children do well. Risks are infection and air leak over time, and, rarely, cancer. After removal, lung function is near normal, as the lung grows back. Sudden breathlessness in a teenager or adult with an unremoved lesion needs an urgent chest X-ray.
+## M
+### Before birth
+- Fetal medicine centre. Serial scans.
+- Steroids for a large solid lesion.
+- Drainage or a shunt for a very large cyst, rarely.
+- Plan the birth where a neonatal team is ready if the lesion is large.
+### After birth
+- Unwell: oxygen, chest X-ray, surgery.
+- Well: CT at 3 to 6 months, then a decision with the family.
+- If it is left in: tell parents to seek help for chest infection or sudden pain, and agree who will follow the child, and for how long.
+### Surgery
+Keyhole surgery in most units, taking the segment or the lobe. Vaccines as usual.
+### If DICER1 is found
+Surveillance as the national protocol says: chest imaging in early childhood, thyroid checks, and advice for relatives.
+## G
+- Lone lesion: this is not a genetic condition. Say it clearly.
+- Take a three-generation tree anyway: that is what finds DICER1.
+- Explain KRAS carefully. Families hear “cancer gene” and fear for other children.
+- DICER1 found: family testing and a surveillance plan.
+## P
+- Found at 18 to 21 weeks. Follow with scans, as the risk changes with size.
+- Hydrops is the sign that changes the plan.
+- Do not offer invasive testing for a lone lesion with an otherwise normal scan.
+- Give the parents written information: most leave the clinic frightened by a word they have never heard.
+## Q
+? A lesion seen at 20 weeks is barely visible at 32 weeks. The baby is well. What do you arrange?
+= CT at 3 to 6 months. It has not gone.
+? A 2-year-old has three cysts in both lungs and an aunt had a thyroid tumour as a teenager. Which test?
+= R364 for DICER1.
+? The pathologist reports a KRAS change in a removed CPAM. Do the parents need testing?
+= No. It is in the lesion only.
+? Which Doppler finding changes the diagnosis from CPAM to sequestration?
+= A feeding artery from the aorta.
+## W
+- Do not say the lesion has gone because the scan looks normal.
+- Do not rely on a chest X-ray after birth.
+- Do not promise either surgery or watching: units differ.
+- Do not miss the family tree.
+## S
+Contact. Antenatal Results and Choices. DICER1 support through the national cancer predisposition service.
+## R
+- [Pederiva 2023: review of lung malformations](https://doi.org/10.1038/s41572-023-00470-1)
+- [Muntean 2022: KRAS in newborns](https://doi.org/10.1016/j.jpedsurg.2021.12.018)
+- [Pederiva 2025: adults with these lesions](https://doi.org/10.1183/16000617.0254-2024)
+- [Kersten 2022: European survey](https://doi.org/10.3390/children9081153)
+@fetal-akinesia
+## K
+- A baby that does not move enough in the womb is born stiff, with joints fixed and lungs too small.
+- The movement, not the muscle, is the problem. Any break in the chain does it: brain, cord, nerve, junction or muscle.
+- Pattern: joints fixed in two or more areas, small chin, short cord, much fluid, small lungs.
+- Small lungs, not the joints, decide survival.
+- Many genes are known, over 400 in all, and a cause is found in about half with modern sequencing.
+- Mother’s antibodies against the fetal muscle receptor are a treatable cause that recurs in nearly every pregnancy.
+- Always examine the mother: grip, lids, smile.
+- Tests: R21 or R412 before birth, R83 after. Add SMN1 and the DMPK repeat.
+- Take photographs, X-rays and tissue at birth or after death. Without them the next pregnancy has no answer.
+## B
+About 1 in 3,000 babies have joint contractures of some type; the severe akinesia end is perhaps 1 in 15,000 pregnancies. Older names: fetal akinesia deformation sequence, Pena-Shokeir phenotype.
+## T
+### A sequence, not a disease
+Normal movement shapes the body.
+| No movement | Result |
+| Joints | Fixed, with webs across them |
+| Lungs | Too small: no breathing practice |
+| Jaw | Small, with a cleft palate |
+| Swallowing | Too much fluid round the baby |
+| Cord | Short and thin |
+| Skin | Puffy, extra folds |
+| Growth | Small |
+### Where the fault is
+| Level | Examples |
+| Brain | Brain malformations, Zellweger |
+| Spinal cord | SMA type 0 (SMN1), ZC4H2, DYNC1H1 |
+| Nerve | CNTNAP1, GLDN, ADGRG6 |
+| Junction | CHRNG, CHRND, RAPSN, DOK7, MUSK; mother’s antibodies |
+| Muscle | TTN, RYR1, NEB, ACTA1, KLHL40, MYH3 |
+| Connective and other | PIEZO2, ZMPSTE24 (restrictive dermopathy), GLE1 |
+### Mother’s antibodies
+Antibodies to the fetal form of the acetylcholine receptor cross the placenta and block it. The mother may have no symptoms at all. The baby cannot move. This is now called fetal acetylcholine receptor antibody-related disorder.
+### Amyoplasia
+A common, one-off pattern: stiff shoulders turned in, straight elbows, bent wrists, a red patch on the forehead. It is thought to come from a vascular event. Risk to siblings is very low.
+## H
+- Movements: when first felt, when they stopped. The mother’s own account matters.
+- Fluid: much, with a short cord.
+- Mother: double vision, drooping lids, tiredness by evening, difficulty chewing, thyroid disease, a known myasthenia. Shake her hand and watch her let go.
+- Earlier losses, stillbirths, siblings who were stiff.
+- Related parents, ethnic background.
+- Infection, fever, drugs, drinking.
+## E
+### The fetus
+Watch for 30 minutes on ultrasound. Score hands, mouth, breathing movements and limbs. Repeat in two weeks: a baby that is simply resting will move next time.
+### The baby
+| Look for | How, and meaning |
+| Joints | Which, how fixed, webs behind the knees |
+| Posture | Shoulders turned in, straight elbows: amyoplasia |
+| Face | Small jaw, high palate, cleft, round face |
+| Chest | Small and bell shaped |
+| Skin | Tight and shiny: restrictive dermopathy |
+| Muscle bulk | Thin limbs |
+| Eyes | Lid droop, eye movement |
+| Head | Size, fontanelle |
+| Spine | Curve |
+## I
+### Before birth
+- Detailed scan and movement study.
+- Array, then R21 (rapid) or R412 (not urgent) when several anomalies are seen.
+- Mother: acetylcholine receptor antibodies, including the fetal type, which some labs run separately. Ask.
+- Mother: DMPK repeat test and a grip test, even if she feels well.
+- Fluid drainage may be needed for comfort.
+### At or after birth
+- Photographs, X-rays of the whole body, and the placenta.
+- Muscle and nerve tests, muscle biopsy, brain MRI.
+- Store DNA from the baby and from both parents. This is the single most useful thing you can do.
+- Post-mortem, including spinal cord, where the family agrees.
+### Genetics
+- R83 (arthrogryposis) after birth.
+- SMN1 copy number, as panels do not read it.
+- DMPK repeat in the mother.
+- A negative panel in a clear case should prompt genome sequencing.
+## V
+### How often is a gene found?
+| Study | Diagnosed |
+| 190 probands, Australia (2021) | 43% |
+| 315 families, France (2022) | 53% |
+| 105 people, Spain (2025) | 55% |
+In the Spanish group a cause was found in 85% of those with a muscle cause but only 33% with a nerve or cord cause. The commonest genes were TTN, CHRNG, PIEZO2, ZC4H2, DYNC1H1, MYH3 and RYR1.
+### How it is inherited
+In the French group two thirds were recessive. Among one-off cases born to parents who were not related, half had a new dominant or X-linked variant. So “recessive, 1 in 4” is not a safe default.
+### Mother’s antibodies (2023)
+46 cases from many centres.
+| Finding | Number |
+| Mothers with no known myasthenia | Half |
+| Deaths | 11 of 46 (24%), mostly ending of pregnancy for severe disease |
+| Face weakness in survivors | 73% |
+| Swallowing problems | 75% |
+| Hearing loss | 37% |
+Treating the mother in pregnancy, with immunoglobulin or plasma exchange, reduced deaths. Starting early worked best. A 2026 case report describes a healthy baby after three losses, with treatment begun at 10 weeks.
+### Limits
+These are referral series. In a district unit the share with no cause will be higher.
+## X
+### Sum 1: known recessive gene
+1 in 4.
+### Sum 2: no cause found, typical akinesia
+Quote a range: perhaps 10 to 25%. The French data show recessive disease is common, but new dominant changes are too. Say that the figure will improve if a gene is found.
+### Sum 3: amyoplasia
+Under 1%. Say it plainly, as parents expect the worst.
+### Sum 4: mother with fetal receptor antibodies
+Near certain to affect the next pregnancy without treatment. With treatment from early pregnancy, far better. Refer to a specialist centre before conception.
+### Sum 5: how much does finding a gene change things?
+From “about 1 in 6, and we cannot test” to “1 in 4, and we can test at 11 weeks”. Families value the test more than the number.
+## D
+| Condition | Difference |
+| <a href="#ref-edwards-syndrome">Trisomy 18</a> | Small, overlapping fingers |
+| <a href="#ref-spinal-muscular-atrophy">SMA type 0</a> | Very weak, few contractures |
+| <a href="#ref-myotonic-dystrophy-type-1">Congenital myotonic dystrophy</a> | Mother’s grip; tented mouth |
+| Multiple pterygium syndrome (CHRNG) | Webs across joints |
+| Restrictive dermopathy (ZMPSTE24) | Tight shiny skin |
+| Mother’s antibodies | Mother may be well; treatable |
+| Amyoplasia | One-off; typical posture |
+| Low fluid from any cause | Pressed, but can move |
+| <a href="#ref-zellweger-spectrum-disorder">Zellweger spectrum</a> | Liver, large fontanelle |
+| Infection | CMV, calcium on scan |
+## N
+Severe early akinesia with hydrops is fatal, from small lungs. Where movement was lost later, babies may live with fixed joints and need breathing support at first. Many children with milder contractures walk after physiotherapy and surgery. Intelligence is normal in many muscle and junction causes.
+## M
+### In pregnancy
+- Plan with fetal medicine, neonatal and palliative teams at the same time. Parallel planning means hoping and preparing.
+- Mother’s antibodies: treat her.
+- Birth may need caesarean because the joints do not fold.
+### At birth
+- Decide in advance what is wanted: full support, a trial of support, or comfort care.
+- Airway can be very hard: senior staff present.
+### If the baby lives
+- Physiotherapy and splints from the first days.
+- Orthopaedic surgery in stages.
+- Feeding help, speech and breathing support.
+- Salbutamol by mouth helped most survivors in the antibody group.
+### Afterwards
+Bereavement care, and a review appointment at three months with all the results in hand.
+## G
+- Quote a range, not one number, until a gene is found.
+- Press for samples. Without them nothing can be offered next time.
+- Test the mother for antibodies in every unexplained case, whatever her health.
+- Re-analyse old genome data every two years: new genes appear often.
+## P
+- Next pregnancy: scan at 12 to 14 weeks, then every 2 to 3 weeks, with a movement study.
+- Known variant: CVS, amniocentesis or PGT-M.
+- Antibody cause: treat from early pregnancy at a specialist centre.
+- Reduced movement on an early scan does not always mean a repeat: watch and repeat the scan.
+## Q
+? A baby is born with fixed joints at all four limbs, a small jaw and lungs too small to support life. Both parents are well and unrelated. What must you collect before the family leaves?
+= DNA from the baby and both parents, photographs, whole-body X-rays, and consent for a post-mortem.
+? What single blood test on the mother could change the next pregnancy?
+= Antibodies to the fetal acetylcholine receptor.
+? A mother says she feels fine but is slow to let go of your hand. Which test?
+= DMPK repeat for myotonic dystrophy.
+? A newborn has stiff shoulders turned in, straight elbows and a red forehead patch, and moves the fingers. Risk to the next baby?
+= Amyoplasia. Under 1%.
+## W
+- Do not assume recessive and quote 1 in 4.
+- Do not forget to shake the mother’s hand.
+- Do not let the baby be buried without samples.
+- Do not rely on a gene panel alone in a clear case.
+## S
+TAG (The Arthrogryposis Group). Antenatal Results and Choices. Sands. Myaware.
+## R
+- [Ravenscroft 2021: 190 people](https://doi.org/10.1136/jmedgenet-2020-106901)
+- [Laquerrière 2022: 315 families](https://doi.org/10.1136/jmedgenet-2020-107595)
+- [Pérez-Vidarte 2025: 105 people](https://doi.org/10.1002/acn3.70088)
+- [Allen 2023: mother’s antibodies](https://doi.org/10.1093/brain/awad153)
+@potter-sequence
+## K
+- No fluid round the baby, so the lungs cannot grow and the baby is squashed.
+- After 16 weeks nearly all the fluid is fetal urine. No kidneys or no urine means no fluid.
+- The face is typical: flat nose, folds under the eyes, low creased ears, small chin.
+- Lungs, not kidneys, kill the baby in the first hours.
+- Causes: no kidneys at all, badly formed or cystic kidneys, blocked outflow, early membrane rupture, and drugs that block the renin system.
+- Both kidneys absent is nearly always fatal without treatment, and most families choose comfort care.
+- Serial fluid infusions can let babies be born alive, but survival to going home is low and babies need dialysis.
+- Scan both parents’ kidneys: one may have a single kidney.
+- Tests: array, R21 or R412, and store DNA. A post-mortem answers more than anything else.
+## B
+Both kidneys absent affects about 1 in 3,000 to 5,000 pregnancies, more in boys. Edith Potter described the face in 1946 in babies with no kidneys. The same face follows any cause of long-standing absent fluid, so the word “sequence” is right.
+## T
+### Fluid, then lungs
+Before 16 weeks the fluid comes from the membranes and skin. After that the kidneys make it. The baby breathes it in and out; this stretch is what grows the lungs. Without fluid between about 16 and 24 weeks the lungs stay tiny.
+### Causes
+| Cause | Clue |
+| Both kidneys absent | No kidneys, no bladder, no renal arteries on Doppler |
+| Recessive polycystic disease (PKHD1) | Large bright kidneys, liver changes |
+| Multicystic dysplastic kidneys both sides | Cysts, no working tissue |
+| HNF1B, PAX2, GREB1L, ITGA8, FRAS1 | Cysts, eyes, ears, skin over the eye |
+| Blocked outflow (valves in boys) | Thick bladder, keyhole sign |
+| Renal tubular dysgenesis (ACE, AGT, REN, AGTR1) | Kidneys present, no urine, skull bones apart |
+| ACE inhibitor or sartan in pregnancy | History |
+| Membranes ruptured early | Fluid leaked |
+### Why the drugs matter
+Blocking the renin pathway stops the fetal kidney from making urine. The same picture comes from inherited faults in those genes. This is the clearest drug and gene parallel in nephrology.
+## H
+- When did the fluid go, and was there a leak or a gush?
+- Drugs: ACE inhibitors, sartans, non-steroidal drugs. Ask by brand name.
+- Movements, which may feel restricted.
+- Family: a single kidney, kidney failure, deafness, eye coloboma, womb anomalies, related parents.
+- Mother: diabetes, blood pressure treatment.
+## E
+### The fetus
+| Look for | How, and meaning |
+| Kidney beds | Empty, or adrenal lying flat |
+| Renal arteries | Colour Doppler. None means no kidneys |
+| Bladder | Fill over 40 minutes. Never fills: no urine |
+| Fluid | Deepest pool, measured over time |
+| Bones | Thick skull in tubular dysgenesis |
+| Other | Heart, spine, limbs, face |
+### The baby
+Flat nose, a crease under each eye, big flat ears set low, small chin, wide-set eyes, a small chest, bent limbs and club feet, and large-looking hands and feet.
+## I
+- Scan with Doppler. Repeat, as a full bladder changes everything.
+- MRI where the view is poor, often because there is no fluid.
+- Both parents’ kidney scans.
+- Array; R21 or R412 where several anomalies are seen.
+- After birth or death: photographs, X-rays, kidney and lung weights, and stored DNA.
+### Genetics
+- R21 for an ongoing pregnancy; R412 after a loss.
+- R257 and R193 are for after birth.
+- Store DNA even if no test is done now: in a few years it may give the answer.
+- Exome testing in 14 fetuses with no kidneys (Guangzhou, 2025) found a cause in 6; FRAS1 (Fraser syndrome) was the commonest. The yield after excluding families with a previous case was 1 in 3.
+## V
+### What genes are known
+A 2024 review found six chromosome causes and 21 genes for both kidneys absent, plus syndromes with no gene yet. Most also cause one absent kidney, which is why parents must be scanned.
+### Fluid infusions: the RAFT trial (2023)
+21 pregnancies with no kidneys at all, at 9 US centres, with repeated infusions of fluid before 26 weeks.
+| Result | Number |
+| Born alive | 17 of 18 (94%) |
+| Survived 14 days with dialysis access | 14 of 17 (82%) |
+| Went home on dialysis | 6 of 17 (35%) |
+| Median birth | 32 weeks |
+Every birth was preterm. The trial was stopped early because of illness and death beyond the first outcome. A systematic review in 2025 of 40 live births reported 82.5% newborn deaths overall.
+So: the lungs can be saved. The rest is very hard. These babies need dialysis from day one and a transplant later. The UK does not offer this as standard. Families who ask about it deserve these numbers.
+### Ethics
+US groups have written on how to counsel without pressure, and on the ethics of offering an intervention that may only move death later. Give parents both views.
+## X
+### Sum 1: both kidneys absent, nothing else found
+About 3 to 4% for the next pregnancy, and higher if a parent has one kidney.
+### Sum 2: a parent has a single kidney
+Now the family is likely to carry a dominant gene with mixed effect. Quote up to 1 in 2 to inherit, with a far lower chance of the severe form.
+### Sum 3: recessive polycystic disease
+1 in 4, and prenatal testing is possible.
+### Sum 4: a drug caused it
+No inherited risk. Stop the drug before the next pregnancy. Risk returns to the background.
+### Sum 5: how useful is scanning the parents?
+If 1 in 10 parents of such babies has a silent single kidney (example), a scan reclassifies that family from 3% to as much as 50%. It is 20 minutes of ultrasound.
+## D
+| Condition | Difference |
+| <a href="#ref-polycystic-kidney-disease-recessive">Recessive polycystic disease</a> | Large bright kidneys |
+| <a href="#ref-hnf1b-disease">HNF1B disease</a> | Cysts, diabetes in a parent |
+| <a href="#ref-meckel-gruber-syndrome">Meckel syndrome</a> | Skull gap, extra digits |
+| Fraser syndrome (FRAS1, FREM2) | Skin over the eye, joined digits |
+| Posterior urethral valves | Boy; big bladder; some fluid left |
+| Renal tubular dysgenesis | Kidneys there; skull bones apart |
+| Early rupture of membranes | Leak; kidneys normal |
+| Twin-twin transfusion | Two babies, one with no fluid |
+| Severe growth restriction | Fluid low but present; Dopplers abnormal |
+| <a href="#ref-edwards-syndrome">Trisomy 18</a> | Hands, heart |
+## N
+With no kidneys and no treatment, babies die within minutes to hours of birth, from lungs that cannot work. Where some fluid remains, the lungs may be enough, and the outlook then follows the kidney disease. One absent kidney with a normal other kidney is compatible with a full life.
+## M
+### In pregnancy
+- Confirm with a second scan. Mistakes happen when the bladder is empty or the view is poor.
+- Explain plainly: with no fluid from early pregnancy, the lungs cannot grow.
+- Offer all choices: continuing with comfort care at birth, ending the pregnancy, or referral to discuss fluid infusions, with honest figures.
+- Memory-making: scan pictures, naming, a plan written in the notes.
+### At birth
+Comfort care: warmth, the parents’ arms, no painful procedures. Say in advance what the breathing will look like.
+### After
+Post-mortem or MRI. Photographs. DNA. A review appointment with the results, and a plan for the next pregnancy.
+## G
+- Separate the lungs from the kidneys when explaining. Parents often think dialysis would save the baby; it does not help the lungs.
+- Scan both parents.
+- Write a plan for the next pregnancy before they leave.
+- Repeat the consultation. Parents remember little from the first one.
+## P
+- Early scan at 14 to 16 weeks next time, with Doppler and bladder views.
+- Known gene: CVS from 11 weeks or PGT-M.
+- Stop ACE inhibitors and sartans before pregnancy and name a safe alternative with the physician.
+- Fluid infusions, where offered, are given by specialist centres only.
+## Q
+? A 20-week scan shows no fluid, no bladder over 40 minutes and no renal arteries. The parents ask if dialysis after birth would save the baby. What do you explain?
+= The lungs are the problem. They have not grown, and dialysis does not help them.
+? A mother on a blood pressure tablet has the same scan at 24 weeks. Which class of drug do you ask about?
+= ACE inhibitors or sartans.
+? Both parents are well. What 20-minute test could change the risk from 3% to 50%?
+= An ultrasound of their kidneys.
+? What must be stored, whatever the family decides?
+= DNA from the baby and both parents.
+## W
+- Do not give a figure before scanning the parents.
+- Do not forget the drug history.
+- Do not promise that fluid infusions work: they let babies be born alive, but most still die.
+- Do not let the pregnancy end without samples.
+## S
+Antenatal Results and Choices. Sands. Kidney Care UK. infoKID.
+## R
+- [Miller 2023: the RAFT trial](https://doi.org/10.1001/jama.2023.21153)
+- [Baez 2025: review of fluid infusions](https://doi.org/10.1002/pd.6850)
+- [Kirschen 2024: genetic causes](https://doi.org/10.1002/pd.6516)
+- [Yu 2025: exome testing before birth](https://doi.org/10.1002/pd.6705)
+@cocaine-in-pregnancy
+## K
+- Cocaine narrows blood vessels. That is the whole story: less blood to the womb, placenta and baby.
+- The clearest effects are on pregnancy, not on the shape of the baby: abruption, preterm birth, low birthweight.
+- There is no accepted “cocaine syndrome”.
+- Reports of limb, bowel and urinary defects fit a vessel mechanism, but the evidence is weak and mixed.
+- Nearly all studies are confounded by tobacco, alcohol, cannabis, poor food and poverty.
+- Long-term effects on learning are small, and the home matters more.
+- Ask without judgement. Shame keeps women away from antenatal care, and that does more harm than the drug.
+- Stopping at any stage helps. Say so.
+- This is not inherited. No genetic test is needed for the exposure itself.
+## B
+Use in pregnancy in the UK is not well measured. It travels with tobacco, alcohol and other drugs, with mental illness and with poverty. The 1980s “crack baby” panic in the United States was later shown to be far overstated, and it harmed a generation of families.
+## T
+### One mechanism
+Cocaine blocks the reuptake of noradrenaline, so vessels tighten and the heart races.
+| Effect | Result |
+| Uterine artery narrows | Less blood to the placenta |
+| Blood pressure surges | Placenta tears away: abruption |
+| Fetal vessels narrow | Local tissue death; bowel, limb, brain, kidney |
+| Direct effect on the fetal brain | Possible, but hard to separate |
+### Timing
+- Early: a vessel event could, in theory, cause a missing part. Evidence is weak.
+- Later: growth restriction, abruption, preterm birth, and perhaps a fetal stroke.
+### Why studies disagree
+Almost everyone who uses cocaine in pregnancy also smokes. Tobacco alone restricts growth. Studies that control for it find much smaller effects. Self-reporting is poor, hair and meconium testing is uneven, and women who are in care differ from those who are not.
+## H
+Ask in private, with no one else present.
+- What, how much, how often, by what route, and when did it last happen? Crack or powder?
+- Other drugs, alcohol, tobacco, prescribed drugs.
+- Bleeding, pain, contractions.
+- Mental health, violence at home, housing, money, other children.
+- What support does she want?
+Start with: “Many people use something in pregnancy. It helps me to know, so I can look after you both.”
+## E
+| Look for | How, and meaning |
+| Growth | Plot symphysis-fundal height; scan |
+| Blood pressure, pulse | High after use |
+| Bleeding, tenderness | Abruption |
+| Nose, mouth | Damage from snorting |
+| Skin, veins | Injection marks |
+| Baby | Head size, limbs, belly wall, jitteriness, feeding, tone |
+Jittery, poorly feeding babies are common; true withdrawal, as with opioids, is not.
+## I
+- Growth scans, with artery Dopplers.
+- Detailed scan to look at limbs, brain, bowel, kidneys and heart.
+- Newborn: brain ultrasound if the head is small, if there are fits, or if a stroke is suspected.
+- Testing of urine, hair or meconium: only with consent and a clear purpose. Explain what will be done with the result.
+- Blood-borne virus screening as usual in pregnancy.
+### Genetics
+- No test for the exposure.
+- R28 array if the baby has anomalies: the real cause may be genetic and must not be missed.
+- R21 before birth if several anomalies are found.
+## V
+### Pregnancy outcomes (systematic review, 31 studies, 2011)
+| Outcome | Odds ratio |
+| Preterm birth | 3.4 |
+| Low birthweight | 3.7 |
+| Small for dates | 3.2 |
+Birthweight was about 490 g lower and gestation 1.5 weeks shorter. A 2018 review of crack cocaine found similar figures and an odds ratio for placental separation of 2.0.
+Most of these studies could not fully separate tobacco.
+### Malformations
+| Study | Finding |
+| Meta-analysis of 20 papers (1991) | Few defects linked once polydrug users were compared with each other; urinary tract defects stood out |
+| Case-control of vascular defects (1997) | Odds ratio 1.6, not significant |
+| Cleft lip and palate review (2024) | No raised risk |
+So: a vessel mechanism is plausible, urinary tract reports keep recurring, and no firm figure can be given. Say this.
+### Child development
+A landmark review of 36 studies in children under 6 (2001) found no consistent effect on growth, test scores or language after other factors were taken into account. Effects once blamed on cocaine tracked with tobacco, alcohol and the child’s home.
+A review of 27 studies in teenagers (2013) found small but real differences in behaviour, language and memory, and differences on brain scans. A 2026 review of 26 studies reaches the same conclusion: effects are real, small, and heavily shaped by the home.
+### What this means in clinic
+Do not tell a mother her baby is damaged. Tell her the pregnancy needs watching, and that her baby’s future depends most on the care it gets.
+## X
+### Sum 1: abruption
+If abruption affects 1 in 100 pregnancies and the odds double, the risk is about 2 in 100. High relative, modest absolute.
+### Sum 2: preterm birth
+If 8 in 100 babies are born early and the odds treble, about 20 in 100. This is the figure worth acting on.
+### Sum 3: malformation
+Background is 2 to 3 in 100. Even if cocaine raised it by half, which is not proven, 4 in 100. So over 95 babies in 100 have no malformation.
+### Sum 4: stopping
+Risks fall as soon as use stops. No figure can be given, but the message is true and useful.
+### Sum 5: recurrence
+Not genetic. Risk follows use, not inheritance.
+## D
+| Condition | Difference |
+| <a href="#ref-fetal-alcohol-spectrum-disorder">Fetal alcohol spectrum disorder</a> | Face, growth, learning; alcohol history |
+| Tobacco alone | Growth restriction; very common |
+| Opioid exposure | Withdrawal needing treatment |
+| <a href="#ref-limb-reduction-defects">Amniotic bands</a> | Rings, strands |
+| Genetic small head | Family, array, R27 |
+| Placental disease | Dopplers, pre-eclampsia |
+| Congenital infection | CMV, toxoplasma tests |
+| Fetal stroke from another cause | Clotting tests |
+Always look for a genetic cause in a baby with anomalies. “She used cocaine” is not a diagnosis.
+## N
+Most babies are physically well. Growth catches up for many. School-age differences are small, and attention and behaviour are the usual issues. Care, stability and school support change the outcome more than the exposure did.
+## M
+### In pregnancy
+- Specialist midwife and the drug and alcohol service together.
+- Growth scans every 2 to 4 weeks from 24 weeks.
+- Treat tobacco: this is often the biggest single gain.
+- Safeguarding where needed, done with the family and not to them.
+- Written plan for labour and for the baby.
+### After birth
+- Observe the baby for feeding, tone and fits.
+- Breastfeeding is not advised while using cocaine, as it passes into milk. Support her to stop and then to feed.
+- Health visitor, follow-up for growth and development.
+### Words
+Never use “addict” or “crack baby” in the notes. Write “uses cocaine” and what the plan is.
+## G
+- Genetics is involved only when the baby has anomalies. Then look properly.
+- Do not let an exposure history close the search for a syndrome.
+- Explain to parents that this does not pass to their other children.
+## P
+- UK Teratology Information Service and its Bumps leaflets are the source to quote.
+- Detailed scan at 20 weeks, then growth scans.
+- The leaflet is honest that the risk of birth defects is unclear. Use the same words.
+- Pregnancy advice must come with support to stop, not instead of it.
+## Q
+? A woman of 22 tells you at booking that she used cocaine twice this month. What are the three things you arrange?
+= A drug service referral, growth scans, and a detailed scan. Treat her smoking too.
+? She asks if her baby will be brain damaged. What do you say?
+= Most babies are physically well. Later effects are small, and the care at home matters more.
+? A baby with exposure has a missing left hand. What must you not do?
+= Blame the cocaine and stop. Look for a genetic cause.
+? Which problem of pregnancy is most clearly linked?
+= Abruption, with preterm birth and low birthweight.
+## W
+- Do not write “crack baby”.
+- Do not blame every anomaly on the drug.
+- Do not test urine without consent and a reason.
+- Do not advise breastfeeding while she is using.
+## S
+UK Teratology Information Service (Bumps leaflets). Frank. Local drug and alcohol services. NSPCC for family support.
+## R
+- [Gouin 2011: preterm birth and birthweight](https://doi.org/10.1016/j.ajog.2010.11.013)
+- [Dos Santos 2018: crack cocaine](https://doi.org/10.1007/s00404-018-4833-2)
+- [Frank 2001: young children](https://doi.org/10.1001/jama.285.12.1613)
+- [Buckingham-Howes 2013: teenagers](https://doi.org/10.1542/peds.2012-0945)
+- [Lutiger 1991: early meta-analysis](https://doi.org/10.1002/tera.1420440407)
+@retinoid-embryopathy
+## K
+- Isotretinoin and acitretin are among the strongest human teratogens known, after thalidomide.
+- Exposure in the first trimester gives a major malformation in a large share of continuing pregnancies, and miscarriage in many more.
+- The pattern: small or absent ears, heart outflow defects, brain malformation, and a small or missing thymus.
+- It looks like the 22q11.2 deletion. Always send an array.
+- Learning problems occur even in children who look normal.
+- The drug clears fast: isotretinoin needs 1 month of contraception after stopping, acitretin 3 years.
+- The UK has a Pregnancy Prevention Programme for all oral retinoids. In January 2026 the second prescriber for under-18s was dropped; pregnancy prevention stayed.
+- Creams and gels carry very little absorbed drug.
+- Nothing is passed to later pregnancies once the drug has gone.
+## B
+Isotretinoin is used for severe acne, acitretin for psoriasis and alitretinoin for hand eczema. Despite programmes, pregnancies still happen: a Canadian study of 59,271 users found about 3 pregnancies per 1,000 users during treatment, and poor use of contraception throughout.
+## T
+### A signal with a sharp dose
+Retinoic acid tells neural crest cells where to go and switches HOX genes in the embryo. Too much in weeks 3 to 5 scrambles the pattern of the arches that build ears, jaw, outflow of the heart and thymus. The brain, above all the cerebellum, is also hit.
+### What it harms
+| Part | Defect |
+| Ears | Small, absent, low, narrow or missing canals |
+| Heart | Outflow defects: truncus arteriosus, interrupted arch, Fallot |
+| Brain | Small cerebellum, large ventricles, cortical changes |
+| Thymus | Small or absent: infections |
+| Face | Cleft palate, small jaw |
+| Eyes | Small eyes, optic nerve changes |
+### Why the half-life matters
+Isotretinoin is cleared within days, so one month of contraception after stopping is enough. Acitretin can turn into etretinate, which is stored in fat for years, above all with alcohol. That is why the rule is three years.
+### Vitamin A
+Doses above 10,000 units a day may be teratogenic. Liver, and above all polar bear liver, is a classic exam answer. Ordinary multivitamins are not a problem.
+## H
+- Which drug, what dose, when started, when stopped.
+- Date of last menstrual period against the date of the last tablet.
+- Contraception used, and whether it failed.
+- Acitretin: alcohol use, which prolongs the drug.
+- Vitamin A supplements and liver in the diet.
+- Creams: say what is absorbed is very small.
+## E
+| Look for | How, and meaning |
+| Ears | Shape, size, position; is there a canal? |
+| Hearing | Formal test |
+| Face | Jaw, palate, eyes |
+| Heart | Murmur, pulses, oxygen |
+| Head | Size, shape; soft spot |
+| Tone, balance | Cerebellum |
+| Infections | Thymus |
+| Development | At every visit |
+## I
+### In pregnancy
+- Detailed scan, with a fetal heart scan by a specialist.
+- Fetal MRI for the brain in the third trimester where there is doubt.
+- Array (R21 if several anomalies): the picture overlaps 22q11.2.
+### After birth
+- Heart scan, hearing test, brain MRI.
+- Calcium and T-cell count: the thymus may be missing, as in 22q11.2.
+- Array in every case. Do not assume the drug did it.
+- Developmental follow-up to school age.
+### Genetics
+- No test for the exposure itself.
+- R28 array. R27 if the picture is unusual.
+- Report the pregnancy to the MHRA Yellow Card scheme and to UKTIS.
+## V
+### How big is the risk?
+The classic figure is a major malformation in about 20 to 35% of babies exposed in the first trimester and continuing to birth, with a further fifth or more lost by miscarriage. Learning difficulty has been reported in up to half, even without visible defects. These figures come from small, selected series and should be given as a range.
+### What real-life series show
+A German service (2010) followed 108 pregnancies exposed to isotretinoin. 76% of those with a known outcome were ended, mostly through fear rather than any scan finding. Among 18 live births there was one small hole in the heart and no case of the full embryopathy. The authors argue that exposure in the first two weeks after conception is unlikely to harm, as the embryo is not yet forming organs, and that this should be said before any decision.
+A Korean series (2022) of mostly very early, low-dose exposure found no clear excess.
+So the honest answer depends on timing: before the embryo starts to form organs, the risk is low; during weeks 3 to 8, it is high.
+### Do programmes work?
+The Canadian data above say not well enough. UK and European programmes have been tightened since. In January 2026 the MHRA removed the requirement for a second prescriber in under-18s, after a review found little disagreement between the two prescribers. The Pregnancy Prevention Programme and mental health checks stayed, and a patient video and audit were added.
+## X
+### Sum 1: exposed in weeks 6 to 10
+Quote the range: a major malformation in roughly 1 in 4 to 1 in 3 of continuing pregnancies, and learning problems in more. Refer to fetal medicine the same week.
+### Sum 2: last tablet 3 weeks before the last period
+The drug has gone before the embryo forms. Risk is at background. This changes the decision.
+### Sum 3: acitretin stopped 18 months ago
+Still within the 3-year window. The stored form may persist. Discuss with UKTIS and measure levels if the lab offers it.
+### Sum 4: next pregnancy after an affected baby
+No raised risk, as long as the drug is out. Not inherited.
+### Sum 5: a cream containing a retinoid
+Very little is absorbed. Advise stopping, but reassure.
+## D
+| Condition | Difference |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Nearly the same picture: always test |
+| <a href="#ref-charge-syndrome">CHARGE syndrome</a> | Coloboma, choanae, balance canals |
+| <a href="#ref-hemifacial-microsomia-goldenhar">Goldenhar spectrum</a> | One side; tags |
+| <a href="#ref-treacher-collins-syndrome">Treacher Collins syndrome</a> | Both sides; down-slanted eyes |
+| Mycophenolate exposure | Ears, cleft; transplant history |
+| <a href="#ref-diabetic-embryopathy">Diabetic mother</a> | Heart, spine |
+| Vitamin A excess | Diet, supplements |
+| <a href="#ref-joubert-syndrome">Joubert syndrome</a> | Molar tooth sign |
+## N
+Heart and brain decide survival and function. Hearing loss is common and treatable. Learning difficulty is the commonest lasting problem, and it can occur with an apparently normal examination, so follow every exposed child.
+## M
+### If exposed and continuing
+- Fetal medicine referral at once; UKTIS advice.
+- Detailed scan and fetal heart scan.
+- Plan birth where neonatal and cardiac care are at hand.
+### At birth
+Heart, hearing, brain, calcium and T cells. Array.
+### Later
+Hearing aids, cardiac follow-up, developmental and school support.
+### Preventing it
+- Pregnancy Prevention Programme: effective contraception, tests before, during and after, and monthly prescriptions.
+- Contraception for 1 month after isotretinoin and alitretinoin, and 3 years after acitretin.
+- No blood donation during treatment and for a period after.
+- A pregnancy during treatment is a Yellow Card report.
+## G
+- Give the figures as a range and tie them to the exact dates.
+- Correct the common belief that the risk lasts for years after isotretinoin: it does not.
+- Always array the baby. Finding 22q11.2 changes everything for the family.
+- Do not let the exposure stop the search for a genetic cause.
+## P
+- Check the drug and the dates in every woman of childbearing age at a preconception visit.
+- A woman on acitretin who wants to conceive needs a plan years ahead, with her dermatologist.
+- If she becomes pregnant, offer an urgent appointment, not a telephone message.
+## Q
+? A woman took isotretinoin until 6 weeks of pregnancy. What do you arrange this week?
+= Fetal medicine referral, detailed scan and fetal heart scan, with UKTIS advice.
+? Her baby is born with a small right ear, an interrupted aortic arch and a low T-cell count. Which test must still be done?
+= Array for 22q11.2.
+? A woman stopped acitretin 2 years ago and wants to conceive. What do you say?
+= Wait: contraception is advised for 3 years after acitretin.
+? A woman used a retinoid cream for 2 weeks before she knew she was pregnant.
+= Very little is absorbed. Stop it, and reassure her.
+## W
+- Do not quote the high figure without asking the exact dates.
+- Do not forget the array.
+- Do not confuse isotretinoin’s one month with acitretin’s three years.
+- Do not frighten a woman who used a cream.
+## S
+UK Teratology Information Service (Bumps leaflets). British Association of Dermatologists patient information. Contact.
+## R
+- [Schaefer 2010: 108 exposed pregnancies](https://doi.org/10.1007/s00404-009-1112-2)
+- [Henry 2016: how well programmes work](https://doi.org/10.1503/cmaj.151243)
+- [MHRA Drug Safety Update, January 2026: isotretinoin](https://www.gov.uk/drug-safety-update)
+@phenytoin-and-other-antiseizure-drugs
+## K
+- Stopping a drug suddenly can kill the mother. That comes before everything else.
+- Background risk of a major malformation is 2 to 3 in 100.
+- MHRA 2021 figures: carbamazepine 4 to 5, phenobarbital 6 to 7, phenytoin about 6, topiramate 4 to 5 in 100.
+- Lamotrigine and levetiracetam do not raise it above background.
+- Topiramate is now contraindicated in pregnancy and in anyone who could become pregnant, unless a Pregnancy Prevention Programme is in place.
+- Topiramate carries a risk of cleft lip and of learning problems; the autism signal is disputed.
+- Valproate has its own chapter and its own rules.
+- Two drugs together are usually worse than one. Lamotrigine with topiramate stands out.
+- Folic acid 5 mg, detailed scan, and the UK Epilepsy and Pregnancy Register.
+## B
+About 1 in 200 pregnant women in the UK takes an antiseizure medicine, for epilepsy, migraine, pain or mood. The Commission on Human Medicines reviewed all of them in 2021 and published figures that are now the UK reference.
+## T
+### How harm happens
+Several mechanisms, not one: folate pathways, free radicals from drug breakdown, blocking of a heart channel, and effects on gene regulation. The dose matters for carbamazepine, phenobarbital and topiramate.
+### The classic phenytoin picture
+Small nails and short fingertips, a flat nose bridge, wide-set eyes, a long upper lip, cleft lip and palate, heart defects, and sometimes a small head and learning problems. Nails grow with age, so the face in an older child can look normal.
+### Topiramate
+Cleft lip, growth restriction and small size. The drug is also used for migraine and weight, which is why the pregnancy programme covers everyone, not just those with epilepsy.
+### The mother’s epilepsy itself
+Some epilepsy is genetic. The child of a mother with epilepsy may inherit it, drug or no drug. Keep these two questions separate in clinic.
+## H
+- Which drug, what dose, how long, and why.
+- Was this planned? When did she know she was pregnant?
+- Seizure type, frequency, last seizure, triggers.
+- Folic acid, and at what dose.
+- Family: epilepsy, learning problems, clefts, heart disease.
+- Driving, work, safety at home.
+## E
+| Look for | How, and meaning |
+| Growth | Weight, length, head |
+| Face | Eye spacing, nose bridge, upper lip |
+| Fingertips and nails | Small, short: phenytoin |
+| Palate | Look and feel |
+| Heart | Murmur, pulses |
+| Genitals | Hypospadias |
+| Spine | Dimple, curve |
+| Gums | Overgrown in the mother on phenytoin |
+| Development | Speech, play, school |
+## I
+- Detailed scan at 18 to 21 weeks, with a fetal heart scan where local practice advises.
+- Array (R28) if the baby has anomalies: the cause may be genetic.
+- Drug levels: lamotrigine and levetiracetam fall in pregnancy and often need the dose raised, then lowered after birth.
+- Vitamin K to the baby at birth as usual.
+- Developmental review at 2 and 4 years for children exposed to the higher-risk drugs.
+### Genetics
+- No gene test for the exposure.
+- R27 if the picture is odd, if relatives are affected, or if there is learning disability without exposure to explain it.
+- Think about testing the mother if her epilepsy may be genetic.
+## V
+### Malformations
+From the North American register, 7,311 pregnancies on a single drug (2025):
+| Drug | Major malformation |
+| Lamotrigine | 2.1% |
+| Levetiracetam | 2.0% |
+| Oxcarbazepine | 1.5% |
+| Gabapentin | 1.5% |
+| Zonisamide | 1.3% |
+| Carbamazepine | 2.8% |
+| Phenytoin | 2.8% |
+| Topiramate | 5.1% |
+| Phenobarbital | 6.0% |
+| Valproate | 9.2% |
+Against lamotrigine, the risk was 5.1 times for valproate, 2.9 for phenobarbital and 2.2 for topiramate. Topiramate was specifically linked to cleft lip. The register’s figures for phenytoin are lower than the MHRA leaflet’s. Quote the MHRA leaflet to patients in the UK, and know that newer registers suggest less.
+### Two drugs
+In the same register (2026), lamotrigine with topiramate carried 4.5 times the risk of lamotrigine alone. Other pairs were too imprecise to judge. All the cleft lip cases came in combinations with topiramate or zonisamide.
+### Learning and autism
+This is where the field has moved.
+| Study | Finding |
+| Nordic registers, 4.5 million children (2022) | Topiramate: autism 2.8 times, intellectual disability 3.5 times, against the general population |
+| US claims data, propensity matched (2024) | Topiramate: no raised autism risk once mothers with epilepsy were compared with each other |
+| UK and Swedish data (2024) | Topiramate: intellectual disability 2.5 times. Carbamazepine: autism 1.25, intellectual disability 1.30 |
+| US cohort (2026) | Valproate and zonisamide linked to several outcomes; levetiracetam and phenytoin to none |
+The comparison group changes the answer. Comparing with other women who have epilepsy removes much of the signal for topiramate but not for valproate. Tell parents this honestly: the risk for topiramate is real enough for a regulator to act, and smaller than the early headlines.
+### Seizures matter too
+Uncontrolled convulsive seizures risk falls, injury, loss of the pregnancy and sudden death. Epilepsy is a leading cause of maternal death in the UK. The safest plan is a planned pregnancy on the lowest effective dose of a safer drug.
+## X
+### Sum 1: carbamazepine 400 mg
+About 4 to 5 in 100, against 2 to 3 in 100 background. So about 2 extra babies in 100.
+### Sum 2: topiramate
+About 5 in 100 for malformations. For intellectual disability, studies disagree: between no clear rise and 2.5 to 3.5 times. Give both.
+### Sum 3: switching
+A switch must happen before conception. Switching after a positive test does not prevent malformations, as organs form in weeks 3 to 8, and it risks seizures.
+### Sum 4: cleft lip
+Background is about 1 in 700. Twice that is 1 in 350. Still 349 in 350 without.
+### Sum 5: inheriting the epilepsy
+If the mother has a genetic generalised epilepsy, the child’s risk is a few per cent, whatever drug she takes. This is a separate conversation.
+## D
+| Condition | Difference |
+| <a href="#ref-fetal-valproate-syndrome">Fetal valproate syndrome</a> | Higher risk; typical face; spine |
+| <a href="#ref-fetal-alcohol-spectrum-disorder">Fetal alcohol spectrum disorder</a> | Thin lip, short eye openings |
+| <a href="#ref-coffin-siris-syndrome-and-arid1b">Coffin-Siris syndrome</a> | Small fifth nails; learning disability |
+| <a href="#ref-warfarin-embryopathy">Warfarin embryopathy</a> | Stippled bones, flat nose |
+| <a href="#ref-noonan-syndrome">Noonan syndrome</a> | Heart, neck, height |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Palate, calcium |
+| Genetic epilepsy in the child | Fits in the child, not just the mother |
+A child with small nails and delay is not automatically a drug case. Array first.
+## N
+Nail and fingertip changes fade. Heart and cleft defects are repaired. The lasting question is learning: for topiramate and carbamazepine, a small rise in intellectual disability has been reported. Most children exposed to any of these drugs develop normally.
+## M
+### Before pregnancy
+- Review every woman of childbearing age yearly.
+- Aim for one drug at the lowest effective dose; prefer lamotrigine or levetiracetam where the seizure type allows.
+- Folic acid 5 mg daily.
+- Topiramate: a Pregnancy Prevention Programme is required.
+### In pregnancy
+- Never stop suddenly.
+- Check levels for lamotrigine and levetiracetam.
+- Detailed scan. Register the pregnancy.
+- Safety advice: showers rather than baths, change the baby on the floor.
+### After
+- Lower the dose back after birth.
+- Breastfeeding is encouraged on most of these drugs.
+- Developmental checks.
+## G
+- Separate two risks: the drug, and inheriting the epilepsy.
+- Write the figures down. Patients recall numbers badly.
+- Never advise stopping without the epilepsy team.
+- Record the drug and dose in the child’s notes: it will be asked in 20 years.
+## P
+- The best time to act is before conception, not at the booking visit.
+- Women on topiramate need contraception and a programme.
+- Report every exposed pregnancy to the UK Epilepsy and Pregnancy Register.
+## Q
+? A woman on topiramate for migraine is 6 weeks pregnant. What two things do you do?
+= Refer to the specialist the same week, and do not stop the drug without advice. Arrange a detailed scan.
+? Which single drug carries the highest malformation risk after valproate?
+= Phenobarbital, at about 6 to 7 in 100.
+? Why do studies disagree about topiramate and autism?
+= Because comparing with women who have epilepsy, rather than the general population, removes much of the difference.
+? A woman on lamotrigine has more seizures at 20 weeks. Why?
+= Levels fall in pregnancy. Check and adjust the dose.
+## W
+- Do not stop a drug on the telephone.
+- Do not switch drugs after a positive pregnancy test.
+- Do not quote old phenytoin figures without the MHRA table.
+- Do not forget that the mother’s epilepsy may itself be inherited.
+## S
+Epilepsy Action. Young Epilepsy. Epilepsy Society. UK Epilepsy and Pregnancy Register. UK Teratology Information Service.
+## R
+- [Hernandez-Diaz 2025: malformations by drug](https://doi.org/10.1212/WNL.0000000000213786)
+- [Bjork 2022: Nordic registers](https://doi.org/10.1001/jamaneurol.2022.1269)
+- [Hernandez-Diaz 2024: topiramate and autism](https://doi.org/10.1056/NEJMoa2309359)
+- [Madley-Dowd 2024: UK and Swedish data](https://doi.org/10.1038/s41467-024-53813-1)
+- [Ng 2026: two drugs together](https://doi.org/10.1212/WNL.0000000000214984)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

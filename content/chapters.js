@@ -4111,33 +4111,33 @@ H Excess fluid, choking, bubbles. • Mother’s diabetes or carbimazole. • Fa
 E Failure to pass a feeding tube, anus, thumbs, spine, eyes, ears, head size, heart.
 I X-ray with tube. • Echocardiogram before surgery. • Kidney and spine scan. • R28; R27 if syndromic; R260 with radial defects.
 D VACTERL, CHARGE, Feingold (MYCN), SOX2, Fanconi anaemia, EFTUD2, Opitz G/BBB (MID1), trisomies 18 and 21, and laryngeal cleft.
-N Over 90 to 95% survive without major heart disease or very low birthweight. Later: reflux, narrowing, floppy windpipe, chest infections, and raised gullet cancer risk in adults.
+N Over 90 to 95% survive without major heart disease or very low birthweight. Later: reflux, narrowing, floppy windpipe, chest infections, and and Barrett’s oesophagus in 5 to 13% of adults, with rare cancers in the fourth decade.
 M Upright, suction tube, surgery in the first days. • Reflux drugs. • Swallowing support. • Endoscopy follow-up into adult life.
 G Isolated: about 1%. Risk to children: about 2 to 4% or less. Syndromic: by gene.
 P Small or absent stomach with excess fluid suggests it, but under half are found. Deliver near a surgical unit.
 S TOFS.
 
 @congenital-lung-malformation-cpam
-B Abnormal airway growth forms cysts. It is seen in about 1 in 2,500 to 4,000 scans. KRAS variants are found in some lesions. DICER1 pleuropulmonary blastoma can look the same.
+B Abnormal airway growth forms cysts. It occurs in about 4 in 10,000 live births (review, 2023). KRAS variants are found in some lesions. DICER1 pleuropulmonary blastoma can look the same.
 H Growth on scans, breathing at birth, chest infections, collapsed lung. • Family thyroid nodules, kidney cysts, ovarian or eye tumours.
 E Breathing effort, chest shape, other anomalies.
 I Fetal scan with volume ratio. • Fetal MRI in unclear cases. • Chest CT at 3 to 6 months. • R364 if several cysts, both sides, pneumothorax or family history.
 D Sequestration (blood supply from aorta), bronchogenic cyst, lobar emphysema, diaphragmatic hernia, FLNA disease and pleuropulmonary blastoma.
-N Most babies are well. Ratio over 1.6 raises risk of hydrops. Later infection risk is about 5% or more, and cancer is rare.
+N Most babies are well. Ratio over 1.6 raises risk of hydrops. Later infection risk is about 5% or more, and cancer is rare in children; among published adults who kept the lesion, 3 in 4 had symptoms and 11.7% had a tumour at surgery.
 M Steroids to mother for large microcystic lesions. • Surgery for symptoms; surgery or watchful care if well, by unit policy. • DICER1: chest and thyroid surveillance.
 G Isolated: no raised recurrence. DICER1: 1 in 2, low penetrance.
 P Follow every 2 to 4 weeks. Array if other anomalies.
 S CPAM support through Contact.
 
 @fetal-akinesia
-B Any cause of reduced movement gives contractures, small lungs, small jaw, short cord and growth restriction. Over 100 genes for nerve, junction and muscle are involved. It affects about 1 in 15,000 pregnancies.
+B Any cause of reduced movement gives contractures, small lungs, small jaw, short cord and growth restriction. Over 400 genes for nerve, junction and muscle are involved, and sequencing finds a cause in 42 to 55%. It affects about 1 in 15,000 pregnancies.
 H Movements, fluid, mother’s weakness, myasthenia, previous losses, related parents, infection, drugs.
 E Fetal: joints, movement over time, webs, skin swelling, lungs. Baby: posture, muscle bulk, reflexes. Mother: grip and lids.
 I Array, R21. • SMN1 and DMPK. • Acetylcholine receptor antibodies (including fetal type). • Post-mortem with muscle and spinal cord. • R83 after birth.
 D Trisomy 18, SMA type 0, lethal multiple pterygium, restrictive dermopathy (ZMPSTE24), Neu-Laxova syndrome, glycogen storage disease type IV, GLE1 disease, and amyoplasia.
 N Early onset with hydrops is lethal. Later onset ranges from newborn death to survival with contractures.
 M Parallel planning. • Delivery may need caesarean because of joints. • Airway plan. • Palliative care.
-G Known recessive gene: 1 in 4. Unexplained: about 10 to 15% or up to 1 in 4 with typical pattern. Maternal antibodies: nearly 100% without treatment. RYR1, ACTA1: some new dominant.
+G Known recessive gene: 1 in 4. Unexplained: quote 10 to 25%. Two thirds of solved families are recessive, but half of one-off cases in unrelated parents are new dominant or X-linked. Maternal antibodies: nearly 100% without treatment. RYR1, ACTA1: some new dominant.
 P Scan every 2 to 3 weeks from 12 weeks in later pregnancies.
 S TAG (The Arthrogryposis Group), Antenatal Results and Choices.
 
@@ -4147,7 +4147,7 @@ H Fluid loss, drugs, diabetes, movements. • Family kidneys, uterine anomalies,
 E Flat nose, folds under eyes, low creased ears, small jaw, tight chest, talipes, large hands, belly.
 I Scan with Doppler for renal arteries. • Array and R21. • Parents’ kidney scans. • Post-mortem or MRI. • Store DNA.
 D Bilateral agenesis, ARPKD, HNF1B, Meckel, Fraser, posterior urethral valves, trisomies, twin-twin transfusion.
-N Bilateral agenesis is nearly always fatal in hours. Outlook with blockage depends on fluid and lungs at 20 weeks.
+N Bilateral agenesis is nearly always fatal in hours. With repeated fluid infusions (trial, 2023) most were born alive but only about a third went home, all on dialysis. Outlook with blockage depends on fluid and lungs at 20 weeks.
 M Comfort care, or assessment for shunt in blockage. • Support for parents’ choices. • Bereavement care.
 G Isolated agenesis: 3 to 4%, higher if a parent has one kidney. ARPKD, ACE and AGT genes: 1 in 4. HNF1B, GREB1L: 1 in 2 to inherit.
 P Early scan at 14 to 16 weeks next time, and testing if a cause is known.
@@ -4171,7 +4171,7 @@ H Amount, route, timing, other drugs, safety at home. • Ask without judgement.
 E Growth, head size, limbs, belly, heart, jitteriness.
 I Growth scans. • Array if anomalies. • Newborn brain scan if small head or seizures. • Infection screen.
 D Fetal alcohol spectrum disorder, placental disease, amniotic bands, genetic microcephaly.
-N Raised abruption, stillbirth, preterm birth and low birthweight. Long-term effects are mostly subtle problems with attention and behaviour, shaped by environment.
+N Raised abruption (about twice), preterm birth (about three times) and low birthweight; birthweight about 490 g lower. Long-term effects are mostly subtle problems with attention and behaviour, shaped by environment.
 M Specialist midwife and drug service. • Growth monitoring. • Newborn observation. • Safeguarding plan with support.
 G Not inherited. Risk falls when use stops.
 P Stopping at any stage helps. UKTIS advice. Breastfeeding is not advised during use.
@@ -4195,7 +4195,7 @@ H Drugs, doses, seizure control, folic acid, planned or not. • Genetic epileps
 E Growth, head, nose and midface, fingertips and nails, palate, heart, genitals.
 I Detailed scan, with fetal echocardiogram by local practice. • Array if anomalies. • Developmental review.
 D Coffin-Siris syndrome, fetal valproate and alcohol effects, warfarin embryopathy, Noonan syndrome.
-N Nail changes fade. Topiramate: about two to three times the risk of autism and learning disability in some studies. Phenytoin and phenobarbital may affect development.
+N Nail changes fade. Topiramate: autism and learning disability 2.5 to 3.5 times in register studies, but no raised autism risk when mothers with epilepsy are compared with each other (2024). Phenytoin and phenobarbital may affect development.
 M Hearing, speech and learning support. • Vitamin K at birth.
 G Not inherited, though genetic differences in drug handling (EPHX1) may add risk. Recurs with the same drug.
 P Plan before conception with epilepsy team. Topiramate has a Pregnancy Prevention Programme. Do not stop suddenly: seizures threaten life. Check levels, as lamotrigine falls in pregnancy.
