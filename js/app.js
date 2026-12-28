@@ -235,7 +235,7 @@ function caseRun(id) {
     };
   }; next();
 }
-function oralList() { page(`<h1>ECMGG oral stations</h1><p>One person is the candidate, one plays the patient and marks. A third can be the second examiner.</p><ul class="list">${ORAL.map(o => `<li><a href="#${o.id}"><b>${o.title}</b><span>2 minutes to read, 8 minutes to talk</span></a></li>`).join('')}</ul>`); }
+function oralList() { page(`<h1>ECMGG oral stations</h1><p>One person is the candidate, one plays the patient and marks. A third can be the second examiner.</p><p>Each circuit has six stations, like the real exam. A full circuit takes one hour.</p>${CIRCUITS.map((c, i) => `<h2>Circuit ${i + 1}</h2><ul class="list">${c.map(k => ORAL.find(o => o.id === k)).map(o => `<li><a href="#${o.id}"><b>${o.title}</b><span>2 minutes to read, 8 minutes to talk</span></a></li>`).join('')}</ul>`).join('')}`); }
 function oral(id) {
   const o = ORAL.find(x => x.id === id); if (!o) return oralList();
   page(`<div class="q"><p class="crumb"><a href="#oral">All stations</a></p><div class="meta"><span id="phase">Reading time</span><span class="clock" id="clock" role="timer">2:00</span></div><h1>${o.title}</h1><p class="stem">${o.brief}</p><div class="row"><button class="pri" id="start">Start reading time</button></div>

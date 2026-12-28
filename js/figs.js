@@ -25,8 +25,8 @@ function figure(key) {
     }).join('')}<text x="4" y="296">Large cells: tumour. Small cells at the right: normal.</text><text x="4" y="315">Brown: protein present. Blue: protein lost.</text></svg>`;
   }
   if (f.kind === 'peaks') {
-    const X = v => 24 + v / f.max * 300, path = f.peaks.map(([v, h]) => [[-3, .1], [-2, .22], [-1, .42], [0, 1]].map(([d, k]) => { const x = X(v + d), y = 140 - h * k * 108; return `<path class="pk" d="M${x - 2.6} 140L${x} ${y}L${x + 2.6} 140z"/>`; }).join('') + `<text class="h" x="${X(v)}" y="${140 - h * 108 - 7}" text-anchor="middle">${v}</text>`).join('');
-    return `${open(340, 190)}<path class="ax" d="M24 140H328"/>${[0, 10, 20, 30, 40, 50, 60].filter(v => v <= f.max).map(v => `<path class="ax" d="M${X(v)} 140v5"/><text x="${X(v)}" y="160" text-anchor="middle">${v}</text>`).join('')}${path}<text x="176" y="182" text-anchor="middle">${f.axis}</text></svg>`;
+    const X = v => 24 + v / f.max * 300, path = f.peaks.map(([v, h]) => [[-3, .1], [-2, .22], [-1, .42], [0, 1]].map(([d, k]) => { const x = X(v + d * f.max / 60), y = 140 - h * k * 108; return `<path class="pk" d="M${x - 2.6} 140L${x} ${y}L${x + 2.6} 140z"/>`; }).join('') + `<text class="h" x="${X(v)}" y="${140 - h * 108 - 7}" text-anchor="middle">${v}</text>`).join('');
+    return `${open(340, 190)}<path class="ax" d="M24 140H328"/>${(f.max > 60 ? [0, 30, 60, 90, 120] : [0, 10, 20, 30, 40, 50, 60]).filter(v => v <= f.max).map(v => `<path class="ax" d="M${X(v)} 140v5"/><text x="${X(v)}" y="160" text-anchor="middle">${v}</text>`).join('')}${path}<text x="176" y="182" text-anchor="middle">${f.axis}</text></svg>`;
   }
   if (f.kind === 'bars') {
     const n = f.groups.length, m = f.sets.length, H = 130, gw = 296 / n, bw = Math.min(46, gw * .74 / m), Y = v => 30 + H - v / f.max * H, st = f.max <= 3 ? [0, 1, 2, 3].filter(v => v <= f.max) : [0, f.max / 2, f.max];

@@ -27,7 +27,17 @@ const FIGS = {
   pmp: { kind: 'bars', alt: 'Bar chart of gene dosage. PMP22 is 1.5 and the control gene is 1.', unit: 'dosage', max: 2, groups: ['Control gene', 'PMP22'], sets: [['Gene', [1, 1.5]]] },
   het: { kind: 'bars', alt: 'Bar chart of m.3243A>G level in one woman aged 50. Blood 4 per cent, urine 45 per cent, muscle 62 per cent.', unit: '% variant', max: 100, groups: ['Blood', 'Urine', 'Muscle'], sets: [['m.3243A>G', [4, 45, 62]]] }
 };
-`
+// Reads questions in the format above. Also used by sba3.js and sba4.js.
+function addQuestions(text) {
+  text.trim().split(/\n\n(?=@)/).forEach(x => {
+    const [h, q, ...o] = x.split('\n'), [id, t, f] = h.slice(1).split('|').map(s => s.trim()), top = TOPICS.find(y => y.id === t);
+    if (!top) throw Error('No topic ' + t); if (f && !FIGS[f]) throw Error('No figure ' + f);
+    const opt = o.map(l => { const [a, why] = l.slice(2).split(' :: '); return [a, why]; });
+    if (o[0].slice(0, 2) !== '= ' || o.slice(1).some(l => l.slice(0, 2) !== '- ')) throw Error('Right answer must come first: ' + id);
+    SBA.push({ id, t, q: q.slice(2), o: opt, r: top.refs.slice(0, 2), f: f || undefined });
+});
+}
+addQuestions(`
 @n-basics-1 | basics | xl
 ? The family tree shows a condition with full penetrance in men. The woman marked with an arrow is well. What is the chance that she is a carrier?
 = Certain :: A man passes his only X to every daughter, so she must carry it.
@@ -581,12 +591,12 @@ const FIGS = {
 - A very small risk :: Words alone mean different things to different people.
 
 @n-riskcomm-2 | riskcomm | 
-? A couple hear that their risk is 1 in 4 for each pregnancy. They say, “So our next three will be fine.” What is the best reply?
-= “Each pregnancy has the same chance, whatever happened before.” :: Chance has no memory. A coin or cards can help to show this.
-- “Yes, as one child is already affected.” :: This is a common and harmful misunderstanding.
-- “The risk rises with each baby.” :: The risk stays the same.
-- “The risk falls to 1 in 8 next time.” :: Earlier results do not change it.
-- “It depends on whether you have a boy or a girl, so we will look at the scan.” :: Sex does not matter for most recessive conditions.
+? A screening test for a rare condition is 99% sensitive and 99% specific. A woman with a positive result thinks that she has a 99% chance of having it. What has she missed?
+= How rare the condition is :: When few people have it, most positive results are false, even with a good test.
+- That sensitivity should be added to specificity :: These are never added to give a person’s chance.
+- That the test must be repeated twice to count :: Repeating may help, but this is not the error.
+- That the result applies only to her children :: The result is about her.
+- That a good test is always right :: No screening test is always right, but this does not explain the number.
 
 @n-talks-1 | talks | 
 ? You have just told parents that their baby has a serious condition. They are silent. What is best to do next?
@@ -605,12 +615,12 @@ const FIGS = {
 - Agree that it came from her side :: This is true of the gene, but it sounds like blame.
 
 @n-clinic-1 | clinic | 
-? A man says that his aunt had “stomach cancer”. His family tree suggests Lynch syndrome. What should you do about this report?
-= Ask for permission and seek records :: Family reports are often wrong about the site, and womb or ovarian cancer may be described this way.
-- Accept it and code it as gastric cancer :: This could lead to the wrong gene test.
-- Leave it out of the family tree completely :: Unconfirmed reports are useful if marked as such.
-- Test him for CDH1 at once :: One unconfirmed report is not enough.
-- Ask his GP to decide :: The clinic should confirm it.
+? A man is referred because of “muscular dystrophy in the family”. He has no records. His uncle walked until 60. What should you do before you arrange any test for him?
+= Confirm the diagnosis in the uncle :: The right test for him depends on the exact diagnosis, and family labels are often wrong.
+- Request a panel of all muscle genes for him now :: A clear panel in a well relative would mean little.
+- Test him for a DMD deletion only :: Walking at 60 makes other causes more likely.
+- Tell him that he is not at risk :: This cannot be known yet.
+- Arrange a muscle biopsy for him :: He is well, and this would not answer the question.
 
 @n-clinic-2 | clinic | 
 ? In a family tree, which feature should always be recorded for each affected person?
@@ -619,10 +629,4 @@ const FIGS = {
 - Blood group :: This rarely helps.
 - Height and weight :: This matters only for some conditions.
 - Hospital number of every relative :: This is not needed, and is more personal data than you should hold.
-`.trim().split(/\n\n(?=@)/).forEach(x => {
-  const [h, q, ...o] = x.split('\n'), [id, t, f] = h.slice(1).split('|').map(s => s.trim()), top = TOPICS.find(y => y.id === t);
-  if (!top) throw Error('No topic ' + t); if (f && !FIGS[f]) throw Error('No figure ' + f);
-  const opt = o.map(l => { const [a, why] = l.slice(2).split(' :: '); return [a, why]; });
-  if (o[0].slice(0, 2) !== '= ' || o.slice(1).some(l => l.slice(0, 2) !== '- ')) throw Error('Right answer must come first: ' + id);
-  SBA.push({ id, t, q: q.slice(2), o: opt, r: top.refs.slice(0, 2), f: f || undefined });
-});
+`);
