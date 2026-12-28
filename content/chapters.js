@@ -250,7 +250,7 @@ E Not usually needed.
 I R208, R207 or R430. • R444 for treatment. • A tumour-only BRCA2 variant needs a germline test before relatives are tested.
 D BRCA1, PALB2, ATM, CHEK2 and familial prostate or pancreatic cancer.
 N Breast cancer risk to 80 is about 69%, with a later peak than BRCA1. Ovarian risk is about 17%, mostly after 50. Men have a breast cancer risk of about 4 to 7% and a prostate cancer risk roughly two to five times that of other men, often aggressive. Pancreatic cancer risk is a few per cent. Most breast tumours are oestrogen receptor positive.
-M Breast screening as for BRCA1. • Salpingo-oophorectomy once family is complete, not before 40 to 45. • Preventive drugs, such as tamoxifen, can be offered if there is no reason against them. • Men: yearly PSA from 40, with referral if over 3.0 ng/ml, and breast awareness. • Pancreatic surveillance through EUROPAC when family history fits.
+M Breast screening as for BRCA1. • Salpingo-oophorectomy once family is complete, not before 40 to 45. • Preventive drugs, such as tamoxifen, can be offered if there is no reason against them. • Men: yearly PSA from 40 (UKCGG), with referral if over 3.0 ng/ml, and breast awareness. A national PSA programme every 2 years from 45 to 61 is expected from 2027 for BRCA2 with a family history. • Pancreatic surveillance through EUROPAC when family history fits.
 G Autosomal dominant, 1 in 2. Two pathogenic variants cause Fanconi anaemia type D1, with a very high risk of early childhood cancer. Consider partner testing when both come from a community with founder variants or are related.
 P PGT is licensed. Discuss timing of children alongside surgery. Predictive testing is delayed until adulthood.
 S As for BRCA1. Prostate Cancer UK for men.

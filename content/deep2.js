@@ -3617,7 +3617,7 @@ Risk rises with age. A woman who is well at 60 has already passed part of her ri
 | Moderate | Mammogram yearly, 40 to 49; may consider 50 to 59 |
 | High | Mammogram yearly, 40 to 59; consider 30 to 39 |
 MRI is used by NICE criteria that depend on the chance of carrying a gene. BRCA1, BRCA2 and PALB2 carriers enter the very high risk programme: MRI yearly from 25, with mammogram from 40.
-NICE is updating its family history guideline. The date was not known in December 2026.
+NICE is updating its family history guideline. A draft was out for comment in November and December 2026, and publication is planned for 22 April 2027.
 ### Medicines
 | Woman | Option |
 | Before menopause | Tamoxifen for 5 years |

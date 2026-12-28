@@ -196,7 +196,7 @@ const SBA = [
     ['No screening until she reaches 40', 'She would miss 13 years of recommended MRI.'],
     ['Annual breast ultrasound until age 30', 'Ultrasound is not the programme’s routine screening test.']], r: ['palb2'] },
   { id: 'brca-5', t: 'brca', q: 'A man carries a BRCA2 pathogenic variant. He is 42 and well. Which surveillance is recommended for him?', o: [
-    ['Annual PSA from 40', 'UKCGG advises annual PSA from 40 for BRCA2, with referral if it is over 3.0 ng/ml.'],
+    ['Annual PSA from 40', 'UKCGG advises annual PSA from 40 for BRCA2, with referral if it is over 3.0 ng/ml. A national programme, every 2 years from 45 to 61 for men who also have a family history, is expected from 2027.'],
     ['Annual breast MRI from 40', 'Men with BRCA2 variants should be breast aware. They are not in the MRI programme.'],
     ['Annual pancreatic MRI from 40', 'Pancreatic surveillance is offered through research, such as EUROPAC, usually with a family history.'],
     ['Colonoscopy every two years', 'BRCA2 does not carry Lynch-type colonoscopy advice.'],

@@ -176,7 +176,7 @@ PARP repairs single-strand breaks. When it is blocked and trapped on DNA, replic
 ### Variant types
 - Sequencing finds about 87 to 89% of pathogenic variants. Large rearrangements account for 11 to 13%, far more than in BRCA2, because of many Alu repeats. Dosage analysis is essential.
 - Ashkenazi founders: c.68_69del (once called 185delAG) and c.5266dup (once called 5382insC).
-- p.Arg1699Gln is a reduced-penetrance variant, with a combined breast and ovarian risk of about 24% by 70. It should not be counselled as a typical variant.
+- p.Arg1699Gln is a reduced-penetrance variant, with a combined breast and ovarian risk of about 24% by 70. It should not be counselled as a typical variant. UKCGG (April 2026) puts breast risk at about 20% (13 to 32%). That alone does not justify MRI or mastectomy: offer yearly mammography from 40 to 50, then national screening, and delay ovary removal to about 50. Family history can raise the plan.
 ## H
 - Three generations on both sides. Half of carriers inherit the variant from their father.
 - For each breast cancer: age, side, grade, receptor status and second primaries.
@@ -231,7 +231,7 @@ Ovarian cancers in carriers respond well to platinum and PARP inhibitors, and sh
 - A small risk of primary peritoneal cancer remains. Pathology should use full sectioning of the tubes.
 - HRT to about 50 for women without breast cancer protects bone, heart and quality of life.
 - Removing the tubes first and the ovaries later is being studied. It is not standard care.
-- UKCGG does not recommend ovarian screening.
+- UKCGG does not recommend ovarian screening. NICE NG241 (2024) differs: for women over 35 with BRCA1, or over 40 with BRCA2, who choose to delay surgery, a familial ovarian cancer team may consider a CA125 blood test every 4 months, read by an algorithm. It does not lower risk and does not replace surgery.
 - The combined pill roughly halves ovarian cancer risk. Weigh this against breast cancer: in BRCA1 carriers, use for a year or more was linked to higher risk (HR 1.29, 95% CI 1.04 to 1.60), rising by about 3% for each extra year (Phillips 2025).
 ### Preventive drugs: guideline and newer evidence
 UKCGG guidance (2025) does not recommend preventive drugs for BRCA1, because most cancers are oestrogen receptor negative. GeNotes calls their use “less clear”. Several studies now question whether the difference between the genes is so sharp.
@@ -243,7 +243,7 @@ UKCGG guidance (2025) does not recommend preventive drugs for BRCA1, because mos
 Tamoxifen after a first breast cancer has been linked to fewer cancers in the other breast in carriers of both genes. That is secondary prevention and should not be quoted as proof for healthy carriers. BRCA-P is testing denosumab in healthy BRCA1 carriers, because RANK ligand drives the cells in which these cancers start. No results were found in December 2026.
 Exam position: give the UKCGG recommendation, then say that the evidence is developing and unproven.
 ### Men
-Breast awareness and a discussion of PSA testing with the GP. No national programme.
+Breast awareness and a discussion of PSA testing with the GP. The UK National Screening Committee left BRCA1 out of its final 2026 advice on targeted prostate screening, because the risk was judged too low for benefit to outweigh harm.
 ## G
 - Autosomal dominant, 1 in 2. Penetrance is incomplete and depends on age and sex. New variants are rare.
 - Predictive testing is for adults. Women often decide around 25, when screening starts.
@@ -275,6 +275,9 @@ Breast Cancer Now, Ovarian Cancer Action, The Eve Appeal, Prevent Breast Cancer.
 ## R
 - [UKCGG BRCA1 guideline, 2025](https://www.ukcgg.org/media/12847/ukcgg_brca1_guideline_v2pt2-2025.pdf)
 - [NHS very high risk breast screening protocol](https://www.gov.uk/government/publications/breast-screening-higher-risk-women-surveillance-protocols/tests-and-frequency-of-testing-for-women-at-very-high-risk--2)
+- [UK NSC 2026: prostate screening](https://nationalscreening.blog.gov.uk/2026/05/28/minutes-published-of-uk-nsc-march-2026-meeting/)
+- [UKCGG 2026: reduced-penetrance variants](https://www.ukcgg.org/information-education/management-of-carriers-of-variants-associated-with-reduced-penetrance-in-genes-associated-with-breastovarian-cancer/)
+- [NICE NG241: ovarian cancer risk](https://www.nice.org.uk/guidance/ng241)
 - [GeneReviews: BRCA1 and BRCA2](https://www.ncbi.nlm.nih.gov/books/NBK1247/)
 - [Kuchenbaecker 2017: cancer risks in carriers](https://doi.org/10.1001/jama.2017.7112)
 - [Gandhi 2026: mastectomy or surveillance](https://doi.org/10.1200/JCO-25-00834)
@@ -346,7 +349,7 @@ Breast cancer incidence rises to 40 to 50 and then stays level into old age, so 
 - MRI has not been clearly shown to lower deaths in BRCA2 (HR 0.87, 95% CI 0.10 to 17.25; Lubinski 2024). The study had few BRCA2 carriers, so this is lack of data, not lack of benefit.
 - Hormonal contraception was not linked to higher breast cancer risk in BRCA2 (HR 1.07, 95% CI 0.73 to 1.57; Phillips 2025).
 - Salpingo-oophorectomy once family is complete, not before 40 to 45. It was linked to lower all-cause mortality (HR 0.43, 95% CI 0.22 to 0.90; Kotsopoulos 2024). HRT is usually suitable until the natural age of menopause if there has been no breast cancer.
-- No ovarian screening.
+- No ovarian screening in UKCGG advice. NICE NG241 allows a CA125 algorithm every 4 months for women over 40 who delay surgery.
 ### Preventive drugs
 UKCGG says that these can be offered if there is no contraindication. Tamoxifen is the option before the menopause. Raloxifene or an aromatase inhibitor can be used afterwards.
 | Study | Finding | Limits |
@@ -356,7 +359,9 @@ UKCGG says that these can be offered if there is no contraindication. Tamoxifen 
 | LIBER trial 2025 | Letrozole after the menopause: HR 0.70 (0.29 to 1.66), genes combined | Too small; not significant |
 Advice rests mainly on receptor biology and trials in other high-risk women, not on proof in BRCA2 carriers. Cover clots and endometrial cancer with tamoxifen, bone loss with aromatase inhibitors, and the need to avoid pregnancy.
 ### Men
-- Yearly PSA from 40, with referral if it is over 3.0 ng/ml.
+- UKCGG (2025): yearly PSA from 40, with referral if it is over 3.0 ng/ml.
+- UK National Screening Committee (final advice, May 2026): PSA every 2 years from 45 to 61 for men with BRCA2 who also have a family history of breast, ovarian, pancreatic or prostate cancer. Ministers accepted this in June 2026, and roll-out is expected from 2027.
+- UKCGG says that it will update its guideline once the national pathway is agreed. Until then, use the UKCGG plan and say that it may change.
 - Breast awareness and prompt referral of any lump.
 ### Pancreas
 Surveillance is through research such as EUROPAC, usually when there is also a family history.
@@ -372,7 +377,7 @@ PGT-M is licensed. Discuss timing of children with surgery and drugs. Prenatal d
 ? A laboratory reports BRCA2 p.Lys3326Ter in a woman with breast cancer. Does she have a high-risk variant?
 = No. It removes only the end of the protein and has a small effect. It should not guide surgery or predictive testing. Look for another explanation.
 ? A man of 42 carries BRCA2 and is well. What do you cover?
-= Yearly PSA from 40, breast awareness, pancreatic cancer and family history, children’s 1 in 2 risk, reproductive options and cascade testing of relatives.
+= Yearly PSA from 40 (UKCGG), with a national programme from 45 to 61 expected for men who also have a family history, breast awareness, pancreatic cancer and family history, children’s 1 in 2 risk, reproductive options and cascade testing of relatives.
 ? Why is oophorectomy advised later than for BRCA1?
 = Ovarian cancer is rare before 50 in BRCA2 carriers. Waiting until 40 to 45 avoids years of early menopause with little added risk.
 ? A child of 3 has a medulloblastoma and a previous Wilms tumour. What should you do before chemotherapy?
@@ -387,6 +392,8 @@ PGT-M is licensed. Discuss timing of children with surgery and drugs. Prenatal d
 Breast Cancer Now, Ovarian Cancer Action, Prostate Cancer UK, Pancreatic Cancer UK, Fanconi Hope.
 ## R
 - [UKCGG BRCA2 guideline, 2025](https://www.ukcgg.org/media/12848/ukcgg_brca2_guideline_v2pt2-2025.pdf)
+- [UK NSC 2026: prostate screening](https://nationalscreening.blog.gov.uk/2026/05/28/minutes-published-of-uk-nsc-march-2026-meeting/)
+- [House of Commons Library 2026: prostate screening](https://commonslibrary.parliament.uk/research-briefings/cbp-12230/)
 - [GeneReviews: BRCA1 and BRCA2](https://www.ncbi.nlm.nih.gov/books/NBK1247/)
 - [Kuchenbaecker 2017: cancer risks in carriers](https://doi.org/10.1001/jama.2017.7112)
 - [Gandhi 2026: mastectomy or surveillance](https://doi.org/10.1200/JCO-25-00834)
@@ -2293,7 +2300,7 @@ Yang and colleagues studied 524 families from 21 countries.
 | Ovarian | 2.91 (1.40 to 6.04) | 5% (2 to 10%) |
 | Pancreatic | 2.37 (1.24 to 4.50) | 2 to 3% |
 | Male breast | 7.34 (1.28 to 42.18) | 1% (0.2 to 5%) |
-There was no evidence of raised prostate or bowel cancer risk. Estimates from family clinics and population studies were similar after adjustment, which strengthens the breast figure.
+There was no evidence of raised prostate or bowel cancer risk. A later study cited by the UK consensus put ovarian risk lower, at 3.2% (1.8 to 5.7%), with under 1% before 50. Estimates from family clinics and population studies were similar after adjustment, which strengthens the breast figure.
 ### Comparing the high-risk breast genes
 | Gene | Breast by 80 | Ovarian by 80 | Usual tumour |
 | BRCA1 | 72% | 44% | Triple negative |
@@ -2310,7 +2317,8 @@ Breast cancer can occur young, but incidence builds from the 40s. Some studies f
 - Preventive drugs can be discussed under NICE familial breast cancer guidance for women at high risk. Evidence specific to PALB2 is lacking.
 ### Ovary
 - No screening.
-- Consider salpingo-oophorectomy at about 50 if lifetime ovarian risk is 5% or more. Many carriers sit near that line, so family history matters.
+- UKCGG released a new PALB2 guideline in 2026. Check its ages before you advise.
+- Consider salpingo-oophorectomy at about 50 if lifetime ovarian risk is 5% or more (UK consensus 2022). NICE NG241 uses 45. Many carriers sit near that line, so family history matters.
 ### Pancreas
 Research surveillance through EUROPAC if there is a family history on the same side. Advise all carriers not to smoke.
 ### If cancer develops
@@ -2347,7 +2355,8 @@ Breast Cancer Now, Prevent Breast Cancer, Fanconi Hope.
 ## R
 - [Yang 2020: cancer risks in 524 families](https://doi.org/10.1200/JCO.19.01907)
 - [Breast Cancer Association Consortium 2021: risk genes in 113,000 women](https://doi.org/10.1056/NEJMoa1913948)
-- [UKCGG PALB2 guideline](https://www.ukcgg.org/media/12665/ukcgg_palb2_guideline_v2_31032023.pdf)
+- [UKCGG guidelines page, with the 2026 PALB2 guideline](https://www.ukcgg.org/information-education/ukcgg-leaflets-and-guidelines/)
+- [Hanson 2023: UK consensus on RAD51C, RAD51D, BRIP1 and PALB2](https://doi.org/10.1136/jmg-2022-108898)
 
 @atm-and-chek2
 ## K
@@ -2543,6 +2552,13 @@ The head is large from birth or infancy. Motor delay and low tone are common in 
 | Womb | No routine screening. Investigate abnormal bleeding quickly |
 | Brain | MRI only for symptoms |
 The European GENTURIS group published an updated guideline in July 2026. It covers breast, thyroid, womb, kidney, bowel and skin. Compare it with UKCGG advice, which the NHS follows.
+### How the international group differs (Dhawan 2025)
+| Organ | UKCGG 2024 | International 2025 |
+| Breast MRI | From 30 | From 25 |
+| Thyroid ultrasound | Yearly from 18 | From 12, every 2 to 5 years |
+| Kidney ultrasound | From 40 | From 35 to 40 |
+| Bowel | Colonoscopy at 35 to 40 | Same |
+The international group chose 25 because the youngest reported breast cancer was at 26. It advises against sirolimus-type drugs for polyps, and against routine removal of the thyroid.
 ### Surgery
 Discuss risk-reducing mastectomy case by case. It is not usually offered before 30 or after 60. There is no evidence for risk-reducing hysterectomy, although it can be discussed when surgery is needed for another reason.
 ### Children
@@ -2892,7 +2908,7 @@ Families with type 2C usually need phaeochromocytoma surveillance only. An inter
 - Endolymphatic sac tumour: early surgery can save hearing.
 - Pancreas: watch cysts. Consider surgery for neuroendocrine tumours that are large, growing fast or linked with an exon 3 variant.
 ### Belzutifan
-In a study of 61 adults, 67% of those with kidney cancer had a response at about 50 months, including 11% with complete response. Among 50 with brain or spinal haemangioblastomas, 44% responded. There was no comparison group. Anaemia and low oxygen are the key side effects.
+In a study of 61 adults, 67% of those with kidney cancer had a response at about 50 months, including 11% with complete response. Among 50 with brain or spinal haemangioblastomas, 48% responded (44% at 38 months, so responses built up with time). Among 22 with pancreatic neuroendocrine tumours, 91% responded. There was no comparison group. Anaemia and low oxygen are the key side effects.
 In England, NICE TA1011 allows use through managed access while more evidence is collected. Check the current criteria.
 ## G
 - Autosomal dominant, 1 in 2. About 20% are new.
@@ -2980,7 +2996,7 @@ Two major signs, or one major with two minor signs, make a clinical diagnosis.
 - Array if there is delay with typical signs.
 ## V
 | | PTCH1 | SUFU |
-| Medulloblastoma | Under 2 to 2.4% | About 7 to 9% in a European review; up to a third in series of Gorlin families |
+| Medulloblastoma | Under 2 to 2.4% in Gorlin families; about 0.4% in a population estimate | About 7 to 9% in a European review; up to a third in series of Gorlin families |
 | Jaw keratocysts | 75 to 90% | Rare or absent |
 | Basal cell cancer | About 80% by 50 | Fewer and later |
 | Meningioma | About 2% | 11 to 30% |
@@ -3010,10 +3026,10 @@ Head growth is fast in infancy. Medulloblastoma peaks at 1 to 2, usually of the 
 ### Surveillance
 | Target | PTCH1 | SUFU |
 | Brain | Examination and head growth every 3 to 4 months to 5; no routine MRI | MRI every 3 to 4 months to 3, then every 6 months to 5 |
-| Meningioma | Symptoms only | Consider MRI every 3 to 5 years from 30 |
-| Jaw | Every 12 to 18 months from 8 | Less often needed |
-| Skin | At least yearly from 10, more often once cancers appear | At least yearly from 10 |
-| Ovaries | Ultrasound at about 18 | Ultrasound every 3 years from 5 |
+| Meningioma | Symptoms only (the 2021 report’s summary offers MRI to both genes) | Consider MRI every 3 to 5 years from 30 |
+| Jaw | Dental check yearly from 2; jaw image every 1 to 2 years from 8 | Not needed |
+| Skin | At least yearly from 10, more often once cancers appear | At least yearly from 20 |
+| Ovaries | Ultrasound once at about 18 | Ultrasound every 3 years; the report gives both 5 and 10 as the starting age |
 | Heart | Echocardiogram in infancy | Echocardiogram in infancy |
 European guidance (2021 and 2022) differs in detail. Agree a plan with dermatology, dental and paediatric cancer teams.
 ### Treatment
@@ -10740,6 +10756,9 @@ Test a person with cancer who scores 3 or more. At least one point must come fro
 | Two or more pilomatricomas | 2 |
 | Several developmental vein anomalies on brain MRI | 2 |
 | Lynch syndrome in a first- or second-degree relative | 2 |
+| Lynch-type cancer under 60 in a first-, second- or third-degree relative | 1 |
+| Brother or sister with any childhood cancer | 1 |
+| One pilomatricoma, absent corpus callosum, or low IgG2, IgG4 or IgA | 1 each |
 | Related parents | 1 |
 This is a short version. Use the full published table in clinic.
 ### Without cancer
@@ -10876,7 +10895,7 @@ A 2026 international study of 679 people found that duodenal adenomas were about
 | Duodenal cancer by 70 | 0.6% |
 In the 2026 study, 13% had duodenal adenomas at the first endoscopy (median age 53). At least 4 of 5 duodenal cancers were in the third or fourth part, which routine tests may not reach.
 ### One copy
-A 2026 UK study found a 1.4-fold bowel cancer risk. If the population lifetime risk is about 6%, this gives about 8%. That does not reach the level for extra colonoscopy.
+A 2026 UK study found a 1.4-fold bowel cancer risk. The tumours carried more of signature SBS18, a milder mark of oxygen damage than the SBS36 seen with two faulty copies. Other cancers were not clearly more common. If the population lifetime risk is about 6%, this gives about 8%. That does not reach the level for extra colonoscopy.
 ### Family sums
 - Sibling: 1 in 4 for two copies, 1 in 2 for one.
 - Child, partner untested: 1/50 × 1/2 = 1 in 100.
@@ -10995,7 +11014,7 @@ Some studies link truncating variants to earlier polyps and more surgery than mi
 | Source | Result |
 | Older pooled families | Any cancer by 70: 37 to over 80% |
 | French network 2026, 161 people, corrected for how families were found | By 70: 18% in men, 37% in women |
-The French study found breast, lung and cervical cancer most often. The small bowel had the highest relative risk. Pancreatic risk was raised about 12-fold at 50, much lower than the 100-fold once quoted. Lung cancer was unexpectedly high. Small numbers mean wide uncertainty.
+The French study found breast, lung and cervical cancer most often. The small bowel had the highest relative risk. Pancreatic risk was raised about 12-fold at 50, much lower than the 100-fold once quoted. Lung cancer was unexpectedly high. Small numbers mean wide uncertainty, and a correction to the paper was issued in July 2026, so check it before you quote exact figures.
 ### Other figures
 | Outcome | Chance, about |
 | Intussusception by 20 | 50% |
@@ -11450,7 +11469,7 @@ A clinical diagnosis without a variant needs one major or two minor points.
 | Point | Detail |
 | Major | More than five fibrofolliculomas or trichodiscomas, one proven by biopsy, adult onset |
 | Minor | Several basal lung cysts on both sides without other cause |
-| Minor | Kidney cancer that is early, multiple or on both sides |
+| Minor | Kidney cancer that is early (under 50), multiple, on both sides, or of mixed chromophobe and oncocytic type |
 | Minor | First-degree relative with BHD |
 A pathogenic FLCN variant confirms it.
 ## I
@@ -11716,7 +11735,7 @@ Usually not needed. Note scars, height and weight, since weight affects surgery 
 | RAD51D | 13% (7 to 23%) | 20% (14 to 28%) |
 | BRIP1 | 6% | Near average |
 | BRCA1, for contrast | 40 to 60% | 65 to 80% |
-Family history matters. For a woman with RAD51D and two close relatives with ovarian cancer, risk by 80 may reach about 35 to 40%.
+Family history matters. With two first-degree relatives with ovarian cancer, ovarian risk by 80 may reach 32 to 36%. With two first-degree relatives with breast cancer, breast risk may reach 44 to 46%.
 ## X
 ### By age
 | Age | Ovarian risk, RAD51C or RAD51D |
@@ -11745,6 +11764,7 @@ Ovarian cancer in carriers usually occurs after 50, at a similar age to the gene
 | RAD51C, RAD51D | Consider from about 50 if lifetime risk is 5% or more |
 | BRIP1 | Consider from about 50 |
 | Strong family history | Individual assessment for earlier surgery, usually not before 45 |
+| NICE NG241 | Uses 45 for all three genes, if lifetime risk is 5% or more |
 Aim to recontact women near 50 to discuss it. After surgery before the natural menopause, offer hormone replacement unless there is a reason not to. Tube removal first, with ovaries later, is being studied in the PROTECTOR trial and is not standard care.
 ### Breast
 - RAD51C and RAD51D: screening by CanRisk category, under NICE and local pathways.
@@ -11754,7 +11774,7 @@ Aim to recontact women near 50 to discuss it. After surgery before the natural m
 ### Treatment
 A pathogenic variant may support PARP inhibitor use after ovarian cancer, by current licence and NHS criteria.
 ### No ovarian screening
-Trials have not shown that CA125 and ultrasound save lives in this group. Teach symptoms instead.
+Trials have not shown that CA125 and ultrasound save lives in this group. NICE NG241 lets a specialist team consider a CA125 algorithm every 4 months for women over 45 who delay surgery. Teach symptoms instead.
 ## G
 - Autosomal dominant with moderate penetrance: 1 in 2 to inherit.
 - Predictive testing from 18, though little changes before 30 to 40. Explain this so that women can choose timing.
@@ -11867,7 +11887,7 @@ Early foci can be present in the teens and lie still for many years. Average age
 | Yearly expert endoscopy | For those who defer or decline, have CTNNA1, or have no family stomach cancer |
 | pT1a on biopsy | No longer an automatic reason for surgery, in some expert centres. Discuss at a specialist MDT |
 | Deeper cancer or a worrying lesion | Prompt surgery |
-The share of carriers who choose surgery has fallen over 25 years.
+The share of carriers who had surgery fell from 83% to 68% over 25 years in pooled studies, although the trend was not statistically clear.
 ### Life after gastrectomy
 Weight loss of 15 to 20%, small frequent meals, dumping (faintness after sugar), reflux, tiredness, lifelong B12, iron, calcium and vitamin D. Death from planned surgery is under 1 to 2% in expert hands. Some regret or low mood follows: arrange dietitian and psychology support before and after.
 ### Breast
