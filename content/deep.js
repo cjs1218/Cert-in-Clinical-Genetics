@@ -2663,14 +2663,14 @@ PTEN UK and Ireland.
 - Variant type does not predict outcome.
 - Offer predictive testing in childhood, because blood tests start then.
 ## B
-MEN1 affects about 1 in 30,000 people. It is found in 1 to 18% of people with primary hyperparathyroidism in published series, more often if they are under 30 or have several glands involved. It is also found in about a quarter to a third of people with gastrinoma.
+MEN1 affects about 1 in 30,000 people [@?]. It is found in 1 to 18% of people with primary hyperparathyroidism in published series, more often if they are under 30 or have several glands involved. It is also found in 16 to 38% of people with gastrinoma, and under 3% of those with pituitary tumours [@Thakker 2014].
 ## T
 ### Mechanism
 MEN1 on 11q13 encodes menin, a scaffold protein that helps to control gene activity by modifying chromatin. It acts as a tumour suppressor in endocrine tissue. Tumours show loss of the second copy. In some leukaemias, menin does the opposite and supports growth, which is why menin inhibitors exist.
 ### Variants
 - Over 1,000 variants are spread through the gene. Most are truncating.
 - Large deletions occur in a few per cent, so dosage analysis is needed.
-- About 5 to 10% of typical families have no variant found.
+- About 5 to 10% of affected people have no variant found in the coding region [@Thakker 2014].
 - Similar pictures arise from CDKN1B (MEN4), CDC73, CASR and AIP, or by chance.
 ## H
 - Hypercalcaemia: renal calculi, polydipsia, constipation, fatigue, depression, fractures.
@@ -2696,15 +2696,15 @@ A person with one tumour and a relative with an unrelated common tumour can look
 There is no reliable link between genotype and phenotype. Some families have mainly hypercalcaemia, and a few founder families have more pituitary disease. Two people with the same variant can have quite different courses. All carriers need full surveillance.
 ## X
 | Feature | Approximate frequency |
-| Hyperparathyroidism | Over 95% by 50 |
-| Any pancreatic or duodenal tumour | 30 to 80% |
-| Gastrinoma | About 40% |
-| Non-functioning pancreatic tumour | About a third by 50; over half on endoscopic ultrasound |
-| Insulinoma | About 10% |
-| Pituitary adenoma | 15 to 55% |
-| Adrenal lesion | 20 to 40%, mostly benign |
-| Thymic, lung or stomach carcinoid | 3 to 10% |
-| Female breast cancer | About 2 to 3 times the usual risk |
+| Hyperparathyroidism | About 95% [@Thakker 2014]; nearly all by 50 [@GeneReviews] |
+| Any pancreatic or duodenal tumour | About 40% clinically [@Thakker 2014]; up to 80% with imaging and at autopsy [@?] |
+| Gastrinoma | About 40% [@GeneReviews] |
+| Non-functioning pancreatic tumour | About a third by 50; over half on endoscopic ultrasound [@GeneReviews] |
+| Insulinoma | About 10% [@?] |
+| Pituitary adenoma | 15 to 55% [@GeneReviews]; about 30% [@Thakker 2014] |
+| Adrenal lesion | 20 to 40%, mostly benign [@?] |
+| Thymic, lung or stomach carcinoid | 3 to 10% [@GeneReviews] |
+| Female breast cancer | 2.83 times the usual risk, in 190 women with MEN1 [@Dreijerink 2014] |
 ### Worked example
 A man aged 50 has an affected mother. The family variant is not known. His calcium has always been normal. If 95% of carriers have hypercalcaemia by 50, his risk is (0.5 × 0.05) ÷ (0.5 × 0.05 + 0.5) = about 5%. This helps only when the test is not available. A variant test is far better.
 ## D
@@ -2771,7 +2771,10 @@ AMEND.
 - [Thakker 2012: Endocrine Society guideline](https://doi.org/10.1210/jc.2012-1230)
 - [AACR 2025: surveillance in children](https://doi.org/10.1158/1078-0432.ccr-24-3860)
 - [GeneReviews: MEN1](https://www.ncbi.nlm.nih.gov/books/NBK1538/)
-
+- [Thakker 2014: MEN1 and MEN4 review](https://doi.org/10.1016/j.mce.2013.08.002)
+- [Dreijerink 2014: breast cancer in MEN1](https://doi.org/10.1056/NEJMc1406028)
+## F
+2026-12-28
 @multiple-endocrine-neoplasia-type-2
 ## K
 - Activating RET variants cause medullary thyroid cancer (MTC), phaeochromocytoma and parathyroid disease.
@@ -2780,7 +2783,7 @@ AMEND.
 - Exclude phaeochromocytoma before any operation, anaesthetic or birth.
 - Loss of RET function causes Hirschsprung disease, the opposite mechanism.
 ## B
-About 1 in 30,000 to 35,000 people are affected. MEN2A makes up about 95% and now includes familial MTC. MEN2B is about 5% and more severe. Up to 30% of MTC is inherited. RET variants are found in about 6 to 7% of people with apparently sporadic MTC.
+About 1 in 30,000 people are affected [@Marini 2006]. MEN2A makes up about 95% and now includes familial MTC. MEN2B is about 5% and more severe [@Marini 2006]. Germline RET variants explain 20 to 30% of all MTC, and 6 to 7% of apparently sporadic MTC [@GeneReviews].
 ## T
 ### Mechanism
 RET on 10q11.2 is a receptor tyrosine kinase active in cells from the neural crest. Its normal partners are the GDNF growth factors.
@@ -2824,12 +2827,12 @@ Do not label a small family as familial MTC. Phaeochromocytoma may simply not ha
 p.Val804Met is common in the population and has low penetrance. When it is found by chance, without a family history, risk is much lower than older tables suggest.
 ## X
 | Feature | MEN2A | MEN2B |
-| MTC | About 95% | Nearly 100% |
-| Phaeochromocytoma | About half with codon 634; 10 to 30% with others | About half |
-| Parathyroid disease | 20 to 30% with codon 634 | Under 1% |
+| MTC [@GeneReviews] | About 95% | Nearly 100% |
+| Phaeochromocytoma | About half with codon 634 [@GeneReviews]; 10 to 30% with others [@?] | About half [@GeneReviews] |
+| Parathyroid disease [@GeneReviews][@Marini 2006] | 20 to 30%, mainly with codon 634 | Under 1% |
 | Neuromas and typical face | No | Nearly all |
 ### De novo variants
-About 5% of MEN2A and 75% of MEN2B are de novo. New p.Met918Thr variants almost always arise on the father’s copy and rise with his age. A selective advantage in sperm stem cells explains this, as in achondroplasia and Noonan syndrome.
+About 5% of MEN2A and 75% of MEN2B are de novo [@?]. New p.Met918Thr variants almost always arise on the father’s copy and rise with his age. A selective advantage in sperm stem cells explains this, as in achondroplasia and Noonan syndrome.
 ## D
 - Sporadic MTC: tumour often has an acquired RET or RAS variant.
 - Phaeochromocytoma: von Hippel-Lindau syndrome, SDHx disease, neurofibromatosis type 1, MAX and TMEM127.
@@ -2849,7 +2852,7 @@ C-cell overgrowth comes first, then MTC, then nodal metastasis. With codon 918, 
 ### After thyroidectomy
 Levothyroxine for life, with calcium checks early on. Radioiodine has no role, because C cells do not take up iodine. Children need an experienced surgeon, because damage to the parathyroids or voice nerve lasts for life.
 ### Advanced disease
-RET inhibitors have changed treatment. In a trial of 291 people with advanced RET-mutant MTC, selpercatinib cut the risk of progression or death by about 72% compared with older drugs (hazard ratio 0.28), with fewer people stopping because of side effects.
+RET inhibitors have changed treatment. In a trial of 291 people with advanced RET-mutant MTC, selpercatinib cut the risk of progression or death by about 72% compared with older drugs (hazard ratio 0.28, 95% CI 0.16 to 0.48) [@Hadoux 2023], with fewer people stopping because of side effects.
 ## G
 - Autosomal dominant, 1 in 2.
 - MEN2B: test as early as possible after birth. MEN2A: test before 5, or in infancy for codon 634.
@@ -2884,7 +2887,9 @@ AMEND, British Thyroid Foundation.
 - [Hadoux 2023: selpercatinib in RET-mutant MTC](https://doi.org/10.1056/NEJMoa2309719)
 - [AACR 2025: surveillance in children](https://doi.org/10.1158/1078-0432.ccr-24-3860)
 - [GeneReviews: MEN2](https://www.ncbi.nlm.nih.gov/books/NBK1257/)
-
+- [Marini 2006: MEN2 review](https://doi.org/10.1186/1750-1172-1-45)
+## F
+2026-12-28
 @von-hippel-lindau-syndrome
 ## K
 - Loss of VHL stabilises hypoxia-inducible factor (HIF). Cells act as if short of oxygen.
@@ -2893,13 +2898,13 @@ AMEND, British Thyroid Foundation.
 - Lifelong surveillance starts with ophthalmic surveillance by 5.
 - Operate on renal tumours near 3 cm, sparing the kidney.
 ## B
-Incidence is about 1 in 36,000. Penetrance is over 90% by 65. Renal cancer and brain tumours were the main causes of death, but surveillance has improved survival. Belzutifan, a HIF-2α inhibitor, is the first drug aimed at the cause.
+Incidence is about 1 in 36,000 [@GeneReviews]. In a UK series of 152 people, 97% had presented by 60 [@Maher 1990]. About 20% have a de novo variant [@GeneReviews]. Renal cancer and brain tumours were the main causes of death, but surveillance has improved survival. Belzutifan, a HIF-2α inhibitor, is the first drug aimed at the cause.
 ## T
 ### Mechanism
 In normal oxygen, HIF-α is tagged with hydroxyl groups. The VHL protein then marks it for destruction. Without VHL, HIF-2α builds up and switches on VEGF, erythropoietin and other growth signals. This explains the blood-filled tumours, raised red cell count and clear cell renal cancer.
 VHL is a classic two-hit tumour suppressor on 3p25. The second copy is lost in each tumour. The same gene is lost in most sporadic clear cell renal cancers.
 ### Variants
-- About 70% are found by sequencing and 30% are deletions, so dosage analysis is essential.
+- Sequencing finds about 85% and dosage analysis about 10%, so both are needed. About 5% of people with a clinical diagnosis have no variant found [@GeneReviews].
 - Mosaicism accounts for some people with no family history.
 - Two copies of p.Arg200Trp cause Chuvash polycythaemia, a recessive condition with too many red cells, thromboses and pulmonary hypertension, but no typical tumours.
 ## H
@@ -2919,7 +2924,7 @@ Typical tumours: retinal or central nervous system haemangioblastoma, clear cell
 ## I
 - R225: VHL sequencing and dosage. R224 covers inherited renal cancer, and R223 phaeochromocytoma.
 - At diagnosis: ophthalmic examination, metanephrines, MRI of brain, spine and abdomen, and a hearing test.
-- Test anyone with a haemangioblastoma. About 1 in 4 people with a cerebellar haemangioblastoma have VHL, more if young.
+- Test anyone with a haemangioblastoma. About 1 in 4 people with a cerebellar haemangioblastoma have VHL [@?], more if young.
 - Negative blood test with typical disease: test tumour or another tissue for mosaicism.
 ## V
 | Type | Phaeochromocytoma | Renal cancer | Usual variant |
@@ -2931,13 +2936,13 @@ Typical tumours: retinal or central nervous system haemangioblastoma, clear cell
 Use these types to understand mechanism. They guide, but do not replace, surveillance. Families can change type as new tumours appear.
 ## X
 | Lesion | Lifetime frequency | Mean age |
-| Retinal haemangioblastoma | 25 to 70% | About 25 |
-| Cerebellar | 44 to 72% | About 33 |
-| Spinal | 13 to 50% | About 33 |
-| Clear cell renal cancer | 25 to 70% by 60 | About 39 |
-| Phaeochromocytoma | 10 to 20% | About 30 |
-| Pancreatic cysts or tumours | 35 to 70%; neuroendocrine in 5 to 17% | About 36 |
-| Endolymphatic sac tumour | 10 to 16% | About 22 |
+| Retinal haemangioblastoma | 70% [@GeneReviews][@Maher 1990] | About 25 |
+| Cerebellar haemangioblastoma | 84% by 60 [@Maher 1990]; 44 to 72% in other series [@?] | 29 [@Maher 1990] |
+| Spinal haemangioblastoma | 13% [@Maher 1990]; up to 50% in other series [@?] | About 33 |
+| Clear cell renal cancer | About 70% by 60 [@GeneReviews][@Maher 1990] | 44 [@Maher 1990] |
+| Phaeochromocytoma | 7% [@Maher 1990]; 10 to 20% in other series [@?] | About 30 |
+| Pancreatic cysts or tumours | Cysts 35 to 70% [@?]; neuroendocrine tumour 5 to 17% [@GeneReviews] | About 36 |
+| Endolymphatic sac tumour | 10 to 16% [@GeneReviews] | About 22 |
 ### Worked example
 A man of 60 has an affected parent and no signs on full screening. The family variant is unknown. If 90% of carriers have signs by 60, his risk is (0.5 × 0.1) ÷ (0.5 × 0.1 + 0.5) = about 9%.
 ## D
@@ -2964,7 +2969,7 @@ Families with type 2C usually need phaeochromocytoma surveillance only. An inter
 - Endolymphatic sac tumour: early surgery can save hearing.
 - Pancreas: watch cysts. Consider surgery for neuroendocrine tumours that are large, growing fast or linked with an exon 3 variant.
 ### Belzutifan
-In a study of 61 adults, 67% of those with renal cancer had a response at about 50 months, including 11% with complete response. Among 50 with brain or spinal haemangioblastomas, 48% responded (44% at 38 months, so responses built up with time). Among 22 with pancreatic neuroendocrine tumours, 91% responded. There was no comparison group. Anaemia and hypoxia are the key side effects.
+In a study of 61 adults, 67% of those with renal cancer had a response at about 50 months, including 11% with complete response [@Srinivasan 2025]. Among 50 with brain or spinal haemangioblastomas, 48% responded (44% at 38 months [@Iliopoulos 2024], so responses built up with time). Among 22 with pancreatic neuroendocrine tumours, 91% responded. There was no comparison group. Anaemia and hypoxia are the key side effects.
 In England, NICE TA1011 allows use through managed access while more evidence is collected. Check the current criteria.
 ## G
 - Autosomal dominant, 1 in 2. About 20% are de novo.
@@ -3002,7 +3007,9 @@ VHL UK/Ireland.
 - [Iliopoulos 2024: belzutifan for haemangioblastomas](https://doi.org/10.1016/S1470-2045%2824%2900389-9)
 - [NICE TA1011: belzutifan](https://www.nice.org.uk/guidance/ta1011)
 - [GeneReviews: von Hippel-Lindau syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1463/)
-
+- [Maher 1990: natural history in 152 people](https://doi.org/10.1093/qjmed/77.2.1151)
+## F
+2026-12-28
 @gorlin-syndrome
 ## K
 - Also called basal cell naevus syndrome. PTCH1 causes most cases and SUFU a minority.
@@ -10778,9 +10785,9 @@ It is very rare: about 1 in a million children where parents are unrelated, and 
 ### No repair anywhere
 In Lynch syndrome one copy still works, until a tumour loses it. Here neither copy works, so every cell collects errors from the start. Later faults in POLE or POLD1 inside a tumour remove proofreading as well. The result is an extreme number of mutations.
 | Gene | Share, about |
-| PMS2 | 60 to 65% |
-| MSH6 | 20 to 26% |
-| MLH1 or MSH2 | 8 to 22%, by series |
+| PMS2 [@Vasen 2026] | 58 to 65% |
+| MSH6 [@Vasen 2026] | 20 to 26% |
+| MLH1 or MSH2 [@Vasen 2026] | 8 to 22%, by series |
 MLH1 and MSH2 cases tend to have cancer earlier.
 ### Why cutaneous signs?
 NF1 is a large gene that is easily hit. Early errors in single skin cells cause café-au-lait macules.
@@ -10822,7 +10829,7 @@ Consider testing a child who has NF1-like signs, no NF1 or SPRED1 variant, and a
 ## I
 - Immunohistochemistry: protein is missing in tumour and normal cells. In most tumours normal cells stain, so the laboratory must comment on this.
 - R210 with a method that separates PMS2 from its pseudogene.
-- Blood tests for microsatellite instability in normal cells. New sequencing assays report over 99% accuracy.
+- Blood tests for microsatellite instability in normal cells. New sequencing assays report over 99% sensitivity and specificity [@Vasen 2026].
 - Do not rely on usual tumour MSI tests: brain tumours can look stable.
 - Test parents to show that the variants are on opposite copies.
 - Avoid a “likely” label. European guidance asks for a firm answer.
@@ -10834,16 +10841,16 @@ Hypomorphic variants (some repair left) cause disease in adults, with colorectal
 ## X
 ### Tumours in 201 patients
 | Site | Share | Median age |
-| Brain | 51% | 9.7 years |
-| Bowel and bowel | 22% | 20 years; colorectal cancer 16 |
-| Blood | 18% | 9.7 years |
-| Other | 9% | Later |
+| Brain [@Vasen 2026] | 51% | 9.7 years |
+| Small bowel, colon and rectum [@Vasen 2026] | 22% | 20 years; colorectal cancer 16 |
+| Haematological [@Vasen 2026] | 18% | 9.7 years |
+| Other [@Vasen 2026] | 9% | Later |
 ### Family sums
 - Sibling: 1 in 4. A well sibling has a 2 in 3 chance of Lynch syndrome.
-- Person with PMS2 Lynch syndrome, unrelated partner: partner’s chance is about 1 in 714. Risk to a child is 1/714 × 1/4, about 1 in 2,900.
+- Person with PMS2 Lynch syndrome, unrelated partner: partner’s chance is about 1 in 714 [@GeneReviews]. Risk to a child is 1/714 × 1/4, about 1 in 2,900.
 - If the partner is a first cousin on the side with the variant: the partner’s chance is up to 1 in 4 (1 in 8 if it is not known which grandparent’s side), so the risk is 1 in 16 to 1 in 32.
 ### Survival
-In one international study, 79% with full surveillance were alive at 4 years, against 15% without. Families who chose surveillance may have differed in other ways.
+In one international study, 79% with full surveillance were alive at 4 years, against 15% without [@Vasen 2026]. Families who chose surveillance may have differed in other ways.
 ## D
 - NF1: usually has Lisch nodules and neurofibromas by teens.
 - Legius syndrome (SPRED1): patches only, no tumours.
@@ -10867,7 +10874,7 @@ US groups start several of these earlier.
 ### Treatment
 - Contact the national or international expert group at diagnosis.
 - Temozolomide: tumours resist it, and it may add mutations.
-- Checkpoint inhibitors: in 38 people, 64% of brain tumours and all other solid tumours responded, but no haematological malignancies. Results in a small French series of high-grade glioma were poor.
+- Checkpoint inhibitors: in 38 people, 64% of brain tumours and all other solid tumours responded, but none of the three haematological malignancies did [@Vasen 2026]. Results in a small French series of high-grade glioma were poor.
 - Watch for swelling at the start of treatment (flare), which can look like growth.
 - Aspirin is discussed, but has not been proven here.
 ## G
@@ -10899,7 +10906,8 @@ European C4CMMRD network, Lynch Syndrome UK, Children’s Cancer and Leukaemia G
 ## R
 - [Vasen 2026: care networks, criteria and outcomes](https://doi.org/10.1007/s10689-026-00584-x)
 - [GeneReviews: Lynch syndrome and biallelic disease](https://www.ncbi.nlm.nih.gov/books/NBK1211/)
-
+## F
+2026-12-28
 @mutyh-associated-polyposis
 ## K
 - Recessive adenomatous polyposis. Parents are usually well.
@@ -11027,14 +11035,14 @@ Colorectal cancer UK, The Polyposis Registry at St Mark’s.
 - Cancer risk is raised, but newer corrected figures are lower than the classic ones.
 - Look for precocious puberty and large testes in boys.
 ## B
-About 1 in 50,000 to 200,000. About a quarter are new in the family. It affects all ancestries and both sexes equally.
+Prevalence estimates vary widely: 1 in 8,300 to 1 in 29,000 in the UK guideline [@Monahan 2020], and 1 in 50,000 to 200,000 in other sources [@?]. About a quarter are new in the family [@?]. It affects all ancestries and both sexes equally.
 ## T
 ### The master switch for energy
 STK11 makes LKB1, an enzyme that turns on AMPK when a cell lacks energy. This calms mTOR and holds cell shape. Loss lets glands and smooth muscle grow together into branching polyps.
 | STK11 change | Share, about |
-| Small variants | 65 to 70% |
-| Exon or whole-gene deletion | 25 to 30% |
-| None found | Under 10% |
+| Small variants [@?] | 65 to 70% |
+| Exon or whole-gene deletion [@?] | 25 to 30% |
+| None found [@?] | Under 10% |
 Polyps themselves rarely turn cancerous. Cancer seems to arise mostly from other tissue. A 2026 study found that cancer rates did not follow polyp numbers.
 ## H
 - Cramping abdominal pain, vomiting, black stool, fatigue.
@@ -11071,16 +11079,16 @@ Some studies link truncating variants to earlier polyps and more surgery than mi
 ## X
 ### Cancer figures, old and new
 | Source | Result |
-| Older pooled families | Any cancer by 70: 37 to over 80% |
-| French network 2026, 161 people, corrected for how families were found | By 70: 18% in men, 37% in women |
-The French study found breast, lung and cervical cancer most often. The small bowel had the highest relative risk. Pancreatic risk was raised about 12-fold at 50, much lower than the 100-fold once quoted. Lung cancer was unexpectedly high. Small numbers mean wide uncertainty, and a correction to the paper was issued in July 2026, so check it before you quote exact figures.
+| Pooled families, 419 people (Hearle 2006) | Any cancer by 70: 85%. Stomach, bowel or pancreas by 60: 33%. Breast in women by 60: 31% |
+| French network 2026, 161 people [@Rémond 2026], corrected for how families were found | By 70: 18% in men, 37% in women |
+The French study found breast, lung and cervical cancer most often. The small bowel had the highest relative risk. Pancreatic risk was raised about 12-fold at 50, much lower than earlier reports [@Rémond 2026]. Lung cancer was unexpectedly high. Small numbers mean wide uncertainty, and a correction to the paper was issued in July 2026, so check it before you quote exact figures.
 ### Other figures
 | Outcome | Chance, about |
-| Intussusception by 20 | 50% |
-| Laparotomy by 18, without surveillance | 30% |
+| Intussusception by 20 | 50% [@van Lier 2011]; 50 to 68% in childhood in the UK guideline [@Monahan 2020] |
+| Laparotomy by 18, without surveillance | 30% [@?] |
 | Ovarian sex cord tumour | Many women, small and benign |
 ### Inheritance
-Child 1 in 2. If a parent has no signs and no variant, sibling risk is about 1% or less.
+Child 1 in 2. If a parent has no signs and no variant, sibling risk is about 1% or less [@?].
 ## D
 - Laugier-Hunziker syndrome: adult onset, nail bands, no polyps.
 - Carney complex (PRKAR1A): lentigines of the lips, heart myxoma, skin myxoma.
@@ -11137,7 +11145,11 @@ The Polyposis Registry at St Mark’s, PJS support groups.
 ## R
 - [Rémond 2026: corrected cancer risks](https://doi.org/10.1038/s41431-026-02116-8)
 - [GeneReviews: Peutz-Jeghers syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1266/)
-
+- [Monahan 2020: BSG, ACPGBI and UKCGG colorectal cancer guideline](https://doi.org/10.1136/gutjnl-2019-319915)
+- [Hearle 2006: cancers in 419 people](https://doi.org/10.1158/1078-0432.CCR-06-0083)
+- [van Lier 2011: intussusception risk](https://doi.org/10.1038/ajg.2010.473)
+## F
+2026-12-28
 @juvenile-polyposis
 ## K
 - “Juvenile” names the polyp type, not the patient’s age.
@@ -11146,7 +11158,7 @@ The Polyposis Registry at St Mark’s, PJS support groups.
 - SMAD4 also causes HHT: look for vessel malformations in the lung and brain.
 - SMAD4 carries gastric polyps and cancer.
 ## B
-About 1 in 100,000. Between a quarter and a half are de novo in the family. A single juvenile polyp is found in up to 2% of children.
+Incidence is 1 in 16,000 to 1 in 100,000 [@GeneReviews: juvenile]. About a quarter have no family history [@GeneReviews: juvenile]. A single juvenile polyp is found in up to 2% of children [@?].
 ## T
 ### Growth brakes
 BMP and TGF-beta signals tell enterocytes to stop dividing. BMPR1A is the receptor. SMAD4 carries the message to the nucleus. Vessel lining also uses SMAD4, which explains HHT.
@@ -11192,16 +11204,16 @@ Exclude PTEN syndrome and other causes first.
 Missense variants in a hot spot at SMAD4 p.Ile500 cause Myhre syndrome: joint stiffness, short stature, deafness. It is a different condition, with gain of function.
 ## X
 | Outcome | Figure, about |
-| Variant found in people who meet criteria | 40 to 60% |
-| Colorectal cancer over a lifetime | 40 to 70% in older series |
-| Gastric cancer with SMAD4 | 10 to 30% |
-| HHT signs with SMAD4 | 75% or more |
-| Aortic enlargement with SMAD4 | Up to about a third |
+| Variant found in people who meet criteria | BMPR1A 20 to 25%, SMAD4 about 20% [@GeneReviews: juvenile] |
+| Colorectal cancer over a lifetime | 38 to 68%, mean age 44; likely an overestimate [@UKCGG SMAD4][@Monahan 2020] |
+| Gastric cancer with SMAD4 | Up to 30% if there is gastric polyposis [@UKCGG SMAD4]; 21% of those with gastric polyps [@GeneReviews: juvenile] |
+| HHT signs with SMAD4 | Up to 76% [@UKCGG SMAD4] |
+| Aortopathy with SMAD4 | About 38% [@UKCGG SMAD4] |
 Older series lacked modern polyp removal, so present risk is probably lower.
 ### Talking about numbers
 Give the gene first, as risk differs. For BMPR1A, speak mainly about the bowel. For SMAD4, cover bowel, stomach and vessels in turn. A person may have severe vessel disease with few polyps, or the reverse, even within one family.
 ### Inheritance
-Child 1 in 2. If parents test negative by gene test and endoscopy, siblings have about a 1% risk.
+Child 1 in 2. If parents test negative by gene test and endoscopy, siblings have about a 1% risk [@?].
 ## D
 - Solitary juvenile polyp.
 - PTEN syndrome: mixed polyps, thyroid and breast disease.
@@ -11261,7 +11273,11 @@ The Polyposis Registry at St Mark’s, HHT UK.
 ## R
 - [GeneReviews: juvenile polyposis](https://www.ncbi.nlm.nih.gov/books/NBK1469/)
 - [GeneReviews: hereditary haemorrhagic telangiectasia](https://www.ncbi.nlm.nih.gov/books/NBK1351/)
-
+- [Monahan 2020: BSG, ACPGBI and UKCGG colorectal cancer guideline](https://doi.org/10.1136/gutjnl-2019-319915)
+- [UKCGG SMAD4 guideline, 2023](https://www.ukcgg.org/media/12643/ukcgg_smad4_guideline_v1_15092023.pdf)
+- [UKCGG BMPR1A guideline, 2023](https://www.ukcgg.org/media/12644/ukcgg_bmpr1a_guideline_v1_15092023.pdf)
+## F
+2026-12-28
 @hereditary-paraganglioma-sdhx
 ## K
 - Offer genetic testing to everyone with a phaeochromocytoma or paraganglioma who meets R223: about 1 in 3 have an inherited cause.
@@ -11270,7 +11286,7 @@ The Polyposis Registry at St Mark’s, HHT UK.
 - Block hormones with alpha blockers before any procedure.
 - Never biopsy a tumour before checking hormones.
 ## B
-These tumours affect about 3 to 8 people per million each year. Population data suggest that SDHx variants are carried by far more people than ever have a tumour.
+These tumours affect about 3 to 8 people per million each year [@?]. Population data suggest that SDHx variants are carried by far more people than ever have a tumour.
 ## T
 ### Metabolism as a cancer cause
 The SDH enzyme sits in mitochondria. When it fails, succinate builds up. Succinate blocks enzymes that sense oxygen and clean DNA of methyl marks. The cell acts as if starved of oxygen, and makes growth signals and vessels.
@@ -11301,7 +11317,7 @@ SDHD and SDHAF2 cause tumours almost only after inheritance from the father. The
 - Exclude NF1 by examination.
 ## V
 | Gene | Main site | Spread |
-| SDHB | Abdomen, pelvis, chest | 25 to 40% of those with tumours |
+| SDHB | Abdomen, pelvis, chest | 25 to 40% of those with tumours [@?]. In relatives who carry SDHB, 4% by 60 [@Andrews 2018] |
 | SDHD | Neck, often several | Under 10% |
 | SDHC | Neck, chest | Low |
 | SDHA | Any; also GIST | Raised in those with tumours |
@@ -11310,14 +11326,14 @@ SDH-lacking GIST occurs in the stomach of young people and does not respond to i
 ## X
 ### Penetrance in relatives
 | Gene | Tumour by 60 to 80, about |
-| SDHB | 20 to 30% |
-| SDHD from father | 40 to 50%, higher in older family studies |
-| SDHD from mother | 5% or less |
-| SDHC | 10 to 25% |
-| SDHA | About 2% in population estimates, up to 10 to 13% in some relative studies |
-| Renal cancer with SDHB | About 5% |
+| SDHB | 22% by 60 (95% CI 15 to 28) [@UKCGG SDHB][@Andrews 2018] |
+| SDHD from father | 43% by 60 (25 to 57) [@UKCGG SDHD][@Andrews 2018]; higher in older family studies |
+| SDHD from mother | 5% or less [@UKCGG SDHD] |
+| SDHC | About 25% by 60; clinic experience suggests less [@UKCGG SDHC] |
+| SDHA | About 2% in population estimates, 10 to 13% in relatives [@UKCGG SDHA][@Hanson 2023] |
+| Renal cancer with SDHB | About 5% by 60 [@UKCGG SDHB][@Andrews 2018] |
 ### SDHA, 2026
-In a US clinic, 106 people with SDHA variants had up to 10 years of screening. No new SDHA tumour was found. Yet 47% of tumours in affected people behaved aggressively. So most need little screening, but tumours need respect.
+In a US clinic, 106 people with SDHA variants had up to 10 years of screening. No new SDHA tumour was found. Yet 47% of tumours in affected people behaved aggressively [@Ellis 2026]. So most need little screening, but tumours need respect.
 ### Worked sum
 A woman has SDHD from her father. Her child has a 1 in 2 chance of the variant, but a tumour risk of only about 0.5 × 5% = 2.5% at most. Her son’s children would again be at full risk.
 ## D
@@ -11379,7 +11395,13 @@ AMEND, Pheo Para Alliance, GIST/PAWS-GIST Cancer UK.
 - [Ellis 2026: SDHA surveillance results](https://doi.org/10.1530/EO-26-0048)
 - [NICE NG256: kidney cancer](https://www.nice.org.uk/guidance/ng256)
 - [GeneReviews: hereditary paraganglioma](https://www.ncbi.nlm.nih.gov/books/NBK1548/)
-
+- [UKCGG SDHA guideline, 2025](https://www.ukcgg.org/media/12815/sdha_version1_june-2025_tmcv.pdf)
+- [UKCGG SDHB guideline, 2025](https://www.ukcgg.org/media/12816/sdhb_version-1_june-2025.pdf)
+- [UKCGG SDHC guideline, 2025](https://www.ukcgg.org/media/12817/sdhc_version-1_june-2025.pdf)
+- [UKCGG SDHD guideline, 2025](https://www.ukcgg.org/media/12818/sdhd_version-1_june-2025.pdf)
+- [Andrews 2018: tumour risks in 876 carriers](https://doi.org/10.1136/jmedgenet-2017-105127)
+## F
+2026-12-28
 @hlrcc-fh-tumour-syndrome
 ## K
 - Painful cutaneous nodules, early severe fibroids, and an aggressive renal cancer.
@@ -11388,7 +11410,7 @@ AMEND, Pheo Para Alliance, GIST/PAWS-GIST Cancer UK.
 - These renal tumours metastasise early. Operate on small solid lesions.
 - Some FH variants cause only recessive disease, and others only phaeochromocytoma.
 ## B
-Clinical families are rare, but about 1 in 1,000 people may carry a pathogenic FH variant. Many are carriers of the recessive childhood disease alone, and have little or no tumour risk.
+Clinical families are rare, but 1 in 900 to 1 in 3,200 people carry an FH variant, depending on the database [@GeneReviews]. Many are carriers of the recessive childhood disease alone, and have little or no tumour risk.
 ## T
 ### A metabolic tumour gene
 FH turns fumarate into malate in the energy cycle. Without it, fumarate builds up. It sticks to proteins (called 2SC), silences genes by blocking demethylation, and gives a false signal of hypoxia.
@@ -11418,23 +11440,23 @@ Likely with several skin leiomyomas, one proven by biopsy. Suspect with a single
 - Tumour: loss of FH stain, or positive 2SC stain. FH stain can look normal with some missense variants, so 2SC adds value.
 - MRI of kidneys with contrast and thin slices. Ultrasound misses small lesions.
 - Uncertain variant: FH enzyme activity in cells, in expert centres.
-- FH-deficient fibroid under a microscope: about 1 in 100 fibroids. Most are not inherited, but offer germline testing by criteria.
+- FH-deficient fibroid under a microscope: 30 of 2,060 women (1.4%) in one screening study [@GeneReviews]. Most are not inherited, but offer germline testing by criteria.
 ## V
 There is no reliable link between most HLRCC variants and the number of lesions. Severity varies in one family. A mother may have only fibroids, while her son has cutaneous nodules or renal cancer. So ask about all three organs in every relative. Two pathogenic variants cause fumarase deficiency: hypotonia, seizures, cerebral malformation and early death.
 ## X
 ### Renal cancer
 | Source | Chance by 70, about |
-| Clinic families | 15 to 21% |
-| Large US health system, 2026 (111 people in the HLRCC group) | 7% (range 2 to 15%) |
-| Recessive-only variants, same study | 2.6%, similar to usual risk |
+| Clinic families | 15 to 20% lifetime; 2 to 4% before 20 [@UKCGG FH] |
+| Large US health system, 2026 (111 people in the HLRCC group) | 7% (95% CI 2 to 15) [@Hoffman 2026] |
+| Recessive-only variants, same study | 2.6% (0 to 7), similar to usual risk [@Hoffman 2026] |
 Risk before 25 was negligible in that study, though childhood cases are reported.
 ### Fibroids: review of 410 women (2026)
 | Feature | Result |
 | Mean age at diagnosis | 32 |
-| Several fibroids | 89% |
-| Needed surgery | 94% |
-| Hysterectomy | 67%, at a mean age of 35 |
-| Tested for FH before the gynaecology diagnosis | Under 1% |
+| Several fibroids [@Hessi 2026] | 89% |
+| Needed surgery [@Hessi 2026] | 94% |
+| Hysterectomy [@Hessi 2026] | 67%, at a mean age of 35 |
+| Tested for FH before the gynaecology diagnosis | Under 1% [@Hessi 2026] |
 These women came from clinics, so typical carriers may do better.
 ### Inheritance
 Child 1 in 2. If both parents carry FH variants: 1 in 4 for fumarase deficiency.
@@ -11493,7 +11515,9 @@ Renal Cancer UK, HLRCC Family Alliance.
 - [Hessi 2026: fibroids review](https://doi.org/10.1038/s41431-026-02255-y)
 - [NICE NG256: kidney cancer](https://www.nice.org.uk/guidance/ng256)
 - [GeneReviews: FH tumour predisposition](https://www.ncbi.nlm.nih.gov/books/NBK1252/)
-
+- [UKCGG FH guideline, 2023](https://www.ukcgg.org/media/12634/ukcgg_fh_guideline_v1_24012023.pdf)
+## F
+2026-12-28
 @birt-hogg-dube-syndrome
 ## K
 - Three organs: face bumps, pulmonary cysts with collapse, and renal tumours.
@@ -11502,7 +11526,7 @@ Renal Cancer UK, HLRCC Family Alliance.
 - MRI, not ultrasound, for the kidneys.
 - Colorectal cancer risk is not proven. Screen by family history.
 ## B
-Clinic figures suggest 1 in 200,000. Population studies find FLCN variants up to 40 times more often, so many carriers are unaware or mildly affected. About 5 to 10% of first pneumothorax without a known cause may be due to it.
+Clinic figures suggest 1 in 200,000 [@Geilswijk 2024]. Loss-of-function FLCN variants are far commoner in UK population data, at 1 in 2,710 to 1 in 4,190 [@Yngvadottir 2025], so many carriers are unaware or mildly affected. About 10% of people with primary pneumothorax may have a genetic cause, and this is the commonest inherited one [@Geilswijk 2024].
 ## T
 ### Folliculin and lysosomes
 FLCN helps cells sense nutrients at the lysosome. When it is lost, the TFEB and TFE3 switches stay in the nucleus and drive growth genes. Most renal tumours lose the second FLCN copy.
@@ -11540,15 +11564,16 @@ A pathogenic FLCN variant confirms it.
 ## V
 No strong link between variant and phenotype. Two relatives with the same change may have only skin bumps, or only pneumothorax. For this reason all carriers need the same renal surveillance. Cysts seem commoner with some exon variants. Smoking raises the chance of pneumothorax.
 ## X
-### In people diagnosed by signs (European guideline)
+### In people diagnosed by signs
 | Feature | Lifetime chance |
-| Skin bumps by 70 | 87 to 97% |
-| Pneumothorax | 24 to 48%; median first age 34 |
-| Renal cancer | 15 to 30% |
+| Fibrofolliculomas | About 40% by 30, nearly all by 70 [@UKCGG FLCN] |
+| Lung cysts | 75 to 85% [@UKCGG FLCN] |
+| Pneumothorax | About 30% [@UKCGG FLCN]; 24 to 48%, median first age 34 [@Geilswijk 2024] |
+| Renal cancer | 15 to 30% [@UKCGG FLCN][@Geilswijk 2024] |
 ### In people found by chance
-Renal cancer was found in only about 1% of FLCN carriers in population studies. Use lower and less certain figures for them.
+In UK Biobank carriers, lifetime renal cancer risk was 1%, against 32% in a clinic cohort. Pneumothorax by 65 was closer: 28% against 37% [@Yngvadottir 2025]. Use lower and less certain figures for them.
 ### Travel
-Risk of collapse is estimated at 0.6% per flight and 0.3% per dive. Commercial flying is generally safe.
+Risk of collapse is estimated at 0.6% per flight and 0.3% per dive [@Geilswijk 2024]. Commercial flying is generally safe.
 ### Inheritance
 Child 1 in 2. De novo variants are uncommon.
 ## D
@@ -11616,7 +11641,10 @@ BHD Foundation (Myrovlytis Trust), Renal Cancer UK.
 - [Marciniak 2026: review](https://doi.org/10.1038/s41572-026-00745-3)
 - [NICE NG256: kidney cancer](https://www.nice.org.uk/guidance/ng256)
 - [GeneReviews: Birt-Hogg-Dubé syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1522/)
-
+- [UKCGG FLCN guideline, 2025](https://www.ukcgg.org/media/12801/final-version-for-website-ukcgg_flcn-version-for-cancer-leads.pdf)
+- [Yngvadottir 2025: FLCN variants in UK cohorts](https://doi.org/10.1136/thorax-2024-221738)
+## F
+2026-12-28
 @nf2-related-schwannomatosis
 ## K
 - New name since 2022. It is not a type of NF1.
@@ -11881,7 +11909,7 @@ Ovacome, Target Ovarian Cancer, The Eve Appeal.
 - Specialist yearly endoscopy is now a real option beside gastrectomy.
 - Tiny early foci are nearly universal, and most do not progress quickly.
 ## B
-Hereditary cases make up 1 to 3% of gastric cancer. CDH1 variants are found in about 1 in 5,000 to 10,000 people or fewer. Founder families include Māori people in New Zealand, where the gene was found in 1998, and families from Newfoundland.
+Hereditary cases make up 1 to 3% of gastric cancer and about 5% of lobular breast cancer [@Ryan 2024]. CDH1 variants are found in about 1 in 5,000 to 10,000 people or fewer [@?]. Founder families include Māori people in New Zealand, where the gene was found in 1998, and families from Newfoundland.
 ## T
 ### Losing grip
 CDH1 makes E-cadherin, which holds lining cells side by side. CTNNA1 makes alpha-catenin, which ties E-cadherin to the cell skeleton. When the second copy is silenced, single “signet ring” cells drop into the wall. The surface still looks normal, so scans and simple endoscopy miss it.
@@ -11923,18 +11951,18 @@ Check the current R215 rules, as they may differ in detail.
 ## X
 ### Lifetime risk of advanced gastric cancer
 | Source | Men | Women |
-| Early family studies | Up to 70% | Up to 56% |
-| Later broader studies | 30 to 40% | 25 to 33% |
-| 213 North American families, 2024 | 10% | 7% |
-| Same study, three affected first-degree relatives | About 38% overall | (men and women together) |
-Breast cancer in women: 37% in the 2024 study, with other estimates of 39 to 55%. The usual risk is about 11 to 14%.
+| Early family studies [@UKCGG CDH1] | 70% | 56% |
+| Later broader studies [@UKCGG CDH1] | 42% | 33% |
+| 213 North American families, 2024 [@Ryan 2024] | 10% (95% CI 6 to 24) | 7% (4 to 15) |
+| Same study, three affected first-degree relatives [@Ryan 2024] | About 38% overall | (men and women together) |
+Breast cancer in women: 42 to 55% by 80 in UKCGG guidance [@UKCGG CDH1], and 37% (95% CI 26 to 63) in the 2024 study [@Ryan 2024]. The usual risk is about 11 to 14% [@?].
 ### What gastrectomy finds
-A 2026 review pooled 967 carriers from 21 studies. Of removed stomachs, 79% had tiny foci limited to the lining (pT1a), and 1.1% had a deeper cancer.
+A 2026 review pooled 967 carriers from 21 studies. Of removed stomachs, 79% had tiny foci limited to the lining (pT1a), and 1.1% had a deeper cancer [@Corso 2026].
 ### Endoscopy results
 | Study | Result |
-| Paris 2026, 20 people, mean 5 years | Six had pT1a foci. None developed deeper cancer |
-| Boston 2026, 40 under endoscopy | Two deeper cancers found at a treatable stage. No deaths |
-| US national study 2025, 104 under 40 | No advanced cancer at a median of 2.5 years |
+| Paris 2026, 20 people, mean 5 years [@Benusiglio 2026] | Six had pT1a foci. None developed deeper cancer |
+| Boston 2026, 40 under endoscopy [@?] | Two deeper cancers found at a treatable stage. No deaths |
+| US national study 2025, 104 aged 39 or younger [@Gallanis 2025] | No advanced cancer at a median of 2.5 years |
 Numbers are small, and follow-up is short.
 ## D
 - Diffuse gastric cancer by chance.
@@ -11953,9 +11981,9 @@ Early foci can be present in the teens and lie still for many years. Average age
 | Yearly expert endoscopy | For those who defer or decline, have CTNNA1, or have no family gastric cancer |
 | pT1a on biopsy | No longer an automatic reason for surgery, in some expert centres. Discuss at a specialist MDT |
 | Deeper cancer or a worrying lesion | Prompt surgery |
-The share of carriers who had surgery fell from 83% to 68% over 25 years in pooled studies, although the trend was not statistically clear.
+The share of carriers who had surgery fell from 83% to 68% over 25 years in pooled studies, although the trend was not statistically clear [@Corso 2026].
 ### Life after gastrectomy
-Weight loss of 15 to 20%, small frequent meals, dumping (faintness after sugar), reflux, fatigue, lifelong B12, iron, calcium and vitamin D. Death from planned surgery is under 1 to 2% in expert hands. Some regret or depression follows: arrange dietitian and psychology support before and after.
+Weight loss of 15 to 20% [@?], small frequent meals, dumping (faintness after sugar), reflux, fatigue, lifelong B12, iron, calcium and vitamin D. Death from planned surgery is under 1% in a young, healthy adult with an experienced surgeon [@GeneReviews]. Some regret or depression follows: arrange dietitian and psychology support before and after.
 ### Breast
 Yearly MRI through the NHS very high risk programme from 30, then by programme rules. Discuss risk-reducing mastectomy.
 ### Bowel
@@ -11995,7 +12023,10 @@ No Stomach For Cancer, OG Cancer support groups, Breast Cancer Now.
 - [Gallanis 2025: young adults and overtreatment](https://doi.org/10.1093/jnci/djaf002)
 - [Blair 2020: international guideline](https://doi.org/10.1016/S1470-2045%2820%2930219-9)
 - [GeneReviews: CDH1 and CTNNA1](https://www.ncbi.nlm.nih.gov/books/NBK1139/)
-
+- [UKCGG CDH1 guideline, 2024](https://www.ukcgg.org/media/12631/ukcgg_cdh1_guideline_v2_20022024.pdf)
+- [Ryan 2024: CDH1 lifetime cancer risk](https://doi.org/10.1001/jama.2024.10852)
+## F
+2026-12-28
 @melanoma-pancreatic-cancer-syndrome
 ## K
 - CDKN2A is the main gene for familial melanoma. It also raises pancreatic cancer risk.
@@ -12004,7 +12035,7 @@ No Stomach For Cancer, OG Cancer support groups, Breast Cancer Now.
 - A missing gene or p14ARF variant adds nervous system tumours.
 - Relatives without the variant may still need skin advice.
 ## B
-About 5 to 10% of people with melanoma have a family history. CDKN2A is found in about 2% of all melanoma, and in 20 to 40% of families with three or more cases. It explains well under 1% of pancreatic cancer in the UK. Founder variants exist in the Netherlands (p16-Leiden), Sweden, Italy and Scotland.
+About 5 to 10% of people with melanoma have a family history [@?]. CDKN2A variants were found in 65 of 3,550 unselected people with melanoma, or about 2% [@Begg 2005], and in 20 to 40% of families with three or more cases [@?]. They are found in 0.1 to 2.5% of unselected pancreatic adenocarcinoma [@GeneReviews]. Founder variants exist in the Netherlands (p16-Leiden), Sweden, Italy and Scotland.
 ## T
 ### One gene, two brakes
 | Protein | Brake | If lost |
@@ -12044,13 +12075,14 @@ BAP1, POT1, ACD, TERF2IP, TERT promoter, and MITF p.Glu318Lys (moderate risk). M
 | CDK4 | Melanoma; pancreas risk unclear |
 ## X
 | Outcome | Chance, about |
-| Melanoma by 80, UK families | 50 to 60% |
-| Melanoma by 80, Australia | 70 to 90% |
-| Melanoma in carriers found in the population | 28% by 80 |
-| Second melanoma after the first | 40% or more over 10 to 15 years |
-| Pancreatic cancer | 15 to 20% by 75; higher in smokers |
+| Melanoma by 80, European families | 58% [@Bishop 2002] |
+| Melanoma by 80, Australian families | 91% [@Bishop 2002] |
+| Melanoma by 80, US families | 76% [@Bishop 2002] |
+| Melanoma in carriers found in the population | 28% by 80 (95% CI 18 to 40) [@Begg 2005] |
+| Second melanoma after the first | 40% or more over 10 to 15 years [@?] |
+| Pancreatic cancer | 15 to 20% lifetime [@GeneReviews]; 21% by 70 in Dutch carriers [@Klatte 2022]; higher in smokers |
 ### Pancreatic surveillance
-In the Dutch programme for CDKN2A carriers, most cancers found could be removed, and five-year survival was about 30%, compared with about 5 to 10% in usual care. Selection and lead time explain part of this. No randomised trial exists.
+In the Dutch programme for CDKN2A carriers, 30 of 36 cancers found looked resectable, and five-year survival was 32% (95% CI 19 to 55) [@Klatte 2022], compared with about 5 to 10% in usual care [@?]. Selection and lead time explain part of this. No randomised trial exists.
 ### Worked sum
 A man’s mother carries CDKN2A. He is 60 with no melanoma. If half of carriers have melanoma by 60, his chance of carrying is (0.5 × 0.5) ÷ (0.5 × 0.5 + 0.5) = 33%.
 ## D
@@ -12110,7 +12142,12 @@ Melanoma UK, Melanoma Focus, Pancreatic Cancer UK, EUROPAC.
 ## R
 - [NICE NG85: pancreatic cancer](https://www.nice.org.uk/guidance/ng85)
 - [NICE NG14: melanoma](https://www.nice.org.uk/guidance/ng14)
-
+- [Bishop 2002: penetrance by country](https://doi.org/10.1093/jnci/94.12.894)
+- [Begg 2005: melanoma risk in carriers from the population](https://doi.org/10.1093/jnci/dji312)
+- [Klatte 2022: 20 years of pancreatic surveillance](https://doi.org/10.1200/JCO.22.00194)
+- [GeneReviews: CDKN2A cancer predisposition](https://www.ncbi.nlm.nih.gov/books/NBK616232/)
+## F
+2026-12-28
 @bap1-tumour-predisposition
 ## K
 - Four core cancers: uveal melanoma, mesothelioma, skin melanoma and renal cancer.
@@ -12119,7 +12156,7 @@ Melanoma UK, Melanoma Focus, Pancreatic Cancer UK, EUROPAC.
 - A 2026 study with corrected methods gives lower eye and mesothelioma risks, but with very wide ranges.
 - Yearly dilated ophthalmic examination is the most useful check.
 ## B
-It was first described in 2011. Known families number in the hundreds. Population data suggest about 1 in 20,000 or fewer carry a clear loss-of-function variant. It explains about 1 to 2% of uveal melanoma, and more in young people or with a family history.
+It was first described in 2011. A 2018 study gathered 181 families [@Walpole 2018]. Population data suggest about 1 in 20,000 or fewer carry a clear loss-of-function variant [@?]. It explains about 1 to 2% of uveal melanoma [@?], and more in young people or with a family history.
 ## T
 ### Removing tags
 BAP1 removes ubiquitin tags from histones and other proteins. It controls DNA repair, cell death through calcium, and cell identity. Tumours lose the second copy, usually by loss of chromosome 3p.
@@ -12155,13 +12192,13 @@ Consider testing when a person has two or more of the core tumours, or one core 
 - Uveal melanoma in carriers is larger and more likely to metastasise.
 ## X
 ### Two sets of numbers
-| Cancer | Seen in known carriers | Corrected risk by 80, French study 2026 |
-| Uveal melanoma | 25 to 30% | 7% (1 to 38%) |
-| Mesothelioma | 20% | 9% (3 to 74%) |
-| Skin melanoma | 10 to 20% | 16% (3 to 74%) |
-| Renal cancer | 10% | 49% (6 to 84%) |
-| Lung cancer | Uncertain | 10% (7 to 56%) |
-| Breast cancer | Uncertain | 59% (19 to 92%) |
+| Cancer | UKCGG lifetime figure | Corrected risk by 80, French study 2026 |
+| Uveal melanoma [@UKCGG BAP1][@Lamure 2026] | About 25% | 7% (1 to 38%) |
+| Mesothelioma [@UKCGG BAP1][@Lamure 2026] | About 20% | 9% (3 to 74%) |
+| Skin melanoma [@UKCGG BAP1][@Lamure 2026] | About 20% | 16% (3 to 74%) |
+| Renal cancer [@UKCGG BAP1][@Lamure 2026] | About 5 to 10% | 49% (6 to 84%) |
+| Lung cancer [@Lamure 2026] | Uncertain | 10% (7 to 56%) |
+| Breast cancer [@Lamure 2026] | Uncertain | 59% (19 to 92%) |
 The French study had 26 families and 90 carriers. The ranges are so wide that these figures should not change practice alone. The breast result needs confirmation before adding screening.
 ### How to say it
 “Many carriers develop a linked cancer, but we do not know the exact number. We offer checks for those where early finding may help.”
@@ -12221,7 +12258,10 @@ OcuMel UK, Mesothelioma UK, Melanoma UK.
 - [Lamure 2026: corrected risk estimates](https://doi.org/10.1016/j.gim.2026.102780)
 - [Lalloo 2023: European guideline](https://doi.org/10.1038/s41431-023-01448-z)
 - [GeneReviews: BAP1 tumour predisposition](https://www.ncbi.nlm.nih.gov/books/NBK390611/)
-
+- [UKCGG BAP1 guideline, 2023](https://www.ukcgg.org/media/12626/ukcgg_bap1_guideline_v1_06102023.pdf)
+- [Walpole 2018: 181 BAP1 families](https://doi.org/10.1093/jnci/djy171)
+## F
+2026-12-28
 @dicer1-syndrome
 ## K
 - A lung tumour in babies, goitre in girls, and ovarian tumours in teens point to DICER1.
