@@ -27600,4 +27600,1089 @@ JIA@NRAS. Versus Arthritis. DADA2 Foundation.
 - [López-Isac 2021: genes in JIA](https://doi.org/10.1136/annrheumdis-2020-218481)
 - [Cánovas 2020: risk scores](https://doi.org/10.1136/annrheumdis-2020-217421)
 - [Goldbach-Mansky 2025: interferon disease and lupus](https://doi.org/10.1038/s41584-024-01184-8)
+
+@hereditary-spherocytosis
+## K
+- Red cells lose bits of their skin, turn into small balls and are caught in the spleen.
+- Jaundice, anaemia, a large spleen and early gallstones.
+- Five genes: ANK1, SPTB, SLC4A1, SPTA1 and EPB42.
+- About 3 in 4 cases are dominant. The rest are new or recessive.
+- A typical child with an affected parent needs no gene test.
+- Beware of parvovirus: the blood count can crash within days.
+- Before any spleen is removed, be sure it is not stomatocytosis (PIEZO1), where removal causes clots.
+- Gene test: R92, when the picture or family is not clear.
+## B
+About 1 in 2,000 to 5,000 people of northern European descent. It is the commonest inherited red cell membrane disease there. It is seen in all groups. Many mild cases are found only as adults, through gallstones or a blood test in pregnancy.
+## T
+### How the skin is held on
+A net of spectrin lies under the red cell skin. Ankyrin, band 3 and protein 4.2 pin the skin to the net. If a pin is weak, the skin breaks off in tiny bubbles. The cell has less skin for the same content, so it becomes a ball. A ball cannot bend. The spleen holds it and destroys it.
+| Gene | Protein and usual inheritance |
+| ANK1 | Ankyrin; dominant, often new; some recessive |
+| SPTB | Beta spectrin; dominant |
+| SLC4A1 | Band 3; dominant; mild |
+| SPTA1 | Alpha spectrin; mostly recessive; severe |
+| EPB42 | Protein 4.2; recessive; mostly Japan |
+### The hidden SPTA1 allele
+Cells make much more alpha than beta spectrin. So losing one SPTA1 copy does no harm. Disease needs a second weak copy. One common weak copy, called alpha-LEPRA (c.4339-99C>T), lies deep in an intron, where gene panels may not look. Ask the lab about it if only one SPTA1 variant is found in a severe case.
+## H
+- Jaundice on day 1 to 3: lights, exchange transfusion?
+- Tired, pale or yellow with infections.
+- Sudden severe pallor after a “slapped cheek” illness.
+- Gallstones or gallbladder removal before 30.
+- Spleen removed in a relative, or “low blood” for generations.
+- Transfusions: how many, from what age.
+- Related parents, or two mildly affected parents.
+- Learning problems, small features, no sense of smell, late puberty: think of a deletion of 8p11 that takes ANK1 and FGFR1.
+- Kidney stones or poor growth: SLC4A1 can also cause renal tubular acidosis.
+## E
+| Look for | How, and what it means |
+| Jaundice | Look at the whites of the eyes in daylight |
+| Spleen | Start low, on the right side of the belly. Feel up to the left ribs as the child breathes in |
+| Pallor | Inner lower eyelid and palms |
+| Growth | Plot height and weight; severe anaemia slows both |
+| Leg ulcers | Rare; adults |
+| Skull bossing | Marrow working hard; severe cases |
+## I
+- Blood count: anaemia, high reticulocytes, raised MCHC.
+- Blood film: spherocytes.
+- Direct antiglobulin test: negative. If positive, think of immune disease.
+- Bilirubin (unconjugated) up; haptoglobin low.
+- EMA binding by flow cytometry: low. This is the usual second test.
+- Ferritin; ultrasound of gallbladder.
+- Test the parents: count, reticulocytes, film. This is cheap and often gives the answer.
+### When is the diagnosis safe without more tests?
+UK advice (2011): typical film, raised MCHC, raised reticulocytes and a family history are enough.
+### When to use R92
+- Parents’ tests normal and the child is severe.
+- Transfused so often that the film is not the patient’s own.
+- Film or EMA test does not fit.
+- Before the spleen is removed, if there is any doubt.
+R92 (rare anaemia) holds all five genes with PIEZO1, KCNN4, G6PD, PKLR, CDAN1 and SEC23B. SLC4A1 is also on R198 (renal tubulopathies).
+## V
+### What genes tell us
+| Study | Finding |
+| Toronto, 2020: 166 children | A cause in 97%. ANK1 49%, SPTB 33%, SLC4A1 13%, SPTA1 5% |
+| Utrecht, 2019: 95 people | A cause in 89%. SPTA1 36%, ANK1 27%, SPTB 20% |
+The mix differs because one was a general children’s clinic and the other a referral laboratory.
+### Gene and severity (Toronto)
+- SLC4A1: mildest. None lost the spleen in childhood.
+- SPTA1, two copies: worst. Nearly all had the spleen out early.
+- ANK1 and SPTB: alike, in the middle.
+- Within a gene, the type or place of the variant did not predict severity. The Dutch group did see worse disease when a spectrin-binding part was hit. So do not promise a course from the variant alone.
+### Spleen surgery
+In Toronto 47 children (29%) had surgery: 23 part and 24 whole. Whole removal raised the haemoglobin more. Part removal keeps some defence against infection, but the rest can grow back.
+## X
+### Sum 1: one parent affected
+Dominant: 1 in 2 for each child. Severity is often like that of the parent, but not always.
+### Sum 2: parents’ blood tests normal
+Example figures. Say that after normal tests the causes left are half new dominant and half recessive. Sibling risk = 1/2 × 1/4, plus a little for hidden mosaicism = about 1 in 8. A gene result changes this to 1 in 4 (recessive) or about 1 in 100 (new).
+### Sum 3: child of a person with recessive SPTA1 disease
+They pass one faulty copy to every child. If 1 in 25 people carry a weak second copy (example), risk = 1/25 × 1/2 = 1 in 50.
+### Sum 4: Gilbert syndrome as well
+About 1 in 10 people have two copies of the Gilbert variant. The two together give deeper jaundice and more gallstones. It is chance, not a new disease.
+## D
+| Condition | Difference |
+| Immune haemolysis | Antiglobulin test positive |
+| <a href="#ref-abo-blood-group">ABO disease of the newborn</a> | Mother O, baby A or B; goes in weeks |
+| Stomatocytosis (PIEZO1, KCNN4) | Few spherocytes, high iron. Do not remove the spleen |
+| Elliptocytosis (EPB41, SPTA1, SPTB) | Oval cells; mostly well |
+| Dyserythropoietic anaemia type II (SEC23B) | Reticulocytes too low for the anaemia; iron high |
+| <a href="#ref-pyruvate-kinase-deficiency">Pyruvate kinase deficiency</a> | No spherocytes; EMA normal |
+| <a href="#ref-g6pd-deficiency">G6PD deficiency</a> | Attacks; bite cells |
+| <a href="#ref-gilbert-syndrome">Gilbert syndrome</a> | Jaundice without haemolysis |
+## N
+| Grade | Haemoglobin and share |
+| Mild | 110 to 150 g/L; 20 to 30% |
+| Moderate | 80 to 120 g/L; 60% |
+| Severe | Under 80 g/L; about 10%; some need regular blood |
+Gallstones appear in up to half by middle age. Parvovirus stops red cell making for 1 to 2 weeks. It happens once. Affected siblings may fall ill together. Life span is normal in most.
+## M
+### Newborn
+Check bilirubin at 24 hours or earlier if a parent is affected. Anaemia often comes at 2 to 6 weeks: book a count.
+### Child
+Folic acid in moderate or severe disease. Yearly review: growth, spleen, count. Give the family a letter about parvovirus: come at once if pale and tired.
+### Spleen removal
+For severe disease; think about it in moderate disease. Avoid before 6 years. Give vaccines first (pneumococcus, meningococcus, Hib, flu). Then penicillin, an alert card and fast care for fever. Travel: malaria and animal bites are a special danger.
+### Gallstones
+Treat if they cause pain. Do not take out a normal spleen or gallbladder “at the same time” without a reason.
+### Genetics clinic
+Work out inheritance, test siblings by blood count, and look for a second diagnosis if the child is not developing as expected.
+## G
+- Dominant: 1 in 2.
+- Recessive: 1 in 4 for siblings; children at low risk.
+- New: about 1 in 100 for siblings (mosaicism).
+- Relatives: a count and film, not a gene test, unless the picture is unclear.
+## P
+- Anaemia can worsen: extra folic acid (5 mg) and monthly counts.
+- Cord blood for count and bilirubin. Tell the baby team.
+- No reason to change the way of birth.
+- Prenatal testing is rarely asked for. It may be discussed in severe recessive families.
+## Q
+? A boy of 7 has a large spleen, mild anaemia, very high ferritin and few spherocytes. The surgeon plans to remove the spleen. What do you do?
+= Stop. Test with R92 for PIEZO1 stomatocytosis. Removal would risk serious clots.
+? A baby needs regular blood. Both parents have normal counts and films. One SPTA1 loss variant is found. What is missing?
+= The second weak copy, often alpha-LEPRA, deep in an intron. Ask the lab to look.
+? A girl with known disease has haemoglobin 45 g/L and hardly any reticulocytes. Why?
+= Parvovirus. She may need a transfusion. Check her affected brother too, and keep her away from pregnant women.
+? A child has spherocytosis, learning difficulty and no sense of smell. Which test?
+= Microarray for a deletion of 8p11 (ANK1 and FGFR1).
+## W
+- Do not trust a film taken after a transfusion.
+- Do not call a baby “ABO disease” if jaundice and spherocytes go on past 3 months.
+- Do not remove the spleen without a firm diagnosis.
+## S
+British Society for Haematology patient pages. Contact. Gallstone and spleen leaflets from the local children’s hospital.
+## R
+- [Bolton-Maggs 2012: UK guideline](https://doi.org/10.1111/j.1365-2141.2011.08921.x)
+- [Tole 2020: genes in 166 children](https://doi.org/10.1111/bjh.16750)
+- [van Vuren 2019: genes in 95 people](https://doi.org/10.1097/HS9.0000000000000276)
+@g6pd-deficiency
+## K
+- The commonest enzyme defect in people: about 1 in 20 worldwide.
+- X-linked. Men are most affected, but women can be too.
+- Most people are well until a trigger: infection, fava beans or a drug.
+- Two main variants: A− (African) and Mediterranean.
+- Rare variants cause anaemia all the time.
+- The enzyme test can look normal during or just after an attack.
+- Never give rasburicase without testing.
+- HbA1c reads too low: diabetes can be missed.
+## B
+Common where malaria was or is common: Africa, the Mediterranean, the Middle East, South and South-East Asia. In some groups 1 in 4 men have it. In the UK most people with it have family roots there. It is not in the UK newborn screen.
+## T
+### Why red cells need it
+G6PD makes NADPH, the fuel that mops up harmful oxygen. A red cell has no other source and cannot make new enzyme. When a trigger brings more oxygen stress, haemoglobin breaks down and sticks to the skin (Heinz bodies). The spleen bites these out (bite cells) and the cell bursts.
+### Why there are no “null” variants
+Nearly all variants are missense. A total lack of the enzyme is thought to be lethal before birth.
+| Variant | Meaning |
+| A−: c.202G>A with c.376A>G | About 10% activity; old cells burst, young ones hold, so attacks can stop by themselves |
+| Mediterranean: c.563C>T, p.Ser188Phe | Very low activity; severe attacks; fava beans |
+| Canton, Kaiping, Viangchan | Common in China and South-East Asia |
+| Exon 10 variants, where two units join | Constant anaemia |
+### New WHO classes (2022)
+| Class | Activity and picture |
+| A | Under 20%; anaemia all the time |
+| B | Under 45%; attacks after triggers |
+| C | 60 to 150%; well |
+| U | Not certain |
+The old classes II and III are now one (B). A study of 2,291 men showed that their enzyme levels overlap too much to split them.
+## H
+- Dark (cola) urine, back pain and jaundice 1 to 3 days after a trigger.
+- Which drug, which dose? Any infection? Any beans, or mothballs (naphthalene)?
+- Newborn jaundice; exchange transfusion; a brother or uncle with the same.
+- Family origin of all four grandparents.
+- Leukaemia or lymphoma about to be treated: rasburicase is near.
+- Travel: malaria tablets.
+- Anaemia between attacks: rare class A variant.
+## E
+| Look for | Meaning |
+| Pale and yellow | Attack going on |
+| Dark urine in the pot | Free haemoglobin. Dipstick shows blood but the microscope shows no red cells |
+| Fast pulse, breathless | Needs help now |
+| Spleen | Usually not felt; if large, think of class A or another disease |
+| Baby: floppy, poor feeding, high cry | Bilirubin harming the brain. Emergency |
+## I
+- Enzyme activity. Best 2 to 3 months after an attack or transfusion, as young cells and donor cells have more enzyme.
+- Film: bite cells, blister cells, Heinz bodies with a special stain.
+- Count, reticulocytes, bilirubin, LDH, kidney function.
+- Newborns have higher activity than adults, so a low-normal level can hide the disease.
+### Genetics
+- No gene test is needed in a man with a clear low level.
+- Women with one variant: the gene test shows the variant, but only the enzyme level shows the risk now. X-inactivation varies.
+- R92 holds G6PD, for constant or unclear anaemia. R15 also holds it, as very low enzyme can weaken neutrophils.
+- Klinefelter syndrome (XXY): read the result as in a woman.
+## V
+### Which drugs? World pharmacogenetic advice (CPIC, 2023)
+| Risk | Drugs |
+| High: avoid | Rasburicase, pegloticase, dapsone, methylene blue, toluidine blue, tafenoquine, primaquine for 14 days |
+| Medium: care | Nitrofurantoin; weekly primaquine |
+| Low or none | Ciprofloxacin, ofloxacin, sulfamethoxazole, sulfasalazine, hydroxychloroquine, low-dose aspirin, vitamins C and K |
+The BNF is more careful. It lists quinolones, sulfonamides and nitrofurantoin as a definite risk in most people. In the UK follow the BNF and ask a pharmacist. Know that some of its warnings rest on weak evidence.
+### Is A− really mild?
+In children treated with dapsone for malaria, 98% of boys with A− had an attack. About 1 in 9 needed blood. So “mild” depends on the trigger.
+### HbA1c is wrong (2017)
+Among 159,940 people, the A− variant lowered HbA1c by 0.81 percentage points in men (about 9 mmol/mol). It lowered it by 0.68 in women with two copies. About 2% of African American adults with diabetes would be missed. Use glucose tests.
+### Variant library (2023)
+1,341 variants were listed. Only 400 had a clear class. Enzyme data are needed for most new ones.
+## X
+### Sum 1: carrier mother
+Sons 1 in 2 affected. Daughters 1 in 2 carriers.
+### Sum 2: affected father, mother not tested
+All daughters carry it. If the variant is found in 1 in 10 X chromosomes in her group, the mother has a 2 × 0.1 × 0.9 = 18% chance of one copy and 1% of two. Risk to a son = 0.18 × 1/2 + 0.01 = 10%. This is the same as for any son in that group, as sons get no X from the father. A daughter has a 10% risk of two copies.
+### Sum 3: how many women have two copies?
+If 1 in 5 men are affected, q = 0.2 and q² = 0.04. So 1 in 25 women have two copies, and 32% have one.
+### Sum 4: a normal level in a crisis
+A man has a level of 50% of normal with 15% reticulocytes. His old cells have burst. Do not call this normal. Repeat it in 3 months.
+## D
+| Condition | Difference |
+| <a href="#ref-hereditary-spherocytosis">Spherocytosis</a> | Spherocytes; large spleen; dominant |
+| <a href="#ref-pyruvate-kinase-deficiency">Pyruvate kinase deficiency</a> | Constant anaemia; recessive |
+| Immune haemolysis | Antiglobulin test positive |
+| <a href="#ref-sickle-cell-disease">Sickle cell disease</a> | Pain; sickle cells |
+| Unstable haemoglobin | Heinz bodies; dominant; R93 |
+| Haemolytic uraemic syndrome | Broken cells, low platelets, kidney failure |
+| <a href="#ref-gilbert-syndrome">Gilbert syndrome</a> | Yellow only; but both together make newborn jaundice worse |
+| <a href="#ref-crigler-najjar-syndrome">Crigler-Najjar syndrome</a> | Severe jaundice, no haemolysis |
+## N
+Most people never have an attack. In attacks the haemoglobin may fall by half in 2 days, then recovers in weeks. Kidney injury can follow, mostly in adults. Newborn jaundice can damage hearing and the brain. Class A disease: gallstones, iron load and sometimes regular blood.
+## M
+### Attack
+Stop the trigger. Treat infection. Fluids, watch the urine and kidneys. Give blood if unwell or haemoglobin is very low. Methylene blue is not safe if there is methaemoglobin: ask a toxicology expert.
+### Prevention
+- A written list of drugs (BNF) for the patient, GP and pharmacy record.
+- No fava (broad) beans, raw or cooked. Other beans are fine in most people.
+- No mothballs near babies.
+- Vaccines as usual. Vitamin K at birth is safe.
+### Newborn with an affected relative
+Bilirubin in the first 24 hours and again on day 3 to 5. Teach parents the signs. Low threshold for light treatment.
+### Before rasburicase
+Test all at risk by origin, sex or family. Use allopurinol if the result is not back.
+## G
+- X-linked, 1 in 2 for the sons of a carrier.
+- Both parents may bring a variant in common groups, so daughters can be affected.
+- Test brothers, and newborns early.
+- Offer testing to sisters by enzyme level.
+## P
+- Affected women: extra folic acid; avoid nitrofurantoin, above all near term.
+- A carrier or affected mother who breastfeeds an affected baby should avoid fava beans and risky drugs.
+- Prenatal testing is not usual.
+## Q
+? A man of 25 from Ghana has lymphoma. The team wants rasburicase tonight. What do you say?
+= Check G6PD first. Use allopurinol and fluids until the result is known.
+? A Greek boy of 4 has cola-coloured urine 2 days after a meal of broad beans. His enzyme level is normal. Is he clear?
+= No. Young cells hide the lack. Treat as G6PD deficiency and repeat in 3 months.
+? A Nigerian man has a fasting glucose of 9 mmol/L but an HbA1c of 42 mmol/mol. Why?
+= His red cells may live for a shorter time. G6PD A− lowers HbA1c. Use glucose to diagnose.
+? A woman has one variant. Is she at risk?
+= Perhaps. Measure the enzyme. It ranges from normal to very low.
+## W
+- Do not rule it out in an attack.
+- Do not say “only boys”.
+- Do not use HbA1c alone.
+- Do not frighten people off all drugs: most are safe.
+## S
+NHS pages on newborn jaundice. BNF list. G6PD Deficiency Foundation.
+## R
+- [Gammal 2023: CPIC drug guideline](https://doi.org/10.1002/cpt.2735)
+- [Nannelli 2023: basis for the WHO classes](https://doi.org/10.1111/bjh.18943)
+- [Geck 2023: 1,341 variants](https://doi.org/10.1016/j.ajhg.2023.01.003)
+- [Wheeler 2017: HbA1c and genes](https://doi.org/10.1371/journal.pmed.1002383)
+@pyruvate-kinase-deficiency
+## K
+- The commonest cause of constant haemolytic anaemia without spherocytes.
+- Gene: PKLR. Recessive.
+- Severity runs from death before birth to a mild anaemia found by chance.
+- Iron builds up even in people who never have a transfusion.
+- The anaemia is better borne than the number suggests.
+- After the spleen is removed the reticulocyte count rises, often to very high levels. This is a clue.
+- Mitapivat, a tablet, helps some adults. It does not work without at least one missense variant.
+- Gene test: R92.
+## B
+About 1 in 100,000 to 300,000 people are known to have it (2024 guideline). Gene surveys suggest more, as mild cases are missed. More common in the Amish of Pennsylvania and in Roma people, through founder variants.
+## T
+### A cell with no spare engine
+Red cells have no mitochondria. They make all their energy (ATP) from glucose. Pyruvate kinase does the last step. Without ATP the cell loses water and potassium, goes stiff and is destroyed in the spleen and liver.
+### Two useful side effects
+The block raises 2,3-DPG just above it. This makes haemoglobin let go of oxygen more easily. So a person with a haemoglobin of 80 g/L may cope well. Treat the patient, not the number.
+### Why iron builds up
+The marrow works very hard and sends a signal that lowers hepcidin. The gut then takes in too much iron.
+| Variant | Meaning |
+| p.Arg510Gln (c.1529G>A) | Commonest in northern Europe |
+| p.Arg486Trp (c.1456C>T) | Southern Europe; milder |
+| p.Glu241Ter (c.721G>T) | Loss of function; severe with a second one |
+| Large deletion of exon 11 | Roma people |
+| p.Arg479His | Amish; splicing |
+PKLR makes both the liver and the red cell enzyme. Liver failure in newborns is rare but known.
+## H
+- Swelling (hydrops) or anaemia before birth.
+- Jaundice in the first day; exchange transfusion.
+- Transfusions in the first years, less later.
+- Gallstones as a child or teenager.
+- Spleen removed: did it help?
+- Tiredness, poor sleep, trouble thinking.
+- Bone breaks.
+- “Iron tablets did not work.” They may have done harm.
+- Clots, mostly after the spleen was removed.
+- Related parents; Roma or Amish roots.
+## E
+| Look for | Meaning |
+| Jaundice, pallor | Haemolysis |
+| Spleen and liver | Often felt |
+| Forehead and cheek bones wide | Marrow growth from severe anaemia |
+| Leg ulcers | Adults |
+| Lumps by the spine on a scan | Blood-making tissue outside the marrow |
+| Tan skin, small testes, tired heart | Iron overload |
+## I
+- Count: anaemia, normal or large cells, high reticulocytes.
+- Film: few changes. Some spiky cells, more after spleen removal.
+- Antiglobulin test negative; EMA normal; haemoglobin tests normal.
+- Pyruvate kinase activity: low. But it may look normal when there are many young cells or donor cells. Compare it with another age-linked enzyme, such as hexokinase.
+### Genetics
+- R92 confirms it. World advice is to do both: enzyme and gene.
+- Two variants on opposite copies are needed: test the parents.
+- If the enzyme is low but PKLR is normal, look at KLF1. It switches PKLR on. KLF1 disease causes severe anaemia with high fetal haemoglobin.
+- R92 also holds HK1, GPI and TPI1, the other energy genes.
+### Iron and bones
+Ferritin at least yearly, though it can mislead. Liver MRI from childhood when it can be done without sedation. Bone density scan in adults. Endocrine tests if iron is high.
+## V
+### Mitapivat: two trials
+| Trial | Result |
+| ACTIVATE, 2022: 80 adults, no regular blood; random | Haemoglobin rose by 15 g/L or more in 16 of 40 (40%), and in none of 40 on placebo |
+| ACTIVATE-T, 2022: 27 adults on regular blood; no control group | 10 (37%) needed at least a third less blood |
+Both were paid for by the maker. Common effects were nausea, headache and raised liver enzymes. People with two non-missense variants, or two copies of p.Arg479His, were left out, as earlier work showed no benefit: the drug needs some enzyme to wake up.
+### Can we use it in the UK?
+It is licensed in Europe and the USA for adults with this disease. NICE stopped its review (TA867) in February 2023 because the company gave no evidence. So there is no NICE advice for or against, and it is not routine on the NHS. Check again before you quote this.
+### World guideline (2024)
+31 points agreed by experts, patients and carers from ten countries. Most of the evidence is weak. Many authors had links with the maker.
+### Gene therapy
+Early trials have treated a few people with their own corrected stem cells. We found no approved product when checked in December 2026.
+## X
+### Sum 1: siblings
+1 in 4 affected. Severity is often alike within a family, but not always.
+### Sum 2: healthy sibling of an affected person
+2/3 chance of being a carrier. Partner with no family history: at a birth rate of 1 in 100,000, q = 1/316 and carriers are 1 in 158. Child: 2/3 × 1/158 × 1/4 = about 1 in 950.
+### Sum 3: child of an affected person
+1/158 × 1/2 = about 1 in 316.
+### Sum 4: can the drug work?
+A person has p.Arg510Gln and p.Glu241Ter. One is missense, so there may be some enzyme to help. A person with p.Glu241Ter twice has none. The gene report decides who is worth treating.
+## D
+| Condition | Difference |
+| <a href="#ref-hereditary-spherocytosis">Spherocytosis</a> | Spherocytes; EMA low; dominant |
+| <a href="#ref-g6pd-deficiency">G6PD deficiency</a> | Attacks; X-linked |
+| Glucose phosphate isomerase (GPI) | Same, plus muscle or learning problems |
+| Triosephosphate isomerase (TPI1) | Severe nerve disease; early death |
+| Dyserythropoietic anaemia | Reticulocytes too low; odd marrow cells |
+| Stomatocytosis | High iron; EMA normal or high; PIEZO1 |
+| <a href="#ref-beta-thalassaemia">Thalassaemia</a> | Small cells; haemoglobin tests |
+| <a href="#ref-haemochromatosis-hfe">HFE haemochromatosis</a> | No anaemia |
+## N
+Two non-missense variants give the worst course: lower haemoglobin, more transfusions, more iron and more spleen surgery. Many children need less blood after 5 years. Adults have iron overload, gallstones, thin bones, lung pressure problems, clots and tiredness. Life span may be shorter.
+## M
+### Baby
+Early bilirubin checks. Exchange transfusion if needed. Blood in the first year is usual.
+### Transfusion
+Decide by growth, energy and heart strain, not by a set haemoglobin.
+### Spleen removal
+Raises haemoglobin by about 16 g/L on average and cuts transfusions in most. Wait until at least 5. Warn about infection for life, and clots. It does not cure.
+### Iron
+Chelation as in thalassaemia. No iron tablets unless a lack is proven.
+### Bones, gallbladder, hormones
+Vitamin D, exercise, bone scans, ultrasound.
+### Mitapivat
+Specialist decision, outside routine NHS use. Do not stop it suddenly: haemolysis can rebound.
+### Transplant
+Rare. A cure, but risky.
+## G
+- Autosomal recessive, 1 in 4.
+- Carriers are well.
+- Test siblings with the known variants.
+- Offer partner testing if parents are related or from a founder group.
+## P
+- Anaemia worsens in pregnancy; many women need blood. Extra folic acid.
+- Stop chelation before trying to conceive; plan iron control first.
+- Previous baby with hydrops: scan the middle cerebral artery flow every 1 to 2 weeks from 16 to 18 weeks, and be ready for transfusion in the womb.
+- CVS or PGT-M when both variants are known.
+## Q
+? A woman of 30 has jaundice, haemoglobin 85 g/L and ferritin 1,400. She has never had blood. Her spleen was removed as a child, and reticulocytes are 40%. What is the likely diagnosis?
+= Pyruvate kinase deficiency. The very high reticulocytes after spleen removal are the clue.
+? Enzyme activity is “normal” in a baby transfused 2 weeks ago. Next step?
+= Test the PKLR gene, and the enzyme in both parents. Donor cells hide the lack.
+? An adult has two nonsense variants and asks for mitapivat. What do you say?
+= It is not expected to work. There is no enzyme for it to act on.
+? PK activity is half normal, with fetal haemoglobin of 30% and severe anaemia. PKLR is normal. Which gene?
+= KLF1.
+## W
+- Do not give iron because the patient is anaemic.
+- Do not wait for transfusions before you check iron.
+- Do not transfuse by number alone.
+## S
+Thrive with Pyruvate Kinase Deficiency. Metabolic Support UK. Contact.
+## R
+- [Al-Samkari 2024: world guideline](https://doi.org/10.1016/S2352-3026%2823%2900377-0)
+- [Al-Samkari 2022: mitapivat trial](https://doi.org/10.1056/NEJMoa2116634)
+- [Glenthøj 2022: people on regular blood](https://doi.org/10.1016/S2352-3026%2822%2900214-9)
+- [NICE TA867](https://www.nice.org.uk/guidance/ta867)
+@diamond-blackfan-anaemia
+## K
+- The marrow makes almost no red cells. White cells and platelets are mostly normal.
+- Most babies are ill by 3 months. A few are found as adults.
+- Ribosome genes: RPS19 is the commonest, about 1 in 4.
+- Dominant. A parent may carry it and look well.
+- Up to half have birth defects: thumbs, cleft, heart, kidneys.
+- Cancer risk is about 5 times higher: bowel, bone, blood.
+- Start bowel screening at 20 (world consensus, 2024).
+- Test any sibling before they give marrow.
+## B
+5 to 10 per million births; boys and girls alike. Now called Diamond-Blackfan anaemia syndrome, because some people with the gene have no anaemia. Nine in ten become ill in the first year, at a middle age of 3 months. In UK data only 77% had anaemia as babies, so think of it in adults too.
+## T
+### Too few protein factories
+Ribosomes make protein. Half the normal amount of one ribosome part means too few ribosomes. Early red cells need huge amounts of globin quickly. They cannot make enough GATA1, the master switch. Heme builds up without its globin and is toxic. p53 is switched on, and the cells die.
+| Gene | Points |
+| RPS19 | About 25% |
+| RPL5 | Cleft and thumb defects common |
+| RPL11 | Thumbs, heart; may have mild anaemia |
+| RPS26, RPS24, RPS17, RPL35A | Each a few percent. RPL35A: low neutrophils, poor immunity |
+| GATA1 | X-linked; low platelets and odd marrow cells; monosomy 7 |
+| TSR2 | X-linked; very rare |
+| TP53, gain of function | Marrow failure; not Li-Fraumeni |
+Whole-gene deletions make up 10 to 20%, so ask for copy number. No gene is found in 20 to 30%.
+## H
+- Pale from birth to 6 months; sleepy at feeds.
+- Hydrops, or miscarriages in the mother.
+- In either parent: anaemia as a baby, large red cells, a thumb or heart defect, bowel cancer when young.
+- Growth.
+- Infections.
+- Blood count that fell too far or too long after chemotherapy: a sign of a hidden case.
+- Steroids: did they work, and at what dose?
+## E
+| Look for | How |
+| Thumbs | Three bones (looks like a finger), split, small or flat ball of the thumb. Ask the child to pinch |
+| Radial pulse | May be weak or absent |
+| Face | Wide-set eyes, flat nose bridge, small jaw, ears |
+| Mouth | Look at and feel the palate for a cleft |
+| Neck | Short or webbed |
+| Heart | Murmur: hole between chambers |
+| Height | Plot; short even without steroids |
+Look at both parents’ hands too.
+## I
+- Count: large red cells, very low reticulocytes, normal white cells.
+- Before any transfusion: red cell adenosine deaminase (eADA) and a DNA sample. Donor cells spoil eADA.
+- Fetal haemoglobin after 6 months: often raised.
+- Parvovirus test.
+- Marrow: hardly any early red cells; other cells normal.
+- Heart and kidney scans. Immunoglobulins.
+### Diagnosis (2024): one of these is enough
+- A clear pathogenic variant in a listed gene, or
+- typical blood and marrow, with other causes ruled out.
+A raised eADA helps but is no longer needed.
+### Which code?
+R91 (cytopenia) and R92 (rare anaemia) both hold the main ribosome genes and GATA1. R91 is the natural first choice. TSR2 is on neither. If the test is normal, ask for copy number and think of <a href="#ref-juvenile-arthritis-and-rare-childhood-rheumatic-disease">ADA2 deficiency</a>, which is on both codes and can look the same.
+## V
+### New world advice (2024)
+| Topic | Advice |
+| Steroid dose for long use | No more than 0.3 mg/kg a day |
+| Haemoglobin before transfusion | Keep at 90 to 100 g/L at any age |
+| Iron | Start chelation early. MRI of liver and heart by age 5, then yearly |
+| Transplant | Matched sibling or fully matched unrelated donor; best under 10 years |
+| Bowel screening | From 20; every 5 years if normal |
+| Blood count | Every 3 to 4 months |
+| Whole-body MRI | Not advised |
+All rests on low-grade evidence and expert votes.
+### Cancer: how much more than expected?
+| Cancer | Times expected (2018, North America) |
+| All | 5 |
+| Bowel | 45 |
+| Osteosarcoma | 42 |
+| Acute myeloid leukaemia | 29 |
+| Myelodysplasia | About 350 |
+Big ratios on rare diseases: most people still do not get cancer. No gene has a clear link with cancer, apart from GATA1 with monosomy 7. Transplant does not remove the risk of solid tumours. It may raise it.
+### Transplant results
+In Germany and France 5-year survival was 91% with a sibling and 92% with a matched unrelated donor.
+### New treatments
+- Gene therapy: trials for people with RPS19 are being set up. A vector that raises GATA1 could suit any gene; it worked in cells and mice (2025).
+- Bitopertin, which lowers heme: a first small trial was published in 2026.
+- We found no approved gene therapy when checked.
+## X
+### Sum 1: parents’ tests normal, including eADA and gene
+New in the child. Sibling risk about 1 in 100 (mosaicism).
+### Sum 2: no gene found; parents’ counts normal
+Say 45% of cases are inherited (example), and normal parent counts and eADA pick up 80% of carrier parents. Left over: 0.45 × 0.2 = 0.09 against 0.55 new. Chance a parent carries it = 0.09/0.64 = 14%. Sibling risk = 14% × 1/2 = 7%.
+### Sum 3: the sibling donor
+A well brother is a full HLA match. The parent carries the gene. Chance he has it is 1 in 2 before testing. If his count is normal, it is lower but not zero. Test the gene. A silent donor gives a failing graft.
+### Sum 4: bowel cancer in plain numbers
+If 1 in 2,500 people get bowel cancer by 40 (example), 45 times is about 1 in 55.
+## D
+| Condition | Difference |
+| Transient erythroblastopenia of childhood | Over 1 year old; normal cell size and eADA; gets well in weeks |
+| Parvovirus | Positive test; often weak immunity |
+| <a href="#ref-fanconi-anaemia">Fanconi anaemia</a> | All cells fall, later; thumbs; chromosome breakage test |
+| Pearson syndrome | Vacuoles, ring sideroblasts; pancreas; mitochondrial deletion |
+| <a href="#ref-shwachman-diamond-syndrome">Shwachman-Diamond syndrome</a> | Low neutrophils; pancreas |
+| ADA2 deficiency | Stroke, rash; low ADA2 enzyme |
+| <a href="#ref-treacher-collins-syndrome">Treacher Collins syndrome</a> | Face alike with cleft; no anaemia |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Heart, cleft; low calcium |
+| Myelodysplasia with loss of 5q | Adult; RPS14 lost in the marrow only |
+## N
+About 8 in 10 respond to steroids at first. In the long run about 40% stay on steroids, 40% need transfusions and 20% need nothing (remission). Remission can end, above all in pregnancy. The main causes of death are iron overload, infection, transplant problems and cancer.
+## M
+### First year
+Transfuse. Avoid steroids until about 1 year, for growth, brain and live vaccines.
+### Steroid trial
+Prednisolone 2 mg/kg a day for a short time, then down. If the safe long-term dose does not hold the haemoglobin, stop.
+### Transfusion and iron
+Monthly blood. Start chelation after about 10 transfusions. Deferiprone can wipe out neutrophils in about 1 in 10 people with this disease: use only with expert advice.
+### Cancer checks
+Bowel from 20. Quick X-ray for bone pain. Avoid needless radiation. Breast and cervical screening as for all.
+### Others
+Growth and hormone checks, eye and bone checks on steroids, heart and thumb surgery, dental care, school support.
+## G
+- Dominant, 1 in 2, variable. About half are new.
+- Test both parents by gene, count and eADA.
+- GATA1, TSR2: X-linked.
+- Offer testing to well adult relatives: it matters for donors, pregnancy and bowel screening.
+## P
+- Women may need blood again in pregnancy. Risks: pre-eclampsia, small baby, loss.
+- Stop chelation when pregnant; get iron low first.
+- Fetus at risk: scan for hydrops by middle cerebral artery flow. Transfusion in the womb has been done.
+- CVS or PGT-M when the variant is known. PGT can also seek a matched donor; this needs HFEA approval.
+## Q
+? A baby of 3 months has haemoglobin 40 g/L, large cells and almost no reticulocytes. What must you take before the transfusion?
+= eADA, DNA, film, parvovirus and group. Then transfuse.
+? Her father has a three-boned thumb and a normal count. What does this mean?
+= He probably carries the variant. The risk for each child is 1 in 2. He should have bowel screening.
+? A well sister is a perfect match. When can she donate?
+= Only after the family variant is ruled out in her.
+? A man of 32 has bowel cancer. His count stays low for 8 weeks after each cycle. He has large red cells. What do you think of?
+= Hidden Diamond-Blackfan syndrome. Test with R91.
+## W
+- Do not miss the blood sample before the first transfusion.
+- Do not rely on a normal count to clear a donor.
+- Do not raise steroids to hold a number.
+## S
+DBA UK. Diamond Blackfan Anemia Foundation. Contact.
+## R
+- [Wlodarski 2024: world consensus](https://doi.org/10.1016/S2352-3026%2824%2900063-2)
+- [Vlachos 2018: cancer risk](https://doi.org/10.1182/blood-2018-05-848937)
+- [Voit 2025: GATA1 gene therapy](https://doi.org/10.1016/j.stem.2024.10.012)
+- [Gianferante 2021: RPL35A](https://doi.org/10.3324/haematol.2020.246629)
+@inherited-thrombophilia
+## K
+- Common and weak: factor V Leiden and the prothrombin variant.
+- Rare and stronger: lack of antithrombin, protein C or protein S.
+- Most people with factor V Leiden never have a clot.
+- A test after a clot rarely changes treatment. The clot story decides.
+- UK advice (2022): do not test first-degree relatives as a routine.
+- Heparin does not prevent miscarriage in inherited thrombophilia (ALIFE2, 2023). Do not test for it.
+- MTHFR testing has no value.
+- A newborn with black skin patches: give protein C at once and test.
+- R97 is for a likely single-gene cause only.
+## B
+| Trait | How common in Europeans |
+| Factor V Leiden, one copy | 5% |
+| Prothrombin variant, one copy | 1 to 2% |
+| Protein C or S lack | Under 0.5% each |
+| Antithrombin lack | About 1 in 2,000 to 5,000 |
+Leiden and the prothrombin variant are rare or absent in people from sub-Saharan Africa and East Asia. Clots in veins affect about 1 to 2 in 1,000 adults a year, and more with age.
+## T
+### Brakes and accelerators
+Clotting needs brakes. Antithrombin blocks thrombin. Protein C, helped by protein S, cuts up factors V and VIII.
+| Gene | What goes wrong |
+| F5 Leiden: p.Arg534Gln (old name R506Q) | Protein C cannot cut factor V well |
+| F2 c.*97G>A (old name G20210A) | More prothrombin is made |
+| SERPINC1 | Half the antithrombin. Some variants only spoil heparin binding: milder with one copy |
+| PROC, PROS1 | Half of protein C or S |
+| THBD, FGA, FGB, FGG | Very rare |
+Two faulty PROC or PROS1 copies: the baby clots in the skin, eyes and brain.
+### Why one gene is not enough
+Half of clots in people with these traits come with a trigger: surgery, plaster cast, pregnancy, pill, cancer, long bed rest.
+## H
+- Where was the clot, at what age, and what set it off?
+- Clots without a trigger; more than one; odd sites (gut, brain).
+- On treatment? Which drug, since when?
+- Relatives: who, age, trigger. Draw the pedigree. First-degree relatives count most.
+- Pill, HRT, pregnancy plans, planned surgery.
+- Clots in arteries point elsewhere: smoking, heart rhythm, antiphospholipid antibodies.
+- Learning problems, tall, lens problem: homocystinuria.
+## E
+| Look for | Meaning |
+| One swollen, hot, tender leg | New clot: same-day scan |
+| Brown skin, ulcers | Old clot damage |
+| Dark, painful patches after starting warfarin | Protein C or S lack |
+| Newborn: purple-black skin, white pupil | Two-copy protein C or S lack |
+| Net-like rash | Antiphospholipid syndrome |
+## I
+### Do not test at the wrong time
+| Test | Falsely low with |
+| Protein C | Warfarin, liver disease, severe infection |
+| Protein S | Warfarin, pregnancy, oestrogen, recent clot |
+| Antithrombin | Heparin, kidney protein loss, late pregnancy, recent clot |
+Wait until 3 months after an acute clot. DOAC tablets can make results falsely high. Gene tests for Leiden and prothrombin can be done at any time.
+### Before you think of genes
+Antiphospholipid antibodies after an unprovoked clot (UK advice). Cancer review. Blood count: JAK2 test for clots in the gut or brain veins.
+### R97
+Seen by a consultant haematologist or geneticist. Clot under 40, without a trigger or with a weak one, and a first-degree relative affected too. Only if the result will change care. It holds SERPINC1, PROC, PROS1, F2, F5, the fibrinogen genes, THBD and others. Some have only a weak link to clots. R112 and R115 are for bleeding from lack of factor II and factor V. They are not clot tests.
+## V
+### How big is the risk?
+| Trait | UK guideline, 2022 | Meta-analysis, 2024 |
+| Leiden, one copy | 5 times | 3.0 |
+| Leiden, two copies | Not given here | 5.6 |
+| Prothrombin, one copy | 3 times | 2.2 |
+| One copy of each | Not given here | 4.6 |
+| Antithrombin | About 15 times | 4.0 |
+| Protein C | 5 to 7 times | 3.2 |
+| Protein S | 5 to 7 times | 3.0 |
+The 2024 review pooled 107 papers and 107,130 people. It gives lower figures for the rare types. Older family studies picked the worst families. Some new ones include people with low levels but no gene variant. Use the family’s own story.
+### Pregnancy: chance of a first clot (2017)
+| Trait | Before birth, then after |
+| Antithrombin | 7.3%, 11.1% |
+| Protein C | 3.2%, 5.4% |
+| Protein S | 0.9%, 4.2% |
+| Leiden, two copies | 2.8%, 2.8% |
+| One copy of Leiden or prothrombin, or one of each | Under 3% in all |
+The ranges are wide. Most come from families with clots.
+### Miscarriage: ALIFE2 (2023)
+326 women with two or more losses and thrombophilia. Live birth: 72% with heparin, 71% without. The authors advise against heparin and against testing.
+### Guidelines differ
+The American guideline (2023) allows testing in some cases: a clot after a minor trigger, or a family history of antithrombin, protein C or S lack when choosing the pill. Nearly all of its advice rests on very weak evidence. The UK guideline (2022) is stricter. Use the UK one.
+## X
+### Sum 1: the pill in plain numbers
+Example figures. Clots in women not on the pill: 2 in 10,000 a year. The combined pill: about 3 times = 6. Leiden, one copy: 3 to 5 times = 6 to 10. Both together multiply: about 20 to 30 in 10,000. So even then more than 99.7% have no clot that year.
+### Sum 2: is Leiden the cause of this clot?
+5% of the public and about 20% of people with a clot carry it (example). At 4 times the risk, the share of clots in carriers due to it = (4 − 1)/4 = 75%. But this says nothing about whether the clot will return: the risk of a second one is only about 1.5 times.
+### Sum 3: both parents have one Leiden copy
+1 in 4 two copies, 1 in 2 one copy, 1 in 4 none. This is common: 5% × 5% = 1 in 400 couples.
+### Sum 4: testing to prevent one clot
+If testing 10,000 relatives finds 5,000 carriers, with a yearly risk of 5 in 1,000, that is 25 clots a year. Blood thinners for all would cause more major bleeds than that. So we do not treat well carriers.
+## D
+| Condition | Difference |
+| Antiphospholipid syndrome | Arteries and veins; losses; antibodies. Acquired |
+| Cancer | Weight loss; older |
+| Myeloproliferative disease | High counts; JAK2; gut veins |
+| Paroxysmal nocturnal haemoglobinuria | Dark urine; low counts |
+| <a href="#ref-homocystinuria">Homocystinuria</a> | Tall, lens moves down, learning problems |
+| Nephrotic syndrome | Swelling; protein in urine |
+| CADASIL | Strokes and migraine; NOTCH3 |
+| <a href="#ref-hereditary-haemorrhagic-telangiectasia">HHT</a> | Lung vessels let clots pass to the brain |
+## N
+Leiden, one copy: about 1 in 10 have a clot in their life. It raises leg clots more than lung clots. Life span is normal. Antithrombin lack in clot-prone families: about half have a clot by 50. Two-copy protein C lack: death or blindness without fast treatment.
+## M
+### After a clot
+Length of treatment depends on trigger, sex, bleeding risk and wish. NICE says do not offer thrombophilia tests to people who will stay on blood thinners.
+### Combined pill
+UK contraception advice (UKMEC): a known clotting gene variant is category 4, do not use. A parent, sibling or child with a clot under 45 is category 3. Progestogen-only methods and coils are fine. A negative gene test does not cancel the family history.
+### Skin-patch HRT
+Raises risk far less than tablets. Discuss with a menopause clinic.
+### Surgery and travel
+Tell the team. Heparin cover as for others at raised risk. Antithrombin concentrate in some.
+### Newborn with purpura
+Protein C and S levels, then protein C concentrate or fresh plasma straight away. Then treatment for life; liver transplant cures protein C lack.
+## G
+- Dominant, 1 in 2, low penetrance.
+- Two-copy disease: 1 in 4 if both parents carry one.
+- Relatives of a person with antithrombin, protein C or S lack: offer a choice, if it would change what they do.
+- No testing of children for Leiden.
+- Home tests often report Leiden and MTHFR. Repeat Leiden in an NHS lab only if it changes care. Reassure about MTHFR.
+## P
+- Earlier clot: heparin through pregnancy and 6 weeks after, for most.
+- No clot, antithrombin lack: specialist care, often high-dose heparin.
+- No clot, one copy of Leiden: count it with age, weight and other risks (RCOG score).
+- Prenatal testing only for severe two-copy disease.
+## Q
+? A well woman of 22 wants the pill. Her mother had a clot at 38, after a plaster cast, and has one Leiden copy. Should you test her?
+= The family history already makes the combined pill category 3. Offer another method. A test is not needed.
+? A man has low protein S on day 2 of a leg clot. What do you tell him?
+= Nothing yet. Clot and treatment lower it. Repeat after 3 months if it would change care.
+? A couple with four miscarriages and one Leiden copy ask for heparin.
+= It does not help. ALIFE2 found 72% and 71% live births. Look for other causes.
+? A baby has black patches on both legs at 12 hours. First step?
+= Take blood for protein C and S, then give protein C or fresh plasma at once.
+## W
+- Do not say “you have a clotting disease” for one Leiden copy.
+- Do not test levels on warfarin.
+- Do not order R112 or R115 for clots.
+## S
+Thrombosis UK. NHS page on blood clots. Contact for purpura fulminans.
+## R
+- [Arachchillage 2022: UK guideline](https://doi.org/10.1111/bjh.18239)
+- [Middeldorp 2023: American guideline](https://doi.org/10.1182/bloodadvances.2023010177)
+- [Quenby 2023: ALIFE2](https://doi.org/10.1016/S0140-6736%2823%2900693-1)
+- [Croles 2017: pregnancy](https://doi.org/10.1136/bmj.j4452)
+- [Alnor 2024: size of risk](https://doi.org/10.1007/s00277-024-05926-2)
+@von-willebrand-disease
+## K
+- The commonest inherited bleeding disorder.
+- Bleeding from the nose, gums, womb and gut. Joint bleeds only in severe types.
+- Type 1: too little. Type 2: faulty. Type 3: none.
+- Heavy periods from the first one are a key clue.
+- Blood group O lowers levels by about a quarter.
+- Levels rise with stress, illness, oestrogen, pregnancy and age. Repeat the test.
+- Type 2N looks like mild haemophilia A but is recessive and affects girls.
+- Desmopressin helps type 1. Avoid it in type 2B.
+- Gene test: R121, mainly for types 2 and 3.
+## B
+Up to 1 in 100 people have low levels, but few bleed. About 1 in 10,000 are under a clinic. In rich countries 60 per million are registered, against 1 per million in poor ones (2023), so most of the world’s cases are missed. Type 3: about 1 to 3 per million. More women than men are found, because of periods and childbirth.
+## T
+### One protein, two jobs
+Von Willebrand factor (VWF) is a long, sticky chain made in vessel walls and platelets. It ties platelets to a cut. It also carries factor VIII and protects it. The longest chains work best. An enzyme, ADAMTS13, trims them.
+| Type | Fault and inheritance |
+| 1 | Low level, 30 to 50% or less; dominant, variable |
+| 1C (Vicenza, p.Arg1205His) | Cleared too fast; dominant |
+| 2A | Long chains missing; dominant, rarely recessive |
+| 2B (p.Arg1306Trp, p.Val1316Met) | Too sticky; platelets fall; dominant |
+| 2M | Will not hold platelets; chains normal; dominant |
+| 2N (p.Arg854Gln) | Will not hold factor VIII; recessive |
+| 3 | No protein; two loss variants |
+### A trap for the lab
+VWF has a copy on chromosome 22 that does not work, matching exons 23 to 34. Bits can swap into the real gene (gene conversion). Tests must avoid reading the copy.
+### Low VWF
+A level of 30 to 50% with bleeding. Often no VWF variant is found. Blood group and other genes add up.
+## H
+- Nosebleeds over 10 minutes. How many a year?
+- Periods: pads soaked in an hour, clots bigger than a 10p coin, over 7 days, iron tablets.
+- Bleeding after teeth, tonsils or birth, above all a few days later.
+- Easy bruises over 5 cm without a knock.
+- Gut bleeding in older people with type 2A or 3.
+- Use a bleeding score (ISTH tool). Children may not have had a challenge yet: ask about the parents.
+- Draw the family. Are both sexes affected?
+## E
+| Look for | Meaning |
+| Bruises | Size and place; think of safeguarding too |
+| Pale | Iron lack |
+| Red dots on lips and tongue | <a href="#ref-hereditary-haemorrhagic-telangiectasia">HHT</a>, not this |
+| Stretchy skin, loose joints | Ehlers-Danlos syndrome |
+| Heart murmur of tight aortic valve | Acquired form: long chains are cut |
+| Swollen joints | Type 3 |
+## I
+- VWF antigen (how much), VWF activity (how well), factor VIII.
+- Count, blood group, ferritin.
+- Repeat at least twice when well. Not in the pill’s first weeks, in pregnancy or in illness.
+| Result | Points to |
+| Activity divided by antigen over 0.7 | Type 1 |
+| Under 0.7 | Type 2A, 2B or 2M |
+| Factor VIII much lower than VWF | 2N or haemophilia A |
+| All almost nil | Type 3 |
+Chain test (multimers) splits 2A from 2M. World advice (2021): under 30% is the disease, with or without bleeding. At 30 to 50%, bleeding must be present too.
+### Genetics
+- R121 is VWF alone. R90 holds it with other bleeding and platelet genes.
+- World advice prefers the gene test for type 2B, and a gene or binding test for type 2N.
+- Type 1 with a level over 30%: a gene test seldom helps.
+- Type 3: needed for carrier, prenatal and antibody risk advice.
+## V
+### What large studies show
+| Study | Finding |
+| Spain, 2017: 480 people | A likely variant in all but 13, all of type 1. 110 people changed type after testing |
+| Milan, 2022: 321 with type 2 | 82 variants. 88% had missense. 8% had three or more, mostly from gene conversion |
+So a “typical” result with several variants on one copy may be one event. Test the parents.
+### Regular treatment to prevent bleeds
+A small random trial (2019, 19 people) compared regular factor with factor on demand. Bleeds: 32 against 172, but one person had 112 of these. A UK cost study (2025) found regular treatment saves money in people who bleed often. The maker paid for that one.
+### New drugs
+- Vonicog alfa is man-made VWF. NHS England funds it for adults when desmopressin is not enough (2020).
+- Emicizumab does the job of factor VIII under the skin. A phase 3 trial in type 3 is under way. It is not licensed for this.
+- VGA039 blocks protein S. Early trials.
+## X
+### Sum 1: type 1 parent, level 25%
+1 in 2 to inherit the variant. About 60% of those who do will bleed enough to notice (example). Risk of clear disease = 30%.
+### Sum 2: healthy parents of a child with type 3
+Next child 1 in 4. Parents often have levels of 40 to 60%. Some have mild bleeding, so look at them as patients too.
+### Sum 3: is it haemophilia A or type 2N?
+A girl has factor VIII of 15% and VWF antigen of 70%. Her father has 90%, her mother 60%. Haemophilia in a girl needs skewed X-inactivation or two variants. Type 2N needs one variant from each parent. No family history in boys makes 2N likely. Test VWF and F8 together: the drugs and the risks differ (1 in 4 against 1 in 2 sons).
+### Sum 4: group O
+Group O people have about 25% lower levels. If the usual lower limit is 50%, many healthy group O people fall just below. Do not label them.
+## D
+| Condition | Difference |
+| <a href="#ref-haemophilia-a-and-b">Haemophilia A</a> | Boys; joints; VWF normal |
+| Platelet-type disease (GP1BA) | Copies 2B. The fault is in the platelet. Mix test or gene |
+| <a href="#ref-glanzmann-thrombasthenia">Glanzmann thrombasthenia</a> | VWF normal; platelets do not clump |
+| <a href="#ref-bernard-soulier-syndrome">Bernard-Soulier syndrome</a> | Giant, few platelets |
+| Acquired disease | Late start; aortic stenosis, myeloma, thyroid lack |
+| Ehlers-Danlos syndrome | Bruises; normal clotting tests |
+## N
+Type 1 often gets better with age as levels rise, but bleeding risk may not fall as much. Iron lack is common and harms energy and school work. Type 3 acts like moderate haemophilia. Gut bleeding from fragile vessels troubles older people with types 2A and 3.
+## M
+### For all
+Register at a haemophilia centre. Card. No aspirin or ibuprofen unless agreed. Hepatitis A and B vaccines. Dentist letter.
+### Small bleeds
+Pressure, tranexamic acid tablets or mouthwash.
+### Desmopressin
+Test dose first. Works in type 1 and some 2A and 2M. In 1C the rise is short. Not in 2B, under 2 years, or with heart artery disease. Limit fluids for 24 hours, as the sodium can fall.
+### Factor concentrate
+Types 2B and 3, and for major surgery. In type 3 about 1 in 10 to 20 make antibodies, with a risk of severe allergy, more so with large deletions.
+### Periods
+Tranexamic acid, hormone coil, pill. Check ferritin yearly. Do not call it “normal”.
+## G
+- Types 1, 2A, 2B, 2M: 1 in 2.
+- Types 2N and 3: 1 in 4.
+- Test relatives by VWF level first, then the known variant for type 2.
+- Newborns have high levels: retest after 6 months.
+## P
+- Levels rise two- to threefold in type 1. Check at booking, 28 and 34 weeks.
+- Aim for 50% or more (UK) for birth and a spinal block.
+- Levels fall within days: late bleeding up to 6 weeks. Give tranexamic acid.
+- Type 2B: watch the platelets. Type 3: no rise; factor needed.
+- Baby at risk: avoid ventouse, scalp clips and hard forceps. Cord blood finds type 3 only.
+- Prenatal test: type 3, if wanted.
+## Q
+? A girl of 13 has needed blood after her second period. VWF is 48% that day. Is she clear?
+= No. Stress and blood loss raise it. Repeat when well, and test platelet function.
+? A man labelled as mild haemophilia A does poorly on factor VIII: the level is gone in 3 hours. His sister is affected too. What is it?
+= Type 2N. Without VWF binding, factor VIII is lost fast. He needs a product with VWF.
+? A pregnant woman has type 2 disease and platelets of 60. Which type, and which drug is best avoided?
+= Type 2B. Avoid desmopressin.
+? The lab reports six VWF variants in one exon. What happened?
+= Gene conversion with the copy on chromosome 22. They sit on one allele. Check the parents.
+## W
+- One normal level does not rule it out.
+- Do not call every low level in group O a disease.
+- Do not stop care on the day of birth.
+## S
+The Haemophilia Society, with its women’s group. Local haemophilia centre.
+## R
+- [James 2021: world advice on diagnosis](https://doi.org/10.1182/bloodadvances.2020003265)
+- [Connell 2021: world advice on care](https://doi.org/10.1182/bloodadvances.2020003264)
+- [Borràs 2017: Spanish cohort](https://doi.org/10.3324/haematol.2017.168765)
+- [Seidizadeh 2022: type 2](https://doi.org/10.1182/bloodadvances.2022007216)
+- [Peyvandi 2019: prevention trial](https://doi.org/10.2450/2019.0183-18)
+@glanzmann-thrombasthenia
+## K
+- Platelets are normal in number and size but cannot stick to each other.
+- Bruises, nosebleeds, gum bleeding and very heavy first periods.
+- Genes: ITGA2B and ITGB3, side by side on 17q. Recessive.
+- The key test: no clumping with any agent except ristocetin.
+- Platelet transfusions can cause antibodies that make later ones fail. Save them for real need.
+- Recombinant factor VIIa is the main other option.
+- In pregnancy, the mother’s antibodies can cross and make the baby bleed.
+- Gene test: R90.
+## B
+About 1 in 1 million. More common where cousins marry and in some groups: Iraqi Jewish, Arab, South Indian, French Manouche and Irish Traveller families. Found by age 5 in most.
+## T
+### The missing hook
+Platelets carry about 80,000 hooks called αIIbβ3. When a vessel is cut, the hook opens and grabs fibrinogen. Fibrinogen joins one platelet to the next. Without hooks there is no plug.
+| Type | Hooks left |
+| I | Under 5%; most people |
+| II | 5 to 20% |
+| Variant | 20% or more, but they do not work |
+The type does not foretell how badly a person bleeds.
+### Two genes
+ITGA2B makes αIIb. ITGB3 makes β3. If one is missing, neither reaches the surface. β3 also pairs with αv on vessel and bone cells. ITGB3 disease might affect these, but no clear extra illness has been shown. One boy of 14 with ITGA2B disease and thin bones was reported in 2026. It is a single case.
+### Same genes, other pictures
+| Change | Picture |
+| Two loss variants | Glanzmann thrombasthenia |
+| One “always on” variant, such as p.Arg995Trp in ITGA2B | Mild low count, large platelets; dominant |
+| Common ITGB3 variant p.Leu59Pro (HPA-1) | None in the person; mother and baby may be mismatched, causing low platelets in the newborn |
+## H
+- Tiny red spots (petechiae) at birth or with crying.
+- Bruises as soon as the baby crawls. Has the family been through a safeguarding inquiry?
+- Nosebleeds: length, hospital visits.
+- Gums when teeth come or fall out.
+- First period: many need blood.
+- Past transfusions: how many, any that failed?
+- Related parents; same village or community.
+- Bleeding after tonsil removal, dental work or birth.
+## E
+| Look for | How, and meaning |
+| Petechiae | Press with a glass: they do not fade |
+| Bruises | Many ages, odd places |
+| Gums | Bleeding, poor brushing from fear |
+| Pallor | Iron lack |
+| Spleen, joints | Normal. If not, think again |
+## I
+- Count, size and film: normal. Clotting screen: normal.
+- Platelet function screen (PFA): very long.
+- Platelet aggregation in a specialist lab.
+| Agent | Glanzmann | Bernard-Soulier |
+| ADP, collagen, adrenaline | No clumping | Normal |
+| Ristocetin | Clumps | No clumping |
+- Flow cytometry: CD41 (αIIb) and CD61 (β3) low or absent. Needs only a little blood, so it suits babies.
+- Antibody tests: HLA and αIIbβ3, before and after transfusions.
+- Ferritin.
+### Genetics
+- R90 holds ITGA2B and ITGB3, with FERMT3 and the Bernard-Soulier genes.
+- Two variants on opposite copies. Test the parents.
+- French Manouche families: ITGA2B splice variant c.1544+1G>A.
+- Look for deletions if only one variant is found.
+## V
+### Reading a missense variant (2015)
+In 16,108 people, 182 new missense variants were seen in the two genes. Computer tools called 27 to 71% of them harmful. Almost none of these people had the disease. So a tool alone cannot class a variant. Flow cytometry is the best proof: it shows if the hook is there.
+### How well do treatments work? World registry, children (2019)
+| Treatment | Bleeds outside surgery that stopped |
+| Factor VIIa | 75 of 84 (89%) |
+| Factor VIIa with tranexamic acid or like | 64 of 76 (84%) |
+| Platelets, with or without it | 162 of 214 (76%) |
+No clots were reported in children. This was not a random trial: doctors chose the drug, and the maker of factor VIIa ran the registry.
+### New: sutacimig
+This antibody, given under the skin once a week, holds the body’s own factor VIIa near platelets. A phase 3 trial began in November 2026 with about 75 people. It is not licensed.
+### Transplant and gene therapy
+Marrow transplant has cured people with severe bleeding and antibodies. Gene therapy works in dogs and mice only.
+## X
+### Sum 1: sibling
+1 in 4. Test at birth by flow cytometry on a small sample.
+### Sum 2: healthy sister, partner not related
+q = 1/1,000, so carriers are 1 in 500. Risk to her child = 2/3 × 1/500 × 1/4 = 1 in 3,000.
+### Sum 3: affected woman marries her first cousin
+She has two faulty copies, so both her parents are carriers. His parent is the brother or sister of one of them: 1 in 2 to carry it. So he has a 1 in 4 chance. She passes on a faulty copy every time. He does so half the time, if he carries it. Risk = 1/4 × 1/2 = 1 in 8.
+### Sum 4: two genes, one test
+If about 60% of families have ITGA2B variants and 40% ITGB3 (example), and only one ITGA2B variant is found, the chance of a missed second one must be weighed against a chance carrier (1 in 650). In a proven case the missed variant is by far the better answer.
+## D
+| Condition | Difference |
+| <a href="#ref-bernard-soulier-syndrome">Bernard-Soulier syndrome</a> | Giant, few platelets |
+| <a href="#ref-von-willebrand-disease">Von Willebrand disease</a> | VWF level; type 3 can look alike |
+| Leukocyte adhesion defect III (FERMT3) | Same platelets plus bad infections; dense bones |
+| <a href="#ref-wiskott-aldrich-syndrome">Wiskott-Aldrich syndrome</a> | Tiny platelets; eczema; boys |
+| Immune low platelets | Low count |
+| Aspirin, clopidogrel, SSRIs | Drug history; settles |
+| Leukaemia | Film |
+| Inflicted injury | Pattern bruises. Both can be true |
+## N
+Life is near normal with good care. Spontaneous bleeds grow fewer with age. The dangers are the first period, childbirth, surgery, head injury and gut bleeding. Iron lack is almost universal in girls and women. About 1 in 4 or more make antibodies after platelets.
+## M
+### Every day
+Haemophilia centre with open access. Card and plan for school. Soft brush, six-monthly dentist. No aspirin or ibuprofen. No injections into muscle; vaccines under the skin with pressure. Iron.
+### Bleeds, step by step
+Pressure, nose pack that dissolves, tranexamic acid. Then factor VIIa early if it goes on. Then platelets for a life-threatening bleed or major surgery, HLA-matched if possible.
+### First period: plan at age 9 to 10
+Tranexamic acid and hormones ready at home. Continuous pill or a hormone coil. Tell the school.
+### Severe disease
+Transplant is considered with repeated major bleeds and antibodies. Test sibling donors.
+## G
+- Recessive, 1 in 4.
+- Carriers do not bleed; flow shows about half the hooks.
+- Offer testing to siblings, and to partners in cousin marriages or founder groups.
+## P
+- Joint clinic: haematology, obstetrics, fetal medicine, anaesthetics.
+- Check αIIbβ3 and HLA antibodies early and through pregnancy. They cross the placenta. The baby is a carrier and so has the hook, and can lose platelets and bleed into the brain.
+- Avoid platelets before and during pregnancy if you can.
+- No spinal block. Planned birth. Tranexamic acid and factor VIIa ready.
+- Late bleeding up to 6 weeks.
+- Baby: cord platelet count; head scan if low.
+- CVS or PGT-M for known variants.
+## Q
+? A girl of 2 has bruises and normal platelets, clotting screen and VWF. Social services are involved. What next?
+= Platelet function tests: flow cytometry for CD41 and CD61. Tell the safeguarding team that tests are not finished.
+? Platelets fail to clump with ADP, collagen and adrenaline but clump with ristocetin. Diagnosis?
+= Glanzmann thrombasthenia.
+? A woman with it is 12 weeks pregnant and had many transfusions. What is the danger to the baby?
+= Her antibodies attack the baby’s platelets. Risk of brain bleeding. Fetal medicine now.
+? A baby has the same platelet pattern and severe infections. Which gene?
+= FERMT3.
+## W
+- A normal count and clotting screen do not rule out a bleeding disorder.
+- Do not give platelets for small bleeds.
+- Do not wait for the first period to plan for it.
+## S
+The Haemophilia Society. Glanzmann’s Research Foundation.
+## R
+- [Zotz 2019: registry, children](https://doi.org/10.1055/s-0039-1696657)
+- [Poon 2015: registry, surgery](https://doi.org/10.3324/haematol.2014.121384)
+- [Nurden 2018: antibodies](https://doi.org/10.1016/j.tmrv.2018.05.002)
+- [Rottenstreich 2024: pregnancy](https://doi.org/10.1111/bjh.19528)
+- [Buitrago 2015: missense variants](https://doi.org/10.1073/pnas.1422238112)
+@bernard-soulier-syndrome
+## K
+- Few platelets, and they are giant.
+- Bleeding is worse than the count suggests.
+- Often mistaken for immune thrombocytopenia (ITP). Steroids and spleen removal do not help.
+- Genes: GP1BA, GP1BB, GP9. Recessive.
+- Key test: no clumping with ristocetin, and adding normal plasma does not mend it.
+- GP1BB lies in the 22q11.2 region.
+- One faulty copy can cause a mild dominant form.
+- Childbirth is dangerous for mother and baby.
+- Gene test: R90.
+## B
+About 1 in 1 million. Many families have related parents. The mild one-copy form is much more common, above all in Italy, and is one of the usual causes of inherited large platelets there.
+## T
+### The first grip
+At a cut, von Willebrand factor sticks to the wall. Fast-moving platelets grip it with a receptor called GPIb-IX-V. Without the receptor they roll past. The same receptor ties the platelet’s inner frame together. Without it the platelets are made too large and too few.
+| Gene | Part | Share of 211 families |
+| GP9 | GPIX | 44% |
+| GP1BA | GPIb alpha | 28% |
+| GP1BB | GPIb beta | 28% |
+GP5 variants do not cause the disease.
+### Different faults in the same receptor
+| Change | Picture |
+| Two loss variants | Bernard-Soulier syndrome |
+| One GP1BA variant, p.Ala172Val (Bolzano), and some GP1BB variants | Mild low count, large platelets; dominant |
+| GP1BA gain of grip | Platelet-type von Willebrand disease; dominant |
+| One GP1BB copy lost in 22q11.2 deletion | Slightly low count, large platelets |
+| 22q11.2 deletion with a GP1BB variant on the other copy | Full disease |
+## H
+- Bruises, nosebleeds and gum bleeding from the first years.
+- “ITP” that never got better. Count the courses of steroids. Was the spleen removed?
+- Low platelets since birth, or in a parent.
+- Heavy periods, bleeding after birth or teeth.
+- Heart defect, cleft, low calcium, learning or mental health problems: 22q11.2.
+- Deafness, kidney disease, early cataract in the family: MYH9.
+- Related parents.
+## E
+| Look for | Meaning |
+| Petechiae, bruises | Platelet type of bleeding |
+| Pallor | Iron lack |
+| Spleen | Normal |
+| Long fingers, short eye openings, nasal speech, heart scar | 22q11.2 deletion |
+| Hearing aids, glasses | MYH9 |
+## I
+- Film: giant platelets, some as big as a red cell or larger.
+- Count by hand or with a CD61 method. Machines miss giant platelets and count too few. They may give no value for platelet size.
+- Old counts: were they ever normal? A normal count in the past argues against an inherited cause.
+- Aggregation: normal or near normal with ADP and collagen; none with ristocetin. VWF level normal.
+- Flow cytometry: CD42a (GPIX) and CD42b (GPIb alpha) low or absent. Set the machine for large cells.
+- Test the parents: count, size and flow.
+### Genetics
+- R90 holds all three genes with MYH9, NBEAL2, VWF and ITGA2B.
+- GP1BB is hard to read (rich in G and C): ask about coverage.
+- Microarray if there are signs of 22q11.2 deletion, or if a GP1BB variant looks as if it is on both copies but only one parent carries it.
+## V
+### World consortium (2014)
+211 families: 132 studied by the group and 79 from papers. 112 different variants. 85% had the same variant on both copies, which fits related parents and founder variants. One of these, GP9 p.Asn61Ser, is seen across northern Europe.
+### Pregnancy review (2010)
+| Outcome | In 30 pregnancies (18 women) |
+| Heavy bleeding in 24 hours | 10 (33%) |
+| Heavy bleeding later | 12 (40%) |
+| Needed blood | 15 |
+| Womb removed in an emergency | 2 women |
+| Baby with low platelets from mother’s antibodies | 6; one died in the womb and one after birth |
+These come from case reports. Bad outcomes are more likely to be written up, so true risks may be lower. But the plan must be made for the worst.
+### How wrong can a label be?
+A giant-platelet film with a lifelong low count is not ITP until it has been looked into. Each wrong year brings steroids, and sometimes a lost spleen.
+## X
+### Sum 1: sibling
+1 in 4. Healthy siblings: 2/3 are carriers, sometimes with large platelets.
+### Sum 2: healthy sister’s child, partner not related
+q = 1/1,000; carriers 1 in 500. 2/3 × 1/500 × 1/4 = 1 in 3,000.
+### Sum 3: a baby with 22q11.2 deletion
+One GP1BB copy is gone. GP1BB causes 28% of cases, so the frequency of faulty GP1BB copies is about the square root of 0.28 in a million = 1 in 1,900. So about 1 in 1,900 people with the deletion would also have Bernard-Soulier syndrome. That is some 500 times the general risk, yet still rare. Large platelets alone need no gene test. Real bleeding does.
+### Sum 4: affected parent with 22q11.2 deletion and a GP1BB variant
+Every child gets one or the other: half get the deletion, half the variant. None has Bernard-Soulier syndrome unless the partner adds a variant.
+## D
+| Condition | Difference |
+| Immune thrombocytopenia | Count once normal; gets better with treatment |
+| MYH9 disease | Blue spots in neutrophils; deaf, kidneys, cataract; dominant; mild bleeding |
+| Grey platelet syndrome (NBEAL2) | Pale platelets; spleen; marrow scars |
+| Platelet-type and <a href="#ref-von-willebrand-disease">type 2B disease</a> | Clump too easily with ristocetin |
+| <a href="#ref-glanzmann-thrombasthenia">Glanzmann thrombasthenia</a> | Normal count; clumps only with ristocetin |
+| GATA1 disease | Boys; anaemia |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Mild count change alone |
+| <a href="#ref-noonan-syndrome">Noonan syndrome</a> | Heart, face; mixed bleeding tests |
+## N
+Life-long and moderate to severe. The count is often 20 to 100 and may change over time in one person. Bleeding eases a little with age. No raised cancer risk is known, unlike RUNX1, ETV6 and ANKRD26 disease. That is one more reason to name the gene.
+## M
+### Every day
+Haemophilia centre, card, no aspirin or ibuprofen, dental care, iron.
+### Bleeds
+Tranexamic acid first. Desmopressin helps some: do a test. Factor VIIa when these fail. Platelets for major bleeds and surgery, HLA-matched if possible, as antibodies to the receptor can form.
+### Stop wrong treatment
+No more steroids or immune drugs for “ITP”. No spleen removal. If the spleen is already gone: vaccines, penicillin and an alert card.
+### Periods
+Plan before they start: tranexamic acid, pill or hormone coil.
+### Rare
+Transplant for severe disease with antibodies.
+## G
+- Recessive, 1 in 4.
+- One-copy form: dominant, 1 in 2, mild.
+- Relatives: count, film and flow first; then the known variant.
+- Look again at relatives who were told they have “ITP”.
+## P
+- See a joint clinic before pregnancy if possible.
+- Test for antibodies to GPIb-IX and HLA through pregnancy.
+- Plan the birth: factor VIIa, tranexamic acid and matched platelets ready. No spinal block.
+- Watch for bleeding for at least 6 weeks.
+- Baby: avoid ventouse and scalp clips. Cord count. Head scan if low.
+- CVS or PGT-M if the variants are known.
+## Q
+? A woman of 28 had “ITP” since age 3. Four courses of steroids and a spleen removal did not help. Her film shows platelets the size of red cells. What test?
+= Flow for CD42 and aggregation with ristocetin; then R90.
+? There is no clumping with ristocetin. You add normal plasma and it now clumps. What is it?
+= Von Willebrand disease. In Bernard-Soulier syndrome plasma does not help.
+? A child with 22q11.2 deletion has platelets of 110, a little large, and no bleeding. What do you do?
+= Explain it. No test. Tell the surgeon before an operation, and test further if bleeding is out of proportion.
+? A father and two children have mild low counts and large platelets, and no bleeding. Which causes come to mind?
+= MYH9, one-copy GP1BA or GP1BB, and ITGA2B or ITGB3. Check hearing, urine and eyes.
+## W
+- Do not trust the count from the machine alone.
+- Do not treat a lifelong low count as ITP.
+- Do not forget the baby’s platelets.
+## S
+The Haemophilia Society. Platelet Society (UK). Max Appeal for 22q11.2.
+## R
+- [Savoia 2014: world consortium](https://doi.org/10.1002/humu.22607)
+- [Peitsidis 2010: pregnancy](https://doi.org/10.1111/j.1365-2516.2009.02137.x)
+- [Demirci 2023: a planned birth](https://doi.org/10.1177/1753495X211067119)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

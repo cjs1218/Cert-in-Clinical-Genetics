@@ -579,6 +579,24 @@ bradykinin = a chemical that makes small blood vessels leak and causes swelling.
 C1 inhibitor = a blood protein that holds back the pathway that makes bradykinin.
 regulatory T cells = immune cells that stop other immune cells from attacking the body.
 slit lamp = the microscope used by eye doctors to look inside the front of the eye.
+reticulocyte; reticulocytes = a young red cell. A high count means that the marrow is working hard to replace lost cells.
+spherocyte; spherocytes = a red cell shaped like a small ball instead of a disc.
+haemolysis = early breakdown of red cells. It causes anaemia and jaundice.
+splenectomy = an operation to remove the spleen. It raises the risk of severe infection for life.
+parvovirus = the virus of slapped cheek disease. It stops red cell making for a week or two.
+EMA binding = a flow cytometry test with a dye that sticks to the red cell skin. It is low in hereditary spherocytosis.
+MCHC = how tightly haemoglobin is packed in red cells. It is high in spherocytosis.
+antiglobulin test; direct antiglobulin test = a test for antibodies stuck to red cells (Coombs test). Positive in immune haemolysis.
+Heinz body; Heinz bodies = a clump of damaged haemoglobin inside a red cell, seen with a special stain.
+eADA; adenosine deaminase = an enzyme in red cells. It is often high in Diamond-Blackfan syndrome. Test it before any transfusion.
+thrombophilia = a tendency, inherited or not, to form blood clots.
+tranexamic acid = a drug that stops clots from breaking down too soon. It is used for nose, mouth and womb bleeding.
+desmopressin = a hormone drug that makes vessel walls release von Willebrand factor and factor VIII.
+ristocetin = a chemical used in the lab to make platelets clump with the help of von Willebrand factor.
+multimers = the chains, long and short, that von Willebrand factor forms in blood. The long ones work best.
+platelet aggregation = a lab test that shows if platelets clump when given different triggers.
+flow cytometry = a lab method that counts cells and measures the markers on their surface, one cell at a time.
+purpura fulminans = black, dying patches of skin from tiny clots. In a newborn it suggests a lack of protein C or S.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

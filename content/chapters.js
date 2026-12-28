@@ -3632,45 +3632,45 @@ E Jaundice, pallor, dark urine, usually no large spleen.
 I Enzyme test, repeated 6 to 8 weeks after an attack. • Film: bite cells, Heinz bodies. • Women: enzyme may look normal, so DNA helps. • R92 for chronic haemolysis.
 D Spherocytosis, sickle cell disease, autoimmune haemolysis, unstable haemoglobin, haemolytic uraemic syndrome and pyruvate kinase deficiency.
 N Most have no symptoms for life. Attacks are self-limiting but may need transfusion. Severe newborn jaundice can cause brain injury.
-M Written list of drugs to avoid: rasburicase, primaquine, tafenoquine, dapsone, methylene blue, nitrofurantoin, some quinolones. • No fava beans. • Early review of newborn jaundice.
+M Written list of drugs to avoid: rasburicase, pegloticase, primaquine, tafenoquine, dapsone, methylene blue, and with care nitrofurantoin and quinolones (BNF). • No fava beans. • Early review of newborn jaundice.
 G X-linked. Sons of a carrier 1 in 2. All daughters of an affected man are carriers. In high-frequency groups, women may have two copies.
 P Avoid nitrofurantoin near birth. Tell the neonatal team.
 S G6PD Deficiency UK groups.
 
 @pyruvate-kinase-deficiency
-B Red cells depend on this enzyme for energy. PKLR variants shorten their life. It affects about 1 in 20,000 to 300,000, more in Amish and Roma groups. High 2,3-BPG helps oxygen release, so anaemia is better tolerated than expected.
+B Red cells depend on this enzyme for energy. PKLR variants shorten their life. It affects about 1 in 100,000 to 300,000, more in Amish and Roma groups. High 2,3-BPG helps oxygen release, so anaemia is better tolerated than expected.
 H Newborn jaundice needing exchange transfusion, tiredness, gallstones, iron treatment given wrongly. • Related parents.
 E Pallor, jaundice, spleen, forehead bossing, leg ulcers.
 I Enzyme activity (interpret with reticulocytes and recent transfusion). • R92. • Ferritin and liver MRI for iron. • Exclude KLF1 disease.
 D G6PD deficiency, spherocytosis, congenital dyserythropoietic anaemia, thalassaemia, glucose-6-phosphate isomerase and other enzyme defects.
 N Ranges from fetal swelling to mild anaemia. Iron overload occurs even without transfusion. After spleen removal, reticulocytes rise sharply and clots are more common.
-M Folic acid; transfuse by symptoms. • Chelation. • Spleen removal after 5 in severe cases. • Mitapivat depends on current licence and guidance; it does not work with two non-missense variants. • Bone and gallstone checks.
+M Folic acid; transfuse by symptoms. • Chelation. • Spleen removal after 5 in severe cases. • Mitapivat is licensed in Europe for adults, but NICE has no advice (TA867 stopped in 2023), so it is not routine. It does not work with two non-missense variants. • Bone and gallstone checks.
 G Autosomal recessive, 1 in 4. Siblings often have similar severity.
 P Anaemia may worsen in pregnancy. Fetal Doppler if a previous baby was severely affected.
 S Contact, UK rare anaemia networks.
 
 @diamond-blackfan-anaemia
-B Ribosome faults stop red cell production through p53. RPS19 causes about 25%; over 20 other ribosomal genes, GATA1 and TSR2 follow. Incidence is about 5 to 7 per million births.
+B Ribosome faults stop red cell production through p53. RPS19 causes about 25%; over 20 other ribosomal genes, GATA1 and TSR2 follow. Incidence is about 5 to 10 per million births.
 H Pallor at 2 to 3 months, poor feeding, small size. • Mild lifelong anaemia or thumb anomaly in a parent. • Miscarriages and hydrops.
 E Thumbs (three bones, flat thenar), cleft, wide-set eyes, webbed neck, heart, height, kidneys.
-I Large red cells, low reticulocytes, normal white cells and platelets. • eADA before transfusion. • R91 with copy number. • Marrow. • Echocardiogram and kidney scan. • Parvovirus test.
+I Large red cells, low reticulocytes, normal white cells and platelets. • eADA before transfusion. • R91 with copy number (TSR2 is not on it). • Marrow. • Echocardiogram and kidney scan. • Parvovirus test.
 D Transient erythroblastopenia of childhood, Fanconi anaemia, Pearson syndrome, parvovirus, 22q11.2 deletion, Treacher Collins syndrome, and CECR1 (ADA2) deficiency.
 N About 20% reach remission by 25. About 40% stay on steroids and 40% on transfusion. Cancer risk is about 5 times higher: bowel, osteosarcoma, myelodysplasia, leukaemia.
-M Transfuse in the first year; start steroids after 1. • Chelation. • Transplant from a tested sibling. • Growth, hormone and heart checks. • Bowel cancer screening from about 20 is suggested internationally.
+M Transfuse in the first year; start steroids after 1. • Chelation. • Transplant from a tested sibling. • Growth, hormone and heart checks. • Bowel cancer screening from 20, every 5 years (world consensus, 2024).
 G Autosomal dominant, 1 in 2, variable penetrance; 55% new. GATA1 and TSR2: X-linked. Test parents’ blood count, eADA and variant, even if well.
 P Affected women risk pre-eclampsia, loss and anaemia. Scan for hydrops by Doppler.
 S DBA UK.
 
 @inherited-thrombophilia
-B Factor V Leiden and the prothrombin variant are common and weak. Deficiency of antithrombin, protein C or protein S is rare and stronger. Lifetime clot risk with one Leiden copy is about 10%; two copies raise risk about 10 to 18 times.
+B Factor V Leiden and the prothrombin variant are common and weak. Deficiency of antithrombin, protein C or protein S is rare and stronger. Lifetime clot risk with one Leiden copy is about 10%; two copies raise risk about 6 times in a 2024 review (older studies gave higher figures).
 H Age, site and trigger of clot, pill, pregnancy, cancer, surgery. • First-degree relatives with clots under 50. • Newborn skin necrosis or eye bleeding (protein C).
 E Leg changes, unusual sites, skin necrosis on warfarin.
-I Test only if it changes care: usually unprovoked clot plus strong family history, after stopping treatment. • Not in the acute phase or on some anticoagulants. • Antiphospholipid tests. • R97 when criteria are met.
+I Test only if it changes care. UK advice (2022): not as a routine after a clot or in relatives. Protein tests 3 months or more after the clot. • Not in the acute phase or on some anticoagulants. • Antiphospholipid tests. • R97 when criteria are met.
 D Antiphospholipid syndrome, cancer, myeloproliferative disease (JAK2), PNH, homocystinuria, nephrotic syndrome, and pregnancy-related falls in protein S.
 N Most Leiden carriers never clot. Antithrombin deficiency: about half have a clot by 40 to 50. Two faulty protein C copies: life-threatening disease at birth.
 M Anticoagulation by clot history. • Avoid combined oestrogen pill with family history plus a strong defect. • Cover for surgery. • Protein C concentrate for newborn disease.
 G Autosomal dominant with low penetrance, 1 in 2. Do not test children or whole families for Leiden. MTHFR testing has no value.
-P Heparin in pregnancy and for 6 weeks after for high-risk groups. Leiden is not a proven cause of early miscarriage.
+P Heparin in pregnancy and for 6 weeks after for high-risk groups. Heparin did not raise live births after miscarriages in the ALIFE2 trial (2023), so do not test for this.
 S Thrombosis UK.
 
 @von-willebrand-disease
