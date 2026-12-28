@@ -50237,7 +50237,7 @@ If 95% have typical male genitals, 1 in 20 does not. A clear male scan improves 
 ### Sum 3: chance findings
 UK Biobank: 186 women had the 45,X/46,XX mosaic and 30 had full 45,X. That is six mosaics to one. In Turner clinics the full form is far more common. This is ascertainment bias.
 ### Sum 4: tumours in 45,X/46,XY
-In 100 people from one centre, 5 tumours were found, all in those raised as girls. That is 5% overall, but the risk is higher in abdominal gonads.
+In 100 people from three hospitals, 5 tumours were found, all in those raised as girls. That is 5% overall, but the risk is higher in abdominal gonads.
 ## D
 - Full Turner or Klinefelter syndrome.
 - Age-related loss of X or Y in blood.
