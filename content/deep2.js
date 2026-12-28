@@ -42088,4 +42088,988 @@ Ectodermal Dysplasia Society. Alopecia UK. PC Project (pachyonychia). Nail Patel
 - [Peschel 2022: classification update](https://doi.org/10.3390/genes13122327)
 - [Wright 2019: working definition](https://doi.org/10.1002/ajmg.a.61045)
 - [Kantaputra 2011: WNT10A in missing teeth](https://doi.org/10.1002/ajmg.a.33840)
+
+@inherited-dystonia
+## K
+- Dystonia is a pull or twist caused by muscles working against each other. It is often patterned and worse with action.
+- Three questions: when did it start, where, and what comes with it?
+- Isolated dystonia rarely has a gene: 4% in a large exome study. With other neurological signs, it was 45%.
+- Every child with dystonia needs a levodopa trial and a check for Wilson disease.
+- TOR1A: child, starts in a leg or arm, spreads, thinking normal. Only about 3 in 10 carriers are ever affected.
+- SGCE: jerks and dystonia that ease with alcohol. Silent when inherited from the mother.
+- KMT2B and VPS16 often respond to deep brain stimulation, so a gene result can change treatment.
+## B
+Dystonia is grouped by age, body region, timing and whether other signs are present. In a European study of 764 people, causal variants were found in 19% of 728 families and involved 78 different disorders. Two thirds of the variants were in genes better known for developmental disorders. The older names (DYT1, DYT11) are being replaced by gene names, such as DYT-TOR1A.
+## T
+### Isolated or nearly so
+| Gene | Pattern | Clue |
+| TOR1A | Dominant, 30% | Limb first, before 26 |
+| THAP1 | Dominant, 50 to 60% | Neck, voice, mouth |
+| KMT2B | Mostly new | Legs, then voice; short, long face |
+| VPS16 | Dominant | Mouth and speech early |
+| GNAL, ANO3 | Dominant | Adult, neck; tremor |
+### With other signs
+| Gene | Extra |
+| SGCE | Jerks, anxiety |
+| GCH1, TH, SPR | Better after sleep; levodopa |
+| ATP1A3 | Sudden start after fever or stress |
+| ADCY5 | Facial twitches, sleep attacks |
+| TAF1 | Filipino men, parkinsonism |
+| TIMM8A | Boys, deaf first |
+| PANK2, WDR45 | Iron on MRI |
+### Why SGCE skips
+The mother’s copy is switched off by imprinting. A child who inherits the variant from the father is nearly always affected. From the mother, about 5% are.
+## H
+- Body part first, age, spread, and what brings it on.
+- Better after sleep, worse by evening (levodopa-responsive).
+- Birth history. Do not accept “cerebral palsy” if the MRI is normal or the child is getting worse.
+- Medicines: anti-sickness and antipsychotic drugs.
+- Alcohol effect, jerks, anxiety, compulsions.
+- Deafness, sight, learning, seizures.
+- Liver disease, mood change (Wilson).
+- Family: tremor, turned foot, wry neck, voice strain, writer’s cramp.
+## E
+| Look for | How | Suggests |
+| Task effect | Write, walk forwards then backwards, run | Dystonia changes with task |
+| Trick | Light touch to the chin | Dystonia |
+| Voice | Hold “ah”, read aloud | THAP1, KMT2B, VPS16 |
+| Jerks | Arms out, pour water | SGCE |
+| Tone, reflexes | Toe up without stroke | Dystonic toe, or true spasticity |
+| Eyes | Slit lamp; follow finger | Copper rings; NPC, ataxia |
+| Growth, face | Plot | KMT2B |
+| Hearing | Test | TIMM8A |
+| Face twitches | Watch at rest | ADCY5 |
+| Fixed joints | Move gently | Late disease; needs early surgery plan |
+## I
+### Everyone under about 50
+Copper, caeruloplasmin, 24-hour urine copper; MRI with iron-sensitive images. Levodopa trial, built up slowly and held for some weeks.
+### Children
+Lactate, amino acids, urine organic acids, creatine metabolites. Spinal fluid neurotransmitters and glucose if onset is in infancy or the picture is unclear.
+### Genetic tests
+- R57 for childhood onset with a likely single gene cause.
+- R56 for adults: isolated dystonia starting before 30, or familial; complex dystonia before 45, or familial.
+- R28 or R27 with delay. KMT2B can be lost in a 19q13 deletion, so ask about copy number.
+- Isolated neck or eyelid dystonia starting after 40: usually no gene test.
+## V
+| Picture | Think of |
+| Foot turns in at 8, spreads in 5 years | TOR1A |
+| Tiptoe walking, then voice loss, short | KMT2B |
+| Jerky arms, better with wine | SGCE |
+| Worse by evening | GCH1 |
+| Froze up overnight after fever | ATP1A3 |
+| Deaf boy, then dystonia | TIMM8A |
+| Tongue pushed out, falls, dark globus on MRI | PANK2 |
+| Teen, slurred speech, liver tests raised | Wilson disease |
+## X
+### Sum 1: TOR1A
+Child of a carrier: 0.5 to inherit x 0.3 to be affected = 15%. A well carrier over 26 to 30 is unlikely to develop it, but can still pass it on.
+### Sum 2: SGCE, affected man
+His children: 0.5 x 0.95, about 48%.
+### Sum 3: SGCE, affected woman
+Her children: 0.5 x 0.05, about 2 to 3%. Her carrier sons can have affected children, so the family story seems to skip.
+### Sum 4: KMT2B, new, parents clear
+About 1%. An affected person has a 1 in 2 chance of passing it on.
+## D
+- Levodopa-responsive dystonia, which mimics cerebral palsy.
+- Wilson disease, NBIA, GLUT1 deficiency, glutaric aciduria.
+- Drug-induced dystonia.
+- Functional dystonia: sudden, fixed, pain. Needs positive signs, not only normal tests.
+- Neck: tight muscle, unstable upper spine, tumour, squint.
+- Sandifer syndrome: arching with reflux.
+## N
+TOR1A often becomes generalised within about 5 years when it starts in a leg. Life span is normal in isolated disease. KMT2B usually spreads from the legs up to the voice. Dystonic storm (continuous severe spasms) is rare and can be fatal.
+## M
+- Levodopa responders: treat for life.
+- Trihexyphenidyl, raised slowly; watch memory and dry mouth. Baclofen, clonazepam.
+- Botulinum toxin for focal disease.
+- Deep brain stimulation: consider early in TOR1A and KMT2B, before joints fix. In 26 people with VPS16 disease, 73% responded and the mean movement score improved by 42%. Fixed deformity and spasticity predicted less benefit.
+- SGCE: zonisamide or stimulation; screen for anxiety and alcohol use.
+- Emergency letter for dystonic storm: sedation and intensive care.
+## G
+- “The muscles are healthy. The brain’s signal to them is unbalanced.”
+- Low penetrance is hard to grasp: draw 10 people, colour 3.
+- Imprinting: “The gene works only from Dad’s copy.”
+- Predictive testing in well children is not usually done, except if it would lead to treatment.
+- Pain and stares wear people down. Ask.
+## P
+Testing in pregnancy is possible but rarely chosen when penetrance is low. Review trihexyphenidyl, baclofen and botulinum toxin before conception. A stimulator is not a bar to pregnancy; tell the anaesthetist, and avoid diathermy.
+## Q
+? Which two treatable causes must you exclude in every young person with dystonia?
+= Levodopa-responsive dystonia and Wilson disease.
+? What is the chance that a child of a TOR1A carrier is affected?
+= About 15%.
+? A woman has myoclonus-dystonia. Why are her children usually well?
+= SGCE from the mother is silenced by imprinting.
+? In exome testing, which dystonia has the highest yield?
+= Dystonia with other neurological signs: 45%.
+? Which gene links leg dystonia, voice loss and short stature?
+= KMT2B.
+## W
+- Continuous spasms, fever and dark urine: dystonic storm. Emergency.
+- Sudden worsening with a stimulator: check the battery.
+- Do not stop baclofen suddenly.
+## S
+Dystonia UK. Wilson’s Disease Support Group UK. Contact.
+## R
+- [Zech 2020: exome in 764 people](https://doi.org/10.1016/S1474-4422%2820%2930312-4)
+- [Svorenova 2025: brain stimulation in VPS16 disease](https://doi.org/10.1002/ana.27290)
+- [Hereditary dystonia overview, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1155/)
+
+@paroxysmal-movement-disorders
+## K
+- Attacks of dystonia, chorea or ataxia with normal movement between them, and the person stays awake.
+- Ask two things: what sets it off, and how long does it last?
+- Sudden movement, seconds: PRRT2. Tiny doses of carbamazepine work.
+- Alcohol, coffee or tiredness, minutes to hours: PNKD.
+- Long exercise, 5 to 30 minutes: SLC2A1. A ketogenic diet works.
+- From sleep: usually epilepsy (sleep-related hypermotor epilepsy).
+- Baby fits that stopped by age 2, then teenage attacks: the same PRRT2 variant.
+## B
+These disorders are uncommon and often labelled as anxiety, tics or epilepsy for years. PRRT2 is the leading gene. In a review of 1,444 published cases, 42% had self-limited infantile epilepsy, 39% kinesigenic attacks, and 14% both. One variant, c.649dupC, made up 78.5%. A family history was present in 89%.
+## T
+### Four patterns
+| Type | Trigger and length | Gene |
+| Kinesigenic | Sudden movement; under 1 minute | PRRT2, TMEM151A |
+| Non-kinesigenic | Alcohol, caffeine, stress; 10 minutes to hours | PNKD, KCNMA1 |
+| Exercise-induced | 10 minutes or more of exercise; 5 to 30 minutes | SLC2A1; GCH1, PDHA1 |
+| Episodic ataxia | Stress, exertion; seconds to hours | KCNA1, CACNA1A |
+### How the genes work
+PRRT2 calms the release of transmitters at the nerve ending. Loss of one copy makes circuits too excitable. SLC2A1 carries glucose into the brain, so attacks follow when demand exceeds supply.
+### Bigger pictures
+16p11.2 deletion removes PRRT2 along with other genes: expect learning or speech problems. Two faulty copies of PRRT2 cause worse disease with ataxia and delay. ADCY5, ATP1A3 and PDE10A give attacks on a background that is not normal.
+## H
+- Ask for a phone video. It is the best test.
+- First movement after rest: standing up at a crossing, starting a race.
+- A warning feeling, such as tingling, in many with PRRT2.
+- Number each day, length, one or both sides, speech stopped?
+- Awareness: always kept. If lost, think epilepsy.
+- Baby seizures in the person or relatives at 3 to 12 months.
+- Migraine with weakness.
+- Effect of food, fasting, alcohol, coffee.
+- Adult onset: multiple sclerosis, stroke, diabetes, low calcium.
+- Effect on life: crossing roads, sport, school, fear of being watched. Many hide the attacks for years, so ask directly.
+- Medicines tried, and at what dose. A failed trial of an epilepsy drug for another reason does not rule out PRRT2.
+## E
+| Look for | How | Suggests |
+| Between attacks | Full examination | Normal in primary forms |
+| Trigger test | Sit 5 minutes, then jump up | Kinesigenic |
+| Exercise test | Brisk walk or run, supervised | SLC2A1 |
+| Head size | Plot | Small: SLC2A1 |
+| Eyes | Gaze-evoked wobble | CACNA1A |
+| Muscle ripple | Look at hands and round eyes | KCNA1 |
+| Face twitches | At rest | ADCY5 |
+| Tap face, cuff on arm | Spasm | Low calcium |
+| Reflexes, vision | Signs that stay | Demyelination |
+## I
+- Clear PRRT2 picture in a teenager with family history: gene test, no scan needed.
+- Otherwise: calcium, glucose, thyroid, EEG, MRI.
+- Exercise-induced or fasting attacks: fasting spinal fluid and blood glucose together.
+### Genetic tests
+- R66 for paroxysmal central nervous system disorders likely to be single gene.
+- R57 or R56 when there is dystonia between attacks.
+- R28 if there is delay or autism (16p11.2 deletion).
+## V
+| Picture | Think of |
+| Boy of 12, freezes and twists on starting to run, 10 seconds | PRRT2 |
+| After two glasses of wine, 2 hours | PNKD |
+| Leg cramps up after a long walk; small head | SLC2A1 |
+| Unsteady for hours, eye wobble between | CACNA1A |
+| Unsteady for seconds, muscle ripples | KCNA1 |
+| Attacks in sleep, thrashing | Sleep-related epilepsy |
+| Wakes with chorea, facial twitch | ADCY5 |
+| Woman of 30, painful spasms, new | Multiple sclerosis |
+## X
+### Sum 1: PRRT2, affected parent
+1 in 2 to inherit. With penetrance of 60 to 90%, 30 to 45% will have seizures, attacks or both.
+### Sum 2: baby of a carrier
+Warn the parents before birth. Seizures, if they come, start at about 3 to 12 months and usually stop by 2.
+### Sum 3: two carrier parents
+Rare, more often in related parents. 1 in 4 for the severe two-copy form.
+### Sum 4: SLC2A1
+Usually new. An affected person has a 1 in 2 chance. Mild adults exist, so check parents.
+## D
+- Focal epilepsy: awareness, EEG, same each time.
+- Tics: urge, can be held back.
+- Functional attacks: variable, distractible. Can coexist.
+- Stereotypies in young children.
+- Shuddering attacks in babies.
+- Cataplexy: laughter, drops.
+- Low glucose, low calcium.
+## N
+PRRT2 attacks start at 7 to 15, may reach 100 a day, and ease after 20 to 30. Thinking and life span are normal. PNKD lasts for life but may become less frequent. SLC2A1 disease improves with diet; untreated, delay may be permanent.
+## M
+- PRRT2: carbamazepine or oxcarbazepine, very low dose at night. Full relief is common and quick. Check HLA-B*15:02 first in people from high-risk East and South East Asian groups.
+- Babies with PRRT2 seizures: respond to usual sodium channel drugs and rarely need long treatment.
+- PNKD: avoid triggers; clonazepam may help.
+- SLC2A1: ketogenic diet by a specialist team; snack before exercise.
+- CACNA1A or KCNA1: acetazolamide.
+- School letter: allow a moment to start moving; swim with a watcher.
+- When attacks have been quiet for a few years, try a slow reduction. Many adults no longer need treatment.
+- Review mood. Anxiety is common, partly because attacks strike in public.
+- If a low dose of carbamazepine does nothing in apparent PRRT2 disease, question the diagnosis and look at the video again.
+## G
+- “There is a switch that fires too easily. A tiny dose of a tablet steadies it.”
+- Many were told that it was “all in the mind”. Acknowledge that.
+- Say which relatives may have had “teething fits”.
+- Driving: tell the DVLA about any sudden disabling attack.
+## P
+Attacks often improve in pregnancy with PRRT2. If carbamazepine is needed, use the lowest dose, with folic acid 5 mg and a detailed scan. Prenatal testing is rarely wanted. Make a plan for baby seizures.
+## Q
+? What is the trigger and length in PRRT2 disease?
+= Sudden movement; usually under one minute.
+? Which drug, and at what kind of dose?
+= Carbamazepine, very low.
+? Baby seizures then teenage attacks: one variant to know?
+= PRRT2 c.649dupC.
+? Attacks after 15 minutes of running: what two samples do you take?
+= Fasting blood and spinal fluid glucose.
+? Which chromosome deletion includes PRRT2?
+= 16p11.2.
+## W
+- Awareness lost: epilepsy until shown otherwise.
+- New onset after 25: MRI.
+- Chest symptoms or faints on exercise: heart, not PRRT2.
+## S
+Dystonia UK. Epilepsy Action. Matthew’s Friends (ketogenic diet). Glut1 Deficiency UK. Ataxia UK.
+## R
+- [Ebrahimi-Fakhari 2015: 1,444 PRRT2 cases](https://doi.org/10.1093/brain/awv317)
+- [Yang 2024: PRRT2, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK475803/)
+
+@inherited-parkinson-disease
+## K
+- Most Parkinson disease is not caused by one gene. A reportable variant is found in about 13 to 15% when everybody is tested.
+- GBA1 is commonest (8 to 10%), then LRRK2 (2 to 3%), then PRKN (1 to 2%).
+- GBA1 and LRRK2 raise risk. They do not make disease certain.
+- Onset under 50, an affected parent or sibling, or Ashkenazi, Basque or North African Berber ancestry raises the yield.
+- PRKN: under 40, slow, foot dystonia, very good levodopa effect. Often a deletion, so copy number testing is needed.
+- Always exclude Wilson disease and drug causes in the young.
+- NHS test: R459, for onset under 50, a first-degree relative affected under 50, or complex features.
+## B
+Two studies published in 2024 changed the picture. PD GENEration returned results to 8,301 North Americans: 13% had a reportable variant, including 9% of those with no risk factor. ROPAD tested 12,580 people in 16 countries: 14.8% were positive. The yield fell by 3% for each extra year of age at onset.
+## T
+### Genes
+| Gene | Pattern | Picture |
+| LRRK2 | Dominant, partial | Like usual disease; less smell loss |
+| GBA1 | Risk factor | Earlier; more dementia |
+| SNCA | Dominant | Early, fast, dementia; dose effect |
+| VPS35 | Dominant | Like usual disease |
+| PRKN | Recessive | Young, slow, dystonia |
+| PINK1, PARK7 | Recessive | Like PRKN; anxiety |
+| ATP13A2, PLA2G6, FBXO7, DNAJC6 | Recessive | Child or young; other signs |
+### Mechanisms in one line each
+LRRK2: kinase too active. GBA1: lysosome too slow. SNCA: too much alpha-synuclein. PRKN and PINK1: worn-out mitochondria not cleared.
+### LRRK2 p.Gly2019Ser risk
+By age 80, 25% in Ashkenazi Jewish carriers and 42.5% in others (95% range 26 to 66%). The two do not differ clearly.
+## H
+- Side and symptom at onset, tremor, stiffness, small handwriting.
+- Loss of smell, constipation, acting out dreams, low mood.
+- Foot cramps on waking or running.
+- Levodopa effect, swings, extra movements.
+- Falls, swallowing, memory, bladder, faints: when did they start?
+- Anti-sickness, antipsychotic, valproate. Manganese, ephedrone.
+- Gaucher disease in relatives.
+- Ancestry; related parents. Age at onset in each relative.
+- 22q11.2 signs: palate, heart, schizophrenia.
+## E
+| Look for | How | Suggests |
+| Slowness | Tap finger and thumb 10 times | Smaller and slower |
+| Stiffness | Move wrist; other hand waves | Cogwheel |
+| Tremor | Hands on lap, count backwards | Rest tremor |
+| Gait | Arm swing, turn | One side less |
+| Eyes | Up and down gaze | Slow: PSP, ATP13A2 |
+| Reflexes, toes | Brisk, up | Complex recessive genes |
+| Feet | Watch barefoot | Dystonia: PRKN |
+| Blood pressure | Lie, stand 3 minutes | Fall: MSA, SNCA |
+| Cognition | Short test | GBA1, SNCA |
+| Slit lamp | Ring | Wilson |
+## I
+- Under 50: copper tests and MRI. Dopamine transporter scan if tremor or drug effect confuses.
+- A normal transporter scan with parkinsonism suggests GCH1 or a drug effect.
+### Genetic tests
+- R459 by the criteria above. Complex features include spasticity, gaze palsy, early dementia, early bulbar failure, ataxia, low standing blood pressure and iron on MRI.
+- Late onset, one person, no complex features: outside NHS criteria. Research studies and trials may offer testing.
+- GBA1 reports: common risk variants (such as p.Glu365Lys) are not the same as Gaucher variants. Ask the laboratory.
+- R56 for dystonia as the main sign. Test for SCA2 or SCA3 if ataxia is present.
+## V
+| Picture | Think of |
+| Onset 28, foot dystonia, slow course | PRKN |
+| Onset 60, affected mother, Ashkenazi | LRRK2 |
+| Onset 52, dementia at 60, cousin with Gaucher | GBA1 |
+| Onset 40, fast, dementia, low blood pressure | SNCA triplication |
+| Teen, spasticity, gaze palsy, twitches | ATP13A2 |
+| Delay in childhood, parkinsonism at 28, woman | WDR45 |
+| Schizophrenia, heart defect, onset 45 | 22q11.2 deletion |
+| Worse by evening, normal transporter scan | GCH1 |
+## X
+### Sum 1: child of a LRRK2 carrier
+0.5 x 0.25 to 0.425 = about 13 to 21% by age 80, compared with about 1 to 2% for the general population.
+### Sum 2: PRKN, sibling of an affected person
+1 in 4. Children of the affected person: carriers, and rarely affected unless the partner also carries.
+### Sum 3: one PRKN variant found
+Look for a deletion or duplication on the other copy before calling the result negative. A true single carrier has little or no added risk.
+### Sum 4: GBA1 carrier
+Often quoted at about 5 to 10% by 80, higher for severe variants. More than 9 in 10 carriers never get Parkinson disease. Also offer advice on Gaucher disease: 1 in 4 if the partner carries.
+## D
+- Essential tremor, dystonic tremor.
+- Drugs: check up to a year back.
+- Vascular; normal pressure hydrocephalus.
+- Multiple system atrophy, PSP, corticobasal syndrome.
+- Huntington disease in the young (stiff form), SCA2, SCA3.
+- Functional.
+## N
+LRRK2 disease is much like common disease, perhaps with slower mental decline. PRKN disease can run for decades with good thinking. GBA1 brings earlier dementia on average, but individuals vary. SNCA triplication is the most severe.
+## M
+- Usual medicines, exercise, speech and swallowing therapy.
+- PRKN: small levodopa doses, because extra movements come early.
+- Deep brain stimulation: good in PRKN and LRRK2; weigh the risk to thinking in GBA1.
+- Trials aimed at LRRK2 and GBA1 are running. None is standard care; check the current position.
+- Mental health: depression, and impulse problems from dopamine agonists.
+- Young-onset disease: work, driving (tell the DVLA), contraception, children and finances all need time.
+- Keep a record of variants found, so that people can be told when trials open.
+## G
+- “This gene loads the dice; it does not decide the throw.”
+- Predictive testing: there is no proven prevention. Use an unhurried adult predictive pathway, with thought about insurance, work and family.
+- A result can matter to relatives with Gaucher disease, so plan who will tell them.
+- A negative result does not mean “not genetic”.
+## P
+Young women with PRKN or GCH1 disease may become pregnant. Levodopa is the preferred drug; avoid amantadine. Prenatal testing is rarely requested. Partner testing for GBA1 can be offered for Gaucher risk.
+## Q
+? Which gene is most often found when all people with Parkinson disease are tested?
+= GBA1.
+? What share of people with no risk factor had a reportable variant?
+= About 9%.
+? What is the LRRK2 p.Gly2019Ser risk by 80?
+= About 25 to 42%.
+? Why ask for copy number testing in PRKN?
+= Deletions and duplications are common.
+? Name two parts of the R459 criteria.
+= Onset under 50, or a first-degree relative affected under 50 (or complex features).
+## W
+- Never stop levodopa suddenly: risk of a severe reaction with fever and stiffness.
+- Avoid metoclopramide and haloperidol.
+- Young person with parkinsonism: copper tests this week.
+## S
+Parkinson’s UK. Cure Parkinson’s. Gaucher Association (gauchers.org.uk). Wilson’s Disease Support Group UK.
+## R
+- [Cook 2024: PD GENEration](https://doi.org/10.1093/brain/awae142)
+- [Westenberger 2024: ROPAD](https://doi.org/10.1093/brain/awae188)
+- [Lee 2017: LRRK2 risk by ancestry](https://doi.org/10.1002/mds.27059)
+
+@neurodegeneration-with-brain-iron-accumulation
+## K
+- A group of rare disorders in which iron builds up in the deep brain, mainly the globus pallidus.
+- MRI with iron-sensitive images makes the diagnosis likely; genes confirm it.
+- “Eye of the tiger” (bright centre in a dark globus pallidus) points to PANK2.
+- Girl with early delay and seizures, stable for years, then parkinsonism in her twenties: WDR45.
+- Floppy toddler who loses skills with optic atrophy: PLA2G6.
+- Low ferritin with chorea in an adult: FTL. Absent caeruloplasmin with diabetes: CP, which is treatable.
+- Iron chelation lowers brain iron but has not clearly changed how patients feel.
+## B
+Combined prevalence is often quoted as 1 to 3 per million. PANK2 is the commonest gene, then PLA2G6, WDR45 and C19orf12. Iron may be a result of damage rather than its cause. The genes point to coenzyme A production, fat handling in membranes, and clearance of worn-out cell parts.
+## T
+### Main types
+| Gene (name) | Pattern | Clue |
+| PANK2 (PKAN) | Recessive | Mouth dystonia, retina, tiger eye |
+| PLA2G6 (PLAN) | Recessive | Infant regression, or adult parkinsonism |
+| WDR45 (BPAN) | X-linked, mostly new girls | Delay, then parkinsonism |
+| C19orf12 (MPAN) | Recessive; some dominant | Spastic, optic atrophy, weak legs |
+| COASY (CoPAN) | Recessive | Like PKAN |
+| FA2H (FAHN) | Recessive | Spastic, white matter change |
+| ATP13A2 | Recessive | Gaze palsy, parkinsonism |
+| FTL | Dominant | Adult chorea, low ferritin |
+| CP | Recessive | Diabetes, retina, anaemia |
+### Why WDR45 affects girls
+Loss in every cell of a boy is severe. Affected boys often have mosaic change. In girls, X-inactivation gives a mixture of cells.
+## H
+- Early milestones; age when skills were lost.
+- Falls, tiptoe walking, tongue biting, unclear speech.
+- Night vision, sight.
+- Seizures, sleep, hand-wringing (WDR45 can look like Rett).
+- Behaviour, impulsiveness, mood.
+- Toileting, constipation, swallowing, weight.
+- Pain and spasms: length and triggers.
+- Related parents. Anaemia or diabetes (CP).
+## E
+| Look for | How | Suggests |
+| Mouth, tongue | Bites, pushes out | PANK2 |
+| Voice | Quiet, stuttering, fast | PANK2 late form |
+| Tone | Low in infants; spastic later | PLA2G6 |
+| Hands, feet | Wasting | C19orf12, PLA2G6 |
+| Eyes | Night vision, discs, gaze | PANK2 retina; PLA2G6, C19orf12 optic atrophy |
+| Slowness | Tap fingers | WDR45, PLA2G6, C19orf12 |
+| Behaviour | Ask and watch | PANK2, C19orf12 |
+| Skin, blood film | Spiky red cells | PANK2 |
+| Reflexes | Brisk, or lost with neuropathy | PLA2G6 mixed |
+## I
+### MRI
+Ask for T2*, SWI or gradient echo images. Dark globus pallidus with a bright centre: PANK2. Dark substantia nigra with a bright T1 halo: WDR45. Small cerebellum: PLA2G6. Cysts: FTL. Dark in most deep nuclei: CP. In very young children, iron may not yet show.
+### Bloods
+Caeruloplasmin, copper, ferritin, iron, glucose, blood film.
+### Eyes and nerves
+Retinal exam, electroretinogram, nerve conduction and EMG (PLA2G6).
+### Genetic tests
+- R57 for childhood onset movement disorder; R56 for adults who meet the criteria.
+- R27 for delay or regression as the main problem (WDR45, PLA2G6). R14 if acutely unwell.
+- R459 for young parkinsonism; iron on MRI is a listed complex feature.
+- R96 for iron metabolism disorders, including low caeruloplasmin with iron overload.
+## V
+| Picture | Think of |
+| Age 4, clumsy, then dystonia and tongue injury | Classic PKAN |
+| Age 15, fast stuttering speech, impulsive | Late PKAN |
+| Age 18 months, floppy, losing skills, optic atrophy | PLA2G6 |
+| Girl, seizures, few words, then stiff at 27 | WDR45 |
+| Teen, spastic legs, optic atrophy, mood change | C19orf12 |
+| Man of 45, chorea, low ferritin | FTL |
+| Woman of 50, diabetes, anaemia, chorea | CP |
+## X
+### Sum 1: PANK2, parents carriers
+1 in 4. A well sibling has a 2 in 3 chance of being a carrier.
+### Sum 2: that sibling with an unrelated partner
+Take a carrier rate of about 1 in 300: 2/3 x 1/300 x 1/4 = 1 in 1,800.
+### Sum 3: WDR45, new
+Under 1%, allowing for hidden mosaicism. Affected women rarely have children.
+### Sum 4: C19orf12, one variant found
+Do not assume that it is a carrier result. Some end-of-gene truncating variants act as dominant. Discuss with the laboratory and examine the parents.
+## D
+- Normal iron: the globus pallidus darkens with age.
+- Wilson disease (bright on T2, and treatable).
+- Carbon monoxide, kernicterus, methylmalonic acidaemia: bright globus.
+- Mitochondrial disease, PDH deficiency.
+- GM1, fucosidosis, neuronal ceroid lipofuscinosis.
+- Calcium also looks dark: check CT.
+- Multiple blood transfusions or iron overload.
+## N
+Classic PKAN starts at about 3 to 6, and many children cannot walk within 10 to 15 years. The late form is slower. Infantile PLA2G6 disease is often fatal by about 10. WDR45 disease is static in childhood; decline starts at about 25 to 30. FTL and C19orf12 diseases progress over decades.
+## M
+- One lead team: neurology, therapy, feeding, orthopaedics, palliative care. A PKAN guideline exists (Hogarth 2017).
+- Dystonia: trihexyphenidyl, baclofen (by mouth or pump), clonazepam, botulinum toxin, deep brain stimulation.
+- Mouth injury: bite guard, toxin; sometimes tooth removal.
+- WDR45 parkinsonism: levodopa helps at first; extra movements come early.
+- Seizure, sleep and bowel care. Feeding tube before crisis.
+- Iron chelation: in 88 people with PKAN, 18 months of deferiprone lowered brain iron. Dystonia worsened by 2.5 points compared with 4.0 on placebo, a difference that was not significant (p = 0.076). Patients reported no change. Anaemia occurred in 21%.
+- Coenzyme A pathway treatments are in research. Warn families about unproven supplements.
+- CP disease: chelation and diabetes care, through a specialist.
+## G
+- Avoid the name “Hallervorden-Spatz”; use PKAN.
+- “Iron is a footprint of the problem. Taking it out has not yet been shown to make people better.”
+- Talk early about communication aids, since understanding is often better than speech.
+- Families may face years of uncertainty before the name arrives. Go back over earlier results together.
+- Agree what matters most: comfort, sleep, school, time at home. Write it in a shared care plan.
+- Offer sibling testing with care. Do not test well children without benefit.
+## P
+CVS or PGT-M is possible with known variants. For WDR45, offer testing in the next pregnancy because of mosaicism. Women with FTL disease have a 1 in 2 risk to children.
+## Q
+? What MRI sign suggests PANK2 disease?
+= Eye of the tiger: a bright centre in a dark globus pallidus.
+? Which gene causes delay in girls with later parkinsonism?
+= WDR45.
+? What did the deferiprone trial show?
+= Less brain iron, but no significant benefit on dystonia at 18 months.
+? A man has chorea and low ferritin. Gene?
+= FTL.
+? Which iron disorder has diabetes and absent caeruloplasmin?
+= Aceruloplasminaemia (CP).
+## W
+- Severe continuous spasms: dystonic storm plan, intensive care.
+- Look for pain first: teeth, hip, fracture, constipation.
+- Check copper before you accept the diagnosis.
+## S
+NBIA Disorders Association. BPAN families through Contact. Dystonia UK. Together for Short Lives.
+## R
+- [Klopstock 2019: deferiprone trial](https://doi.org/10.1016/S1474-4422%2819%2930142-5)
+- [Hogarth 2017: PKAN care guideline](https://doi.org/10.1016/j.ymgme.2016.11.004)
+- [Gregory: NBIA overview, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK121988/)
+
+@pelizaeus-merzbacher-disease
+## K
+- X-linked failure to form central myelin, caused by PLP1.
+- First sign: wandering eyes in the first weeks of a boy’s life, with low tone.
+- Too much PLP1 (duplication) and misfolded PLP1 (missense) are both worse than none at all (deletion).
+- MRI after 12 months shows myelin that never arrived, not myelin that was lost.
+- Noisy breathing (stridor) at the start, or no head control at 12 months, predicts severe disease.
+- Copy number testing must be part of the test.
+- Understanding is usually much better than speech or movement suggests.
+## B
+PLP1 on Xq22 makes the main protein of brain myelin. The clinical range runs from a newborn who cannot swallow to an adult with stiff legs (spastic paraplegia type 2). In a US-led study of 111 people published in 2026, stridor at presentation and head control by 12 months told more about the future than the genotype did.
+## T
+### Dose and shape
+| Change | Share | Usual picture |
+| Duplication | Half or more | Classic |
+| Triplication | Rare | Severe |
+| Missense | Next most common | Severe (connatal), or milder |
+| Deletion or no protein | Few | Milder, with neuropathy |
+| Exon 3B, intron 3 | Few | HEMS: mild, late decline |
+### Why less can be better
+Extra protein clogs the oligodendrocyte. Misfolded protein kills it. Without the protein, cells live and make fragile myelin. This is why treatments aim to switch PLP1 off.
+### Correlation is loose
+In a Chinese study of 111 patients, duplications were linked with milder disease and point variants with severe disease. The 2026 study found no significant link between genotype and milestones. Use the child, not the variant, to guide what you say.
+## H
+- When did the eye movements start? Do they improve? (Often yes.)
+- Noisy breathing, choking, feeding tube.
+- Head control, sitting, words, use of switches or pictures.
+- Head shaking, unsteadiness.
+- Stiffness, spasms, writhing.
+- Seizures: less common.
+- Slow gain, then slow loss from the second decade.
+- Mother’s side: affected boys, men with stiff legs, women with walking trouble in middle age.
+## E
+| Look for | How | Suggests |
+| Eyes | Pendular wobble | Early sign |
+| Breathing | Listen for stridor | Severe form |
+| Tone | Low trunk, later stiff legs | Classic course |
+| Head | Titubation; size | Normal or small |
+| Movement | Writhing, dystonia | Common |
+| Reflexes | Brisk; lost with neuropathy | Lost: PLP1 deletion |
+| Teeth, puberty | Look | Missing teeth: POLR3 |
+| Thyroid | Free T3 | Raised: SLC16A2 |
+| Skin, hair | Pigment, sun reaction | SOX10; Cockayne |
+| Mother | Gait, tone | Mild variants |
+## I
+- MRI at diagnosis and again after 12 to 24 months. Diffuse, mild T2 brightness; the brainstem may be affected.
+- Nerve conduction: normal, except in deletion or no-protein disease.
+- Hearing responses: only the first waves are seen, though hearing works.
+- Free T3, T4 and TSH in every boy with low myelin.
+### Genetic tests
+- R109 for unexplained childhood leukodystrophy. Make sure that PLP1 copy number is reported.
+- R28 microarray may find a duplication first.
+- R61 when the picture is childhood spastic paraplegia. R62 for adult onset.
+- Carrier test: MLPA or array for the same change. A mother can carry the extra copy at an unusual site.
+## V
+| Picture | Think of |
+| Boy, eye wobble at 3 weeks, low tone | PLP1 |
+| Same in a girl, or related parents | GJC2 |
+| Low tone, raised free T3, thin | SLC16A2 |
+| Late teeth, unsteady, late puberty | POLR3A, POLR3B |
+| White forelock, deaf, Hirschsprung | SOX10 (PCWH) |
+| Regression, small basal ganglia | TUBB4A |
+| Growth failure, sun reaction, deaf | Cockayne |
+| Man, stiff legs, mild neuropathy | PLP1 deletion or SPG2 |
+## X
+### Sum 1: mother is a carrier
+Sons 1 in 2 affected; daughters 1 in 2 carriers. Overall 1 in 4 pregnancies.
+### Sum 2: is the mother a carrier?
+Most mothers of boys with a duplication are, because duplications tend to arise in the maternal grandfather’s sperm. Test her. If she is clear, allow for hidden mosaicism, usually quoted at about 1 to 2%.
+### Sum 3: her sister
+If the change arose in the grandfather, the sister may be clear or may carry it. Test her before quoting 1 in 2.
+### Sum 4: carrier woman’s own health
+The rule is upside down. Mothers of boys with mild disease are more likely to develop leg stiffness. Mothers of severely affected boys are usually well, because cells with the bad X die early and healthy cells replace them.
+## D
+- Congenital nystagmus (FRMD7) or poor sight: development is normal.
+- Dystonic cerebral palsy with normal birth.
+- Leukodystrophy with myelin loss: metachromatic, Krabbe, Alexander.
+- Mitochondrial disease; Salla disease (free sialic acid in urine).
+- Delayed but normal myelin: repeat the MRI.
+## N
+Severe form: little movement or speech, feeding and breathing problems, death in childhood or early adult life. Classic form: most skills are gained in the first 10 years; some take steps with support. In the Chinese study, 78% gained head control and 72% could say words, but only 4.5% walked alone. Many live to middle age.
+## M
+- Airway: stridor review, sleep study, anaesthetic alert.
+- Feeding: swallow test, early gastrostomy when needed.
+- Stiffness: therapy, baclofen, toxin, hip and spine checks.
+- Communication aids from the first year. Vision support.
+- Seizures treated as usual.
+- Research: antisense drugs that lower PLP1 restored myelin and survival in mice. A first trial in children (ION356, given into the spinal fluid) was recruiting in 2026 for boys aged 2 to 17 with a PLP1 duplication. No treatment is approved. Give families trial and registry details.
+- Respite and palliative care from diagnosis in the severe form.
+## G
+- “The brain’s wiring is there, but the insulation was not laid down.”
+- Tell families: he understands more than he can show.
+- Mothers feel guilt with X-linked disease. Say clearly that nobody caused it.
+- Tell carriers of mild variants about their own possible symptoms.
+- Do not use the variant alone to predict the future.
+## P
+CVS with fetal sex and PLP1 copy number. Cell-free DNA can show sex from about 9 weeks and avoid a procedure when the fetus is female. PGT-M is possible. Scans are normal.
+## Q
+? Which three PLP1 changes run from severe to mild?
+= Missense (or triplication), duplication, deletion.
+? Why do antisense drugs aim to lower PLP1?
+= Loss of the protein is milder than excess or misfolded protein.
+? Which blood test separates MCT8 deficiency?
+= Free T3, which is raised.
+? What two early signs predict severe disease?
+= Stridor, and no head control by 12 months.
+? Which carrier women are more likely to have symptoms?
+= Those with mild family variants.
+## W
+- Stridor or pauses in breathing: urgent airway review.
+- Do not label as cerebral palsy without an MRI and gene test.
+- Choking and weight loss: act before a chest infection.
+## S
+Alex, The Leukodystrophy Charity. PMD Foundation. Contact. Together for Short Lives.
+## R
+- [Sevagamoorthy 2026: 111 people](https://doi.org/10.1016/j.ymgme.2026.110154)
+- [Duan 2022: Chinese cohort](https://doi.org/10.1186/s13023-022-02267-z)
+- [Elitt 2020: lowering PLP1 in mice](https://doi.org/10.1038/s41586-020-2494-3)
+- [PLP1 disorders, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1182/)
+
+@myotonic-dystrophy-type-2
+## K
+- A CCTG repeat in the first intron of CNBP. Adults only: there is no congenital form.
+- Weak hips, thighs and neck, with muscle pain. The hands and face are spared until late.
+- Grip myotonia may be absent. Often mislabelled as fibromyalgia, statin myopathy or arthritis.
+- Cataract before 50 and mildly raised CK or liver enzymes are useful clues.
+- Heart block and cardiomyopathy are less common than in type 1, but still need yearly ECGs.
+- Repeat size does not predict severity.
+- Ordinary repeat tests and exomes miss it. Ask for R410 by name.
+## B
+In 5,496 Finnish samples, the DM2 repeat was found in 1 in 1,830 people, more often than expected and at least as common as type 1. Most were undiagnosed. A shared ancient haplotype is common in people of European origin. In the UK it is diagnosed much less often than type 1, partly because it is mild and not thought of.
+## T
+### One mechanism, two diseases
+| Feature | Type 1 | Type 2 |
+| Gene, repeat | DMPK, CTG | CNBP, CCTG |
+| Disease range | Over 50 | About 75 to 11,000 |
+| Weak first | Hands, face | Hips, neck |
+| Congenital form | Yes | No |
+| Anticipation | Strong | Weak or none |
+| Pain | Some | Common |
+| Heart | Frequent, severe | Less frequent |
+### How it harms
+The repeat RNA stays in the nucleus and traps MBNL proteins. Other genes are then spliced in their fetal form: CLCN1 (myotonia), INSR (insulin resistance), TNNT2 (heart).
+### Modifier
+A single CLCN1 or SCN4A variant in the same person can make myotonia more obvious.
+## H
+- Pain: thighs, calves, back; varies; worse after exercise or in cold.
+- Trouble with stairs, low chairs, lifting the head from a pillow.
+- Hand locking, better with repeated use.
+- Cataract surgery age. Sleepiness.
+- Palpitations, faints, breathlessness.
+- Reaction to statins or an anaesthetic.
+- Diabetes, thyroid, low testosterone, fertility, sweating.
+- Family: “bad hips”, early cataracts, pacemaker, sudden death.
+## E
+| Look for | How | Suggests |
+| Neck flexion | Lift head against hand | Weak early |
+| Hips | Rise from chair, arms folded; squat | Weak |
+| Finger flexors | Curl deep finger joints | Mild weakness |
+| Grip | Squeeze, let go fast, repeat | Myotonia that warms up |
+| Tap | Thumb base with hammer | Slow dimple |
+| Face, eyelids | Usually near normal | Marked: type 1 |
+| Calves | Size | Large in some |
+| Lens | Slit lamp | Coloured dust |
+| Tremor | Arms out | Common |
+| Pulse | Rate, rhythm | Block |
+## I
+- CK (normal to about 4 times), GGT, glucose or HbA1c, thyroid, testosterone, immunoglobulins, vitamin D.
+- EMG: myotonic discharges in most, may need several muscles.
+- Laboratory method: a standard PCR shows two normal alleles, or only one. If only one allele is seen, repeat-primed PCR or a Southern blot looks for the expansion.
+- ECG now and yearly; echocardiogram at diagnosis; 24-hour monitor with any symptoms.
+- Biopsy is not needed when the gene test is positive.
+### Genetic tests
+- R410: an adult with weakness, usually of hips or shoulders, and one of: myotonia, myotonic EMG, typical cataract, three or more supportive features, or a dominant family history.
+- Exclude type 1 first (R72) if the picture could fit.
+- Family history of a proven DM2 variant also qualifies.
+- R82 for limb-girdle disease and R76 for channel disorders if both are negative.
+## V
+| Picture | Think of |
+| Woman of 50, thigh pain, cataract, raised GGT | DM2 |
+| Hands and face weak, frontal balding | DM1 |
+| Stiff from childhood, big muscles, no weakness | CLCN1 |
+| Stiff in cold, face, attacks of weakness | SCN4A |
+| Hip weakness, breathless lying flat | Pompe disease |
+| Weakness after a statin that does not settle | Immune necrotising myopathy |
+| Pain, no weakness, normal EMG | Fibromyalgia or other |
+## X
+### Sum 1: affected parent
+1 in 2 to inherit. Nearly all have some sign by later life, though many are mild.
+### Sum 2: well daughter of 30
+Still close to 1 in 2. A normal examination and EMG at 30 lowers this only a little, as onset is often after 40.
+### Sum 3: chance of a baby with congenital disease
+Close to nil. This is the most useful sentence in the consultation.
+### Sum 4: both types in one family
+Rare, but both are common enough. If one sibling has type 2 and another looks like type 1, test each on their own signs.
+## D
+- Type 1.
+- Polymyalgia, inflammatory myopathy, statin myopathy.
+- Limb-girdle dystrophy, FSHD, Pompe disease.
+- Low thyroid, vitamin D or potassium.
+- Chronic back disease; hip arthritis.
+- Motor neurone disease (rapid, wasting).
+## N
+Onset is usually between 30 and 60. Progress is slow, and most walk without aids for decades. Life span is near normal. Heart: in 27 people with normal pumping function, MRI showed scarring in 22%, and scarring went with conduction problems. Sudden death is reported but uncommon.
+## M
+- Care recommendations by consensus were published in 2019 (Schoser).
+- Heart: yearly ECG; refer for PR over 240 ms, broad QRS, rhythm problems or symptoms.
+- Pain: exercise programme, simple pain relief, amitriptyline, gabapentin or pregabalin; mexiletine only with cardiology advice.
+- Cataract surgery works well.
+- Statins: use if needed, with CK and symptom review.
+- Anaesthesia: tell the team; avoid suxamethonium; watch breathing after surgery.
+- Check glucose and thyroid yearly. Sleep study if sleepy.
+- Give an alert card.
+## G
+- Many patients have been doubted for years. Name the relief and the anger.
+- “This is a cousin of the type 1 you may read about online, and it is usually milder. There is no childhood form.”
+- Do not quote the repeat number as a guide.
+- Predictive testing: adults only, with heart checks as a benefit.
+- Explain the word “myotonic”: the muscle is slow to let go, like a stiff door handle.
+- Ask about work. Lifting, ladders and long standing may need changes, and an occupational health letter helps.
+- Offer the result letter to relatives with cataracts, “bad hips” or a pacemaker first, as they gain most.
+## P
+Symptoms may start or worsen in pregnancy. Watch for early labour, and plan the anaesthetic. The baby will not have a congenital form. Prenatal testing is possible but rarely requested.
+## Q
+? What repeat and gene cause type 2?
+= CCTG in CNBP.
+? Which muscles are weak first?
+= Neck flexors and hips.
+? What do you tell a pregnant woman with DM2 about her newborn?
+= There is no congenital form.
+? How common was the repeat in Finland?
+= About 1 in 1,830.
+? What must be excluded first under R410 if the picture fits?
+= Type 1 (DMPK).
+## W
+- Faint, palpitations or new block: same-day cardiology.
+- Sudden weakness with very high CK: rhabdomyolysis.
+- Breathless lying flat: check lung function now.
+## S
+Cure Myotonic Dystrophy UK Charity. Muscular Dystrophy UK. Myotonic Dystrophy Support Group.
+## R
+- [Schoser 2019: care recommendations](https://doi.org/10.1212/CPJ.0000000000000645)
+- [Suominen 2011: how common](https://doi.org/10.1038/ejhg.2011.23)
+- [Schmacht 2016: heart MRI](https://doi.org/10.1161/CIRCIMAGING.115.004615)
+- [Schoser: DM2, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1466/)
+
+@malignant-hyperthermia
+## K
+- A hidden muscle disorder. Certain anaesthetic drugs open a calcium channel that will not close.
+- Triggers: all volatile gases and suxamethonium. Everything else is safe.
+- Early signs: rising carbon dioxide, fast pulse, rigid jaw or body. Heat comes late.
+- Treatment: stop the trigger, give dantrolene, cool, treat potassium.
+- A past normal anaesthetic does not rule it out.
+- RYR1 mainly; CACNA1S and STAC3 in a few.
+- A negative gene test does not clear a person unless the family variant is known, and even then follow the Leeds unit’s advice.
+## B
+Susceptibility variants are carried by about 1 in 1,500 to 3,000 people. Reactions are far rarer. UK care is centred on the Malignant Hyperthermia Unit in Leeds. The European group revised its testing guideline in 2025 and added a diagnosis based on genotype alone, for people with a variant that the group has classed as causal.
+## T
+### Genes
+| Gene | Share | Notes |
+| RYR1 | Most, about 70% | Channel that releases calcium |
+| CACNA1S | About 1% | Voltage sensor beside it |
+| STAC3 | Rare | Recessive; Native American myopathy, now seen more widely |
+### What happens
+Calcium floods the muscle cell. The muscle contracts and burns fuel. Carbon dioxide, heat, acid and potassium rise. Muscle breaks down.
+### RYR1: one gene, several diseases
+| Disease | Pattern |
+| Malignant hyperthermia | Dominant |
+| Central core disease | Dominant |
+| Multiminicore, centronuclear | Recessive |
+| Exertional rhabdomyolysis | Dominant |
+### Reading an RYR1 report
+Hundreds of rare changes exist. Only those on the European group’s causal list may be used to diagnose. The rest are uncertain for anaesthesia, whatever a computer score says.
+## H
+- Every past anaesthetic: what drugs, any fever, dark urine, intensive care?
+- Get the anaesthetic chart. “Allergic to gas” may mean this.
+- Relatives who died or had problems in theatre, with name, hospital and date.
+- Muscle cramps, dark urine after exercise or heat.
+- Weakness, late walking, scoliosis, hip dislocation.
+- CK results.
+- Coming surgery, pregnancy, dental sedation.
+## E
+| Look for | How | Suggests |
+| Usually nothing | Brief muscle exam | Most are normal |
+| Hips | Rise from floor | Central core disease |
+| Face, eyes | Droop, eye movement | Recessive RYR1 |
+| Spine, joints | Curve, lax | Core myopathy |
+| Muscle bulk | Look | Large in some |
+| Palate, ears, height | Look | STAC3; King-Denborough |
+## I
+### Two routes
+| Route | Used for |
+| Gene test first | Most families; known variant |
+| Muscle contracture test | No causal variant, or strong history |
+The contracture test uses a fresh thigh muscle sample taken in Leeds, exposed to halothane and caffeine. It is the test that can rule susceptibility out.
+### Genetic tests
+- R371, with anaesthetic history reviewed by the unit. Reasons include a family history, a suspected reaction during or within 60 minutes of anaesthesia, unexplained death around surgery, and rhabdomyolysis after surgery or exertion.
+- R419 for acute rhabdomyolysis with CK over 20,000. R81 for congenital myopathy.
+- Do not send healthy people without a family history.
+## V
+| Picture | Think of |
+| Carbon dioxide rising, stiff jaw, after gas | Malignant hyperthermia |
+| Cardiac arrest after suxamethonium in a boy | Duchenne: high potassium |
+| Hot, stiff, on antipsychotic | Neuroleptic malignant syndrome |
+| Agitated, twitching, on two antidepressants | Serotonin syndrome |
+| Fever, low pressure | Sepsis |
+| Fast pulse, high pressure swings | Phaeochromocytoma |
+| Collapse on a hot run | Heat stroke; consider RYR1 |
+| Slow to breathe after suxamethonium | Butyrylcholinesterase deficiency (BCHE) |
+## X
+### Sum 1: child of a susceptible parent
+1 in 2 to inherit. Treat every first-degree relative as susceptible until tested.
+### Sum 2: niece, her mother untested
+1/2 x 1/2 = 1 in 4. Test the mother first.
+### Sum 3: relative lacks the family’s causal variant
+This lowers the risk greatly. A few families have a second cause, so older guidance still asked for a contracture test before full clearance. Ask the unit which rule applies now.
+### Sum 4: is a rare RYR1 change enough?
+Suppose 1 in 20 people carry a rare RYR1 change, and 1 in 2,000 are susceptible. Even if all susceptible people had one, only 1 in 100 rare changes would matter. This is why a causal list is needed.
+## D
+See the table above. Add thyroid storm, blood in the brain, faulty equipment (low gas flow, closed valve) and over-warming.
+## N
+Without treatment, more than 7 in 10 died in the early years. With early dantrolene, death is now under 5% in most reports. Delay raises the risk of kidney failure and clotting problems. Daily life is normal. A few have cramps, heat intolerance or rhabdomyolysis.
+## M
+### In a crisis (anaesthetic team)
+- Stop the gas, call for help, 100% oxygen at high flow, change to intravenous anaesthesia.
+- Dantrolene by actual body weight. The UK crisis card gives 2 to 3 mg/kg at once, then 1 mg/kg every 5 minutes until carbon dioxide and temperature are controlled. Follow the card on the theatre wall, not this page. European guidance asks hospitals to hold 36 vials, with 24 more within an hour.
+- Cool, treat potassium and acid, protect kidneys, watch 24 hours or more.
+- Report and refer to Leeds.
+### Planned surgery
+Trigger-free anaesthesia, a prepared machine or charcoal filters. No dantrolene beforehand. Day surgery is possible.
+### Daily life
+Alert bracelet, warning in all records, letter for relatives. Exercise is fine; avoid extreme heat and tell the team about cramps.
+## G
+- “You are not allergic. Your muscles react to a few drugs, and there are safe ones for every operation.”
+- Cascade matters: one letter can prevent a death. Give a family letter and ask who will share it.
+- Children: test early enough to be useful, as they may need emergency surgery.
+- Keep a list of tested and untested relatives. People move, and the warning is often lost after one generation.
+- Dental care with local anaesthetic is safe. Say so, because some avoid the dentist.
+- An uncertain variant should not go in the notes as “malignant hyperthermia”.
+## P
+- Susceptible mother: early anaesthetic visit; epidural or spinal is safe.
+- Susceptible father: the baby may carry the variant. Avoid suxamethonium and gases for the mother until birth where possible, and follow the obstetric guideline.
+- Tell the newborn team. Test the baby from cord blood if the variant is known.
+## Q
+? Name the two groups of triggers.
+= Volatile anaesthetic gases and suxamethonium.
+? What is the earliest reliable sign?
+= A rise in exhaled carbon dioxide.
+? Someone had three normal anaesthetics. Are they safe?
+= Not proven. Reactions may occur after earlier normal ones.
+? What new category did the 2025 European guideline add?
+= A diagnosis by genotype.
+? Which test can rule susceptibility out?
+= The muscle contracture test.
+## W
+- Emergency surgery in an untested relative: treat as susceptible.
+- Boys with undiagnosed muscle weakness: avoid suxamethonium.
+- Dark urine after surgery: CK and potassium now.
+## S
+British Malignant Hyperthermia Association. Malignant Hyperthermia Unit, Leeds. Muscular Dystrophy UK (core myopathies).
+## R
+- [Rüffert 2026: European testing guideline](https://doi.org/10.1016/j.bja.2025.11.006)
+- [Hopkins 2021: Association of Anaesthetists guideline](https://doi.org/10.1111/anae.15317)
+- [Glahn 2020: dantrolene supply](https://doi.org/10.1016/j.bja.2020.04.089)
+- [Rüffert 2021: planned surgery](https://doi.org/10.1016/j.bja.2020.09.029)
+
+@congenital-myasthenic-syndromes
+## K
+- Genes, not antibodies, weaken the signal from nerve to muscle.
+- Tired muscles that vary by hour: droopy lids, weak cry, choking, waddling.
+- Sudden pauses in breathing with a cold can kill (RAPSN, CHAT). Train the family.
+- The gene picks the drug. Pyridostigmine helps many, but makes DOK7, COLQ and slow-channel disease worse.
+- Salbutamol or ephedrine helps DOK7 and COLQ.
+- Normal eye movements do not rule it out: think of DOK7 and glycosylation genes in limb-girdle weakness.
+- Oxford runs the national service.
+## B
+Reported prevalence is rising as testing improves: Slovenia found 22 per million children in 2018, more than twice older estimates. In 156 people in India, the mean delay to diagnosis was 12.5 years. CHRNE was commonest (39%), then DOK7 (14%), and glycosylation genes made up 21%.
+## T
+### By site
+| Site | Genes | Drug that helps |
+| Nerve ending | CHAT, SNAP25, SYT2 | Pyridostigmine (CHAT) |
+| Gap | COLQ | Salbutamol, ephedrine |
+| Receptor, too few | CHRNE, CHRNA1 | Pyridostigmine, amifampridine |
+| Receptor, stays open (slow) | CHRNA1, CHRNE | Fluoxetine, quinidine |
+| Receptor, shuts too soon (fast) | CHRNE, CHRNA1 | Pyridostigmine, amifampridine |
+| Anchoring | RAPSN, DOK7, MUSK, AGRN | RAPSN: pyridostigmine. DOK7: salbutamol |
+| Sugar tagging | GFPT1, DPAGT1, GMPPB, ALG2 | Pyridostigmine, salbutamol |
+### Founder variants
+CHRNE c.1327delG in Roma families. RAPSN p.Asn88Lys in Europeans. DOK7 c.1124_1127dup in Europe and beyond.
+### Inheritance
+Nearly all recessive. Slow-channel, SNAP25 and SYT2 are dominant.
+## H
+- Movements in the womb; joint contractures at birth.
+- Feeding, weak cry, stridor (DOK7), pauses in breathing.
+- What happens with fever or a cold?
+- Better in the morning? After rest? By month? (DOK7 varies over weeks.)
+- Lids, double vision, speech tiring, stairs.
+- Did a past trial of pyridostigmine help or harm?
+- Mother: myasthenia, or antibodies to the fetal receptor.
+- Related parents, Roma family, sudden infant death.
+- Growth and weight: slow feeding may be the only early clue.
+- Past labels: “floppy baby”, seronegative myasthenia, congenital myopathy, chronic fatigue.
+## E
+| Look for | How | Suggests |
+| Lids | Look up for 60 seconds | Droop |
+| Eyes | Follow finger all ways | Limited: CHRNE. Free: RAPSN, DOK7 |
+| Pupils | Bright light | Slow: COLQ |
+| Neck, fingers | Hold; extend fingers | Weak finger extension: slow channel |
+| Arms | Hold out and count | Tiring |
+| Gait | Waddle, climb | DOK7, GFPT1, COLQ |
+| Tongue | Look at rest | Wasted: DOK7 |
+| Joints, palate | High arch, contractures | RAPSN, CHRND, CHRNG |
+| Spine, lungs | Curve; lying and sitting capacity | Watch closely |
+## I
+- Repetitive nerve stimulation in weak muscles; single fibre EMG. A second response to one shock: COLQ or slow channel.
+- Receptor and MuSK antibodies: negative.
+- CK: normal; raised in GMPPB. Muscle biopsy may show tubular aggregates (GFPT1, DPAGT1).
+- Sleep study and lung function.
+### Genetic tests
+- R80 for likely congenital myasthenia.
+- R81 or R79 if muscle disease is more likely. R82 for limb-girdle weakness, and ask that DOK7, GFPT1 and GMPPB are included.
+- R14 for a very ill infant.
+- Refer to the national service in Oxford for tests and treatment advice.
+## V
+| Picture | Think of |
+| Droop and fixed eyes from infancy, stable | CHRNE |
+| Contractures at birth, pauses with colds | RAPSN |
+| Waddle from age 3, stridor as baby, thin tongue | DOK7 |
+| Worse on pyridostigmine, slow pupils | COLQ |
+| Weak finger extension, parent the same | Slow channel |
+| Limb weakness, raised CK, delay | GMPPB |
+| Sudden pauses, normal between | CHAT |
+| Webs, contractures, no later weakness | CHRNG (Escobar) |
+## X
+### Sum 1: recessive type
+1 in 4. Test the next baby at birth, because pauses in breathing can come before any other sign.
+### Sum 2: slow-channel, affected parent
+1 in 2, with mixed severity.
+### Sum 3: CHRNE in a Roma family
+If the carrier rate in the community is 1 in 25, a carrier with a partner from the same group has 1/25 x 1/4 = 1 in 100. Offer partner testing.
+### Sum 4: mother has fetal-type receptor antibodies
+Not genetic. Risk in the next pregnancy is high, and it can be treated. Test the mother when siblings have contractures and no gene is found.
+## D
+- Autoimmune myasthenia in a child: antibodies, later start.
+- Newborn myasthenia from the mother: gone in weeks.
+- Congenital myopathy, myotonic dystrophy, SMA, Prader-Willi.
+- Mitochondrial disease (fixed eye weakness).
+- Botulism: sudden, constipation, large pupils.
+- Limb-girdle dystrophy.
+## N
+CHRNE deficiency is stable, with normal life span. RAPSN disease often improves after early childhood, though crises can occur later. DOK7 disease slowly worsens without salbutamol; walking and breathing can fail. Slow-channel disease can start in adult life and progress.
+## M
+- Start the drug that fits the gene, in small steps, with a specialist.
+- Pyridostigmine may worsen COLQ, DOK7 and slow-channel disease. If the gene is unknown, start in hospital and film the effect.
+- Salbutamol works slowly, over weeks to months. Watch heart rate and potassium.
+- Fluoxetine at higher doses for slow channel; watch mood in teenagers.
+- Home apnoea alarm, bag and mask training, and an open-access letter.
+- Vaccines, early antibiotics (avoid aminoglycosides, macrolides and quinolones if there is a safe alternative), physiotherapy, spine review.
+- Anaesthetic: alert; relaxants act differently.
+- Droop: lid props or surgery if vision is blocked. Check for a lazy eye in small children.
+- Transition to adult care needs a named breathing team, not only a nerve clinic.
+## G
+- “The message from nerve to muscle is too faint. We can turn up the volume, but the right button depends on the gene.”
+- Many adults carry a wrong label, such as seronegative myasthenia, and have had steroids or thymus surgery. Retest.
+- Infection plans save lives. Rehearse them.
+- Variation is part of the disease, not laziness. Teachers need to hear this from you: rest breaks, a lift pass, extra time and no forced sport on bad days.
+- Explain that symptoms can change with hormones, heat and infection.
+## P
+- Weakness may increase; plan breathing checks and place of birth. Magnesium is dangerous: write this in the notes.
+- Salbutamol and pyridostigmine can usually continue. Fluoxetine and quinidine need review.
+- Fetal scan: movement, contractures, fluid. Known variants: CVS or PGT-M.
+## Q
+? Which common drug worsens DOK7 disease?
+= Pyridostigmine.
+? Which gene is commonest?
+= CHRNE.
+? A baby with contractures has sudden pauses during colds. Gene?
+= RAPSN.
+? What does a second response to one nerve shock suggest?
+= COLQ or slow-channel disease.
+? Which drug treats DOK7 disease?
+= Salbutamol or ephedrine.
+## W
+- Weak cough or pauses with a cold: hospital now.
+- Never give magnesium without a plan for ventilation.
+- Collapse on starting pyridostigmine: stop, and think again about the gene.
+## S
+Myaware. Muscular Dystrophy UK. National CMS service, Oxford.
+## R
+- [Polavarapu 2024: 156 people in India](https://doi.org/10.1093/brain/awad315)
+- [Troha Gergeli 2020: prevalence](https://doi.org/10.1016/j.ejpn.2020.02.002)
+- [Abicht: CMS overview, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1168/)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

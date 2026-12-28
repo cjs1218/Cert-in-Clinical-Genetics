@@ -754,6 +754,16 @@ cloaca = a birth difference in girls in which bladder, vagina and bowel share on
 skeletal survey = a set of X-rays of the whole skeleton taken to look for bone disease or injury.
 exostosis; exostoses = a bony lump capped with cartilage that grows out from a bone.
 hypo screen = blood and urine tests taken while glucose is low to find the cause.
+stridor = a harsh, high-pitched noise on breathing in, caused by a narrow upper airway.
+titubation = a slow nodding or bobbing tremor of the head or body.
+globus pallidus = a deep part of the brain that helps to control movement and often stores iron.
+kinesigenic = set off by sudden movement, such as standing up quickly.
+suxamethonium = a fast muscle relaxant used in anaesthesia that can trigger malignant hyperthermia.
+dantrolene = a drug that stops calcium release in muscle and treats malignant hyperthermia.
+deep brain stimulation = treatment in which thin wires in the brain send small electrical pulses to improve movement.
+parkinsonism = slowness of movement with stiffness, rest tremor or both, from any cause.
+neuromuscular junction = the tiny gap where a nerve ending passes its signal to a muscle.
+contracture test = a laboratory test in which fresh muscle is exposed to drugs to see whether it tightens too much.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
