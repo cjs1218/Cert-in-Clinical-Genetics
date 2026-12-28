@@ -764,6 +764,16 @@ deep brain stimulation = treatment in which thin wires in the brain send small e
 parkinsonism = slowness of movement with stiffness, rest tremor or both, from any cause.
 neuromuscular junction = the tiny gap where a nerve ending passes its signal to a muscle.
 contracture test = a laboratory test in which fresh muscle is exposed to drugs to see whether it tightens too much.
+lacune; lacunes = a small, deep hole in the brain left by a tiny stroke.
+microbleed; microbleeds = a pin-sized old bleed in the brain, seen only on iron-sensitive scans.
+cavernoma; cavernomas = a cluster of thin-walled, leaky small blood vessels, also called a cavernous malformation.
+aneurysm; aneurysms = a bulge in the wall of an artery, which may leak or burst.
+subarachnoid haemorrhage = bleeding into the space around the brain, usually from a burst aneurysm.
+neurofilament light = a protein released when nerve fibres are damaged, measured in blood or spinal fluid.
+foot drop = weakness in lifting the front of the foot, so that the toes catch when walking.
+fasciculation; fasciculations = a brief flicker under the skin caused by a few muscle fibres firing.
+pseudoexon = a stretch of intron that the cell wrongly reads as an exon.
+clozapine = a drug for schizophrenia that is used when others have not worked.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

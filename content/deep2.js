@@ -43072,4 +43072,1021 @@ Myaware. Muscular Dystrophy UK. National CMS service, Oxford.
 - [Polavarapu 2024: 156 people in India](https://doi.org/10.1093/brain/awad315)
 - [Troha Gergeli 2020: prevalence](https://doi.org/10.1016/j.ejpn.2020.02.002)
 - [Abicht: CMS overview, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1168/)
+
+@escobar-syndrome
+## K
+- A baby born with bent joints and webs of skin, caused by weakness that existed only before birth.
+- CHRNG makes the fetal part of the acetylcholine receptor. After about 33 weeks the adult part takes over, so muscles work normally later.
+- Webs (pterygia) at the neck, armpits, elbows, fingers and knees are the clue.
+- There is a mild form (Escobar) and a lethal form. Both can come from the same gene.
+- A brother or sister who is affected has about a 95% chance of the same form as the first child.
+- CHRNG explains only about a quarter of Escobar-type families, so other genes must be looked for.
+- Learning is normal. Spine, lungs and airway need long-term care.
+## B
+Multiple pterygium syndrome is rare; no good population figure exists. It belongs to the fetal akinesia group: anything that stops a fetus moving causes stiff joints, webs, a small jaw and small lungs. In 100 families, CHRNG variants were found in 27% with the Escobar type and 8% with the lethal type or fetal akinesia. None were found when there were brain malformations.
+## T
+### Why weakness stops at birth
+The receptor has five parts. The gamma part (CHRNG) is used early in fetal life, and also guides nerves to muscle. It is swapped for the epsilon part (CHRNE) late in pregnancy. Loss of gamma causes stiffness before birth. Loss of epsilon causes weakness for life.
+### Genes to consider
+| Gene | Pattern | Clue |
+| CHRNG | Recessive | Webs, no later weakness |
+| CHRNA1, CHRND | Recessive | Often lethal, or later weakness |
+| RAPSN, DOK7, MUSK | Recessive | Lethal akinesia |
+| TNNT3, MYH3, TPM2 | Mostly dominant | Hands and feet first |
+| MYH3 (spine type) | Dominant or recessive | Fused vertebrae |
+| NEB, RYR1 | Recessive | Muscle disease |
+### Partial forms
+Some children have stiff joints without webs. One such group had one null CHRNG variant with a milder one that weakens channel opening.
+## H
+- When did movements start? Were they weak?
+- Scan: extra fluid, neck swelling, fixed limbs.
+- Mother: myasthenia, even with no symptoms. Ask about drooping lids and tiredness.
+- Losses with swelling of the fetus.
+- Related parents; same village or community.
+- Breathing help at birth, feeding, choking.
+- Has strength been normal since? Any tiring through the day?
+- Snoring, chest infections, back pain.
+- Past anaesthetics: was the tube hard to place?
+## E
+| Look for | How | Suggests |
+| Neck web | Front and back, chin to chest | Limits airway |
+| Armpit, elbow, knee webs | Stretch gently, watch skin line | Pterygium; nerves may run in it |
+| Fingers | Bent, joined, no creases | Early lack of movement |
+| Face | Droopy lids, long, small jaw | Typical |
+| Palate | Look and feel | High or cleft |
+| Spine | Forward bend, side view | Scoliosis, fused bones |
+| Feet | Rocker shape | Vertical talus |
+| Genitals | Descended testes | Often undescended |
+| Strength, tiring | Hold arms up one minute | Normal in CHRNG |
+| Lower lip | Pits | Popliteal pterygium (IRF6) |
+## I
+- Spine X-ray, front and side, for fused or split vertebrae.
+- Lung function from about age 6; sleep study if snoring.
+- Hearing test, eye check, heart scan once.
+- Mother: acetylcholine receptor antibodies, especially if siblings are affected and no gene is found.
+- CK, and nerve and muscle tests, if there is weakness now.
+### Genetic tests
+- R83 for arthrogryposis likely to be single gene.
+- R80 if muscles tire after birth.
+- R27 if there are other malformations or delay.
+- R21 for a fetus, by the prenatal exome criteria, after discussion with the fetal medicine and genomics team.
+## V
+| Picture | Think of |
+| Webs, bent fingers, droopy lids, strong muscles | CHRNG |
+| Webs at the knee only, lip pits, cleft | IRF6 |
+| Webs, fused eyelids, facial clefts | RIPK4 (Bartsocas-Papas) |
+| Neck web, heart disease, short | Noonan or Turner |
+| Clenched hands, club feet, otherwise well | Distal arthrogryposis |
+| Webs and fused vertebrae, dominant family | MYH3 |
+| Stiff joints, mother tires easily | Maternal antibodies |
+| Smooth, featureless limbs, inner rotation | Amyoplasia, not inherited |
+## X
+### Sum 1: parents of a child with CHRNG disease
+1 in 4. If affected, about 95% have the same form. So the risk of an Escobar-type child is about 1/4 x 0.95 = 24%, and of the lethal form about 1%.
+### Sum 2: well adult sibling
+2/3 chance of being a carrier. With an unrelated partner and a carrier rate of, say, 1 in 500: 2/3 x 1/500 x 1/4 = about 1 in 3,000.
+### Sum 3: affected adult
+All children are carriers. The risk of disease is low unless the partner is related or from the same community.
+### Sum 4: no variant found, one child
+Often quoted at up to 25%, because recessive disease remains possible. First exclude maternal antibodies, amyoplasia and a dominant MYH3 type.
+## D
+- Turner and Noonan syndromes: neck web without stiff joints.
+- Amyoplasia: no webs at first, thin muscle, normal face.
+- Distal arthrogryposis, congenital contractural arachnodactyly (FBN2).
+- Congenital myopathy, myotonic dystrophy (examine the mother).
+- Trisomy 18.
+- Burn or surgical scars.
+## N
+Most children walk, though often late and with help. Webs may tighten during growth spurts. Scoliosis is common and can restrict the lungs; this is the main cause of serious illness later. Adult height is reduced. Intelligence is normal.
+## M
+- First year: gentle stretching, splints, casting of the feet. Team from an arthrogryposis or limb service.
+- Web surgery: nerves and vessels may lie in the edge of the web. Refer to surgeons who do this often.
+- Spine: X-ray checks through growth; bracing or surgery.
+- Airway: small jaw, stiff neck and limited mouth opening. Plan with a senior anaesthetist, and give an alert letter.
+- Malignant hyperthermia is not proven in CHRNG disease. Many teams still avoid triggers until muscle disease is excluded.
+- Eyelid surgery if vision is blocked. Undescended testes repaired early.
+- Pain, school access, writing aids, driving assessment.
+## G
+- “Your baby’s muscles could not hear the nerve’s signal before birth. Now they can. The stiffness is left over from that time.”
+- This explains why the condition does not get worse as a muscle disease would.
+- Be open that the same gene can cause a lethal form, before the next pregnancy.
+- Teenagers may find the look of webs hard. Offer psychology and peer support.
+- Name the strengths: thinking, speech and stamina are normal.
+## P
+- Known variants: CVS or PGT-M.
+- Scans from 12 weeks: neck swelling, fixed limbs, no movement. Later: extra fluid.
+- An affected mother needs lung function, spine and pelvic assessment, and an early anaesthetic plan.
+- Stillbirth: photographs, X-ray, DNA storage and post-mortem.
+## Q
+? Why do people with CHRNG disease not have weakness later?
+= The fetal receptor part is replaced by the adult one late in pregnancy.
+? What share of Escobar-type families had a CHRNG variant?
+= About 27%.
+? An affected sibling is expected. How likely is the same form?
+= About 95%.
+? Which maternal test must not be missed?
+= Acetylcholine receptor antibodies.
+? Webs behind the knee with lip pits: which gene?
+= IRF6.
+## W
+- Difficult airway: never a routine anaesthetic list.
+- Weakness that appears after birth: rethink the gene.
+- Morning headache or poor sleep: check breathing at night.
+## S
+The Arthrogryposis Group (TAG). Contact. Antenatal Results and Choices.
+## R
+- [Vogt 2012: CHRNG in 100 families](https://doi.org/10.1136/jmedgenet-2011-100378)
+- [Hoffmann 2006: the cause of Escobar syndrome](https://doi.org/10.1086/506257)
+- [Shen 2023: Escobar without webs](https://doi.org/10.1002/acn3.51756)
+
+@hnpp
+## K
+- Loss of one copy of PMP22. It is the mirror image of CMT1A, which has three copies.
+- Painless numbness or weakness after ordinary pressure: crossing legs, leaning on an elbow, a heavy bag.
+- Most episodes recover over days to months.
+- Nerve tests show slowing at pressure points on several nerves, even in people who feel well.
+- Order PMP22 copy number (R77). Sequencing panels may miss it.
+- Dominant, 1 in 2. Many relatives have it without knowing.
+- The main treatment is knowing: avoid pressure, and tell the anaesthetist.
+## B
+Reported at 7 to 16 per 100,000, but probably more common, because mild cases are missed. The deletion is 1.4 Mb on 17p12. It arises when repeats on each side misalign, and the same event makes the CMT1A duplication. A few families have a small PMP22 variant instead.
+## T
+### PMP22 dose
+| Copies | Disease |
+| One | HNPP |
+| Two | Usual |
+| Three | CMT1A |
+| Four | Severe CMT |
+| None | Very severe neuropathy in infancy |
+### What goes wrong
+PMP22 holds the layers of myelin together. With half the amount, myelin forms sausage-shaped folds (tomacula) and slips under pressure, so signals are blocked. The nerve fibre itself usually survives, which is why recovery is common.
+### Small variants
+Stop or frameshift variants give HNPP. Some missense variants give CMT, or CMT with deafness. A missense change, p.Thr118Met, is common and mild, and should be read with care.
+## H
+- First episode: which part, what position, how long to recover?
+- Waking with a “dead” arm that lasts for days, not minutes.
+- Foot drop after squatting, kneeling, gardening or weight loss.
+- Hand numbness with tools, cycling, instruments, phone use.
+- Problems after surgery, plaster casts or childbirth.
+- Pain and tiredness: more common than older texts say.
+- Family: carpal tunnel at a young age, foot drop, “trapped nerves”.
+- Alcohol, diabetes, thyroid, chemotherapy.
+## E
+| Look for | How | Suggests |
+| Foot drop | Walk on heels | Fibular nerve |
+| Wrist drop | Lift wrist, fist and flat | Radial nerve |
+| Little finger | Spread fingers, hold paper | Ulnar nerve |
+| Thumb | Lift thumb from palm | Median nerve |
+| Ankle reflexes | Kneel or relaxed | Often reduced |
+| Feeling | Pin and vibration, map it | Patch, not stocking |
+| Tapping | Elbow, wrist, outer knee | Tingling |
+| Arches | Look standing | Mildly high in some |
+| Shoulder | Arms up | Brachial plexus |
+| Relatives | Same checks | Silent disease |
+## I
+### Nerve conduction
+Ask the laboratory to test both sides and several nerves. Look for slowing at the elbow, wrist and outer knee, with a delayed median response. In 46 Canadian patients, the ulnar nerve was abnormal at the elbow in 86%, the median at the wrist in 84% and the fibular at the knee in 37%.
+### Other tests
+Glucose, B12, thyroid, protein electrophoresis when the picture is mixed. Nerve ultrasound shows thickening. Biopsy is no longer needed.
+### Genetic tests
+- R77 for PMP22 copy number.
+- R78 if copy number is normal and an inherited neuropathy is still likely, including small PMP22 variants.
+- A 17p12 deletion found by chance on a microarray is a real result. Offer advice and family testing.
+## V
+| Picture | Think of |
+| Painless foot drop after kneeling, mother with carpal tunnel | HNPP |
+| Severe shoulder pain, then wasting, narrow eyes | SEPTIN9 |
+| High arches, slow nerves everywhere | CMT1A |
+| Steady worsening over two months | CIDP |
+| Painful patches, weight loss | Vasculitis |
+| Numb feet, thirst, one trapped nerve | Diabetes |
+| Weak hands, no feeling loss, block on tests | Multifocal motor neuropathy |
+| Optic neuritis, cord signs | Multiple sclerosis |
+## X
+### Sum 1: affected parent
+1 in 2 to inherit. Nerve tests are abnormal in nearly all adult carriers, but many never have a clear episode.
+### Sum 2: affected person, both parents tested clear
+About 1 in 5 cases are new. The risk to siblings is then about 1% or less, allowing for hidden mosaicism.
+### Sum 3: grandchild, middle person untested
+1/2 x 1/2 = 1 in 4. Test the middle person first.
+### Sum 4: one partner has HNPP and the other has CMT1A
+Four outcomes, 1 in 4 each: deletion only (HNPP), duplication only (CMT1A), both (two copies in total, usually well), neither.
+## D
+- Ordinary carpal tunnel or ulnar compression.
+- CMT1A, CMTX.
+- Hereditary neuralgic amyotrophy: severe pain first.
+- CIDP: this matters, as it is treatable.
+- Disc disease with a nerve root pattern.
+- Toxic or alcohol neuropathy.
+- Functional weakness.
+## N
+Symptoms usually start in the second or third decade. About half recover fully from an episode; around 10 to 15% are left with mild weakness. A few develop a slow, general neuropathy like mild CMT. Life span is normal.
+## M
+### Everyday advice
+- Do not cross legs, lean on elbows, kneel or squat for long.
+- Pad desks, handlebars and tools. Use a backpack with wide straps.
+- Avoid rapid weight loss.
+- Avoid heavy drinking, which leads to deep sleep in one position.
+### After an episode
+- Splint the wrist or ankle, physiotherapy, wait. Repeat nerve tests if there is no recovery at three months.
+- Surgery for carpal tunnel can help, but results are less certain. Avoid moving the ulnar nerve without expert advice.
+### Hospital
+- Written plan: padding, change of position, short tourniquet time, careful arm boards.
+- Vincristine and other nerve-toxic drugs: discuss risk with oncology.
+- Heavy contact sports and military training need individual advice.
+## G
+- “The coating on your nerves is thin. Pressure that others would not notice can switch a nerve off for a while.”
+- Do not frighten. Most people live fully, with a few habits changed.
+- Tell relatives before they have surgery. That is the strongest reason for cascade testing.
+- Children: test if they have symptoms, or if sports and casts are an issue. Otherwise leave the choice until they are older.
+## P
+- Pregnancy adds swelling, so hand numbness is common.
+- Labour: change position often, no long squatting or knee holding, padded stirrups. Epidural is usually fine; check legs hourly, because a numb leg gives no warning.
+- Prenatal testing is possible but seldom requested.
+## Q
+? What is the gene change in HNPP?
+= Deletion of one copy of PMP22 on 17p12.
+? Which test code finds it?
+= R77.
+? Which nerve sites are most often abnormal?
+= Ulnar at the elbow and median at the wrist.
+? How does neuralgic amyotrophy differ?
+= It starts with severe shoulder pain.
+? What can happen if one parent has HNPP and the other CMT1A?
+= 1 in 4 each: HNPP, CMT1A, both changes (usually well), or neither.
+## W
+- Steady worsening, not episodes: look for CIDP.
+- New weakness with bladder change: spine scan today.
+- Before surgery: is the alert in the notes?
+## S
+Charcot-Marie-Tooth UK. Neuromuscular nurse service.
+## R
+- [van Paassen 2014: PMP22 disorders](https://doi.org/10.1186/1750-1172-9-38)
+- [Takahashi 2017: nerve tests in 46 people](https://doi.org/10.1097/CND.0000000000000152)
+- [Laudanski 2024: anaesthesia and surgery](https://doi.org/10.3390/healthcare12080858)
+- [HNPP, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1392/)
+
+@collagen-vi-disorders
+## K
+- Loose fingers with tight elbows, ankles and spine: this mixture is the clue.
+- One spectrum: Ullrich (severe, from birth), intermediate, and Bethlem (mild, slow).
+- Genes: COL6A1, COL6A2, COL6A3. Dominant or recessive, so test both parents.
+- The diaphragm fails early. Breathing at night can fail while the child still walks.
+- A deep intron change, COL6A1 c.930+189C>T, is common, severe and missed by exome tests.
+- Heart and learning are normal. If the heart is affected, think again.
+- Muscle MRI pattern can make the diagnosis.
+## B
+Collagen VI disorders are among the two most common congenital muscular dystrophies, with LAMA2 disease. Collagen VI is a mesh that anchors muscle fibres to their surroundings; without it, fibres die and scar tissue spreads. It is also found in skin and tendon, which explains the scars and loose joints.
+## T
+### Two routes to disease
+| Change | Pattern | Usual result |
+| Glycine change or exon skip near the start | Dominant, often new | Ullrich or Bethlem |
+| Two loss of function variants | Recessive | Ullrich |
+| One loss of function variant | Usually carrier | Well |
+| Intron 11 of COL6A1 | Dominant, new | Severe, after a mild start |
+### Why one faulty copy can be worse than none
+Collagen VI is built from three chains, then pairs and fours. A faulty chain that still joins in spoils the whole structure. A missing chain from one copy does not.
+### The hidden variant
+c.930+189C>T makes the cell read a false exon. It was found by muscle RNA and genome testing. In 44 people it caused few early signs, then fast decline. One person with mosaicism had mild disease.
+## H
+- Birth: hip dislocation, club feet, twisted neck, curved spine that then improved.
+- Age at first steps. Falls, stairs, running.
+- Night: sweating, waking, morning headache, poor appetite at breakfast.
+- Weight gain, chest infections, cough strength.
+- Skin: rough bumps, thick or thin scars.
+- Adults: toe walking as a child, tight fingers, slow change after 40.
+- Family: “stiff” relatives; related parents.
+## E
+| Look for | How | Suggests |
+| Finger looseness | Bend back gently | Ullrich |
+| Prayer sign | Palms together, wrists bent | Tight finger flexors: Bethlem |
+| Elbows, ankles | Straighten; bend foot up | Tight |
+| Heels | Look from behind | Soft and prominent |
+| Skin | Arms, thighs | Rough bumps |
+| Scars | Old cuts, vaccine sites | Raised or papery |
+| Spine | Side view, bend | Stiff, curved |
+| Strength | Rise from the floor | Hips and shoulders |
+| Breathing | Watch belly lying flat | Moves in, not out: weak diaphragm |
+| Face | Smile, eye closure | Mildly weak, round |
+## I
+- CK normal, or up to about five times.
+- Lung function sitting and lying. A fall when lying shows a weak diaphragm. Sleep study with carbon dioxide.
+- Muscle MRI of thighs: outer rim of the vastus muscles affected, with a central shadow in rectus femoris.
+- Heart scan once, to exclude other disease.
+- Skin cells: collagen VI staining. Useful if variants are uncertain.
+### Genetic tests
+- R79 for congenital muscular dystrophy, supported by biopsy or MRI.
+- R82 for a limb-girdle picture in later childhood or adult life.
+- R81 if it looks like a congenital myopathy.
+- If negative but the picture fits, ask the laboratory whether COL6A1 intron 11 was covered, and about RNA testing.
+## V
+| Picture | Think of |
+| Loose fingers, tight elbows, hip dislocation | Ullrich |
+| Adult, tight fingers and ankles, slow | Bethlem |
+| Tight elbows, neck and ankles, heart block | Emery-Dreifuss (EMD, LMNA) |
+| Stiff spine, early night breathing failure | SELENON |
+| Very loose, soft skin, some weakness | COL12A1 or EDS |
+| High CK, white matter change | LAMA2 |
+| Late walker, eye muscles weak | RYR1 |
+| Tight ankles, weak hips, high CK | CAPN3 |
+## X
+### Sum 1: Ullrich, new dominant variant
+Parents clear in blood: quote about 1%, but mosaic parents are well described, so offer testing in pregnancy.
+### Sum 2: Ullrich, one variant from each parent
+1 in 4.
+### Sum 3: Bethlem, affected parent
+1 in 2, with similar severity in most families.
+### Sum 4: Bethlem parent, Ullrich child
+Look for a second variant in the child, or mosaicism in the parent. The risk is then not a simple 1 in 2. Work out phase before you quote a figure.
+## D
+- Ehlers-Danlos syndrome, especially when weakness is mild.
+- Arthrogryposis, congenital hip dislocation.
+- Emery-Dreifuss, SELENON, LMNA, calpain disease.
+- Marfan syndrome with weakness.
+- Spinal muscular atrophy.
+- Juvenile arthritis (stiff fingers, normal bloods).
+## N
+In 13 people with Ullrich disease followed in London, 62% walked, at a mean of 1.7 years. Constant wheelchair use began at a mean of 11 years in 69%. Lung capacity was low in all from age 6 and fell by about 2.6% a year. Night ventilation started in 69%, at a mean of 14 years. Bethlem disease is slow; many need aids after 50.
+## M
+- Breathing first: lung function yearly, or six-monthly after walking is lost. Sleep study before symptoms. Start night ventilation early.
+- Cough support, vaccines, prompt antibiotics.
+- Stretching, night splints, standing frame, light power chair before exhaustion.
+- Spine surgery: assess lungs first.
+- Nutrition: many are underweight. Dietitian, sometimes a feeding tube.
+- Scars: warn before surgery about keloid.
+- School and work: shorter distances, a seat with support, warm rooms and extra time to eat.
+- Anaesthetic alert: stiff neck and jaw, weak diaphragm.
+- Research includes RNA drugs that hide the false exon. None is in routine use. Low-protein diet was safe in one small adult trial, but is not advised in thin children.
+## G
+- “The glue around the muscle is faulty, so muscles tire and scar.”
+- Parents often had the hip or foot problem treated for years before anyone saw the whole picture.
+- Explain ventilation as something that gives energy, not as a sign of the end.
+- Children think normally. Speak to them directly.
+- Offer registry details for trials.
+## P
+- Known variants: CVS or PGT-M. Scans may show few movements or club feet, but may be normal.
+- Mother with Bethlem disease: lung function early and in the third trimester; anaesthetic plan. Weakness may increase.
+## Q
+? What joint pattern suggests Ullrich disease?
+= Loose fingers with tight elbows and other large joints.
+? Which intron variant is missed by exome testing?
+= COL6A1 c.930+189C>T.
+? Which test shows diaphragm weakness?
+= Lung capacity that falls when lying down.
+? Which finding should make you doubt collagen VI disease?
+= Heart block or cardiomyopathy.
+? At what mean age did constant wheelchair use begin in the London study?
+= About 11 years.
+## W
+- Morning headache or poor sleep: urgent sleep study.
+- Chest infection with weak cough: hospital early.
+- Sedation can stop breathing: plan it.
+## S
+Muscular Dystrophy UK. Cure CMD registry. Contact.
+## R
+- [Foley 2025: the intron 11 variant](https://doi.org/10.1093/brain/awaf116)
+- [Nadeau 2009: natural history in London](https://doi.org/10.1212/WNL.0b013e3181aae851)
+- [Quijano-Roy 2014: the diaphragm](https://doi.org/10.1016/j.nmd.2013.11.002)
+- [Collagen VI dystrophies, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1503/)
+
+@amyotrophic-lateral-sclerosis
+## K
+- Loss of both upper and lower motor neurones. Weakness spreads and breathing fails.
+- About 1 in 10 people have a family history, but gene variants are also found in people with none.
+- Main genes: C9orf72, SOD1, FUS, TARDBP. C9orf72 needs its own repeat test.
+- The same C9orf72 repeat can cause dementia, psychosis or parkinsonism in relatives.
+- A SOD1 result matters now, as there is a treatment aimed at it (tofersen).
+- Predictive testing in well relatives follows the Huntington model: unhurried, with support.
+- Do not promise that a negative test clears the family.
+## B
+Lifetime risk is about 1 in 300, and onset is usually between 55 and 75. In the UK the term motor neurone disease (MND) is used for the whole group. US consensus guidelines (2023) advise offering gene testing to everybody with ALS: C9orf72, SOD1, FUS and TARDBP at least. The NHS test, R460, is for ALS with a likely single gene cause, with signs in both neurone types, a progressive course and no other cause.
+## T
+### Main genes
+| Gene | Share | Clue |
+| C9orf72 | About 7% | Dementia, psychosis; speech onset |
+| SOD1 | About 2% | Legs first; thinking normal |
+| FUS | Under 1% | Young, fast |
+| TARDBP | Under 1% | Varies |
+| TBK1, OPTN, VCP | Rare | Dementia; Paget disease (VCP) |
+| UBQLN2 | Rare | X-linked |
+| SPG11, ALS2 | Rare | Recessive, child onset, slow |
+### C9orf72
+A GGGGCC repeat in an intron. Most people have fewer than 24. Disease usually has hundreds or more. Blood size does not predict age or type of disease. The range between about 24 and 30 or more is uncertain; ask the laboratory.
+### SOD1
+A gain of harm, not a loss of enzyme. Over 230 variants exist, and course depends on which: p.Ala5Val is fast (mostly North America). p.Asp91Ala (older name D90A) is slow and classically recessive in Scandinavia. Recent treatment data suggest that one copy can also contribute.
+## H
+- First weak part and speed of spread.
+- Speech, swallowing, choking, weight.
+- Breath lying flat, morning headache, sleep.
+- Cramps, twitching.
+- Behaviour, empathy, language, new religious or odd beliefs.
+- Emotional outbursts of laughing or crying.
+- Family over three generations: MND, dementia, psychosis, “Parkinson”, suicide in later life, Paget disease, early deaths, adoption.
+- What do children and siblings know?
+## E
+| Look for | How | Suggests |
+| Tongue | At rest in the mouth | Wasting, twitching |
+| Jaw jerk | Tap chin | Brisk: above the neck |
+| Hands | Thumb side more wasted than little finger side | Split hand |
+| Twitching | Watch thighs, shoulders, back | Lower neurone |
+| Reflexes | Brisk in a wasted limb | Both neurone types |
+| Toes | Stroke the sole | Up |
+| Neck | Lift head | Weak: breathing at risk |
+| Breathing | Sniff, count in one breath | Weak diaphragm |
+| Feeling | Should be normal | Loss: think again |
+| Eyes, bladder | Usually spared | Affected: think again |
+## I
+- Nerve conduction and EMG in several regions. MRI of brain and spine.
+- CK (mildly raised), thyroid, B12, copper, HIV, protein electrophoresis, GM1 antibodies if lower neurone only.
+- Lung capacity lying and sitting. Weight. Thinking screen (ECAS).
+### Genetic tests
+- R460 by the criteria above.
+- R458 for unexplained dementia, by its criteria. A first or second degree relative with MND counts.
+- Check that the report includes the C9orf72 repeat; sequencing alone does not detect it.
+- AR repeat test for Kennedy disease in men with slow lower neurone disease.
+- Store DNA with consent if the person is too ill to decide or declines a result.
+## V
+| Picture | Think of |
+| Leg wasting, brisk reflexes, father died at 50 | SOD1 |
+| Slurred speech, personality change, aunt with psychosis | C9orf72 |
+| Woman of 22, fast, mild learning difficulty | FUS |
+| Man, tremor, breast tissue, chin twitching, slow | Kennedy disease (AR) |
+| Weak hand, no wasting at first, block on nerve tests | Multifocal motor neuropathy |
+| Finger flexors and thighs weak, normal reflexes | Inclusion body myositis |
+| Muscle weakness, Paget, dementia | VCP |
+| Child, slow stiff weakness | ALS2, SPG11 |
+## X
+### Sum 1: child of a person with C9orf72 disease
+1 in 2 to inherit. Penetrance is high by 80 in studied families, but lower in the general population. Give a range, not a figure for one person.
+### Sum 2: grandchild, parent well at 75
+Start at 1/2 for the parent. Suppose 90% of carriers have signs by 75. Carrier and well: 0.5 x 0.1 = 0.05. Not a carrier: 0.5. The parent’s chance is 0.05/0.55 = 9%, so the grandchild’s is about 4.5%. If real penetrance is lower, the risk is higher.
+### Sum 3: no family history, full test negative
+Child’s lifetime risk is slightly above the population figure of 1 in 300; 1 to 2% is often quoted.
+### Sum 4: no test, two affected first-degree relatives
+Treat as dominant: up to 1 in 2 for children.
+## D
+- Neck cord compression with nerve root damage.
+- Multifocal motor neuropathy (treatable).
+- Kennedy disease, late SMA, hereditary spastic paraplegia.
+- Myasthenia with speech onset.
+- Benign twitching: no weakness, normal EMG.
+- Overactive thyroid, lead, copper lack.
+- Hexosaminidase deficiency in the young.
+## N
+Median survival is about 2 to 4 years from onset; 5 to 10% live beyond 10 years. Breathing failure is the usual cause of death. Speech onset, older age, weight loss and dementia go with shorter survival. FUS disease in the young may be very fast.
+## M
+- Specialist MND clinic: this improves survival.
+- Riluzole. Night ventilation, which extends life in many. Early feeding tube discussion.
+- Voice banking while speech is clear. Eye-gaze aids.
+- Saliva, cramps, stiffness, mood, emotional lability.
+- Palliative care from diagnosis; advance decisions.
+### Tofersen for SOD1
+An antisense drug given into the spinal fluid. In 108 people, it lowered SOD1 protein and nerve damage markers over 28 weeks, but did not improve function in the main analysis. At one year, early starters had declined less than late starters. Serious nervous system side effects occurred in 7%. The UK licence was granted in July 2025. NICE was still assessing it in 2026, and some trusts gave it through an early access scheme. Check the current position.
+## G
+- Test the affected person first, and ask who will be told.
+- “A result may open a treatment or a trial. It may also tell your children something about themselves.”
+- Offer results in days when treatment depends on it, but still have the conversation.
+- Predictive testing: at least two visits, a support person, and thought about insurance, work and children. A UK audit found a median of four appointments.
+- Grief, guilt and fear often sit in the same room. Slow down.
+## P
+- PGT-M or CVS. Exclusion testing (R471) covers C9orf72 and SOD1, for people who do not want to know their own status. It needs a confirmed family variant, samples from both grandparents on the affected side, and referral before pregnancy.
+- Pregnancy with MND is rare; breathing is the key risk. Riluzole and tofersen data are limited: joint specialist plan.
+## Q
+? Which four genes are tested as a minimum?
+= C9orf72, SOD1, FUS and TARDBP.
+? Which needs a separate repeat test?
+= C9orf72.
+? What did the main tofersen trial show at 28 weeks?
+= Lower protein and nerve damage markers, but no significant change in function.
+? Which psychiatric history in relatives matters?
+= Psychosis or late dementia, which suggests C9orf72.
+? Man with slow weakness, tremor and breast tissue?
+= Kennedy disease: AR repeat.
+## W
+- Breathless flat, or morning confusion: same-day assessment. Oxygen alone can be dangerous.
+- Choking and weight loss: do not wait for clinic.
+- Low mood in a carrier after results: call, and check safety.
+## S
+Motor Neurone Disease Association. MND Scotland. Rare Dementia Support.
+## R
+- [Miller 2022: tofersen trial](https://doi.org/10.1056/NEJMoa2204705)
+- [Roggenbuck 2023: testing guidelines](https://doi.org/10.1002/acn3.51895)
+- [Cairns 2022: UK practice, including Nottingham](https://doi.org/10.1136/jmedgenet-2021-107776)
+- [Weishaupt 2024: SOD1 p.Asp91Ala](https://doi.org/10.1038/s43856-024-00573-0)
+
+@cadasil
+## K
+- A dominant disease of small brain vessels caused by NOTCH3.
+- Four parts: migraine with aura, small strokes, mood change, and slow loss of thinking.
+- MRI is abnormal before strokes: white patches at the front of the temporal lobes and in the external capsule.
+- The variant nearly always adds or removes a cysteine. If it does not, doubt it.
+- Position matters: some regions of the protein carry high risk, others low.
+- About 1 in 300 people carry a cysteine variant, and most of them do not have classic CADASIL.
+- Smoking and high blood pressure make it worse, and are the parts you can change.
+## B
+Classic CADASIL is found in about 2 to 5 per 100,000 people, yet cysteine variants are far more common. Most in the population lie in low or medium risk regions. The wider name, NOTCH3 small vessel disease, covers the range from classic disease to no signs at all.
+## T
+### What goes wrong
+NOTCH3 sits on smooth muscle cells of small arteries. Each of its 34 EGF-like repeats has six cysteines that pair up. An odd number leaves one unpaired, so the protein clumps. The vessel wall thickens and cannot widen.
+### Risk by position
+| Group | Repeats | Stroke odds |
+| High | 1 to 6, 8, 11, 26 | About 11 times |
+| Medium | Ten others | About 1.8 times |
+| Low | Eleven others | Reference |
+These odds come from 1,003 people in the community who carried a variant. In 664 patients, variants in repeats 1 to 6 brought stroke 12 years earlier than those in 7 to 34, with shorter survival.
+### Loss of function
+A stop variant in one copy does not cause CADASIL. Do not report it as such.
+## H
+- Migraine: age, aura, any attack with confusion lasting days.
+- Strokes: age, full recovery or not.
+- Mood, apathy, irritability. Partner’s view of change.
+- Thinking: slow, poor planning, memory helped by cues.
+- Seizures, balance, bladder urgency.
+- Smoking, blood pressure, diabetes, cholesterol.
+- Family: “MS”, early stroke, dementia, depression, migraine.
+- Pregnancy history. Work and driving.
+## E
+| Look for | How | Suggests |
+| Gait | Short steps, wide base | Small vessel disease |
+| Reflexes, toes | Compare sides | Old strokes |
+| Speech | Repeat “British constitution” | Slurring |
+| Thinking speed | Months backwards, trail test | Slowing |
+| Blood pressure | Both arms, home readings | Treatable |
+| Hair, back | Thin hair early, back pain | CARASIL (HTRA1) |
+| Skin spots, hands | Dark red spots, burning pain | Fabry |
+| Eyes | Clouding, twisted vessels | Fabry, COL4A1 |
+| Hearing, height | Test | MELAS |
+## I
+- MRI with FLAIR, diffusion and iron-sensitive images. White matter change is often present by 35 in classic disease. Look for small deep holes (lacunes) and microbleeds.
+- Usual stroke tests still apply: heart rhythm, neck vessels, lipids, glucose.
+- Skin biopsy with electron microscopy, or NOTCH3 staining, if the variant is uncertain.
+### Genetic tests
+- R337 for a confident clinical diagnosis: an ischaemic event under 50, or over 50 with a family history of dementia or migraine, plus thinking problems with repeated attacks or small deep strokes on MRI.
+- R62 for unexplained adult leukodystrophy.
+- White matter change alone, found by chance with migraine, is not enough.
+- Read the report: does the variant change the number of cysteines, and which repeat is it in?
+## V
+| Picture | Think of |
+| Migraine with aura, stroke at 47, temporal pole change | NOTCH3 |
+| Strokes at 30, thin hair, back pain, related parents | HTRA1, recessive |
+| Strokes at 60, dominant, no cysteine variant | HTRA1, dominant |
+| Bleeds, porencephaly, cataract, cramps | COL4A1, COL4A2 |
+| Pontine strokes, dominant | COL4A1 (PADMAL) |
+| Burning hands, kidney disease | Fabry (GLA) |
+| Deaf, diabetes, stroke-like episodes | MELAS |
+| Relapses, spinal cord lesions | Multiple sclerosis |
+## X
+### Sum 1: child of an affected person
+1 in 2 to inherit. MRI change is nearly certain in classic families by middle age. Age at first stroke varies, even between identical twins.
+### Sum 2: cysteine variant found by chance in repeat 25
+Do not call it CADASIL. Check whether the repeat is high, medium or low risk, take a family history, offer MRI only if it would change care, and treat vascular risk.
+### Sum 3: how many people carry a variant?
+At 1 in 300, a city of 300,000 has about 1,000 carriers. At 3 per 100,000, only about 9 have a diagnosis of CADASIL. Most carriers are never diagnosed.
+### Sum 4: unaffected at 60 with a normal MRI, classic family
+The chance of carrying the variant is very low. If 98% of carriers have MRI change by 60: 0.5 x 0.02 = 0.01, against 0.5, so about 2%.
+## D
+- Small vessel disease from blood pressure: temporal poles usually spared.
+- Multiple sclerosis: cord lesions, spinal fluid bands.
+- Vasculitis, antiphospholipid syndrome.
+- Migraine with a few white spots, which is common.
+- Alzheimer disease, normal pressure hydrocephalus.
+- Leukodystrophy in adults.
+## N
+Classic disease: migraine from about 30, stroke at about 45 to 50, walking difficulty at about 60, death at about 65 in men and 71 in women in older series. Many people now do better, partly because milder disease is recognised. Smoking has been linked with strokes about 10 years earlier.
+## M
+- Stop smoking: the strongest single step. Treat blood pressure, lipids and diabetes.
+- Antiplatelet after an ischaemic stroke. It is not proven for people without stroke. Avoid long-term dual therapy, since microbleeds are common.
+- Clot-busting treatment: decide case by case with the stroke team. A blocked large vessel should be treated as usual.
+- Migraine: usual preventers. Triptans are often avoided, though evidence of harm is thin.
+- Avoid catheter angiography unless essential.
+- Depression: treat. Carer support, occupational therapy, legal planning.
+- Trials: ask the national research clinic.
+- European Academy of Neurology advice (2020) covers all single gene small vessel diseases.
+## G
+- “The small pipes in the brain are stiff. We cannot change the gene, but we can keep the pressure off.”
+- Relatives were often told that they had MS. Go back to the records.
+- Predictive testing: adults only, unhurried, by the Huntington model. Say what the variant position means, because risk is not the same for every family.
+- A result can help a smoker to stop. It can also cause harm. Ask what they would do with it.
+- Discuss driving, insurance and work before testing.
+## P
+- Migraine aura and brief numbness or weakness are more frequent around birth, and usually settle. Do not mistake every one for a stroke, but check.
+- Avoid dehydration and low blood pressure. Low-dose aspirin follows usual obstetric advice.
+- PGT-M and CVS are available. Uptake is low.
+## Q
+? What do nearly all causal NOTCH3 variants do?
+= Add or remove a cysteine.
+? Which repeats are high risk?
+= 1 to 6, 8, 11 and 26.
+? Which MRI site is most helpful?
+= The front of the temporal lobes.
+? How common are cysteine variants in the population?
+= About 1 in 300.
+? Name one risk factor that you can change.
+= Smoking (or blood pressure).
+## W
+- Sudden weakness: call 999. A diagnosis of CADASIL does not rule out other strokes.
+- Confusion with fever or seizures: do not assume CADASIL coma.
+- A NOTCH3 variant with no cysteine change: check before telling the family.
+## S
+CADASIL Support UK. Stroke Association. The Migraine Trust.
+## R
+- [Hack 2023: three risk groups](https://doi.org/10.1093/brain/awac486)
+- [Rutten 2019: position and severity](https://doi.org/10.1038/s41436-018-0088-3)
+- [Mancuso 2020: European advice](https://doi.org/10.1111/ene.14183)
+- [CADASIL, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1500/)
+
+@cerebral-cavernous-malformations
+## K
+- Raspberry-like clusters of leaky small vessels in the brain or cord. Also called cavernomas.
+- One lesion and no family history: usually not inherited. A nearby vein malformation supports this.
+- Several lesions or a family history: test KRIT1, CCM2 and PDCD10.
+- PDCD10 is the most severe: bleeds in childhood, meningioma, scoliosis.
+- Two facts predict bleeding: a previous bleed, and a lesion in the brainstem. The number of lesions does not.
+- MRI must include iron-sensitive images, or small lesions are missed.
+- Most carriers never have a serious bleed.
+## B
+Cavernomas are found in about 1 in 200 to 250 adults, often by chance. Around 1 in 5 people have the familial form. Some families in the south-west USA and Mexico share an old KRIT1 variant (p.Gln455Ter). Updated guidelines from an international group, first published online in 2025, give 53 recommendations.
+## T
+### Genes
+| Gene | Share | Notes |
+| KRIT1 (CCM1) | Over half | Skin lesions in some |
+| CCM2 | About 1 in 5 | Large deletions in some |
+| PDCD10 (CCM3) | About 1 in 10 | Early, severe, more tumours |
+### Two hits
+A person inherits one faulty copy. A second hit in a vessel cell starts a lesion. Later changes, often in PIK3CA, make it grow. Single lesions that are not inherited carry both hits, or a MAP3K3 variant, in the lesion only.
+### Pathway
+The three proteins work together to hold vessel cells tightly joined and to restrain Rho kinase.
+## H
+- Why was the scan done? By chance, seizure, headache, weakness?
+- Seizures: first date, type, control.
+- Sudden weakness, double vision, unsteadiness, facial numbness.
+- Back pain, leg weakness, bladder (cord lesions).
+- Radiotherapy to the head in childhood.
+- Skin spots, lumps in liver or spine.
+- Blood thinners, anti-inflammatory drugs, bleeding tendency.
+- Relatives: epilepsy, “brain bleed”, sudden death, migraine.
+- Ancestry.
+## E
+| Look for | How | Suggests |
+| Skin | Limbs and trunk | Dark blue-red raised spots |
+| Eyes, retina | Eye clinic | Grape-like cluster |
+| Eye movements | Follow finger | Brainstem |
+| Face, swallowing | Feeling, palate | Brainstem |
+| Balance | Heel to toe | Cerebellum |
+| Limbs, reflexes | Compare sides | Brain or cord |
+| Feeling level | Pin up the trunk | Cord |
+| Spine | Forward bend | Scoliosis: PDCD10 |
+| Nose, lips | Red spots | HHT, not cavernoma |
+## I
+- MRI brain with susceptibility-weighted images. Typical look: popcorn centre with a dark rim. CT misses many.
+- Contrast once, to look for a developmental vein.
+- MRI spine if there are cord signs. Some teams image the spine once in familial disease.
+- Catheter angiography is normal and seldom needed.
+- EEG if seizures.
+### Genetic tests
+- R336 for several cerebral vascular malformations, or one with a family history of the same.
+- Ask that the laboratory includes deletion testing.
+- One lesion with a developmental vein, or lesions only in a radiotherapy field: no gene test.
+- Negative blood test with several lesions around one vein: this is the sporadic pattern.
+## V
+| Picture | Think of |
+| Many dark dots on SWI, father with epilepsy | KRIT1 or CCM2 |
+| Child of 6, bleeds, scoliosis | PDCD10 |
+| One lesion beside a vein, no family | Sporadic |
+| Lesions years after radiotherapy | Radiation |
+| Many tiny dots at the lobes’ edges, age 75 | Amyloid angiopathy |
+| Dots in deep brain, high blood pressure | Small vessel disease |
+| Nosebleeds, brain AVM, red lips | HHT |
+| Skin capillary patches, brain AVM | RASA1, EPHB4 |
+| Many lesions, known melanoma | Metastases |
+## X
+### Sum 1: child of a carrier
+1 in 2 to inherit. If about 60% ever have symptoms, the risk of symptoms is about 30%. Many are mild.
+### Sum 2: bleeding in five years
+| At diagnosis | 5-year risk |
+| No bleed, not brainstem | 3.8% |
+| No bleed, brainstem | 8% |
+| Bleed or deficit, not brainstem | 18.4% |
+| Bleed or deficit, brainstem | 30.8% |
+These come from 1,620 untreated people aged 16 or more.
+### Sum 3: one lesion, no family history, no developmental vein
+Most are not inherited. A new variant or an untested parent remains possible. A full iron-sensitive MRI that shows one lesion only is reassuring.
+### Sum 4: several lesions, parents well
+Offer testing to both parents. Many have silent lesions. If both are clear, the risk to siblings is about 1%.
+## D
+- Brain AVM, HHT.
+- Bleeding tumour or metastasis (melanoma, kidney).
+- Amyloid angiopathy, blood pressure microbleeds.
+- Old head injury.
+- Calcified lesions: tuberous sclerosis, infection.
+- COL4A1 disease.
+## N
+New lesions form throughout life in the familial form, about one every two to three years on scans. Most cause nothing. About half of people with the familial form have symptoms, most often seizures, usually starting before 40. After a bleed, the risk is highest in the first two years and then falls. PDCD10 disease has the earliest onset.
+## M
+- No symptoms: no treatment. Repeat MRI only for new symptoms, or by local plan.
+- Seizures: medicine first. Surgery if one lesion is clearly responsible and drugs fail.
+- Bleeds: surgery for lesions that can be reached. Brainstem surgery is for specialist centres, usually after a second bleed.
+- Radiosurgery: uncertain; often avoided in familial disease.
+- Blood thinners: observational studies do not show more bleeding. If there is a good reason to use one, discuss it and do not refuse by reflex.
+- Propranolol: in a pilot trial of 83 people with familial disease, bleeds or deficits occurred in 2 of 57 (4%) on treatment and 2 of 26 (8%) without. Too small to prove benefit. Not standard care.
+- Avoid unnecessary head radiation. DVLA rules apply after a bleed or seizure.
+- PDCD10: watch for scoliosis and meningioma.
+## G
+- “These are like small, slow, leaky raspberries. They are not under high pressure like an aneurysm.” This difference matters to people.
+- Show the numbers above, as many expect a daily risk of death.
+- Offer adults testing or MRI. Explain that a scan may show harmless lesions that then cause worry.
+- Children: test when it would change care, such as sport, headaches or seizures. PDCD10 families are the exception, where earlier testing makes sense.
+- Exercise is usually safe. Discuss scuba diving and high contact sports.
+## P
+- Studies do not show a clear rise in bleeding during pregnancy. Vaginal birth is usually suitable.
+- Review seizure drugs; folic acid 5 mg.
+- New headache or weakness: MRI without contrast is safe.
+- Cord lesions: check before an epidural.
+- CVS and PGT-M are possible.
+## Q
+? Which three genes cause familial cavernomas?
+= KRIT1, CCM2 and PDCD10.
+? What two things predict bleeding?
+= A previous bleed or deficit, and brainstem site.
+? What is the five-year risk with no bleed and a non-brainstem lesion?
+= About 4%.
+? What suggests a sporadic lesion?
+= One lesion beside a developmental vein.
+? Has propranolol been proven?
+= No. The pilot trial was too small.
+## W
+- Sudden headache, weakness or double vision: emergency scan.
+- New leg weakness with bladder change: cord MRI today.
+- Prolonged seizure: 999.
+## S
+Cavernoma Alliance UK. Epilepsy Action. Brain and Spine Foundation.
+## R
+- [Horne 2016: bleeding risk in 1,620 people](https://doi.org/10.1016/S1474-4422%2815%2900303-8)
+- [Akers 2025: updated guidelines](https://doi.org/10.1227/neu.0000000000003459)
+- [Lanfranconi 2023: propranolol pilot](https://doi.org/10.1016/S1474-4422%2822%2900409-4)
+- [Familial cavernomas, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1293/)
+
+@cerebral-aneurysms
+## K
+- About 3% of adults have an unruptured brain aneurysm. Most never burst.
+- One affected first-degree relative: risk is raised a little. Screening is not routine.
+- Two or more affected first-degree relatives: offer MR angiography, and repeat it.
+- Always ask about kidneys. Polycystic kidney disease is the commonest single gene link.
+- Smoking and high blood pressure are the main causes that can be changed.
+- There is no useful gene test for ordinary familial aneurysms.
+- Finding a small aneurysm can do harm as well as good. Talk before the scan.
+## B
+Aneurysms are balloon-like bulges, usually where arteries branch at the base of the brain. A burst causes subarachnoid haemorrhage, in about 8 per 100,000 people a year; about a third die. Women, smokers, and people of Finnish or Japanese origin have higher risk. Many common gene variants each add a little.
+## T
+### Single gene links
+| Disorder | Gene | Point |
+| Polycystic kidney disease | PKD1, PKD2 | About 9% on screening |
+| Loeys-Dietz | TGFBR1, TGFBR2, SMAD3 | Whole artery tree |
+| Vascular EDS | COL3A1 | Tears; avoid catheters |
+| Smooth muscle type | ACTA2 | Straight, narrow brain arteries |
+| MOPD II | PCNT | Very small, aneurysms, moyamoya |
+| Small vessel type | COL4A1 | Bleeds, eyes, kidneys |
+| Marfan | FBN1 | Risk doubtful |
+### Ordinary familial aneurysms
+Two or more first-degree relatives without a syndrome. Usually many genes with shared habits. Published single gene reports have rarely been repeated.
+## H
+- Each relative: burst or found by chance? Age? Hospital record or post-mortem?
+- Which side of the family, and how closely related?
+- Smoking, blood pressure, cocaine, heavy drinking.
+- Kidney cysts, dialysis, liver cysts.
+- Tall, loose joints, lens or aorta problems, easy bruising, bowel or womb rupture.
+- Headache: sudden and worst ever, or long-standing?
+- Double vision, drooping lid.
+- What would they do with a small aneurysm?
+## E
+| Look for | How | Suggests |
+| Blood pressure | Seated, repeat at home | Treatable risk |
+| Abdomen | Feel both sides | Large kidneys |
+| Uvula, eyes | Look | Split, wide-set: Loeys-Dietz |
+| Skin | Veins on chest, thin scars | Vascular EDS |
+| Pupils | Wide, fixed, both | ACTA2 |
+| Third nerve | Lid droop, eye down and out | Pressing aneurysm: urgent |
+| Height | Very short, small head | MOPD II |
+| Heart, pulses | Murmur, both arms | Aortic disease |
+| Neck | Bend forward if acute headache | Stiff: bleed |
+## I
+- Sudden severe headache: CT at once. Lumbar puncture if CT is late or normal and suspicion remains.
+- Screening: MR angiography without contrast. CT angiography if MRI is not possible.
+- Kidney ultrasound if there is any hint of cysts.
+- Heart and aorta scan if features suggest a connective tissue disorder.
+### Genetic tests
+- None for ordinary familial aneurysms.
+- R193 for cystic kidney disease, by its criteria.
+- R125 for thoracic aortic disease or features of Loeys-Dietz syndrome.
+- R101 for vascular EDS features.
+- R336 is for vascular malformations, not for berry aneurysms.
+## V
+| Picture | Think of |
+| Bleed at 40, father on dialysis | PKD1 |
+| Split uvula, aortic root wide | Loeys-Dietz |
+| Bruising, bowel rupture, carotid tear | Vascular EDS |
+| Fixed wide pupils, duct at birth, strokes in childhood | ACTA2 |
+| 1 metre tall adult, small head | MOPD II |
+| Baby with bleeds, cataract | COL4A1 |
+| Endocarditis, small distal aneurysm | Infection |
+| Sister and mother both bled, normal examination | Familial aneurysms |
+## X
+### Sum 1: one affected first-degree relative
+Population lifetime risk of a bleed is about 0.5%. With one relative it is about two to three times higher: 1 to 2%. More than 98 in 100 will never bleed.
+### Sum 2: two or more affected
+In a Dutch study, the first scan showed an aneurysm in 51 of 458 (11%). Later scans were positive in 8%, 5% and 5%.
+### Sum 3: what if one is found?
+Risk of bursting in five years runs from about 0.25% (small, front circulation, under 70, no other risks) to over 15% (very large, back circulation, older, high blood pressure, previous bleed). The average across studies was 3.4%.
+### Sum 4: polycystic kidney disease
+9% had an aneurysm on screening. A family bleed was present in 29% of those with one and 11% without. Bursts were seen in 0.04 per 100 patient-years, about five times the population rate.
+## D
+- Migraine, sudden harmless headache, cluster headache.
+- Reversible vessel spasm (after birth, drugs).
+- Artery tear in the neck.
+- Venous sinus clot.
+- Infundibulum: a normal small widening that looks like an aneurysm.
+- AVM, cavernoma, tumour bleed.
+## N
+Small aneurysms at the front of the circulation burst in well under 1% a year. Growth on scans raises the risk. After a bleed, about a third die and many survivors have tiredness, low mood and memory problems for years. A treated person can form new aneurysms.
+## M
+- Stop smoking and treat blood pressure. This is the main advice for every relative.
+- Found by chance: a joint team of surgeon, radiologist and neurologist decides by size, site, age and wishes. European guidance (2022) suggests treatment when the five-year risk of a burst exceeds the risk of treatment. It rests on very low quality evidence.
+- Watching: repeat MR angiography, often at 6 to 12 months and then every 1 to 5 years.
+- Aspirin and statins are not advised to prevent a burst.
+### Screening plan
+- Two or more affected first-degree relatives: from about 20, every 5 to 7 years to about 65 to 70.
+- Polycystic kidney disease with a family bleed, before major surgery, or in some jobs such as flying.
+- One affected relative: not routine; discuss when anxiety, smoking or several risks are present.
+- Local neurosurgical policy varies. Follow it.
+## G
+- Separate “having” from “bursting”. Say both numbers.
+- “A scan can reassure you, but it could also find something small that we would only watch.”
+- Ask about insurance, mortgage, driving and flying work before the scan.
+- A clear scan does not last for ever: risk returns with time.
+- Encourage blood pressure checks for all relatives. This may help more people than scans.
+## P
+- Pregnancy does not clearly raise the risk of a burst. Small unruptured aneurysms do not usually change birth plans.
+- Known aneurysm: joint plan; treat blood pressure.
+- Vascular EDS and Loeys-Dietz syndrome need a specialist aortic plan.
+- MR angiography without contrast is safe.
+## Q
+? How many affected first-degree relatives lead to an offer of screening?
+= Two or more.
+? What did first screening find in that group?
+= An aneurysm in 11%.
+? Which single gene disorder should you look for first?
+= Polycystic kidney disease.
+? Fixed wide pupils and childhood strokes: which gene?
+= ACTA2.
+? What two changes lower risk most?
+= Stopping smoking and treating blood pressure.
+## W
+- Thunderclap headache: 999.
+- New third nerve palsy with a wide pupil: same-day scan.
+- Suspected vascular EDS: avoid catheter angiography if possible.
+## S
+Brain and Spine Foundation. Brain Aneurysm support through Headway. PKD Charity.
+## R
+- [Bor 2014: repeat screening in families](https://doi.org/10.1016/S1474-4422%2814%2970021-3)
+- [Greving 2014: PHASES score](https://doi.org/10.1016/S1474-4422%2813%2970263-1)
+- [Sanchis 2019: screening in polycystic kidney disease](https://doi.org/10.2215/CJN.14691218)
+- [Etminan 2022: European guideline](https://doi.org/10.1177/23969873221099736)
+
+@schizophrenia-and-psychosis
+## K
+- A common, highly heritable illness with no single cause. Hundreds of common variants each add a little.
+- A few rare changes add a lot: 22q11.2 deletion is the most important.
+- Most people with a relative with schizophrenia will not develop it. A child of one affected parent has about a 90% chance of being well.
+- Offer a microarray when psychosis comes with learning disability, a birth defect, epilepsy or an unusual face.
+- Risk variants are not specific. They more often cause delay or autism than schizophrenia.
+- Look for rare treatable causes, such as Wilson disease or porphyria, when the picture is unusual.
+- Polygenic scores are not used in clinics.
+## B
+Lifetime risk is about 0.7 to 1%, and onset is usually between 16 and 30. Twin studies give a heritability of about 80%, which describes differences in a population and not the fate of one person. Cannabis, birth problems, migration, city life and childhood adversity add risk.
+## T
+### Rare copy number changes
+| Change | Note |
+| 22q11.2 deletion | About 1 in 4 develop psychosis |
+| 3q29 deletion | Rare, high risk |
+| 16p11.2 duplication | Also autism, low weight |
+| 15q13.3 deletion | Also epilepsy |
+| 1q21.1 deletion, duplication | Head size, heart |
+| 2p16.3 deletion (NRXN1) | Autism, epilepsy |
+| 15q11 to q13 duplication | Maternal copy: autism |
+### The largest study
+In 21,094 people with schizophrenia and 20,227 without, eight regions reached firm significance. These included 1q21.1, NRXN1, 3q29, 15q13.3, 16p11.2 and 22q11.2.
+### Penetrance is mostly for other things
+For nearly every change, delay, autism or birth defects are more likely than schizophrenia. The chance of any disorder ranged from about 11% to 100%. Tell families the whole range.
+### Single genes
+Rare damaging variants in genes such as SETD1A raise risk strongly, but are seen in few people. Testing is for research, unless there is developmental delay.
+## H
+- First change: school, sleep, friends. Then voices, beliefs, muddled thought.
+- Learning, speech, special school, autism.
+- Heart surgery, cleft, nasal speech, low calcium (22q11.2).
+- Seizures, movement problems, falls, slurred speech.
+- Belly pain, dark urine, weakness after drugs (porphyria).
+- Cannabis, stimulants, steroids.
+- Clots, tall build, short sight (homocystinuria).
+- Family: three generations; ask about all mental illness, dementia and MND.
+- What does the family fear most?
+## E
+| Look for | How | Suggests |
+| Face, hands | Narrow eyes, tubular nose, long fingers | 22q11.2 |
+| Palate, voice | Say “ah”, nasal air | 22q11.2 |
+| Heart scars | Look | 22q11.2 |
+| Eyes | Look up and down quickly | Slow: Niemann-Pick C |
+| Slit lamp | Ring | Wilson disease |
+| Tendons | Feel Achilles | Lumps: CTX |
+| Movement | Fingers, gait, tongue | Chorea, stiffness |
+| Tone, waxy posture | Move arm gently | Catatonia |
+| Head size | Plot | Large or small: 1q21.1 |
+| Weight, blood pressure | Every visit | Drug effects |
+## I
+### All with a first episode
+Thyroid, calcium, glucose, lipids, B12, HIV and syphilis when relevant, drug screen, ECG. MRI if there are neurological signs, late onset or a rapid change.
+### If unusual
+Copper and caeruloplasmin; homocysteine; urine porphobilinogen during an attack; very long chain fatty acids; oxysterols; NMDA receptor antibodies.
+### Genetic tests
+- R28 microarray when features suggest a chromosomal cause.
+- R27 with moderate or worse learning disability and other features, by the criteria.
+- R458 for unexplained dementia by its criteria, which include a relative with MND (C9orf72). Psychosis alone does not qualify.
+- R68 if there is chorea or a family history.
+- Schizophrenia alone, with normal learning and examination: no NHS genetic test. Yield is about 2 to 3%.
+## V
+| Picture | Think of |
+| Psychosis at 19, heart repair, nasal voice | 22q11.2 deletion |
+| Psychosis, tremor, liver tests raised | Wilson disease |
+| Psychosis, belly pain, dark urine, weak | Acute porphyria |
+| Young woman, seizures, odd face movements, days | NMDA receptor encephalitis |
+| Slow up and down gaze, falls, delay | Niemann-Pick C |
+| Tall, clot, lens dislocated | Homocystinuria |
+| Age 55, new psychosis, brother with MND | C9orf72 |
+| Teen boy, school failure, white matter change | Adrenoleukodystrophy |
+## X
+### Sum 1: usually quoted risks
+| Affected relative | Lifetime risk |
+| None | About 1% |
+| Uncle, aunt, grandparent | 3 to 5% |
+| Sibling | About 9% |
+| One parent | About 10 to 13% |
+| Both parents | About 40% |
+| Identical twin | About 40 to 50% |
+### Sum 2: parent with schizophrenia and 22q11.2 deletion
+1 in 2 to inherit. Of those, about 1 in 4 develop psychosis: about 12% overall. Add the risk to the heart, calcium and learning, and the background risk.
+### Sum 3: turn it round
+One affected parent: about 88 in 100 children will not develop schizophrenia. Say this first.
+### Sum 4: 16p11.2 duplication found by chance in a well parent
+Do not predict psychosis. Most carriers do not develop it. Explain the range, and look at learning, weight and mood in the family.
+## D
+- Bipolar disorder, depression with psychosis.
+- Drugs, alcohol withdrawal, steroids.
+- Autism, PTSD.
+- Epilepsy, encephalitis, tumour.
+- Lupus, thyroid disease.
+- Dementia, especially frontotemporal.
+- Huntington disease.
+## N
+About one in five recovers well; many have a course with relapses. Early treatment helps. Life is shorter by 15 to 20 years on average, mainly through heart disease, smoking and suicide, so physical care matters.
+## M
+- Early intervention team, antipsychotic drugs, talking therapy, family work, help with jobs and housing.
+- Clozapine when two drugs have failed. In 22q11.2 deletion, start low, watch for seizures, and check calcium.
+- Yearly checks: weight, blood pressure, glucose, lipids, smoking.
+- Porphyria: check each drug against the safe list.
+- If a copy number change is found: calcium, heart, kidney and hearing checks as relevant, and family testing.
+- Research has linked genes to nerve signalling. This has not yet changed treatment.
+## G
+- Ask what they believe caused it. Many parents blame themselves. Say clearly: “Nothing you did as a parent caused this.”
+- The jar model helps: everyone has some risk in the jar from genes. Life events add more. Sleep, avoiding cannabis and early help keep it from filling.
+- Use both frames: “12 in 100 will, 88 in 100 will not.”
+- Check capacity and timing. Offer the visit when the person is well, with someone they trust.
+- Predictive testing does not exist. Direct-to-consumer scores should not guide decisions.
+- In a small study of young people at high risk, worries were stigma, privacy, family planning, and what to tell an employer.
+## P
+- Do not stop drugs suddenly. Perinatal mental health plan before conception if possible.
+- Valproate must be avoided in pregnancy.
+- Folic acid; stop smoking; glucose test on some antipsychotics.
+- High risk of relapse after birth: early review and a safe place to stay together.
+- Prenatal testing applies only to a known copy number change, after careful talk about its wide range.
+## Q
+? Which deletion is the strongest common genetic risk?
+= 22q11.2: about 1 in 4 develop psychosis.
+? When should you request a microarray?
+= Psychosis with learning disability, malformation, epilepsy or unusual features.
+? What is the risk to a child of one affected parent?
+= About 10 to 13%.
+? Are schizophrenia-linked copy number changes specific?
+= No. Delay and autism are more likely than schizophrenia.
+? Psychosis with belly pain and weakness: which urine test?
+= Porphobilinogen.
+## W
+- Fever, stiffness and confusion on antipsychotics: emergency.
+- Thoughts of suicide or harm, or voices giving orders: same-day crisis team.
+- Rapid psychosis with seizures: think of encephalitis.
+## S
+Rethink Mental Illness. Mind. Max Appeal (22q11.2). Unique.
+## R
+- [Marshall 2017: copy number changes in 41,321 people](https://doi.org/10.1038/ng.3725)
+- [Kirov 2014: penetrance](https://doi.org/10.1016/j.biopsych.2013.07.022)
+- [Lawrence 2016: concerns about testing](https://doi.org/10.1080/23294515.2015.1084553)
+- [22q11.2 deletion, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1523/)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
