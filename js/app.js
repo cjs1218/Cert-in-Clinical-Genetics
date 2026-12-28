@@ -118,14 +118,14 @@ function runSBA(qs, o) {
     if (o.daily) { db.daily = day(); save(); }
     const ok = res.filter(r => r.ok).length, miss = res.filter(r => !r.ok);
     page(`<div class="q"><h1>${o.title}</h1><p class="big">${ok} of ${qs.length}</p><p>${ok === qs.length ? 'Full marks.' : 'Missed questions will come back for review.'}</p>
-      ${miss.length ? `<h2>To review</h2>${miss.map(r => `<div class="part"><p><b>${r.q.q}</b></p><p>Answer: ${r.q.o[0][0]}. ${r.q.o[0][1]}</p><p class="small">You chose: ${r.pick ? r.pick[0] : 'no answer'}. Topic: <a href="#topic-${r.q.t}">${topic(r.q.t).name}</a></p></div>`).join('')}` : ''}
+      ${miss.length ? `<h2>To review</h2>${miss.map(r => `<div class="part"><p><b>${r.q.q}</b></p>${r.q.f ? figure(r.q.f) : ''}<p>Answer: ${r.q.o[0][0]}. ${r.q.o[0][1]}</p><p class="small">You chose: ${r.pick ? r.pick[0] : 'no answer'}. Topic: <a href="#topic-${r.q.t}">${topic(r.q.t).name}</a></p></div>`).join('')}` : ''}
       <div class="row"><button class="pri" id="again">Try another set</button><a class="btn" href="#home">Home</a></div></div>`);
     $('#again').onclick = route; main.focus({ preventScroll: true }); scrollTo(0, 0);
   };
   const ask = () => {
     const q = qs[i], opts = shuffle(q.o); let pick = null;
     page(`<div class="q"><div class="meta"><span>${o.title}: question ${i + 1} of ${qs.length}</span>${o.exam ? '<span class="clock" id="clock" role="timer"></span>' : o.title === topic(q.t).name ? '' : `<a href="#topic-${q.t}">${topic(q.t).name}</a>`}</div><div class="bar"><div style="width:${i / qs.length * 100}%"></div></div>
-      <h1 class="stem" id="stem" tabindex="-1">${q.q}</h1><div id="opts">${opts.map((x, n) => `<button class="opt" data-n="${n}"><span>${x[0]}</span></button>`).join('')}</div><div id="out" aria-live="polite"></div>
+      <h1 class="stem" id="stem" tabindex="-1">${q.q}</h1>${q.f ? figure(q.f) : ''}<div id="opts">${opts.map((x, n) => `<button class="opt" data-n="${n}"><span>${x[0]}</span></button>`).join('')}</div><div id="out" aria-live="polite"></div>
       ${o.exam ? `<div class="row"><button class="pri" id="next" disabled>${i + 1 < qs.length ? 'Next question' : 'Finish'}</button><button id="end">End paper</button></div>` : ''}</div>`);
     const go = () => { i++; i < qs.length ? ask() : finish(); };
     if (o.exam) { $('#next').onclick = () => { res[i] = { q, pick, ok: pick === q.o[0] }; go(); }; $('#end').onclick = e => { if (e.target.dataset.sure) finish(); else { e.target.dataset.sure = 1; e.target.textContent = 'End now? Press again'; } }; }

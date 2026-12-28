@@ -2,7 +2,7 @@
 const { RISK, parseAnswer, isRight, val } = require('../js/risk.js');
 const fs = require('fs'), path = require('path'), vm = require('vm'), dir = path.join(__dirname, '../content/');
 const files = [...fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8').matchAll(/content\/(\w+)\.js/g)].map(m => m[1]);
-const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM, BOOK, CODE_NAMES, EURO, PAPERS, PAPERLIST, GLOSSARY, LINKS, linkPieces, CONSENSUS, MAPS, SEARCH_NAMES, DATES })');
+const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM, BOOK, CODE_NAMES, EURO, PAPERS, PAPERLIST, GLOSSARY, LINKS, linkPieces, CONSENSUS, MAPS, SEARCH_NAMES, DATES, FIGS })');
 const N = 3e6, R = Math.random; let bad = 0;
 const ok = (c, m) => { if (!c) { bad++; console.log('FAIL', m); } };
 // Each simulation returns [counted, hits] from first principles.
@@ -42,6 +42,7 @@ ok(isRight(.0067, [1, 150]) && !isRight(.0075, [1, 150]), 'tolerance');
 const ids = [...C.SBA, ...C.SAQ, ...C.CASES, ...C.ORAL].map(x => x.id), T = new Set(C.TOPICS.map(t => t.id));
 ok(new Set(ids).size === ids.length, 'duplicate ids');
 for (const q of C.SBA) { ok(q.o.length === 5 && q.o.every(o => o[0] && o[1]), 'options ' + q.id); ok(T.has(q.t), 'topic ' + q.id); ok(q.r.length && q.r.every(r => C.REFS[r]), 'refs ' + q.id); }
+{ const used = new Set(C.SBA.map(q => q.f).filter(Boolean)); ok(Object.keys(C.FIGS).every(k => used.has(k)), 'figure not used'); ok(Object.values(C.FIGS).every(f => f.alt && f.alt.length > 40), 'figure description'); console.log(used.size + ' figures in ' + C.SBA.filter(q => q.f).length + ' questions'); }
 for (const q of C.SAQ) ok(T.has(q.t) && q.p.length === 6 && q.p.every(p => p[1] === p[2].length), 'marks ' + q.id);
 for (const t of C.TOPICS) ok(t.points.length >= 6 && t.trap && t.refs.length && t.refs.every(r => C.REFS[r]) && C.SBA.some(q => q.t === t.id), 'topic ' + t.id);
 for (const q of C.SAQ) ok(q.r.every(r => C.REFS[r]), 'refs ' + q.id);

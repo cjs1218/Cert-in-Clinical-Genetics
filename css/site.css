@@ -95,3 +95,5 @@ button.back{margin:0 0 14px}#s-D a{text-decoration:underline;text-underline-offs
 /* Flashcards */
 .card{border:2px solid var(--link);border-radius:16px;padding:22px 20px;min-height:230px}.card .stem{font-size:21px;margin:4px 0 0}.ans-t{border-top:1px solid var(--line);margin-top:20px;padding-top:18px;font-size:18px}
 @media print{.mm-h{display:none}}
+/* Question figures */
+.fig{display:block;width:100%;max-width:460px;height:auto;margin:6px 0 18px}.fig text{fill:var(--ink);font-size:13px}.fig .h{font-weight:700}.fig .gr{stroke:var(--line);stroke-width:1}.fig .ax{stroke:var(--ink);stroke-width:1.500}.fig .d1{fill:light-dark(#0b6577,#74d3dc)}.fig .d2{fill:light-dark(#c2410c,#ff9b7a)}.fig .pk{fill:light-dark(#0b6577,#74d3dc)}.fig .s0{fill:light-dark(#0b7285,#5cc6d6)}.fig .s1{fill:light-dark(#d9572f,#ff9b7a)}.fig .bg{fill:#f7efe6;stroke:var(--line)}.fig .on{fill:#8a4a1c}.fig .off{fill:#8fa9d6}

@@ -28,6 +28,8 @@ Open `index.html` in a browser. There is nothing to install or build.
 | `content/dates.js` | Date each chapter last changed. Made by `node tools/dates.js`; run it after editing a chapter |
 | `content/genotes.js` | Links from reference entries to GeNotes pages |
 | `content/saq2.js` | Second short answer paper, and `PAPERS`: the 18 questions in each timed paper |
+| `content/sba2.js` | More single best answer questions, and `FIGS`: the family trees, array plots, stains and charts they use. Format at the top of the file |
+| `js/figs.js` | Draws those figures |
 | `content/curriculum.js` | Curriculum checklist. The tests check that every item is covered |
 | `js/risk.js` | Pedigree risk questions, with new numbers each time |
 | `js/app.js` | Pages, timers and progress |
