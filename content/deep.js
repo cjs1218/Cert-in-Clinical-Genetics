@@ -506,8 +506,9 @@ A TP53 variant is found in about 90% of people with classic criteria and 50% wit
 ## X
 | Group | Risk |
 | Lifetime, classic families | About 90% in women and 70% in men [@GeneReviews] |
+| Any cancer, first estimates from classic families | 22% by 5, 41% by 18 and up to 100% by 70; likely too high for people found by wider testing [@UKCGG TP53] |
 | By 50, from 146 families | 92% in women and 60% in men [@Fortuno 2024] |
-| Female breast cancer | 80 to 90% lifetime [@GeneReviews]; 63% by 50 (95% CI 36 to 90) after allowing for how families were found [@Fortuno 2024]; 54% by 70 in the US National Cancer Institute cohort [@Mai 2016] |
+| Female breast cancer | About 85% by 60, highest from 20 to 39 [@UKCGG TP53]; 80 to 90% lifetime [@GeneReviews]; 63% by 50 (95% CI 36 to 90) after allowing for how families were found [@Fortuno 2024]; 54% by 70 in the US National Cancer Institute cohort [@Mai 2016] |
 | Soft tissue sarcoma by 70 | 15% in women and 22% in men [@Mai 2016] |
 | Brain tumour by 70 | 6% in women and 19% in men [@Mai 2016] |
 | Osteosarcoma by 70 | 5% in women and 11% in men [@Mai 2016] |
@@ -531,9 +532,10 @@ About half of cancers occur before 40 [@GeneReviews]. Survivors have a high risk
 | Whole-body MRI | Yearly from birth |
 | Brain MRI | Yearly from birth, the first with contrast |
 | Breast MRI | Yearly from 20 to 70, without mammography |
-| Dermatology review | Yearly from 18 |
+| Skin review | Yearly from 18 by the GP, with a low threshold for dermatology |
 | H. pylori | Test once and treat |
 | Colonoscopy | Only with a family history of colorectal cancer |
+Offer the full plan for every pathogenic TP53 variant, for confirmed mosaicism, and for classic Li-Fraumeni syndrome with no variant found. A person at 1 in 2 risk who has not been tested should not have the full plan. Women can still have breast MRI from 20 to 50, and children should have open access to return [@UKCGG TP53].
 Routine full blood counts are not advised. US practice adds more endoscopy and alternates mammography with MRI. European guidance limits some scans to high-risk variants.
 ### Treatment
 - Discuss risk-reducing mastectomy from 20. For breast cancer, mastectomy is often preferred so that radiotherapy can be avoided.
@@ -566,7 +568,7 @@ Prenatal testing and PGT-M are available. Breast cancer in or after pregnancy is
 George Pantziarka TP53 Trust, Sarcoma UK, The Brain Tumour Charity.
 ## R
 - [GeneReviews: Li-Fraumeni syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1311/)
-- [UKCGG guidelines](https://www.ukcgg.org/)
+- [UKCGG TP53 guideline, 2024](https://www.ukcgg.org/media/12649/ukcgg_tp53_guideline_v1_26012024.pdf)
 - [Acquired TP53 variants on hereditary cancer panels](https://pmc.ncbi.nlm.nih.gov/articles/PMC6972517)
 - [Germline, mosaic or clonal TP53: a diagnostic approach](https://pmc.ncbi.nlm.nih.gov/articles/PMC9866580)
 - [Mai 2016: cancer risks in the NCI cohort](https://doi.org/10.1002/cncr.30248)
@@ -2634,13 +2636,14 @@ The head is large from birth or infancy. Motor delay and hypotonia are common in
 ## M
 ### UK surveillance (UKCGG 2024)
 | Organ | Plan |
-| Breast | NHS very high risk programme: MRI yearly from 30, with mammography from 40 |
+| Breast | NHS very high risk programme: MRI yearly from 30 to 50, with yearly mammography from 40 |
 | Thyroid | Ultrasound yearly from 18, or earlier if a relative had thyroid cancer under 16 |
 | Kidney | Ultrasound every 2 years from 40 |
 | Bowel | Colonoscopy at 35 to 40, then by findings |
 | Skin | Baseline review from 30 |
 | Uterus | No routine screening. Investigate abnormal bleeding quickly |
 | Brain | MRI only for symptoms |
+Cancer surveillance is not advised in childhood. Do a brain MRI only for symptoms of Lhermitte-Duclos disease. UKCGG quotes a lifetime risk of any cancer of 85 to 89%, probably too high because of how families were found [@UKCGG PTEN].
 The European GENTURIS group published an updated guideline in July 2026. It covers breast, thyroid, uterus, kidney, bowel and skin. Compare it with UKCGG advice, which the NHS follows.
 ### How the international group differs (Dhawan 2025)
 | Organ | UKCGG 2024 | International 2025 |
@@ -2973,13 +2976,15 @@ Typical tumours: retinal or central nervous system haemangioblastoma, clear cell
 Use these types to understand mechanism. They guide, but do not replace, surveillance. Families can change type as new tumours appear.
 ## X
 | Lesion | Lifetime frequency | Mean age |
-| Retinal haemangioblastoma | 70% [@GeneReviews][@Maher 1990] | About 25 |
-| Cerebellar haemangioblastoma | 84% by 60 [@Maher 1990]; 44 to 72% in other series [@?] | 29 [@Maher 1990] |
-| Spinal haemangioblastoma | 13% [@Maher 1990]; up to 50% in other series [@?] | About 33 |
-| Clear cell renal cancer | About 70% by 60 [@GeneReviews][@Maher 1990] | 44 [@Maher 1990] |
-| Phaeochromocytoma | 7% [@Maher 1990]; 10 to 20% in other series [@?] | About 30 |
-| Pancreatic cysts or tumours | Cysts 35 to 70% [@?]; neuroendocrine tumour 5 to 17% [@GeneReviews] | About 36 |
-| Endolymphatic sac tumour | 10 to 16% [@GeneReviews] | About 22 |
+| Retinal haemangioblastoma | Up to 70%; many or bilateral in about half [@UKCGG VHL][@Maher 1990] | About 25 |
+| Any brain or spinal haemangioblastoma | 60 to 80% [@UKCGG VHL] | |
+| Cerebellar haemangioblastoma | 84% by 60 [@Maher 1990] | 29, against 48 in sporadic cases [@UKCGG VHL] |
+| Spinal haemangioblastoma | 13% [@Maher 1990] | About 33 |
+| Clear cell renal cancer | About 70% in types 1 and 2B [@UKCGG VHL][@Maher 1990] | 45, against 62 in sporadic cases [@UKCGG VHL] |
+| Phaeochromocytoma | 7% in one series [@Maher 1990]; depends on type. About 5% are malignant [@UKCGG VHL] | 20 to 29 [@UKCGG VHL] |
+| Pancreatic cysts or tumours | Any lesion in about two thirds, mostly cysts; tumour 5 to 10% [@UKCGG VHL] | About 36 |
+| Endolymphatic sac tumour | Up to 11% [@UKCGG VHL]; 10 to 16% [@GeneReviews] | About 22 |
+Epididymal cystadenomas are common in men and can cause obstructive azoospermia. Women can have broad ligament cystadenomas [@UKCGG VHL].
 ### Worked example
 A man of 60 has an affected parent and no signs on full screening. The family variant is unknown. If 90% of carriers have signs by 60, his risk is (0.5 × 0.1) ÷ (0.5 × 0.1 + 0.5) = about 9%.
 ## D
@@ -11257,7 +11262,7 @@ Exclude PTEN syndrome and other causes first.
 - Full blood count, iron, albumin.
 - Endoscopy at both ends; small bowel imaging once.
 ### If SMAD4
-- Bubble echocardiogram for pulmonary vessel malformation.
+- UKCGG advises CT thorax, echocardiogram and capsule endoscopy at the first assessment. HHT centres often use bubble echocardiogram first for pulmonary vessel malformation.
 - Brain MRI by HHT centre advice.
 - Echocardiogram for aortic root and valves.
 - Check iron and epistaxis.
@@ -11271,8 +11276,10 @@ Exclude PTEN syndrome and other causes first.
 Missense variants in a hot spot at SMAD4 p.Ile500 cause Myhre syndrome: joint stiffness, short stature, deafness. It is a different condition, with gain of function.
 ## X
 | Outcome | Figure, about |
-| Variant found in people who meet criteria | BMPR1A 20 to 25%, SMAD4 about 20% [@GeneReviews: juvenile] |
-| Colorectal cancer over a lifetime | 38 to 68%, mean age 44; likely an overestimate [@UKCGG SMAD4][@Monahan 2020] |
+| Variant found in people who meet criteria | BMPR1A 25 to 30% [@UKCGG BMPR1A], SMAD4 25 to 30% [@UKCGG SMAD4] |
+| Colorectal cancer, SMAD4 | 38 to 66%, mean age 44; likely an overestimate [@UKCGG SMAD4] |
+| Colorectal cancer, BMPR1A | Lower than SMAD4, but up to 60% in small series; median age 44 [@UKCGG BMPR1A] |
+| Gastric polyps | SMAD4 65 to 83%, median age 33 [@UKCGG SMAD4]; BMPR1A about 20%, with no gastric cancer reported [@UKCGG BMPR1A] |
 | Gastric cancer with SMAD4 | Up to 30% if there is gastric polyposis [@UKCGG SMAD4]; 21% of those with gastric polyps [@GeneReviews: juvenile] |
 | HHT signs with SMAD4 | Up to 76% [@UKCGG SMAD4] |
 | Aortopathy with SMAD4 | About 38% [@UKCGG SMAD4] |
@@ -11384,7 +11391,7 @@ SDHD and SDHAF2 cause tumours almost only after inheritance from the father. The
 - Exclude NF1 by examination.
 ## V
 | Gene | Main site | Spread |
-| SDHB | Abdomen, pelvis, chest | 25 to 40% of those with tumours [@?]. In relatives who carry SDHB, 4% by 60 [@Andrews 2018] |
+| SDHB | Abdomen, pelvis, chest | Highest of the SDHx genes. About 4% in relatives who carry SDHB [@UKCGG SDHB][@Andrews 2018] |
 | SDHD | Neck, often several | Under 10% |
 | SDHC | Neck, chest | Low |
 | SDHA | Any; also GIST | Raised in those with tumours |
@@ -11417,10 +11424,12 @@ Tumours arise at about 30 to 40, but SDHB disease has been seen from 6. Neck tum
 ## M
 ### Surveillance for well carriers (UKCGG)
 | Gene | Blood pressure and metanephrines | MRI |
-| SDHB | Yearly from 5 | Abdomen every 12 to 24 months from 10; neck to pelvis every 2 to 3 years from 14 to 16 |
-| SDHD (father), SDHC | Yearly from 10 | Every 2 to 3 years from 13 to 16 |
+| SDHB | Yearly from 5 | Abdomen every 12 to 24 months from 10; neck and thorax every 2 to 3 years from 14 to 16 [@UKCGG SDHB] |
+| SDHD (father) | Yearly from 10 | Head to pelvis every 2 to 3 years from 13 to 16 [@UKCGG SDHD] |
+| SDHC | Yearly from 10 | Head to pelvis every 2 to 3 years from 14 to 16 [@UKCGG SDHC] |
 | SDHA, in tumour families | Yearly from about 10 | Every 3 to 5 years from about 15 |
 | SDHA, found by chance | None | None, unless staining is lost or family history fits |
+A carrier with no tumour at 70 is next checked at 75 and 80, and then stops [@UKCGG SDHB]. Scans aimed at stomach, renal or pituitary tumours are not advised without symptoms. After surgery for a paraganglioma, repeat biochemistry and CT or MRI within 6 months.
 GeNotes gives slightly earlier ages for some scans. Follow local agreed policy.
 ### Treatment
 - Alpha blocker for 7 to 14 days, then beta blocker if needed. Never beta blocker first.
@@ -11662,7 +11671,7 @@ Pulmonary cysts are present by the 20s and change little. Pulmonary function sta
 ## M
 ### Kidney
 | Guide | Plan |
-| UKCGG | MRI yearly from 18 to 70 |
+| UKCGG | MRI yearly from 18 to 70 [@UKCGG FLCN] |
 | European (2024) | MRI every 1 to 2 years from 20, lifelong |
 Watch solid tumours under 3 cm. At 3 cm, or fast growth, remove the tumour and save the kidney. Heat or freezing is an alternative. This matches NICE NG256, which asks teams to plan imaging together with the chest team.
 ### Lung
@@ -11893,7 +11902,7 @@ Usually not needed. Note scars, height and weight, since weight affects surgery 
 | RAD51D [@UKCGG RAD51D][@Yang 2020] | 13% (7 to 23%) | 20% (14 to 28%) |
 | BRIP1 | About 5 to 15% lifetime [@UKCGG BRIP1]; 5.8% (3.6 to 9.1%) by 80 [@Hanson 2023] | Near average (OR 1.11, 0.80 to 1.53) [@Breast Cancer] |
 | BRCA1, for contrast [@Kuchenbaecker 2017] | 44% | 72% |
-Family history matters. With two first-degree relatives with ovarian cancer, ovarian risk by 80 may reach 32 to 36%. With two first-degree relatives with breast cancer, breast risk may reach 44 to 46% [@Yang 2020].
+Family history matters. With two first-degree relatives who had ovarian cancer at 50, lifetime ovarian risk is about 32% for RAD51C [@UKCGG RAD51C] and 36% for RAD51D [@UKCGG RAD51D]. With two first-degree relatives with breast cancer, breast risk is about 46% and 44% [@Yang 2020]. Risks apply to truncating variants. Ovarian risk peaks from 50 to 69 [@UKCGG RAD51C].
 ## X
 ### By age
 | Age | Ovarian risk, RAD51C or RAD51D |
@@ -11925,7 +11934,12 @@ Ovarian cancer in carriers usually occurs after 50, at a similar age to the gene
 | NICE NG241 | Uses 45 for all three genes, if lifetime risk is 5% or more [@NICE NG241] |
 Aim to recontact women near 50 to discuss it. After surgery before the natural menopause, offer hormone replacement unless there is a reason not to. Tube removal first, with ovaries later, is being studied in the PROTECTOR trial and is not standard care.
 ### Breast
-- RAD51C and RAD51D: screening by CanRisk category, under NICE and local pathways.
+- RAD51C and RAD51D: set screening by CanRisk [@UKCGG RAD51C].
+| Lifetime breast risk | Plan |
+| 17 to 29% | Yearly mammogram from 40 to 49, then the national programme |
+| 30% to under 40% | Yearly mammogram from 40 to 59, then the national programme |
+| 40% or more, with a 10-year risk of 8% (from 25 to 39) or 12% (from 40 to 49) | Refer to the very high risk programme [@UKCGG RAD51D] |
+Discuss mastectomy if lifetime risk is 30% or more [@UKCGG RAD51C].
 - BRIP1: family history alone.
 - Risk-reducing mastectomy: only by individual risk, through a specialist team.
 - Preventive drugs: discuss by breast risk level.
@@ -12116,7 +12130,7 @@ About 5 to 10% of people with melanoma have a family history [@?]. CDKN2A varian
 | p14ARF | Protects p53 by blocking MDM2 | Nerve sheath and brain tumours too |
 The two proteins share exon 2 but are read in different frames. One change can harm both. CDK4 variants stop p16 from binding, so they give the same picture.
 ### Other melanoma genes
-BAP1, POT1, ACD, TERF2IP, TERT promoter, and MITF p.Glu318Lys (moderate risk). MC1R red hair variants add risk to all of these.
+BAP1, POT1, ACD, TERF2IP, TERT promoter, and MITF p.Glu318Lys (moderate risk). POT1 explains 2 to 4% of families with no CDKN2A or CDK4 variant [@UKCGG POT1]. MC1R red hair variants add risk to all of these.
 ## H
 - Number of melanomas, ages, thickness, site. Ask for reports.
 - Number of moles, biopsies.
@@ -12176,6 +12190,16 @@ First melanoma occurs at about 40, some 15 years earlier than usual. Tumours fou
 - Remove a changing mole quickly. Do not remove all moles as prevention, because most melanomas arise in new skin.
 - Shade, clothing and SPF 30 or more. No sunbeds. Check vitamin D.
 - Children in the family: strict sun care from birth. Skin checks from about 10 to 12.
+### If the gene is POT1 (UKCGG 2025)
+| Tumour | Lifetime risk | Population |
+| Cutaneous melanoma | About 3.3 to 5% | 2.5% |
+| Angiosarcoma, including cardiac | About 2% | 0.005% |
+| Chronic lymphocytic leukaemia | About 1 to 2% | 0.5% |
+| Glioma | Not yet known | 0.5% [@UKCGG POT1] |
+- Baseline full skin examination by a dermatologist from 18. The dermatologist sets any follow-up, every 3 to 6 months for people at high risk.
+- Cardiac MRI every 6 to 12 months only if a first or second-degree relative had cardiac angiosarcoma.
+- No routine checks for leukaemia. Consider brain MRI only with a strong family history of brain tumours.
+- Predictive testing from about 18.
 ### Pancreas
 - NICE advises offering pancreatic surveillance to people with CDKN2A variants when a first-degree relative has had pancreatic cancer. For other carriers, discuss it with the surveillance programme, as many accept them.
 - Usually through EUROPAC, from about 40, with yearly MRI or endoscopic ultrasound.
@@ -12213,6 +12237,7 @@ Melanoma: usual pathways, including immunotherapy.
 ## S
 Melanoma UK, Melanoma Focus, Pancreatic Cancer UK, EUROPAC.
 ## R
+- [UKCGG POT1 guideline, 2025](https://www.ukcgg.org/media/12813/ukcgg-guideline_pot1_v1_june-2025_final.pdf)
 - [NICE NG85: pancreatic cancer](https://www.nice.org.uk/guidance/ng85)
 - [NICE NG14: melanoma](https://www.nice.org.uk/guidance/ng14)
 - [Bishop 2002: penetrance by country](https://doi.org/10.1093/jnci/94.12.894)

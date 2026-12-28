@@ -6271,7 +6271,7 @@ Full blood count and film. A normal count does not exclude the variant.
 | CEBPA (first part of the gene) | About 90% | Median 25 [@Trottier 2024] |
 | RUNX1 | 30 to 50% | Median 29 to 33 [@Trottier 2024] |
 | GATA2 | About 75% | Median 20 [@Trottier 2024] |
-| ANKRD26 | About 8 to 10% | 30 to 70 [@Trottier 2024] |
+| ANKRD26 | UKCGG: lifetime risk not known. In 222 carriers, 4.9% had AML, 2.2% MDS and 1.3% CML [@UKCGG 2026: ANKRD26]. A review gives 8 to 10% [@Trottier 2024] | 30 to 70 |
 | ETV6 | About 30% | Very variable, from childhood [@Trottier 2024] |
 Most come from families chosen because several people were ill, so true risks may be lower. For DDX41, truncating variants carry more risk than missense, and men more than women.
 ## X
@@ -6339,6 +6339,7 @@ Joint meeting: haematology, genetics, laboratory, donor team. The donor is a pat
 ## S
 Haematological malignancy UK, Leukaemia Care, Anthony Nolan, RUNX1 Research Program.
 ## R
+- [UKCGG 2026: ANKRD26 guideline](https://www.ukcgg.org/media/12636/ankrd26_management_2026.pdf)
 - [Trottier 2024: inherited blood cancer risk](https://doi.org/10.1016/j.beha.2024.101537)
 - [UKCGG 2026: DDX41 guideline](https://www.ukcgg.org/media/12638/ddx41_management_2026.pdf)
 - [Speight 2026: UK consensus](https://doi.org/10.1111/bjh.70404)
@@ -7638,7 +7639,7 @@ The Pituitary Foundation, AMEND, Child Growth Foundation.
 - Do not call every MET variant a cancer variant. Most are not.
 - Aim to save renal tissue, as new tumours keep coming.
 ## B
-Very rare: some tens of families worldwide. Inherited causes explain about 3 to 5% of renal cancers in all, and HPRC is one of the least common.
+Very rare, at about 1 in 500,000 [@UKCGG: MET]. Inherited causes explain about 3 to 5% of renal cancers in all, and HPRC is one of the least common.
 ## T
 MET is the receptor for hepatocyte growth factor. The pathogenic variants sit in the kinase part (exons 15 to 21). They tip the switch towards “on”. In tumour cells, chromosome 7 is copied, and it is the copy with the variant that is doubled.
 A few families have variants in another part of the kinase. In the laboratory, these still need the growth factor to be active. Rare duplications within MET have been reported too, so dosage matters.
@@ -7676,11 +7677,12 @@ Ask: is it in the kinase? Is it known? Is the change one that activates? Loss-of
 No strong link between variant and age. Some variants, such as those at codons 1228, 1230 and 1250, activate strongly. Early-onset families exist, with tumours in the 20s and 30s.
 ## X
 | Fact | Figure, about |
-| Renal cancer by 80 | Up to 90% in known families |
-| Usual start | 40s to 50s, or later |
+| Renal cancer by 80 | Almost all, in families under surveillance [@UKCGG: MET] |
+| Median age at diagnosis | 43 [@UKCGG: MET] |
+| Growth | About 0.19 cm a year [@UKCGG: MET] |
 | Tumours per kidney | A few seen, with hundreds of tiny ones |
 | Spread at under 3 cm | Rare |
-UKCGG notes that the lifetime risk is not fully settled. Families were found because several people were ill, so 90% may be too high.
+UKCGG notes that the lifetime risk is not fully settled. Families were found because several people were ill, so these figures may be too high.
 ### Worked example
 A woman’s father has the condition. She is 50 with a clear MRI. Suppose 40% of carriers have a visible tumour by 50.
 0.5 × 0.60 ÷ (0.5 × 0.60 + 0.5) = 37.5%. A clear scan does not replace a DNA test. If the test is negative too, she can stop scans.
