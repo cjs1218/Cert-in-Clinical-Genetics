@@ -40948,4 +40948,1144 @@ Lymphoedema Support Network. Turner Syndrome Support Society. Noonan Syndrome As
 ## R
 - [Brouillard 2021: primary lymphoedema](https://doi.org/10.1038/s41572-021-00309-7)
 - [Sudduth 2022: genetics and care](https://doi.org/10.1089/wound.2020.1338)
+
+@approach-child-with-fractures
+## K
+- Most children who break bones have normal bones. About a third to a half break one before adulthood.
+- Worry about force that is too small, spine crush fractures, or several long bone fractures at a young age.
+- Any fracture in a baby who cannot move about needs a safeguarding assessment, whatever else you think. See the suspected non-accidental injury page.
+- The commonest genetic cause is osteogenesis imperfecta (OI), mostly COL1A1 and COL1A2.
+- Check bone chemistry first: a low alkaline phosphatase is as important as a high one.
+- White sclerae do not rule out OI. Pale blue sclerae are normal in babies.
+- A boy or girl with spine fractures before any trauma: think PLS3, LRP5, leukaemia and steroids.
+## B
+Bone strength depends on collagen, mineral, bone cells and use. A fragile skeleton can fail at any of these. OI affects about 1 in 15,000 to 20,000. In a French centre, a gene panel found a variant in 27% of 66 people with unexplained osteoporosis and no OI signs, and in 42% of the 19 children. LRP5, WNT1 and collagen genes were the most frequent.
+## T
+### Where is the fault?
+| Fault | Genes | Clue |
+| Collagen amount | COL1A1 loss | Blue sclerae, mild |
+| Collagen shape | COL1A1, COL1A2 glycine | Bowing, short |
+| Collagen folding | CRTAP, P3H1, PPIB | Recessive, severe |
+| Bone building | WNT1, LRP5, SP7 | Low density |
+| Bone cells | PLS3 (X-linked) | Boys, spine |
+| Mineral | IFITM5, SERPINF1 | Big callus; mineral defect |
+| Low phosphatase | ALPL | Teeth lost with root |
+| Too dense | CLCN7, TCIRG1, CTSK | White, brittle bones |
+### LRP5 has two faces
+Two faulty copies cause osteoporosis-pseudoglioma: early blindness and fractures. One faulty copy may cause low bone density or familial exudative vitreoretinopathy.
+## H
+- Each fracture: age, site, height of fall, healing. See the films, not just the letter.
+- Walking, sport and time in bed. Cerebral palsy or muscle disease.
+- Steroids, anti-seizure drugs, chemotherapy.
+- Diet, milk, sunlight, vitamin D, gut disease.
+- Back pain, height loss.
+- Baby teeth lost before age 5 with the root attached.
+- Hearing loss, dislocations, bruising, hernias.
+- Family: hip or spine fracture before 50, grey teeth, short stature, early dentures, blindness from infancy.
+- Is the account consistent, and does it fit the child’s stage?
+## E
+| Look for | How | Suggests |
+| Height, span, head | Plot | Short; large head: OI |
+| Sclerae | Daylight, compare with yours | Blue-grey after 1 year |
+| Teeth | Shine a light through | Grey or amber: OI |
+| Spine | Tap each bone; side view | Crush, curve |
+| Limbs | Bowing, length | OI, rickets |
+| Wrists, ribs | Feel | Rickets |
+| Joints, skin | Laxity, scars, bruises | OI, Ehlers-Danlos |
+| Eyes | Sight, red reflex | LRP5 |
+| Muscle | Rise from floor | Disuse, muscle disease |
+| Glands, liver, spleen | Feel | Leukaemia, storage |
+| Skin | Patches | NF1, McCune-Albright |
+## I
+### First tests
+Calcium, phosphate, alkaline phosphatase, magnesium, parathyroid hormone, vitamin D, kidney function, blood count and film, coeliac tests. Urine calcium.
+### Imaging
+Review all films with a children’s radiologist. Side view of the spine: crush fractures may be silent. Bone density scan with height-adjusted scores from about 5 years.
+### Genetic tests
+- R102 for osteogenesis imperfecta and atypical bone fragility. The directory limits testing to cases where the result changes care.
+- R154 for low phosphate, or low alkaline phosphatase with tooth loss, bone pain or poor healing.
+- R104 when shape or proportion suggests a skeletal dysplasia, or for severe osteopetrosis.
+- R101 for the rare, defined Ehlers-Danlos types.
+- R27 with delay or several anomalies.
+## V
+| Picture | Think of |
+| Blue sclerae, deaf parent, few deformities | OI type 1 |
+| Grey teeth, short, bowed | OI types 3 and 4 |
+| Lump of new bone at a fracture, fixed forearm | OI type 5 (IFITM5) |
+| Boy, spine crush, mother mild | PLS3 |
+| Blind from infancy, fractures | LRP5, two copies |
+| Teeth lost with roots, low phosphatase | Hypophosphatasia |
+| Dense bones, anaemia, nerve palsy | Osteopetrosis |
+| Short, blunt finger ends, dense bones | Pycnodysostosis |
+| Bowed shin that will not heal | NF1 |
+| Back pain, tired, pale | Leukaemia |
+## X
+### Sum 1: OI type 1, affected parent
+1 in 2.
+### Sum 2: severe dominant OI, parents well
+Usually new. Hidden mosaicism in a parent gives a recurrence of about 5 to 7% in lethal and severe forms, so offer prenatal testing next time.
+### Sum 3: recessive OI
+1 in 4. More likely if the parents are related.
+### Sum 4: PLS3 in the mother
+Half of sons inherit and are affected. Half of daughters inherit; some have low bone density in later life.
+## D
+- Ordinary accidents in an active child.
+- Rickets, scurvy, copper deficiency (rare).
+- Bone cyst, tumour, infection.
+- Disuse, steroids.
+- Idiopathic juvenile osteoporosis: before puberty, spine and long bone ends, tends to improve.
+- Insensitivity to pain: fractures without complaint.
+## N
+OI type 1 has normal or near-normal life span. Fractures fall after puberty and rise again in later life. Deafness starts in young adults. In idiopathic juvenile osteoporosis, bones often recover, though deformity may stay. ALPL disease ranges from lethal in infancy to tooth loss alone.
+## M
+- Children with OI in England are cared for with the four specialist centres (Birmingham, Bristol, London and Sheffield).
+- Physiotherapy, safe activity, vitamin D and calcium from food.
+- Bisphosphonate infusions for spine fractures or frequent long bone fractures. Exclude low phosphatase and correct vitamin D first.
+- Rods for bowed bones.
+- Hearing tests, dentist, spine review.
+- Asfotase alfa for eligible severe hypophosphatasia, through specialist services.
+- Osteopetrosis in infancy: urgent transplant discussion.
+## G
+- “His bones bend and break more easily. He still needs to move, because movement makes bone.”
+- Give the family a letter that explains the diagnosis for emergency departments and nursery.
+- Test relatives who have broken bones or early hearing loss.
+- If no gene is found, say what remains possible and when to look again.
+## P
+Short bowed bones, poor skull mineral or fractures on scan: skeletal review, parental bone chemistry, then R21 after specialist agreement. Known family variant: CVS. A caesarean has not been shown to prevent fractures in OI; decide on usual grounds.
+## Q
+? Which three features make a fracture history worrying?
+= Low force, spine crush fractures, and several long bone fractures at a young age.
+? What does low alkaline phosphatase with early tooth loss suggest?
+= Hypophosphatasia (ALPL).
+? Which drug group must you avoid in it?
+= Bisphosphonates.
+? Boys with spine fractures and mild mothers: gene?
+= PLS3.
+? Do normal white sclerae exclude OI?
+= No.
+## W
+- Baby not yet moving: safeguarding in parallel, always.
+- Back pain with pallor or fever: blood count today.
+- New leg weakness or bladder change: spine emergency.
+## S
+Brittle Bone Society. Soft Bones UK. Royal Osteoporosis Society. Contact.
+## R
+- [Rouleau 2022: panel yield](https://doi.org/10.1016/j.bonr.2022.101176)
+- [Pereira 2015: OI or injury](https://doi.org/10.1002/ajmg.c.31463)
+- [Steiner: COL1A1/2 OI, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1295/)
+
+@approach-suspected-non-accidental-injury
+## K
+- The child’s safety comes first. Genetic tests never delay a referral to children’s social care or a full medical assessment.
+- Your role is narrow: say whether a medical condition explains all, some or none of the findings. You do not decide who did what.
+- Inflicted injury is far more common than rare bone or bleeding disease.
+- Both can be present. A diagnosis of osteogenesis imperfecta (OI) does not exclude harm.
+- Genetic testing without clinical signs has a low yield: 0 of 35 in one study.
+- The NHS directory asks you to discuss with the OI specialist service before requesting R102 where non-accidental injury is suspected.
+- A variant of uncertain significance is not a diagnosis. Say so in plain words.
+## B
+Clinical geneticists are asked for an opinion when an infant has unexplained fractures, bruises, or bleeding round the brain. In England, the duty to act on concern comes from Working Together to Safeguard Children, and NICE guidance (NG76 and CG89) lists signs that should make you consider or suspect harm. Work with the named doctor for child protection throughout.
+## T
+### What the evidence shows
+| Study | Finding |
+| Zarate 2016, 43 children tested in abuse assessments | OI in 2, both already suspected clinically |
+| Same study, low suspicion of OI | 0 of 35 |
+| Pandya 2011, review | OI is the bone disease most often confused |
+| Shur 2021, review | Stepwise assessment can nearly always tell them apart |
+### Conditions to think through
+| Finding | Conditions |
+| Fractures | OI, rickets, low phosphatase, copper lack, prematurity, disuse |
+| Bruises | Haemophilia, von Willebrand, low platelets, vascular Ehlers-Danlos |
+| Bleeding round the brain | Glutaric aciduria type 1, clotting disorders, Menkes |
+| Marks on skin | Blue spot (dermal melanocytosis), infections, blistering disease |
+| Burns | Epidermolysis bullosa |
+### Claims to treat with care
+Hypermobile Ehlers-Danlos syndrome is not an established cause of infant fractures. One case series claims a link, but it had no controls and included families already accused. “Temporary brittle bone disease” is not an accepted diagnosis.
+## H
+- Read the whole record first: emergency notes, films, photographs, social care referral.
+- Birth weight, prematurity, feeding, drugs, time in intensive care.
+- What the child can do: roll, crawl, walk?
+- What was said to have happened. Record words exactly. Do not lead.
+- Family over three generations: fractures, deafness, teeth, bleeding, sudden death, infant loss.
+- Mother’s vitamin D, diet and medicines.
+- Who has asked you, and for what purpose?
+## E
+| Look for | How | Suggests |
+| Growth and head | Plot all points | Neglect, OI, glutaric aciduria |
+| Sclerae | Daylight | Blue is normal in early infancy |
+| Teeth, gums | Look inside; torn lip tissue | OI; injury |
+| Skull | Feel soft areas, wormian bones on film | OI |
+| Skin | All of it, with measured photos | Pattern bruises, scars |
+| Joints | Laxity for age | Babies are lax |
+| Hair | Sparse, twisted | Menkes |
+| Eyes | Specialist, pupils dilated | Bleeding pattern; cataract |
+| Tone, movement | Dystonia, delay | Glutaric aciduria |
+| Parents | Sclerae, teeth, height, hearing | OI |
+Examine with a chaperone. Photographs need consent and hospital rules.
+## I
+### Done by the paediatric team
+Full skeletal survey with follow-up films at 11 to 14 days, brain imaging, eye examination, blood count, clotting screen with factor levels, calcium, phosphate, alkaline phosphatase, vitamin D and parathyroid hormone.
+### Add by picture
+| Reason | Test |
+| Large head, dystonia, subdural bleed | Urine organic acids, acylcarnitines |
+| Boy, sparse hair, seizures | Copper, caeruloplasmin |
+| Bruising, family bleeding | Factor VIII, IX, XIII, von Willebrand, platelet function |
+| Bone signs | Radiology review, then R102 discussion |
+### Genetic tests
+- R102 after discussion with the OI specialist service. Include sequence and copy number analysis.
+- R90 for a likely inherited bleeding disorder. R154 for low alkaline phosphatase.
+- Do not send broad panels “just in case”. Uncertain results can harm the child and the family.
+## V
+| Picture | More in keeping with |
+| Rib fractures at the back, corner fractures, different ages, normal chemistry | Inflicted injury |
+| Wormian bones, thin bones, parent with OI | OI |
+| Frayed bone ends, high phosphatase, low vitamin D | Rickets |
+| Bruises on ears, neck, trunk in a non-mobile baby | Inflicted injury, or a bleeding disorder |
+| Large head, subdural bleeds, frontotemporal gaps | Glutaric aciduria type 1 |
+| Blisters where rubbed, scarring | Epidermolysis bullosa |
+None of these is proof on its own.
+## X
+### Sum 1: why clinical signs matter
+Suppose 2% of infants with unexplained fractures have OI. This child has none of the usual signs. Suppose the signs are missing in 1 in 5 infants with mild OI, and in all infants without it. The chance becomes 0.02 x 0.2 = 0.004 against 0.98, about 1 in 250. It is low, but not zero.
+### Sum 2: what a normal test adds
+If the test finds 95% of OI, 1 in 250 falls to about 1 in 5,000.
+### Sum 3: independence
+A result that supports OI changes the chance of OI. It does not calculate the chance of harm. Never combine them in a report.
+## D
+- Accidental injury with a consistent account.
+- Birth fractures: collarbone, sometimes humerus; new bone seen by about 2 weeks.
+- Injury during resuscitation: uncommon at the back of ribs.
+- Bone disease of prematurity.
+- Infection, leukaemia, scurvy.
+## N
+If harm is missed, the child may be injured again or killed. If disease is missed, a family may be separated wrongly and the child goes untreated. Both errors matter, and neither is made less likely by haste or by testing without thought.
+## M
+### During
+- Make sure that a referral has been made. If you are the first to be concerned, make it the same day.
+- Keep contact with one lead consultant.
+- Write what you saw, what was reported, and what is opinion, in separate parts.
+### Your report
+- State your expertise and its limits.
+- Answer the question asked: does a genetic condition explain the findings?
+- List what fits, what does not, and what is unknown.
+- Explain an uncertain variant without adjectives that lean either way. Offer parental testing if it would help to interpret it.
+- Say what would change your view.
+### Court
+Only act as an expert witness if instructed as one, with training. An expert’s duty is to the court, not to either side. Trust legal services can advise. This page is not legal advice.
+## G
+- Be open with parents about why you are there, unless the child protection team advises that this would raise the risk.
+- Use neutral words: “We look for medical reasons in every child with these findings.”
+- Do not reassure or accuse.
+- Consent for testing: check who holds parental responsibility. The local authority or court may be involved.
+- Look after yourself and your team. Ask for supervision and a debrief.
+## P
+Parents with OI can be told before the birth how to handle a baby and what letter to carry. Arrange early testing of the baby if it would help. A known diagnosis in the family reduces the chance of a later misunderstanding.
+## Q
+? A baby of 3 months has two fractures. Does a pending OI test delay referral?
+= No. Safeguarding goes on at the same time.
+? What does the directory require before R102 in this setting?
+= Discussion with the OI Highly Specialised Service.
+? In Zarate’s study, how many low-suspicion children had OI?
+= None of 35.
+? Which metabolic disease can cause subdural bleeds with a large head?
+= Glutaric aciduria type 1.
+? A COL1A1 variant of uncertain significance is found. What do you write?
+= That it neither confirms nor excludes OI, and what further steps may help.
+## W
+- Bruising in a baby who cannot move about needs same-day senior paediatric review.
+- Think about other children in the home.
+- Do not discuss the case outside the agreed team.
+## S
+For families: Brittle Bone Society; Family Rights Group. For a child at risk: 999, children’s social care, or the NSPCC helpline. For staff: your named doctor for safeguarding.
+## R
+- [Zarate 2016: testing in 43 children](https://doi.org/10.1002/ajmg.a.37664)
+- [Shur 2021: the genetics consultation](https://doi.org/10.1097/MOP.0000000000000986)
+- [Pepin 2015: what geneticists should know](https://doi.org/10.1002/ajmg.c.31459)
+- [Pandya 2011: systematic review](https://doi.org/10.1007/s11999-010-1578-z)
+- [NICE CG89: when to suspect maltreatment](https://www.nice.org.uk/guidance/cg89)
+
+@approach-low-blood-glucose
+## K
+- Treat first, but take the “hypo screen” before glucose if it takes under a minute.
+- One question sorts most causes: are ketones high or low when glucose is low?
+- Low ketones and low fatty acids: too much insulin.
+- Low ketones and high fatty acids: fat oxidation defect, such as MCAD deficiency.
+- High ketones: fasting, glycogen storage, or lack of cortisol or growth hormone.
+- Newborn needing more than 8 mg/kg/min of glucose: hyperinsulinism until shown otherwise.
+- Baby with low glucose, jaundice and a small penis: pituitary failure. Give hydrocortisone.
+## B
+A child between 6 months and 6 years with low glucose after poor eating most often has simple ketotic hypoglycaemia. In a US review of 62 such children, 4 (6.5%) had another diagnosis, and all four had unusual features. In newborns, brief low glucose is common. Persistent or severe episodes harm the brain and need a cause.
+## T
+### Sort by fuel
+| Ketones | Fatty acids | Cause |
+| Low | Low | Insulin excess; Beckwith-Wiedemann; insulin given |
+| Low | High | Fat oxidation: ACADM, HADHA, ACADVL, CPT1A |
+| High | High | Fasting; glycogen storage 0, III, VI, IX; low cortisol or growth hormone |
+| Low or normal, high lactate | High | Glycogen storage type I; FBP1 |
+### Hyperinsulinism genes
+| Gene | Pattern |
+| ABCC8, KCNJ11 | Recessive: diffuse. Father’s variant only: often focal |
+| GLUD1 | Low glucose after protein, raised ammonia |
+| GCK, HNF4A, HNF1A | Dominant; diabetes in family |
+| HADH | Recessive, protein-sensitive |
+| Syndromes | Beckwith-Wiedemann, Kabuki, Sotos, Turner, PMM2 |
+### Focal disease in one line
+A variant from the father, plus loss of the mother’s 11p15 in one spot of the pancreas.
+## H
+- Age, hours since the last meal, illness.
+- After milk or protein? After fruit or sugar (fructose)?
+- Birth weight, mother’s diabetes, growth restriction, lack of oxygen.
+- Seizures, floppiness, sweating.
+- Growth, tiredness, darkening skin, salt craving.
+- Medicines in the house: diabetes tablets, beta blockers; alcohol.
+- Newborn screening result. MCAD is included; others are not.
+- Relatedness, infant deaths, “Reye syndrome”, maternal liver disease in pregnancy.
+- Diabetes in young adults in the family (HNF4A).
+## E
+| Look for | How | Suggests |
+| Size | Birth weight, now | Large: insulin; small: ketotic |
+| Tongue, ears, navel | Look | Beckwith-Wiedemann |
+| One side bigger | Measure | Beckwith-Wiedemann |
+| Liver | From groin upwards | Large: glycogen; fat oxidation when ill |
+| Penis, testes | Stretch length | Small: pituitary |
+| Midline | Palate, single tooth, eyes | Pituitary |
+| Skin creases | Colour | Dark: adrenal failure |
+| Muscle, heart | Power, scan | Fat oxidation, Pompe, GSD III |
+| Face | Pattern | Kabuki, Sotos, Turner |
+| Cheeks | Round, doll-like | GSD I |
+## I
+### During low glucose (under 2.6 to 3 mmol/L by laboratory)
+Glucose, insulin, C-peptide, ketones, free fatty acids, lactate, cortisol, growth hormone, ammonia, acylcarnitines, amino acids, gas. First urine: ketones, organic acids. Most of these cannot be read later.
+### If missed
+Acylcarnitines and urine organic acids can help when well. A controlled fast is done only in a specialist unit.
+### Genetic tests
+- R144 for hyperinsulinism: high glucose need, detectable insulin when glucose is under 3 mmol/L, or low ketones and fatty acids. Send both parents’ samples, because the parent of origin guides surgery.
+- R274 for glycogen storage disease. R98 for another likely metabolic disorder, or R14 if acutely unwell.
+- R49 for Beckwith-Wiedemann. R159 for two or more pituitary hormone deficiencies.
+- R27 for a wider syndrome.
+## V
+| Picture | Think of |
+| Big baby, high glucose need | ABCC8 or KCNJ11 |
+| Low after protein, ammonia up | GLUD1 |
+| Thin toddler, ill, vomiting, ketones | Simple ketotic |
+| Toddler, vomiting, few ketones, drowsy | MCAD deficiency |
+| Large liver, high lactate, round face | GSD type I |
+| Large liver, high ketones, weak | GSD III, VI, IX |
+| Jaundice, small penis, low cortisol | Pituitary failure |
+| Dark creases, salt loss | Adrenal failure |
+| Mother had HELLP or fatty liver | LCHAD deficiency |
+| High insulin, low C-peptide | Insulin given |
+## X
+### Sum 1: recessive ABCC8, two variants
+1 in 4 for diffuse disease.
+### Sum 2: focal disease, father carries one variant
+The baby inherits it in 1 of 2 pregnancies. The second hit is chance and rare, so recurrence is well under 1% (often quoted as about 1 in 500).
+### Sum 3: MCAD deficiency
+1 in 4. Test brothers and sisters born before screening.
+### Sum 4: HNF4A in a parent with diabetes
+1 in 2 to inherit. Expect large babies who may have low glucose, and diabetes in later life.
+## D
+- False low: old sample, high white cells, poor finger prick.
+- Sepsis, liver failure, severe diarrhoea, malaria.
+- Growth restriction or maternal diabetes: settles in days to weeks.
+- Dumping after stomach surgery.
+- Insulin or tablets given: accident, or harm. Involve safeguarding.
+## N
+Untreated hyperinsulinism causes brain injury and epilepsy. Simple ketotic hypoglycaemia usually ends by 7 to 9 years. Children who are screened, and whose families follow an emergency plan for MCAD deficiency, do very well.
+## M
+### Emergency
+Glucose 10% into a vein, often 2 ml/kg, by your local or BIMDG guideline, then a continuous infusion. Recheck in 15 minutes. If no vein, glucose gel in the cheek; glucagon helps only if there are glycogen stores (insulin excess). Hydrocortisone if adrenal or pituitary failure is possible.
+### By cause
+- Hyperinsulinism: specialist centre (Great Ormond Street; Manchester and Liverpool). Diazoxide with a diuretic after heart review, octreotide, PET scan for focal disease, and surgery that can cure it.
+- Fat oxidation: no long fasts, sick-day drinks, hospital glucose early.
+- Glycogen storage: regular starch, night feeds.
+- Ketotic: bedtime snack, sick-day drinks.
+- All: emergency letter and open access.
+## G
+- “Between meals she runs out of fuel faster than other children.”
+- Write the plan on one page, with numbers.
+- Explain that anaesthetics, vomiting and long car journeys need planning.
+- Offer testing to siblings.
+## P
+Large baby with extra fluid, or a known variant: plan delivery where glucose can be checked at once. In MCAD families, feed early and send tests at 24 to 48 hours, without waiting for the day 5 result. Maternal liver disease in late pregnancy: test the baby for LCHAD deficiency.
+## Q
+? Low glucose with low ketones and low fatty acids. Cause?
+= Insulin excess.
+? Why send parents’ blood with R144?
+= A single variant from the father suggests focal disease, which surgery can cure.
+? Which hyperinsulinism gene goes with raised ammonia?
+= GLUD1.
+? What shows that insulin was injected?
+= High insulin with low C-peptide.
+? A toddler with low glucose has few ketones when ill. Which test?
+= Acylcarnitines, for MCAD deficiency.
+## W
+- A normal glucose now does not explain the fit an hour ago.
+- Do not fast a child at home to test.
+- Prolonged jaundice with low glucose: check cortisol.
+## S
+Children’s Hyperinsulinism Charity. Metabolic Support UK. Association for Glycogen Storage Disease UK. Pituitary Foundation.
+## R
+- [Kaplowitz 2019: 62 children](https://doi.org/10.1186/s13633-019-0066-9)
+- [Wolfsdorf 2024: when ketotic is not simple](https://doi.org/10.1159/000538483)
+- [Gillis: familial hyperinsulinism, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1375/)
+
+@approach-childhood-cardiomyopathy
+## K
+- First ask: thick, dilated, stiff, or spongy? Then ask: only the heart, or the whole child?
+- Under 1 year, think metabolic, mitochondrial and Noonan spectrum before the adult genes.
+- Treatable causes to find today: Pompe disease, carnitine transport defect, low calcium, rhythm disease, abnormal coronary artery.
+- Test: R135 if onset is under 12 years or there are signs of a syndrome.
+- Examine and scan the parents, siblings and children.
+- A panel can miss half or more of the diagnoses in children. Exome or genome is stronger.
+- Reread old reports: 1 in 5 variant classes changed in a recent review.
+## B
+Cardiomyopathy affects about 1 in 100,000 children a year, and most often starts in the first year. A US exome study found a cause in 36 of 91 (40%), and 22 of those 36 would have been missed by a heart gene panel. In 279 children with non-syndromic dilated disease, published in 2026, only 19% had a cause among 37 genes. The yield was highest over 12 years (34%).
+## T
+### By shape
+| Type | Main causes in children |
+| Thick (HCM) | MYH7, MYBPC3; PTPN11, RAF1, RIT1; Pompe; Friedreich; mitochondrial |
+| Dilated (DCM) | TTN, TNNT2, MYH7, RBM20, LMNA; muscle disease; TAFAZZIN; myocarditis |
+| Stiff (RCM) | TNNI3, MYH7, DES, FLNC |
+| Non-compaction | TAFAZZIN, MYH7; 1p36 deletion; mitochondrial |
+| Arrhythmogenic | PKP2, DSP; recessive JUP (Naxos) |
+### By system
+| Clue | Gene or group |
+| Floppy, big tongue | GAA |
+| Low glucose | Fat oxidation; carnitine (SLC22A5) |
+| Low neutrophils, boy | TAFAZZIN (Barth) |
+| Raised CK | DMD, LAMP2, FKRP |
+| Woolly hair, thick soles | DSP, JUP |
+| Short PR interval, thick heart | PRKAG2, LAMP2, GAA |
+| Obese, blind | ALMS1 |
+## H
+- Feeding, sweating, breathlessness, faints on effort, chest pain.
+- Recent virus. Chemotherapy, high-dose iron or transfusions.
+- Pregnancy: diabetes (thick heart that settles), hydrops, raised nuchal.
+- Development, floppiness, falls, tiredness.
+- Low glucose, illness triggers, infections.
+- Mother’s own heart: carriers of DMD or LAMP2 (Danon) can be ill.
+- Three generations: sudden death, drowning, transplant, pacemaker, “heart failure” under 60.
+- Relatedness; unexplained infant deaths.
+## E
+| Look for | How | Suggests |
+| Failure | Breathing rate, liver, weight | Urgent |
+| Face, neck, chest | Look from front and back | Noonan group |
+| Skin | Dark flat spots; soles; hair | NSML; DSP, JUP |
+| Tongue, tone | Open mouth, lift | Pompe |
+| Calves, Gowers sign | Rise from floor | Muscle disease |
+| Reflexes, gait | Ankles, heel-to-toe | Friedreich |
+| Eyes | Droop, cataract, retina | Mitochondrial, Danon, ALMS1 |
+| Growth | Plot | Barth, Noonan |
+| Liver, spleen | Feel | Storage, failure |
+| Blood pressure | Right arm and leg | Narrow aorta |
+## I
+### All
+ECG, echocardiogram, rhythm monitor, blood count, CK, glucose, lactate, ammonia, calcium, thyroid, liver, troponin, natriuretic peptide, acylcarnitines with free carnitine, amino acids, urine organic acids. Pompe enzyme spot in any infant with a thick heart.
+### Often
+Cardiac MRI from school age. Urine methylglutaconic acid and cardiolipins in boys with low neutrophils.
+### Genetic tests
+- R135: onset under 12 years with no other explanation, or any age with syndrome features. A faster route exists for the acutely unwell.
+- R14 for a critically ill infant.
+- R131 or R132 for older children with a typical adult-type picture and firm diagnosis.
+- R397 for maternally inherited thick heart disease.
+### Reading the report
+In 227 children, 21.6% had a variant that changed class on review. Ask for a relook every few years, and always before testing healthy relatives.
+## V
+| Picture | Think of |
+| Floppy infant, huge ECG voltages, big tongue | Pompe disease |
+| Valve stenosis, wide-set eyes, thick heart | RAF1 or PTPN11 |
+| Boy, neutropenia, weak, small | Barth syndrome |
+| Teen boy, thick heart, short PR, learning needs | Danon disease |
+| Unsteady, no ankle jerks | Friedreich ataxia |
+| Low glucose, low carnitine | SLC22A5 |
+| Woolly hair, thick soles | Naxos or Carvajal |
+| Thick heart in baby of diabetic mother | Settles in months |
+| Dilated heart, deep Q waves in lead I | Coronary artery from lung artery |
+| Dilated, always fast rhythm | Tachycardia-induced |
+## X
+### Sum 1: MYH7 in a parent
+1 in 2 to inherit. Not all develop disease; screen by age.
+### Sum 2: two MYBPC3 variants in a baby
+Severe disease from both parents: 1 in 4 for the next child. Each parent has a 1 in 2 chance of passing one, and should have their own heart scan.
+### Sum 3: Barth syndrome, mother carries
+Sons 1 in 2 affected; daughters 1 in 2 carriers, nearly always well.
+### Sum 4: no gene, isolated dilated disease, parents’ scans normal
+Low but not zero. Often quoted at a few per cent. Repeat parents’ scans.
+## D
+- Myocarditis: may look the same; a genetic tendency can coexist.
+- Structural heart disease, high blood pressure.
+- Athlete’s heart in teenagers.
+- Low calcium or vitamin D, iron overload, anthracyclines.
+- Sepsis.
+## N
+In the 2026 registry report, over 60% of children with dilated disease had died or had a transplant by 10 years, whether or not a gene was found. A single-centre study gave ten-year survival of 60% for dilated, 56% for thick and 41% for stiff hearts. Noonan-type thick hearts can improve after infancy.
+## M
+- Specialist children’s heart centre. In the UK, transplant is at Great Ormond Street and Newcastle.
+- Pompe: enzyme replacement, started fast after checking cross-reactive status.
+- Carnitine transport defect: high-dose carnitine can reverse the disease.
+- MEK inhibitors have been used in severe RAF1 and RIT1 disease; this is specialist, off-label care.
+- Avoid some drugs in some causes, for example valproate in mitochondrial disease (POLG).
+- Defibrillator advice by age and risk score.
+- Family screening by an inherited cardiac clinic.
+## G
+- “We are looking for a reason, because in some children the reason changes the treatment.”
+- Warn about uncertain results before testing. Broad heart panels gave uncertain results in up to 87% in one study.
+- Speak early about activity, school, and first-aid training.
+- After a death, store DNA and offer family screening.
+## P
+Thick heart, hydrops or raised nuchal: consider Noonan group genes, metabolic storage and maternal diabetes. Family variant: CVS or PGT-M is possible. Scan at 20 and 28 to 32 weeks; a normal scan does not rule out later disease.
+## Q
+? Which test needs sending today in a floppy infant with a thick heart?
+= Acid alpha-glucosidase, for Pompe disease.
+? A boy has dilated cardiomyopathy and low neutrophils. Gene?
+= TAFAZZIN.
+? What share of variants changed class on review?
+= About 1 in 5 patients had a change.
+? Which code covers onset at 4 years?
+= R135.
+? Why scan the mother of a boy with Danon disease?
+= She may have heart disease herself.
+## W
+- Fainting on effort: stop sport and call the heart team today.
+- Do not give a long fast or fatty load before metabolic results.
+- Tell the anaesthetist, always.
+## S
+Cardiomyopathy UK. Children’s Heart Federation. Barth Syndrome UK. Pompe Support Network. Cardiac Risk in the Young.
+## R
+- [Keisling 2024: exome yield](https://doi.org/10.1016/j.jpeds.2023.113808)
+- [Kantor 2026: 279 children with dilated disease](https://doi.org/10.1161/CIRCHEARTFAILURE.126.014513)
+- [Ware 2021: Pediatric Cardiomyopathy Genes study](https://doi.org/10.1161/JAHA.120.017731)
+- [Suzuki 2025: variants re-read](https://doi.org/10.1161/JAHA.125.041298)
+
+@approach-organs-on-the-wrong-side
+## K
+- Three states: usual (situs solitus), mirror image (situs inversus), and mixed (heterotaxy, situs ambiguus).
+- Complete mirror image usually works well. Mixed arrangement usually brings heart disease.
+- Ask about a wet cough from birth: primary ciliary dyskinesia (PCD).
+- In classic PCD, 41% had mirror image organs and 12% had a mixed arrangement.
+- Check the spleen. No working spleen means risk of sudden severe infection.
+- Green vomit in heterotaxy: twisted bowel until shown otherwise.
+- Boy with heterotaxy: ZIC3 on the X chromosome.
+## B
+Early in week 3 to 4, tiny spinning cilia in the embryo push fluid to the left. This turns on NODAL on the left side only. If cilia do not beat, the side is decided by chance: half end up mirrored. If signals after the cilia fail, the sides may be mixed. In Nevada, laterality defects, including mirror image, were found in 1.6 to 2.7 per 10,000 births.
+## T
+### Two groups of genes
+| Step | Genes | Result |
+| Cilia that move | DNAH5, DNAI1, DNAH11, CCDC39, CCDC40 | PCD; mirror or mixed |
+| Cilia that sense | PKD1L1, NPHP3, INVS | Mixed; kidneys, liver |
+| Signal | NODAL, GDF1, CFC1, ACVR2B | Mixed; heart |
+| Transcription | ZIC3 (X-linked) | Mixed; midline, anus |
+| Cilia assembly helper | DAW1 | Heart, with or without PCD |
+Many people have no single gene found. Some may have changes in more than one gene.
+### Two patterns of heterotaxy
+| Feature | Two right sides | Two left sides |
+| Spleen | Absent | Many small |
+| Atria | Both right type | Both left type |
+| Heart | Severe, lung veins abnormal | Milder; vein cava interrupted |
+| Rhythm | Two sinus nodes | Heart block |
+Patterns overlap, so describe each organ.
+## H
+- Breathing trouble in a term newborn needing oxygen for days.
+- Wet cough and blocked nose every day since birth.
+- Glue ear with long-lasting discharge.
+- Green vomit, tummy pain, pale stool (bile duct).
+- Blue spells, faints, slow pulse.
+- Severe infections; vaccines and antibiotics.
+- Mother’s diabetes before pregnancy, a known risk.
+- Family: male infant deaths, heart defects, infertility, relatedness, wrong-side organs found by chance.
+## E
+| Look for | How | Suggests |
+| Heartbeat | Feel both sides | Right: mirrored or shifted |
+| Heart sounds, saturations | Listen, probe hand and foot | Heart disease |
+| Liver edge | Feel both sides | Midline: heterotaxy |
+| Spleen | Feel, then scan | Side or absence |
+| Chest, nose | Crackles, polyps, wet cough | PCD |
+| Fingers | Clubbing | Lung or heart disease |
+| Anus, spine, neural tube | Look | ZIC3 |
+| Kidneys, eyes | Blood pressure, sight | Sensory cilia disease |
+| Digits | Count | Ciliopathy |
+| Testes | Which hangs lower | A soft clue to mirror image |
+## I
+- Echocardiogram and ECG for all.
+- Ultrasound: liver, stomach, spleen, great vessels, kidneys. Contrast study or ultrasound of bowel position if there are symptoms.
+- Blood film for Howell-Jolly bodies: a sign of no working spleen.
+- Chest film: look at both main airways, stomach bubble and heart.
+- PCD tests at a national centre: nasal nitric oxide (from about 5 years), video of cilia, electron microscopy. In the North American study, median nasal nitric oxide was 12 nl/min in PCD with mixed sides and 252 in those without PCD.
+### Genetic tests
+- R189 for respiratory ciliopathy: in a newborn, mirror image organs with chest or nose symptoms qualifies.
+- R27 for heterotaxy with several anomalies; ask that ZIC3 is included. R28 if a chromosome cause is likely.
+- R137 where complex heart surgery is planned and clinical genetics agrees.
+- Complete mirror image, well, no chest or nose symptoms, normal heart: usually no test.
+## V
+| Picture | Think of |
+| Mirror image, wet cough, sinusitis | PCD (Kartagener) |
+| Blue baby, midline liver, no spleen | Right isomerism |
+| Slow heart, many spleens, bile duct blocked | Left isomerism |
+| Boy, heterotaxy, anus or spine defect | ZIC3 |
+| Mixed organs, cystic kidneys, liver disease | NPHP3, INVS |
+| Mother with diabetes, mixed organs | Diabetic embryopathy |
+| Mirror image, retina, extra digits, weight | Bardet-Biedl (uncommon) |
+| Heart to right, small right lung | Scimitar or hypoplastic lung |
+## X
+### Sum 1: PCD, both parents carriers
+1 in 4 for PCD. Among affected children, about half have mirror image or mixed organs. So 1 in 8 pregnancies has PCD with unusual sidedness.
+### Sum 2: ZIC3 in the mother
+Sons who inherit (1 in 2) are usually affected. Daughters who inherit are usually well. Overall 1 in 4.
+### Sum 3: isolated heterotaxy, no gene found
+Often quoted at about 5 to 10% for a serious laterality or heart defect in siblings. Offer an early fetal heart scan.
+### Sum 4: well adult with mirror image
+Low risk for children. Ask about chest symptoms, fertility and relatedness first.
+## D
+- Heart pushed over: diaphragmatic hernia, collapsed or small lung.
+- X-ray labelled the wrong way round. Check the marker.
+- Isolated malrotation of the bowel.
+- Corrected transposition with normal organs.
+- Fluid in the chest.
+## N
+Mirror image alone gives a normal life span. Outlook in heterotaxy depends on the heart: single ventricle and lung vein problems carry the most risk. PCD damages lungs slowly, and early physiotherapy helps. Loss of spleen function carries lifelong infection risk.
+## M
+- Heart centre and, for PCD, one of the national PCD services.
+- Spleen absent or not working: pneumococcal, meningococcal, Haemophilus and influenza vaccines, daily penicillin, emergency antibiotics at home, and an alert card.
+- Bowel: urgent surgery for twisting. Planned surgery without symptoms is debated.
+- PCD before heart surgery: chest physiotherapy improves recovery. Tell the surgeon.
+- Medical alert for mirror image: appendicitis pain is on the left, and ECG leads need swapping.
+## G
+- Draw it. “Everything is in place, but as in a mirror.”
+- Explain that mirror image is not the danger; mixed arrangement can be.
+- Men with PCD often need help with fertility; women have reduced fertility and more ectopic pregnancy.
+- Fever plan for spleen problems on the fridge door.
+## P
+Check stomach side and heart side at every anomaly scan. If they do not match, book fetal cardiology. Look for an interrupted vena cava, heart block and spleen. Offer array, then exome (R21). Mirror image with a normal heart: tell the newborn team to watch breathing and arrange PCD review.
+## Q
+? Why do only half of people with PCD have mirror image organs?
+= Without moving cilia, left and right are decided by chance.
+? What does a Howell-Jolly body on a film tell you?
+= The spleen is absent or not working.
+? Which X-linked gene causes heterotaxy?
+= ZIC3.
+? A baby with heterotaxy vomits green fluid. What do you do?
+= Treat as a twisted bowel: urgent surgical review.
+? What share of classic PCD had mixed sidedness?
+= At least 12%.
+## W
+- Fever with no working spleen: antibiotics at once, then hospital.
+- Term baby needing oxygen for more than a day with the heart on the right: think PCD.
+- Slow fetal heart rate with heterotaxy: heart block.
+## S
+PCD Support UK. Children’s Heart Federation. Little Hearts Matter. Contact.
+## R
+- [Shapiro 2014: laterality in PCD](https://doi.org/10.1378/chest.13-1704)
+- [Shapiro 2015: chest symptoms in heterotaxy](https://doi.org/10.1017/S1047951114000912)
+- [Evans 2015: how common](https://doi.org/10.1007/s00246-015-1099-3)
+- [Urbatsch 2026: DAW1](https://doi.org/10.1038/s41431-026-02228-1)
+
+@approach-anal-anomalies
+## K
+- Look at every newborn’s bottom. “Passed meconium” does not prove that the anus is in the right place.
+- About two thirds of babies with an anorectal malformation have another anomaly.
+- Work through VACTERL: spine, anus, heart, windpipe and gullet, kidneys, limbs.
+- VACTERL is a label for what remains after other causes. Exclude Fanconi anaemia, Townes-Brocks, CHARGE, 22q11.2 and trisomies.
+- Ears, thumbs and kidneys with an anal defect: SALL1 (Townes-Brocks).
+- Part of the sacrum missing: Currarino syndrome (MNX1). Look for a mass in front of it, and test the parents.
+- Exome gives a diagnosis in only about 5% of children labelled VACTERL.
+## B
+Anorectal malformations affect about 1 in 3,000 births, with slightly more boys. In a Korean series of 460 children, 65% had another anomaly: kidney and genital 28%, heart 25% and spine 23%. The higher the bowel stops, the more is likely to be found: 94% with a cloaca.
+## T
+### Causes
+| Group | Examples |
+| Chromosome | Trisomy 21, 18, 13; 22q11.2; 13q deletion; 22q duplication (cat eye) |
+| Dominant | SALL1, MNX1, GLI3 (Pallister-Hall), CHD7 |
+| X-linked | ZIC3, MID1, MED12 (FG), FANCB |
+| Recessive | Fanconi, FRAS1 and FREM2 (Fraser), cilia genes |
+| Not single gene | VACTERL, diabetes in pregnancy, cloacal exstrophy |
+### Risk factors in a systematic review
+Assisted conception, multiple pregnancy, mother’s raised weight and diabetes before pregnancy were the most consistent.
+### VACTERL and exome
+In 96 parent-child trios, 5 children had a diagnosis: Kabuki, Sotos, MELAS and a deletion including TWIST1. In 91, nothing was found.
+## H
+- Diabetes, assisted conception, twins, medicines.
+- Extra fluid (blocked gullet), single cord artery, small kidneys on scan.
+- Frothing, choking with feeds.
+- Meconium: when, and from where? In urine or vagina?
+- Constipation since birth, ribbon stools (narrow or front-placed anus).
+- Leg weakness, dribbling urine, repeated meningitis (Currarino).
+- Family: constipation, operations on the bottom, ear or thumb differences, deafness, kidney failure.
+- Relatedness; losses.
+## E
+| Look for | How | Suggests |
+| Position | Midway between scrotum or vagina and tailbone | Forward: mild type |
+| Opening | Trained staff check size | Narrow or absent |
+| Openings in a girl | Count: urine, vagina, bowel | One only: cloaca |
+| Buttocks, cleft | Flat, short cleft | Sacrum missing |
+| Back | Dimple, hair, curve | Cord problem |
+| Ears | Shape, tags, pits | SALL1, 22q11.2 |
+| Thumbs | Extra, three-jointed, small | SALL1, Fanconi |
+| Eyes | Coloboma | CHARGE, cat eye |
+| Heart | Murmur, saturations | VACTERL, trisomy |
+| Mouth | Pass a tube to the stomach | Stops: blocked gullet |
+| Genitals | Shape, testes | Opitz, Pallister-Hall |
+| Parents | Ears, thumbs, history | Mild dominant disease |
+## I
+### First days
+Heart scan, kidney and spine ultrasound, spine and sacrum X-ray, feeding tube check, blood count, creatinine. Wait up to 24 hours before deciding on level, unless there is a clear reason.
+### Later
+MRI of the spine if ultrasound or sacrum is abnormal. Hearing test. Kidney function and blood pressure for life if one kidney or SALL1.
+### Genetic tests
+- Isolated, low type, normal full check: none usually.
+- R28 when a chromosome cause is likely. R26 for a trisomy.
+- R27 for several anomalies suggesting a single gene disorder.
+- R260 for limb, skin, growth or blood signs of Fanconi anaemia, and in VACTERL with any thumb or radius defect.
+- Sacrum abnormal: ask the laboratory for MNX1.
+## V
+| Picture | Think of |
+| Odd ears, extra thumb, kidney disease | Townes-Brocks syndrome |
+| Sickle-shaped sacrum, mass, constipation | Currarino syndrome |
+| Vertebrae, heart, gullet, kidney | VACTERL association |
+| Small thumb, small child, patches | Fanconi anaemia |
+| Iris gap, ear pits, extra marker chromosome | Cat eye syndrome |
+| Extra digits, seizures of laughing | Pallister-Hall syndrome |
+| Coloboma, balance, facial palsy | CHARGE syndrome |
+| Boy, wide-set eyes, hypospadias | Opitz (MID1) |
+| Boy, heterotaxy | ZIC3 |
+| Hidden eyes, webs | Fraser syndrome |
+| Open bladder and bowel, exomphalos | Cloacal exstrophy |
+## X
+### Sum 1: isolated, no family history
+Low: usually quoted at about 1 to 2%.
+### Sum 2: Townes-Brocks in a parent
+1 in 2. Kidney disease may appear without anal signs.
+### Sum 3: MNX1 in a parent who is only constipated
+1 in 2 for each child to inherit. X-ray the sacrum of relatives with the variant.
+### Sum 4: how many are familial?
+In a Manchester study of 169 patients, 15 had a relative with a similar malformation: 15/169 = 9%. So always ask, and look.
+## D
+- Hirschsprung disease: normal opening, delayed meconium, tight then explosive.
+- Meconium plug, cystic fibrosis.
+- Normal front-placed anus in girls: common, no symptoms.
+- Fissure or skin tag; injury.
+- Closed bowel higher up.
+## N
+Most children with low types gain control. High types, missing sacrum and cord problems make this less likely. Kidney disease and heart defects decide long-term health. Learning is usually normal in VACTERL. If learning is affected, look again for a syndrome.
+## M
+- Surgery in a specialist centre: repair at once for low types, or stoma first and repair at some months.
+- Bowel programme from toddler age: laxatives or washouts, so that school is clean and dry.
+- Spinal cord review; bladder tests.
+- Sacral mass: MRI before any surgery. Risk of meningitis if a fluid sac is cut.
+- Townes-Brocks: kidney function yearly, hearing tests.
+- Young adults: fertility, birth and sexual health advice.
+## G
+- Use plain words: “The end of the bowel did not reach the right place.”
+- Explain what VACTERL means: a pattern, not a gene, and not caused by anything the parents did.
+- Bowel control matters more to children than the scar. Ask them directly, in private.
+- Review at 3 to 5 years. New signs may change the diagnosis.
+## P
+Rarely seen on scan: a missing ring at the anus or a wide bowel may be noticed. More often, other parts of VACTERL are seen. Offer array, look at thumbs, count vertebrae, and check fluid. Consider breakage testing on fetal cells when thumbs are abnormal.
+## Q
+? A baby has an anal defect, a three-jointed thumb and folded ears. Gene?
+= SALL1.
+? Which X-ray sign suggests Currarino syndrome?
+= A sickle-shaped sacrum with a missing half.
+? What did exome testing find in VACTERL?
+= A diagnosis in 5 of 96 children.
+? Which blood disease must be excluded in VACTERL with thumb defects?
+= Fanconi anaemia.
+? One opening only in a baby girl: name?
+= Cloaca.
+## W
+- Swollen tummy with green vomit: emergency.
+- Do not feed until the gullet is checked, if there is frothing.
+- Meningitis with constipation: scan the sacrum.
+## S
+Max’s Trust. VACTERL Association UK. Bladder and Bowel UK. TOFS (gullet). Kidney Care UK.
+## R
+- [Marcelis 2021: genetic counselling](https://doi.org/10.1055/s-0041-1740338)
+- [Oh 2020: 460 children](https://doi.org/10.3346/jkms.2020.35.e98)
+- [Comic 2025: exome in VACTERL](https://doi.org/10.1016/j.ekir.2024.12.006)
+- [Boocock and Donnai 1987: families](https://doi.org/10.1136/adc.62.6.576)
+- [Wijers 2014: causes and risk factors](https://doi.org/10.1002/bdrc.21068)
+
+@approach-pale-skin-patches
+## K
+- Is there less pigment, or none? Use a Wood lamp in the dark: no pigment glows bright white.
+- One or two pale patches in a well child are common and harmless.
+- Three or more, each at least 5 mm: look for tuberous sclerosis (TSC).
+- Lines and whorls: mosaicism. Test skin, not only blood.
+- White forelock with deafness: Waardenburg syndrome. Without deafness: piebaldism (KIT).
+- Pale all over with nystagmus: albinism. Add bruising or infections: Hermansky-Pudlak or Chediak-Higashi.
+- New white patches after birth: vitiligo, eczema marks or infection, not usually genetics.
+## B
+Pigment cells travel from the neural crest to the skin, eye, inner ear and gut. They make melanin and pass it to skin cells. Defects in travel give white patches, deafness and Hirschsprung disease. Defects in making or passing melanin give pale skin all over. Mosaic changes give patterns that follow Blaschko lines.
+## T
+### By mechanism
+| Step | Genes | Pattern |
+| Cells do not arrive | KIT, PAX3, MITF, SOX10, EDNRB | White patches, forelock |
+| Melanin not made | TYR, OCA2, TYRP1, SLC45A2, GPR143 | Albinism |
+| Melanin not passed on | LYST, RAB27A, MYO5A, HPS genes | Silver hair, blood or brain signs |
+| Growth switch on | TSC1, TSC2; mosaic MTOR | Pale patches; lines |
+| Mosaic chromosome | Trisomy, triploidy, others | Lines, asymmetry |
+### Lines and MTOR
+In 71 people with patterned pigment change, 15 with brain involvement had an MTOR variant in skin. In half, it was absent from blood. Most (80%) had a large head or large brain on MRI, with epilepsy and learning disability.
+## H
+- Present at birth or later? Fixed, growing, or changing?
+- Darker or paler family skin: patches show late in fair children.
+- Seizures, spasms, development, autism.
+- Hearing, sight, light aversion.
+- Constipation from birth (Hirschsprung).
+- Bruising, nosebleeds, bowel or lung disease.
+- Repeated infections, silver hair.
+- Eczema, rash or ringworm before the patch.
+- Family: white forelock, early greying, deafness, kidney or heart tumours, seizures, thyroid disease.
+## E
+| Look for | How | Suggests |
+| Brightness | Wood lamp | Chalk white: no pigment; dull: less |
+| Shape | Oval, ash leaf, confetti | TSC |
+| Pattern | Stand back; follow whorls | Blaschko lines: mosaic |
+| Middle | Trunk, midline forehead | Piebald |
+| Rub test | Stroke the patch | Does not redden: vessel naevus |
+| Sensation | Light touch | Lost: leprosy |
+| Face, nails | Red bumps; nail lumps | TSC |
+| Lower back | Thick orange-peel skin | TSC shagreen patch |
+| Eyes | Iris light, two colours | Albinism; Waardenburg |
+| Inner corners | Measure | Wide: PAX3 |
+| Limbs, head | Compare sides, plot | Mosaic; MTOR |
+| Teeth, hair | Pits, shape | TSC; IP |
+## I
+### Three or more patches
+Heart scan in infants, eye examination, EEG and brain MRI, kidney ultrasound, blood pressure. Look at the parents’ skin and nails under Wood lamp.
+### Pale all over
+Eye examination with OCT, blood count and film, bleeding tests if there are any bruises.
+### Genetic tests
+- R228 for TSC: usually one or more major features, or two or more minor. Three patches of at least 5 mm is one major feature. If negative and signs are clear, consider mosaicism.
+- R343 for chromosome mosaicism with patterned pigment change and brain signs or asymmetry. R327 for mosaic single gene skin disease. Send affected skin.
+- R39 for albinism. R236 for other patchy or net-like pigment disorders.
+- R67 for Waardenburg syndrome with deafness. R239 for incontinentia pigmenti.
+## V
+| Picture | Think of |
+| Ash-leaf patches, spasms, heart lumps | Tuberous sclerosis |
+| Whorls, large head, epilepsy | MTOR mosaicism |
+| Whorls, uneven limbs, delay | Chromosome mosaicism |
+| White forelock, white belly patch | Piebaldism (KIT) |
+| Deaf, wide inner corners, blue eyes | Waardenburg type 1 |
+| Waardenburg signs, bowel obstruction | SOX10, EDNRB, EDN3 |
+| Pale, nystagmus, bruises | Hermansky-Pudlak syndrome |
+| Silver hair, infections, fever | Chediak-Higashi, Griscelli |
+| Pale hairless streaks on legs, small teeth | Incontinentia pigmenti, late stage |
+| One pale block with a sharp edge, well | Naevus depigmentosus |
+| Chalk white, both sides, starting at 10 | Vitiligo |
+## X
+### Sum 1: TSC, parents examined and tested, clear
+About 2% for a sibling, because of hidden mosaicism. If a parent is affected: 1 in 2.
+### Sum 2: patterned mosaicism
+Under 1% for siblings. The person’s own children: low, and depends on whether eggs or sperm carry the change.
+### Sum 3: three patches
+Suppose TSC is 1 in 6,000 at birth. If three patches occur in 90% of children with TSC and 1 in 500 of others, the ratio is 0.9/0.002 = 450. Chance: about 1 in 14. Worth checking, but most will not have it.
+### Sum 4: piebaldism
+1 in 2, with varied extent. Hearing is usually normal.
+## D
+- Pityriasis alba: faint, scaly, cheeks.
+- After eczema, burns or steroid cream.
+- Pityriasis versicolor: teenagers, trunk, scaly.
+- Vessel naevus: pale because of tight vessels.
+- Lichen sclerosus: genital, itchy.
+- Leprosy: numb; travel or residence.
+- Nutritional lack: pale hair bands.
+## N
+Isolated patches are lifelong and harmless. TSC varies from normal life to severe epilepsy. Early seizure treatment improves outcome. Mosaic forms depend on brain involvement, not on how much skin is marked. Sun damage is the main risk in albinism and piebaldism.
+## M
+- Sun protection and vitamin D advice.
+- TSC: follow the surveillance plan on that page. In babies, teach parents to film spasms and call the same day.
+- Sirolimus cream improved pale patches in a small TSC trial. It is not routine.
+- Waardenburg: hearing support, check bowels in a newborn.
+- Camouflage service if wanted.
+- Hermansky-Pudlak: bleeding plan, lung and bowel review, avoid aspirin.
+## G
+- “We counted the marks because the number matters, not the marks themselves.”
+- For mosaicism: “The change happened after conception, in some cells. It did not come from you.”
+- Different skin tones: marks can carry stigma. Ask what the family has been told, and by whom.
+- Explain why a skin sample may be needed.
+## P
+Heart tumours (rhabdomyomas) on scan: TSC in most cases with more than one. Offer R21 or TSC testing, fetal brain MRI and parental skin checks. Known variant: CVS. Mosaic pigment disorders are not predictable before birth.
+## Q
+? How many patches, and of what size, count as a major feature of TSC?
+= Three or more, each at least 5 mm.
+? Which tissue should be tested in whorled pale skin?
+= Affected skin.
+? Which gene causes piebaldism?
+= KIT.
+? A pale child with nystagmus bruises easily. Diagnosis?
+= Hermansky-Pudlak syndrome.
+? How do you tell a vessel naevus from a pigment problem?
+= It does not redden when rubbed, and its edge vanishes under a glass slide.
+## W
+- Baby with patches and clusters of jerks: EEG today.
+- Silver hair with fever and big liver: urgent immune referral.
+- Newborn with a white forelock and no meconium: Hirschsprung disease.
+## S
+Tuberous Sclerosis Association. Albinism Fellowship. Changing Faces. Vitiligo Society. National Deaf Children’s Society.
+## R
+- [Northrup 2021: TSC criteria](https://doi.org/10.1016/j.pediatrneurol.2021.07.011)
+- [Carmignac 2021: MTOR and patterned skin](https://doi.org/10.1038/s41436-021-01161-6)
+- [Wataya-Kaneda 2015: sirolimus cream](https://doi.org/10.1001/jamadermatol.2014.4298)
+
+@approach-lumps-and-bumps
+## K
+- One lump: usually a skin problem. Many lumps, odd sites, early age or a family history: think genetics.
+- Get the tissue result first. The name of the lump leads to the gene.
+- Six or more pilomatricomas: over 95% specific for a syndrome.
+- Skin cysts and bony lumps in a child: familial adenomatous polyposis (APC).
+- Lipomas with a large head: PTEN. Painful lipomas in a line with muscle disease: mitochondrial.
+- Face bumps are not all acne: TSC, Birt-Hogg-Dubé, PTEN, Brooke-Spiegler.
+- Hard swellings after knocks with short bent big toes: FOP. Do not biopsy.
+## B
+Benign lumps are common, and most need no geneticist. A small number are the first visible sign of a cancer predisposition. The gain is large, because skin signs may come years before a tumour elsewhere. Reviews of pilomatricoma in children found another disease in 2.2% overall, mostly in those with several.
+## T
+### Tissue to gene
+| Tissue result | Gene | Inner risk |
+| Nerve lump (NF) | NF1 | Nerve cancer, breast |
+| Schwannoma | NF2, SMARCB1, LZTR1 | Hearing, spine |
+| Angiofibroma | TSC1, TSC2; MEN1; FLCN | Kidney, brain; endocrine |
+| Fibro-folliculoma | FLCN | Kidney cancer, lung collapse |
+| Trichilemmoma | PTEN | Breast, thyroid |
+| Sebaceous adenoma | MSH2, MLH1, MUTYH | Bowel (Muir-Torre) |
+| Cylindroma and similar | CYLD | Local growth |
+| Leiomyoma of skin | FH | Kidney cancer, womb |
+| Pilo-matricoma | APC, CREBBP, DMPK, MMR genes | Varies |
+| Many basal cell cancers | PTCH1, SUFU | Brain tumour in infancy |
+| Atypical Spitz-type mole | BAP1 | Eye melanoma, mesothelioma |
+### Others
+Exostoses: EXT1, EXT2. Venous lumps: TEK, GLMN. Lipomas: HMGA2, MEN1, PTEN. Cholesterol lumps: LDLR.
+## H
+- First seen, number, speed, pain, bleeding.
+- Pain in cold (leiomyoma). Pain at night (glomus, bone).
+- Other tumours or polyps; bowel bleeding; collapsed lung; kidney stones (MEN1).
+- Hearing, balance, headaches, weakness.
+- Development, learning, grip that is slow to release (myotonic dystrophy).
+- Family: cancers with ages, hysterectomy for fibroids, lung collapse, sudden death, early heart attack.
+- Medicines: steroids, HIV treatment.
+- What did earlier histology say? Ask for the block.
+## E
+| Look for | How | Suggests |
+| Feel | Soft, press inwards | Neurofibroma: button-hole |
+| Hard, tent sign | Stretch the skin | Pilomatricoma |
+| Slips under finger | Edge | Lipoma |
+| Bone lump | Near joints; fixed | Exostosis |
+| Jaw, skull | Smooth bony lump | APC |
+| Mouth | Cobblestone gums, tongue | PTEN; MEN2B |
+| Face | Nose fold, cheeks, forehead | TSC, FLCN, PTEN |
+| Scalp | Pink smooth lumps | CYLD |
+| Palms, soles | Pits; small horny dots | PTCH1; PTEN |
+| Nails | Lumps at the edge | TSC |
+| Skin patches | Brown, pale, blue | NF1, TSC, Carney |
+| Eyelids, tendons | Yellow lumps | High cholesterol |
+| Head | Measure | Large: PTEN, NF1, PTCH1 |
+## I
+- Biopsy or removal of a typical lump, read by a skin pathologist. Exceptions: possible FOP, vascular lump, lump over midline.
+- Targeted checks: eye examination, kidney ultrasound or MRI, chest CT for cysts (FLCN), calcium (MEN1), lipids, CK.
+### Genetic tests
+- R230 for three or more benign skin tumours of the listed types, with at least two proven by histology. It covers cylindromatosis, Brooke-Spiegler, trichoepithelioma, Muir-Torre, Buschke-Ollendorff and Birt-Hogg-Dubé.
+- R222 for NF1. R228 for TSC. R213 for PTEN. R214 for Gorlin syndrome.
+- R211 for polyposis. R210 for Lynch syndrome. R217 for MEN1.
+- R224 for inherited kidney cancer, by its exact criteria.
+- R110 for mosaic overgrowth lumps.
+## V
+| Picture | Think of |
+| Soft lumps, brown patches, eye spots | NF1 |
+| Skin cysts, jaw lumps, extra teeth | FAP (Gardner) |
+| Facial papules, large head, tongue bumps | PTEN |
+| Pale bumps on nose from age 25, lung collapse | Birt-Hogg-Dubé |
+| Painful red-brown bumps, fibroids | FH |
+| Turban of scalp lumps | CYLD |
+| Bony lumps by the knees, short forearm | Multiple exostoses |
+| Lip bumps, tall, no tears | MEN2B |
+| Dark spots, heart lump, soft skin lumps | Carney complex |
+| Blue compressible lumps, anaemia | Blue rubber bleb (TEK) |
+| Pea lumps, white bone spots on X-ray | Buschke-Ollendorff (LEMD3) |
+## X
+### Sum 1: number of pilomatricomas
+A review found that 46% of syndromic people had six or more, compared with about 4.5% of others. Likelihood ratio = 46.3/4.5, about 10.
+### Sum 2: exostoses, affected father
+1 in 2 to inherit. About 95% or more of carriers show lumps by 12 years. A clear X-ray at 12 makes inheritance unlikely.
+### Sum 3: APC, child of an affected parent, no signs at 5
+Still close to 1 in 2. Skin signs are not present in all. Offer the gene test at the age advised.
+### Sum 4: CYLD
+1 in 2. Women often have more lumps than men.
+## D
+- Epidermal cyst, wart, molluscum, dermatofibroma.
+- Granuloma annulare: ring, no scale.
+- Rheumatoid nodules; gout.
+- Lymph nodes, abscess, scabies nodules.
+- Haemangioma of infancy: grows then shrinks.
+- Fibromatosis in babies: PDGFRB if many.
+- Any fast, fixed, deep lump over 5 cm: sarcoma until proved otherwise.
+## N
+Many skin lumps stay harmless but affect daily life. The value of diagnosis lies in finding inner disease early. Exostoses stop growing at skeletal maturity; growth or pain after that needs imaging for chondrosarcoma, a risk of a few per cent.
+## M
+- Remove lumps for pain, function, looks or doubt. Laser helps angiofibromas; sirolimus cream is used in TSC.
+- Follow the cancer surveillance plan for the gene.
+- NF1 plexiform disease: MEK inhibitor through specialist services.
+- Kidney MRI yearly in FH from childhood, and regular scans in FLCN from age 20.
+- Avoid radiotherapy when possible in PTCH1.
+- Keep one record of all lumps and histology.
+## G
+- “The skin is giving us a clue. Most of what we now do is checking.”
+- Lumps on the face affect confidence. Offer support without waiting to be asked.
+- Discuss testing children by age of first screening, not by curiosity.
+- Consent covers cancer risk, not just the name of the lump.
+## P
+Rarely an issue. Heart rhabdomyomas point to TSC. Offer testing before pregnancy for severe adult disease. NF1 lumps often grow in pregnancy, and FH fibroids may matter for birth planning.
+## Q
+? How many pilomatricomas should make you look for a syndrome?
+= Six or more, or fewer with a suggestive family history.
+? Name four syndromes with multiple pilomatricomas.
+= Myotonic dystrophy, FAP, Turner syndrome and Rubinstein-Taybi syndrome.
+? A woman has painful skin bumps and early fibroids. Gene, and which organ?
+= FH; kidney.
+? What histology does R230 require?
+= At least two of three or more benign tumours confirmed.
+? Which skin tumour suggests Lynch syndrome?
+= Sebaceous adenoma or carcinoma.
+## W
+- Fast growth, new pain or weakness in an NF1 lump: urgent scan.
+- Do not biopsy suspected FOP.
+- Chest pain in Birt-Hogg-Dubé: lung collapse.
+## S
+Nerve Tumours UK. Tuberous Sclerosis Association. PTEN UK and Ireland. BHD Foundation. FAP Gene Support Group. HME Support Group UK.
+## R
+- [Ciriacks 2020: multiple pilomatricomas](https://doi.org/10.1111/pde.13947)
+- [Richet 2018: 1,458 children](https://doi.org/10.1111/pde.13564)
+- [Handler 2013: Turner syndrome](https://doi.org/10.1001/2013.jamadermatol.115)
+
+@approach-hair-teeth-and-nails
+## K
+- Hair, teeth, nails and sweat glands share one origin. When two or more are abnormal, think ectodermal dysplasia.
+- Ask about sweating before anything else. A baby who cannot sweat can die from heat.
+- Few pointed teeth, thin hair, no sweat, boy: EDA (X-linked). Look at his mother’s teeth and skin.
+- Missing teeth alone: WNT10A, MSX1, PAX9, AXIN2, EDA.
+- Hair that breaks: look at it under a microscope.
+- Thick painful soles with thick nails: keratin genes (pachyonychia).
+- Woolly hair with thick soles: heart scan.
+- Kneecaps small and nails split: LMX1B; check urine and eye pressure.
+## B
+An expert update in 2022 listed 49 ectodermal dysplasias with a known gene, grouped by pathway. One to three missing permanent teeth is common, at about 5% of people, not counting wisdom teeth. Six or more missing (oligodontia) is rare and should prompt a full look at hair, skin and nails.
+## T
+### Pathways
+| Pathway | Genes | Look for |
+| EDA | EDA, EDAR, EDARADD, IKBKG | Teeth, hair, sweat; immunity |
+| WNT | WNT10A, LRP6, AXIN2, PORCN | Teeth; bowel polyps (AXIN2) |
+| TP63 | TP63 | Cleft, split hand, eroded scalp |
+| Structure | Keratins, GJB6, desmosomes | Nails, soles, heart |
+| DNA repair | ERCC2, ERCC3, GTF2H5 | Brittle hair, short |
+| Telomere | DKC1, TERT, TINF2 | Nails, marrow |
+| Copper | ATP7A | Steely hair, seizures |
+### Exam points
+AXIN2: missing teeth with bowel polyps and cancer. IKBKG: boys with ectodermal signs and serious infections; women with incontinentia pigmenti.
+## H
+- Fevers without infection; hot, dry skin; seeks cold floors.
+- When did the first tooth come? Any extra, missing or pointed? Teeth lost early?
+- Hair: birth hair, growth, need for haircuts, breaks or falls out easily.
+- Nails: from birth or later, pain, blisters.
+- Eczema, chest infections, wheeze, dry eyes, hoarse voice.
+- Serious infections; blisters in the newborn period.
+- Hearing, sight, growth, development.
+- Fainting, sudden death (woolly hair).
+- Family: dentures young, patchy sweating, bowel cancer, kidney failure, marrow or lung disease.
+- Chemotherapy, chewing, bleach, tight styles.
+## E
+| Look for | How | Suggests |
+| Hair density | Part it; eyebrows, lashes | Thin: EDA group |
+| Hair strength | Gentle pull of 60 hairs | Falls: loose anagen |
+| Shaft | Microscope, polarised light | Tiger bands: TTD; twists: Menkes |
+| Teeth | Count, shape, X-ray | Pegs; missing |
+| Enamel | Colour, pits, wear | Amelogenesis imperfecta |
+| Gums | Early loss | Low phosphatase; CTSC |
+| Nails | All 20; use side light | Split, thick, ridged, absent |
+| Palms, soles | Thickness, pits | Keratin, DSP |
+| Tongue | White patch | Telomere disease |
+| Skin | Dry, wrinkled round eyes; lines | EDA; carrier |
+| Sweat | Starch-iodine or skin pores | Patchy in carriers |
+| Knees, elbows | Bend; feel kneecap | LMX1B |
+| Heart | ECG if woolly hair | JUP, DSP |
+## I
+- Dental X-ray (panoramic) from about 5 or 6 years.
+- Hair under the microscope.
+- By picture: thyroid, iron, zinc, biotinidase, copper, blood count, immunoglobulins and vaccine responses, urine protein.
+- ECG and echocardiogram for woolly hair with thick soles.
+### Genetic tests
+- R163: clinical diagnosis of ectodermal dysplasia with abnormal hair, teeth or sweating.
+- R340 for amelogenesis imperfecta: nearly all teeth, both sets, other causes excluded.
+- R166 for thick palms and soles. R164 for blistering. R165 for ichthyosis.
+- R239 for incontinentia pigmenti. R227 for trichothiodystrophy.
+- R27 with delay or malformation.
+- One or two missing teeth, well, no family bowel cancer: none.
+## V
+| Picture | Think of |
+| Boy, pointed teeth, no sweat, frontal bossing | EDA |
+| Cleft, split hand, thin hair | EEC (TP63) |
+| Fused lids, scalp erosions, cleft | AEC (TP63) |
+| Bald, thick nails and soles, normal teeth | Clouston (GJB6) |
+| Thick wedge nails, painful soles, cysts | Pachyonychia congenita |
+| Split nails, small kneecaps, iliac horns | Nail-patella (LMX1B) |
+| Brittle banded hair, ichthyosis, short | Trichothiodystrophy |
+| Steely hair, boy, seizures | Menkes disease |
+| Bamboo hair, eczema, allergies | Netherton (SPINK5) |
+| Nail loss, white tongue, neck net pattern | Dyskeratosis congenita |
+| Sparse hair, bulbous nose, short fingers | TRPS1 |
+| Extra digits, short, small nails, heart | Ellis-van Creveld |
+| Gums destroyed by 5, thick palms | Papillon-Lefèvre (CTSC) |
+## X
+### Sum 1: EDA, mother is a carrier
+1 in 4 of all pregnancies is an affected boy. Carrier daughters may have missing teeth and patchy sweating.
+### Sum 2: is she a carrier?
+A single affected boy with a new or inherited variant: prior chance that the mother carries is 2/3 by the classic Haldane rule. If she has a peg tooth and patchy sweat, it is close to certain. Test her.
+### Sum 3: WNT10A, both parents with one faulty copy
+1 in 4 has two copies with fuller signs. Parents may have one or two missing teeth.
+### Sum 4: LMX1B
+1 in 2. Kidney disease affects a minority and cannot be predicted from the nails.
+## D
+- Alopecia areata, traction, ringworm, hair pulling.
+- Thyroid or iron lack.
+- Chemotherapy or radiotherapy in early childhood: missing teeth, short roots.
+- Fluoride or illness: enamel marks matching an age.
+- Psoriasis, lichen planus, fungus in nails.
+- Zinc or biotin lack: treatable.
+## N
+Most children with hypohidrotic ectodermal dysplasia have normal learning and life span if heat and chest infections are managed. TP63 disorders carry eye surface disease and infection in infancy. Telomere disease and trichothiodystrophy can shorten life. Isolated nail disease is a comfort problem.
+## M
+- Heat plan: cool room, wet T-shirt, cooling vest, letter for school. Paracetamol does not treat overheating.
+- Dentures from about 3 years, bonding, implants when jaw growth ends. NHS specialist centre care.
+- Eye drops, nasal saline, eczema care.
+- EDA: an antibody-like drug (ER004) given before birth has been studied in trials. Tell eligible families that research exists, and check its current status.
+- Menkes: copper histidine very early, before symptoms, through a specialist.
+- Nail-patella: yearly urine protein, blood pressure, eye pressure.
+- IKBKG: immunology before live vaccines.
+- AXIN2: bowel checks by specialist advice.
+## G
+- Teeth and hair shape self-image. Plan before school starts and again at 11.
+- Teach the child to say, “I overheat. I need to cool down.”
+- Mothers who carry EDA may first learn it here. Offer them dental care too.
+- Wigs and dentures: ask the child, not only the parent.
+## P
+Tooth buds can be counted on ultrasound or MRI at 20 to 24 weeks in a known EDA family. Offer CVS or PGT-M, and sex testing by cell-free DNA. Collodion or blistering at birth needs a prepared team.
+## Q
+? What is the most dangerous feature in infancy of hypohidrotic ectodermal dysplasia?
+= Overheating.
+? A woman has nine missing teeth and her father had bowel cancer at 45. Gene?
+= AXIN2.
+? What does a polarising microscope show in trichothiodystrophy?
+= Alternating light and dark bands, like a tiger tail.
+? Woolly hair and thick soles: what test?
+= ECG and echocardiogram.
+? Split thumbnails and small kneecaps: which two organs do you follow?
+= Kidneys and eyes.
+## W
+- Hot, dry baby without infection: cool first, then think of EDA.
+- Boy with ectodermal signs and serious infection: IKBKG.
+- Fits with steely hair: copper today.
+## S
+Ectodermal Dysplasia Society. Alopecia UK. PC Project (pachyonychia). Nail Patella Syndrome UK. DC Action.
+## R
+- [Peschel 2022: classification update](https://doi.org/10.3390/genes13122327)
+- [Wright 2019: working definition](https://doi.org/10.1002/ajmg.a.61045)
+- [Kantaputra 2011: WNT10A in missing teeth](https://doi.org/10.1002/ajmg.a.33840)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

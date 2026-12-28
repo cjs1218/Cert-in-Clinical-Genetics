@@ -5424,6 +5424,87 @@ D Turner syndrome, Milroy disease, Noonan syndrome, FOXC2, GATA2 deficiency, KIF
 I Chromosomes, echocardiogram, albumin, blood count. • R26, R136 or R27.
 G Milroy disease: 1 in 2 to inherit; most show swelling.
 W GATA2 deficiency can lead to leukaemia.
+
+@approach-child-with-fractures
+B Most children with fractures have normal bones. Worry about low force, spine crush fractures, or several long bone fractures at a young age.
+H Each event, steroids, movement, diet, early tooth loss, back pain, family.
+E Height, sclerae, teeth, spine, bowing, wrists, joints, muscle, skin.
+D Osteogenesis imperfecta, rickets, hypophosphatasia, osteopetrosis, NF1, leukaemia and juvenile osteoporosis.
+I Bone chemistry, blood count, spine X-ray, bone density. • R102, R154 or R104.
+G Osteogenesis imperfecta type 1: 1 in 2. Severe new cases: recurrence about 5 to 7% from hidden mosaicism.
+W A baby who cannot move about needs a safeguarding assessment.
+
+@approach-suspected-non-accidental-injury
+B The child’s safety comes first. Your role is to say whether a medical condition explains the findings.
+H Whole record, stage of movement, exact words, family fractures, bleeding, teeth.
+E Growth, sclerae, teeth, skull, all skin, hair, tone, parents.
+D Osteogenesis imperfecta, rickets, haemophilia, von Willebrand disease, glutaric aciduria type 1, Menkes disease and epidermolysis bullosa.
+I Done with the paediatric team. • R102 only after discussion with the OI specialist service.
+G A diagnosis changes family risk, but does not decide whether harm occurred.
+W Testing never delays referral. An uncertain variant is not a diagnosis.
+
+@approach-low-blood-glucose
+B Ask one question: are ketones high or low when glucose is low?
+H Age, hours since food, protein or fruit, birth size, medicines, screening, family deaths.
+E Size, tongue, liver, penis, midline, skin creases, face.
+D Hyperinsulinism, MCAD deficiency, glycogen storage disease, Beckwith-Wiedemann syndrome, pituitary failure and ketotic hypoglycaemia.
+I Hypo screen during the episode. • R144 with both parents’ samples, R274, R98 or R49.
+G Recessive hyperinsulinism and MCAD deficiency: 1 in 4. Focal disease: very low.
+W Treat first. High insulin with low C-peptide means insulin was given.
+
+@approach-childhood-cardiomyopathy
+B Most often starts in the first year. Look at the whole child, and look for treatable causes today.
+H Feeding, faints, infection, low glucose, floppiness, mother’s heart, sudden death.
+E Face, skin, hair, soles, tongue, tone, calves, reflexes, liver.
+D Noonan syndrome, Pompe disease, Barth syndrome, Danon disease, Friedreich ataxia, hypertrophic cardiomyopathy, dilated cardiomyopathy and mitochondrial disease.
+I ECG, echocardiogram, CK, carnitine, lactate, Pompe enzyme. • R135, or R14 if critically ill.
+G By cause. Scan first-degree relatives.
+W Fainting on effort: stop sport and call the heart team.
+
+@approach-organs-on-the-wrong-side
+B Mirror image usually works well. A mixed arrangement usually brings heart disease.
+H Newborn breathing trouble, daily wet cough, green vomit, infections, diabetes, family.
+E Heartbeat side, liver, spleen, clubbing, anus, spine, kidneys, digits.
+D Primary ciliary dyskinesia, heterotaxy, ZIC3, nephronophthisis and diabetic embryopathy.
+I Echocardiogram, ECG, abdominal scan, blood film, ciliary tests. • R189, R27 or R137.
+G Primary ciliary dyskinesia: 1 in 4. ZIC3: X-linked.
+W No working spleen: fever is an emergency.
+
+@approach-anal-anomalies
+B About 1 in 3,000 births. Two thirds have another anomaly.
+H Diabetes, assisted conception, choking, meconium, constipation, family ears and thumbs.
+E Position, openings, sacrum, spine, ears, thumbs, eyes, heart, gullet.
+D VACTERL association, Townes-Brocks syndrome, Currarino syndrome, Fanconi anaemia, CHARGE syndrome, cat eye syndrome, trisomy 21 and 22q11.2 deletion.
+I Heart, kidney and spine scans, sacrum X-ray. • R28, R27, R26 or R260.
+G Isolated: usually quoted at 1 to 2%. SALL1 and MNX1: 1 in 2.
+W Missing sacrum: MRI before surgery.
+
+@approach-pale-skin-patches
+B One or two pale patches are common. Three or more of at least 5 mm need a check for tuberous sclerosis.
+H From birth or later, seizures, hearing, sight, bowels, bruising, infections.
+E Wood lamp, number, size, lines, face, nails, eyes, inner corners.
+D Tuberous sclerosis, chromosome mosaicism, piebaldism, Waardenburg syndrome, albinism, incontinentia pigmenti and vitiligo.
+I EEG, MRI, heart and kidney scans when needed. • R228, R343, R327, R39, R236 or R67.
+G Mosaic patterns: under 1%. Tuberous sclerosis with clear parents: about 2%.
+W Clusters of jerks in a baby: EEG today.
+
+@approach-lumps-and-bumps
+B One lump is usually a skin problem. Many, early or familial lumps may be the first sign of a cancer syndrome.
+H Number, speed, pain, other tumours, lung collapse, stones, fibroids, family cancer.
+E Feel, site, mouth, scalp, palms, nails, patches, tendons, head size.
+D NF1, tuberous sclerosis, PTEN hamartoma tumour syndrome, familial adenomatous polyposis, Birt-Hogg-Dubé syndrome, Gorlin syndrome and multiple exostoses.
+I Histology first. • R230, R222, R228, R213, R214, R211 or R210.
+G Most are dominant: 1 in 2.
+W Fast growth, new pain or weakness: urgent scan.
+
+@approach-hair-teeth-and-nails
+B Two or more of hair, teeth, nails and sweat glands affected: think ectodermal dysplasia.
+H Fevers, sweating, tooth count, hair breaking, nail pain, infections, fainting.
+E Hair under a microscope, teeth, enamel, all nails, soles, tongue, sweat, kneecaps.
+D Hypohidrotic ectodermal dysplasia, TP63 disorders, pachyonychia congenita, nail-patella syndrome, trichothiodystrophy, dyskeratosis congenita and Menkes disease.
+I Dental X-ray, hair microscopy. • R163, R340, R166, R164 or R239.
+G EDA is X-linked, and carriers often have mild signs.
+W A hot, dry baby: cool first.
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [id, ...rows] = x.trim().split('\n').filter(Boolean), b = BOOK.find(e => e.id === id.slice(1));
   if (!b) throw Error('No reference entry ' + id);

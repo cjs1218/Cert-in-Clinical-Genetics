@@ -747,6 +747,13 @@ hair collar sign = a ring of dark coarse hair around a scalp defect, which can m
 talon cusp = an extra claw-shaped point on the back of a front tooth, seen in Rubinstein-Taybi syndrome.
 faltering growth = weight gain slower than expected for age, also called failure to thrive.
 lateralised overgrowth = one side or part of the body growing larger than the other, once called hemihypertrophy.
+situs inversus = a mirror-image arrangement of the organs in the chest and abdomen.
+pilomatricoma = a harmless hard lump that grows from a hair follicle, often on the head or neck.
+Wood lamp = an ultraviolet light that shows up areas of missing skin pigment in a dark room.
+cloaca = a birth difference in girls in which bladder, vagina and bowel share one opening.
+skeletal survey = a set of X-rays of the whole skeleton taken to look for bone disease or injury.
+exostosis; exostoses = a bony lump capped with cartilage that grows out from a bone.
+hypo screen = blood and urine tests taken while glucose is low to find the cause.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
