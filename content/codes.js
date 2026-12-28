@@ -103,6 +103,7 @@ const CODE_NAMES = {
  "R149": "Severe early-onset obesity",
  "R150": "Congenital adrenal hypoplasia",
  "R151": "Familial hyperparathyroidism or Hypocalciuric hypercalcaemia",
+ "R153": "Familial hypoparathyroidism",
  "R155": "Autoimmune Polyendocrine Syndrome",
  "R157": "IPEX - Immunodysregulation Polyendocrinopathy and Enteropathy, X-Linked",
  "R158": "Severe insulin resistance and lipodystrophy syndromes",

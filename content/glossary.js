@@ -566,6 +566,19 @@ exocrine = the part of the pancreas that makes digestive enzymes. The endocrine 
 mean platelet volume = the average size of the platelets, shown on a full blood count.
 Duffy-null = a common blood group in people of African descent that goes with a lower but healthy neutrophil count.
 petechiae = tiny red spots of bleeding in the skin that do not fade when pressed.
+amyloid; amyloidosis = a waxy protein that builds up in organs, above all the kidneys, after years of inflammation.
+serum amyloid A = a blood protein that rises with inflammation. If it stays high for years, amyloid can form.
+inflammasome = a machine inside cells that turns on IL-1 beta, a strong signal for fever and inflammation.
+IL-1 blocker; IL-1 blockers = a drug, such as anakinra or canakinumab, that blocks interleukin 1.
+colchicine = a tablet that calms neutrophils. It prevents attacks and amyloid in familial Mediterranean fever.
+uveitis = inflammation inside the eye. It can be silent and can damage sight.
+interferon signature = a blood test that shows if interferon genes are switched on.
+JAK blocker; JAK blockers = a tablet, such as baricitinib or ruxolitinib, that blocks signals from interferon and other messengers.
+chilblains = sore, purple, itchy swellings of toes, fingers or ears, usually after cold.
+bradykinin = a chemical that makes small blood vessels leak and causes swelling.
+C1 inhibitor = a blood protein that holds back the pathway that makes bradykinin.
+regulatory T cells = immune cells that stop other immune cells from attacking the body.
+slit lamp = the microscope used by eye doctors to look inside the front of the eye.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

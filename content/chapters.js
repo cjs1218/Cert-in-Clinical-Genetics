@@ -3525,7 +3525,7 @@ I Raised CRP and serum amyloid A in attacks. • Urine protein between attacks. 
 D Appendicitis, porphyria, TRAPS, mevalonate kinase deficiency, hereditary angioedema, endometriosis, and PFAPA.
 N Without treatment, amyloid kidney failure was common, most with p.Met694Val. With colchicine, life span is normal.
 M Daily colchicine for life, including in pregnancy. • IL-1 blocker if attacks continue. • Yearly urine protein. • Avoid clarithromycin with colchicine. • National Amyloidosis Centre advice.
-G Autosomal recessive, 1 in 4. In high-carrier families, parent and child may both be affected. About a quarter of people with typical disease have only one variant. p.Glu148Gln is common and usually harmless.
+G Autosomal recessive, 1 in 4. In high-carrier families, parent and child may both be affected. About a quarter of people with typical disease have only one variant, but only 2 to 6 per 1,000 people with one variant fall ill. p.Glu148Gln is common and usually harmless.
 P Colchicine is considered safe in pregnancy and for fathers. No routine amniocentesis.
 S FMF and AID Global Association, UK Kidney Association patient pages.
 
@@ -3569,10 +3569,10 @@ S Versus Arthritis, Olivia’s Vision.
 B Cells mistake their own DNA or RNA for a virus and make type I interferon. Nine or more genes cause Aicardi-Goutières syndrome. Related diseases include SAVI (STING1) and Singleton-Merten syndrome (IFIH1).
 H Irritability, fevers without infection, feeding, loss of skills at about 4 months, chilblains. • Related parents. • Relatives with lupus or chilblains (TREX1).
 E Small head, stiff limbs, dystonia, poor visual attention, purple toes and ears, liver and spleen, glaucoma.
-I CT for calcium; MRI for white matter and front temporal cysts. • Interferon signature. • CSF cells and neopterin. • CMV and other infection tests. • R413, R14 or R109. • Platelets and liver tests.
+I CT for calcium; MRI for white matter and front temporal cysts. • Interferon signature. • CSF cells and neopterin. • CMV and other infection tests. • R14 if very ill, R109 or R27 (the AGS genes are not on R413). • Platelets and liver tests.
 D CMV and other congenital infection, Cockayne syndrome, mitochondrial disease, COL4A1 disease, Krabbe disease, RNASET2 disease and lupus.
-N Early-onset disease is severe, with about a quarter to a third dying in childhood. RNASEH2B can be milder. ADAR: sudden striatal damage after infection, or spastic paraplegia. SAMHD1: brain vessel disease.
-M JAK inhibitors through specialists reduce skin signs and fevers. • Movement, feeding and seizure care. • Eye pressure, thyroid, liver checks. • Brain vessel imaging in SAMHD1.
+N Early-onset disease is severe. About 1 in 5 died in the largest series. RNASEH2B can be milder. ADAR: sudden striatal damage after infection, or spastic paraplegia. SAMHD1: brain vessel disease.
+M Baricitinib (NHS England, from age 2) reduces skin signs and fevers. • Movement, feeding and seizure care. • Eye pressure, thyroid, liver checks. • Brain vessel imaging in SAMHD1.
 G Mostly recessive, 1 in 4. IFIH1 and some TREX1 and ADAR: dominant, with well carriers of IFIH1. Severity varies between siblings.
 P Scans may show calcium and small head late. DNA testing with known variants.
 S AGS Awareness, Contact.
@@ -3581,10 +3581,10 @@ S AGS Awareness, Contact.
 B Low or faulty C1 inhibitor (SERPING1) lets bradykinin build up. Type 1 (85%) has a low level; type 2 a normal level with poor function. It affects about 1 in 50,000. Types with normal C1 inhibitor involve F12, PLG and others.
 H Swelling lasting 2 to 5 days, belly pain with vomiting, no hives, triggers (injury, stress, oestrogen, ACE inhibitors). • Family deaths from choking. • Rash like rings before attacks.
 E Between attacks normal. In attacks: airway first.
-I C4 low even between attacks. • C1 inhibitor level and function. • R341, or R368. • C1q low in acquired disease.
+I C4 low even between attacks. • C1 inhibitor level and function. • R341 (SERPING1), or R368 (one part of F12 only). • C1q low in acquired disease.
 D Allergy, ACE inhibitor swelling, acquired C1 inhibitor deficiency (lymphoma), appendicitis, and idiopathic angioedema.
 N Onset at about 8 to 12, worse at puberty. Untreated throat attacks had a mortality up to 30%. With treatment, near normal life.
-M Home icatibant or C1 inhibitor and an emergency card. • Cover for dental work and surgery. • Prevention: berotralstat, lanadelumab or C1 inhibitor by NICE criteria. • Avoid oestrogen and ACE inhibitors.
+M Home icatibant, C1 inhibitor or sebetralstat tablets (NICE TA1216, from 12) and an emergency card. • Cover for dental work and surgery. • Prevention: berotralstat, lanadelumab, garadacimab, donidalorsen or C1 inhibitor by NICE and NHS England criteria. • Avoid oestrogen and ACE inhibitors.
 G Autosomal dominant, 1 in 2, high penetrance. 20 to 25% are new. Test children; repeat biochemical tests after 1 year unless DNA is used. F12: mainly women, low penetrance.
 P Attacks may increase. Use C1 inhibitor in pregnancy and have it ready for birth.
 S HAE UK.
@@ -3593,7 +3593,7 @@ S HAE UK.
 B Common autoimmune disease is polygenic, with HLA the main risk. Rare single-gene disorders of tolerance include IPEX (FOXP3), APS1 (AIRE), ALPS (FAS), CTLA4 and LRBA deficiency, and STAT3 gain of function.
 H Number of diseases, ages, infections, diarrhoea, eczema, candida, cramps, lumps. • Males lost in infancy (IPEX). • Finnish, Sardinian or Iranian Jewish descent (APS1).
 E Growth, skin, nails, mouth candida, enamel, nodes, spleen, vitiligo, hair loss.
-I Autoantibodies, calcium, cortisol, thyroid, glucose. • Double-negative T cells (ALPS). • Interferon antibodies (APS1). • R155, R157 or R19 by picture.
+I Autoantibodies, calcium, cortisol, thyroid, glucose. • Double-negative T cells (ALPS). • Interferon antibodies (APS1). • R155 (AIRE), R157 (FOXP3) or R19 (FAS) by picture. • R15 for CTLA4, LRBA and STAT3.
 D Chance clustering, neonatal diabetes (INS, KCNJ11), Down and Turner syndromes, coeliac disease.
 N IPEX: fatal in infancy without transplant. APS1: candida, then hypoparathyroidism, then adrenal failure, with later ovarian failure. ALPS: improves with age, lymphoma risk about 10%.
 M Replace hormones; screen APS1 yearly for new disease. • Sirolimus for ALPS and IPEX; abatacept for CTLA4 and LRBA. • Transplant for IPEX. • Avoid spleen removal in ALPS.

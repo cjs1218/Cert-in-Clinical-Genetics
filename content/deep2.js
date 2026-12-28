@@ -26483,4 +26483,1121 @@ Immunodeficiency UK. Wiskott-Aldrich Foundation (USA).
 - [Albert 2022: transplant](https://doi.org/10.1182/blood.2021014687)
 - [Vallée 2025: how to treat](https://doi.org/10.1182/blood.2024026288)
 - [EMA: Waskyra](https://www.ema.europa.eu/en/medicines/human/EPAR/waskyra)
+
+@familial-mediterranean-fever
+## K
+- Short attacks of fever with severe belly, chest or joint pain, lasting 12 to 72 hours. Well in between.
+- Gene: MEFV. Mostly recessive, but people with one variant can have attacks too.
+- Ancestry is a strong clue: Turkish, Armenian, Arab, North African, Jewish, and some Greek and Italian people.
+- The danger is amyloid in the kidneys. It can come even when attacks are mild.
+- Colchicine every day for life prevents both attacks and amyloid.
+- p.Met694Val, above all two copies, gives the most severe disease.
+- p.Glu148Gln is common in healthy people. Do not call it the cause by itself.
+- Test with R413.
+## B
+The commonest single-gene fever disease. Up to 1 in 400 to 1,000 in Turkey and Armenia. Carriers: 1 in 3 to 1 in 7 in the main groups.
+## T
+### Pyrin, the watchman
+MEFV makes pyrin, found in neutrophils. Pyrin senses when germs switch off a protein called RhoA. It then sets off an alarm, the inflammasome, which releases IL-1 beta. In this disease the alarm is too easy to trigger. Colchicine calms it.
+### Variants
+| Variant | Meaning |
+| p.Met694Val | Severe; early start; amyloid |
+| p.Met680Ile, p.Met694Ile | Often severe |
+| p.Val726Ala | Milder |
+| p.Glu148Gln | Very common; usually harmless alone |
+| p.Met694del, some in exon 13 | Dominant families |
+| p.Ser242Arg | A different disease: PAAND, with skin abscesses; dominant |
+### Why so common?
+Carriers may have been better protected against plague. Yersinia pestis blocks the pyrin alarm.
+## H
+- Age at start: 9 in 10 before 20.
+- Length: count in hours. 1 to 3 days.
+- Pain: belly, one side of the chest, one ankle, scrotum.
+- Triggers: stress, periods, cold, hard exercise.
+- Surgery: appendix removed and normal.
+- Leg pain after walking.
+- Ancestry of all four grandparents. Related parents.
+- Family: kidney failure, dialysis, amyloid, “rheumatism”.
+- Drugs and doses missed.
+## E
+| When | Find |
+| In an attack | Fever; belly rigid as in peritonitis; shallow breath from chest pain |
+| Skin | Red, hot, tender patch on shin or top of foot |
+| Joint | One large joint, swollen; settles in days |
+| Between attacks | Normal. Spleen may be large |
+| Late | Ankle swelling and frothy urine: amyloid |
+## I
+- In an attack: CRP and serum amyloid A high; neutrophils high.
+- Between attacks: repeat them. If still high, treatment is not enough.
+- Urine albumin to creatinine ratio, kidney tests: at least yearly.
+- Amyloid: SAP scan at the National Amyloidosis Centre, or biopsy.
+### Genetics
+- R413 (autoinflammatory disorders) holds MEFV with NLRP3, TNFRSF1A, MVK, NOD2 and ADA2. Infection and autoimmune tests should be done first.
+- R15 also holds MEFV.
+- Test both parents if two variants are found, as p.Glu148Gln and an exon 10 variant may lie on one copy.
+### The diagnosis is clinical
+Criteria use fever, pain, response to colchicine and family history. The gene supports it. A typical patient with one variant or none should still have a trial of colchicine for 3 to 6 months.
+## V
+### Does one variant cause disease? (2013)
+| Question | Answer |
+| Risk of disease in people with one variant | 2 to 6 per 1,000 |
+| Compared with people with none | 6 to 8 times |
+So a single variant is a risk factor, not a cause. Most carriers are well for life.
+### Who gets amyloid? (Turkey, 2021)
+169 people with amyloid. 45% had two copies of p.Met694Val. 14 of the 15 who died had this genotype. 11% had two copies of p.Glu148Gln, which was not expected. This was a group chosen for amyloid. It needs to be repeated elsewhere, but do not ignore protein in the urine in such a person.
+### European advice (2025)
+12 points. The main ones: start colchicine at once; raise the dose if attacks go on; ask about missed doses before calling it a failure; use IL-1 blockers if colchicine is not enough; keep colchicine going with them; look for amyloid.
+## X
+### Sum 1: next child
+Both parents carriers: 1 in 4.
+### Sum 2: one parent affected, partner from the same group
+Partner carrier 1 in 5. Child has two variants: 1/5 × 1/2 = 1 in 10. This looks dominant, but it is pseudodominance.
+### Sum 3: carriers and gene frequency
+Carriers 1 in 5 means 2pq = 0.2, so q is about 0.11. Two copies: 0.11 × 0.11 = 1.2%. But the disease is seen in far fewer. The gap is explained by mild variants and low penetrance.
+### Sum 4: one variant and vague pains
+Turkish man with belly pain and one variant. Carriers are 20% of his group anyway. If 60% of true patients have two variants, 25% have one, and 15% none, the likelihood ratio for “one” is 0.25/0.20 = 1.25. It tells you almost nothing.
+## D
+| Condition | Difference |
+| Appendicitis | First attack; scan |
+| <a href="#ref-traps">TRAPS</a> | Over 7 days; moving muscle pain; red eyes |
+| Mevalonate kinase deficiency | Starts under 1; glands, diarrhoea; after vaccines |
+| <a href="#ref-cryopyrin-disorders-caps">Cryopyrin disease</a> | Hive-like rash daily; cold |
+| <a href="#ref-acute-intermittent-porphyria">Acute porphyria</a> | No fever; dark urine; nerve signs |
+| <a href="#ref-hereditary-angioedema">Hereditary angioedema</a> | Swelling; no fever |
+| PFAPA | Every 4 weeks; mouth ulcers, tonsils, glands; ends by 10 |
+| Crohn’s disease, endometriosis | Between-attack signs |
+## N
+Without colchicine up to 60% had amyloid in old Turkish and Israeli series. With daily colchicine, life span is normal. Children treated early grow and learn well.
+## M
+### Every day
+- Colchicine once or twice a day. Diarrhoea is the main side effect. Less milk may help.
+- In an attack: rest, fluids and an anti-inflammatory drug. Do not take extra colchicine unless told.
+### Danger: colchicine and other drugs
+Clarithromycin, erythromycin, ciclosporin, some antifungals and grapefruit raise the level. Deaths have occurred. Lower the dose in kidney or liver failure.
+### If attacks go on
+NHS England funds anakinra (all ages), and canakinumab from age 2, for people who are not controlled on colchicine.
+### Checks
+CRP, serum amyloid A, blood count, liver, kidney and urine every 6 to 12 months.
+## G
+- Autosomal recessive in most. Say that parent and child can both be affected.
+- Offer clinical review to brothers and sisters.
+- Well people with two severe variants: check urine and serum amyloid A each year. Many experts treat if inflammation is present.
+- Do not offer gene tests to well relatives “just to see”.
+## P
+- Colchicine is safe in pregnancy and breast feeding. Do not stop it. Attacks harm the pregnancy more.
+- 1,242 pregnancies (2024 review): early birth was more common (odds 1.7 times).
+- Men need not stop colchicine.
+- Amniocentesis because of colchicine is no longer advised.
+- Amyloid: high-risk clinic.
+## Q
+? A Turkish girl of 7 has had five attacks of fever and belly pain, each lasting two days. What next?
+= CRP and serum amyloid A in an attack, urine protein, R413 and a trial of colchicine.
+? The report shows p.Glu148Gln on one copy only. Is that the diagnosis?
+= No. It is common in healthy people. Go by the clinical picture.
+? A man on colchicine is given clarithromycin. What do you fear?
+= Colchicine poisoning, which can kill. Change the antibiotic.
+? She is pregnant and wants to stop colchicine.
+= Advise her to stay on it. It is safe, and attacks and amyloid are the bigger risk.
+## W
+- Do not wait for a gene result before a trial of colchicine.
+- Do not stop colchicine when attacks stop.
+- Do not forget to test the urine.
+## S
+FMF and AID Global Association. National Amyloidosis Centre.
+## R
+- [Ozen 2025: European advice](https://doi.org/10.1016/j.ard.2025.01.028)
+- [Jéru 2013: people with one variant](https://doi.org/10.1371/journal.pone.0068431)
+- [Arici 2021: amyloid and genotype](https://doi.org/10.3390/jcm10163511)
+- [Hirahara 2024: pregnancy](https://doi.org/10.1093/rheumatology/kead417)
+
+@cryopyrin-disorders-caps
+## K
+- One gene, NLRP3, with a range from mild to severe. Too much IL-1 beta is made all the time.
+- Clue: a hive-like rash from birth or infancy, most days, that does not itch much. Cold brings it on.
+- Middle form: deafness and amyloid. Severe form: brain, eyes and knees.
+- IL-1 blockers work within days. Started early they protect hearing, sight and brain.
+- Dominant, or new. Some have the variant in only part of the body (mosaic).
+- Starting in middle age? Think of an acquired NLRP3 variant in the blood.
+- Test with R413, and ask about mosaicism.
+## B
+About 1 to 3 per million. All treatment in England goes through one national service.
+## T
+### The machine
+NLRP3 senses danger in the cell and builds the inflammasome. This cuts IL-1 beta into its active form. Gain-of-function variants leave the machine on. Most lie in exon 3.
+### One range, three old names
+| Name | Rash and fever | Extra |
+| Familial cold syndrome | After cold, under 24 hours | Red eyes |
+| Muckle-Wells | Daily | Deafness; amyloid |
+| CINCA or NOMID | From birth, all the time | Meningitis, knees, sight, learning |
+### Not all variants are equal
+| Variant | Meaning |
+| p.Thr348Met | Early, lasting, deafness |
+| p.Val198Met, p.Gln703Lys | Common in healthy people; doubtful |
+| Rare variants | More severe disease |
+## H
+- Rash: age at start, how many days a week, time of day (often evening), effect of cold wind or air conditioning.
+- Is it sore or burning, not itchy? Did antihistamines fail?
+- Fever, aching joints, red eyes, tiredness.
+- Headache each morning; vomiting.
+- Hearing: school tests, television loud.
+- Family with “allergy to cold”, deafness or kidney failure.
+- Older adult: when did it start? Blood count trouble?
+## E
+| Look at | Find |
+| Skin | Flat or raised red patches, not itchy, fade in a day |
+| Eyes | Red, no pus; swollen discs |
+| Face | Broad forehead, flat nose bridge (severe form) |
+| Head size | Large |
+| Knees | Hard bony swelling, bent |
+| Fingers | Clubbing |
+| Hearing | High tones lost first |
+| Ankles | Swelling: amyloid |
+## I
+- CRP and serum amyloid A: high even when well. A normal result on several days makes this unlikely.
+- Hearing test, including very high tones. Eye check with discs and field.
+- Severe form: lumbar puncture (pressure, cells), MRI with inner ear views.
+- Urine protein.
+- Skin biopsy: neutrophils round sweat glands. In common hives there are few.
+### Genetics
+- R413 or R15.
+- NLRP3 is also on R27 and on fetal panels.
+- Mosaic variants can be at 2 to 20% of reads. Tell the lab what you suspect. Ask for the depth of reading.
+- Adults with late start: the variant may be in blood only. Skin or saliva DNA helps to tell.
+## V
+### 136 people in the European registry (2015)
+| Finding | Share |
+| Age at start (middle) | 9 months |
+| Eye signs | 71% |
+| Deafness | 42% |
+| Any brain or nerve sign | 40% |
+| Severe brain signs | 12% |
+Start before 6 months, and rare variants, went with worse brain and hearing outcomes.
+### Late start in the UK (2017)
+Eight adults, middle age at start 50. Usual tests were clear. Deep reading found NLRP3 variants in all eight. They made up 8% of the national clinic’s patients. In one man the variant rose from 5% to 45% of blood DNA in 12 years. Two had amyloid.
+### Sorting variants (2025)
+534 variants were tested in cells. This helps to class them. Some work only in the cold. A few would not respond to new NLRP3 blocking tablets, which are still in trials.
+## X
+### Sum 1: family form
+1 in 2 for each child.
+### Sum 2: new variant in a baby with CINCA
+Both parents clear in blood: about 1% or a little more. Mosaic parents with mild signs are known, so ask about rash and hearing.
+### Sum 3: mosaic patient
+Variant in 10% of blood reads means 20% of cells. If the same share of sperm carry it, a child’s risk is 10%. If it is only in blood, the risk is close to nil. A sperm test can tell, where available.
+### Sum 4: p.Val198Met in a man with aches
+It is found in about 1 in 100 people. Disease affects 2 in a million. Even if it were seen in 5% of patients, the chance that it explains him is tiny. Look at the CRP.
+## D
+| Condition | Difference |
+| Common hives | Itch; normal CRP; antihistamine helps |
+| Schnitzler syndrome | Over 50; IgM protein band |
+| Adult Still disease | Very high ferritin; evening fever |
+| Systemic juvenile arthritis | Real joint swelling; ferritin |
+| NLRP12, NLRC4, PLCG2 | Gene test |
+| Congenital infection | Newborn; virus tests |
+| Chronic meningitis | Culture |
+| <a href="#ref-traps">TRAPS</a> | Longer attacks; eyelid swelling |
+## N
+Mild form: normal life span. Middle form, untreated: deafness in most and amyloid in about a quarter. Severe form, untreated: up to 1 in 5 died in childhood, and many were blind, deaf or had learning disability. IL-1 blockers changed this.
+## M
+### IL-1 blockers
+| Drug | How |
+| Anakinra | Daily injection; best for the brain |
+| Canakinumab | Every 8 weeks; higher doses for severe disease |
+In England both are given through the national service at the Royal Free Hospital, with links to children’s centres.
+### Aim
+CRP and serum amyloid A normal, no rash, hearing stable. Treat to this target, not just to comfort.
+### Checks
+Hearing and eyes every 6 to 12 months. Urine protein. Growth. Infection.
+### Practical
+Warm clothes, warm car. Usual vaccines, with pneumococcal cover. No live vaccines on treatment. Hearing aids and school support.
+## G
+- Autosomal dominant with near full penetrance, but the severity changes within a family.
+- Test children of an affected parent early, as treatment saves hearing. A newborn with rash and high CRP can be tested at once.
+- Acquired variants: relatives need no test.
+- Doubtful variants: do not test the family.
+## P
+- Anakinra has the most data in pregnancy. Plan with the national centre.
+- CVS or PGT-M when the variant is clear.
+- Newborn: rash, CRP and gene in the first week.
+## Q
+? A mother, her son and her brother all have a sore rash in cold wind. She wears hearing aids. Which test?
+= CRP and serum amyloid A when well, then R413 for NLRP3.
+? A man of 58 has a daily rash and high CRP. The usual gene test is clear. What next?
+= Deep reading of NLRP3 for a mosaic variant. Check for an IgM band too.
+? A baby has rash since birth, a large head and cells in the spinal fluid without infection.
+= CINCA. Start anakinra without waiting for the gene.
+? His hearing is normal and he feels fine. Why go on with injections?
+= To keep hearing and kidneys safe. Silent inflammation causes harm.
+## W
+- Do not treat lifelong “hives” with antihistamines for years without a CRP.
+- Do not accept a clear standard test in a typical patient.
+- Do not over-call common variants.
+## S
+National Amyloidosis Centre. Autoinflammatory patient groups.
+## R
+- [Levy 2015: 136 people](https://doi.org/10.1136/annrheumdis-2013-204991)
+- [Rowczenio 2017: late start in the UK](https://doi.org/10.3389/fimmu.2017.01410)
+- [Feng 2025: 534 variants tested](https://doi.org/10.1038/s41590-025-02088-9)
+
+@traps
+## K
+- Long attacks: fever for 1 to 4 weeks, not days.
+- Clue: muscle pain under a red patch that moves down the arm or leg, and swelling round the eyes.
+- Gene: TNFRSF1A. Autosomal dominant. First found in a family from Ireland (“Hibernian fever”).
+- Variants that change a cysteine are clear causes. p.Arg121Gln is common and weak.
+- Amyloid of the kidney in about 1 in 10.
+- IL-1 blockers work best. Colchicine does not. Infliximab can make it worse.
+- Test with R413.
+## B
+About 1 in a million. It affects all populations. It is the commonest dominant fever disease in northern Europe.
+## T
+### A receptor that folds badly
+TNFRSF1A makes the receptor for TNF. Its outer part is held together by sulphur bridges between cysteines. If one is lost, the protein folds badly and stays inside the cell. This stresses the cell, and it makes IL-1, IL-6 and TNF. So the name is a little wrong: the problem is not simply too much TNF.
+### Two names for one variant
+| Old name | New name | Meaning |
+| R92Q | p.Arg121Gln | Common; low penetrance |
+| P46L | p.Pro75Leu | Common in African people; mostly harmless |
+| T50M | p.Thr79Met | Clear cause |
+| C33Y and other cysteine changes | p.Cys62Tyr | Clear cause; more amyloid |
+The new names count 29 more, as they include the signal part. Check which one a report uses.
+## H
+- Length of attacks in days or weeks. How many days ill in a year?
+- Where does the pain start, and does it move?
+- Red eyes, puffy eyelids, headache.
+- Belly pain: operations? Chest pain.
+- Age at start: mostly under 10, but 1 in 10 after 30.
+- Family: fevers, kidney failure, amyloid, heart inflammation.
+- What helped? Steroids do, but the dose creeps up.
+## E
+| Look at | Find |
+| Skin | Red, warm, tender patch; moves from trunk to hand or foot |
+| Muscle beneath | Tender and tight |
+| Eyes | Red; lids swollen |
+| Belly | Tender, may be rigid |
+| Chest | Rub |
+| Nodes | Large in children |
+| Testes | Pain |
+| Ankles | Swelling: amyloid |
+## I
+- CRP and serum amyloid A in and between attacks. They are often raised all the time.
+- Blood count, ferritin, liver tests.
+- Urine protein: each visit.
+- MRI of a sore limb: inflamed muscle covering, not the muscle itself. Creatine kinase is normal.
+- Echocardiogram if chest pain.
+### Genetics
+- R413 holds TNFRSF1A with MEFV, MVK, NLRP3 and others. R15 does too.
+- Most clear variants lie in exons 2 to 4.
+- Test affected relatives to see if the variant runs with the disease.
+## V
+### 158 people in the European registry (2014)
+| Finding | Number |
+| p.Arg121Gln (R92Q) | 34% |
+| p.Thr79Met (T50M) | 10% |
+| Cysteine changes | 27% |
+| Days ill each year (middle) | 70 |
+| Amyloid | 10%, at a middle age of 43 |
+### Clear variants compared with p.Arg121Gln
+| Feature | Clear variants | p.Arg121Gln |
+| Family history | 64% | 19% |
+| Age at start | 4 years | 6 years |
+| Rash, eye signs | Common | Less |
+| Headache | Less | More |
+| Course | Lifelong | Often settles |
+p.Arg121Gln is found in 1 to 2% of healthy Europeans. p.Pro75Leu is found in up to 1 in 10 people in some West African groups. In a person with fevers they may add to risk. They are not enough by themselves.
+### What does this mean for the letter?
+With a clear variant, write “this explains your illness”. With p.Arg121Gln, write “this may play a part, and we will keep looking”. Families act on these words. They may refuse vaccines, stop sport or fear pregnancy because of a weak variant.
+## X
+### Sum 1: clear variant
+1 in 2 for the variant. With penetrance of 90%: 45% for disease.
+### Sum 2: does p.Arg121Gln explain him?
+Say 2% of healthy people carry it, and 6% of people with undefined fevers do (example). In 100 people with fevers, 6 carry it. Two of the 6 would have it anyway, by chance. In the other four it may add to the risk, but it is only part of the story. Look for another cause in all six.
+### Sum 3: should his well child be tested?
+The chance that the child has it is 1 in 2. The chance of illness is under 1 to 2%. The test changes nothing. Do not offer it.
+### Sum 4: amyloid
+10 in 100 overall. If the family has amyloid or a cysteine change, use about 1 in 4 as a guide. These figures come from before IL-1 drugs.
+## D
+| Condition | Difference |
+| <a href="#ref-familial-mediterranean-fever">Familial Mediterranean fever</a> | 1 to 3 days |
+| Mevalonate kinase deficiency | 3 to 7 days; under 1 year; glands |
+| <a href="#ref-cryopyrin-disorders-caps">Cryopyrin disease</a> | Daily rash; hearing |
+| VEXAS (UBA1) | Men over 50; large red cells; cartilage |
+| Adult Still disease | Ferritin very high |
+| Lymphoma | Weight loss, nodes |
+| Cellulitis | Does not move; one place |
+| Endocarditis | Murmur; cultures |
+| Polymyalgia, vasculitis | Older; other tests |
+## N
+Attacks may merge into constant illness. Without treatment some have amyloid and kidney failure. With IL-1 blockers most are well, and early amyloid can get better.
+## M
+### In an attack
+Anti-inflammatory drugs for mild pain. Steroids for a short time.
+### To prevent
+- Canakinumab every 4 weeks (NHS England, from age 2) or anakinra each day (NHS England, all ages).
+- Etanercept helps some, but often wears off.
+- Do not use infliximab or adalimumab: severe attacks have followed.
+- Colchicine: little use.
+### Checks
+CRP, serum amyloid A, urine protein, kidney tests: every 3 to 6 months. Blood pressure. Bone care after steroids.
+### Everyday life
+Letters for school and work. Alert card for surgeons, to avoid needless operations.
+## G
+- Autosomal dominant. Severity varies in one family.
+- New variants are less common than in cryopyrin disease.
+- Clear variant: offer tests to adults and to children with symptoms. For a well child, offer yearly urine and CRP or testing, by family choice.
+- p.Arg121Gln: no family tests.
+## P
+- Attacks may be better or worse. Plan IL-1 treatment with the national centre. Anakinra has the most data.
+- Prenatal tests are rarely asked for.
+- Amyloid: high-risk clinic.
+## Q
+? A man of 25 from Ireland has 3-week fevers and a sore red patch that moves down his arm. His mother died of kidney failure. Which gene?
+= TNFRSF1A. Check urine protein now.
+? The report says p.Arg121Gln in a boy with fevers every 4 weeks and mouth ulcers.
+= The variant is weak. PFAPA is more likely.
+? Rheumatology want to use infliximab. Is it wise?
+= No. It can cause a severe attack. Use an IL-1 blocker.
+? Why do T50M and p.Thr79Met seem to clash in two reports?
+= They are the same change. The new name counts 29 more amino acids.
+## W
+- Do not count attacks in days without asking about weeks.
+- Do not tell a family with p.Arg121Gln that they all have TRAPS.
+- Do not leave long-term steroids as the only plan.
+## S
+National Amyloidosis Centre. Autoinflammatory patient groups.
+## R
+- [Lachmann 2014: 158 people](https://doi.org/10.1136/annrheumdis-2013-204184)
+- [NHS England: canakinumab policy](https://www.england.nhs.uk/wp-content/uploads/2020/03/Canakinumab-for-treating-periodic-fever-syndromes-TRAPS-HIDSMKD-and-FMF-ages-2-years-and-older.pdf)
+- [NHS England: anakinra policy](https://www.england.nhs.uk/wp-content/uploads/2018/07/1713-anakinra-for-periodic-fever.pdf)
+
+@blau-syndrome
+## K
+- Three signs that come in order: rash (first year), joints (by 2 to 4), eyes (by about 5).
+- All show granulomas, small lumps of immune cells. Gene: NOD2, gain of function.
+- Joints look swollen and boggy but work well for years. This is unlike juvenile arthritis.
+- The eyes matter most. About 8 in 10 get uveitis, in both eyes, and it can blind.
+- Half or more go on to have disease of vessels, kidneys, liver or other organs.
+- Dominant with full penetrance. About two thirds are new.
+- It is not the same as the NOD2 variants linked to Crohn’s disease.
+- Test with R413.
+## B
+Under 1 in a million. A few hundred people are known. “Early-onset sarcoidosis” is the same disease in a child with no family history.
+## T
+### One gene, two opposite faults
+| Feature | Blau syndrome | Crohn’s disease risk |
+| Place in the gene | Middle (NACHT) part | End (sensing) part |
+| Example | p.Arg334Trp, p.Arg334Gln | p.Leu1007fs, p.Arg702Trp |
+| Effect | Switched on | Weak |
+| Pattern | Dominant, near 100% | Small risk factor |
+| Finding | Granulomas in skin, joints, eyes | Bowel |
+### Mosaic cases
+Known both in patients and in well parents. Parents may pass on the full disease.
+## H
+- First rash: age, and was it called eczema?
+- Swelling of wrists, ankles, fingers. Is it painful? Often not much.
+- Eyes: red, sore, light hurts, blurred, floaters. Did an optician look?
+- Fevers.
+- Chest, headaches, high blood pressure, kidney stones.
+- Parent or grandparent with uveitis, “sarcoid”, or bent fingers.
+- BCG: did the rash follow it?
+## E
+| Look at | Find |
+| Skin | Many tiny tan or red bumps, rough like a grater, on trunk and limbs |
+| Wrists and ankles | Soft, fluid swelling like a cyst over the tendons |
+| Fingers | Bent at the middle joint, cannot be made straight |
+| Movement | Good early on |
+| Eyes | Red; small, uneven pupil; cloudy cornea |
+| Pulses and blood pressure | Compare both arms |
+| Nodes, spleen, liver | May be large |
+| Face nerves | Weakness |
+## I
+- Biopsy of skin (easiest) or joint lining: granulomas with no dead centre and no germs.
+- CRP often raised, but may be normal. ACE level does not help much in children.
+- Eyes: slit lamp, pressure, scan of the retina. At diagnosis, then every 3 months.
+- X-rays: no holes in the bone, but odd shapes of wrist, forearm and finger bones.
+- Blood pressure, urine, calcium, kidney and liver tests, echocardiogram, chest X-ray. Vessel scan if pressure is high or pulses differ.
+### Genetics
+- R413 holds NOD2. R15 does too.
+- The report must say where the variant lies. A Crohn’s type variant does not explain this picture.
+- Ask for deep reading if the picture is typical and the test is clear.
+- Test both parents, and ask about their eyes and hands.
+## V
+### First 31 people in a world study (2015)
+| Finding | Number |
+| Arthritis | 30 of 31 |
+| Many joints | 23 |
+| Eye disease | 25 |
+| Moderate or severe sight loss | One third of those with eye disease |
+| Signs beyond skin, joints and eyes | 52% |
+| No family history | 20 |
+| Normal daily function | 41% |
+Two thirds had bones of unusual shape. This is a clue on X-ray.
+### Eyes (50 people, 2018)
+78% had uveitis, nearly always in both eyes, from a middle age of 5. The back of the eye was involved in half. After 3 years on treatment, inflammation was still active in 61% of eyes seen. So drugs help, but do not control it all. These people had long-standing disease in expert centres, so mild cases may be missed.
+### Genotype
+p.Arg334Trp and p.Arg334Gln make up over half. Neither predicts the course well.
+## X
+### Sum 1: child of an affected person
+1 in 2, and nearly all with the variant fall ill.
+### Sum 2: parents well and clear in blood
+About 1 to 2%. Mosaic parents are described, so quote a small risk and offer early checks for the next baby.
+### Sum 3: eye checks
+If 78% get uveitis, and a baby has a 50% chance of the variant, the chance of uveitis is 39%. That is too high to wait for. Test the baby.
+### Sum 4: how likely in a child with “arthritis”?
+Juvenile arthritis: 1 in 1,000. Blau: 1 in a million. So 1,000 to 1 against. Add boggy tendons (say 90% against 5%), rash with granulomas (90% against 0.1%): ratio 18 × 900 = 16,200. Now 16 to 1 in favour. A skin biopsy turns the odds.
+## D
+| Condition | Difference |
+| <a href="#ref-juvenile-arthritis-and-rare-childhood-rheumatic-disease">Juvenile arthritis</a> | Eye disease is silent and at the front; no granulomas; no such rash |
+| Sarcoidosis | Over 8 to 10; lungs and chest nodes |
+| Tuberculosis | Contact; germs |
+| <a href="#ref-chronic-granulomatous-disease">Granulomatous disease</a> | Infections; burst test |
+| Behçet disease | Mouth and genital ulcers |
+| <a href="#ref-inflammatory-bowel-disease">Crohn’s disease</a> | Bowel signs |
+| <a href="#ref-stickler-syndrome">Stickler syndrome</a> | Short sight; cleft; no inflammation |
+| <a href="#ref-mucopolysaccharidoses">MPS I</a> | Stiff, cool joints; cloudy cornea |
+## N
+Joints bend and stiffen in the teens. Sight falls slowly from scars, cataract and glaucoma. Large vessel disease, lung or kidney failure can be fatal, but this is rare. Most adults work, some with sight loss.
+## M
+### Team
+Rheumatology and eye clinic together, for life.
+### Drugs
+- Steroid drops and tablets for flares. Keep the dose low: they harm eyes, growth and bones.
+- Methotrexate, then adalimumab or infliximab.
+- Others (tocilizumab, IL-1 blockers, JAK blockers) have been tried in small numbers. None is licensed for this disease.
+### Checks
+| Check | How often |
+| Eye clinic | Every 3 months, more in a flare |
+| Blood pressure | Each visit |
+| Kidney, liver, calcium, urine | 6 to 12 months |
+| Heart and vessels | Every 1 to 2 years, or on signs |
+### Also
+Hand therapy, splints, sight support at school. No live vaccines on strong drugs.
+## G
+- Autosomal dominant, full penetrance, varied severity.
+- Test babies at risk, as eye checks can start before symptoms.
+- Examine parents’ eyes and hands. Mild disease is missed.
+- Explain that this does not mean a high risk of Crohn’s disease.
+## P
+- Stop methotrexate before pregnancy (at least 1 month for women, by current UK advice). TNF blockers can often go on.
+- Blood pressure and vessels should be checked first.
+- CVS or PGT-M is possible.
+## Q
+? A girl of 3 has painless soft swelling over both wrists and a rough tan rash since 8 months. What test gives the answer fastest?
+= Skin biopsy for granulomas, then R413. Book an eye check this week.
+? The report shows NOD2 p.Leu1007fs. Does she have Blau syndrome?
+= No. That is a weak Crohn’s disease risk variant.
+? Her joints hardly hurt. Why worry?
+= Because of her eyes. Uveitis can take sight.
+? Her father has bent fingers and “sarcoid”. What do you offer him?
+= The same variant test, eye check, blood pressure and vessel review.
+## W
+- Do not call the rash eczema when it feels like a grater.
+- Do not space out eye checks when eyes look white.
+- Do not mix up the two kinds of NOD2 variant.
+## S
+Olivia’s Vision. Versus Arthritis. RNIB.
+## R
+- [Rosé 2015: world study](https://doi.org/10.1093/rheumatology/keu437)
+- [Sarens 2018: eyes](https://doi.org/10.1016/j.ajo.2017.08.017)
+- [Wang 2025: review](https://doi.org/10.1111/pde.16001)
+
+@interferonopathies-aicardi-goutieres
+## K
+- The body mistakes its own DNA or RNA for a virus, and makes too much interferon.
+- Aicardi-Goutières syndrome looks like an infection caught in the womb, but tests for infection are clear.
+- Clues: a baby who is well for some months, then irritable, with fevers and loss of skills. Purple, sore toes and ears.
+- Scans: calcium in the basal ganglia, white matter change, small brain.
+- Nine genes. Mostly recessive. IFIH1 is dominant, and parents may be well.
+- The AGS genes are not on R413. Use R109, R27 or R14 by the picture. R15 holds them too.
+- NHS England funds baricitinib from age 2. It helps skin and fevers more than brain injury that is already there.
+## B
+Rare: a few thousand people are thought to be affected. Founder variants: RNASEH2C in Pakistani families, RNASEH2B in Europe.
+## T
+### How the alarm is set off
+| Step | Gene | Fault |
+| Clear old DNA | TREX1, SAMHD1 | DNA builds up |
+| Clear RNA from DNA | RNASEH2A, RNASEH2B, RNASEH2C | Wrong pieces build up |
+| Mark own RNA as self | ADAR | RNA looks like a virus |
+| Handle histone RNA | RNU7-1, LSM11 | DNA is loosely packed |
+| RNA alarm | IFIH1 | Switched on |
+| DNA alarm | STING1 (TMEM173) | Switched on |
+### Family of diseases
+| Disease | Gene | Picture |
+| Aicardi-Goutières | The first nine | Brain and skin |
+| SAVI | STING1 | Lung scarring, sores on fingers, nose and ears |
+| COPA syndrome | COPA | Lung bleeding, arthritis, kidney |
+| CANDLE | PSMB8 and others | Fevers, rash, loss of fat |
+| Singleton-Merten | IFIH1 | Calcium in the aorta, teeth, bones |
+| Familial chilblain lupus | TREX1, SAMHD1 | Cold sores of fingers; dominant |
+## H
+- Pregnancy: small baby, small head, calcium on scan.
+- Newborn: jitters, poor feeding, low platelets, big liver.
+- When did skills stop or go? After an infection or vaccine? (The illness was often coming anyway.)
+- Months of crying, poor sleep, fevers with no germ.
+- Skin sores in the cold.
+- Older child: sudden stiffness, a toe-walker, stroke.
+- Related parents; Pakistani or north European family.
+- Relatives with lupus, chilblains, early greying, stiff legs.
+## E
+| Look at | Find |
+| Head | Small, or falling across centiles |
+| Tone | Floppy trunk, stiff limbs, twisting |
+| Eyes | Poor fixing; cloudy or large eye: glaucoma |
+| Toes, fingers, ears | Red-purple, scaly, sore |
+| Liver, spleen | Large in the newborn |
+| Startle | Marked |
+| Nails, fingertips | Loss of tissue: SAVI |
+| Heart | Murmur; stiff valve: IFIH1 |
+## I
+### Scans
+- CT shows calcium best. MRI: white matter, cysts in the front temporal lobes, small brain.
+- MR angiogram in SAMHD1: moyamoya and aneurysm.
+### Blood and spinal fluid
+- Platelets, blood count, liver, thyroid, autoantibodies.
+- Interferon signature in blood: raised in most, for years. RNASEH2B can be normal.
+- Spinal fluid: cells and neopterin raised early, then settle.
+- Infection tests: CMV from the newborn blood spot or urine, toxoplasma, Zika, HIV, syphilis.
+### Genetics
+- R14 if a baby is very ill. R109 for white matter change on MRI. R27 with delay. R15 for an immune picture.
+- R57 (dystonia) and R61 (stiff legs) hold ADAR, RNASEH2B, IFIH1 and RNU7-1.
+- R413 holds only STING1, COPA, PSMB8 and similar genes.
+- LSM11 was on no panel when checked.
+- Trio testing helps with IFIH1, ADAR and TREX1, where one new variant can be enough.
+## V
+### 374 people in 299 families (2015)
+| Finding | Share |
+| Began before birth | 23% |
+| Began after birth, mostly in year 1 | 69% |
+| Sudden damage to deep brain | 4% |
+| Stiff legs only | 3% |
+| Very severe disability | 74% |
+| Died | 19% |
+### By gene
+| Gene | Clue |
+| TREX1 | Newborn start; most severe |
+| RNASEH2B | Later start; can be mild. 8% died, against 34% for TREX1, RNASEH2A and RNASEH2C (2007) |
+| SAMHD1 | Brain vessels, chilblains, some walk |
+| ADAR | Sudden dystonia after infection; brown and pale freckles |
+| IFIH1 | From well to severe in one family |
+In 100 children (2020), 44% of those with SAMHD1, IFIH1 or ADAR could talk and 31% walked alone.
+### After age 1 (2021)
+34 children. Scans were often not typical, and calcium was seen in only 13%. Loss of movement was the main sign.
+### Baricitinib
+35 children were treated in one open study (NEJM letter, 2020). Skin and fevers improved, and some gained skills. There was no comparison group. Low neutrophils are more common on it, so blood counts are needed.
+## X
+### Sum 1: next baby, recessive
+1 in 4. Severity may not match the first child.
+### Sum 2: RNASEH2C in a cousin marriage
+A sister of an affected child is a carrier (2/3). She marries her first cousin. His risk of carrying it is 1/4 or so (through the shared line). 2/3 × 1/4 × 1/4 = 1 in 24. Test both instead.
+### Sum 3: IFIH1 from a well father
+Child 1 in 2 for the variant. Penetrance is not known well. If 70% (example): 35% for any illness.
+### Sum 4: infection or gene?
+Baby with calcium in the brain. CMV causes say 90%, gene causes 5% (example). CMV tests on the blood spot are clear, and miss 15%. New odds: 0.90 × 0.15 = 0.135 against 0.05. Gene now 27%. So test genes when CMV is clear.
+## D
+| Condition | Difference |
+| <a href="#ref-congenital-cytomegalovirus">Congenital CMV</a> | PCR on blood spot; folds of brain odd |
+| <a href="#ref-cockayne-syndrome">Cockayne syndrome</a> | Light burns; sunken eyes; deafness |
+| <a href="#ref-leigh-syndrome-and-narp">Mitochondrial disease</a> | Lactate |
+| ATAD3 region duplication | Heart, cataract, lactate; can mimic it |
+| COL4A1 disease | Bleeds, cataract |
+| RNASET2 disease | Temporal cysts; calmer course |
+| <a href="#ref-krabbe-disease">Krabbe disease</a> | Enzyme test |
+| Lupus in a young child | Complement genes |
+## N
+The active phase lasts months, then the disease is often stable. Later problems: glaucoma, thyroid, diabetes, heart muscle, liver, stroke. Many live to adult life with high care needs.
+## M
+### Treat the interferon
+Baricitinib from age 2 on the NHS, through an expert centre. It is used outside its licence. Watch infection, blood count, kidney, clots and BK virus. Start early if possible, but do not promise recovery.
+### Care
+Feeding tube, reflux, sleep and pain care, dystonia drugs, seizures, hips, chest, equipment, respite.
+### Checks
+| Check | How often |
+| Eye pressure | Birth, then every 6 to 12 months |
+| Thyroid, glucose, liver, blood count | Yearly |
+| MR angiogram | SAMHD1: at diagnosis, then by expert advice |
+| Heart | IFIH1, TREX1: at diagnosis and with signs |
+| Hips and spine | Yearly |
+### Skin
+Keep hands and feet warm. Vaccines should go ahead.
+## G
+- Recessive in most. Dominant: IFIH1, some TREX1, p.Gly1007Arg in ADAR.
+- Mosaicism is known. Quote 1 to 2% after a new variant.
+- Carriers of TREX1 variants may have chilblains or lupus. Ask.
+- One TREX1 variant that shortens the end of the protein causes a different adult disease with eye and brain vessel loss (RVCL).
+## P
+- Scan: small head, calcium, or nothing until late. A normal scan does not clear the baby.
+- CVS or PGT-M with known variants.
+- Newborn at risk: gene test at birth, and talk about early treatment in a trial or expert centre.
+## Q
+? A baby of 4 months has lost head control, screams, and has purple toes. CMV is clear. What test?
+= R14 if acutely ill, or R109 or R27. Ask for an interferon signature.
+? R413 was clear. Does that rule it out?
+= No. The nine genes are not on R413.
+? The father has the same IFIH1 variant and is well. Is it harmless?
+= No. Well carriers are known. The next baby’s risk is up to 1 in 2 for the variant.
+? Why offer brain vessel scans in SAMHD1 disease?
+= Strokes from moyamoya and aneurysms occur.
+## W
+- Do not stop at “congenital infection” with clear tests.
+- Do not blame a vaccine.
+- Do not use R413 alone for a baby with brain signs.
+## S
+AGS families: Alex, The Leukodystrophy Charity. Contact.
+## R
+- [Crow 2015: 374 people](https://doi.org/10.1002/ajmg.a.36887)
+- [Rice 2007: first large series](https://doi.org/10.1086/521373)
+- [Adang 2020: skills by gene](https://doi.org/10.1177/0883073819870944)
+- [Piccoli 2021: late start](https://doi.org/10.1016/j.pediatrneurol.2020.10.012)
+- [Vanderver 2020: baricitinib](https://doi.org/10.1056/NEJMc2001362)
+- [NHS England: baricitinib policy](https://www.england.nhs.uk/publication/baricitinib-for-use-in-monogenic-interferonopathies-adults-and-children-2-years-and-over/)
+
+@hereditary-angioedema
+## K
+- Swelling that builds over hours and lasts 2 to 5 days, with no hives and no itch.
+- It comes from bradykinin, not histamine. Adrenaline, antihistamines and steroids do not work.
+- Throat swelling can kill. So can a delay in giving the right drug.
+- Gene: SERPING1 (C1 inhibitor). Dominant. 1 in 4 to 5 have no family history.
+- Best screening test: C4, low even when well. Then C1 inhibitor level and function.
+- Avoid ACE inhibitors and oestrogen.
+- NICE approved the first tablet for attacks, sebetralstat, in December 2026.
+## B
+About 1 in 50,000: over 1,000 people in the UK. All populations.
+## T
+### The pathway
+C1 inhibitor is the brake on kallikrein. Without the brake, kallikrein cuts bradykinin from its parent protein. Bradykinin makes vessels leak.
+### Types
+| Type | C1 level | C1 function | Share |
+| 1 | Low | Low | 85% |
+| 2 | Normal or high | Low | 15% |
+| Normal C1 inhibitor | Normal | Normal | Rare |
+### Why half the gene gives far less than half the protein
+With one good copy you would expect 50%. In life it is 5 to 30%. The faulty protein may trap the good one, and the little that is left is used up faster.
+### Genes when C1 inhibitor is normal
+| Gene | Clue |
+| F12 | Women; oestrogen, pregnancy |
+| PLG | Tongue and face; ACE inhibitors |
+| KNG1, ANGPT1, MYOF, HS3ST6 | A few families |
+## H
+- Swelling: where, how fast, how long. Did it leave a mark or itch?
+- Belly pain with vomiting for 2 days; normal scans; needless operations.
+- A net-like red rash before attacks.
+- Triggers: dentist, knock, stress, infection, period, the pill, pregnancy.
+- Start: often 5 to 12 years. Worse at puberty.
+- Drugs: ACE inhibitor, gliptin, sacubitril, oestrogen, alteplase.
+- Family: choking deaths, “allergy”.
+- After 40 with no family history: think of the acquired form.
+## E
+| Look at | Find |
+| Airway | Voice change, drooling, noisy breath: emergency |
+| Skin | Pale, tense swelling; no hives |
+| Hands, feet, face, genitals | One or more |
+| Rash | Flat red rings, not itchy |
+| Belly | Tender, may be swollen; low blood pressure from fluid loss |
+| Between attacks | Normal |
+| Nodes, spleen | Large: acquired form with lymphoma |
+## I
+| Test | Type 1 | Type 2 | Acquired |
+| C4 | Low | Low | Low |
+| C1 inhibitor level | Low | Normal | Low |
+| C1 inhibitor function | Low | Low | Low |
+| C1q | Normal | Normal | Low |
+- Repeat once. Old samples give false low function.
+- Under 1 year, levels are not reliable. Use the gene, or repeat after 1.
+- Oestrogen and pregnancy lower C1 inhibitor a little.
+### Genetics
+- R341: SERPING1, with dosage. For swelling with abnormal C1 inhibitor. The gene is not needed for diagnosis, but helps with babies, new cases and pregnancy.
+- About 5 to 10% with clear disease have no variant found.
+- R368: a targeted test of one part of F12 only, when C1 inhibitor is normal.
+- PLG is on R15. ANGPT1, MYOF and HS3ST6 were on no panel when checked. KNG1 is on R90.
+## V
+### Tablet for attacks: sebetralstat (2024)
+| Result | 300 mg | Dummy |
+| Time to start of relief | 1.6 hours | 6.7 hours |
+| Gone within 24 hours | 43% | 27% |
+110 people, 264 attacks. Maker funded.
+### One-time gene editing: lonvo-z (2026)
+80 people aged 16 and over. A single drip carries CRISPR to the liver and switches off KLKB1, the gene for kallikrein.
+| Result | Treated | Dummy |
+| Attacks a month | 0.26 | 2.1 |
+That is 87% fewer. No serious side effects in about 7 months. Maker funded. The change is permanent, so long-term checks are vital. We did not find a UK licence when checked.
+### Genotype
+Most variants in SERPING1 are private to a family. They do not predict severity. Brothers with the same variant can differ widely.
+## X
+### Sum 1: child of an affected parent
+1 in 2. Nearly all with the variant have low C4 and C1 inhibitor. Up to 1 in 20 never swell.
+### Sum 2: new case, parents clear
+Up to a few per cent, as mosaic parents are known. Offer tests to brothers and sisters.
+### Sum 3: C4 as a screen
+Swelling clinic: 1 in 50 has the disease (example). C4 is low in 95% of them and in 4% of others.
+- Low C4: 0.019 against 0.039. Chance = 33%. Then test C1 inhibitor.
+- Normal C4: 0.001 against 0.94. Chance = 0.1%.
+### Sum 4: F12, daughter of a woman with p.Thr328Lys
+1 in 2 for the variant. About 60% of women with it have signs: 30%. Sons: 1 in 2 for the variant, under 10% with signs: under 5%.
+## D
+| Condition | Difference |
+| Allergy | Hives, itch, minutes; adrenaline works |
+| ACE inhibitor swelling | Lips, tongue; any time after starting |
+| Acquired C1 inhibitor lack | Over 40; low C1q; lymphoma |
+| Idiopathic swelling | Normal tests; often responds to high-dose antihistamine |
+| <a href="#ref-familial-mediterranean-fever">Familial Mediterranean fever</a> | Fever |
+| <a href="#ref-acute-intermittent-porphyria">Acute porphyria</a> | Dark urine; nerve signs |
+| Superior vena cava blocked | Face and arms; veins |
+| Appendicitis | Fever, scan |
+## N
+Before treatment, up to 1 in 3 with throat attacks died in some families. With drugs at home, life span is near normal. The burden is worry, lost school and work.
+## M
+### Attack
+- Throat: ambulance (999), and treat on the way. Early airway team.
+- Icatibant injection, C1 inhibitor drip, or sebetralstat tablet from 12 (NICE TA1216, December 2026).
+- Treat early. Everyone should hold enough for two attacks, and a card.
+- Fresh plasma only if nothing else is there.
+### Prevention, by NICE and NHS England rules
+| Drug | How | Rule |
+| Berotralstat | Tablet each day | 12 and over, 2 or more attacks a month; stop at 3 months if not halved |
+| Lanadelumab | Injection every 2 to 4 weeks | 12 and over, if eligible for preventive C1 inhibitor |
+| Garadacimab | Injection each month | 12 and over, 2 or more attacks a month (TA1101) |
+| Donidalorsen | Injection every 4 to 8 weeks | 12 and over, 2 or more attacks a month (TA1183) |
+| C1 inhibitor | Drip or injection twice a week | Severe; pregnancy; children |
+### Before a dentist or operation
+C1 inhibitor in the hour before, and an attack drug at hand.
+### Avoid
+ACE inhibitors, combined pill and HRT by mouth, and needless operations. Progestogen-only pill is fine and may help.
+## G
+- Autosomal dominant. Test all first-degree relatives, well or not. The first attack can be in the throat.
+- Children: test by age 1, or by gene from birth. Until clear, treat as affected.
+- Tell the school and GP.
+- F12: warn women about oestrogen.
+## P
+- Attacks may rise. C1 inhibitor is the drug of choice in pregnancy and breast feeding.
+- Stop androgens and tablets before conceiving.
+- Vaginal birth is preferred, with C1 inhibitor ready. Give it before caesarean or forceps. Epidural rather than general anaesthetic. Watch for 72 hours.
+- CVS or PGT-M is possible; few ask.
+- Cord blood C1 inhibitor is not reliable.
+## Q
+? A girl of 14 starts the pill and has hand swelling and belly pain, with no hives. Which blood test first?
+= C4, then C1 inhibitor level and function. Stop the pill.
+? A known patient has a hoarse voice. Adrenaline has not helped. What now?
+= Icatibant or C1 inhibitor at once, and an airway team.
+? C1 inhibitor is normal, but three sisters swell in pregnancy. Which code?
+= R368, for F12.
+? A man of 62 has new swelling and low C1q. What are you looking for?
+= Lymphoma or a blood protein disorder. This is the acquired form.
+## W
+- Do not give more antihistamine and wait.
+- Do not test only relatives who swell.
+- Do not start an ACE inhibitor.
+## S
+HAE UK.
+## R
+- [Cohn 2026: gene editing](https://doi.org/10.1056/NEJMoa2600931)
+- [Riedl 2024: sebetralstat](https://doi.org/10.1056/NEJMoa2314192)
+- [Zuraw 2025: normal C1 inhibitor](https://doi.org/10.1007/s12016-025-09027-4)
+- [Farkas 2026: children’s guideline](https://doi.org/10.1111/all.70207)
+- [NICE TA1183: donidalorsen](https://www.nice.org.uk/guidance/ta1183)
+- [NHS England pathway 2026](https://www.england.nhs.uk/wp-content/uploads/2026/04/commissioned-treatment-options-for-patients-with-hereditary-angioedema-secondary-to-c1-esterase-inhibitor-deficiency-algorithm.pdf)
+
+@autoimmune-disease
+## K
+- Common autoimmune diseases are polygenic. The HLA region is the largest risk. No family gene test is used.
+- Give plain risks: most relatives stay well.
+- A few people have a single-gene disease of immune control. The clues are early start, several diseases at once, infections, large nodes or spleen, and a family pattern.
+- Four to know: IPEX (FOXP3), APS1 (AIRE), ALPS (FAS) and CTLA4 lack.
+- The gene can change treatment: abatacept for CTLA4 and LRBA, sirolimus for ALPS, transplant for IPEX.
+- CTLA4: about 1 in 3 carriers are well. Test relatives before they donate marrow.
+- Mothers with anti-Ro antibodies: 1 to 2% risk of heart block in the baby.
+## B
+About 1 in 10 people in the UK have an autoimmune disease. Women are affected more often. Single-gene types are each rarer than 1 in 100,000, apart from APS1 in Finland (1 in 25,000).
+## T
+### How the body learns not to attack itself
+| Step | Gene | Disease if it fails |
+| Teach T cells in the thymus | AIRE | APS1 |
+| Peacekeeping (regulatory) T cells | FOXP3 | IPEX |
+| Brake on T cells | CTLA4, LRBA | CTLA4 or LRBA lack |
+| Cell death when the job is done | FAS, FASLG, CASP10 | ALPS |
+| Growth signal | STAT3 (gain) | Early diabetes, lung, short height |
+| Clear dead cells | C1QA, C1R, C4, DNASE1L3 | Lupus in childhood |
+### HLA links to know
+| Type | Disease |
+| B27 | Ankylosing spondylitis |
+| DQ2, DQ8 | Coeliac disease |
+| DR3, DR4 | Type 1 diabetes |
+| DR4 (shared part) | Rheumatoid arthritis |
+### Chromosomes
+Down syndrome and Turner syndrome both raise the risk of thyroid and coeliac disease. 22q11 deletion too.
+## H
+- List each disease with age at start.
+- Infections: chest, thrush, viruses.
+- Diarrhoea, weight, eczema.
+- Lumps in the neck for over 6 months. Bruises, tiredness (blood cells).
+- Cramps or fits (low calcium). Salt craving, dark skin (adrenal).
+- Baby boys who died (IPEX).
+- Finnish, Sardinian or Persian Jewish family (APS1).
+- Lymphoma or stomach cancer young (CTLA4).
+- Pregnancy losses; a baby with slow heart.
+## E
+| Look at | Think of |
+| Mouth, nails: thrush | APS1 |
+| Teeth: pitted enamel | APS1 |
+| Skin: white patches, hair loss | Many; APS1 |
+| Skin creases and gums: dark | Adrenal failure |
+| Eczema in a sick baby boy | IPEX |
+| Big nodes and spleen, well child | ALPS |
+| Clubbing, crackles | CTLA4, LRBA: lung |
+| Short height | STAT3, coeliac disease, Turner syndrome |
+| Tapping the cheek makes it twitch | Low calcium |
+## I
+- Thyroid, glucose, HbA1c, calcium, sodium and potassium, morning cortisol, B12, blood count, DAT.
+- Coeliac antibodies with IgA level.
+- Antibody levels, T and B cells, regulatory T cells.
+- ALPS: double-negative T cells, B12, IL-10, soluble FAS.
+- APS1: antibodies to interferon-omega. A strong and quick test.
+- Child with lupus: C3, C4, CH50, C1q.
+### Genetics
+| Code | Use |
+| R155 | APS1 (AIRE) |
+| R157 | IPEX (FOXP3): a boy with early diabetes and two more signs, or lack of regulatory T cells and one more |
+| R19 | ALPS (FAS) |
+| R15 | CTLA4, LRBA, STAT3, complement genes and the rest |
+| R143 | Diabetes before 9 months |
+| R153 | Low parathyroid hormone alone; it holds AIRE |
+FAS changes may be only in some blood cells. Ask for testing of sorted cells if the picture fits and R19 is clear.
+## V
+### CTLA4: 133 carriers in 54 families (2018)
+| Finding | Share |
+| Affected | At least 67% |
+| Age at start (middle) | 11 years, up to 50 |
+| Low antibodies | 84% |
+| Large nodes or spleen | 73% |
+| Low blood cells | 62% |
+| Chest | 68% |
+| Bowel | 59% |
+| Brain or nerves | 29% |
+| Died, of those affected | 16% |
+Eight had lymphoma and three had stomach cancer.
+### APS1: 112 people in Russia (2017)
+Interferon-omega antibodies were found in all but one. The Finnish variant, p.Arg257Ter, made up 72% of gene copies.
+### APS1 and a JAK blocker (2024)
+The damage is driven by interferon-gamma. Five people took ruxolitinib. Hair loss, thrush, bowel, stomach and joint disease went into remission. It is a small open study. The drug is not licensed for this.
+### Order of signs in APS1
+Thrush (under 5), then low calcium (under 10), then adrenal failure (under 15). Two of three make the diagnosis. Later: ovary failure, hair loss, liver, lung.
+## X
+### Sum 1: type 1 diabetes
+| Relative with it | Risk |
+| No one | 0.4% |
+| Mother | 2 to 4% |
+| Father | 6% |
+| Brother or sister | 5 to 8% |
+| Identical twin | 30 to 50% |
+### Sum 2: others, for a first-degree relative
+| Disease | Risk |
+| Coeliac disease | About 10% |
+| Rheumatoid arthritis | 2 to 4% |
+| Lupus | 1 to 2% |
+| Multiple sclerosis | 2 to 3% |
+| Ankylosing spondylitis | 8%; with B27 about 10 to 20% |
+### Sum 3: why B27 is a poor test
+8% of UK people have it. Disease affects 0.3%. If 90% of patients have B27: 0.0027/0.08 = 3 to 4%. So 96 in 100 people with B27 stay well.
+### Sum 4: CTLA4
+Child of a carrier: 1/2 × 0.67 = 1 in 3 for illness.
+### Sum 5: ALPS
+1/2 for the variant. Penetrance is about 60% for variants in the death domain: 30%. For others it is lower.
+## D
+| Condition | Difference |
+| Chance: two common diseases | Adult; no infection; common |
+| <a href="#ref-monogenic-diabetes-mody">Single-gene diabetes</a> | No antibodies |
+| Neonatal diabetes (INS, KCNJ11) | No eczema or bowel disease |
+| <a href="#ref-turner-syndrome">Turner syndrome</a>, <a href="#ref-down-syndrome">Down syndrome</a> | Chromosome test |
+| Lymphoma | Biopsy |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11 deletion</a> | Low calcium from birth; heart |
+| <a href="#ref-x-linked-adrenal-hypoplasia">Adrenal hypoplasia</a>, ALD | Boys; no antibodies |
+| <a href="#ref-interferonopathies-aicardi-goutieres">Interferon diseases</a> | Chilblains; brain |
+## N
+IPEX: fatal in infancy without transplant. APS1: shortened life from adrenal crisis, liver, lung and mouth cancer. ALPS: nodes shrink in the teens; lymphoma in about 10%. CTLA4: from well to severe.
+## M
+### By disease
+| Disease | Care |
+| IPEX | Sirolimus, then transplant |
+| APS1 | Hormones, antifungals, dentist, yearly checks for new disease, sick-day steroid plan |
+| ALPS | Sirolimus or mycophenolate for low cells; keep the spleen |
+| CTLA4, LRBA | Abatacept; antibodies; transplant if severe |
+| STAT3 (gain) | Tocilizumab or JAK blocker, by experts |
+### Common disease
+Usual specialist care. Coeliac test in first-degree relatives. No screening genes.
+### Type 1 diabetes prevention
+Teplizumab can delay it in people with early antibody signs. Check the current NICE position.
+## G
+- Common disease: give figures; no test.
+- AIRE: recessive (1 in 4). A few variants, such as p.Gly228Trp, are dominant.
+- FOXP3: X-linked; carrier women are well.
+- FAS and CTLA4: dominant, reduced penetrance. Test adults who may donate, and offer to others with counselling.
+## P
+- Anti-Ro: heart block 1 to 2%, and 15 to 20% after one affected baby. Hydroxychloroquine lowers this. Fetal heart checks from 16 weeks.
+- Thyroid antibodies: watch the baby.
+- Conceive when disease is quiet. Review drugs first.
+- IPEX and APS1: CVS or PGT-M.
+## Q
+? A girl of 8 has thrush since 2 and now a fit with low calcium. Which gene, and what must you check?
+= AIRE. Check cortisol, as adrenal failure may follow. Send R155.
+? A baby boy has diabetes, diarrhoea and eczema at 4 weeks.
+= IPEX. R157 or R143, and call the transplant team.
+? A woman of 30 has low platelets, bowel disease and low antibodies. Her father had stomach cancer at 45. Which gene?
+= CTLA4. Send R15. Test her brother before he donates.
+? He has B27. Will he get spondylitis?
+= Probably not. Over 95 in 100 stay well.
+## W
+- Do not start thyroxine before checking cortisol if adrenal failure is possible.
+- Do not remove the spleen in ALPS.
+- Do not use HLA types to predict disease in well relatives.
+## S
+Addison’s Disease Self-Help Group. Immunodeficiency UK. JDRF (Breakthrough T1D).
+## R
+- [Schwab 2018: CTLA4](https://doi.org/10.1016/j.jaci.2018.02.055)
+- [Oikonomou 2024: APS1 and ruxolitinib](https://doi.org/10.1056/NEJMoa2312665)
+- [Orlova 2017: APS1 in Russia](https://doi.org/10.1210/jc.2017-00139)
+- [Husebye 2018: overview of polyendocrine disease](https://doi.org/10.1056/NEJMra1713301)
+
+@juvenile-arthritis-and-rare-childhood-rheumatic-disease
+## K
+- Juvenile idiopathic arthritis (JIA): swollen joints for over 6 weeks, starting before 16, with no other cause.
+- It is polygenic. No gene test is used. A sibling’s risk is about 1% or less.
+- The geneticist’s job is to spot the look-alikes. Ask: is it inflammation at all?
+- Warm, soft and stiff in the morning: inflammation. Cool, hard and bony: a skeletal disease.
+- Look-alikes with inflammation: Blau, CAPS, ADA2 deficiency, monogenic lupus. Without: PRG4, CCN6, MMP2 and storage disease.
+- ADA2 deficiency: stroke in a child with a net-like rash. TNF blockers prevent strokes. Aspirin does not, and can cause bleeding.
+- Eye disease in JIA is silent. All children need slit lamp checks.
+## B
+JIA: about 1 in 1,000 children in the UK. ADA2 deficiency: over 35,000 people are thought to be affected in the world, most without a diagnosis.
+## T
+### JIA
+The HLA region gives the most risk, then PTPN22, STAT4, IL2RA and many small signals. JIA is a group of diseases, and each has its own HLA links. Systemic JIA (Still disease) is closer to a fever disease than to autoimmunity.
+### Look-alikes with inflammation
+| Gene | Disease | Clue |
+| NOD2 | Blau | Boggy joints, eyes, rash |
+| NLRP3 | CAPS | Hive-like rash, deafness |
+| ADA2 | DADA2 | Stroke, net-like rash |
+| LACC1 | Systemic JIA in families | Related parents |
+| IL1RN | DIRA | Newborn: pustules, bone pain |
+| LPIN2 | Majeed | Bone pain, anaemia |
+| PSTPIP1 | PAPA | Acne, skin ulcers |
+| TNFAIP3 | A20 lack | Mouth and genital ulcers |
+| C1QA, DNASE1L3 | Lupus | Before 5; boys too |
+### Look-alikes without inflammation
+| Gene | Disease | Clue |
+| PRG4 | CACP | Bent fingers from birth; heart lining fluid |
+| CCN6 (WISP3) | Pseudorheumatoid dysplasia | Bony finger joints from 3 to 8; flat spine bones |
+| MMP2, MMP14 | MONA | Bone loss in hands; lumps |
+| IDUA | MPS I, mild | Claw hands, cloudy eyes |
+| COL2A1 and others | Early joint wear | Family; short sight |
+| MAFB | Wrist and ankle bone loss | Kidney disease |
+## H
+- Morning stiffness: how long? Better with use?
+- Which joints first, and age.
+- Fever once a day with a pink rash (systemic).
+- Weight loss, night pain, bruises: leukaemia.
+- Stroke, dizzy spells, belly pain.
+- Did steroids help? If not at all, doubt inflammation.
+- Eyes, skin, bowels, psoriasis in the family.
+- Related parents; affected brothers or sisters.
+- Regular infections; lupus in boys.
+## E
+| Look at | How to check |
+| Joint | Is it warm? Squeeze: soft like dough or hard like bone? |
+| Range | Compare sides; jaw opening; neck |
+| Fingers | Make a fist, then a prayer sign. Bent from birth? |
+| Spine and height | Short trunk: dysplasia |
+| Skin | Net-like purple pattern (livedo); psoriasis; salmon-pink rash |
+| Nails | Pits |
+| Eyes | Pupil shape; cloudy cornea |
+| Nodes, spleen, liver | Leukaemia; systemic JIA |
+| Muscle | Thin near the joint |
+| Leg length | Longer on the swollen side |
+## I
+- Blood count and film, CRP, ESR, ferritin, ANA, rheumatoid factor.
+- Normal CRP is common in JIA with few joints.
+- X-ray of hands, hips and spine if joints are cool or hard. Read by a skeletal expert.
+- Ultrasound or MRI with contrast: is the lining inflamed?
+- Slit lamp within 6 weeks.
+- C3, C4, CH50 in lupus under 10.
+- ADA2 enzyme in blood: very low in DADA2. Quick and strong.
+- Urine GAGs or enzymes if stiff with cloudy eyes.
+### Genetics
+| Code | Use |
+| R413 | Fever and inflammation: NOD2, NLRP3, ADA2, PSTPIP1, LPIN2, IL1RN, TNFAIP3 |
+| R15 | Adds LACC1, C1QA, DNASE1L3, PRKCD |
+| R27, R104 | Skeletal: MMP2, and CCN6 (listed as WISP3). MMP14 was on no panel |
+| R83 | Bent joints from birth: PRG4 |
+| R91, R92 | ADA2 when the main problem is low blood counts |
+HLA-B27 is a local lab test, not a genomic code.
+## V
+### JIA: how much do genes tell us?
+| Study | Finding |
+| 2021 (UK and USA) | 3,305 children. Five new regions. The subtypes share many signals |
+| 2020 risk score | Told cases from others only fairly (0.67, where 0.5 is chance). Better for the type with tendon pain (0.7 to 0.84) |
+A score this weak cannot be used to test a sibling.
+### ADA2 deficiency: world advice (2023)
+32 points from 35 experts and 3 patients. Test the enzyme and the gene. Treat with a TNF blocker, even in well people with two variants, after discussion. Avoid aspirin and other blood thinners unless there is another clear reason. Bone marrow failure needs transplant. Carriers are mostly well, though strokes have been reported.
+### Genotype in ADA2
+| Variant | Picture |
+| p.Gly47Arg | Vessels, stroke; common in Georgian Jewish and Turkish people |
+| p.Arg169Gln | Blood and marrow; northern Europe |
+| Loss of nearly all enzyme | Marrow failure |
+## X
+### Sum 1: sibling of a child with JIA
+1 in 1,000 × about 10 = 1 in 100. So 99 in 100 stay well.
+### Sum 2: two brothers with “JIA”, cousin parents
+Chance of two with polygenic JIA: 1/1,000 × 1/100 = 1 in 100,000. Recessive look-alike: say all types 1 in 100,000 births, × 1/4 = 1 in 400,000 in the general population, but many times higher with cousin parents. So single-gene disease becomes as likely or more. Look again.
+### Sum 3: ADA2 deficiency
+Sibling 1 in 4. Test at once with the enzyme, as the first sign may be a stroke.
+### Sum 4: strokes after treatment
+In one centre 15 patients had 55 strokes before TNF blockers and none in over 700 patient-months after. Figures like these leave little room for chance.
+## D
+| Condition | Difference |
+| Leukaemia, bone tumour | Night pain; blood film |
+| Septic joint, bone infection | One hot joint; ill |
+| <a href="#ref-blau-syndrome">Blau syndrome</a> | Granulomas |
+| <a href="#ref-cryopyrin-disorders-caps">Cryopyrin disease</a> | Rash since birth |
+| <a href="#ref-mucopolysaccharidoses">MPS I</a> | Stiff, not warm |
+| <a href="#ref-stickler-syndrome">Stickler syndrome</a> | Short sight, cleft |
+| <a href="#ref-down-syndrome">Down syndrome arthritis</a> | Missed often; small joints |
+| <a href="#ref-hypermobility-and-hypermobile-eds">Loose joints</a> | Pain after use; no swelling |
+| Haemophilia | Boys; bleeds |
+| <a href="#ref-gaucher-disease">Gaucher disease</a> | Bone crises; spleen |
+## N
+JIA: about half are off treatment as adults. Uveitis in 10 to 20%, most in girls under 7 with ANA. Systemic JIA can cause a dangerous storm (macrophage activation). ADA2: without treatment, many strokes and early death. PRG4 and CCN6: hip replacement in the 20s to 40s.
+## M
+### JIA
+Joint injection, methotrexate, then biologic drugs by NICE rules. Physiotherapy. Eye checks every 2 to 4 months at first. Transition care.
+### ADA2 deficiency
+TNF blocker for life. No aspirin, clopidogrel or alteplase for a stroke unless an expert agrees. Tell the ambulance and stroke team: alert card.
+### Skeletal look-alikes
+Stop steroids and methotrexate. Pain care, physiotherapy, surgery at the right time.
+### Lupus with complement lack
+Vaccines, antibiotics, fresh plasma or transplant in C1q lack.
+## G
+- JIA: polygenic. No test for relatives.
+- Look-alikes: most are recessive, 1 in 4. Blau, CAPS, PAPA and A20 lack are dominant.
+- ADA2: test siblings and any relative donor.
+- Go back to old family labels: “JIA” in two siblings may be wrong.
+## P
+- JIA often eases in pregnancy. Stop methotrexate first. Check hips and neck for the birth and anaesthetic.
+- ADA2: go on with the TNF blocker. No routine low-dose aspirin without expert advice.
+- CVS or PGT-M for single-gene types.
+## Q
+? A boy of 5 has bent fingers since birth and swollen, cool knees. Steroid injections failed. Which gene?
+= PRG4 (CACP). Do an echocardiogram and stop immune drugs.
+? A girl of 6 has a stroke, fevers and a net-like rash. The team want to start aspirin.
+= Hold it. Check ADA2 enzyme now. TNF blockers prevent more strokes.
+? Two sisters have “JIA” with normal CRP and bony finger joints. What single test helps most?
+= X-rays of the spine and hands, for CCN6 disease.
+? A mother asks for a gene test for her second child after JIA in the first.
+= None helps. The risk is about 1 in 100. Tell her what to look for.
+## W
+- Do not treat cool, hard joints with immune drugs.
+- Do not miss leukaemia: look at the film.
+- Do not give aspirin in ADA2 deficiency without advice.
+## S
+JIA@NRAS. Versus Arthritis. DADA2 Foundation.
+## R
+- [Lee 2023: ADA2 deficiency advice](https://doi.org/10.1001/jamanetworkopen.2023.15894)
+- [López-Isac 2021: genes in JIA](https://doi.org/10.1136/annrheumdis-2020-218481)
+- [Cánovas 2020: risk scores](https://doi.org/10.1136/annrheumdis-2020-217421)
+- [Goldbach-Mansky 2025: interferon disease and lupus](https://doi.org/10.1038/s41584-024-01184-8)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
