@@ -17580,4 +17580,1111 @@ Soft Bones UK, Brittle Bone Society, Contact, Antenatal Results and Choices.
 - [Bates 2026: FGFR2 bent bone dysplasia](https://doi.org/10.1002/ajmg.a.64295)
 - [NICE HST23: asfotase alfa](https://www.nice.org.uk/guidance/hst23)
 - [GeneReviews: hypophosphatasia](https://www.ncbi.nlm.nih.gov/books/NBK1150/)
+
+@chondrodysplasia-punctata-brachytelephalangic
+## K
+- “Stippled” growing ends of bone, a very flat nose and short finger tips in a baby boy.
+- Main genetic cause: ARSL at Xp22.3 (older name ARSE). X-linked recessive. Also called CDPX1.
+- The same picture comes from low vitamin K in early pregnancy, warfarin, and lupus in the mother. Always ask about the mother.
+- Stippling fades by 2 to 3 years. X-ray early, or the clue is lost.
+- Most boys do well. The danger is a narrow or unstable neck, and a tight airway.
+- Check the neck before any anaesthetic.
+## B
+Often quoted as about 1 in 500,000 boys. Mild cases are missed, so the true figure is not known.
+## T
+| Cause | Clue |
+| ARSL variant | Boy; other males on the mother’s side |
+| Xp22.3 deletion | Also short stature (SHOX), scaly skin (STS), delay, or no sense of smell (ANOS1) |
+| Warfarin in weeks 6 to 9 | Drug history |
+| Low vitamin K | Severe vomiting, bowel disease, weight-loss surgery, some epilepsy drugs |
+| Mother’s autoimmune disease | Lupus, Sjögren, mixed connective tissue disease; antibodies may be found before she has symptoms |
+| Vitamin K recycling genes (GGCX, VKORC1) | Bleeding in the baby |
+### Biology
+ARSL is a sulfatase enzyme in the Golgi, the packing station of the cell. For years its job was unknown. A 2026 laboratory study shows that it removes sulfate from chondroitin, a main part of cartilage. Fish without the matching enzyme had bone and face changes. Warfarin blocks the enzyme. This is why the drug and the gene look alike.
+## H
+- Mother: vomiting, weight loss, bowel surgery, coeliac disease, alcohol, drugs.
+- Mother: rashes, joint pain, dry eyes, clots, earlier pregnancy losses.
+- Baby: noisy breathing, blue spells with feeds, nose stents.
+- Weakness, stiffness, delayed walking, bladder change.
+- Hearing and speech.
+- Boys and men on the mother’s side with a small flat nose or short finger tips.
+## E
+| Look at | Find |
+| Nose | Very short and flat, with a groove between the tip and the nostril wings |
+| Hands | Short last finger bones, tiny nails |
+| Breathing | Noise in the nose or windpipe |
+| Reflexes and tone | Brisk or stiff suggests cord pressure |
+| Skin | Scale suggests a larger Xp deletion |
+| Height | Often below average |
+| Eyes | Cataract is not typical. If found, think of another type |
+How to see the short finger tips: look at the hand from the back and compare the last bone with the middle bone. On X-ray, the last bone can look like an upside-down triangle.
+## I
+- X-rays of the whole skeleton as soon as possible: spine, heels, hips, hands, windpipe.
+- MRI of the neck and skull base in all with stippling of the neck, stiffness or breathing pauses.
+- R104 and an array. The R104 panel lists the gene under its old name, ARSE.
+- R21 before birth.
+- Mother: anti-Ro, anti-La, anti-RNP and ANA, even if she is well.
+- Baby’s clotting (PT) if low vitamin K is possible.
+- Very long chain fatty acids, plasmalogens and sterols if the picture is not typical. These find the <a href="#ref-rhizomelic-chondrodysplasia-punctata">rhizomelic</a> and EBP types.
+- Hearing, eyes and heart.
+## V
+### How often is ARSL found?
+| Study | Boys | ARSL variant |
+| 2008 | 11 | 7. Three of the other four had a mother with a relevant illness |
+| 2013 | 29 | 17 (about 58%) |
+In the 2013 study, most of the boys with no variant had no cause found in the mother either. There was no clear link between the variant and severity. So a normal test does not rule out a genetic cause, and a positive test does not predict the outlook.
+### On scan before birth (2024 review of 22 fetuses)
+| Finding | Share |
+| Small nose | 55% |
+| Stippling | 41% |
+| Extra fluid | 32% |
+| Short long bones | 23% |
+| Narrow spinal canal | 23% |
+| Large brain ventricles | 18% |
+| Short fingers | 9% |
+A few pregnancies ended in stillbirth, and a few babies had bleeding in the brain. Severe cases are more likely to be published, so do not use this as the outlook for a typical boy.
+## X
+### Worked example: healthy sons count
+A woman’s sister has a boy with an ARSL variant. Their mother is a proven carrier. The woman has two healthy sons. She has not been tested.
+- Carrier: 1/2 × (1/2 × 1/2) = 1/8.
+- Not a carrier: 1/2 × 1 = 1/2.
+- Chance that she is a carrier = 1/8 ÷ 5/8 = 1 in 5.
+- Chance that her next son is affected = 1/5 × 1/2 = 1 in 10.
+A gene test gives a clear answer.
+### Recurrence
+| Setting | Chance |
+| Mother carries the variant | 1 in 2 for a son; 1 in 2 daughters are carriers |
+| Affected man | All daughters carry it; no son has it |
+| Mother does not carry it | Low; mosaicism possible |
+| Cause was illness or a drug | Depends on whether it happens again. It can be prevented |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-warfarin-embryopathy">Warfarin embryopathy</a> | Exposure; can affect girls |
+| <a href="#ref-conradi-hunermann-syndrome">Conradi-Hünermann syndrome</a> | Girl, scaly skin in lines, uneven limbs, cataract |
+| <a href="#ref-rhizomelic-chondrodysplasia-punctata">Rhizomelic type</a> | Short upper arms, cataract, severe delay |
+| Keutel syndrome (MGP) | Cartilage of ears and airways hardens; recessive |
+| <a href="#ref-zellweger-spectrum-disorder">Zellweger spectrum</a> | Floppy, fits, liver; stippled kneecap |
+| <a href="#ref-down-syndrome">Trisomy 21 or 18</a> | Other signs |
+| <a href="#ref-smith-lemli-opitz-syndrome">Smith-Lemli-Opitz syndrome</a> | Joined toes, low cholesterol |
+## N
+- Most boys have a normal life span. The face and height improve with growth.
+- Learning is usually normal. Delay is more common with a larger deletion.
+- A few have severe airway narrowing or a compressed cord in the first years.
+- Hearing loss can be of either type.
+## M
+| Problem | Action |
+| Nose and airway | ENT; nasal stents and oxygen if needed |
+| Neck | Imaging at diagnosis and before anaesthetic; repeat until growth ends |
+| Unstable neck | Collar or fusion by a spinal team; no contact sport |
+| Hearing | At birth, then as needed |
+| Clotting | Vitamin K if low; treat the mother’s cause |
+| Face | Surgery in the teens for some |
+## G
+- “The tips of the growing bones have small dots of calcium. They fade. We need to look at the neck and the airway.”
+- Ask the mother about illness and drugs without blame.
+- A new diagnosis of lupus may start here. Refer her to rheumatology.
+- Test boys on the mother’s side early, because of the neck.
+- Carrier women are usually well.
+## P
+- Flat face and stippling: think of ARSL, and test the mother’s antibodies and vitamin K status.
+- Women with bowel surgery or severe vomiting need nutrition checks, including vitamin K.
+- Anti-Ro antibodies also bring a risk of heart block in the baby. Arrange heart checks.
+- Known variant: CVS, amniocentesis or PGT.
+## Q
+? Which gene causes this, and how is it inherited?
+= ARSL (once ARSE), X-linked recessive.
+? Name three causes in the mother.
+= Warfarin, low vitamin K and autoimmune disease.
+? Why X-ray early?
+= The stippling fades by 2 to 3 years.
+? What must you image before an anaesthetic?
+= The neck.
+? A boy also has scaly skin and no sense of smell. What do you suspect?
+= A larger deletion of Xp22.3.
+## W
+- Breathing pauses, new stiffness or weakness: emergency MRI of the neck.
+- Blue spells with feeds: airway team.
+- Bleeding or a long PT: give vitamin K and look for the cause.
+- Mother with positive anti-Ro: fetal heart checks in the next pregnancy.
+## S
+Contact, Restricted Growth Association, Lupus UK if relevant.
+## R
+- [Matos-Miranda 2013: 29 boys](https://doi.org/10.1038/gim.2013.13)
+- [Nino 2008: causes in the mother](https://doi.org/10.1002/ajmg.a.32159)
+- [Broeren 2024: scan findings](https://doi.org/10.1002/pd.6649)
+- [Maddaluno 2026: what ARSL does](https://doi.org/10.1016/j.jbc.2026.113111)
+- [GeneReviews: X-linked chondrodysplasia punctata 1, updated 2026](https://www.ncbi.nlm.nih.gov/books/NBK1544/)
+
+@conradi-hunermann-syndrome
+## K
+- A girl with scaly skin in lines and swirls, uneven limb lengths, and cataract in part of one eye.
+- EBP at Xp11.23. X-linked dominant. Usually lethal in males early in pregnancy.
+- Also called CDPX2.
+- The patchwork comes from X-inactivation. Each sign is patchy and uneven.
+- Mothers may be so mild that they are found only after an affected child.
+- Diagnosis: sterols in blood, plus EBP testing.
+## B
+About 1 in 100,000 to 400,000. At least 95% of affected people born alive are female.
+## T
+| Point | Detail |
+| Gene | EBP, a step in making cholesterol |
+| Build-up | 8(9)-cholestenol and 8-dehydrocholesterol |
+| New variants | About 60% of girls |
+| Males | Mosaic, or 47,XXY. Mild variants give a separate condition with learning disability |
+### Other sterol conditions
+| Condition | Gene | Pattern |
+| Conradi-Hünermann | EBP | Both sides, patchy |
+| CHILD syndrome | NSDHL | One side of the body, sharp midline |
+| <a href="#ref-smith-lemli-opitz-syndrome">Smith-Lemli-Opitz</a> | DHCR7 | Recessive; joined toes, delay |
+| Greenberg dysplasia | LBR | Recessive, lethal, “moth-eaten” bones |
+### Biology
+In each cell of a girl, one X is switched off. Patches of skin and bone that use the changed X cannot finish cholesterol. They have too little of it, and too much of the step before. Bone cells also need cholesterol to make hedgehog growth signals work. Over time, healthy cells take over in the skin. This is why the scale clears in the first year.
+## H
+- Skin at birth: red, thick scale, in lines or swirls.
+- When did it clear, and what was left behind?
+- Limb length, spine curve, shoe raises.
+- Eyes: squint, white pupil, poor sight on one side.
+- Hearing. Kidney swelling on scan.
+- Mother and grandmother: patchy hair loss, coarse hair, short stature, dry patches, cataract, miscarriages, more daughters than sons.
+## E
+| Look at | Find |
+| Skin, newborn | Red with feathery scale along Blaschko lines |
+| Skin, later | Swirls of small pits, like orange peel, mostly on arms; pale or dark lines |
+| Hair | Coarse, with bald scarred patches |
+| Eyebrows and lashes | Patchy |
+| Limbs | One side shorter, more at the upper part |
+| Spine | Curve, often early |
+| Eyes | Cataract in one segment, small eye |
+| Face | Flat nose bridge, bulging brow, uneven |
+| Hands | Extra finger in a few |
+How to find the pits: use side light on the back of the forearm and look for swirls of tiny dents with few hairs. Look at the mother’s arms too.
+## I
+- X-ray before 1 year. Dots are uneven: spine, hips, heels, ribs and windpipe.
+- Plasma sterols. This is a special test (GC-MS). A routine cholesterol is normal and does not help.
+- R104. EBP is also on the R166 panel for thick skin of palms and soles, and on R27. It is not on the congenital ichthyosis panel that we checked.
+- Tell the laboratory that this may be mosaic if the patient is male.
+- Eye examination in the first weeks.
+- Kidney scan, hearing test, spine X-ray.
+- Examine and test both parents.
+## V
+### Severe disease before birth (2015)
+Nine girls were found on scan, at an average of 22 weeks.
+| Finding | Girls |
+| Short long bones | 8 of 9 |
+| Stippled ends | 7 of 9 on scan; 9 of 9 after birth or loss |
+| Bent long bones | 5 of 9 |
+| Uneven spine | 5 of 9 |
+| Scaly skin | 8 of 9 |
+| New variant | Most. Two had an affected mother, and one came from a parent with mosaicism in eggs or sperm |
+In one family, a mildly affected mother had skewed X-inactivation, and the severely affected fetus had a random pattern. This fits the idea that chance decides severity. But samples from different skin sites of one fetus gave different results. So an X-inactivation test on blood does not predict outcome.
+These were chosen because they were severe on scan. Most girls have milder disease.
+### Fathers can carry it
+GeneReviews (2026) notes that a father with no signs may have the variant in some of his sperm. So a “new” variant does not mean zero risk.
+### Adults diagnosed late
+Reports describe women first diagnosed as adults. In one report the skin looked like plaque <a href="#ref-psoriasis">psoriasis</a>. So look at old scars, pits and hair when scaly lines are called psoriasis.
+## X
+### Worked example: an affected mother
+Four outcomes are equally likely at conception: affected girl, clear girl, clear boy, affected boy. Affected boys are usually lost.
+- At birth: affected girl 1/3, clear girl 1/3, clear boy 1/3.
+- If a scan or blood test shows a girl: the chance that she is affected is 1 in 2, and not 1 in 3.
+- If it shows a boy who is growing well: very likely to be clear.
+### Recurrence
+| Setting | Chance |
+| Affected mother | 1 in 2 at conception; 1 in 3 at birth |
+| Parents tested and clear | About 1% or a little more, for mosaicism |
+| Affected man with mosaicism | Up to all daughters; depends on the share of sperm |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-incontinentia-pigmenti">Incontinentia pigmenti</a> | Blisters first, then warty lines; cone teeth |
+| CHILD syndrome | One side only |
+| <a href="#ref-chondrodysplasia-punctata-brachytelephalangic">Brachytelephalangic type</a> | Boy; even, no skin signs |
+| <a href="#ref-rhizomelic-chondrodysplasia-punctata">Rhizomelic type</a> | Same on both sides, severe delay |
+| <a href="#ref-warfarin-embryopathy">Warfarin embryopathy</a> | Drug history, even |
+| <a href="#ref-autosomal-recessive-congenital-ichthyosis">Recessive ichthyosis</a> | Whole body, no bone signs |
+| Goltz syndrome (PORCN) | Thin skin with fat bulging, split hand |
+## N
+- Skin clears in months. Pits and hair loss stay.
+- Cataract is found in about two thirds.
+- Spine curves can be severe and early, and may need surgery in childhood.
+- Learning and life span are usually normal in girls.
+- The first weeks are the riskiest: heat and water loss, infection, small chest.
+## M
+| Problem | Action |
+| Newborn skin | Emollients, warmth, fluids, infection watch |
+| Sun and heat | Avoid overheating; oily emollient can burn in the sun |
+| Eyes | Urgent review; early surgery and patching if sight is blocked |
+| Spine and legs | Orthopaedic review every 6 to 12 months in growth |
+| Hearing, kidneys | Test at diagnosis |
+| Hair | Wig service, camouflage, support |
+No drug or cholesterol supplement has been proven to help.
+## G
+- “Each patch of skin and bone follows one of two instructions. This is why one side can differ from the other.”
+- Look at the mother’s skin and hair before you say that it is new.
+- Explain losses of boys if the mother is affected. She may have grieved without a reason.
+- Severity in the next child cannot be predicted.
+- Think about how the child feels about hair loss, and offer psychology.
+## P
+- Scan: uneven short or bent limbs with stippling in a girl.
+- Known variant: CVS, amniocentesis or PGT. A result tells you the genotype, and not the severity.
+- Affected woman: anaesthetic review for spine and height.
+## Q
+? Which gene, and what does it do?
+= EBP, a step in making cholesterol.
+? Why are the signs patchy?
+= X-inactivation.
+? An affected mother is carrying a girl. What is the risk?
+= 1 in 2.
+? Which test shows the block?
+= Plasma sterols by GC-MS.
+? How does CHILD syndrome differ?
+= NSDHL gene, and one side of the body.
+## W
+- Newborn with red scaly skin: warm, protect, watch sodium and infection.
+- White pupil: eye clinic within days.
+- Fast spinal curve or breathing trouble: urgent spinal review.
+## S
+Ichthyosis Support Group, Contact, Changing Faces, RNIB.
+## R
+- [Lefebvre 2015: nine girls found before birth](https://doi.org/10.1002/pd.4591)
+- [Cañueto 2014: the sterol pathway](https://doi.org/10.1016/j.bbalip.2013.09.002)
+- [Posey 2015: diagnosis in an adult](https://doi.org/10.1002/ajmg.a.36899)
+- [GeneReviews: EBP disease, updated 2026](https://www.ncbi.nlm.nih.gov/books/NBK55062/)
+
+@type-ii-and-xi-collagen-disorders
+## K
+- Type II collagen is found in cartilage, the gel of the eye and the inner ear. Think bones, eyes, ears and palate.
+- COL2A1 is the main gene. One gene gives a range from death at birth to early hip arthritis.
+- Rule: a glycine swap gives short-trunk dwarfism. A stop variant gives <a href="#ref-stickler-syndrome">Stickler syndrome</a>.
+- Two urgent risks: an unstable neck and retinal detachment.
+- COL11A2 is not used in the eye, so sight is spared.
+- Learning is normal.
+## B
+Spondyloepiphyseal dysplasia congenita (SEDC) is seen in about 1 in 100,000. Stickler syndrome is the most common, at about 1 in 7,500 to 9,000.
+## T
+### The range of COL2A1
+| Condition | Usual variant | Picture |
+| Achondrogenesis type 2, hypochondrogenesis | Glycine swap | Lethal around birth |
+| SEDC | Glycine swap | Short trunk, neck and eye risk |
+| Strudwick type | Glycine swap | As SEDC, with patchy metaphyses |
+| Kniest dysplasia | Splice change; exon skipped | Stiff, large joints; “Swiss cheese” cartilage |
+| Stickler type 1 | Stop or frameshift | Eyes, palate, joints; normal height |
+| Early arthritis, Czech dysplasia | p.Arg275Cys and others | Near-normal height; short toes in Czech type |
+| Hip bone loss (Legg-Calvé-Perthes-like) | Some glycine swaps | Hips only |
+### The type XI genes
+| Gene | Dominant | Recessive |
+| COL11A1 | Stickler type 2, Marshall syndrome | Fibrochondrogenesis |
+| COL11A2 | Stickler without eye disease, deafness only | OSMED: big joints, deafness |
+### Biology
+Three chains wind into a tight rope. Every third unit must be glycine, the smallest, to fit in the middle. A larger unit there spoils the whole rope, and two or three chains are wasted. This is a dominant-negative effect. A stop variant makes no chain at all. Half the amount of normal rope is left, and this gives a milder result.
+## H
+- Length at birth. Cleft or small jaw. Breathing.
+- When did the child walk? Tired legs, falls, tingling, bladder change.
+- Glasses: how strong, and how early? Flashes, floaters, loss of sight.
+- Hearing, glue ear.
+- Hip or knee pain, joint replacement before 50.
+- Relatives: detachment, cleft, short stature, early arthritis.
+## E
+| Look at | Find |
+| Shape | Short trunk and neck, barrel chest |
+| Hands and feet | Near-normal size in SEDC. Knobbly and stiff in Kniest |
+| Face | Flat midface, wide-set prominent eyes |
+| Palate | Cleft, or split uvula |
+| Walk | Waddle |
+| Legs | Knock knees or bow legs, club foot |
+| Nerves | Brisk reflexes, clonus, weak grip |
+How to tell short trunk from short limbs: measure sitting height and arm span. A short trunk gives a low sitting height, and the arms look long for the body.
+## I
+- X-rays: pear-shaped vertebrae at birth and flat later. Pubic bones and hips harden late.
+- A 2026 paper describes a “flying dove” outline of the pelvis in SEDC. It is a new sign and needs more testing.
+- Neck: flexion and extension X-rays, and MRI if they are not clear.
+- R104 for short stature. R45 for Stickler. R21 before birth.
+- Eye examination by a retinal team that knows the condition.
+- Hearing test. Sleep study if snoring.
+## V
+### Type of variant and type of disease (Japan, 2005)
+Variants were found in 41 of 56 families.
+| Variant | Result |
+| 23 missense or in-frame, in the helix | All in the SEDC range |
+| Glycine to serine | Mixed: mild and severe zones along the gene |
+| Glycine to anything else | Always more severe |
+| 9 stop or splice | All Stickler or Kniest |
+| 6 at the end of the gene | Unusual bone types; eye signs but not ear or palate signs |
+### Neck fusion in children with SEDC (US, 2017)
+Twenty children had surgery at an average age of 6. All 15 with metalwork healed solidly. Three of 5 without it did not. Two of the 3 with weakness before surgery recovered. This is one expert centre, and only children who needed surgery were studied.
+### Eyes in Kniest dysplasia (UK, 2015)
+Eight people were studied, and 7 had an eye examination. Six had high short sight, and all 7 had abnormal eye gel. One lost the retina in both eyes in his 20s. The Cambridge team advises regular eye checks in all COL2A1 conditions.
+### Eyes in Stickler syndrome (US, 2026)
+Lattice change (thin retina) was seen in 50% of 32 people with COL2A1 and 8% of 13 with COL11A1. The COL2A1 group was older, which may explain part of the gap.
+### Mosaicism
+A 2026 report describes a child with one side much shorter. A variant known to be lethal was present in only some cells. A mildly short parent may carry a severe variant in the same way.
+## X
+### Worked example: where does “a few percent” come from?
+Example figures. A child has SEDC, and both parents are of normal height and test clear in blood.
+- Say 5% of such parents have hidden mosaicism.
+- Say an average of 30% of their eggs or sperm carry it.
+- Recurrence = 0.05 × 0.3 = 1.5%.
+If two children are affected, mosaicism is proven. Then use the share itself, up to 50%.
+### Recurrence
+| Setting | Chance |
+| Affected parent | 1 in 2 |
+| Both parents have different dominant bone conditions | 1 in 4 for both. This can be severe or lethal |
+| New variant | About 1 to 5% |
+| Recessive type XI | 1 in 4 |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-mucopolysaccharidoses">Morquio syndrome (MPS IV)</a> | Loose wrists, cloudy corneas, normal at birth |
+| Pseudoachondroplasia (COMP) | Normal face and eyes, loose joints, normal at birth |
+| TRPV4 disorders | Long trunk that shortens; nerve weakness |
+| X-linked SED (TRAPPC2) | Boys, from about 8; no eye disease |
+| Multiple epiphyseal dysplasia | Limbs more than spine |
+| <a href="#ref-achondroplasia">Achondroplasia</a> | Limbs short, trunk normal |
+| <a href="#ref-larsen-syndrome-flnb">Larsen syndrome</a> | Dislocations, broad thumbs |
+## N
+- SEDC: adult height about 90 to 130 cm. Hip replacement is common in early adult life.
+- Kniest: stiff joints and pain, high detachment risk.
+- Life span is normal if the neck and airway are safe.
+## M
+| Risk | Plan |
+| Neck | Check by age 2 to 3, before any anaesthetic, and with any new sign. Fuse if unstable |
+| Retina | Yearly review; discuss preventive treatment at a specialist centre |
+| Airway | Difficult intubation; soft windpipe in Kniest |
+| Hips, knees | Skeletal dysplasia surgeon |
+| Hearing and cleft | As usual |
+| Life | School seating, driving, benefits, clothing |
+Growth drugs for <a href="#ref-achondroplasia">achondroplasia</a> act on another pathway. We found no approval for COL2A1 disease when we checked.
+## G
+- “Collagen is a rope made of three strands. One wrong strand weakens the rope.”
+- Teach the signs of detachment: flashes, new floaters, or a curtain over sight.
+- Ask couples who both have a skeletal condition about plans early.
+- Use the words that the person prefers: “short stature”, “dwarfism” or “person of restricted growth”.
+## P
+- Lethal types: very short limbs and trunk, swelling, small chest from 12 to 16 weeks.
+- FGFR3 testing is normal. Go to R21.
+- Affected mother: caesarean, planned anaesthetic, breathing tests.
+## Q
+? Which change gives Stickler, and which gives SEDC?
+= A stop or frameshift gives Stickler. A glycine swap gives SEDC.
+? Why is glycine so important?
+= It is the only unit small enough for the middle of the triple helix.
+? Which gene spares the eye?
+= COL11A2.
+? Name two checks before an anaesthetic.
+= Neck stability and airway.
+? What are the warning signs of retinal detachment?
+= Flashes, floaters and a curtain over sight.
+## W
+- Flashes, floaters or a curtain: same-day eye casualty.
+- New weakness, clumsy hands, bladder change: emergency MRI of the neck.
+- Newborn with small jaw and cleft: airway first.
+## S
+Little People UK, Restricted Growth Association, Stickler Syndrome UK, RNIB.
+## R
+- [Nishimura 2005: variants and disease types](https://doi.org/10.1002/humu.20179)
+- [Serhan Er 2017: neck fusion in 20 children](https://doi.org/10.1097/BPO.0000000000000702)
+- [Sergouniotis 2015: eyes in Kniest dysplasia](https://doi.org/10.1038/eye.2014.334)
+- [MacLachlan 2026: eyes in Stickler syndrome](https://doi.org/10.1002/ajmg.a.70244)
+- [Yilmaz 2026: mosaicism](https://doi.org/10.1007/s00223-026-01599-3)
+- [Kenis 2026: a new pelvic sign](https://doi.org/10.3390/diagnostics16193094)
+- [GeneReviews: type II collagen disorders](https://www.ncbi.nlm.nih.gov/books/NBK540447/)
+
+@filamin-a-bone-disorders
+## K
+- One gene, FLNA at Xq28, and two opposite effects.
+- Gain of function: the bone group (otopalatodigital spectrum).
+- Loss of function: <a href="#ref-periventricular-nodular-heterotopia">periventricular heterotopia</a>, with heart valve, vessel, lung and bowel disease.
+- Bone clues: heavy brow ridge, wide-set eyes, deafness, cleft palate, broad short thumbs and big toes.
+- About half of frontometaphyseal dysplasia is not FLNA. Look at MAP3K7, which is dominant. This changes the family risk.
+- Difficult airway: warn the anaesthetist.
+## B
+Each type is rare, at well under 1 in 100,000. Good counts are lacking.
+## T
+| Condition | Males | Females |
+| Otopalatodigital type 1 (OPD1) | Mild to moderate; normal life span | Same or milder |
+| Otopalatodigital type 2 (OPD2) | Severe; most die in the first year | Mild |
+| Frontometaphyseal dysplasia (FMD) | Heavy brow, stiff joints, scoliosis | Milder |
+| Melnick-Needles syndrome | Die before or soon after birth | Moderate to severe |
+| Terminal osseous dysplasia | Not seen alive | Finger lumps, skin marks, short hand bones |
+### Dominant look-alikes
+| Gene | Condition |
+| MAP3K7 | FMD type 2; also cardiospondylocarpofacial syndrome |
+| TAB2 | A few people with FMD; also heart defects |
+### Biology
+Filamin A is a flexible link. It ties the actin skeleton of the cell to its surface, and passes on signals such as TGF-beta. Bone-type variants keep the protein, but change how it binds or bends. They cluster in certain parts. Stop variants remove it. So the type and place of a variant matter more than the gene name on the report.
+## H
+- Hearing: when did it start? Any ear surgery?
+- Cleft, feeding, breathing, sleep apnoea.
+- Bowels and bladder: constipation, blocked kidneys.
+- Stiff fingers, wrists or elbows that get worse.
+- Boys lost before or after birth on the mother’s side.
+- Mother: facial shape, short stature, deafness, small chest.
+- Fits or an abnormal heart valve suggest the loss-of-function type.
+## E
+| Look at | Find |
+| Brow | A bony shelf above the eyes |
+| Eyes | Wide-set, slant down |
+| Nose and jaw | Broad root; small jaw |
+| Teeth | Few or late |
+| Thumbs and big toes | Short and broad, with a gap (“tree-frog feet” in OPD1) |
+| Fingers | Overlap, bent or stiff |
+| Joints | Cannot straighten elbows, wrists or knees |
+| Chest | Narrow |
+| Scars | Raised scars (keloid) suggest MAP3K7 |
+How to see the brow ridge: look at the forehead from the side and from above. The ridge stands out like a shelf, and there is a dip above it.
+## I
+- X-ray survey: dense skull base, wavy ribs, bowed long bones, wide shafts, fused wrist bones.
+- R104. Its panel includes FLNA and MAP3K7, but not TAB2, which is on R27 and R21. R21 before birth.
+- Hearing test, kidney scan, echocardiogram.
+- Airway review and sleep study.
+- Neck X-ray in FMD, for fused bones.
+- Bone density in FMD.
+- MRI of the brain if fits, or if the variant looks like loss of function.
+## V
+### FLNA or MAP3K7? (2017, 20 people with the dominant form)
+| Feature | X-linked (FLNA) | Dominant (MAP3K7, TAB2) |
+| Share of FMD | About 50% | Most of the rest |
+| Deafness, scoliosis, fused neck, cleft | Seen | More likely |
+| Keloid scars | Not reported | Seen |
+| Feet that turn out | Not reported | Seen |
+| Learning disability | Not reported | A few |
+Fifteen of the 20 had the same MAP3K7 variant (c.1454C>T). These are comparisons across papers, and the groups are small.
+### Before birth (France, 2016)
+Eleven fetuses or newborns looked like the severe end of the spectrum. An FLNA variant was found in under half (44%). The authors could not separate the types by looks. So give family risks only when the gene is known.
+## X
+### Worked example: a man with FMD wants children
+Before testing, the chance is about 50% FLNA and 50% dominant.
+| Child | If FLNA | If dominant | Overall |
+| Son | 0 | 1/2 | 0.5 × 0 + 0.5 × 0.5 = 25% |
+| Daughter | All inherit it; often milder | 1/2 | 0.5 × 1 + 0.5 × 0.5 = 75% |
+The true risk for a son is 0 or 1 in 2, and never 25%. So test before you counsel.
+### Affected mother
+| Condition | Risk |
+| OPD1, OPD2, FMD | 1 in 2 to pass it on; sons more severe in OPD2 and FMD |
+| Melnick-Needles | At birth: 1/3 affected girls, 1/3 clear girls, 1/3 clear boys |
+| Dominant FMD | 1 in 2, sons and daughters alike |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-larsen-syndrome-flnb">Larsen syndrome (FLNB)</a> | Large joint dislocations, dominant |
+| Craniometaphyseal dysplasia (ANKH) | Thick face bones, normal joints |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Heart, low calcium |
+| Antley-Bixler syndrome | Joined elbows, skull fusion |
+| <a href="#ref-edwards-syndrome">Trisomy 18</a> | Overlapping fingers, heart |
+| <a href="#ref-campomelic-dysplasia">Campomelic dysplasia</a> | Small shoulder blades |
+| <a href="#ref-arthrogryposis">Arthrogryposis</a> | Stiff from birth, normal bones |
+## N
+- OPD1: normal life span. Hearing is the main issue.
+- OPD2: small lungs. Boys who live past 1 year usually have delay and need breathing support.
+- FMD: contractures and scoliosis get worse. The windpipe below the voice box can narrow.
+- Melnick-Needles: wide range. Some women are diagnosed as adults, and others need breathing support.
+## M
+| Need | Plan |
+| Hearing | Aids first. Ear surgery is often difficult in this group |
+| Airway | Difficult intubation; narrow windpipe; small tubes ready |
+| Sleep | Sleep study; pressure support at night |
+| Spine | Yearly review; brace or surgery |
+| Kidneys | Relieve any block |
+| Hands | Therapy; surgery for function |
+| Teeth | From 6 months old, twice a year |
+| Head shape | Watch for early skull fusion in babies |
+## G
+- “The same gene can do two opposite things. Which one depends on the exact change.”
+- Ask about lost boys with care. They may never have been explained.
+- Offer testing to at-risk women in the family.
+- Send the exact variant to the MRI, heart and genetics teams. A few variants give a mixture of both effects.
+## P
+- OPD2 or Melnick-Needles in a boy: small chest, bent limbs, bowel outside the abdomen, blocked kidneys.
+- Known variant: CVS or PGT. Fetal sex is useful information, but does not replace the test.
+- Affected women: chest function tests and anaesthetic review.
+## Q
+? What is the difference between gain and loss of function in FLNA?
+= Gain gives bone disease. Loss gives heterotopia with heart and vessel disease.
+? Which second gene causes FMD?
+= MAP3K7, dominant.
+? Which condition is lethal in boys before or around birth?
+= Melnick-Needles syndrome.
+? What should the anaesthetist know?
+= Difficult airway and narrowing below the voice box.
+? Which skin sign suggests MAP3K7?
+= Keloid scars.
+## W
+- Noisy breathing or apnoea: ENT and sleep team now.
+- Planned surgery: anaesthetic review weeks ahead.
+- Vomiting with a swollen belly, or no urine: look for a block.
+- Fits in a woman with an FLNA variant: MRI of the brain, and echocardiogram.
+## S
+Contact, Unique, National Deaf Children’s Society.
+## R
+- [Wade 2017: the dominant form](https://doi.org/10.1002/ajmg.a.38267)
+- [Naudion 2016: before birth](https://doi.org/10.1111/cge.12679)
+- [Robertson 2006: FMD and FLNA](https://doi.org/10.1002/ajmg.a.31322)
+- [GeneReviews: FLNA bone disorders, updated 2025](https://www.ncbi.nlm.nih.gov/books/NBK1393/)
+
+@larsen-syndrome-flnb
+## K
+- Born with dislocated hips, knees or elbows, club feet, a flat face and broad thumbs.
+- FLNB at 3p14. Missense or small in-frame change. Autosomal dominant.
+- The neck can kill. Image it in the first weeks.
+- Extra small bones in the wrist and ankle are the best X-ray clue.
+- Loss of both copies causes a different condition: spondylocarpotarsal synostosis.
+- Recessive look-alikes (CHST3, B4GALT7, GZF1) change the risk from low to 1 in 4.
+## B
+About 1 in 100,000 births.
+## T
+### The FLNB family
+| Condition | Variant | Picture |
+| Isolated club foot | One copy, some families | Mild |
+| Larsen syndrome | One copy, missense or in-frame | Dislocations, neck |
+| Atelosteogenesis type 3 | One copy | Severe; may live with breathing support |
+| Atelosteogenesis type 1, boomerang dysplasia | One copy, new | Lethal at birth |
+| Spondylocarpotarsal synostosis | Both copies lost | Fused spine and wrist bones, short trunk |
+Mild and severe forms can occur in one family. This is often due to mosaicism in the parent.
+### Biology
+Filamin B links the cell skeleton to its surface in cartilage cells. In the spine and limbs it helps joints to form as gaps. Changed protein harms this process. Missing protein lets bones fuse. The variants that cause Larsen syndrome cluster in the actin-binding part and in repeats 13 to 17.
+## H
+- Were the knees bent backwards at birth?
+- Breathing: noise, blue spells, soft windpipe.
+- Weak or stiff limbs, late walking, or loss of walking.
+- Hearing, cleft.
+- Family: club foot, loose joints, short stature, neck surgery.
+- Are the parents related? Is there a link to Réunion Island?
+## E
+| Look at | Find |
+| Face | Flat, wide-set eyes, low nose bridge, bulging brow (“dish face”) |
+| Knees | Bent the wrong way, or out of joint |
+| Hips, elbows | Dislocated; elbows may not straighten |
+| Fingers | Long, tube-like, with broad flat ends. Thumb tip like a spatula |
+| Feet | Club foot |
+| Neck and spine | Forward curve in the neck; scoliosis |
+| Palate | Cleft |
+| Nerves | Reflexes, clonus, power |
+How to examine a baby’s neck: do not bend it. Look from the side with the baby lying flat. Support the head at all times until you have seen the X-ray.
+## I
+- Side X-ray of the neck in the first days. Then MRI if there is a curve, slip or nerve sign.
+- Hands and feet: extra wrist bones; two centres in the heel bone.
+- R104 includes FLNB and CHST3. R27 or R21 are alternatives.
+- Hearing test, airway check, echocardiogram.
+- Test both parents. Ask for deep reads if mosaicism is likely.
+## V
+### The main gene study (2007, 20 families)
+| Finding | Result |
+| Best clinical clues | Extra wrist and ankle bones; short broad finger ends, most of all the thumb |
+| Type of variant | All missense or small in-frame |
+| Most common variant | c.5071G>A, in 6 of 20 |
+Several UK centres took part. So a stop variant in one copy of FLNB does not explain Larsen syndrome.
+### Neck surgery (India, 2020)
+Ten children with symptoms had surgery between 1 and 16 years. Pain improved in 9. Median walking score improved by one grade, and five children were going back to school. This came after harm had begun. It supports early scans and early fusion.
+### Réunion Island form (France, 2026)
+Nine patients with B4GALT7 disease were reviewed, and care advice was written. It covers joints, neck, breathing, heart, eyes, growth and development. It is recessive, with severe short stature.
+### New in 2026
+- A review collected proven cases of spondylocarpotarsal synostosis. Short trunk, fused vertebrae in a row and fused wrist bones were nearly always present.
+- Three children with kidney disease (nephrotic syndrome) and no bone disease had two FLNB variants. This is a first report. Do not act on it alone.
+## X
+### Worked example: well parents, one affected child
+Example figures. Before testing, you think 80% FLNB (new or mosaic) and 20% a recessive look-alike.
+- FLNB: 0.8 × 0.03 = 0.024.
+- Recessive: 0.2 × 0.25 = 0.05.
+- Recurrence = 7.4%.
+After testing it is either about 3% or 25%. The test changes the advice for the next pregnancy.
+### Recurrence
+| Setting | Chance |
+| Affected parent | 1 in 2 |
+| Parent with mosaicism | Up to 1 in 2. The child may be more severe |
+| New variant | About 1 to 5% |
+| CHST3, B4GALT7, GZF1 | 1 in 4 |
+## D
+| Condition | Tells it apart |
+| CHST3 | Recessive; heart valves; normal finger ends |
+| B4GALT7 and other linker genes | Severe short stature, loose skin |
+| Desbuquois dysplasia (CANT1, XYLT1) | “Swedish key” hip X-ray, extra thumb bone |
+| GZF1 | High short sight, retinal detachment, glaucoma |
+| <a href="#ref-filamin-a-bone-disorders">Otopalatodigital syndrome</a> | Brow ridge, X-linked |
+| <a href="#ref-arthrogryposis">Arthrogryposis</a> | Stiff joints, no extra bones |
+| <a href="#ref-classical-ehlers-danlos-syndrome">Ehlers-Danlos syndromes</a> | Skin signs; hip dislocation at birth in the arthrochalasia type |
+| <a href="#ref-type-ii-and-xi-collagen-disorders">Type II collagen disorders</a> | Short trunk, eye disease |
+## N
+- Life span and learning are normal in most, once the neck is safe.
+- Neck curve is seen in up to about half. A severe curve can paralyse or kill, sometimes in infancy.
+- Joint pain and early arthritis are common.
+- Soft windpipe improves with age.
+## M
+| Problem | Plan |
+| Neck | Early fusion if curved and unstable, before nerve damage |
+| Knees | Serial casts from birth; surgery later |
+| Hips | Often need open surgery |
+| Feet | Casts; relapse is common |
+| Airway | Soft windpipe; plan every anaesthetic; no neck stretch |
+| Hearing, palate | Yearly test; cleft team |
+| Spine | Yearly review |
+## G
+- “The joints formed out of place. The neck is the part that we must protect.”
+- Teach parents how to lift and hold: one hand under the head and shoulders.
+- Give a car seat and handling plan before discharge.
+- Look at the thumbs, height and feet of both parents.
+- Tell teachers about sport: no contact sport or gymnastics if the neck is affected.
+- Explain to the wider family that club foot alone can be the only sign in a relative. It is worth looking at hands and feet before you call a variant new.
+## P
+- Scan: knees bent backwards, club feet, flat face.
+- Stretched legs can cause a breech birth. Plan with obstetrics.
+- Handle the neck with care at birth.
+- R21 in pregnancy if there is no known variant.
+## Q
+? Which X-ray must be done in the first days?
+= Side view of the neck.
+? What are the best clues to an FLNB variant?
+= Extra wrist and ankle bones, and broad flat finger ends.
+? What happens if both copies of FLNB are lost?
+= Spondylocarpotarsal synostosis.
+? Name two recessive look-alikes.
+= CHST3 and B4GALT7 disease.
+? Why can a child be worse than the parent?
+= The parent may be mosaic.
+## W
+- Weakness, floppy limbs, breathing pauses, or loss of walking: emergency MRI of the neck.
+- Any anaesthetic without neck imaging: stop and image first.
+- Noisy breathing with blue spells: airway team.
+- High short sight in a child with dislocations: think of GZF1, and check the retina.
+## S
+STEPS, Contact, CLAPA, Restricted Growth Association.
+## R
+- [Bicknell 2007: 20 families](https://doi.org/10.1136/jmg.2006.043687)
+- [Singh 2020: neck surgery](https://doi.org/10.4103/jcvjs.JCVJS_164_20)
+- [Becquet 2026: Réunion Island form](https://doi.org/10.1016/j.ejmg.2026.105115)
+- [Yokoyama-Rebollar 2026: GZF1](https://doi.org/10.1002/ajmg.a.70207)
+- [Gobbetto 2026: spondylocarpotarsal synostosis](https://doi.org/10.3390/genes17091054)
+- [Gan 2026: FLNB and kidney disease](https://doi.org/10.1136/jmg-2025-111444)
+- [GeneReviews: FLNB disorders, updated 2025](https://www.ncbi.nlm.nih.gov/books/NBK2534/)
+
+@multiple-synostoses-and-nog-disorders
+## K
+- Stiff fingers since birth, with no skin creases over the joints. Then deafness in childhood.
+- NOG at 17q22. One copy lost. Autosomal dominant.
+- The deafness is conductive: the stapes, the last ear bone, is fixed. Surgery can help.
+- Often mistaken for otosclerosis or <a href="#ref-juvenile-arthritis-and-rare-childhood-rheumatic-disease">juvenile arthritis</a>.
+- Same gene, many names. Families vary within one name.
+- Fused neck bones matter. Image the spine once in childhood.
+## B
+Very rare. There is no reliable figure.
+## T
+### One gene, five names
+| Name | Main sign |
+| Proximal symphalangism | Stiff middle finger joints |
+| Multiple synostoses syndrome | Many fused joints, deafness, slim nose |
+| Tarsal-carpal coalition | Fused foot and wrist bones |
+| Stapes fixation with broad thumbs and toes | Deafness first, long sight |
+| Brachydactyly type B2 | Short finger ends, joined fingers |
+A practical name is “NOG-related symphalangism spectrum”.
+### Other genes
+| Gene | How it acts |
+| GDF5 | Gain of function: joint fusion. Loss: short fingers |
+| FGF9 | One copy; fused elbows and fingers |
+| GDF6 | Fused wrist, ankle and neck bones |
+All four are on the R104 panel.
+### Biology
+Bones form as one long rod, and joints form as gaps. BMP and GDF signals tell cells to become bone. Noggin mops up the extra signal at each gap. With half the noggin, the gap fills in. The mirror image is fibrodysplasia ossificans progressiva, where the receptor (ACVR1) is always on.
+## H
+- Could you ever make a tight fist? Can you bend the tips of your fingers?
+- Was arthritis ever suspected? Was there any swelling or morning stiffness? (There should be none.)
+- Hearing: age at start, aids, ear operations.
+- Foot pain with walking or sport; ankle sprains.
+- Neck or back stiffness, tingling, weak legs.
+- Strong glasses for long sight.
+- Relatives with “otosclerosis”, stiff fingers or flat rigid feet.
+## E
+| Look at | Find |
+| Fingers | Smooth skin with no creases over the middle joints |
+| Finger ends | Short, or tiny nails |
+| Thumbs and big toes | Broad |
+| Elbows | Cannot turn the palm up fully |
+| Feet | Flat, rigid, no side-to-side movement |
+| Nose | Slim, tube-shaped, small nostril wings |
+| Neck | Reduced movement |
+| Spine | Stiffness |
+How to check for lost creases: ask for a loose fist, and look at the back and front of each finger. A normal joint has skin folds. A joint that never moved has none. This means that it was stiff before birth.
+## I
+- X-rays of both hands and feet. In young children, the fused area is still cartilage and may look like a normal gap. Repeat later.
+- X-ray of elbows, and of the whole spine once in childhood.
+- Hearing test with bone conduction and stapes reflexes.
+- R104. NOG is not on the R67 hearing panel that we checked, so a normal R67 does not exclude it.
+- R27 is another route if there are other birth defects.
+- Array if there is delay, heart disease or other birth defects. This finds larger 17q22 deletions.
+- Eye test for long sight.
+## V
+### Long follow-up (Paris, 2021)
+| Finding in 14 people | Number |
+| Fused ankle or foot bones | 14 |
+| Fused wrist bones | 9 |
+| Fused elbows | 7 |
+| Fused vertebrae | 2 |
+| Hearing loss | 3 |
+| NOG variant proven | 3 |
+Follow-up averaged 19 years. Fusion went on in all adults seen. Feet caused the most trouble. The team advises against physiotherapy to loosen fused joints, as it does not work. It suggests at least one spine image in childhood. This was an orthopaedic clinic, so ear problems may be under-counted, and few people had a gene test.
+### Ear surgery
+| Study | Result |
+| Denmark, 2018 | Seven of 8 relatives had hearing loss on both sides. Three had stapes surgery. The benefit lasted from 18 months to 38 years |
+| US and Israel, 2021 | The gap to bridge in the ear was longer than in otosclerosis. Surgeons should have longer implants ready |
+These are small family studies. But they matter: tell the surgeon the diagnosis before the operation.
+### Is a whole-gene deletion worse?
+A family with a 555 kb deletion of NOG and one other gene was no worse than families with small variants (2021). Larger 17q22 deletions cause more severe syndromes, because other genes are lost.
+## X
+### Worked example: “just otosclerosis”?
+Example figures. A woman of 25 is listed for stapes surgery. Clinical otosclerosis affects 1 in 300 people. Say NOG conditions affect 1 in 500,000.
+- Odds of NOG against otosclerosis: 300 ÷ 500,000 = 0.0006.
+- She has stiff fingers with no creases. Say this is seen in 90% with NOG and 1 in 10,000 others: 9,000 times more likely.
+- New odds: 0.0006 × 9,000 = 5.4 to 1, or about 84%.
+One look at the hands turned a very unlikely diagnosis into the likely one.
+### Recurrence
+| Setting | Chance |
+| Affected parent | 1 in 2 |
+| Severity in the child | Cannot be predicted |
+| Parents truly clear | Low |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-juvenile-arthritis-and-rare-childhood-rheumatic-disease">Juvenile arthritis</a> | Swelling, pain, starts after birth |
+| Otosclerosis | Adult onset, normal hands |
+| Camptodactyly with joint disease (PRG4) | Swollen joints, heart sac fluid |
+| <a href="#ref-klippel-feil-anomaly">Klippel-Feil anomaly</a> | Neck only; hands normal |
+| Spondylocarpotarsal synostosis (FLNB) | Short trunk; recessive |
+| Diastrophic dysplasia | Short limbs, hitchhiker thumb |
+| <a href="#ref-apert-syndrome">Apert syndrome</a> | Joined fingers, skull |
+| Fibrodysplasia ossificans progressiva | Short bent big toes, lumps after injury. No biopsy |
+## N
+- Fusion adds up through childhood and adult life.
+- Hands work better than X-rays suggest.
+- Foot pain is the main complaint in adults.
+- Learning and life span are normal.
+- A few develop cord pressure from fused or narrow spine.
+## M
+| Problem | Plan |
+| Hearing | Aids work well. Surgery by a team that knows the diagnosis |
+| Fingers | Surgery to make a stiff joint move rarely helps |
+| Feet | Shoes and insoles; planned fusion for pain |
+| Spine | Imaging once in childhood; surgeon if nerve signs |
+| Neck | Tell the anaesthetist |
+| Eyes | Glasses for long sight |
+| School and work | Pen grips, keyboards, exam time |
+## G
+- “The gaps that should become joints filled in before birth.”
+- Tell parents that stretching will not help, and may hurt.
+- Relatives with hearing loss should have their hands looked at.
+- Hearing loss can be treated. This is a good reason to test children early.
+- Explain that the name on an old letter may differ, but the gene is the same.
+## P
+- No special risk in pregnancy. Check neck and spine before a spinal block.
+- Prenatal testing is possible but rarely asked for.
+- Test the baby’s hearing at birth and again in early childhood, as loss can start later.
+## Q
+? What does noggin do?
+= It blocks bone signals where a joint should form.
+? What type of hearing loss is this?
+= Conductive, from a fixed stapes.
+? Which skin sign shows that a finger never bent?
+= No creases over the joint.
+? Which condition is the opposite, with the bone signal always on?
+= Fibrodysplasia ossificans progressiva (ACVR1).
+? What should the ear surgeon have ready?
+= Longer implants.
+## W
+- Weak legs, falls or bladder change: emergency MRI of the spine.
+- Stiff joints with short bent big toes: no biopsy and no injections. Think of ACVR1.
+- Sudden hearing loss or dizziness after ear surgery: same-day ENT.
+## S
+RNID, National Deaf Children’s Society, Contact.
+## R
+- [De Tienda 2021: 14 people over 19 years](https://doi.org/10.3233/PRM-200702)
+- [Westergaard-Nielsen 2018: ear surgery in one family](https://doi.org/10.1016/j.ijporl.2018.03.008)
+- [Carlson 2021: deletions and ear anatomy](https://doi.org/10.1097/MAO.0000000000003176)
+- [Pan 2020: review](https://doi.org/10.1002/ajmg.a.61583)
+- [Dobson 2022: FGF9](https://doi.org/10.1002/ajmg.a.62729)
+
+@multiple-osteochondromas
+## K
+- Many bony lumps with a cartilage cap, near the ends of long bones.
+- EXT1 (8q24) or EXT2 (11p11). Autosomal dominant. EXT1 tends to be worse.
+- Lumps stop growing when the child stops growing.
+- A lump that grows or hurts in an adult is cancer until proven otherwise.
+- Lifetime chondrosarcoma risk is about 4 to 5% in the larger studies (quoted range 2 to 10%).
+- Lumps in the spinal canal are uncommon but serious.
+- Test: R390.
+## B
+About 1 in 50,000. It is also called hereditary multiple exostoses.
+## T
+| Gene | Share | Notes |
+| EXT1 | About 60 to 70% | More lumps and deformity |
+| EXT2 | About 20 to 30% | Often milder |
+| Not found | About 10 to 15% | Often mosaic |
+### Deletions that include more genes
+| Condition | Genes | Extra signs |
+| Langer-Giedion syndrome | TRPS1 and EXT1, 8q24 | Sparse hair, pear-shaped nose, cone-shaped finger joints, delay |
+| Potocki-Shaffer syndrome | EXT2, ALX4 and PHF21A, 11p11.2 | Holes in the skull, delay, cataract |
+### Biology
+EXT1 and EXT2 work together to build heparan sulfate. These sugar chains hold growth signals in place around cartilage. In a growth plate cell that loses its second copy, signals spread too far. Cells at the edge then grow out sideways. This is the two-hit rule, as in tumour genes. The lump is a mix of cells with one and no working copies.
+## H
+- Age at first lump. How many now? Which hurt?
+- Pain that is new, wakes the person at night, or comes in one place.
+- Tingling, foot drop, cold hand, swollen leg.
+- Clicking, limited turning of the forearm, limp.
+- Leg weakness, bladder or bowel change.
+- Surgery so far.
+- Relatives with lumps, short stature or bone cancer.
+## E
+| Look at | Find |
+| Knees, ankles, shoulders, wrists | Hard, fixed, painless lumps |
+| Ribs and shoulder blade | Lumps; winged shoulder blade |
+| Forearm | Bowed, short ulna, hand turned outwards |
+| Legs | Knock knees, tilted ankles, unequal length |
+| Nerves | Foot lift (peroneal nerve at the knee) |
+| Pulses | Behind the knee |
+| Height | A little short |
+| Spine | Reflexes, power |
+| Hair, face, learning | Signs of a larger deletion |
+How to test the peroneal nerve: ask the person to walk on their heels. If one foot drops, the nerve may be stretched over a lump at the outer side of the knee.
+## I
+- X-ray shows the lump, with its marrow joined to the main bone.
+- R390: sequencing of EXT1 and EXT2, with a copy number test. It asks that the result will help care or advice.
+- Array if there is delay or unusual features.
+- MRI of a painful or growing lump. Measure the cartilage cap. Over 2 cm in an adult is worrying.
+- MRI of the spine at once for nerve signs.
+## V
+### What predicts severity? (529 people, two European centres, 2011)
+| Factor | Goes with |
+| EXT1 | More severe disease |
+| Male sex | More severe (about 2.4 times the odds) |
+| More than 20 sites | More severe (about 2.4 times the odds) |
+| EXT2, or no variant found | Milder disease |
+| Female sex | Milder disease |
+Cancer occurred in 5%. It did not go with the gene, sex, severity or number of lumps. An earlier French study of 42 families (2001) had linked cancer to EXT1. The larger study is better evidence. Do not tell people with EXT2 that they are safe.
+### Where and when does cancer occur? (review, 2018)
+Eighteen papers with 852 chondrosarcomas were pooled. The average risk was 4%. Three quarters occurred between 20 and 40 years. Just over half were in the pelvis or upper femur. The authors suggest that yearly MRI from 20 to 40 may be of value, but this comes from a model and not from a trial.
+### Lumps in the spine (US, 2021)
+Of 39 children scanned, 11 (28%) had a lump on the spine and 3 (8%) had one that pushed into the canal. Lumps on both the pelvis and ribs were found in most with spine lumps, but also in nearly all without them. So they do not help to choose whom to scan.
+### Does everyone need a screening scan?
+No. GeneReviews (2026) says that there is no agreed plan, and no study has shown a benefit from routine MRI in people with no symptoms. Some centres do one spine MRI in childhood. Follow your local sarcoma or bone unit.
+### Palovarotene did not work
+The MO-Ped trial gave this drug or placebo to children (2025 report). It was stopped early over fears about growth plates closing.
+| Point | Result |
+| Took part | 193 |
+| Had 12-month scans | 30 |
+| New lumps each year | No clear difference |
+| Volume of lumps | No clear difference |
+| Early closure of growth plates | None seen |
+The maker plans no more studies in this condition. It was short and small, so it cannot fully rule out a benefit.
+## X
+### Worked example: what would yearly MRI find?
+Example figures. Lifetime risk 4%. Three quarters fall between 20 and 40: 3% over 20 years, or about 0.15% a year.
+- Yearly scans needed to find one cancer: about 670.
+- If 5% of scans give a false alarm: about 33 false alarms for each cancer.
+- Chance that a positive scan is cancer: 0.15 ÷ (0.15 + 5) = about 3%.
+This is why teaching people the warning signs matters more than blanket scans.
+### Recurrence
+| Setting | Chance |
+| Affected parent | 1 in 2. About 95% of those with a variant have lumps |
+| New variant (about 10%) | Low; allow for mosaicism |
+| Parent with only one or two lumps | May be mosaic |
+## D
+| Condition | Tells it apart |
+| Single osteochondroma | One lump; common (1 to 2% of people); not inherited |
+| Metachondromatosis (PTPN11) | Lumps on fingers and toes that point to the joint and may vanish |
+| Ollier disease (IDH1, IDH2) | Lumps inside the bone, one-sided; not inherited |
+| Maffucci syndrome | As Ollier, with blood vessel lumps |
+| <a href="#ref-familial-adenomatous-polyposis">Osteomas in polyposis</a> | Skull and jaw |
+| <a href="#ref-pseudohypoparathyroidism-and-albright-osteodystrophy">GNAS disorders</a> | Bone in the skin, short hand bones |
+| Fibrodysplasia ossificans progressiva | Bone in muscle, bent big toes |
+## N
+- Half are diagnosed by about 3 to 5, and nearly all by 12.
+- Pain is common in adults, even without cancer.
+- Most have at least one operation.
+- Life span is normal for most.
+- Low-grade chondrosarcoma found early is often cured by surgery.
+## M
+| Problem | Plan |
+| Lump that hurts or presses | Remove with its whole cap |
+| Knees and ankles | Guided growth before growth ends |
+| Forearm | Hand unit; a new classification was agreed in 2026 |
+| Unequal legs | Growth plate surgery, timed |
+| Pain | Pain clinic; do not blame every pain on cancer |
+| Adult with growth or new pain | Urgent sarcoma referral |
+## G
+- “The lumps are harmless for nearly everyone. We want you to know the few signs that need a quick look.”
+- Give a written list of warning signs at the transition to adult care.
+- Photograph or record lumps at 18, so that later growth is clear.
+- Test children only if it helps. By 12, looking and feeling usually gives the answer.
+- Ask about looks, clothes and sport.
+## P
+- Large pelvic lumps can block birth. Scan or X-ray history should be known before labour.
+- A spinal lump matters for a spinal block.
+- Prenatal testing and PGT are possible, and some couples ask for it.
+## Q
+? Which sign in an adult needs urgent referral?
+= A lump that grows or becomes painful after growth has ended.
+? Which gene tends to be more severe?
+= EXT1.
+? What cap thickness is worrying in an adult?
+= Over 2 cm.
+? Sparse hair, delay and many lumps suggest what?
+= Langer-Giedion syndrome, 8q24 deletion.
+? Did palovarotene help in the trial?
+= No clear benefit; the trial was stopped early.
+## W
+- Weak legs, numb saddle area or bladder change: emergency MRI of the spine.
+- Adult with growth, new pain or a large pelvic mass: two-week sarcoma pathway.
+- Cold or swollen limb: vascular team now.
+- New foot drop: urgent surgery review.
+- Sudden chest pain or breathlessness with rib lumps: chest X-ray, as rare bleeding or lung collapse is reported.
+## S
+HME Support Group UK, Bone Cancer Research Trust, Sarcoma UK.
+## R
+- [Pedrini 2011: 529 people](https://doi.org/10.2106/JBJS.J.00949)
+- [Fei 2018: cancer review and screening model](https://doi.org/10.1016/j.jbo.2018.09.011)
+- [Wininger 2021: spine MRI](https://doi.org/10.1097/BPO.0000000000001749)
+- [Sangiorgi 2025: palovarotene trial](https://doi.org/10.1038/s41598-025-22554-6)
+- [Francannet 2001: French families](https://doi.org/10.1136/jmg.38.7.430)
+- [Vuillermin 2026: forearm classification](https://doi.org/10.2106/JBJS.25.01593)
+- [GeneReviews: multiple osteochondromas, updated 2026](https://www.ncbi.nlm.nih.gov/books/NBK1235/)
+
+@proteus-syndrome
+## K
+- Near normal at birth. Then uneven, distorting overgrowth from about 6 to 18 months.
+- One mosaic variant: AKT1 p.Glu17Lys (c.49G>A).
+- Not inherited. Blood tests are nearly always negative. Test affected tissue.
+- Main cause of death: clots in the lung.
+- Most people labelled “Proteus” in the past have <a href="#ref-pik3ca-overgrowth-spectrum">PIK3CA overgrowth</a> or <a href="#ref-pten-hamartoma-tumour-syndrome">PTEN disease</a>.
+- Best clue: deep, brain-like folds on the sole.
+## B
+Fewer than 1 in 1 million. A few hundred people are known in the world.
+## T
+### Three general rules (all needed)
+| Rule | Meaning |
+| Mosaic | Patchy, with normal areas between |
+| Sporadic | No relative affected |
+| Progressive | Gets worse with time |
+### Then points are added (2019 criteria)
+| Result | Name |
+| AKT1 variant found, and 10 points or more | Proteus syndrome |
+| No AKT1 variant, but 15 points or more | Proteus syndrome on clinical grounds |
+| AKT1 variant, and 2 to 9 points | AKT1-related overgrowth spectrum |
+High-scoring signs include the brain-like thickening of the sole or palm, bone overgrowth that distorts, and certain rare tumours. Some findings take points away, because they suggest another diagnosis.
+### Biology
+AKT1 is a switch in the PI3K growth pathway. PIK3CA sits above it, and PTEN is the brake. The variant locks the switch on. If every cell had it, the embryo would die. So it is only seen in a mosaic form. The time and place of the first change decide which parts grow.
+## H
+- When did the overgrowth start? Was the child normal at birth? Ask for photographs.
+- How fast is it changing?
+- Chest pain, breathlessness, calf pain, swelling.
+- Fits, learning.
+- Belly swelling or pain in girls (ovary); testis lump in boys.
+- Snoring, large tonsils.
+- Any operation planned, or an oestrogen pill?
+## E
+| Look at | Find |
+| Soles and palms | Firm, deep, brain-like folds |
+| Bones | One finger, limb or skull part much larger and out of shape |
+| Fat | Too much in some areas and very thin in others |
+| Skin | Dark, rough lines (epidermal naevus); flat vessel marks |
+| Spine | Curve from uneven vertebrae |
+| Face | Long and narrow in some |
+| Legs | Swelling, warmth, varicose veins |
+| Testes, belly | Lumps |
+How to tell the sole sign from normal creases: press and stretch the skin. A true cerebriform naevus is thick and firm, and its deep grooves stay when you stretch it. It is rarely present before age 1 to 2.
+## I
+- R110 on a fresh sample of affected skin or other tissue. Call the laboratory first about the sample.
+- The best sample is often spare tissue from planned surgery.
+- A normal blood test or normal WGS does not rule it out.
+- Skeletal X-rays; MRI of affected areas and belly.
+- CT of the chest if breathless (bullae).
+- Echocardiogram and clot risk review before surgery.
+- PTEN testing (R213) if the head is large or there is a family history.
+## V
+### The gene (2011)
+Of 29 people who met the criteria, 26 (90%) had the variant. It was present in 1% to about 50% of DNA from affected tissue.
+### Survival (US, 2017)
+| Point | Result |
+| People followed | 64 |
+| Median age at diagnosis | 19 months |
+| Chance of death by 22 years | 25% |
+| Deaths | 11, and 10 of these were before 22 |
+Risk falls after the teens, when growth slows. People in a national study may be more severe than average.
+### Tumours in boys and men (2026)
+Of 64 males with a proven variant, 12 (19%) had surgery for lumps beside the testis. Average age was 9. Half had another tumour or the same one came back. So check the testes at each visit, and act on any lump.
+### Clots (2019)
+D-dimer was raised in half of a small group with Proteus or PIK3CA disease, but none of these had a clot. So a raised D-dimer is hard to read. A normal baseline value is useful.
+### Drugs
+| Study | Result |
+| Miransertib, first study (2019) | A low dose halved the AKT signal in tissue from 5 of 6 people. Pain fell in children |
+| MOSAIC (2025, maker funded) | 49 people, but only 4 with Proteus syndrome. Safe enough over 20 months. Benefit could not be judged |
+| Mice (2026) | Given before birth, the drug let more affected mice survive |
+We found no approval of miransertib for Proteus syndrome when we checked. Alpelisib acts on PIK3CA, which sits above AKT1. So it is not expected to switch off this variant.
+### Mild forms
+A 2026 report describes a person with bony overgrowth who did not meet the criteria. AKT1 was found in tissue removed at surgery. So send tissue for testing whenever overgrown bone is removed.
+## X
+### Worked example: why a standard genome misses it
+Say 4% of the DNA reads in a sample should carry the variant.
+- Standard genome, 30 reads at that site: chance of seeing none = 0.96 to the power 30 = 29%. Chance of one or none = 66%. One read looks like an error.
+- Deep test, 1,000 reads: about 40 reads show it. This is clear.
+So choose the right tissue and a deep test. Depth cannot help if the sample has no affected cells.
+### Recurrence
+| Person | Chance |
+| Brothers and sisters | Not raised |
+| Children of an affected person | None reported. Few have had children |
+| If it is really PTEN | 1 in 2 |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-pik3ca-overgrowth-spectrum">PIK3CA overgrowth (CLOVES)</a> | Large at birth; grows in step; fatty trunk masses |
+| <a href="#ref-klippel-trenaunay-syndrome">Klippel-Trenaunay syndrome</a> | Port wine mark, veins, one limb |
+| <a href="#ref-pten-hamartoma-tumour-syndrome">PTEN disease</a> | Large head, polyps, thyroid; inherited |
+| <a href="#ref-neurofibromatosis-type-1">Neurofibromatosis type 1</a> | Café-au-lait patches, soft lumps |
+| <a href="#ref-beckwith-wiedemann-syndrome">Beckwith-Wiedemann syndrome</a> | At birth, large tongue, belly wall |
+| Maffucci syndrome | Bone and vessel lumps on hands |
+| Congenital fatty overgrowth of the face | One side; from birth; usually PIK3CA |
+## N
+- Fast growth from toddler years to the mid teens. Slower after that.
+- Clots, often after surgery or with poor mobility.
+- Lung bullae get worse and can limit breathing.
+- Tumours: ovary, testis area, meningioma, parotid.
+- Learning is normal in most. Fits and delay go with brain overgrowth.
+## M
+| Risk | Plan |
+| Clots | Written plan. Blood-thinning cover for surgery. Avoid oestrogen pills |
+| Bone | Early growth plate surgery; one team |
+| Feet | Shoes made to fit, foot care, skin checks |
+| Lungs | Lung function; CT if symptoms |
+| Tumours | History and examination at each visit. Routine whole-body scans are not advised |
+| Mind | Psychology for child and family |
+| Drugs to avoid | Growth hormone, anabolic steroids, clot-promoting drugs |
+Refer to a national clinic with experience of mosaic overgrowth.
+## G
+- “One cell changed early in the pregnancy. All the cells that came from it carry the change. It is not in your family.”
+- An old label may be wrong. Offer testing again if tissue was never tested.
+- A wrong label matters. PTEN needs cancer checks. PIK3CA has other drugs.
+- Avoid the phrase “Elephant Man”. Talk to school about looks and bullying.
+- Teach the family and the GP the signs of a clot.
+## P
+- Not seen on prenatal scans in a clear way. No prenatal test is needed for relatives.
+- Affected women: high clot risk in pregnancy and after birth. Plan with haematology and obstetrics.
+- Use progestogen-only or non-hormone contraception.
+## Q
+? Which variant causes Proteus syndrome?
+= AKT1 p.Glu17Lys, mosaic.
+? Which sample should you send?
+= Affected tissue, not blood.
+? Name the three general rules.
+= Mosaic, sporadic and progressive.
+? What is the main cause of early death?
+= Pulmonary embolism.
+? Why is it never seen in all cells?
+= The embryo would not survive.
+## W
+- Breathlessness, chest pain or a swollen leg: 999 or same-day hospital. Do not wait for a D-dimer.
+- Any surgery: clot plan first.
+- New belly swelling or testis lump: urgent scan.
+- Sudden chest pain in a tall chest with bullae: think of a collapsed lung.
+## S
+Proteus Syndrome Foundation UK, Changing Faces, Contact.
+## R
+- [Lindhurst 2011: AKT1](https://doi.org/10.1056/NEJMoa1104017)
+- [Sapp 2017: survival](https://doi.org/10.1038/gim.2017.65)
+- [Sapp 2019: criteria](https://doi.org/10.1002/ajmg.c.31744)
+- [Matoso 2026: tumours beside the testis](https://doi.org/10.1097/PAS.0000000000002498)
+- [Keppler-Noreuil 2019: miransertib dose study](https://doi.org/10.1016/j.ajhg.2019.01.015)
+- [Eng 2025: miransertib safety](https://doi.org/10.1186/s13023-025-03831-z)
+- [Keppler-Noreuil 2019: clots](https://doi.org/10.1002/ajmg.c.31735)
+- [Turner 2026: a mild form](https://doi.org/10.1002/ajmg.a.70344)
+- [GeneReviews: Proteus syndrome](https://www.ncbi.nlm.nih.gov/books/NBK99495/)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

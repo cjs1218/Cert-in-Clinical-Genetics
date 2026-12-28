@@ -49,7 +49,7 @@ de novo = New in a person and not found in either parent. The recurrence risk is
 desmoid; desmoids = A fibrous tumour that grows into nearby tissue but does not spread. It is linked with familial adenomatous polyposis.
 digenic = Caused by one variant in each of two different genes.
 DNA methylation; methylation; methylated = A chemical tag on DNA that usually switches a gene off without changing its sequence.
-dominant negative = A faulty protein that also blocks the normal protein from the other copy. The effect can be worse than losing one copy.
+dominant negative; dominant-negative = A faulty protein that also blocks the normal protein from the other copy. The effect can be worse than losing one copy.
 dosage analysis; MLPA = A test that counts copies of each exon. It finds deletions and duplications that sequencing can miss.
 dural ectasia = Widening of the sac around the spinal cord. It is common in Marfan syndrome and may cause back pain.
 dysmorphic; dysmorphology = Unusual body features that may point to a genetic condition. Dysmorphology is the study of these patterns.
@@ -454,6 +454,18 @@ camptodactyly = a finger that is fixed in a bent position.
 acampomelic = having campomelic dysplasia, but with straight limbs.
 pedicle; pedicles = the short bridges of bone at the back of a vertebra. They show as two dots on X-ray.
 trident hand; trident hands = a hand with short fingers that spread in three groups.
+stippling; stippled = small dots of calcium in the growing ends of bone, seen on X-ray in the first years.
+chondrodysplasia punctata = a group of conditions with small dots of calcium in growing cartilage.
+sterols; sterol = cholesterol and the molecules made on the way to it.
+symphalangism = finger joints that never formed, so the finger cannot bend.
+stapes = the last of the three tiny bones of the middle ear.
+otosclerosis = bone growth that fixes the stapes and causes hearing loss, mostly in adults.
+osteochondroma; osteochondromas = a bony lump with a cartilage cap that grows near a growth plate.
+chondrosarcoma = a cancer of cartilage. In multiple osteochondromas it starts in the cap of a lump.
+heparan sulfate = long sugar chains on cells that hold growth signals in place.
+cerebriform = folded like the surface of the brain. Used for the thick skin on the sole in Proteus syndrome.
+lattice = thin patches at the edge of the retina that can tear.
+keloid = a raised scar that grows beyond the edge of the wound.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

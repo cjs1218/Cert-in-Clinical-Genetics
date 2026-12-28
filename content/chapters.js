@@ -2755,7 +2755,7 @@ H Mother’s lupus, severe vomiting, bowel disease, warfarin or phenytoin. • B
 E Very flat nose with groove at the sides, short finger ends, short stature, breathing sounds, reflexes and tone.
 I X-ray in the first months: stippling fades by 2 to 3 years. • R104. • Array for Xp22.3 deletion. • Neck MRI. • Maternal antibodies (anti-Ro, La, RNP). • Very long chain fatty acids and sterols to exclude other types.
 D Warfarin embryopathy, rhizomelic type (PEX7), Conradi-Hünermann syndrome, X-linked EBP or NSDHL disease, Keutel syndrome (MGP) and trisomies.
-N Mostly mild, with improving looks and normal life span. A minority have severe airway narrowing or cord compression. Learning is normal unless there is a larger Xp deletion, which can add ichthyosis, ADHD and Kallmann syndrome.
+N Mostly mild, with improving looks and normal life span. A minority have severe airway narrowing or cord compression. Learning is usually normal, and delay is more common with a larger Xp deletion, which can add ichthyosis, ADHD and Kallmann syndrome.
 M Nasal airway support and ENT review. • Neck stability care and anaesthetic alert. • Hearing checks. • Spine and growth review.
 G X-linked recessive. Test the mother: sons 1 in 2. If the mother’s illness or drug is the cause, recurrence depends on exposure.
 P Flat midface (Binder profile) and stippling on scan. Check the mother for lupus, vitamin K problems and drugs.
@@ -2765,7 +2765,7 @@ S Contact.
 B EBP makes a step in cholesterol synthesis. In females, X-inactivation produces a patchwork. Incidence is about 1 in 100,000 to 400,000.
 H Newborn red scaly skin, eyes, uneven legs, hair. • Mother with patchy hair loss, short stature, cataract or miscarriages.
 E Scale along Blaschko lines, later pitted follicles and whorls of pale or dark skin. Patchy scarring hair loss. Limb lengths, spine, eyes and extra fingers.
-I X-rays before 1 year for uneven stippling. • Plasma sterols: raised 8-dehydrocholesterol and 8(9)-cholestenol. • EBP testing (R104 or R165). • Eye examination.
+I X-rays before 1 year for uneven stippling. • Plasma sterols: raised 8-dehydrocholesterol and 8(9)-cholestenol. • EBP testing (R104; EBP is not on the ichthyosis panel). • Eye examination.
 D CHILD syndrome (NSDHL: one-sided), incontinentia pigmenti, rhizomelic and brachytelephalangic types, warfarin embryopathy and maternal lupus.
 N Skin improves in the first year. Cataract affects about two thirds, often in one sector. Scoliosis can be severe. Learning and life span are normal in females. Severity varies greatly within a family, often milder in mothers.
 M Emollients and infection care in the newborn. • Early cataract surgery if needed. • Leg length and spine care with surgery. • Joint and hip review.
@@ -2790,7 +2790,7 @@ B FLNA at Xq28 links the cell skeleton to its membrane. Gain of function cluster
 H Hearing, cleft, breathing, bowel and urinary problems, joint stiffness. • Boys lost before or after birth. • Pattern on the mother’s side.
 E Bony ridge over the eyes, wide-set eyes, broad nasal root, small jaw, few teeth, short broad thumbs and big toes (OPD1), overlapping fingers (OPD2), contractures, bowed legs.
 I X-rays: dense skull base, wavy ribs, bowed bones. • R104. • Hearing test. • Kidney scan, echocardiogram and airway review.
-D Larsen syndrome (FLNB), craniometaphyseal dysplasia, frontometaphyseal type 2 (MAP3K7), Antley-Bixler syndrome, trisomy 18 and Yunis-Varon syndrome.
+D Larsen syndrome (FLNB), craniometaphyseal dysplasia, dominant frontometaphyseal dysplasia (MAP3K7, about half of that condition), Antley-Bixler syndrome, trisomy 18 and Yunis-Varon syndrome.
 N OPD1: mild, normal life span. OPD2: boys often die in infancy from small chest. Frontometaphyseal dysplasia: progressive contractures and airway narrowing. Melnick-Needles: women with short stature and lung restriction; males die before or soon after birth.
 M Hearing aids or ear surgery. • Watch airway and difficult intubation. • Kidney drainage if blocked. • Spine and hand care. • Overnight breathing support in Melnick-Needles.
 G X-linked. Affected mother: 1 in 2 of each child, with sons more severely affected. Affected man with OPD1: all daughters. Melnick-Needles: 1/3 affected daughters among live births.
@@ -2802,7 +2802,7 @@ B Missense variants in FLNB disturb cartilage cells and joints. Incidence is abo
 H Dislocations at birth, breathing noises, cleft, hearing, weakness or loss of walking. • Relatives with club foot, short stature or dislocated joints.
 E Prominent forehead, flat midface, wide-set eyes, broad finger tips, stiff or dislocated large joints, talipes, spine, reflexes.
 I X-ray of the neck early, plus MRI if curved or unstable. • Hands and feet: extra carpal bones, double heel bone. • R104. • Hearing and airway tests.
-D CHST3 (recessive, no extra finger width), B4GALT7 and other linker disorders common on Réunion, Desbuquois dysplasia (CANT1), arthrogryposis, Ehlers-Danlos syndromes, and otopalatodigital syndrome.
+D CHST3 (recessive, no extra finger width), GZF1 (recessive, high short sight), B4GALT7 and other linker disorders common on Réunion, Desbuquois dysplasia (CANT1), arthrogryposis, Ehlers-Danlos syndromes, and otopalatodigital syndrome.
 N Learning and life span are normal in most. Neck kyphosis affects about half and can cause paralysis or death. Early arthritis is common. Atelosteogenesis I and III, from other FLNB variants, are often lethal.
 M Neck surgery before damage occurs. • Anaesthetic alert for neck and soft airway. • Serial casts and staged joint surgery. • Hearing and cleft care. • No forced neck movement.
 G Autosomal dominant, 1 in 2, full penetrance. Germline and somatic mosaicism explain some affected siblings with well parents, so quote about 1 to 5%. CHST3: 1 in 4.
@@ -2813,7 +2813,7 @@ S STEPS, Contact.
 B Noggin blocks bone growth signals where joints should form. Loss of one copy leaves joints fused. The same gene causes isolated stapes fixation, fused finger joints, tarsal-carpal fusion and brachydactyly type B2.
 H Stiff fingers since birth with no swelling, progressive deafness, foot pain, neck stiffness, long sight.
 E Smooth skin over finger joints with no creases, limited bending, short ends of fingers, slim nose with narrow nostrils, elbow and neck movement, broad thumbs.
-I X-rays of hands, feet, elbows and spine. • Audiogram showing conductive loss. • R104, or R67 if deafness leads. • Eye refraction.
+I X-rays of hands, feet, elbows and spine. • Audiogram showing conductive loss. • R104. NOG is not on the R67 hearing panel. • Eye refraction.
 D Diastrophic dysplasia, Apert syndrome, arthrogryposis, juvenile arthritis, Klippel-Feil anomaly, fibrodysplasia ossificans progressiva, spondylocarpotarsal synostosis and otosclerosis.
 N Joint fusion progresses through childhood. Hearing loss usually starts in childhood. Learning and life span are normal. Function is often better than X-rays suggest.
 M Stapes surgery usually improves hearing, though bone may regrow. • Hearing aids as an alternative. • Footwear and foot surgery if painful. • Surgery to move fused finger joints rarely helps. • Neck advice.
@@ -2827,8 +2827,8 @@ H Age at first lump, pain, tingling, vessel problems, clicking joints, leg lengt
 E Lumps near knees, ankles, shoulders, wrists, ribs and shoulder blades. Forearm and ankle alignment, knock knees, height, nerves and pulses.
 I X-ray of symptomatic areas. • R390 with copy number. • MRI for cap thickness (over 2 cm in an adult is worrying) and for spine if neurological signs.
 D Langer-Giedion syndrome (8q24 deletion with TRPS1), Potocki-Shaffer syndrome (11p11.2 deletion), metachondromatosis (PTPN11), Ollier disease and Maffucci syndrome (IDH1: not inherited).
-N Lumps appear by 5 in about half and by 12 in nearly all, and stop growing at maturity. Short stature is mild. Chronic pain is common. Chondrosarcoma risk is about 2 to 5%, mostly between 20 and 40, in pelvis, shoulder and spine.
-M Remove for pain, nerve or vessel pressure, or deformity. • Guided growth for limbs. • Consider one baseline MRI of the spine in childhood, and of the trunk after growth, by local practice. • Teach warning signs for life. • Any growth in an adult: urgent sarcoma referral.
+N Lumps appear by 5 in about half and by 12 in nearly all, and stop growing at maturity. Short stature is mild. Chronic pain is common. Chondrosarcoma risk is about 4 to 5% in the larger studies, mostly between 20 and 40, often in the pelvis and upper femur.
+M Remove for pain, nerve or vessel pressure, or deformity. • Guided growth for limbs. • Some centres do one MRI of the spine in childhood. No study has shown a benefit from routine scans in people with no symptoms. • Teach warning signs for life. • Any growth in an adult: urgent sarcoma referral.
 G Autosomal dominant, 1 in 2. Penetrance about 95%, near 100% in males. About 10% are new. No variant is found in 10 to 15%, often from mosaicism.
 P Pelvic lumps may affect birth. Prenatal testing is possible but rarely requested.
 S HME Support Group UK, Bone Cancer Research Trust.
@@ -2840,7 +2840,7 @@ E Deep grooved “brain-like” thickening on the sole or palm, bone overgrowth,
 I Clinical criteria: mosaic, progressive and sporadic, plus specific signs. • R110 on fresh affected tissue, as blood is negative. • Skeletal X-rays, MRI, lung CT if breathless, D-dimer.
 D PIK3CA overgrowth (present at birth, less distorting), PTEN disease including mosaic second hit, NF1, Klippel-Trenaunay syndrome and hemihyperplasia.
 N Growth slows after adolescence. About a quarter die by 22, mostly from lung clots, often after surgery. Bullous lung disease and tumours (ovarian cystadenoma, meningioma, parotid) occur. Learning is normal in most.
-M Clot prevention for surgery, and urgent tests for chest pain or leg swelling. • Orthopaedic surgery to slow growth. • Skin and foot care. • Miransertib through trials or special access. • Psychological support. • National specialist clinic.
+M Clot prevention for surgery, and urgent tests for chest pain or leg swelling. • Orthopaedic surgery to slow growth. • Skin and foot care. • Miransertib is a research drug only. • Psychological support. • National specialist clinic.
 G Not inherited: no increased risk to siblings or children. PTEN must be excluded, because that is 1 in 2.
 P No prenatal testing is needed. Pregnancy adds clot risk.
 S Proteus Syndrome Foundation UK.
