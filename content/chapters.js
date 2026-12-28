@@ -472,7 +472,7 @@ P Prenatal testing and PGT are available. Macrocephaly may affect delivery. Hedg
 S Gorlin Syndrome Group.
 
 @nf2-related-schwannomatosis
-B NF2 encodes merlin, which limits cell growth at contact. Birth incidence is about 1 in 25,000 to 33,000. Up to half or more of people without a family history are mosaic. LZTR1 and SMARCB1 cause other schwannomatoses, in which vestibular tumours are uncommon or on one side.
+B NF2 encodes merlin, which limits cell growth at contact. Birth incidence is about 1 in 28,000. In England only 23% have an affected parent (2024), and almost half of new cases are mosaic. LZTR1 and SMARCB1 cause other schwannomatoses, in which vestibular tumours are uncommon or on one side.
 H Hearing loss, tinnitus, balance, facial weakness, visual loss and limb weakness. • Childhood: cataract, strabismus, cutaneous nodules, or a mononeuropathy such as foot drop.
 E Skin plaques with hair and nerve sheath tumours, eyes for posterior cataract and retinal hamartoma, cranial nerves and long tracts. Few or no café-au-lait macules.
 I MRI of brain with fine cuts of the internal auditory canals, and spine. • R221. • If blood is clear, test two tumours for a shared variant. • Audiology and ophthalmology.

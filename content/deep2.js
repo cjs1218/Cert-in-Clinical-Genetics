@@ -3536,9 +3536,9 @@ RNIB, Retina UK, Royal Society for Blind Children, Nystagmus Network.
 About 1 in 7 UK women get breast cancer, most after 50. About 5% of cases come from a high-risk gene. Many more families have a cluster from common variants, shared habits and chance.
 ## T
 | Gene | Breast risk to 80, about | Other cancers |
-| BRCA1 | 72% | Ovary |
-| BRCA2 | 69% | Ovary, prostate, pancreas, male breast |
-| PALB2 | 53% | Pancreas, ovary (small) |
+| BRCA1 | 72% | Ovary [@Kuchenbaecker 2017] |
+| BRCA2 | 69% | Ovary, prostate, pancreas, male breast [@Kuchenbaecker 2017] |
+| PALB2 | 53% | Pancreas, ovary (small) [@Yang 2020] |
 | TP53 | Very high, young | Sarcoma, brain, adrenal |
 | PTEN | High | Thyroid, uterus |
 | CDH1 | 40 to 50% (lobular) | Stomach |
@@ -3657,6 +3657,8 @@ Less alcohol, healthy weight, exercise, breast awareness. Give balanced advice o
 ## S
 Breast Cancer Now, Prevent Breast Cancer, BRCA Umbrella, NHS Jewish BRCA Testing Programme (check if open).
 ## R
+- [Yang 2020: PALB2 risks](https://doi.org/10.1200/JCO.19.01907)
+- [Kuchenbaecker 2017: BRCA1 and BRCA2 risks](https://doi.org/10.1001/jama.2017.7112)
 - [UKCGG and ABS: using CanRisk](https://doi.org/10.1038/s41416-024-02733-4)
 - [NICE CG164](https://www.nice.org.uk/guidance/cg164)
 - [Frost 2026: NICE criteria and BOADICEA](https://doi.org/10.1038/s41416-026-03547-2)
@@ -6478,7 +6480,7 @@ Neuroblastoma UK, Solving Kids’ Cancer UK, CCLG, CCHS Family Network.
 - Full UV protection from the day of diagnosis changes life expectancy.
 - UK care is through the national XP service at Guy’s and St Thomas’.
 ## B
-About 1 to 3 per million births in Western Europe, and up to 1 in 20,000 in Japan. It is also commoner in North Africa, the Middle East and Turkey. The type varies by place: XP-A in Japan, and XP-C in North Africa and Turkey.
+About 2.3 per million births in Western Europe, and up to 1 in 20,000 in Japan [@Lehmann 2011]. It is also commoner in North Africa, the Middle East and Turkey. The type varies by place: XP-A in Japan, and XP-C in North Africa and Turkey.
 ## T
 UV light joins neighbouring DNA letters together. Nucleotide excision repair cuts out the damaged piece and fills the gap.
 | Step | Genes |
@@ -6593,6 +6595,7 @@ A small UK trial (16 adults) gave seven one-to-one sessions with text messages. 
 ## S
 XP Support Group, Teddington Trust, Action for XP.
 ## R
+- [Lehmann 2011: review](https://doi.org/10.1186/1750-1172-6-70)
 - [Baskurt 2026: 69 patients in Turkey](https://doi.org/10.1093/bjd/ljaf533)
 - [Nayee 2026: lip and mouth disease in 116 UK patients](https://doi.org/10.1093/ced/llag121)
 - [Walburn 2025: XPAND trial](https://doi.org/10.1093/bjd/ljae393)
@@ -6872,7 +6875,7 @@ Contact, Gene People, Ichthyosis Support Group.
 - New in 2026: levacetylleucine eased ataxia in a phase 3 trial. Check NHS access.
 - National clinics: Nottingham (children) and Papworth (adults).
 ## B
-UK prevalence is about 1 to 3 per million. Birth incidence is about 1 in 100,000 to 300,000. Around 1 in 100 to 200 people carry an ATM variant.
+Worldwide estimates run from 1 in 40,000 to 1 in 100,000 births [@Rothblum-Oviatt 2016]. UK prevalence is quoted as about 1 to 3 per million [@?]. Around 1 in 100 to 200 people carry an ATM variant.
 ## T
 ATM is an enzyme that senses a double-strand DNA break. It then halts the cell cycle, calls in repair, and starts cell death if repair fails.
 | Lost function | Result |
@@ -6983,6 +6986,7 @@ Slow decline in walking, speech and swallowing. Thinking is often near normal, a
 ## S
 Action for A-T, A-T Society, Ataxia UK.
 ## R
+- [Rothblum-Oviatt 2016: review](https://doi.org/10.1186/s13023-016-0543-7)
 - [Martakis 2026: levacetylleucine trial](https://doi.org/10.1016/S1474-4422%2826%2900158-4)
 - [Russo 2026: NEAT trial](https://doi.org/10.1016/S2352-4642%2826%2900125-2)
 - [Iqbal 2026: pooled trials](https://doi.org/10.1007/s12311-026-02108-w)
@@ -7283,7 +7287,8 @@ GCM2: variants that raise activity are found in some families with isolated dise
 RET codon 634: highest rate of parathyroid disease in MEN2A.
 ## X
 | CDC73 feature | How often, about |
-| Hyperparathyroidism | 80 to 95% over life |
+| Any CDC73 disease by 50, in relatives who tested positive | 65% (48 to 82%) [@van der Tuin 2017] |
+| Hyperparathyroidism over life, from families with known disease | 80 to 95% [@?] |
 | Parathyroid cancer | 10 to 15%, or more |
 | Jaw fibroma | 25 to 50% |
 | Renal cysts or tumours | 15 to 20% |
@@ -7292,7 +7297,7 @@ RET codon 634: highest rate of parathyroid disease in MEN2A.
 | Hypercalcaemia by 50 | 90 to 95% |
 | Comes back after partial surgery | 40 to 60% by 10 to 15 years |
 ### Worked example: normal calcium in a relative
-A man of 40 has a mother with a CDC73 variant. His calcium is normal. Suppose 65% of carriers have hypercalcaemia by 40.
+A man of 50 has a mother with a CDC73 variant. His calcium is normal. Suppose 65% of carriers have hypercalcaemia by 50.
 0.5 × 0.35 ÷ (0.5 × 0.35 + 0.5) = 26%. So a normal calcium is not enough. Test the variant.
 ## D
 - Familial hypocalciuric hypercalcaemia.
@@ -7352,6 +7357,7 @@ Cinacalcet lowers calcium when surgery is not possible. Fluids and bisphosphonat
 ## S
 AMEND, Hyperparathyroid UK.
 ## R
+- [van der Tuin 2017: CDC73 in the Netherlands](https://doi.org/10.1210/jc.2017-01249)
 - [Wasserman 2025: childhood surveillance](https://doi.org/10.1158/1078-0432.CCR-24-3860)
 - [Taylor 2026: limits of urine calcium](https://doi.org/10.1097/XCS.0000000000002166)
 - [GeneReviews: CDC73-related disorders](https://www.ncbi.nlm.nih.gov/books/NBK3789/)

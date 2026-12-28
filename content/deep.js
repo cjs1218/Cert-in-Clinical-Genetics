@@ -3018,13 +3018,13 @@ VHL UK/Ireland.
 - Avoid radiotherapy if there is any alternative.
 - Know the gene before planning brain scans.
 ## B
-UK prevalence is about 1 in 30,000. It is found in fewer than 1 in 200 people with basal cell cancer, but in about 1 in 5 of those with one before 19. Signs in the skin are fewer in people with darker skin, so jaw and skeletal signs matter more.
+UK prevalence is about 1 in 30,000. Birth incidence in north-west England is higher, at about 1 in 19,000 [@Jones 2011]. It is found in fewer than 1 in 200 people with basal cell cancer, but in about 1 in 5 of those with one before 19. Signs in the skin are fewer in people with darker skin, so jaw and skeletal signs matter more.
 ## T
 ### Hedgehog signalling
 PTCH1 (9q22.3) is a receptor that holds back SMO. When the Hedgehog signal binds PTCH1, SMO is freed and switches on GLI genes that drive growth. SUFU (10q24) holds back GLI further down the pathway.
 Loss of PTCH1 leaves SMO active, and SMO inhibitors work. Loss of SUFU acts below SMO, so SMO inhibitors do not work. This is a favourite exam point.
 ### Variants
-- PTCH1: mostly truncating, spread through the gene, with some large deletions. A variant is found in about 60 to 85%.
+- PTCH1: mostly truncating, spread through the gene, with some large deletions. Standard testing finds a variant in 60 to 90% of people with a clinical diagnosis [@Bholah 2014].
 - SUFU: about 5 to 10% of families.
 - 9q22.3 microdeletions add developmental delay, overgrowth and craniosynostosis.
 - Mosaicism occurs in people with no family history. Test two separate tumours for the same variant.
@@ -3059,9 +3059,9 @@ Two major signs, or one major with two minor signs, make a clinical diagnosis.
 - Array if there is delay with typical signs.
 ## V
 | | PTCH1 | SUFU |
-| Medulloblastoma | Under 2 to 2.4% in Gorlin families; about 0.4% in a population estimate | About 7 to 9% in a European review; up to a third in series of Gorlin families |
+| Medulloblastoma | Under 2% (Smith 2014); 0.4 to 1.1% in population estimates | About 7 to 9% in population estimates; up to 20 times the PTCH1 risk in families (Smith 2014) [@AACR 2024] |
 | Jaw keratocysts | 75 to 90% | Rare or absent |
-| Basal cell cancer | About 80% by 50 | Fewer and later |
+| Basal cell cancer | About 80% by 50 | Fewer and later [@European SIOPE surveillance guidance, 2021] |
 | Meningioma | About 2% | 11 to 30% |
 | Ovarian fibroma | About 20% of females | May be more frequent |
 The higher SUFU medulloblastoma figures come from families found because of the tumour. The lower range includes relatives found by testing.
@@ -3070,11 +3070,11 @@ The higher SUFU medulloblastoma figures come from families found because of the 
 In the Manchester study (Smith 2014), 2 of 115 people with a PTCH1 variant had medulloblastoma (1.7%). Each of the three SUFU families had one case. The authors advised brain MRI for SUFU but not PTCH1.
 ### Other risks
 | Feature | Frequency |
-| First basal cell cancer before 20 | About 13% |
-| Falx calcification by 30 | About 90% |
+| First basal cell cancer before 20 | About 13% [@European SIOPE surveillance guidance, 2021] |
+| Falx calcification, any age | 65 to 95% by series [@Basal cell naevus syndrome guideline, 2022] |
 | Rib or vertebral anomaly | 30 to 60% [@Basal cell naevus syndrome guideline, 2022] |
 | Cleft lip or palate | About 5% |
-| Cardiac fibroma | 1 to 5% |
+| Cardiac fibroma | 3 to 5% [@Basal cell naevus syndrome guideline, 2022] |
 ## D
 - Bazex syndrome: basal cell cancers, sparse hair and pitted skin.
 - Brooke-Spiegler syndrome (CYLD).
@@ -3130,6 +3130,8 @@ It can cause hundreds of skin cancers in the treated area. In a child with medul
 ## S
 Gorlin Syndrome Group.
 ## R
+- [Bholah 2014: splice variants in PTCH1](https://doi.org/10.1007/s10689-014-9712-9)
+- [Jones 2011: 202 people, Manchester](https://doi.org/10.1155/2011/217378)
 - [European SIOPE surveillance guidance, 2021](https://doi.org/10.1007/s10689-021-00247-z)
 - [Basal cell naevus syndrome guideline, 2022](https://doi.org/10.1111/bjd.20700)
 - [Smith 2014: SUFU and medulloblastoma risk](https://doi.org/10.1200/JCO.2014.58.2569)
@@ -4588,7 +4590,7 @@ The Lily Foundation.
 - Ophthalmic surveillance for at-risk babies start at birth.
 - Germline carriers have a lifelong risk of other cancers, made worse by radiotherapy.
 ## B
-Incidence is about 1 in 15,000 to 20,000 births, or 40 to 50 UK children a year. It is the commonest eye cancer in children. UK survival is over 98%. About 40 to 45% have a germline RB1 variant, and most of these are de novo. Treatment is centred in Birmingham and London.
+Incidence is about 1 in 15,000 to 20,000 births, or 40 to 50 UK children a year. It is the commonest eye cancer in children. Survival is over 95% in high-income countries [@Dimaras 2015]. About 45% have hereditary disease [@Kamihara 2025], and most of these are de novo. Treatment is centred in Birmingham and London.
 ## T
 ### RB1
 RB1 on 13q14 encodes a protein that holds back the cell cycle at the step from G1 to S. It does this by binding E2F. When both copies are lost in a developing cone cell, the cell keeps dividing.
@@ -4635,7 +4637,7 @@ The 7.5% for unilateral disease comes from a 15% chance of a germline variant, h
 ### Residual risk after a normal blood test
 Unilateral disease with a normal blood test, when both tumour changes are known: germline risk falls to under 1%, from possible low-level mosaicism. Without tumour testing, a normal blood test (sensitivity about 95%) leaves about (0.15 × 0.05) ÷ (0.15 × 0.05 + 0.85) = 0.9%.
 ### Later cancers in germline carriers
-Lifetime risk of a second cancer is about 20 to 30% without radiotherapy and up to 50% with external beam treatment. Bone and soft tissue sarcomas lead, then melanoma. Lung and bladder cancer appear in adults, more in smokers.
+In hereditary disease, a third had a second cancer by 50 years after treatment (33%, 95% CI 29 to 37%) in a long US follow-up, where most had been given radiotherapy [@Schonfeld 2021]. External beam treatment raised the risk about 2.8 times in a Dutch cohort [@Marees 2008]. After unilateral non-hereditary disease the risk was not raised [@Schonfeld 2021]. Bone and soft tissue sarcomas lead, then melanoma. Lung and bladder cancer appear in adults, more in smokers.
 ## D
 - Coats disease: unilateral, boys, leaking vessels.
 - Persistent fetal vasculature: microphthalmic eye.
@@ -4689,6 +4691,9 @@ UK centres set the plan by risk. A baby who tests negative for the family varian
 ## S
 Childhood Eye Cancer Trust (CHECT).
 ## R
+- [Marees 2008: later cancers, Netherlands](https://doi.org/10.1093/jnci/djn394)
+- [Schonfeld 2021: later cancers](https://doi.org/10.1038/s41416-020-01248-y)
+- [Dimaras 2015: overview](https://doi.org/10.1038/nrdp.2015.21)
 - [Kamihara 2025: predisposition and surveillance](https://doi.org/10.1158/1078-0432.CCR-24-3271)
 - [GeneReviews: retinoblastoma](https://www.ncbi.nlm.nih.gov/books/NBK1452/)
 @hereditary-hearing-loss
@@ -11654,7 +11659,7 @@ BHD Foundation (Myrovlytis Trust), Renal Cancer UK.
 - Children often present with eye, skin or nerve signs, not hearing loss.
 - Care is through four national centres in England.
 ## B
-About 1 in 25,000 to 33,000 births, and about 1 in 60,000 people living with it. Half are the first in the family.
+About 1 in 28,000 births [@Evans 2025], and about 1 in 61,000 people living with it [@Forde 2024]. Most are the first in the family: in England only 23% had an affected parent [@Forde 2024]. The often quoted figure of half is out of date.
 ## T
 ### Merlin
 NF2 makes merlin, which tells cells to stop growing when they touch. Schwann cells, meninges and spinal cord lining depend on it. Tumours lose both copies, usually with loss of chromosome 22.
@@ -11713,7 +11718,7 @@ A UK genetic severity score (1 to 3) uses this to predict hearing loss and survi
 | Spinal tumour | 65 to 90% |
 | Cataract | 60 to 80% |
 | Ependymoma | 30 to 50%, few need surgery |
-| No family history | 50 to 60%; up to half or more are mosaic |
+| No affected parent | At least 72%; almost half of these are mosaic [@Forde 2024] |
 ### Chance in children
 | Parent | Risk |
 | Inherited, or variant at 50% in blood | 1 in 2 |
@@ -11782,6 +11787,8 @@ Average first symptom is about 18 to 24, and diagnosis 5 to 7 years later. Heari
 ## S
 Nerve Tumours UK, NF2 BioSolutions UK, RNID.
 ## R
+- [Evans 2025: epidemiology](https://doi.org/10.1007/s10689-025-00504-5)
+- [Forde 2024: UK prevalence and new variants](https://doi.org/10.1136/jmg-2024-110065)
 - [Plotkin 2024: brigatinib trial](https://doi.org/10.1056/NEJMoa2400985)
 - [Plotkin 2022: updated criteria](https://doi.org/10.1016/j.gim.2022.05.007)
 - [GeneReviews: NF2-related schwannomatosis](https://www.ncbi.nlm.nih.gov/books/NBK1201/)
@@ -12271,7 +12278,7 @@ OcuMel UK, Mesothelioma UK, Melanoma UK.
 - A pulmonary cyst in a baby may be a tumour, not a benign malformation.
 - Each tumour has a second, very specific change in the gene.
 ## B
-Population data suggest that about 1 in 2,500 to 10,000 people carry a loss-of-function variant. About a quarter to two thirds of children with PPB have an inherited variant, by series. PPB is very rare: a handful of cases a year in the UK.
+Estimates of how many people carry a pathogenic variant run from about 1 in 3,000 adults in a clinic-based study [@Salvador 2025] to 1 in 10,600 in the general population [@Kim 2019]. In the international registry, 66% of 97 tested children with PPB had a germline variant [@Messinger 2015]. PPB is very rare: a handful of cases a year in the UK.
 ## T
 ### Cutting microRNAs
 DICER1 cuts long RNA hairpins into microRNAs, which fine-tune hundreds of genes. The inherited variant usually switches one copy off. The second hit is a missense change at one of a few metal-binding sites in the RNase IIIb domain, such as p.Asp1709 or p.Glu1813. This leaves an enzyme that cuts one side of the hairpin only. The cell then keeps fetal growth signals on.
@@ -12305,8 +12312,8 @@ Loss-of-function type and position do not predict the tumour. Germline missense 
 ## X
 ### Risk in relatives who carry the variant
 | Age | Any cancer, French study 2026 (170 relatives) |
-| 10 | 4.8% (2 to 9%) |
-| 50 | 15.8% (9 to 25%) |
+| 10 | 4.8% (2 to 9%) [@Golmard 2026] |
+| 50 | 15.8% (9 to 25%) [@Golmard 2026] |
 An earlier US study gave about 5% by 10 and 19% by 50.
 ### Thyroid
 About a third of women and an eighth of men have goitre or thyroid surgery by 20. By 40 it is three quarters of women and one in six men. Thyroid cancer is less common, usually well behaved.
@@ -12314,9 +12321,9 @@ About a third of women and an eighth of men have goitre or thyroid surgery by 20
 In the same French centre, 16% of 584 people tested because of suspicious tumours had an inherited variant. Another 5% had changes in the tumour only.
 ### PPB types
 | Type | Age | Outlook |
-| I: cysts only | Birth to 2 | About 90% survive |
-| II: mixed | 2 to 4 | About 70% |
-| III: solid | 3 to 6 | About 50 to 60% |
+| I: cysts only | Birth to 2 | 91% alive at 5 years [@Messinger 2015] |
+| II: mixed | 2 to 4 | 71% [@Messinger 2015] |
+| III: solid | 3 to 6 | 53% [@Messinger 2015] |
 ## D
 - Congenital lung malformation (CPAM): may look the same on a scan.
 - Birt-Hogg-Dubé syndrome: adult cysts.
@@ -12371,6 +12378,9 @@ Give a symptom card: cough and dyspnoea in a toddler, abdominal mass, voice chan
 ## S
 International PPB/DICER1 Registry, Children’s Cancer and Leukaemia Group.
 ## R
+- [Kim 2019: how common in cancer](https://doi.org/10.1002/mgg3.555)
+- [Salvador 2025: how common](https://doi.org/10.1016/j.gim.2025.101385)
+- [Messinger 2015: 350 cases of pleuropulmonary blastoma](https://doi.org/10.1002/cncr.29032)
 - [Golmard 2026: refined tumour risks](https://doi.org/10.1016/j.ejca.2026.117765)
 - [Bakhuizen 2021: European surveillance advice](https://doi.org/10.1007/s10689-021-00264-y)
 - [GeneReviews: DICER1 tumour predisposition](https://www.ncbi.nlm.nih.gov/books/NBK196157/)
