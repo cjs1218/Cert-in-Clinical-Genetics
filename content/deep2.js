@@ -57,9 +57,9 @@ Miller-Dieker syndrome is a 17p13.3 deletion that takes PAFAH1B1 and YWHAE.
 ## X
 ### Long-term outcome (German study, 2026, 47 people)
 | Problem | PAFAH1B1 | DCX, males |
-| Feeding difficulties or vomiting | 62% | 50% |
-| Tube feeding | 40% | 20% |
-| Prenatal sign seen | 38% | 40% |
+| Feeding difficulties or vomiting | 62% | 50% [@Proepper 2026] |
+| Tube feeding | 40% | 20% [@Proepper 2026] |
+| Prenatal sign seen | 38% | 40% [@Proepper 2026] |
 Boys with DCX were more likely to walk alone and speak in sentences than children with PAFAH1B1. Only five had DCX, so take care. Parents rated physiotherapy and breathing therapy as most helpful.
 ### Recurrence
 | Cause | Risk |
@@ -182,7 +182,7 @@ Clinic groups over-state problems. Siblings score 10 to 15 points higher on aver
 | Problem | Raised odds, about |
 | Venous thromboses, 47,XXX | 8 times (4 to 15) [@Davis 2025] |
 | Venous thromboses, 47,XYY | 4 times (3 to 5) [@Davis 2025] |
-| Poor leg vein flow | 5 to 6 times |
+| Poor leg vein flow | 5 to 6 times [@Davis 2025] |
 | Glaucoma | 2.3 to 2.4 times [@Davis 2025] |
 UK Biobank data also linked XYY with type 2 diabetes (2.6 times) [@Zhao 2022]. Absolute risk stays modest: if 1 in 1,000 adults a year has a thrombosis, 4 times is 4 in 1,000.
 ### Recurrence
@@ -1067,8 +1067,8 @@ A French study of 267 people found cancer in six (2.2%). Across that group and p
 The authors advise against routine abdominal scans, as the risk is below 5%. Older protocols did scan. Follow your centre’s policy and tell parents to report a new abdominal swelling.
 ### Medicine figures
 | Study | Result |
-| EPIK-P1, 57 people | 12 of 32 with full records (37.5%) had lesions at least 20% smaller at 6 months |
-| Review 2026, 114 people | 97% improved in at least one way; 56% had side effects |
+| EPIK-P1, 57 people | 12 of 32 with full records (37.5%) had lesions at least 20% smaller at 6 months [@Canaud 2023] |
+| Review 2026, 114 people | 97% improved in at least one way; 56% had side effects [@Pellegrino 2026] |
 These had no control group, and successes are more likely to be published.
 ## D
 - PTEN syndrome: macrocephaly, family history, thyroid disease.
@@ -1195,7 +1195,7 @@ A man of 50 carries m.11778G>A. Take a lifetime risk of 20%, with 95% of cases s
 | Joint | 0.01 | 0.80 |
 Risk left: 0.01 ÷ 0.81 = about 1.2%.
 ### Natural recovery
-In 2026, a study of untreated people found some useful recovery or stable good vision in 20.8% of eyes at 12 months. Change also occurred after the first year.
+In 2026, a study of untreated people found some useful recovery or stable good vision in 20.8% of eyes at 12 months [@Krawczynski 2026]. Change also occurred after the first year.
 ## D
 - Optic neuritis: painful, recovers in weeks.
 - Neuromyelitis optica and MOG disease: need fast steroids.
@@ -1439,14 +1439,14 @@ Onset before 20, with limited eye movement and pigment retinopathy, plus one of:
 ### Adult figures
 A 2026 European study followed 70 people who fell ill after age 16.
 | Finding | Share |
-| Ptosis or eye movement loss | 100% |
-| Muscle weakness | 56% |
-| Pigment retinopathy | 20% |
-| Hearing loss | 19% |
-| Heart block | 15% |
-| Epilepsy | 14% |
-| Ataxia | 11% |
-Onset was at 27 on average. Of those with extraocular muscle disease alone at first, 27% later had wider disease. So “only CPEO” still needs follow-up.
+| Ptosis or eye movement loss | 100% [@Björkman 2026] |
+| Muscle weakness | 56% [@Björkman 2026] |
+| Pigment retinopathy | 20% [@Björkman 2026] |
+| Hearing loss | 19% [@Björkman 2026] |
+| Heart block | 15% [@Björkman 2026] |
+| Epilepsy | 14% [@Björkman 2026] |
+| Ataxia | 11% [@Björkman 2026] |
+Onset was at 27 on average. Of those with extraocular muscle disease alone at first, 27% later had wider disease [@Björkman 2026]. So “only CPEO” still needs follow-up.
 ### Recurrence sums
 - Unaffected mother with one affected child: no clear rise in risk in the main study.
 - Affected woman: 1 in 24, or about 4%, for each child. The 95% range is roughly 1 to 12%.
@@ -1521,7 +1521,7 @@ Leigh syndrome is a pattern of damage, not one disease. Energy failure hits the 
 | Complex V | MT-ATP6 |
 | Pyruvate dehydrogenase | PDHA1 (X-linked), PDHX, DLAT |
 | Treatable | SLC19A3, TPK1, BTD, PDSS2 and other CoQ10 genes, ECHS1, HIBCH |
-In the first 74 people of a 2026 international study, MT-ATP6 led with 22%, then MT-ND5 and SURF1 at 8% each. Their average age was nearly 11, so the study includes many who live longer.
+In the first 74 people of a 2026 international study, MT-ATP6 led with 22%, then MT-ND5 and SURF1 at 8% each [@MacMullen 2026]. Their average age was nearly 11, so the study includes many who live longer.
 ## H
 - Age at first concern. Was progress normal before?
 - Steps down after fever, vaccines, surgery or fasting.
@@ -1597,7 +1597,7 @@ Onset is before 2 in most. In older groups, about 40% had died by early childhoo
 Ketogenic diet is harmful in pyruvate carboxylase deficiency, so confirm the cause.
 ### New treatments
 - Sildenafil: a 2026 study found benefit in cells and animals. Six patients improved with use outside its licence. There was no control group.
-- 5-ALA with iron: in a Japanese trial, 28 early responders were randomised. Treatment stopped for lack of effect in 15% on drug and 50% on placebo. It is a small trial, funded by the maker.
+- 5-ALA with iron: in a Japanese trial, 28 early responders were randomised. Treatment stopped for lack of effect in 15% on drug and 50% on placebo [@Ohtake 2026]. It is a small trial, funded by the maker.
 - Neither is standard UK care.
 ## G
 - Do not say “mitochondrial means maternal”. Most cases are nuclear, and usually recessive.
@@ -1770,7 +1770,7 @@ The Lily Foundation, Epilepsy Action, Ataxia UK.
 - Recessive. Test every sibling, even if well.
 - Newborns can die before the screen result. Plan for at-risk babies from birth.
 ## B
-About 1 in 10,000 UK births. Rates differ: Italy found 1 in 21,960 among nearly 2 million babies screened from 2019 to 2023. It is rare in East Asian and African ancestry.
+About 1 in 10,000 UK births. Rates differ: Italy found 1 in 21,960 among nearly 2 million babies screened from 2019 to 2023 [@Ruoppolo 2025]. It is rare in East Asian and African ancestry.
 ## T
 During a fast, the body breaks fat into shorter chains and makes ketones, which feed the brain. ACADM makes the enzyme for chains of 6 to 12 carbons. When it fails:
 - ketones are too low, so tissues burn more glucose
@@ -1954,7 +1954,7 @@ Some have near normal urine glutaric acid but the same brain risk. If the scan f
 So emergency care up to age 6 matters most.
 ### Transplant results
 - Propionic: 20 French patients had a liver, with or without a kidney. Survival was 75%. Four died around the operation, three from the heart. Control and diet improved, but kidney and mental health often worsened.
-- Methylmalonic: of 35 French patients, 17% had acute brain complications linked to the disease.
+- Methylmalonic: of 35 French patients, 17% had acute brain complications linked to the disease [@Vissac 2026].
 Transplant lowers crises. It is not a cure.
 ### Family sums
 Well sibling with an unrelated partner, if carriers are 1 in 150: 2/3 × 1/150 × 1/4 = 1 in 900. If they are first cousins, use the shared line: 2/3 × 1/4 × 1/4 = 1 in 24.
@@ -3183,7 +3183,7 @@ Do not assume a cause from background alone. New dominant and chromosome conditi
 | Double first cousins | Higher; few good figures |
 | Siblings or parent and child | About 40% severe in one small study (9 of 21) |
 ### Born in Bradford
-This study followed 11,396 babies. Congenital anomalies were about twice as common when parents were first cousins, rising from about 3% to 6%. The link remained after allowing for poverty. Say both parts: “The risk doubles, and 94 in 100 babies do not have such a problem.”
+This study followed 11,396 babies. Congenital anomalies were about twice as common when parents were first cousins, rising from about 3% to 6% [@Sheridan 2013]. The link remained after allowing for poverty. Say both parts: “The risk doubles, and 94 in 100 babies do not have such a problem.”
 ### Worked example 1: known recessive condition
 A man’s brother has a recessive condition. The man is well and marries his first cousin.
 - He is a carrier: 2/3.
@@ -3460,7 +3460,7 @@ Suppose recessive 50%, X-linked 15%, new dominant or hidden dominant 15%, unclea
 - Daughters may be carriers if X-linked.
 A gene result replaces all of this. Do not quote a single figure before testing.
 ### Test yield
-UK eye teams surveyed in 2026 said that about 38% of their cases remain unsolved. A negative result does not mean “not genetic”.
+UK eye teams surveyed in 2026 said that about 38% of their cases remain unsolved [@Souza Mendes 2026]. A negative result does not mean “not genetic”.
 ## D
 Look-alikes for genetic disease:
 - drug toxicity
@@ -4596,7 +4596,7 @@ Nerve conduction (sensory loss: RFC1, FXN, POLG). Vestibular tests. Echo and HbA
 ## X
 ### Yield
 | Study | Finding |
-| US centre, 2014 to 2024: 510 tested | 40% had a genetic diagnosis; SCA27B was the most common, then SCA6 |
+| US centre, 2014 to 2024: 510 tested | 40% had a genetic diagnosis; SCA27B was the most common, then SCA6 [@May 2026] |
 | German study 2026: 107 unsolved, mostly sporadic | 13% had FGF14 expansion; 50% with the typical picture [@Kraus 2026] |
 In the US study, a family history made a genetic result about 3.5 times more likely. But many without one also had a result.
 ### Worked example: sporadic does not mean low risk
@@ -5001,7 +5001,7 @@ Before birth: detailed scan aimed at the organs at risk. After birth: growth, he
 | Phenobarbital, phenytoin | 6 to 7% |
 | Valproate | 10 to 11%, up to 25% at high dose |
 ### Combinations and growth (2026)
-- In a US registry, lamotrigine alone had 2.0% major anomalies. Lamotrigine with topiramate had about 4.5 times this risk (range 1.6 to 11). Other pairs were too few to judge.
+- In a US registry, lamotrigine alone had 2.0% major anomalies. Lamotrigine with topiramate had about 4.5 times this risk (range 1.6 to 11) [@Ng 2026]. Other pairs were too few to judge.
 - In an international registry of 15,893 babies, two or more drugs raised the odds of a growth-restricted infant by about 50%. Topiramate had the largest effect.
 ### Fathers and valproate
 | Source | Finding |
@@ -5192,7 +5192,7 @@ A man with t(11;22) has no other signs. Each sibling has a 1 in 2 chance of carr
 - Timing and sexual difficulty.
 - Autoimmune ovarian failure.
 ## N
-Men with 47,XXY need long-term checks: bones, metabolic health, testosterone, mood, thrombosis risk. Women with ovarian insufficiency need hormones until about 51 for heart, bone and brain. About 5 to 10% conceive on their own. Links between some infertility genes and cancer are being studied. Do not state them as proven.
+Men with 47,XXY need long-term checks: bones, metabolic health, testosterone, mood, thrombosis risk. Women with ovarian insufficiency need hormones until about 51 for heart, bone and brain. About 5 to 10% conceive on their own [@Zhou 2026]. Links between some infertility genes and cancer are being studied. Do not state them as proven.
 ## M
 | Situation | Options |
 | Azoospermia, testis cause | Surgery to find sperm, then ICSI; donor sperm |
@@ -5754,7 +5754,7 @@ He has 8 patches, no freckles and a normal ophthalmic examination. Start with NF
 | Others | 0.10 × 0.6 = 0.06 | 54% |
 So NF1 falls from 85% to about 1 in 4. Age changes everything. The inputs are for teaching.
 ### Mild cases are missed
-In a large US volunteer study, 47% of people with a pathogenic NF1 variant had no diagnosis in their records. Their features were milder on average. So examine parents, whatever the history.
+In a large US volunteer study, 47% of people with a pathogenic NF1 variant had no diagnosis in their records [@Felker 2026]. Their features were milder on average. So examine parents, whatever the history.
 ## D
 - Normal variant.
 - Post-inflammatory marks, mastocytosis (pruritus, raised when rubbed).
@@ -6081,7 +6081,7 @@ Contact, Gene People, International Registry of Werner Syndrome.
 - Learning is usually normal.
 - Recessive, 1 in 4. Test siblings.
 ## B
-About 300 to 500 people are reported worldwide. All ancestries. RECQL4 accounts for about two thirds of cases and ANAPC1 for about 1 in 10. Rare genes with a similar look include CRIPT and DNA2.
+About 300 to 500 people are reported worldwide. All ancestries. RECQL4 accounts for about two thirds of cases and ANAPC1 for about 1 in 10 [@Martins 2023]. Rare genes with a similar look include CRIPT and DNA2.
 ## T
 | Gene | Role | Notes |
 | RECQL4 | Starts DNA copying; repairs breaks | Type 2 |
@@ -6245,7 +6245,7 @@ Bruises, petechiae, spleen, lymph nodes, warts, leg oedema, nails and mouth patc
 ## I
 ### When to suspect
 | Finding in a tumour test | Action |
-| DDX41 likely pathogenic variant at 35% or more, with a second lower-level driver | Presume inherited for immediate care (UKCGG 2026) |
+| DDX41 likely pathogenic variant at 35% or more, with a second lower-level driver | Presume inherited for immediate care (UKCGG 2026) [@Speight 2026] |
 | CEBPA: two variants, one near 50% | Test germline |
 | RUNX1, GATA2, ETV6, ANKRD26 near 50% | Test germline if likely pathogenic |
 | TP53 | Usually acquired in blood; confirm on skin before saying Li-Fraumeni |
@@ -6795,13 +6795,13 @@ Ask whether the panel covers the protein-making genes (CARS1, TARS1, AARS1, MARS
 ## X
 | Feature | How often, about |
 | Brittle hair | 100% |
-| Developmental delay | 86% |
-| Short stature | 73% |
+| Developmental delay | 86% [@Faghri 2008] |
+| Short stature | 73% [@Faghri 2008] |
 | Skin scaling | 65% |
-| Ophthalmic complications | 51% |
-| Infections | 46% |
+| Ophthalmic complications | 51% [@Faghri 2008] |
+| Infections | 46% [@Faghri 2008] |
 | Sun sensitivity | 42% |
-| Pregnancy complications in the mother | 28% |
+| Pregnancy complications in the mother | 28% [@Faghri 2008] |
 These come from a review of 112 published patients. Nineteen died before 10, and 13 of these deaths were from infection. That was 20 times the usual rate. Severe cases are more likely to be published.
 ### Worked example: what does a variant pair predict?
 A child has one ERCC2 variant known in trichothiodystrophy and one that destroys the protein. The null variant adds nothing. So the first variant decides the picture. Expect trichothiodystrophy. If the first variant were an XP type, expect XP.
@@ -7163,11 +7163,11 @@ People with two copies of the founder variant have a similar face, but their imm
 ## X
 | Outcome | Figure, about |
 | Any cancer in 241 patients | 63% [@Wolska-Kuśnierz 2021] |
-| Cancer by 10 years | 40% |
-| Cancer by 20 years | 78% |
-| Non-Hodgkin lymphoma as share of tumours | 63% |
+| Cancer by 10 years | 40% [@Wolska-Kuśnierz 2021] |
+| Cancer by 20 years | 78% [@Wolska-Kuśnierz 2021] |
+| Non-Hodgkin lymphoma as share of tumours | 63% [@Wolska-Kuśnierz 2021] |
 | Median age at first cancer | 9 to 10 |
-| Alive at 20 years | 45%; 86% if no cancer, 30% if cancer |
+| Alive at 20 years | 45%; 86% if no cancer, 30% if cancer [@Wolska-Kuśnierz 2021] |
 | Hypogammaglobulinaemia | 80% or more |
 | Ovarian failure in girls | Nearly all |
 | Normal or borderline IQ in early childhood | About half, then falls |
@@ -7273,7 +7273,7 @@ Adjusted calcium and PTH twice, vitamin D, renal function, magnesium, phosphate,
 | Two or more endocrine tumours | R217 |
 | Suspected calcium-sensing type | R151 or R319 |
 ### A new caution about urine tests
-In a US study of 1,599 people having parathyroid surgery, three were found to have a familial hypocalciuric variant. All three had ratios of 0.010 or more, so the usual cut-off missed them. But only 16% of the group had a gene test. So a “normal” ratio does not exclude it, above all in a young person or with no old normal calcium.
+In a US study of 1,599 people having parathyroid surgery, three were found to have a familial hypocalciuric variant. All three had ratios of 0.010 or more, so the usual cut-off missed them. But only 16% of the group had a gene test [@Taylor 2026]. So a “normal” ratio does not exclude it, above all in a young person or with no old normal calcium.
 ### If CDC73 is found
 Jaw X-ray (panoramic), renal ultrasound or MRI, pelvic ultrasound in women.
 ## V
@@ -7535,7 +7535,7 @@ An international consensus was published in 2026 (we read the abstract only). Th
 ### Two codon 304 variants
 | Variant | Meaning |
 | p.Arg304Ter | Harmful; founder in Northern Ireland and elsewhere |
-| p.Arg304Gln | Found in 0.16% of UK Biobank. A 2025 study says likely benign: no predictive tests and no follow-up |
+| p.Arg304Gln | Found in 0.16% of UK Biobank. A 2025 study says likely benign: no predictive tests and no follow-up [@Loughrey 2025] |
 If a family was told that p.Arg304Gln is the cause, ask the laboratory to review it.
 ### By gene
 | Gene | Tumour | Usual start |
@@ -7770,10 +7770,10 @@ In MUTYH disease, two copies of p.Tyr179Cys are linked to earlier disease than t
 | Any cancer | 82%, median first age 47 [@Gao 2025] |
 | Colorectal cancer | 51%, median age 50 (31 to 73) [@Gao 2025] |
 | Breast cancer | 33%, median age 47 (36 to 68) [@Gao 2025] |
-| 10 or more polyps | 56% of those scoped |
+| 10 or more polyps | 56% of those scoped [@Gao 2025] |
 Most were found because they were ill, so these figures are too high for a well sibling.
 ### One variant only
-In a Turkish study, 0.36% of 8,100 people tested for cancer risk carried p.Gln90Ter, against 0.27% of 10,000 tested for other reasons [@Ertürkmen Aru 2026]. This was not a real difference. And 19% of carriers in the study had another cancer gene variant. So keep looking when you find only one.
+In a Turkish study, 0.36% of 8,100 people tested for cancer risk carried p.Gln90Ter, against 0.27% of 10,000 tested for other reasons [@Ertürkmen Aru 2026]. This was not a real difference. And 19% of carriers in the study had another cancer gene variant [@Ertürkmen Aru 2026]. So keep looking when you find only one.
 ### Worked example: risk to children
 | Affected parent | Partner’s carrier chance | Each child |
 | NTHL1 | About 1 in 300 | 1 × 1/300 × 1/2 = 1 in 600 |
@@ -8282,7 +8282,7 @@ The white line alone (posterior embryotoxon) is found in about 10 to 15% of heal
 ### 96 children in Thailand and the US (2026 reports)
 | Finding | Figure |
 | Glaucoma over about 8 years | 55 to 57% |
-| Of these, needed surgery | 70%, median age 6 months |
+| Of these, needed surgery | 70%, median age 6 months [@Seresirikachorn 2026: surgery results] |
 | Blind at first visit, eyes with glaucoma | 17% |
 | Blind at 5 years | 28% |
 | Blind at 10 years | 36% |
@@ -8621,7 +8621,7 @@ About 1 in 50,000. About half are de novo.
 ## T
 FOXL2 is a transcription factor. It works in the developing eyelids and in ovarian support cells through life. Loss lets follicles run out early.
 | Change | Share in 864 families [@Matton 2026] |
-| Coding sequence variant | 87% |
+| Coding sequence variant | 87% [@Matton 2026] |
 | Deletion of the gene | 8% |
 | Deletion beside the gene | 3% |
 | Translocation or other rearrangement | 2% |
@@ -8781,7 +8781,7 @@ Go straight to R31. Tests for infection add nothing.
 ### Older child or adult
 Cholestanol, ferritin (high with normal iron: FTL), DMPK repeat test, glucose.
 ### Yield
-In 145 Chinese children with no family history, exome testing found a likely damaging variant in 35%. CRYAA was the most frequent. Yield is higher, at 50 to 75%, with bilateral disease or a family history.
+In 145 Chinese children with no family history, exome testing found a likely damaging variant in 35% [@Luo 2025]. CRYAA was the most frequent. Yield is higher, at 50 to 75%, with bilateral disease or a family history.
 ## V
 Gene does not predict lens shape well. The same CRYAA variant can cause a small cornea in one relative and simple cataract in another. Final sight depends more on age at surgery than on gene.
 ### Clues that link gene and body
@@ -9111,7 +9111,7 @@ Retina UK, RNIB, Guide Dogs (children’s service).
 - Early implants on both sides matter, as lip reading and signing will fade with sight.
 - Recessive, 1 in 4.
 ## B
-A 2025 study of gene databases estimated 1 in 29,000 people. Clinic studies give higher figures, near 1 in 6,000 to 25,000. About 1 in 100 people carry a pathogenic variant in an Usher gene, and 1 in 150 carry one in USH2A. Usher syndrome explains 3 to 6% of deaf children.
+A 2025 study of gene databases estimated 1 in 29,000 people [@Redfield 2025]. Clinic studies give higher figures, near 1 in 6,000 to 25,000. About 1 in 100 people carry a pathogenic variant in an Usher gene, and 1 in 150 carry one in USH2A. Usher syndrome explains 3 to 6% of deaf children.
 ## T
 | Type | Genes |
 | 1 | MYO7A (about half), CDH23, PCDH15, USH1C, USH1G |
@@ -9651,7 +9651,7 @@ In up to a third of people with mild disease, only one clear variant is found. L
 Sight cannot be predicted closely in one child.
 ## X
 ### Eyes in babies: a 2026 Dutch study
-Of 60 infants, 92% were late to fix and follow. Half did so by 3.2 months, and nearly all by 6 months. Sharpness then rose quickly, and settled at the low end of normal for age on baby tests.
+Of 60 infants, 92% were late to fix and follow [@Neijzen 2026]. Half did so by 3.2 months, and nearly all by 6 months. Sharpness then rose quickly, and settled at the low end of normal for age on baby tests.
 | Outcome in older children and adults | Figure, about |
 | Sight | 6/18 to 6/60 |
 | Can drive in the UK | Minority |
@@ -9899,12 +9899,12 @@ There is no clear pattern by gene. Imaging tells more about outcome than genes d
 | Finding (Brazil, 48 people) | Figure |
 | Small optic nerves | 93%, mostly both eyes |
 | Midline brain change | 95% |
-| At least one hormone low | 73% |
+| At least one hormone low | 73% [@Braga 2025] |
 | More than one hormone low | Two thirds of those |
 | All three signs | Over a third |
 | Mother aged 25 or under | 50% |
 ### Missing septum or corpus callosum on a prenatal scan
-In a US centre, 86 babies had full checks after such a scan. The diagnosis was made in 36%. Of these 31, most (71%) had small optic nerves only. Nine babies had hormone problems, and seven of them needed regular hydrocortisone. This was a referral centre, and some babies had wider corpus callosum defects. So risk is lower for a truly isolated missing septum.
+In a US centre, 86 babies had full checks after such a scan. The diagnosis was made in 36%. Of these 31, most (71%) had small optic nerves only [@Phillipi 2025]. Nine babies had hormone problems, and seven of them needed regular hydrocortisone. This was a referral centre, and some babies had wider corpus callosum defects. So risk is lower for a truly isolated missing septum.
 ### Recurrence
 | Situation | Risk |
 | No gene, parents well | Under 1 to 2% |
@@ -10143,7 +10143,7 @@ Score for Marfan syndrome (Ghent). Measure arm span, sitting height and joint ra
 - Eye length, corneal shape, pressure, retina.
 - Hand X-ray if short.
 ### Yield is high
-In 497 Chinese patients with lens dislocation from birth or childhood, targeted sequencing found a cause in 93%. FBN1 made up 83% and other genes 10%. People without an FBN1 variant had a worse slip and more other ophthalmic complications.
+In 497 Chinese patients with lens dislocation from birth or childhood, targeted sequencing found a cause in 93%. FBN1 made up 83% and other genes 10% [@Jia 2026]. People without an FBN1 variant had a worse slip and more other ophthalmic complications.
 ## V
 | FBN1 variant | Eye picture |
 | Loses a cysteine | Lens dislocation more likely |
@@ -10435,7 +10435,7 @@ People with small losses at the very end of 5p had mild and non-specific feature
 ### Adults: new studies in 2026
 | Study | Finding |
 | 70 adults, median age 31 | Insomnia in 49%, insomnia in 36%. Many with a sleep problem had never been assessed |
-| 23 adults, aged 18 to 50 | Feeding difficulties began at birth in 96%, and dysphagia went on through life |
+| 23 adults, aged 18 to 50 | Feeding difficulties began at birth in 96%, and dysphagia went on through life [@Sforza 2026] |
 ### Worked example: recurrence
 A baby has a 5p deletion with extra material from 13q. The mother carries a balanced t(5;13), and has had one other loss.
 - Often quoted risk of a live-born affected child: about 9 to 19%.
@@ -10561,7 +10561,7 @@ A children’s radiologist read each MRI without knowing the history. All but on
 | Corpus callosum change | 67% |
 | Large fluid spaces | 65% |
 | Large cisterna magna | 50% |
-| Polymicrogyria (too many small folds) | 48% |
+| Polymicrogyria (too many small folds) | 48% [@Fetta 2024] |
 All 14 children with polymicrogyria had it around the Sylvian fissure, and in 10 it was bilateral. This helps to explain the poor speech, drooling and dysphagia. So these MRI signs in a hypotonic child should prompt a skin or cheek test.
 ### Pregnancy study of 114 people
 Diaphragmatic hernia, congenital heart defects and short upper limbs were the most useful signs. None was present in every baby, and none was specific on its own.
@@ -10857,11 +10857,11 @@ Skill loss was often reported in two studies with 374 and 207 people. Some happe
 | Source | Brain MRI |
 | US-led guideline, 2023 | At diagnosis with spine, then brain every 1 to 2 years from age 10 to at least 40 |
 | European consensus, 2023 | Personal plan, with brain imaging at 14 to 16 |
-The European group put the tumour risk at 2 to 4% in people with a ring. Those who get tumours often have several. Agree a plan with the regional <a href="#ref-nf2-related-schwannomatosis">NF2</a> centre, and weigh up the need for an anaesthetic.
+The European group put the tumour risk at 2 to 4% in people with a ring [@Koza 2023]. Those who get tumours often have several. Agree a plan with the regional <a href="#ref-nf2-related-schwannomatosis">NF2</a> centre, and weigh up the need for an anaesthetic.
 ### Worked example: tumour risk before the karyotype
 A child has an end deletion. The ring test is not back.
-- Chance of a ring: 10 to 20%. Take 15%.
-- Tumour risk with a ring: 2 to 4%. Take 3%.
+- Chance of a ring: 10 to 20% [@Koza 2023]. Take 15%.
+- Tumour risk with a ring: 2 to 4% [@Koza 2023]. Take 3%.
 - 0.15 × 0.03 = 0.0045, or about 1 in 220.
 - Karyotype shows no ring: this extra risk goes.
 ### Worked example: metachromatic leukodystrophy
@@ -10991,7 +10991,7 @@ Brow loss with rough red skin is called ulerythema ophryogenes. It is a strong c
 - Immune tests with frequent infections: lymphocyte counts, IgG, IgA and IgM.
 ## V
 ### Cancer (2025)
-US researchers pooled 690 people from 198 publications. Eleven (1.6%) had cancer. This was about five times the usual rate for age, and about 24 times for acute lymphoblastic leukaemia. The extra risk seemed to be before age 3. Case reports over-count rare events, so treat these figures with care.
+US researchers pooled 690 people from 198 publications. Eleven (1.6%) had cancer [@Bess 2025]. This was about five times the usual rate for age, and about 24 times for acute lymphoblastic leukaemia. The extra risk seemed to be before age 3. Case reports over-count rare events, so treat these figures with care.
 ### Epilepsy (2024)
 In a survey of 138 families, 74 people had epilepsy. Oxcarbazepine gave the best control in carers’ reports. Levetiracetam was the drug used most, but did less well. This was not a trial, and the best drug depends on the seizure type.
 ### Immunity (2025)
@@ -11102,7 +11102,7 @@ CFC International, Noonan Syndrome Association, RASopathies Network, Epilepsy Ac
 - Ultrasound every 3 months to age 14 is the current international advice.
 - Papillomas appear from about 2, but are not needed for diagnosis.
 ## B
-About 1 in 300,000 births in some estimates, and rarer in others. Nearly all arise on the father’s chromosome, with an older father on average.
+About 1 in 300,000 births in some estimates, and rarer in others [@Gripp 2019]. Nearly all arise on the father’s chromosome, with an older father on average.
 ## T
 | Variant | Picture |
 | p.Gly12Ser | Classic; lower cancer rate in the group |
@@ -11159,7 +11159,7 @@ A baby with p.Gly12Ser had a multifocal atrial tachycardia that many drugs did n
 | Feeding difficulties | Nearly all |
 | Hypertrophic cardiomyopathy | 60% |
 | Arrhythmia | Half |
-| Pulmonary stenosis | 20% |
+| Pulmonary stenosis | 20% [@Gripp 2019] |
 | Aortic dilatation | 5% |
 | Cancer by 20 | 13% |
 Of 37 people followed with ventricular hypertrophy, 37% got worse, 27% were stable and 14% resolved. The rest had other or unclear courses.
@@ -11445,13 +11445,13 @@ In an international group of 54 people, 16 took olanzapine [@Vermeulen-Kalk 2026
 Seven people with new EHMT2 variants had the same look, histone marks and blood methylation pattern. So a positive methylation profile with normal EHMT1 should lead you to EHMT2.
 ### Two large groups
 | Feature | Boston, 65 people (2025) |
-| Congenital heart defect | 40% |
-| Autism | 38% |
-| Hearing loss | 32% |
-| Constipation | 31% |
-| Marked motor problems | 24% |
-| Epilepsy | 15%; hard to treat in 9% |
-Among 103 people tested in 2024, 98% of those who spoke had a speech disorder. Learning ranged from average (15%) to severe disability (15%). Neither age nor genotype explained the range. A corrected version of this paper came out in 2025.
+| Congenital heart defect | 40% [@Frazier 2025] |
+| Autism | 38% [@Frazier 2025] |
+| Hearing loss | 32% [@Frazier 2025] |
+| Constipation | 31% [@Frazier 2025] |
+| Marked motor problems | 24% [@Frazier 2025] |
+| Epilepsy | 15%; hard to treat in 9% [@Frazier 2025] |
+Among 103 people tested in 2024, 98% of those who spoke had a speech disorder [@Morison 2024]. Learning ranged from average (15%) to severe disability (15%) [@Morison 2024]. Neither age nor genotype explained the range. A corrected version of this paper came out in 2025.
 ## X
 ### Follow-up in the 2026 guideline
 | Area | Advice |
@@ -11593,7 +11593,7 @@ How to check the ear lobe: look from the front, then lift the hair and look from
 | Study | Finding |
 | 40 people, Italy (2021) | 36 had epilepsy, and all of those over 5. Mean start 3.4 years. Absences came later, at about 7 |
 | Same study | Electrical status in sleep in 14 of 36, mostly from 5 to 13 |
-| 31 children, China (2026) | 58% began with fever. A third had convulsive status epilepticus |
+| 31 children, China (2026) | 58% began with fever. A third had convulsive status epilepticus [@Ju 2026] |
 | Both | Valproate and levetiracetam helped most |
 About 4 in 10 Chinese children had abdominal symptoms with their seizures. In a child with bowel disease, these are easy to mistake for a bowel problem.
 ### Why do only some have Hirschsprung disease? (2026)
@@ -11747,7 +11747,7 @@ In older studies, 18% of people with the condition had only one variant found an
 ### Neutropenia (2026 review)
 Of 293 published people, 77% had neutropenia.
 | Group in the review | Neutropenia |
-| White European | 91% |
+| White European | 91% [@Rotulo 2026] |
 | Arab | 59% |
 | Asian | 47% |
 Serious infections were few. Mouth problems were common. Some had immune system overactivity, such as autoimmune disease. So a normal count does not rule out the condition, above all outside Europe.
@@ -11897,7 +11897,7 @@ Carers of 93 people filled in a survey. 45% reported that skills had been lost.
 | Movement | 55% |
 The median age was 15 years. Infection and hormone changes were common triggers. A few carers felt that immune treatment had helped. This is not proof. People with problems are also more likely to answer a survey.
 ### What published cases show (2026)
-A review of 72 published people included 50 males and 22 females. Startle falls were seen in 12.5%, seizures in 15% and scoliosis in 33%. These are lower than clinic figures, since old case reports often leave signs out.
+A review of 72 published people included 50 males and 22 females. Startle falls were seen in 12.5%, seizures in 15% and scoliosis in 33% [@Maity 2026]. These are lower than clinic figures, since old case reports often leave signs out.
 ### Anaesthetic risk
 Case reports describe a hard airway, and one collapse during spine surgery in a person with a heart out of place. Plan early with heart and airway experts.
 ## X
@@ -12039,7 +12039,7 @@ The oldest was 68. This is the largest group examined in person so far.
 | Periods of not eating or drinking | 45% |
 | Hearing loss | 38% |
 | Epilepsy | 33% |
-| Alpha thalassaemia | 30% |
+| Alpha thalassaemia | 30% [@Noordhuis-Zijderveld 2025] |
 ### Why do blood figures differ?
 Older reports found HbH in about 85%. Many of those people were found because of their blood film. Now most are found by gene tests. So the true share may be lower. Numbers also depend on how long the laboratory looks.
 ### Treatment research
@@ -12187,7 +12187,7 @@ Two major features, or one major and two minor.
 | Affected close relative (in some lists) | Greying hair before 30 |
 ## V
 ### Balance (2025)
-French children with a gene diagnosis and hearing loss were tested. 64% had a balance problem, mostly in the semicircular canals. All with SOX10 variants had an unusual inner ear shape. This was rare with other genes.
+French children with a gene diagnosis and hearing loss were tested. 64% had a balance problem, mostly in the semicircular canals [@Benifla 2025]. All with SOX10 variants had an unusual inner ear shape. This was rare with other genes.
 ### Cochlear implants
 | Study | Finding |
 | Pooled review of 192 people (2023) | Good result in 90%; surgical problems in 5% [@Vanstrum 2023] |
@@ -12333,9 +12333,9 @@ An Australian group used a new formula that takes away the background risk. It l
 | 15q24 deletion | 100% | 100% (range 23 to 100) |
 These do not cover epilepsy, autism or schizophrenia. So for 15q13.3 the chance of any problem is higher than 22%.
 ### Did the 15q11.2 change explain the child? (2024)
-In 35 Italian children with a 15q11.2 change, exome testing found another clear cause in 11 of 32 (34%). A further array finding was present in 3. So do not stop at 15q11.2.
+In 35 Italian children with a 15q11.2 change, exome testing found another clear cause in 11 of 32 (34%) [@Meossi 2024]. A further array finding was present in 3. So do not stop at 15q11.2.
 ### Before birth (2026)
-A Chinese centre followed 20 babies with 15q11.2 deletion for up to nearly 4 years. None had developmental problems. Pooled cases with proper follow-up gave 5.5%.
+A Chinese centre followed 20 babies with 15q11.2 deletion for up to nearly 4 years. None had developmental problems. Pooled cases with proper follow-up gave 5.5% [@Yu 2026].
 ### Congenital heart defects (2026)
 In a US heart registry, 15q11.2 deletion was about 4 times commoner than in controls. It was linked with one rare defect of the lung veins. The absolute risk stays small, and extra scans for all are not proven.
 ## X
@@ -12476,7 +12476,7 @@ Chance of intellectual disability above the background rate:
 | Distal deletion (SH2B1) | 38% | 10% |
 Speech, weight and autism are not in these figures.
 ### Language in school-age children (2024)
-Belgian researchers tested 33 children. Severe language problems were found in 70%, with either change. Children with the deletion found speaking harder than understanding. Word knowledge was a strength.
+Belgian researchers tested 33 children. Severe language problems were found in 70%, with either change [@Verbesselt 2024]. Children with the deletion found speaking harder than understanding. Word knowledge was a strength.
 ### Adults in UK Biobank (2024)
 The team studied 73 people with the deletion and 89 with the duplication [@Auwerx 2024]. The deletion affected far more health measures. Much of the heart and metabolic risk came through weight. So weight care may prevent some later illness.
 ### Thinking skills (2025)
@@ -12629,7 +12629,7 @@ These are for intellectual disability above the background rate.
 ### Thinking skills
 Two studies (2023 and 2025) used the same computer tests. People with the duplication made fewer errors than those with the deletion, but were slower. Allow extra time at school and in tests. The people came from clinics, so well carriers are under-counted.
 ### Schizophrenia (2014)
-In 47,005 people, the duplication was found in 0.014% of those with schizophrenia and 0.085% of controls. The odds ratio was 0.17. This was the first change of this kind that seemed to protect. The numbers of carriers were small.
+In 47,005 people, the duplication was found in 0.014% of those with schizophrenia and 0.085% of controls [@Rees 2014]. The odds ratio was 0.17. This was the first change of this kind that seemed to protect. The numbers of carriers were small.
 ### Pregnancy screening in Denmark (2024)
 | Measure | Classic duplication |
 | PAPP-A | Low, about 0.6 MoM |
@@ -12777,7 +12777,7 @@ How to find supernumerary nipples: draw a line in your mind from the axilla to t
 ### Tumour risk (2024)
 Two sources quote it in different ways.
 | Source | Figure |
-| International surveillance update | Wilms tumour 5.1% and hepatoblastoma 5.1%, in 189 reported people |
+| International surveillance update | Wilms tumour 5.1% and hepatoblastoma 5.1%, in 189 reported people [@Nisbet 2024] |
 | GeneReviews, 2024 | 15.8% for any tumour |
 Mean age was 28 months for Wilms tumour (up to 7 years) and 17 months for hepatoblastoma (up to 3 years). Other tumours are single reports. One brain tumour was added in 2026. Published cases over-count tumours.
 ### Females
@@ -12790,11 +12790,11 @@ Missense variants need laboratory work. In 2025 and 2026, two groups showed how 
 | Large mouth | 84% |
 | Macroglossia | 81% |
 | Organomegaly | 60% |
-| Supernumerary nipples | 59% |
+| Supernumerary nipples | 59% [@Nisbet 2024] |
 | Renal changes | 58% |
 | Intellectual disability | 58% |
-| Congenital heart defect | 46% |
-| Diaphragmatic hernia | 30% |
+| Congenital heart defect | 46% [@Nisbet 2024] |
+| Diaphragmatic hernia | 30% [@Nisbet 2024] |
 Mild cases are often missed, so these are likely to be too high.
 ### Worked example: how many scans?
 Diagnosis at birth, with scans every 3 months to age 7.
@@ -12896,7 +12896,7 @@ Both are rare and under-diagnosed. Hundreds of people with Temple syndrome and a
 ### Mechanisms in Temple syndrome (UK and Dutch group, 2026)
 | Mechanism | Share |
 | Both copies from the mother: UPD(14)mat | 52% |
-| Loss of methylation alone | 41% |
+| Loss of methylation alone | 41% [@Juriaans 2026] |
 | Deletion on the father’s copy | 6% |
 Older papers gave a much higher share to UPD, because loss of methylation was not tested.
 ### Biology
@@ -12935,7 +12935,7 @@ Seventy-one people in the UK and the Netherlands were studied.
 | Early feeding difficulties | 87% |
 | Short at 1 to 3 years | 73% |
 | Small at birth | 68% |
-| Precocious puberty | 62% |
+| Precocious puberty | 62% [@Juriaans 2026] |
 | Obesity | 47% |
 | High plasma lipids | 38% |
 | Growth hormone deficiency | 27% |
@@ -13084,7 +13084,7 @@ Few bile ducts plus three of these: cholestasis, congenital heart defect, butter
 | 18 years | 40% |
 Bilirubin between 6 and 12 months helps to predict. With a middle value under 5 mg/dl (about 85 µmol/l), 79% reached adult life with their own liver.
 ### Bile acids (2025)
-In 570 children, a bile acid level under 102 µmol/l went with better liver survival. This was before the new drugs.
+In 570 children, a bile acid level under 102 µmol/l went with better liver survival [@Murillo Perez 2025]. This was before the new drugs.
 ### IBAT inhibitors
 | Drug | Evidence | UK position when checked |
 | Odevixibat | ASSERT trial, 52 children: more pruritus relief than placebo at 24 weeks; diarrhoea in 29% | NICE appraisal in progress [@Ovchinsky 2024] |
@@ -13372,8 +13372,8 @@ An Amsterdam unit studied 240 babies over 24 years. All tests were done in 75%, 
 | Finding in those fully screened | Share |
 | Spine defect | 32% |
 | Congenital heart defect | 28% |
-| VACTERL or like it | 28% |
-| Known genetic diagnosis | 13%, mostly trisomy 21 |
+| VACTERL or like it | 28% [@Schwarz 2026] |
+| Known genetic diagnosis | 13%, mostly trisomy 21 [@Schwarz 2026] |
 ### IVF (2026)
 Among 1.56 million births in four US states, IVF was linked with VACTERL (odds ratio 1.86). The absolute risk stayed very low.
 ### Cancer (2026)
@@ -13492,7 +13492,7 @@ VACTERL Association Support Group, TOFS, Bladder and Bowel UK, Reach, Contact.
 ## B
 | UK study | Finding |
 | Greater Manchester schools, 2021 | 1.8% had it; 3.6% with possible cases (220 children) [@McCarthy 2021] |
-| Bristol birth group, 2018 | 6 to 17% screened positive; this is not the same as a diagnosis |
+| Bristol birth group, 2018 | 6 to 17% screened positive; this is not the same as a diagnosis [@McQuire 2019] |
 None of the Manchester children had been diagnosed before. Rates are much higher in children in care and in youth justice.
 ## T
 | SIGN 156 term | Meaning |
@@ -13531,7 +13531,7 @@ All three facial signs must be there to count. One or two do not.
 - Alcohol markers in meconium are research tools, and are not used to test mothers without consent.
 ## V
 ### Genetics in children with the diagnosis (2026)
-An Australian clinic tested 157 children by microarray. A rare change was found in 38 (24%). Only 4 had a recognised neurosusceptibility syndrome, and 32 had changes of uncertain meaning. So testing sometimes finds a second diagnosis. It often finds uncertainty. Warn families of both.
+An Australian clinic tested 157 children by microarray. A rare change was found in 38 (24%) [@Byrnes 2026]. Only 4 had a recognised neurosusceptibility syndrome, and 32 had changes of uncertain meaning. So testing sometimes finds a second diagnosis. It often finds uncertainty. Warn families of both.
 ### New Australian criteria (2026)
 These set a minimum level of alcohol exposure. The UK guide does not set one. This may change how studies compare.
 ### Blood and methylation markers
@@ -14141,8 +14141,8 @@ How to check for livedo: look at the forearms and thighs in a cool room. The lac
 All causative variants were in genes that ClinGen rates as definite or strong. So a wide panel adds more uncertainty than answers.
 ### ACTA2: 277 people (2015)
 | Outcome | Figure |
-| Aortic event by follow-up | 48% |
-| First event was a dissection | 88% of events |
+| Aortic event by follow-up | 48% [@Regalado 2015] |
+| First event was a dissection | 88% of events [@Regalado 2015] |
 | Died at the dissection | 25% |
 | Median age, type A | 36 |
 | Median age, type B | 27 |
@@ -14290,7 +14290,7 @@ The full text has the detail. Read it before you plan treatment.
 In 70 people, lesions grew fastest before about age 10 and slowed towards adult life. The frontal bone grew most. Growth hormone excess gave faster growth. Bisphosphonates made no difference to growth.
 ### Denosumab for pain: 16 reports, 86 people treated (2026)
 | Outcome | Result |
-| Less pain | 82% |
+| Less pain | 82% [@Yau 2026] |
 | Side effects | 56% |
 | Rebound hypercalcaemia after stopping | 9%; half of these were severe |
 These were not controlled trials. Use only in expert centres, with a plan for stopping.
@@ -14588,7 +14588,7 @@ Spina bifida occulta on X-ray, with normal skin and no symptoms, is a common var
 ## V
 ### Fetal surgery: MOMS trial (2011)
 | Outcome | Before birth | After birth |
-| Shunt by 12 months | 40% | 82% |
+| Shunt by 12 months | 40% | 82% [@Adzick 2011] |
 | Death or need for a shunt | 68% | 98% |
 Movement and walking were also better. There was more prematurity, and the scar on the uterus was weaker. Surgery is offered before 26 weeks in chosen cases. In the UK it is done in a small number of centres.
 ### Stem cells with fetal surgery (2026)
@@ -14601,7 +14601,7 @@ In a first trial, six babies had placenta stem cells placed on the repair. There
 | Anencephaly group | 20% |
 Numbers are tiny, and the authors warn that a variant may not be the cause. But the encephalocele figure fits long experience.
 ### Fortified flour
-A pooled review of 14 studies (2026) found 44% fewer defects after countries made it law. The UK adds 0.25 mg per 100 g of flour, and expects about 20% fewer, or 200 a year. The effect is smaller, as the dose is low and wholemeal and gluten-free flour are left out.
+A pooled review of 14 studies (2026) found 44% fewer defects after countries made it law [@Moges 2026]. The UK adds 0.25 mg per 100 g of flour, and expects about 20% fewer, or 200 a year. The effect is smaller, as the dose is low and wholemeal and gluten-free flour are left out.
 ## X
 ### Recurrence for isolated defects
 | Relation | Chance, about |
@@ -14749,7 +14749,7 @@ Experts agreed on major and minor criteria that join body signs, measurements, X
 ### UK children: 44 at the Evelina (2026)
 | Finding | Result |
 | Hippocampus not fully turned, in those scanned | 23 of 25 (92%) |
-| Extra help at school | 71% |
+| Extra help at school | 71% [@Baxter 2026] |
 | Education, health and care plan | 29% |
 | Diagnosed neurodevelopmental disorder | 20% |
 Not all were scanned, so the first figure may be high. But the old line that “learning is normal” is out of date.
@@ -14860,9 +14860,9 @@ Often quoted as 1 in 15,000 to 20,000 for all types. The X-linked form affects a
 | Gene | Inheritance | Share in 183 solved families (2026) |
 | EDA | X-linked | 85% |
 | WNT10A | Recessive; mild signs with one copy | 9% |
-| EDAR | Dominant or recessive | 6.5% |
+| EDAR | Dominant or recessive | 6.5% [@Kovalskaia 2026] |
 | EDARADD | Dominant or recessive | None in this group; rare |
-This was a Russian group of 261 families. In all, 70% had an answer.
+This was a Russian group of 261 families [@Kovalskaia 2026]. In all, 70% had an answer.
 ### Biology
 EDA is a signal from the skin surface. It binds to EDAR, and the message passes through EDARADD to NF-kappa B. This starts the small buds that become hair, teeth and sweat glands. The signal is needed only for a short time before birth. That is why treatment after birth does not work.
 WNT10A acts in tooth buds, so hypodontia can be the only sign.
@@ -14901,7 +14901,7 @@ How to test a mother: paint iodine on her back, let it dry and dust with starch.
 | EDELIFE trial | Three injections, 3 weeks apart. Results are expected from 2027 |
 Groups are tiny, and some authors hold patents. The main trial compares treated boys with untreated relatives or matched boys. It was listed as recruiting when we checked, and A Cardiff team has worked with this group. Ask about current UK sites early in pregnancy.
 ### What carriers think (2025)
-In a survey, 80% were likely to take part in a trial. Of the first 33 women screened, 52% chose a scan of tooth buds and not an invasive test.
+In a survey, 80% were likely to take part in a trial [@Schneider 2025]. Of the first 33 women screened, 52% chose a scan of tooth buds and not an invasive test [@Schneider 2025].
 ### Women
 Up to 80% of carriers have some sign, most often missing or small teeth. A few are as severe as boys, through skewed X-inactivation.
 ## X
@@ -15367,11 +15367,11 @@ A French study tested 73 people with vertebral defects (2018).
 So the X-ray decides the test. Outside the definition the yield is poor.
 ## V
 ### TBX6 in congenital scoliosis (2015)
-Of 161 people in China with sporadic disease, 17 (11%) had lost one copy. All 17 had the weak version on the other side. None of 166 controls had lost a copy.
+Of 161 people in China with sporadic disease, 17 (11%) had lost one copy [@Wu 2015]. All 17 had the weak version on the other side. None of 166 controls had lost a copy.
 ### Spondylothoracic dysostosis (MESP2)
 | Study | Finding |
-| 27 people, Puerto Rico (2004) | 8 of 18 followed from birth died in 6 months: 44% |
-| 11 adults with no surgery (2024) | Average lung capacity 22% of expected, yet good quality of life |
+| 27 people, Puerto Rico (2004) | 8 of 18 followed from birth died in 6 months: 44% [@Cornier 2004] |
+| 11 adults with no surgery (2024) | Average lung capacity 22% of expected, yet good quality of life [@Ramirez 2024] |
 The adult study questions the rule that all should have chest-expanding surgery. This form was once called always fatal. That is wrong, and matters for counselling.
 ### Names
 “Jarcho-Levin syndrome” has been used for several conditions. Use the X-ray pattern and gene name.
@@ -15813,9 +15813,9 @@ How to tell synostosis from a flat head caused by lying position: look down from
 | Craniosynostosis | 85% |
 | Bilateral coronal | 47.5% |
 | Unilateral coronal | 28% |
-| Hearing loss | 71% |
+| Hearing loss | 71% [@Kruszka 2016] |
 | Developmental delay | 66% |
-| Intellectual disability | 36% |
+| Intellectual disability | 36% [@Kruszka 2016] |
 | ADHD | 24% |
 | Fits | 20% |
 | Cleft | 1% |
@@ -16111,12 +16111,12 @@ How to test webbing: spread the fingers. Skin that reaches past the first third 
 ## V
 ### Does pressure come back?
 | Study | Finding |
-| Rotterdam, 32 people, median 13 years (2021) | One operation was enough in 80%. 7 had papilloedema before surgery and 2 only after |
-| Liverpool, 35 people, 22 with first care there (2023) | 41% had a second operation; in 14% it was for pressure |
+| Rotterdam, 32 people, median 13 years (2021) | One operation was enough in 80%. 7 had papilloedema before surgery and 2 only after [@den Ottelander 2021] |
+| Liverpool, 35 people, 22 with first care there (2023) | 41% had a second operation; in 14% it was for pressure [@Kurzbuch 2023] |
 Older papers gave up to 42% with later surgery for pressure. In the Dutch group, abnormal veins on one side were linked with papilloedema. In the UK group, 14% had no craniosynostosis.
 ### Breast cancer: two studies that disagree
 | Study | Finding |
-| Sweden, 15 families (2007) | 15 of 29 women over 25 had breast cancer |
+| Sweden, 15 families (2007) | 15 of 29 women over 25 had breast cancer [@Sahlin 2007] |
 | Australia, people with a proven TWIST1 variant (2009) | None, in a group of similar power |
 The Swedish families were diagnosed on signs. The cluster may be due to chance or to another shared cause. There is no evidence for extra breast screening. If the family has breast cancer, assess it in the usual way.
 ## X
@@ -16254,12 +16254,12 @@ How to feel for a hidden cleft: with a gloved finger, run back along the middle 
 ### Types of cleft differ by country
 | Study | Finding |
 | Finland, 151 people (2026) | Cleft palate alone 70%; cleft lip and palate 21.5%; pits in 93% |
-| Japan, 22 people (2026) | Cleft lip and palate 59%; pits in 86%; none had open cleft palate alone |
+| Japan, 22 people (2026) | Cleft lip and palate 59%; pits in 86%; none had open cleft palate alone [@Thao 2026] |
 This follows the pattern of isolated clefts in each country. Both groups came from cleft centres, so people with pits only are missing.
 ### No family history
-In the Japanese group, 59% had no recorded family history of pits or clefts. This may be de novo variants, or signs that no one looked for.
+In the Japanese group, 59% had no recorded family history of pits or clefts [@Thao 2026]. This may be de novo variants, or signs that no one looked for.
 ### Surgery results
-Older reports found more wound problems after palate repair. In 2026, bone grafts to the gum worked as well as in others (96% against 95%), though clefts were more severe.
+Older reports found more wound problems after palate repair. In 2026, bone grafts to the gum worked as well as in others (96% against 95%), though clefts were more severe [@Best 2026].
 ## X
 | Sign with an IRF6 variant | How often, about |
 | Any sign | 90% or more |
@@ -16410,7 +16410,7 @@ More common in those affected: genu valgum, scoliosis, pes planus, sinus and res
 | Finding | Share |
 | Osteoporosis | 57% |
 | Low bone density | 21% |
-| Short stature | 29% |
+| Short stature | 29% [@Dincsoy Bir 2017] |
 This is a small group from a hospital clinic. But it supports testing bone density.
 ### Does the variant predict severity?
 In nine people in Thailand (2026), truncating variants went with a shorter skull base. The number of supernumerary teeth did not follow variant type. It is not useful for predicting one person’s teeth.
@@ -16563,7 +16563,7 @@ How to feel for an osteoma: run a fingertip slowly along the lower edge of the j
 ### Isolated supernumerary teeth
 | Study | People | Main result |
 | Portugal, 2026 | 1,992 X-rays | 1.66% had one or more. Of the front ones, 87% were stuck |
-| China, 2025 | 782 patients with 1,093 supernumerary teeth | 64% had only one. 58% of teeth caused a problem. 2.3 boys to each girl |
+| China, 2025 | 782 patients with 1,093 supernumerary teeth | 64% had only one. 58% of teeth caused a problem. 2.3 boys to each girl [@Xue 2025] |
 The China study included only people with supernumerary teeth and no syndrome, so it cannot say how often a syndrome is the cause.
 ### How common are dental signs in polyposis?
 | Study | Jaw osseous outgrowths or dense areas | Dental anomalies |
@@ -16967,8 +16967,8 @@ Neck movement: ask for ear to shoulder, then chin to shoulder. Side bend is lost
 | 40,450 scans, Turkey (2024) | 85% had one joined level; 27% had neck scoliosis. Extra anomalies went with scoliosis, high fusion and fused segments in a row |
 | 95 children at an ear, nose and throat clinic, US (2018) | 52% conductive hearing loss, 40% nerve hearing loss, 39% dysphagia |
 | 23 young men, Turkey (2006) | 9 had hearing loss, 5 a heart problem, 1 renal agenesis |
-| 93 adults, US (2025) | 29% scoliosis; 26% had spine surgery |
-| 718 people at a spine unit, China (2022) | 18.5% had surgery. Instability doubled the odds |
+| 93 adults, US (2025) | 29% scoliosis; 26% had spine surgery [@Santangelo 2025] |
+| 718 people at a spine unit, China (2022) | 18.5% had surgery. Instability doubled the odds [@Ding 2022] |
 The figures differ because the clinics differ. An ear clinic sees deaf children. A spine unit sees people in pain. A person found by chance has a lower risk than any of these.
 ### Genes in the high-risk type
 Twenty-one people had the skull joined to C1 and also C2 joined to C3 (“sandwich fusion”). This leaves all movement at C1-C2, which can slip. Exome testing found two new FGFR2 variants and four in PAX1 or MYO18B (2024). These are candidates and not proven causes. Do not report them to families as an answer.
@@ -17264,14 +17264,14 @@ One boy was alive at 9. His parents valued his life. The authors suggest that te
 ### Vosoritide in one child (Austria, 2025)
 | Measure over 28 months | Change |
 | Growth | 1.6 cm a year at first; 2.0 cm a year faster by the end |
-| Lung capacity | 65% higher |
+| Lung capacity | 65% higher [@Montero-Lopez 2025] |
 | Narrow skull opening | Still severe, no worse |
 She was 9 and already a long-term survivor. One case has no comparison, and lungs grow with age. It is not an approved use.
 ### Testing the mother’s blood
 In a 2018 study, a sequencing test found all six affected pregnancies and gave no false alarm in 15 others.
 ## X
 ### Worked example: how sure is “100%”?
-Six out of six is 100%. But with six cases, the true figure could be as low as 54% (95% range 54 to 100%). Specificity from 15 controls ranges from 78 to 100%. Small studies cannot prove a perfect test. UK laboratories hold far more data.
+Six out of six is 100%. But with six cases, the true figure could be as low as 54% (95% range 54 to 100%) [@Ren 2018]. Specificity from 15 controls ranges from 78 to 100%. Small studies cannot prove a perfect test. UK laboratories hold far more data.
 ### Worked example: a normal R309
 The scan makes you 70% sure. Say the test finds 98%.
 - Has it, normal test: 0.7 × 0.02 = 0.014.
@@ -17664,7 +17664,7 @@ How to see the short finger tips: look at the hand from the back and compare the
 In the 2013 study, most of the boys with no variant had no cause found in the mother either. There was no clear link between the variant and severity. So a normal test does not rule out a genetic cause, and a positive test does not predict the outlook.
 ### On scan before birth (2024 review of 22 fetuses)
 | Finding | Share |
-| Small nose | 55% |
+| Small nose | 55% [@Broeren 2024] |
 | Stippling | 41% |
 | Excess fluid | 32% |
 | Shortened long bones | 23% |
@@ -17943,7 +17943,7 @@ Twenty children had surgery at an average age of 6. All 15 with metalwork healed
 ### Eyes in Kniest dysplasia (UK, 2015)
 Eight people were studied, and 7 had an ophthalmic examination. Six had high myopia, and all 7 had abnormal eye gel. One lost the retina in both eyes in his 20s. The Cambridge team advises regular ophthalmic surveillance in all COL2A1 conditions.
 ### Eyes in Stickler syndrome (US, 2026)
-Lattice change (thin retina) was seen in 50% of 32 people with COL2A1 and 8% of 13 with COL11A1. The COL2A1 group was older, which may explain part of the gap.
+Lattice change (thin retina) was seen in 50% of 32 people with COL2A1 and 8% of 13 with COL11A1 [@MacLachlan 2026]. The COL2A1 group was older, which may explain part of the gap.
 ### Mosaicism
 A 2026 report describes a child with one side much shorter. A variant known to be lethal was present in only some cells. A mildly short parent may carry a severe variant in the same way.
 ## X
@@ -18865,7 +18865,7 @@ Ectodermal Dysplasia Society, Oral Health Foundation, Polyposis UK.
 - X-linked type: mothers show vertical stripes.
 - Pain, looks and teasing are the main burdens.
 ## B
-Reports run from 1 in 700 (parts of Sweden) to 1 in 14,000 (US). Good UK figures are lacking.
+Reports run from 1 in 700 (parts of Sweden) to 1 in 14,000 (US) [@Laouina 2026]. Good UK figures are lacking.
 ## T
 | Type | What went wrong | Looks |
 | Hypoplastic | Too little enamel | Thin, pitted or grooved; normal hardness |
@@ -18923,7 +18923,7 @@ A low-cost 19-gene test was used in 181 UK families with no other signs.
 | Gene found | 63 families (35%) |
 | Top three genes | COL17A1, FAM83H and MMP20: about half of the solved cases |
 | Cost for each sample | About £40 |
-It was a first screen. Exome testing would find more. At least 38 genes are now known. In a larger Leeds group (2026), ACP4 explained 9 of 129 families with a proven recessive type.
+It was a first screen. Exome testing would find more. At least 38 genes are now known. In a larger Leeds group (2026), ACP4 explained 9 of 129 families with a proven recessive type [@Liu 2026].
 ### Kidneys
 - WDR72: in 6 families, 3 people had acid blood that fits renal tubular acidosis (2019).
 - FAM20A: both affected people in one family had calcium in both kidneys with no symptoms (2018).
@@ -19084,7 +19084,7 @@ So parents still need a seizure plan.
 ## N
 - Seizures in 75 to 90% of those with cerebral disease, mostly in the first 2 years.
 - Worse outlook: both sides affected, seizures before 6 to 12 months, poor control.
-- Glaucoma in 30 to 70%. Peaks in infancy and in teens or young adults.
+- Glaucoma in 30 to 70% [@Sabeti 2021]. Peaks in infancy and in teens or young adults.
 - Learning difficulty in about half. Some have normal learning and jobs.
 ## M
 | Problem | Plan |
@@ -19193,11 +19193,11 @@ The survey relied on what members of a support group reported.
 ### Alpelisib
 | Source | Result |
 | EPIK-P1, 37 people | 27% had lesions shrink by at least 20% at 24 weeks [@Singh 2024] |
-| Review of 114 treated people (2026) | 97% said to improve in some way; side effects in 56%, mainly hyperglycaemia and diarrhoea |
+| Review of 114 treated people (2026) | 97% said to improve in some way; side effects in 56%, mainly hyperglycaemia and diarrhoea [@Pellegrino 2026] |
 The US approved it in 2022, and the EU gave conditional approval in July 2026, from age 2, for severe disease. NICE has listed the topic, but had not started its appraisal when we checked in December 2026. There was no comparison group in these studies, and some authors work with the maker. Mild disease does not need it.
 ## X
 ### Worked example: read the numbers yourself
-The 2026 review reports that lesions shrank in “26 of 60 evaluable cases (47.3%)”.
+The 2026 review reports that lesions shrank in “26 of 60 evaluable cases (47.3%)” [@Pellegrino 2026].
 - 26 ÷ 60 = 43%, and not 47%.
 - 26 ÷ 55 = 47%. So five cases may have been left out.
 - Compare with “97% improved”. This counts any improvement, in reports with no control.
@@ -19444,7 +19444,7 @@ EPHB4 sits on the surface of vein cells. It passes a signal through RASA1, which
 | Nerves | Power, reflexes, walking |
 How to check a patch: warm your hand first. Compare the patch with skin beside it. Press with a glass: it blanches. Then listen with the bell of a stethoscope.
 ## I
-- R326 in blood. Ask about copy number: large deletions were found in 5 of 60 people with RASA1 disease.
+- R326 in blood. Ask about copy number: large deletions were found in 5 of 60 people with RASA1 disease [@Wooderchak-Donahue 2018].
 - If the picture is of HHT, R186 has both genes on its panel.
 - R327 on tissue if there is one patch type area and no family history.
 - MRI of brain with vessels once a variant is found. Many units add the spine. In a baby with signs, do it at once.
@@ -19463,7 +19463,7 @@ So the pattern of patches decides who to test. A single mark or a single AVM is 
 ### EPHB4 (2017)
 Variants were found in 54 families with typical patches and no RASA1 variant. Fine red vessels were part of the picture. It can be mistaken for HHT.
 ### A US laboratory series (2018)
-Of 69 people with a RASA1 variant, 75% had patches and 45% had a fast-flow lesion. This differs from family studies, because laboratories get samples from sicker people. Nine variants were of uncertain meaning.
+Of 69 people with a RASA1 variant, 75% had patches and 45% had a fast-flow lesion [@Wooderchak-Donahue 2018]. This differs from family studies, because laboratories get samples from sicker people. Nine variants were of uncertain meaning.
 ### Before birth (2023)
 Twenty-five cases are known with signs before birth. Findings were excess fluid, swelling and pleural effusion. Look at the parents’ skin when a fetus has unexplained swelling.
 ## X
@@ -19589,7 +19589,7 @@ VEGF-C tells lymph vessels to grow through its receptor, VEGFR-3 (FLT4). FOXC2 a
 ### Does the pathway work? (St George’s audit, 2020)
 | Group | Molecular diagnosis |
 | All patients | 26% |
-| Those tested | 41% |
+| Those tested | 41% [@Gordon 2020] |
 These are specialist clinic figures. A world review (2021) gives about a third. So most people still have no gene result, and a normal test does not mean that it is not genetic.
 ### Milroy disease (GeneReviews)
 | Sign | Share |
@@ -19694,7 +19694,7 @@ Lymphoedema Support Network, Turner Syndrome Support Society, Noonan Syndrome As
 ## B
 | Naevus | How common |
 | Any small pigmented naevus at birth | About 1 in 100 |
-| Large (over 20 cm in adult size) | About 1 in 20,000 |
+| Large (over 20 cm in adult size) | About 1 in 20,000 [@Kinsler 2017] |
 | Sebaceous or epidermal | About 1 in 1,000 |
 ## T
 | Naevus | Gene (mosaic) | Watch for |
@@ -19741,7 +19741,7 @@ In 15 people with many naevi, 12 had an NRAS variant at position 61. The same on
 ### Who has brain changes? (Great Ormond Street, 2015)
 | Finding | Result |
 | Children scanned | 289 |
-| Abnormal scan (more than one naevus at birth) | 21% |
+| Abnormal scan (more than one naevus at birth) | 21% [@Waelchli 2015] |
 | Best predictor of seizures, delay or brain surgery | The scan |
 | Pigment inside the brain only (28 children) | No cancer and no deaths in the study |
 | Other changes (18 children) | Mixed; needs individual advice |
@@ -19837,7 +19837,7 @@ Caring Matters Now, Changing Faces, Nevus Outreach (US).
 - New scaling in an adult is not this. Look for lymphoma, drugs, thyroid disease and HIV.
 ## B
 | Point | Figure |
-| Affected, English schoolchildren | 1 in 250 |
+| Affected, English schoolchildren | 1 in 250 [@Jaffar 2022] |
 | Europeans with one common FLG variant | About 9% |
 | Share of all ichthyosis | Over 95% |
 It is one of the most common single-gene conditions in the UK.
@@ -19970,7 +19970,7 @@ Ichthyosis Support Group, National Eczema Society.
 - Men with the deletion have more atrial fibrillation in later life.
 ## B
 | Point | Figure |
-| Affected males | About 1 in 2,000 to 6,000 |
+| Affected males | About 1 in 2,000 to 6,000 [@Fryze 2026] |
 | Men with the deletion in UK Biobank | 86 of 190,663, about 1 in 2,200 |
 Many have never been diagnosed.
 ## T
@@ -20023,8 +20023,8 @@ There were only 86 men with the deletion, and volunteers are healthier than aver
 Fourteen boys had ECG, echocardiogram and 5 days of monitoring. None had an important arrhythmia. Size of the deletion made no difference. The authors advise checks by symptoms and family history, and not for every boy.
 ### Before birth
 | Study | Result |
-| China, 95,485 screened pregnancies (2026) | Estriol at or below 0.1 of the median: 35 of 71 (49%) had an affected boy |
-| China, 10 fetuses with a deletion (2026) | Seven of 8 tested were inherited. Six of 10 pregnancies were ended |
+| China, 95,485 screened pregnancies (2026) | Estriol at or below 0.1 of the median: 35 of 71 (49%) had an affected boy [@Han 2026] |
+| China, 10 fetuses with a deletion (2026) | Seven of 8 tested were inherited. Six of 10 pregnancies were ended [@Luo 2026] |
 The second result matters. Families need calm, accurate facts. In most cases the usual deletion means dry skin.
 ## X
 ### Worked example: the extra heart risk
@@ -20156,13 +20156,13 @@ In 2025 experts proposed gene-based names, such as TGM1-nEDD, and advised droppi
 | Finding | Result |
 | Alive | 56%, aged 10 months to 25 years [@Rajpopat 2011] |
 | Cause of death | Sepsis or respiratory failure in 75%, mostly in the first 3 months [@Rajpopat 2011] |
-| Early oral retinoid | 83% of treated babies lived |
-| No retinoid | 76% died |
-| Development | Delay in 32% |
+| Early oral retinoid | 83% of treated babies lived [@Rajpopat 2011] |
+| No retinoid | 76% died [@Rajpopat 2011] |
+| Development | Delay in 32% [@Rajpopat 2011] |
 | Genes | All deaths had the same variant on both copies. Half of survivors had two different ones |
 Do not over-read the retinoid result. Babies who died early had no chance to start it. This is survivor bias.
 ### How good is the test? (Austria, 2020)
-In 198 people with any ichthyosis, gene testing gave an answer in 91% of the recessive type. In syndromes, doctors had suspected the right one in only 33% before the test. So test early.
+In 198 people with any ichthyosis, gene testing gave an answer in 91% of the recessive type [@Seidl-Philipp 2020]. In syndromes, doctors had suspected the right one in only 33% before the test [@Seidl-Philipp 2020]. So test early.
 ### Treatment
 | Study | Result |
 | Biologic drugs, 98 people (2025) | 46% responded, all with red skin types. Published case reports had claimed 86% [@Mazereeuw-Hautier 2025] |
@@ -20261,7 +20261,7 @@ It is very rare, at well under 1 in 100,000 in most countries. It is more common
 ### Biology
 Fatty aldehyde dehydrogenase (FALDH) turns fatty aldehydes into fatty acids. Without it, aldehydes stick to proteins and fats. In skin, the fat packets are abnormal, so water leaks and scale forms. In brain, myelin is thin and late. Leukotriene B4 is not broken down, and this may drive the pruritus.
 ### The gene
-ALDH3A2 is on 17p11.2. A 2019 database had 178 people with 90 different variants, of all kinds. The three main signs were seen in almost all.
+ALDH3A2 is on 17p11.2. A 2019 database had 178 people with 90 different variants, of all kinds [@Bindu 2020]. The three main signs were seen in almost all.
 | Step blocked | Result |
 | Fatty aldehyde to acid | Damage to myelin and skin |
 | Leukotriene B4 breakdown | Pruritus |
@@ -20294,7 +20294,7 @@ How to spot it early: a scaly baby born before 37 weeks, whose skin is pruritic.
 - EEG if seizures. Hip X-rays for stiffness.
 ## V
 ### Preterm birth (Netherlands, 2018)
-Of 33 Dutch people with known dates, 24 (73%) were born early, at a middle value of 36 weeks. In published cases it was 59%. The fetus itself seems to start labour, through fats in the fluid. This is a rare example of a fetal gene causing preterm birth.
+Of 33 Dutch people with known dates, 24 (73%) were born early, at a middle value of 36 weeks [@Staps 2018]. In published cases it was 59%. The fetus itself seems to start labour, through fats in the fluid. This is a rare example of a fetal gene causing preterm birth.
 ### Zileuton for pruritus
 | Study | Result |
 | Five people, 3 months (2001) | Less pruritus, better well-being. No change on MRI |
@@ -20718,8 +20718,8 @@ These data come from 1986 to 2002, and care has improved. A 2024 review of 157 c
 | Cardiomyopathy | 4.5% from age 20; 19% by 35 if renal failure is counted |
 ### New wound treatments
 | Treatment | Trial | UK status, December 2026 |
-| Birch bark gel | 223 people. Closed by day 45 in 41%, against 29% | NICE yes, from 6 months (HST28) |
-| Beremagene geperpavec (Vyjuvek), a gel carrying COL7A1 | 31 people. Healed at 6 months in 67%, against 22% | MHRA licence 15 May 2026, from birth. NICE draft was not in favour. We could not confirm a final decision |
+| Birch bark gel | 223 people. Closed by day 45 in 41%, against 29% | NICE yes, from 6 months (HST28) [@Kern 2023] |
+| Beremagene geperpavec (Vyjuvek), a gel carrying COL7A1 | 31 people. Healed at 6 months in 67%, against 22% | MHRA licence 15 May 2026, from birth. NICE draft was not in favour. We could not confirm a final decision [@Guide 2022] |
 | Prademagene zamikeracel (Zevaskyn), own skin sheets with the gene added | 11 people, 43 wound pairs. Half healed or better in 81%, against 16% | US approval 2025. We found no UK approval |
 All three trials were paid for by the makers. They treat wounds, and not the oesophagus or cancer risk. The gene in the gel does not join the patient’s DNA, so it must be repeated.
 ## X
@@ -20992,9 +20992,9 @@ In 18 of 20 classic cases, the same de novo variant was found. Two cases with bo
 | Group, matched | Deaths over about 2 years |
 | Treated, 63 | 4 (6%) |
 | Untreated, 63 | 17 (27%) [@Gordon 2018] |
-It was not a randomised trial. Patients were matched with others from a register. The hazard ratio was 0.23, but the range was wide (0.06 to 0.90). When the cause of death was known, it was heart failure in 79%.
+It was not a randomised trial. Patients were matched with others from a register. The hazard ratio was 0.23, but the range was wide (0.06 to 0.90). When the cause of death was known, it was heart failure in 79% [@Gordon 2018].
 ### A blood marker (2023)
-Progerin in blood was 95 times higher than in other people. Lonafarnib lowered it by 35 to 62% [@Gordon 2023]. A bigger and longer fall went with longer life. Adding two other drugs did not help.
+Progerin in blood was 95 times higher than in other people [@Gordon 2023]. Lonafarnib lowered it by 35 to 62% [@Gordon 2023]. A bigger and longer fall went with longer life. Adding two other drugs did not help.
 ### Heart (2018)
 In 27 children, the first sign on echocardiogram was a stiff left ventricle, in 59%. It got worse with age.
 ### On the way
@@ -21127,15 +21127,15 @@ How to tell pustular psoriasis from infection: swabs of new pustules are sterile
 ### Twins (Denmark, 10,725 pairs, 2013)
 | Measure | Result |
 | Had psoriasis at some time | 4.1 to 4.2% |
-| Identical twin also affected | 33% |
-| Non-identical twin also affected | 17% |
+| Identical twin also affected | 33% [@Lønnberg 2013] |
+| Non-identical twin also affected | 17% [@Lønnberg 2013] |
 | Share of risk due to genes | 68% (range 60 to 75%) |
 So two thirds of identical twins of an affected person had no psoriasis. This is a good fact for families. It used questionnaires.
 ### IL36RN (review, 2024)
 In people with generalised pustular disease, biallelic pathogenic variants were found in up to 73%, and one copy in up to 33%. In plaque psoriasis alone, two copies were never found. HLA-C*06:02 was no more common than in anyone else. So this is a separate disease. The most common variant differs by region. The maker of spesolimab paid for the review.
 ### Spesolimab
 | Trial | Result |
-| Flares, 53 adults (2021) | No visible pustules at 1 week in 54%, against 6% |
+| Flares, 53 adults (2021) | No visible pustules at 1 week in 54%, against 6% [@Bachelez 2021] |
 | Prevention, 123 people (2023) | Flare within 48 weeks in 10% on the high dose, against 52% |
 Infections were seen in almost half of treated people by week 12 in the first trial. Both trials were paid for by the maker. NICE (TA1070, June 2025) recommends it for moderate to severe flares in adults, with set scores. That guidance covers treatment of flares, and not prevention.
 ## X
@@ -21226,7 +21226,7 @@ Psoriasis Association, PAPAA.
 - Genetic motherhood is possible by surrogacy. Uterus transplant is in UK research.
 ## B
 | Point | Figure (Denmark, 2016) |
-| Girls affected | 1 in 4,982 |
+| Girls affected | 1 in 4,982 [@Herlin 2016] |
 | Uterus and vagina only (type 1) | 56.5% |
 | With other differences (type 2, MURCS) | 43.5% |
 ## T
@@ -21274,12 +21274,12 @@ Internal examination is rarely needed for diagnosis. MRI and ultrasound are enou
 | Finding | Result |
 | Records coded as this condition | 304 checked |
 | Diagnosis confirmed | 168 (55%) |
-| Renal anomaly, of those scanned | 38 of 111 (34%) |
+| Renal anomaly, of those scanned | 38 of 111 (34%) [@Herlin 2016] |
 | Never had a renal ultrasound | One third |
 | Families with more than one case | 3 |
 So check old labels, and check whether the kidneys were ever scanned.
 ### GREB1L (2023)
-Rare variants were found in 16 of 590 people (2.7%), equally in types 1 and 2. The same variant can cause missing kidneys in one relative, no uterus in another, and nothing in a third.
+Rare variants were found in 16 of 590 people (2.7%), equally in types 1 and 2 [@Jolly 2023]. The same variant can cause missing kidneys in one relative, no uterus in another, and nothing in a third.
 ### Twins
 Several pairs of identical twins are known where only one is affected. So later events, chance or mosaicism also matter.
 ### Uterus transplant
@@ -21290,7 +21290,7 @@ It needs strong drugs against rejection, and the uterus is removed after one or 
 ## X
 ### Worked example: will my daughter be affected?
 She plans surrogacy with her own eggs. No gene was found.
-- General risk: 1 in 5,000 girls.
+- General risk: 1 in 5,000 girls [@Herlin 2020].
 - Risk in close relatives is quoted as 1 to 5%. Take 2%.
 - For any child: 2% × 1/2 (a girl) = 1%.
 - Sons cannot show it, but could pass on a gene.
@@ -21540,7 +21540,7 @@ The penis is typical. If there is hypospadias, think of another diagnosis.
 | Families with AMHR2 variants | 75; 58 different variants |
 | 27-base AMHR2 deletion | 30 people |
 | No variant found | 12% |
-| Testis cancer in adults with the condition | 33% |
+| Testis cancer in adults with the condition | 33% [@Picard 2017] |
 Do not quote 33% to the family of a boy found early. Adults are often found because of their cancer, so the figure is too high for others.
 ### Cancer in detail (India, 2023)
 Of 49 published adults with testis cancer, only 5 (10%) had proper surgery for undescended testes before. Most came with a large mass in the abdomen. Early surgery may lower the risk, and it makes checks possible.
@@ -21693,7 +21693,7 @@ A normal test is common. Look again at the data after 1 to 2 years.
 | Brazil, 33 with partial type (2018) | 2 had a tumour, both after puberty; one had WT1 disease |
 The first two are small groups from cancer or specialist units, so they are too high for everyone. Textbooks give 15 to 35% for the complete type. The lesson is clear: test chromosomes in any girl with no puberty, or with a dysgerminoma.
 ### Puberty and life (Brazil, 2018)
-In the partial type, 57% went through puberty without help. Four of 33 changed gender, two in each direction. All were content with their gender at last review.
+In the partial type, 57% went through puberty without help [@Gomes 2018]. Four of 33 changed gender, two in each direction. All were content with their gender at last review.
 ## X
 ### Worked example: an aunt’s risk
 A girl has Swyer syndrome from a MAP3K1 variant, which came from her mother. Her mother’s sister is 46,XX and well.
@@ -21967,9 +21967,9 @@ AMH is made normally in all of these, so there is no uterus.
 | Iran, SRD5A2, 20 people (2016) | 10 of 20 |
 How male the genitals looked at birth did not predict the change. Published cases may over-count those who changed. A baby’s future gender cannot be known. This is the main reason for caution about surgery.
 ### Late and wrong diagnosis (Italy, 24 people, 2016)
-About 70% had a wrong diagnosis first. It took 9 years on average to find the right one. Eight had their gonads removed before the diagnosis was made. The testosterone to DHT ratio was right in all after hCG, but in only half without it.
+About 70% had a wrong diagnosis first [@Bertelloni 2016]. It took 9 years on average to find the right one. Eight had their gonads removed before the diagnosis was made. The testosterone to DHT ratio was right in all after hCG, but in only half without it.
 ### HSD17B3 variants (2022)
-Seventy different variants are known in 239 people. Two sites (codon 80 and a splice site, c.277+4A>T) each make up 17% of pathogenic variants.
+Seventy different variants are known in 239 people. Two sites (codon 80 and a splice site, c.277+4A>T) each make up 17% of pathogenic variants [@Gonçalves 2022].
 ### How often does testing work? (Poland, 2026)
 In 39 children with 46,XY differences, a cause was found in 8. AR was most common. So a normal gene panel does not exclude these conditions. Hormones matter.
 ### Fertility
@@ -22110,11 +22110,11 @@ CENPJ and CEP152 also cause <a href="#ref-primary-microcephaly">primary microcep
 ### Vessels in MOPD II (2021)
 Records of 47 people aged 3 to 41 were studied [@Duker 2021].
 | Finding | Share |
-| Moyamoya, aneurysm or both | 64% |
+| Moyamoya, aneurysm or both | 64% [@Duker 2021] |
 | Hypertension | 43% |
 | Diabetes or insulin resistance | 38% |
 | Chronic kidney disease | 32% |
-| Myocardial infarction | 17% |
+| Myocardial infarction | 17% [@Duker 2021] |
 Vessels to the heart and kidneys were affected too, not only the brain. The authors suggest 110/70 as a first upper limit for blood pressure.
 ### Aneurysms (2021)
 A review of 24 people with 71 aneurysms: half came with bleeding, and 46% died. People who were screened were found younger.
@@ -22375,7 +22375,7 @@ Take cortisol, ACTH, glucose, sodium, potassium and renin. Then give hydrocortis
 Barium swallow and pressure study of the oesophagus, ophthalmology review, nerve conduction studies.
 ## V
 ### UK: 25 years of cases (2021)
-155 young people. Adrenal hyperplasia, autoimmune and metabolic causes had been removed first. A gene was found in 66.5%.
+155 young people. Adrenal hyperplasia, autoimmune and metabolic causes had been removed first. A gene was found in 66.5% [@Buonocore 2021].
 | Gene | Share |
 | MC2R | 19.4% |
 | NR0B1 | 7.7% |
@@ -22659,7 +22659,7 @@ Hand X-ray; brain CT only if needed (calcium in the basal ganglia); sleep study;
 ### Obesity can be the only sign (2021)
 A UK-led study: 2,548 children with severe obesity were sequenced, and 22 had GNAS variants. Almost all the variants weakened MC4R signals. Growth differed with the variant, and only 1 of 10 at final height was short.
 ### Hearing (2024)
-44 people in Paris, middle age 15.6. Hearing loss in 17 (39%). It was more likely with short stature or skin bone. Ask about it and test.
+44 people in Paris, middle age 15.6. Hearing loss in 17 (39%) [@Djian 2024]. It was more likely with short stature or skin bone. Ask about it and test.
 ### Consensus (2018)
 First world statement. Main criteria: PTH resistance, bone in the wrong place, short hand bones, and early obesity. Confirm by a gene or methylation test.
 ## X
@@ -22798,7 +22798,7 @@ People with MC4R loss had lower cholesterol and triglycerides than others of the
 ### Setmelanotide
 | Study | People | Result at about 1 year |
 | Two trials, age 6 up (2020) | 10 POMC, 11 LEPR | At least 10% weight loss in 80% and 45% |
-| VENTURE, age 2 to 5 (2025) | 7 POMC or LEPR, 5 Bardet-Biedl | BMI fell 26% and 10% |
+| VENTURE, age 2 to 5 (2025) | 7 POMC or LEPR, 5 Bardet-Biedl | BMI fell 26% and 10% [@Argente 2025] |
 | Paris clinic, adults (2025) | 17 | 20% loss from highest weight |
 None of these had a comparison group for the full year. The maker paid for the first two. Skin darkening is almost universal.
 ### Tirzepatide in MC4R (2025)
@@ -23220,7 +23220,7 @@ Venous TSH and free T4. Then start treatment.
 ### UK screening cut-off
 A UK study (2018) followed 629 babies with a positive screen for 3 years [@Knowles 2018]. A cut-off of 8 did better than 10. UK laboratories have used 8 since April 2018. Preterm babies under 32 weeks need a second test at 28 days, or at discharge if sooner.
 ### Gene testing when the gland did not form (France, 2025)
-292 patients had a 78-gene panel. A clear cause was found in 20 (6.8%). In 16 more (5.5%) two genes seemed to act together: one for gland building, and DUOX2 or DUOXA2. Congenital heart defects were found in 7.7% and renal defects in 3.9%.
+292 patients had a 78-gene panel. A clear cause was found in 20 (6.8%) [@Stoupa 2025]. In 16 more (5.5%) two genes seemed to act together: one for gland building, and DUOX2 or DUOXA2 [@Stoupa 2025]. Congenital heart defects were found in 7.7% and renal defects in 3.9%.
 ### DUOX2: may be temporary (China, 2025)
 28 children with two DUOX2 variants stopped thyroxine after age 3.
 | Result | Children |
@@ -23362,7 +23362,7 @@ Certain single BSCL2 variants (p.Asn88Ser, p.Ser90Leu) cause a dominant neuropat
 | Pancreatitis | 1 |
 Average life span for the whole group was worked out as 63. Most had no leptin treatment.
 ### Spain (2023)
-140 people, 23% with generalised disease. Diagnosis was late in both groups. Metabolic problems came earlier when fat loss was general.
+140 people, 23% with generalised disease [@Fernández-Pombo 2023]. Diagnosis was late in both groups. Metabolic problems came earlier when fat loss was general.
 ### Leptin
 The 2016 guideline by several societies says that metreleptin works for metabolic problems in generalised disease with low leptin, and in chosen people with partial disease. There are no large randomised trials.
 ### Tirzepatide
@@ -23492,7 +23492,7 @@ If no surfactant works, the lungs fail in hours. If a defective protein builds u
 | Both stop the protein | All | All |
 | Any other pair | 75% | 62% |
 ### ABCA3: France (2025)
-36 children. 75% died, at a middle age of 3 months. Survival at 5 years was 25%. Early onset and pulmonary hypertension were bad signs.
+36 children. 75% died, at a middle age of 3 months [@Fleury 2025]. Survival at 5 years was 25%. Early onset and pulmonary hypertension were bad signs.
 ### NKX2-1 (2013)
 21 people found through lung disease. Only 57% had all three parts. 24% had lung signs alone at first.
 ### Compared (China, 2025)
@@ -23500,7 +23500,7 @@ If no surfactant works, the lungs fail in hours. If a defective protein builds u
 ### Does hydroxychloroquine work? (2022)
 The only randomised trial in childhood interstitial lung disease. 35 entries, 4 to 12 weeks. No clear benefit. The study was small and short, so it does not settle the matter for each gene.
 ### One ABCA3 variant (2026)
-48 babies with breathing distress and a single variant. 17% went home on oxygen, and half of these were off it by 10 months. p.Glu292Val was the commonest in this group.
+48 babies with breathing distress and a single variant. 17% went home on oxygen, and half of these were off it by 10 months. p.Glu292Val was the commonest in this group [@Ramírez 2026].
 ### Transplant
 44 children in one US centre had lung transplants. Death and illness stay high, and did not improve much over time.
 ## X
@@ -23771,7 +23771,7 @@ There is no Test Directory code. FLG sits on R165 and R166, which are skin panel
 | High eosinophils with rash or nerve signs | Vasculitis tests |
 ## V
 ### Twins (Sweden, 2016)
-25,306 twins aged 9 or 12. Heritability of childhood asthma was 82%. Hay fever, eczema and food allergy were 60 to 80%.
+25,306 twins aged 9 or 12. Heritability of childhood asthma was 82% [@Ullemar 2016]. Hay fever, eczema and food allergy were 60 to 80%.
 ### Child and adult onset differ (UK Biobank, 2019)
 | Measure | Childhood | Adult |
 | People with asthma | 9,433 | 21,564 |
@@ -23915,7 +23915,7 @@ A second hit is needed: female hormones, drugs, inflammation, other genes.
 | Respond to vasodilator test | 3% | 16% |
 | Death or transplant | 1.4 times higher | Reference [@Evans 2016] |
 ### Screening carriers: DELPHI-2 (2021)
-55 well adult carriers. Two had mild disease at the first catheter, although the echocardiogram and NT-proBNP looked normal. Three more fell ill over 119 person-years. That is 3.5% a year in women and 1% in men. All five stayed low risk on tablets.
+55 well adult carriers. Two had mild disease at the first catheter, although the echocardiogram and NT-proBNP looked normal. Three more fell ill over 119 person-years. That is 3.5% a year in women and 1% in men [@Montani 2021]. All five stayed low risk on tablets.
 ### A warning (Netherlands, 2024)
 28 carriers were followed for 4 years. Two fell ill, and both had a normal echocardiogram and NT-proBNP at the time. So normal tests do not fully rule it out.
 ### Sotatercept
@@ -24056,10 +24056,10 @@ Never delay surgery for a gene result.
 443 babies, 1999 to 2009.
 | Measure | Result |
 | Average (middle) age at surgery | 54 days |
-| Jaundice cleared | 55% |
+| Jaundice cleared | 55% [@Davenport 2011] |
 | Own liver at 5 years | 46% |
-| Own liver at 10 years | 40% |
-| Alive at 10 years | 89% |
+| Own liver at 10 years | 40% [@Davenport 2011] |
+| Alive at 10 years | 89% [@Davenport 2011] |
 Babies with other defects did worse: at 5 years 72% were alive, against 94%.
 ### PKD1L1 (2019)
 67 children with the spleen type. Five (7%) had two rare variants in PKD1L1. Three more had one. Studies in mice and fish (2023 and 2024) support a role.
@@ -24337,7 +24337,7 @@ Bilirubin is an antioxidant. But these are not trials. People with the label ten
 ### Irinotecan
 This cancer drug is cleared by UGT1A1. With two low-function copies the active form builds up. White cells fall, and diarrhoea can be severe.
 | Type | First dose, UK advice of 2026 |
-| Two low-function copies | 70% of standard, then adjust |
+| Two low-function copies | 70% of standard, then adjust [@Hulshof 2023] |
 | One low-function copy | Standard |
 | None | Standard |
 The Dutch guideline (2023) says the same, and calls the test essential.
@@ -24472,7 +24472,7 @@ Surgery to divert bile helped groups 1 and 2.
 130 children. 44% had their own liver at 18. Stop variants were no worse than others.
 ### Drugs that block bile acid return
 | Result | Drug | Dummy |
-| Odevixibat (62 children, types 1 and 2): better pruritus scores | 55% | 30% |
+| Odevixibat (62 children, types 1 and 2): better pruritus scores | 55% | 30% [@Thompson 2022] |
 | Odevixibat: good fall in bile acids | 33% | 0% |
 | Maralixibat (93 children, many types; result in ABCB11 group): pruritus score | Down 1.7 | Down 0.6 |
 | Maralixibat: bile acids, micromol/l | Down 176 | Up 11 |
@@ -24622,7 +24622,7 @@ Renal changes went away with treatment in some. The variants did not predict out
 | Before 24 | Nerve signs went away, and no new ones came |
 | After 24 | 61% got worse |
 ### Stopping treatment (RESTORE, 2025)
-A randomised study in adults. When CDCA was swapped for a dummy pill for 4 weeks, cholestanol rose nearly 3 times, and 61% needed rescue. Nerve outcomes were not tested, as the study was short. The drug makers paid.
+A randomised study in adults. When CDCA was swapped for a dummy pill for 4 weeks, cholestanol rose nearly 3 times, and 61% needed rescue [@Kisanuki 2025]. Nerve outcomes were not tested, as the study was short. The drug makers paid.
 ### Cataracts as a clue (USA, 2019)
 170 people with unexplained cataract in both eyes from age 2 to 21. Three (1.8%) had CTX. This is hundreds of times the usual rate.
 ### Newborn screening
@@ -24904,7 +24904,7 @@ Genes such as ZIC3, PKD1L1 and MMP21, and the hair-like cilia of the early embry
 ### Bilious vomiting in UK newborns (2017)
 165 term babies in the first week, sent to surgical centres over 3 months.
 | Outcome | Share |
-| Surgical cause | 22% |
+| Surgical cause | 22% [@Ojha 2017] |
 | Delay could have cost bowel | 7% |
 Two babies with a surgical problem had a normal X-ray. An earlier London series found 46%. So most are not surgical, but none can be left.
 ### Arrays (Sweden, 2019)
@@ -24995,7 +24995,7 @@ Many genes and exposures add up to a hidden total called liability. Disease appe
 | EML4 | Raises the odds about 2.3 times |
 | APOA1 | Plasma lipids; raises the odds about 1.6 times |
 | MBNL1, NKX2-5 | Muscle and heart development |
-Common variants explain about 30% of risk. Hypocholesterolaemia at birth may play a part.
+Common variants explain about 30% of risk [@Fadista 2019]. Hypocholesterolaemia at birth may play a part.
 ### Syndromes with pyloric stenosis
 <a href="#ref-smith-lemli-opitz-syndrome">Smith-Lemli-Opitz syndrome</a>, <a href="#ref-cornelia-de-lange-syndrome">Cornelia de Lange syndrome</a>, some chromosome changes, and FLNA disease. Look for them if there are other signs.
 ## H
@@ -25033,10 +25033,10 @@ Cedric Carter’s UK families from the 1960s showed a clear effect. They were co
 ### Macrolide antibiotics (Denmark, 2014)
 Nearly a million babies.
 | Who took it, and when | Risk |
-| Baby, first 2 weeks | 30 times: about 24 extra cases per 1,000 |
+| Baby, first 2 weeks | 30 times: about 24 extra cases per 1,000 [@Lund 2014] |
 | Baby, day 14 to 120 | 3 times |
 | Mother, in the 2 weeks after birth | 3.5 times |
-A review of studies (2016) also found a clear rise, about 13 times the odds, for erythromycin in the first 2 weeks. Some babies still need these drugs, for example for whooping cough. Then watch closely.
+A review of studies (2016) also found a clear rise, about 13 times the odds, for erythromycin in the first 2 weeks [@Murchison 2016]. Some babies still need these drugs, for example for whooping cough. Then watch closely.
 ## X
 ### Sum 1: brother or sister
 Usual risk 1.8 per 1,000. Times 18.5 = 33 per 1,000, about 3%.
@@ -25283,13 +25283,13 @@ SGLT1 also takes back a little glucose from urine. So urine may hold some glucos
 | Finding | Share |
 | Diagnosis took over 1 month | About half |
 | Hypercalcaemia or renal calculi | 19% |
-| Got better on fructose formula | 97% |
+| Got better on fructose formula | 97% [@Wang 2020] |
 | Died | 2% |
 Reports come from people who were found. Others die with no diagnosis.
 ### What do they eat later? (2021)
 Six people aged 0.7 to 26. The diet was high in fat and protein and low in carbohydrate. They ate more glucose with age, but still far less than others.
 ### SI in Inuit (Canada, 2015)
-One variant, c.273_274delAG, made up 17% of gene copies. So about 3% have two.
+One variant, c.273_274delAG, made up 17% of gene copies [@Marcadier 2015]. So about 3% have two.
 ### Good for adults? (Greenland, 2022)
 In over 6,500 adults, those with two copies weighed 5 kg less and had lower plasma lipids. The sugar reaches bowel bacteria, which turn it into acetate. The effect in children is still harmful.
 ### SI and irritable bowel (2018)
@@ -25576,7 +25576,7 @@ Then: known variant test for relatives, after counselling. CEL is on R141 (diabe
 ## V
 ### Cancer risk: old and new
 | Study | People | Cancer risk |
-| EUROPAC (2004) | 418 affected, 14 countries | 44% by 70 years after onset (range 8 to 80%) |
+| EUROPAC (2004) | 418 affected, 14 countries | 44% by 70 years after onset (range 8 to 80%) [@Howes 2004] |
 | France (2026) | 455 with a PRSS1 variant | 2% by 50; 6% by 60 [@Cléry 2026] |
 In the French study, 22 people had cancer, at a middle age of 64. That was 32 times the usual rate. Diabetes raised the risk about 7 times. The old figure counts from the first symptom, comes from families found because they were ill, and has a very wide range. So do not say “40% by 70” as if it were certain.
 ### Other results from France
@@ -25727,13 +25727,13 @@ XIAP was the second most often reported gene after the IL10 receptor genes. Boys
 | Onset before 6 | 63% |
 | Onset 10 to 17 | 17% |
 | Onset after 18 | 11% |
-| Other body signs before the bowel disease | 32% |
+| Other body signs before the bowel disease | 32% [@Nambu 2022] |
 | Other body signs at any time | 76% |
 So age under 6 is a good guide, but not a rule. And the bowel may come first.
 ### Children with onset before 6 (21 centres, 2024)
 243 children. 96 had a gene test, and 15 of them (16%) had an answer. Those with a gene did worse on treatment. After about 6 years, 86% of all children were well off steroids.
 ### An acquired look-alike (UK, 2026)
-Antibodies that block IL10 were found in 173 of 4,909 adults and children (3.5%), and in none of 1,006 others. They go with HLA-DRB1*01:03. This is a research test. It shows that an acquired problem can copy a gene disease.
+Antibodies that block IL10 were found in 173 of 4,909 adults and children (3.5%), and in none of 1,006 others [@Gharahdaghi 2026]. They go with HLA-DRB1*01:03. This is a research test. It shows that an acquired problem can copy a gene disease.
 ### European advice (2021)
 Do not test everyone. Test by age and by clues. Always test before bone marrow transplant.
 ## X
@@ -25866,7 +25866,7 @@ Marrow cells first gain a CSF3R change, then often RUNX1. These are acquired, no
 - ACKR1 (Duffy) was on no panel. Use the blood group test.
 ## V
 ### 374 people on G-CSF (2010)
-Risk of marrow cancer levelled off at 2.3% a year after 10 years. People who need high doses and still have cytopenias do worst.
+Risk of marrow cancer levelled off at 2.3% a year after 10 years [@Rosenberg 2010]. People who need high doses and still have cytopenias do worst.
 ### 307 people with ELANE (2015)
 104 different variants. All 19 frameshift variants caused the severe form. Some variants cause either form, even in one family. p.Gly214Arg and p.Cys151Tyr had a high leukaemia risk.
 ### Two forms compared
@@ -26005,13 +26005,13 @@ X-rays of hips, knees and chest. Vitamin D and bone density.
 ### 153 people in North America (2022)
 | Finding | Number |
 | Marrow failure that needed transplant | 8, most before age 8 |
-| Marrow cancer | 26 (17%) |
+| Marrow cancer | 26 (17%) [@Furutani 2022] |
 | Middle age at MDS | 12 |
 | Middle age at leukaemia | 28 |
 | Deaths due to blood disease | 17 of 20 |
 Neutrophils rose with age, but platelets and marrow cells fell. Counts did not match the marrow. So a good count is not proof of a good marrow.
 ### 102 people in France (2012)
-By 20, 24% had severe cytopenias. Signs before 3 months and cytopenias at diagnosis predicted trouble. The variant did not.
+By 20, 24% had severe cytopenias [@Donadieu 2012]. Signs before 3 months and cytopenias at diagnosis predicted trouble. The variant did not.
 ### Good clones and bad clones (2021)
 Many people have blood clones early in life.
 | Clone | Meaning |
@@ -26145,18 +26145,18 @@ BTK blockers such as ibrutinib treat B cell cancers. They copy the disease, and 
 ### 231 people in the USA (2022)
 - 88% had chest or airway infections.
 - Of 17 deaths with a known cause, 12 were from infection. Nine had chronic lung disease.
-- Each year of delay in starting treatment raised the odds of respiratory infection by 22%.
+- Each year of delay in starting treatment raised the odds of respiratory infection by 22% [@O’Toole 2022].
 ### 783 people in 32 countries (2019)
 | Finding | Share |
-| Over 2 years to diagnosis | 34% |
-| Deaths due to lungs | 41% |
-| Bowel, immune or other problems | 20% |
-| Alive past 20: Europe, Americas, Australia | Over 70% |
-| Alive past 20: Africa | 22% |
+| Over 2 years to diagnosis | 34% [@El-Sayed 2019] |
+| Deaths due to lungs | 41% [@El-Sayed 2019] |
+| Bowel, immune or other problems | 20% [@El-Sayed 2019] |
+| Alive past 20: Europe, Americas, Australia | Over 70% [@El-Sayed 2019] |
+| Alive past 20: Africa | 22% [@El-Sayed 2019] |
 ### Over 55 (2025)
 48 men. 73% had chronic lung disease, but 80% of those alive had good daily function [@Chin 2025]. Missense variants went with better lungs and fewer deaths. So the variant does carry some news, although it does not guide treatment.
 ### Families (Italy, 2024)
-33 sisters. All were offered counselling. 40% chose carrier testing. Many wished to wait until they planned a baby.
+33 sisters. All were offered counselling. 40% chose carrier testing [@Pulvirenti 2024]. Many wished to wait until they planned a baby.
 ## X
 ### Sum 1: first boy in the family
 For an X-linked disease in which affected males had few children, the mother is a carrier in about 2/3. Test her: do not guess. Treated men now have children, so this figure rises.
@@ -26298,7 +26298,7 @@ Levels were stable over years. A daughter’s level cannot be told from her moth
 56 people aged up to 40, most at high risk. 93% were alive at about 2 years, and 89% well with a working graft.
 ### Gene therapy
 | Study | Result |
-| Lentivirus, CYBB (2020) | 9 people. Two died early from old illness. Six of the other seven had 16 to 46% working cells at 1 year |
+| Lentivirus, CYBB (2020) | 9 people. Two died early from old illness. Six of the other seven had 16 to 46% working cells at 1 year [@Kohn 2020] |
 | Prime editing, NCF1 (2026) | 2 people. Working cells within 1 month, still there at 4 to 6 months |
 Prime editing fixes the two missing letters. This was the first time it was used in people. Neither treatment was licensed when we checked.
 ## X
@@ -26571,7 +26571,7 @@ Criteria use fever, pain, response to colchicine and family history. The gene su
 ### Does one variant cause disease? (2013)
 | Question | Answer |
 | Risk of disease in people with one variant | 2 to 6 per 1,000 |
-| Compared with people with none | 6 to 8 times |
+| Compared with people with none | 6 to 8 times [@Jéru 2013] |
 So a single variant is a risk factor, not a cause. Most carriers are well for life.
 ### Who gets amyloid? (Turkey, 2021)
 169 people with amyloid. 45% had two copies of p.Met694Val. 14 of the 15 who died had this genotype. 11% had two copies of p.Glu148Gln, which was not expected. This was a group chosen for amyloid. It needs to be repeated elsewhere, but do not ignore proteinuria in such a person.
@@ -26961,7 +26961,7 @@ Known both in patients and in well parents. Parents may pass on the full disease
 | Normal daily function | 41% |
 Two thirds had bones of unusual shape. This is a clue on X-ray.
 ### Eyes (50 people, 2018)
-78% had uveitis, nearly always in both eyes, from a middle age of 5. The back of the eye was involved in half. After 3 years on treatment, inflammation was still active in 61% of eyes seen. So drugs help, but do not control it all. These people had long-standing disease in expert centres, so mild cases may be missed.
+78% had uveitis, nearly always in both eyes, from a middle age of 5 [@Sarens 2018]. The back of the eye was involved in half. After 3 years on treatment, inflammation was still active in 61% of eyes seen. So drugs help, but do not control it all. These people had long-standing disease in expert centres, so mild cases may be missed.
 ### Genotype
 p.Arg334Trp and p.Arg334Gln make up over half. Neither predicts the course well.
 ## X
@@ -27098,12 +27098,12 @@ Rare: a few thousand people are thought to be affected. Founder variants: RNASEH
 | Began after birth, mostly in year 1 | 69% |
 | Sudden damage to deep brain | 4% |
 | Spastic legs only | 3% |
-| Very severe disability | 74% |
+| Very severe disability | 74% [@Crow 2015] |
 | Died | 19% |
 ### By gene
 | Gene | Clue |
 | TREX1 | Newborn start; most severe |
-| RNASEH2B | Later start; can be mild. 8% died, against 34% for TREX1, RNASEH2A and RNASEH2C (2007) |
+| RNASEH2B | Later start; can be mild. 8% died, against 34% for TREX1, RNASEH2A and RNASEH2C (2007) [@Rice 2007] |
 | SAMHD1 | Cerebral vessels, chilblains, some walk |
 | ADAR | Sudden dystonia after infection; brown and pale freckles |
 | IFIH1 | From well to severe in one family |
@@ -27956,8 +27956,8 @@ Ferritin at least yearly, though it can mislead. Liver MRI from childhood when i
 ## V
 ### Mitapivat: two trials
 | Trial | Result |
-| ACTIVATE, 2022: 80 adults, no regular blood; random | Haemoglobin rose by 15 g/L or more in 16 of 40 (40%), and in none of 40 on placebo |
-| ACTIVATE-T, 2022: 27 adults on regular blood; no control group | 10 (37%) needed at least a third less blood |
+| ACTIVATE, 2022: 80 adults, no regular blood; random | Haemoglobin rose by 15 g/L or more in 16 of 40 (40%), and in none of 40 on placebo [@Al-Samkari 2022] |
+| ACTIVATE-T, 2022: 27 adults on regular blood; no control group | 10 (37%) needed at least a third less blood [@Glenthøj 2022] |
 Both were paid for by the maker. Common effects were nausea, headache and raised transaminases. People with two non-missense variants, or two copies of p.Arg479His, were left out, as earlier work showed no benefit: the drug needs some enzyme to wake up.
 ### Can we use it in the UK?
 It is licensed in Europe and the USA for adults with this disease. NICE stopped its review (TA867) in February 2023 because the company gave no evidence. So there is no NICE advice for or against, and it is not routine on the NHS. Check again before you quote this.
@@ -28514,7 +28514,7 @@ ITGA2B makes αIIb. ITGB3 makes β3. If one is missing, neither reaches the surf
 In 16,108 people, 182 new missense variants were seen in the two genes. Computer tools called 27 to 71% of them harmful [@Buitrago 2015]. Almost none of these people had the disease. So a tool alone cannot class a variant. Flow cytometry is the best proof: it shows if the hook is there.
 ### How well do treatments work? World registry, children (2019)
 | Treatment | Bleeds outside surgery that stopped |
-| Factor VIIa | 75 of 84 (89%) |
+| Factor VIIa | 75 of 84 (89%) [@Zotz 2019] |
 | Factor VIIa with tranexamic acid or like | 64 of 76 (84%) |
 | Platelets, with or without it | 162 of 214 (76%) |
 No thromboses were reported in children. This was not a random trial: doctors chose the drug, and the maker of factor VIIa ran the registry.
@@ -28641,11 +28641,11 @@ GP5 variants do not cause the disease.
 - Microarray if there are signs of 22q11.2 deletion, or if a GP1BB variant looks as if it is on both copies but only one parent carries it.
 ## V
 ### World consortium (2014)
-211 families: 132 studied by the group and 79 from papers. 112 different variants. 85% had the same variant on both copies, which fits related parents and founder variants. One of these, GP9 p.Asn61Ser, is seen across northern Europe.
+211 families: 132 studied by the group and 79 from papers. 112 different variants. 85% had the same variant on both copies, which fits related parents and founder variants [@Savoia 2014]. One of these, GP9 p.Asn61Ser, is seen across northern Europe.
 ### Pregnancy review (2010)
 | Outcome | In 30 pregnancies (18 women) |
-| Heavy bleeding in 24 hours | 10 (33%) |
-| Heavy bleeding later | 12 (40%) |
+| Heavy bleeding in 24 hours | 10 (33%) [@Peitsidis 2010] |
+| Heavy bleeding later | 12 (40%) [@Peitsidis 2010] |
 | Needed blood | 15 |
 | Uterus removed in an emergency | 2 women |
 | Baby with thrombocytopenia from mother’s antibodies | 6; one died in utero and one after birth |
@@ -28909,7 +28909,7 @@ Over 1.5 times the middle value for the week: likely moderate or severe anaemia.
 | Finding | Figure |
 | First transfusion | 25 to 27 weeks on average |
 | Hydrops with RhD | 15% |
-| Hydrops with Kell | 39% |
+| Hydrops with Kell | 39% [@de Winter 2023] |
 | Birth | 34 to 36 weeks |
 Survival is over 90% in expert centres if there is no hydrops. It is much lower with hydrops or before 20 weeks.
 ### Fetal typing across laboratories (2019)
@@ -29055,7 +29055,7 @@ R199 needs an affected first-degree relative. The directory says reflux, double 
 | Copy number, 2,824 people, 2019 | Six places gave 65% of the known syndromes [@Verbitsky 2019] |
 Those six: 1q21, 4p16, 16p11.2, 16p13.11, 17q12 and 22q11.2. Missing or small kidneys have the most. Reflux has the least.
 ### What it means outside the kidney (2025)
-18% of people with a clear gene result had learning or cardiac complications too. So a renal finding can be the first sign of a wider condition.
+18% of people with a clear gene result had learning or cardiac complications too [@Milo Rasouly 2025]. So a renal finding can be the first sign of a wider condition.
 ### What predicts renal failure? (China)
 Both kidneys small, valves in the urethra, one kidney, preterm birth and some gene variants. Middle age at failure in those who failed: 13.
 ### One kidney: Italian advice (2022)
@@ -29727,7 +29727,7 @@ The normal examination is itself a clue.
 | Uromodulin in urine | Low | Normal |
 A simple score with a urine uromodulin level picked out UMOD well (94% found), but the urine test is not a routine NHS test.
 ### Spain (2018): 131 people
-MUC1 was the main cause there: 16 of 25 solved families. Hyperuricaemia in 87% with UMOD and 54% with MUC1. So hyperuricaemia leans towards UMOD but does not settle it.
+MUC1 was the main cause there: 16 of 25 solved families. Hyperuricaemia in 87% with UMOD and 54% with MUC1 [@Ayasreh 2018]. So hyperuricaemia leans towards UMOD but does not settle it.
 ### Is there a treatment?
 - A compound called BRD4780 clears the defective MUC1 protein in cells and mice. It has not been shown to work in people.
 - A small Cyprus study is testing one high dose of vitamin D and its effect on MUC1 protein. It cannot show if kidneys are saved.
@@ -29865,7 +29865,7 @@ In renal failure urine oxalate misleads. Measure plasma oxalate, and test the ge
 ### How often is a gene found?
 | Who was tested | Found |
 | 787 unselected Swiss adults (2024) | 2.9% |
-| 166 adults in stone clinics (2015) | 11.4% |
+| 166 adults in stone clinics (2015) | 11.4% [@Halbritter 2015] |
 | 106 children in the same clinics | 20.8% |
 | 426 families picked for red flags (US-led, 2025) | 34% |
 So the way people are chosen matters more than the panel. Cystinuria was the commonest finding in Swiss adults (13 of 23).
@@ -29874,7 +29874,7 @@ In the same Swiss study 8% had one variant in a recessive stone gene, against 1.
 74 people in London: 41 had two SLC3A1 variants, 23 had SLC7A9 variants, and 3 had both genes involved.
 ### Lumasiran for type 1
 A small RNA drug, given under the skin. It turns off an enzyme (HAO1) one step before oxalate.
-- ILLUMINATE-A, 39 people, 60 months (2026): urine oxalate fell by 54%. Renal function held steady. Calcium in the kidney lessened in 21 of 28.
+- ILLUMINATE-A, 39 people, 60 months (2026): urine oxalate fell by 54% [@Frishberg 2026]. Renal function held steady. Calcium in the kidney lessened in 21 of 28.
 - ILLUMINATE-C, 21 people with advanced renal disease (2023): plasma oxalate fell by about 42% in those on dialysis. In the 6 not on dialysis the result was uncertain.
 - Both were paid for by the maker. Only the first 6 months of ILLUMINATE-A had a placebo group.
 - NICE HST25 (2023) recommends it as an option at all ages, with an agreed price.
@@ -29967,7 +29967,7 @@ Cystinuria UK. Metabolic Support UK. Kidney Care UK. RaDaR register (UK Kidney A
 - Test: R195, before second-line immune drugs or transplant.
 - NPHS2 p.Arg229Gln is common and benign in most people. It matters only with certain partners.
 ## B
-Nephrotic syndrome affects about 2 in 100,000 children a year. Most respond to steroids. About 1 in 10 to 15 do not. The biopsy often shows focal segmental glomerulosclerosis (FSGS). That is a pattern of scar, not a cause.
+Nephrotic syndrome affects about 1 to 3 in 100,000 children a year [@Trautmann 2020]. Most respond to steroids. About 1 in 10 to 15 do not. The biopsy often shows focal segmental glomerulosclerosis (FSGS). That is a pattern of scar, not a cause.
 ## T
 ### The filter
 Podocytes wrap round tiny vessels with feet that lock together. Between the feet is a fine sieve, the slit diaphragm. Break the feet, the sieve or the sheet below, and protein pours out.
@@ -30022,7 +30022,7 @@ International, 1,783 families, starting under 25 (2015): 29.5%.
 | 1 to 6 years | 25% |
 | 7 to 12 years | 18% |
 | 13 to 18 years | 11% |
-The UK panel from Bristol (2017) found a cause in 20% of 220 children and 21% of 47 adults. Many families in the larger study had related parents, so UK clinics should expect less.
+The UK panel from Bristol (2017) found a cause in 20% of 220 children and 21% of 47 adults [@Sen 2017]. Many families in the larger study had related parents, so UK clinics should expect less.
 ### Drugs in genetic disease
 278 children on ciclosporin or tacrolimus (2025):
 | Result | No gene, then gene found |
@@ -30031,7 +30031,7 @@ The UK panel from Bristol (2017) found a cause in 20% of 220 children and 21% of
 In the gene group protein fell at first, but was back within 9 to 12 months. In those without a gene, children who responded kept their kidneys far more often at 15 years (92% against 42%).
 ### Anti-nephrin antibodies (2025)
 | Group | Positive |
-| Steroid sensitive | 68% |
+| Steroid sensitive | 68% [@Hengel 2025] |
 | Steroid dependent | 28% |
 | Resistant, no gene | 14% |
 | Resistant, gene found | 2% |
@@ -30326,8 +30326,8 @@ A thiazide challenge test is no longer needed. Gene tests have replaced it.
 | SLC12A3 variants, of those tested | 94% |
 | On potassium | 94% |
 | On magnesium | 50% |
-| Joint crystals in adults | 15% |
-| Proteinuria in adults | 28% |
+| Joint crystals in adults | 15% [@Wieërs 2025] |
+| Proteinuria in adults | 28% [@Wieërs 2025] |
 Children were shorter and lighter than others. Adults had less hypertension and less chronic kidney disease than the public. Diabetes was no more common, which differs from some Asian studies. Potassium-sparing drugs raised potassium only a little (3.2 against 3.1). That was not a trial, so people on the drugs may have been worse to start with.
 ### 185 people in Japan (2019)
 55% were found by a chance blood test and 33% after spasms. 16% were short. Two common variants there gave higher magnesium.
@@ -30780,7 +30780,7 @@ Compared with matched patients from before the drug:
 | Before | 39.5% |
 | Eculizumab | 85.5% |
 - Young age, early drug and lower creatinine went with better kidneys.
-- Meningococcal infection was 550 times the usual rate.
+- Meningococcal infection was 550 times the usual rate [@Hockman 2025].
 - After stopping, relapse was 1 per 9.5 person-years with a pathogenic variant, 1 per 10.8 with an uncertain one, and none with no variant.
 ### Stopping the drug
 | Study | Relapse |
@@ -30929,11 +30929,11 @@ Wolframin sits in the wall of the cell’s folding room (endoplasmic reticulum).
 - R42 and m.3243A>G for look-alikes.
 ## V
 ### How common is each sign?
-18 young people, mean age 14, in the US (2013): diabetes 94%, pale discs 94%, hearing loss 78%, diabetes insipidus 72%, poor smell 72%. In 45 people in Italy (2020) all four classic signs were present in only 47%. Do not wait for all four.
+18 young people, mean age 14, in the US (2013): diabetes 94%, pale discs 94%, hearing loss 78%, diabetes insipidus 72%, poor smell 72% [@Marshall 2013]. In 45 people in Italy (2020) all four classic signs were present in only 47%. Do not wait for all four.
 ### Dominant disease
 | Finding | 86 published cases (2023) |
-| Hearing loss | 94% |
-| Optic atrophy | 87% |
+| Hearing loss | 94% [@de Muijnck 2023] |
+| Optic atrophy | 87% [@de Muijnck 2023] |
 | Diabetes | 44% |
 | Shorter life | None reported |
 In 37 people in a UK-led eye study (2022), dominant variants caused milder visual loss than recessive ones. A split layer on the OCT scan pointed to the dominant type. In 22 Dutch and Belgian people, it was seen in WFS1 but not in <a href="#ref-approach-sight-loss">OPA1 optic atrophy</a>.
@@ -31086,13 +31086,13 @@ A normal insulin does not rule it out: levels swing. Hypoketosis carry more weig
 ### Who has a gene?
 153 Finnish patients (2020):
 | Group | Variant found |
-| Long-lasting | 68% |
+| Long-lasting | 68% [@Männistö 2020] |
 | Transient | 0% |
 Channel genes made up 82% of positive results. No one who did well on diazoxide and stopped it within 4 months had a variant. So keep the test for those with a poor response or a long need.
 ### Outcome in Rome (154 patients, 1985 to 2022)
 - Diazoxide worked in 67% of those who had it.
 - 16 of the 25 who had surgery had focal disease.
-- Delay or intellectual disability in 16% of those tested, mostly mild. Epilepsy in 14%.
+- Delay or intellectual disability in 16% of those tested, mostly mild [@Tagliaferri 2025]. Epilepsy in 14%.
 - Half were diagnosed within a day. Older studies with later diagnosis found brain injury in up to half.
 ### New drugs
 | Drug | What trials show |
@@ -31508,7 +31508,7 @@ Always look at both parents’ hands and chests, with consent and a chaperone.
 ### Hormones (Milan, 2018)
 Two families were found because boys had delayed puberty. Both boys had low LH and FSH and a small pituitary. Looking at all published males:
 | Sign | How many |
-| Delayed puberty | 79% |
+| Delayed puberty | 79% [@Galazzi 2018] |
 | Other signs of low sex hormones | 37% |
 Parents had the finger and breast signs, unnoticed.
 ### Review and care advice (2026)
@@ -31920,10 +31920,10 @@ A stop variant that hits only the short form (DeltaMYCN) had no effect in one fa
 ## V
 ### 77 patients (2008)
 | Sign | How many |
-| Short middle finger bones | 100% |
+| Short middle finger bones | 100% [@Marcelis 2008] |
 | Toe syndactyly | 97% |
-| Microcephaly | 89% |
-| Intestinal atresia | 55% |
+| Microcephaly | 89% [@Marcelis 2008] |
+| Intestinal atresia | 55% [@Marcelis 2008] |
 The authors say that short middle bones, toe syndactyly and microcephaly are enough to test the gene. You do not need atresia.
 ### Variant type
 Stop variants, missense and full deletions give the same picture. So it is a dose effect.
@@ -32069,7 +32069,7 @@ Five codons explain nearly 90% of EEC families [@Rinne 2006]. The link between g
 23 people with EEC from 19 families:
 | Finding | How many |
 | Any eye sign | All |
-| Loss of cornea stem cells | 61% |
+| Loss of cornea stem cells | 61% [@Di Iorio 2012] |
 It rose with age and led to scars and visual impairment. It did not follow the severity of hands or cleft, or the variant. So a person with a mild hand can go blind.
 ### Twins (2018)
 One-egg twins with the same variant differed in cleft and hand type, but both had choanal atresia, odd nails and low T cells at screening.
@@ -32346,8 +32346,8 @@ Surgeons score orbit, jaw, ear, nerve and soft tissue (OMENS).
 ## V
 ### Who has a gene?
 | Study | Found |
-| 146 families, mostly one-off (2021) | SF3B2 in about 3% of one-off and 25% of familial cases |
-| 670 unrelated patients (2023) | FOXI3 in 21 (3.1%); often from a well parent |
+| 146 families, mostly one-off (2021) | SF3B2 in about 3% of one-off and 25% of familial cases [@Timberlake 2021] |
+| 670 unrelated patients (2023) | FOXI3 in 21 (3.1%); often from a well parent [@Mao 2023] |
 | 54 patients (Brazil, 2020) | 22q11 change in 3 (6%). Array positive in 4 of 17 with other major signs |
 | 193 published array cases | 17 (9%), nearly all with other anomalies |
 ### What this means
@@ -32490,7 +32490,7 @@ In the syndrome, seizures began later and were easier to control. So do not impo
 ### Mind (2005)
 19 people had full tests. Half of adults had a psychiatric diagnosis at some time. But no special pattern was found, and those seen were already in care.
 ### Kidneys (2022)
-21 of 78 (27%) had kidney or urinary anomalies, mostly small or missing kidneys. They went with split epiglottis and genital signs.
+21 of 78 (27%) had kidney or urinary anomalies, mostly small or missing kidneys [@McClelland 2022]. They went with split epiglottis and genital signs.
 ### More than two boxes (2010)
 In 174 referred families, many had GLI3 variants but did not meet the rules for either syndrome. Some looked like oral-facial-digital syndrome. Test on suspicion.
 ## X
@@ -32749,7 +32749,7 @@ Many have two types at once.
 | Group | MNX1 variant |
 | Families (review of over 60 papers, 2021) | 92% |
 | One-off cases, same review | 32% |
-| Beijing, 4 families and 13 one-off (2020) | 100% and 46% |
+| Beijing, 4 families and 13 one-off (2020) | 100% and 46% [@Han 2020] |
 So other causes exist. No second gene is proven yet.
 ### Position and severity
 No link. The same variant can give a closed anus in a child and a silent sacrum in a parent.
@@ -33171,7 +33171,7 @@ R104 is an option when the skeleton leads.
 83 cases among 387,067 births: [@Stoll 2025]
 | Group | Share |
 | Alone | 24% |
-| Chromosome disease (trisomy 18, deletions) | 22% |
+| Chromosome disease (trisomy 18, deletions) | 22% [@Stoll 2025] |
 | Named syndrome or association | 28% |
 | Several anomalies, no name | 26% |
 The commonest syndromes were TAR, VACTERL, Fanconi, Roberts and Holt-Oram. In Finland (2020) only 10 of 115 were alone.
@@ -33337,7 +33337,7 @@ In 175 patients the hand was graded in 8 groups, from normal to a very small han
 | Shoulder and grip strength | Clearly weaker on the affected side |
 | Overall arm and hand score (DASH) | Like the general population |
 | Quality of life | Like the general population |
-| Said it was the feature they were most aware of | 68% |
+| Said it was the feature they were most aware of | 68% [@Schippers 2022] |
 | Made changes to their life because of it | 36% |
 | Screened positive for depression | 21% |
 So the body adapts well, but how it looks still matters to many. Ask about it.
@@ -33488,7 +33488,7 @@ Respiratory complications are common in the first years and settle in most. Ask 
 ### Barrett’s oesophagus
 | Study | Finding |
 | Systematic review, 6,282 patients (2021) | Barrett’s in 5.0% overall, and 12.8% where people were actually scoped [@Tullie 2021] |
-| Rotterdam, 151 adults scoped (2018) | Barrett’s in 6.6%; three squamous cancers, about 100 times the expected rate |
+| Rotterdam, 151 adults scoped (2018) | Barrett’s in 6.6%; three squamous cancers, about 100 times the expected rate [@Vergouwe 2018] |
 | Helsinki, 71 adults scoped twice (2026) | Barrett’s rose from 15% to 42% between ages 36 and 50. No dysplasia or cancer was found [@Koivusalo 2026] |
 The Helsinki authors conclude that scoping before 50 may not be needed. Others scope earlier. This is unsettled: tell the patient what is known.
 ## X
@@ -33923,9 +33923,9 @@ A 2024 review found six chromosome causes and 21 genes for both kidneys absent, 
 ### Fluid infusions: the RAFT trial (2023)
 21 pregnancies with no kidneys at all, at 9 US centres, with repeated infusions of fluid before 26 weeks.
 | Result | Number |
-| Born alive | 17 of 18 (94%) |
-| Survived 14 days with dialysis access | 14 of 17 (82%) |
-| Went home on dialysis | 6 of 17 (35%) |
+| Born alive | 17 of 18 (94%) [@Miller 2023] |
+| Survived 14 days with dialysis access | 14 of 17 (82%) [@Miller 2023] |
+| Went home on dialysis | 6 of 17 (35%) [@Miller 2023] |
 | Median birth | 32 weeks |
 Every birth was preterm. The trial was stopped early because of illness and death beyond the first outcome. A systematic review in 2025 of 40 live births reported 82.5% newborn deaths overall [@Baez 2025].
 So: the lungs can be saved. The rest is very hard. These babies need dialysis from day one and a transplant later. The UK does not offer this as standard. Families who ask about it deserve these numbers.
@@ -34200,7 +34200,7 @@ Doses above 10,000 units a day may be teratogenic. Liver, and above all polar be
 ### How big is the risk?
 The classic figure is a major malformation in about 20 to 35% of babies exposed in the first trimester and continuing to birth, with a further fifth or more lost by miscarriage. Learning difficulty has been reported in up to half, even without visible defects. These figures come from small, selected series and should be given as a range.
 ### What real-life series show
-A German service (2010) followed 108 pregnancies exposed to isotretinoin. 76% of those with a known outcome were ended, mostly through fear rather than any scan finding. Among 18 live births there was one small septal defect and no case of the full embryopathy. The authors argue that exposure in the first two weeks after conception is unlikely to harm, as the embryo is not yet forming organs, and that this should be said before any decision.
+A German service (2010) followed 108 pregnancies exposed to isotretinoin. 76% of those with a known outcome were ended, mostly through fear rather than any scan finding [@Schaefer 2010]. Among 18 live births there was one small septal defect and no case of the full embryopathy. The authors argue that exposure in the first two weeks after conception is unlikely to harm, as the embryo is not yet forming organs, and that this should be said before any decision.
 A Korean series (2022) of mostly very early, low-dose exposure found no clear excess.
 So the honest answer depends on timing: before the embryo starts to form organs, the risk is low; during weeks 3 to 8, it is high.
 ### Do programmes work?
@@ -34325,16 +34325,16 @@ Some epilepsy is genetic. The child of a mother with epilepsy may inherit it, dr
 ### Malformations
 From the North American register, 7,311 pregnancies on a single drug (2025): [@Hernandez-Diaz 2025]
 | Drug | Major malformation |
-| Lamotrigine | 2.1% |
-| Levetiracetam | 2.0% |
-| Oxcarbazepine | 1.5% |
-| Gabapentin | 1.5% |
-| Zonisamide | 1.3% |
-| Carbamazepine | 2.8% |
-| Phenytoin | 2.8% |
-| Topiramate | 5.1% |
-| Phenobarbital | 6.0% |
-| Valproate | 9.2% |
+| Lamotrigine | 2.1% [@Hernandez-Diaz 2025] |
+| Levetiracetam | 2.0% [@Hernandez-Diaz 2025] |
+| Oxcarbazepine | 1.5% [@Hernandez-Diaz 2025] |
+| Gabapentin | 1.5% [@Hernandez-Diaz 2025] |
+| Zonisamide | 1.3% [@Hernandez-Diaz 2025] |
+| Carbamazepine | 2.8% [@Hernandez-Diaz 2025] |
+| Phenytoin | 2.8% [@Hernandez-Diaz 2025] |
+| Topiramate | 5.1% [@Hernandez-Diaz 2025] |
+| Phenobarbital | 6.0% [@Hernandez-Diaz 2025] |
+| Valproate | 9.2% [@Hernandez-Diaz 2025] |
 Against lamotrigine, the risk was 5.1 times for valproate, 2.9 for phenobarbital and 2.2 for topiramate [@Hernandez-Diaz 2025]. Topiramate was specifically linked to cleft lip. The register’s figures for phenytoin are lower than the MHRA leaflet’s. Quote the MHRA leaflet to patients in the UK, and know that newer registers suggest less.
 ### Two drugs
 In the same register (2026), lamotrigine with topiramate carried 4.5 times the risk of lamotrigine alone [@Ng 2026]. Other pairs were too imprecise to judge. All the cleft lip cases came in combinations with topiramate or zonisamide.
@@ -34470,11 +34470,11 @@ In 13 fetuses examined after death, the depressed nasal bridge was present in 11
 - R104 is the usual route. R27 if there are other anomalies or delay.
 ## V
 ### The best prospective data
-A European teratology network followed 666 exposed pregnancies against 1,094 controls. Major congenital anomalies were raised, with an odds ratio of 3.9, but only two babies, 0.6%, had the recognisable embryopathy, both after phenprocoumon. Miscarriage reached 42% against 14% [@Schaefer 2006]. Preterm birth was 16% against 8%, and term babies were about 250 g lighter. The authors concluded that ending a wanted pregnancy after accidental exposure is not justified, and that a detailed scan is the right response.
+A European teratology network followed 666 exposed pregnancies against 1,094 controls. Major congenital anomalies were raised, with an odds ratio of 3.9, but only two babies, 0.6%, had the recognisable embryopathy, both after phenprocoumon [@Schaefer 2006]. Miscarriage reached 42% against 14% [@Schaefer 2006]. Preterm birth was 16% against 8%, and term babies were about 250 g lighter. The authors concluded that ending a wanted pregnancy after accidental exposure is not justified, and that a detailed scan is the right response.
 ### Mother against baby
 A systematic review of pregnancies with mechanical heart valves compared three strategies.
 | Strategy | Mother: death, then thrombosis | Live birth |
-| Vitamin K antagonist throughout | 0.9%, 2.7% | 64.5% |
+| Vitamin K antagonist throughout | 0.9%, 2.7% | 64.5% [@D’Souza 2017] |
 | Heparin first trimester, then the antagonist | 2.0%, 5.8% | 79.9% |
 | Low molecular weight heparin throughout | 2.9%, 8.7% | 92.0% |
 Anticoagulant-related harm to the baby was 2.0%, 1.4% and 0% across the three [@D’Souza 2017]. This is the table to show a woman. There is no option that is best for both.
@@ -34853,7 +34853,7 @@ The reported cases nearly all had 400 to 800 mg a day for three months or more. 
 ## V
 ### Low dose: the large studies
 | Study | Finding |
-| 7,352 exposed Danish pregnancies (2013) | Congenital anomalies overall 2.86% against 2.60%: no rise. Fourteen of 15 specific defects not raised. Tetralogy of Fallot raised, odds ratio 3.2, on 7 cases |
+| 7,352 exposed Danish pregnancies (2013) | Congenital anomalies overall 2.86% against 2.60%: no rise. Fourteen of 15 specific defects not raised. Tetralogy of Fallot raised, odds ratio 3.2, on 7 cases [@Molgaard-Nielsen 2013] |
 | 1.97 million US pregnancies (2020) | Musculoskeletal defects 52.1 against 37.3 per 10,000 compared with topical azoles, relative risk 1.30. No rise in cleft lip or outflow defects. At cumulative doses above 450 mg the musculoskeletal risk ratio was 1.98 |
 | Meta-analysis of six studies (2019) | Overall malformations 1.09, not significant; heart malformations 1.31; tetralogy of Fallot 3.39; miscarriage 1.99 |
 | Meta-analysis of nine studies (2021) | Congenital heart defects raised for low dose, 1.95, and for any dose, 1.79. No rise in miscarriage or stillbirth |
@@ -36930,7 +36930,7 @@ UK Infantile Spasms Trust. Young Epilepsy. Epilepsy Action. Tuberous Sclerosis A
 - Valproate, barbiturates, diazepam, caffeine and alcohol interfere with the diet or the transporter and should be avoided.
 - Most variants are de novo, but mild familial cases exist and parents should be tested, since a parent with absences may have gone undiagnosed for decades.
 ## B
-Glut1 deficiency syndrome is caused by pathogenic variants in SLC2A1 and is estimated to affect somewhere between 1 in 24,000 and 1 in 90,000, with the true figure probably higher because mild cases are missed. The classic picture begins in infancy with seizures, slowing head growth and developmental delay. Milder forms present later with paroxysmal exercise-induced dyskinesia, early-onset absence epilepsy, or episodic ataxia, sometimes without any seizures at all.
+Glut1 deficiency syndrome is caused by pathogenic variants in SLC2A1 and is estimated to affect somewhere between 1 in 24,000 and 1 in 90,000, with the true figure probably higher because mild cases are missed [@Klepper 2025]. The classic picture begins in infancy with seizures, slowing head growth and developmental delay. Milder forms present later with paroxysmal exercise-induced dyskinesia, early-onset absence epilepsy, or episodic ataxia, sometimes without any seizures at all.
 ## T
 ### The transporter and the barrier
 GLUT1 is the glucose transporter of the blood-brain barrier endothelium and of astrocytes and red cells. The brain cannot make or store glucose, so transport across the barrier sets the supply. Halve the transporter and the brain runs at the edge of its energy budget, which is why symptoms appear when demand rises, with exercise or fever, or when supply falls, before a meal or during a fast. Ketone bodies cross by monocarboxylate transporters, which are unaffected, and this is precisely why a ketogenic diet works.
@@ -37567,10 +37567,10 @@ Cerebral palsy is a group of permanent disorders of movement and posture caused 
 ## T
 ### What testing finds
 | Study | Children with no clear cause | With a known risk factor |
-| Pooled exome studies, 2,419 people | 35% | 7% |
+| Pooled exome studies, 2,419 people | 35% | 7% [@Srivastava 2022] |
 | One US laboratory, 9,579 people | 33.5% | 18.6% |
 | Array alone, 294 people | 5% overall | Not reported |
-The overall yield in another pooled analysis of 2,612 people was 31%, much the same as in other developmental disorders. Study groups differ widely, and laboratory cohorts include children already suspected of a genetic cause, so treat these as upper estimates for an ordinary clinic.
+The overall yield in another pooled analysis of 2,612 people was 31%, much the same as in other developmental disorders [@Gonzalez-Mantilla 2023]. Study groups differ widely, and laboratory cohorts include children already suspected of a genetic cause, so treat these as upper estimates for an ordinary clinic.
 ### Scan pattern helps but does not decide
 In a population study of 331 Australian children, a genetic cause was found in 24%: 41% of those with a cerebral malformation, 39% with a normal scan, 19% with white matter injury and 10% with grey matter injury [@Berry 2025]. Almost half of all the genetic diagnoses were in children whose scan looked like an injury.
 ### Groups of genes
@@ -37761,7 +37761,7 @@ About 1%.
 - Benign sleep myoclonic jerks: only in sleep, stop on waking.
 - Jitteriness: stops when you hold the limb.
 ## N
-Outcome depends on cause. Seizures provoked by a passing illness usually stop, and ILAE advises stopping seizure medicine before discharge if there is no newborn-onset epilepsy. In the US cohort above, 1 in 10 babies died before discharge and about half of survivors went home with medical equipment.
+Outcome depends on cause. Seizures provoked by a passing illness usually stop, and ILAE advises stopping seizure medicine before discharge if there is no newborn-onset epilepsy. In the US cohort above, 1 in 10 babies died before discharge and about half of survivors went home with medical equipment [@Lenahan 2023].
 ## M
 ### Seizures (ILAE 2023)
 - First: phenobarbital. If family history or picture suggests a channel disorder: phenytoin or carbamazepine.
@@ -37813,7 +37813,7 @@ Bliss. Metabolic Support UK. Epilepsy Action. Child Bereavement UK. Together for
 - Avoid valproate until POLG disease is excluded where liver disease or a mitochondrial picture is possible.
 - Spasms in a baby are an emergency: same-day advice.
 ## B
-About 239 per 100,000 children in Scotland develop epilepsy before the age of 3 [@Symonds 2021]. Two years later, 36% had drug-resistant epilepsy and 49% had global delay. A cause was found in 54%, and it was genetic in 31%. Genetic testing had the highest yield of any investigation. The term developmental and epileptic encephalopathy means that the gene harms development directly and the seizures add to it.
+About 239 per 100,000 children in Scotland develop epilepsy before the age of 3 [@Symonds 2021]. Two years later, 36% had drug-resistant epilepsy and 49% had global delay. A cause was found in 54%, and it was genetic in 31% [@Symonds 2021]. Genetic testing had the highest yield of any investigation. The term developmental and epileptic encephalopathy means that the gene harms development directly and the seizures add to it.
 ## T
 ### Yield by test (154 studies, pooled)
 | Test | Yield |
@@ -38127,7 +38127,7 @@ Exome sequencing of 381 people with sporadic hydrocephalus needing surgery found
 | Group | Yield |
 | All | 45% |
 | With anomalies outside the brain | 54% |
-| With other brain anomalies | 38% |
+| With other brain anomalies | 38% [@Mustafa 2023] |
 | Isolated | 35% |
 These come from 117 fetuses in 13 small studies with wide margins of error.
 ## V
@@ -38391,7 +38391,7 @@ Two of three: small optic nerves, pituitary hormone deficiency, midline brain an
 ### Fetal exome yield after a normal array
 | Group | Pooled yield (268 cases) |
 | Isolated | 32% |
-| With other brain anomalies | 43% |
+| With other brain anomalies | 43% [@Mustafa 2024] |
 | With anomalies outside the brain | 55% |
 The large French series found a lower overall figure, 23%. Selection explains much of the gap, so quote a range.
 ### Arachnoid and other cysts
@@ -38550,7 +38550,7 @@ X-linked, recessive and non-genetic causes are all possible. Give a range and st
 - Roving eyes from very visual impairment.
 - Voluntary flutter in an older child: brief and tiring.
 - Drugs: antiseizure medicines, sedatives.
-- Spasmus nutans. In one series of 67 children no tumour was found, and the authors put the risk under 1.4%. Atypical signs still need MRI.
+- Spasmus nutans. In one series of 67 children no tumour was found, and the authors put the risk under 1.4% [@Arnoldi 1995]. Atypical signs still need MRI.
 ## N
 Infantile nystagmus lasts for life but often looks calmer with age. Sight depends on the cause. Vision varies with fatigue, stress and gaze, so a clinic chart may flatter or underrate it. Brain causes follow their own course.
 ## M
@@ -39091,7 +39091,7 @@ Facial asymmetry is a common reason for referral. The commonest causes are head 
 ### Craniofacial microsomia
 Structures from the first and second arches are small: jaw, ear, soft tissue, eye socket, facial nerve. Most cases are single and probably mixed in cause: vessel disruption, diabetes in pregnancy, twinning and assisted conception are reported associations. A minority have a gene or chromosome cause: SF3B2 and FOXI3 (dominant with mild carriers), 22q11.2, 5p deletion, 14q duplication and mosaic trisomy.
 ### What travels with it?
-Reviews report spine anomalies in 8% to 79% and brain anomalies in 2% to 69%. Developmental problems range from 8% to 73%. The huge ranges reflect who was studied and how, so use them to justify examination, not to quote to families.
+Reviews report spine anomalies in 8% to 79% and brain anomalies in 2% to 69%. Developmental problems range from 8% to 73% [@Renkema 2018]. The huge ranges reflect who was studied and how, so use them to justify examination, not to quote to families.
 ## H
 - Present at birth, or appeared later? Compare photographs.
 - Pregnancy: diabetes, twins, bleeding, fertility treatment, retinoids, vessel-active drugs.
@@ -39319,7 +39319,7 @@ Headlines Craniofacial Support. Changing Faces. Unique. CLAPA. Contact.
 - Low-set ears are often normal ears on a small-jawed or tilted head. Measure.
 - Small ears with no lobe and a congenital heart defect after pregnancy exposure: think of retinoids or mycophenolate.
 ## B
-Minor ear differences are common: tags or pits occur in about 5 to 10 per 1,000 births. Microtia, a small and poorly formed ear, was found in 2.1 per 10,000 births in Wales. In a registry of over a million Italian births, two thirds of babies with microtia had no other anomaly, 28% had several anomalies, and 6% had a known syndrome. Both ears were affected in 12% of isolated cases and in half of syndromic ones.
+Minor ear differences are common: tags or pits occur in about 5 to 10 per 1,000 births [@Lizama 2007]. Microtia, a small and poorly formed ear, was found in 2.1 per 10,000 births in Wales. In a registry of over a million Italian births, two thirds of babies with microtia had no other anomaly, 28% had several anomalies, and 6% had a known syndrome [@Mastroiacovo 1995]. Both ears were affected in 12% of isolated cases and in half of syndromic ones.
 ## T
 ### Sort by what you see
 | Sign | Genes and conditions |
@@ -39360,7 +39360,7 @@ Exome testing of 201 Chinese families found many candidate variants. FOXI3 was t
 Diagnostic hearing test for microtia, closed canal, or any syndrome. For isolated tags or pits, make sure the newborn screen was done and clear, and act on later concerns.
 ### Kidneys: what does the evidence say?
 | Study | Renal anomalies |
-| Israel, 92 babies with tags or pits | 2.2%, same as controls |
+| Israel, 92 babies with tags or pits | 2.2%, same as controls [@Kugelman 2002] |
 | Chile, 100 babies with tags | 2%, same as controls |
 | US hospital clinic, 69 scanned | 34.8% |
 The US figure comes from selected hospital patients: only 69 of 109 were scanned, there was no control group, and mild hydronephrosis was the usual finding. Scan when there are other anomalies, deafness, a family history of deafness or renal disease, or maternal diabetes.
@@ -39492,7 +39492,7 @@ Carbimazole or methimazole in early pregnancy. In a case-control study, 10 of 61
 - R186 for HHT. R163 for ectodermal dysplasia. R148 for absent smell with absent puberty.
 - Unilateral choanal atresia with a normal whole-body examination: no routine test.
 ### Dermoids
-Up to 10% of midline nasal dermoids extend inside the skull. That is why imaging comes before surgery.
+Up to 10% of midline nasal dermoids extend inside the skull [@Purnell 2019]. That is why imaging comes before surgery.
 ## V
 | Picture | Think of |
 | Choanal atresia, coloboma, odd ears, congenital heart defect | CHARGE |
@@ -39520,7 +39520,7 @@ Usually quoted at about 1 to 2%. Examine parents’ ears, balance and sense of s
 - Syphilis from birth: snuffles, saddle nose.
 - Destruction later: vasculitis, cocaine, relapsing polychondritis.
 ## N
-Unilateral atresia may not be found until school age. Repeat narrowing after surgery is common: in a German series of 29 patients, surgery was successful in 88% of unilateral and 75% of bilateral cases, and babies under 3 kg needed more operations. Nose shape often becomes more distinctive in the teens, which helps late diagnosis.
+Unilateral atresia may not be found until school age. Repeat narrowing after surgery is common: in a German series of 29 patients, surgery was successful in 88% of unilateral and 75% of bilateral cases, and babies under 3 kg needed more operations [@van Schaik 2022]. Nose shape often becomes more distinctive in the teens, which helps late diagnosis.
 ## M
 - Bilateral: oral airway at once, then surgery after stabilising. Consider heart and swallowing before anaesthesia.
 - Unilateral: planned surgery, usually after 6 months.
@@ -39819,7 +39819,7 @@ Headlines Craniofacial Support. The Lullaby Trust (safe sleep). Contact.
 - Ask about carbimazole or methimazole.
 - Do not label it as a birth injury until you have thought about this.
 ## B
-Aplasia cutis is uncommon: often quoted at about 1 to 3 in 10,000 births. In a Korean series of 59 patients, 71% of lesions were on the scalp, and two thirds of patients had scalp disease with no other major problem. Three had an affected relative. Frieden’s 1986 grouping into nine types is still used.
+Aplasia cutis is uncommon: often quoted at about 1 to 3 in 10,000 births. In a Korean series of 59 patients, 71% of lesions were on the scalp, and two thirds of patients had scalp disease with no other major problem [@Yang 2020]. Three had an affected relative. Frieden’s 1986 grouping into nine types is still used.
 ## T
 ### Frieden’s groups, simplified
 | Group | Picture |
@@ -39834,7 +39834,7 @@ Aplasia cutis is uncommon: often quoted at about 1 to 3 in 10,000 births. In a K
 | 9 | Part of another syndrome |
 ### Adams-Oliver genes
 | Gene | Inheritance | Note |
-| NOTCH1 | Dominant | Commonest, about 10%; congenital heart defects |
+| NOTCH1 | Dominant | Commonest, about 10%; congenital heart defects [@Meester 2018] |
 | DLL4, RBPJ, ARHGAP31 | Dominant | 6%, 2%, 3% |
 | DOCK6 | Recessive | 6%; brain and ophthalmic disease |
 | EOGT | Recessive | 3% |
@@ -40082,7 +40082,7 @@ Child Growth Foundation. Reach. Restricted Growth Association. Turner Syndrome S
 - Always look at the great toes and the skull.
 - Rubinstein-Taybi: plan anaesthetics, eyes, teeth, constipation and sleep. A consensus guideline was published in 2024.
 ## B
-There is no single accepted cut-off. In practice, a thumb is broad if the end is as wide as or wider than the joint above and clearly wider than the other fingers. Rubinstein-Taybi syndrome affects about 1 in 100,000 to 125,000 births.
+There is no single accepted cut-off. In practice, a thumb is broad if the end is as wide as or wider than the joint above and clearly wider than the other fingers. Rubinstein-Taybi syndrome affects about 1 in 100,000 to 125,000 births [@Van Gils 2021].
 ## T
 ### Causes by gene
 | Condition | Gene | Clue |
@@ -41475,7 +41475,7 @@ Cardiomyopathy UK. Children’s Heart Federation. Barth Syndrome UK. Pompe Suppo
 - Bilious vomiting in heterotaxy: volvulus until shown otherwise.
 - Boy with heterotaxy: ZIC3 on the X chromosome.
 ## B
-Early in week 3 to 4, tiny spinning cilia in the embryo push fluid to the left. This turns on NODAL on the left side only. If cilia do not beat, the side is decided by chance: half end up mirrored. If signals after the cilia fail, the sides may be mixed. In Nevada, laterality defects, including mirror image, were found in 1.6 to 2.7 per 10,000 births.
+Early in week 3 to 4, tiny spinning cilia in the embryo push fluid to the left. This turns on NODAL on the left side only. If cilia do not beat, the side is decided by chance: half end up mirrored. If signals after the cilia fail, the sides may be mixed. In Nevada, laterality defects, including mirror image, were found in 1.6 to 2.7 per 10,000 births [@Evans 2015].
 ## T
 ### Two groups of genes
 | Step | Genes | Result |
@@ -41732,7 +41732,7 @@ Pigment cells travel from the neural crest to the skin, eye, inner ear and bowel
 | Growth switch on | TSC1, TSC2; mosaic MTOR | Hypopigmented macules; lines |
 | Mosaic chromosome | Trisomy, triploidy, others | Lines, asymmetry |
 ### Lines and MTOR
-In 71 people with patterned pigment change, 15 with brain involvement had an MTOR variant in skin. In half, it was absent from blood. Most (80%) had macrocephaly or large brain on MRI, with epilepsy and intellectual disability.
+In 71 people with patterned pigment change, 15 with brain involvement had an MTOR variant in skin. In half, it was absent from blood. Most (80%) had macrocephaly or large brain on MRI, with epilepsy and intellectual disability [@Carmignac 2021].
 ## H
 - Present at birth or later? Fixed, growing, or changing?
 - Darker or paler family skin: patches show late in fair children.
@@ -42232,7 +42232,7 @@ Dystonia UK. Wilson’s Disease Support Group UK. Contact.
 - From sleep: usually epilepsy (sleep-related hypermotor epilepsy).
 - Baby fits that stopped by age 2, then teenage attacks: the same PRRT2 variant.
 ## B
-These disorders are uncommon and often labelled as anxiety, tics or epilepsy for years. PRRT2 is the leading gene. In a review of 1,444 published cases, 42% had self-limited infantile epilepsy, 39% kinesigenic attacks, and 14% both [@Ebrahimi-Fakhari 2015]. One variant, c.649dupC, made up 78.5%. A family history was present in 89%.
+These disorders are uncommon and often labelled as anxiety, tics or epilepsy for years. PRRT2 is the leading gene. In a review of 1,444 published cases, 42% had self-limited infantile epilepsy, 39% kinesigenic attacks, and 14% both [@Ebrahimi-Fakhari 2015]. One variant, c.649dupC, made up 78.5%. A family history was present in 89% [@Ebrahimi-Fakhari 2015].
 ## T
 ### Four patterns
 | Type | Trigger and length | Gene |
@@ -42352,7 +42352,7 @@ Dystonia UK. Epilepsy Action. Matthew’s Friends (ketogenic diet). Glut1 Defici
 - Always exclude Wilson disease and drug causes in the young.
 - NHS test: R459, for onset under 50, a first-degree relative affected under 50, or complex features.
 ## B
-Two studies published in 2024 changed the picture. PD GENEration returned results to 8,301 North Americans: 13% had a reportable variant, including 9% of those with no risk factor. ROPAD tested 12,580 people in 16 countries: 14.8% were positive [@Westenberger 2024]. The yield fell by 3% for each extra year of age at onset.
+Two studies published in 2024 changed the picture. PD GENEration returned results to 8,301 North Americans: 13% had a reportable variant, including 9% of those with no risk factor [@Cook 2024]. ROPAD tested 12,580 people in 16 countries: 14.8% were positive [@Westenberger 2024]. The yield fell by 3% for each extra year of age at onset.
 ## T
 ### Genes
 | Gene | Pattern | Picture |
@@ -42790,7 +42790,7 @@ Rare, but both are common enough. If one sibling has type 2 and another looks li
 - Chronic back disease; hip arthritis.
 - Motor neurone disease (rapid, wasting).
 ## N
-Onset is usually between 30 and 60. Progress is slow, and most walk without aids for decades. Life span is near normal. Heart: in 27 people with normal pumping function, MRI showed scarring in 22%, and scarring went with conduction problems. Sudden death is reported but uncommon.
+Onset is usually between 30 and 60. Progress is slow, and most walk without aids for decades. Life span is near normal. Heart: in 27 people with normal pumping function, MRI showed scarring in 22%, and scarring went with conduction problems [@Schmacht 2016]. Sudden death is reported but uncommon.
 ## M
 - Care recommendations by consensus were published in 2019 (Schoser).
 - Heart: yearly ECG; refer for PR over 240 ms, broad QRS, arrhythmias or symptoms.
@@ -43795,7 +43795,7 @@ New lesions form throughout life in the familial form, about one every two to th
 - Bleeds: surgery for lesions that can be reached. Brainstem surgery is for specialist centres, usually after a second bleed.
 - Radiosurgery: uncertain; often avoided in familial disease.
 - Anticoagulants: observational studies do not show more bleeding. If there is a good reason to use one, discuss it and do not refuse by reflex.
-- Propranolol: in a pilot trial of 83 people with familial disease, bleeds or deficits occurred in 2 of 57 (4%) on treatment and 2 of 26 (8%) without. Too small to prove benefit. Not standard care.
+- Propranolol: in a pilot trial of 83 people with familial disease, bleeds or deficits occurred in 2 of 57 (4%) on treatment and 2 of 26 (8%) without [@Lanfranconi 2023]. Too small to prove benefit. Not standard care.
 - Avoid unnecessary head radiation. DVLA rules apply after a bleed or seizure.
 - PDCD10: watch for scoliosis and meningioma.
 ## G
@@ -43901,9 +43901,9 @@ Two or more first-degree relatives without a syndrome. Usually many genes with s
 ### Sum 1: one affected first-degree relative
 Population lifetime risk of a bleed is about 0.5%. With one relative it is about two to three times higher: 1 to 2%. More than 98 in 100 will never bleed.
 ### Sum 2: two or more affected
-In a Dutch study, the first scan showed an aneurysm in 51 of 458 (11%). Later scans were positive in 8%, 5% and 5%.
+In a Dutch study, the first scan showed an aneurysm in 51 of 458 (11%) [@Bor 2014]. Later scans were positive in 8%, 5% and 5% [@Bor 2014].
 ### Sum 3: what if one is found?
-Risk of bursting in five years runs from about 0.25% (small, front circulation, under 70, no other risks) to over 15% (very large, back circulation, older, hypertension, previous bleed). The average across studies was 3.4%.
+Risk of bursting in five years runs from about 0.25% (small, front circulation, under 70, no other risks) to over 15% (very large, back circulation, older, hypertension, previous bleed) [@Greving 2014]. The average across studies was 3.4%.
 ### Sum 4: polycystic kidney disease
 9% had an aneurysm on screening. A family bleed was present in 29% of those with one and 11% without. Bursts were seen in 0.04 per 100 patient-years, about five times the population rate.
 ## D
@@ -44244,7 +44244,7 @@ Addiction means continued use despite harm, with craving and loss of control. Al
 | OPRM1 | Small effect on opioid response |
 | CYP2D6 | Codeine and tramadol effect |
 ### Cancer of the oesophagus
-In a review of 18 studies, one ALDH2*2 copy raised the odds about 2.5 times overall and 7 times in heavy drinkers. The drink causes the harm; the gene makes it worse.
+In a review of 18 studies, one ALDH2*2 copy raised the odds about 2.5 times overall and 7 times in heavy drinkers [@Yang 2010]. The drink causes the harm; the gene makes it worse.
 ### Genes and home together
 In a Swedish study of 18,115 adopted children, having a birth parent with drug abuse doubled the odds. An adoptive sibling with drug abuse also doubled them. A difficult home did more harm to those with higher genetic risk.
 ## H
@@ -44434,7 +44434,7 @@ Early disease may never progress. In the AREDS2 trial, about 3 in 10 people at r
 ## M
 - Wet: refer within one working day. Injections into the eye, usually started within 14 days, then at spaced intervals.
 - Dry: no treatment is routine in the NHS. Complement-blocking injections slow the growth of atrophy in trials, but do not improve sight. Check their current status.
-- Supplements (AREDS2 formula) are considered for intermediate disease or when one eye is advanced. Adding lutein and zeaxanthin gave no clear extra benefit, but they are a safer choice than beta-carotene: lung cancer occurred in 2.0% with beta-carotene and 0.9% without.
+- Supplements (AREDS2 formula) are considered for intermediate disease or when one eye is advanced. Adding lutein and zeaxanthin gave no clear extra benefit, but they are a safer choice than beta-carotene: lung cancer occurred in 2.0% with beta-carotene and 0.9% without [@AREDS2 2013].
 - Stop smoking, eat greens and fish, treat blood pressure.
 - Low vision clinic, lighting, phone tools, sight registration.
 - Driving: tell the DVLA if both eyes are affected or the standard is not met.
@@ -44672,7 +44672,7 @@ Often quoted at about 1 in 10 for a sibling. Give a range, and note that tests i
 - Aminoglycoside damage.
 - Prematurity, meningitis, severe jaundice.
 ## N
-Most have stable loss. In 1,531 people, two truncating variants gave much worse hearing than two milder ones. Progression, a difference between ears or a scan abnormality was seen in 14 to 19% of cases in a world review. Learning, balance and life span are normal.
+Most have stable loss. In 1,531 people, two truncating variants gave much worse hearing than two milder ones. Progression, a difference between ears or a scan abnormality was seen in 14 to 19% of cases in a world review [@Chan 2014]. Learning, balance and life span are normal.
 ## M
 - Early help: hearing aids within weeks of diagnosis, and a Teacher of the Deaf.
 - Cochlear implants for severe to profound loss, ideally in the first year or so. Results in GJB2 deafness are among the best, as the nerve is healthy.
@@ -44986,7 +44986,7 @@ Coronary disease is still a leading cause of early death in the UK, though rates
 ### Lipoprotein(a)
 A particle like LDL with an extra protein. The LPA gene sets the level, which hardly changes through life. High levels raise the risk of myocardial infarction and narrowing of the aortic valve. A 2022 European statement advises one test in every adult.
 ### Polygenic risk
-In 55,685 people, those in the top fifth of a gene score had 91% more events than the bottom fifth. This is not yet standard NHS care.
+In 55,685 people, those in the top fifth of a gene score had 91% more events than the bottom fifth [@Khera 2016: genes and lifestyle]. This is not yet standard NHS care.
 ## H
 - Exact event, age, angiogram: blocked, torn or normal arteries?
 - Smoking, vaping, cocaine, blood pressure, diabetes, weight.
@@ -45180,7 +45180,7 @@ So a negative test hardly changes your view.
 - Chance after a positive result: 0.165 / 0.17 = 97%.
 The 1% is an assumption. If the true figure is 5%, the answer falls to 87%.
 ### Sum 3: yield in clinic
-In 2,399 people tested through one network, a full screen was positive in 312 of 1,667 (19%). A targeted test for a VUS or a clear clinical suspicion was positive in 237 of 732 (32%). In 582 children with unexplained severe epilepsy it was 2%.
+In 2,399 people tested through one network, a full screen was positive in 312 of 1,667 (19%) [@Kerkhof 2024]. A targeted test for a VUS or a clear clinical suspicion was positive in 237 of 732 (32%) [@Kerkhof 2024]. In 582 children with unexplained severe epilepsy it was 2%.
 ## D
 When a child has been exposed, think of these too:
 - 22q11.2 deletion, Williams syndrome, Cornelia de Lange syndrome.
@@ -45571,7 +45571,7 @@ In 186 patients, 51% had events despite a beta blocker, and 27% had cardiac arre
 - Drugs or hypokalaemia lengthening the QT.
 - Mitochondrial disease: deafness with cardiomyopathy.
 ## N
-In 186 patients, 86% had cardiac events. In a US registry, 93% had one by the age of 40, at a mean age of 5 [@Goldenberg 2006]. Deaths despite a beta blocker reached 35% over time in that group. No deaths occurred in those with a defibrillator over about five years, but the numbers were small and defibrillators bring their own harm in small children. Hearing with an early implant is good.
+In 186 patients, 86% had cardiac events [@Schwartz 2006]. In a US registry, 93% had one by the age of 40, at a mean age of 5 [@Goldenberg 2006]. Deaths despite a beta blocker reached 35% over time in that group. No deaths occurred in those with a defibrillator over about five years, but the numbers were small and defibrillators bring their own harm in small children. Hearing with an early implant is good.
 ## M
 - Non-selective beta blocker (nadolol or propranolol) from diagnosis, with doses raised as the child grows. Never stop suddenly.
 - Early talk about a defibrillator in a specialist centre: strongest case with KCNQ1, QTc over 550 ms, or an event in the first year.
@@ -45841,7 +45841,7 @@ A parent and child can both be affected if the other parent is a carrier. That i
 - Age-related macular degeneration, for the eye bleeding.
 - Diabetes, smoking or FH, for the leg artery disease.
 ## N
-Most people live a normal life span. Cutaneous signs start in childhood or the teens. Retinal streaks follow in the twenties. In a German ophthalmology clinic, 45 of 53 patients needed eye injections, first at a median age of 53 [@Raming 2024]. The second eye followed at a median of about 17 months after the first. In France, renal calculi affected 11% and strokes 10%.
+Most people live a normal life span. Cutaneous signs start in childhood or the teens. Retinal streaks follow in the twenties. In a German ophthalmology clinic, 45 of 53 patients needed eye injections, first at a median age of 53 [@Raming 2024]. The second eye followed at a median of about 17 months after the first. In France, renal calculi affected 11% and strokes 10% [@Legrand 2017].
 ## M
 - Retina specialist: yearly at first, more often once streaks reach the centre.
 - New vessels: anti-VEGF injections, soon and often for years. Those treated before a drop in vision did better.
@@ -45852,7 +45852,7 @@ Most people live a normal life span. Cutaneous signs start in childhood or the t
 - Aspirin and anti-inflammatory drugs: only with a clear reason, because of gastrointestinal bleeding.
 - Skin surgery on the neck helps some; scars are usually good.
 ### Etidronate
-This older bone drug resembles pyrophosphate. In a one-year trial of 74 adults it missed its main goal, the uptake of tracer in the leg artery wall. But artery calcium fell by 4% against a rise of 8%, and there were fewer new eye vessel events (1 against 9). A later study found no bone harm over five years in people over 50. It is not standard NHS care: discuss it with a specialist centre.
+This older bone drug resembles pyrophosphate. In a one-year trial of 74 adults it missed its main goal, the uptake of tracer in the leg artery wall. But artery calcium fell by 4% against a rise of 8%, and there were fewer new eye vessel events (1 against 9) [@Kranenburg 2018]. A later study found no bone harm over five years in people over 50. It is not standard NHS care: discuss it with a specialist centre.
 ## G
 - “Your body lacks a natural softener for calcium. It builds up slowly in stretchy tissue.”
 - Fear of blindness is common. Say that complete blindness is rare, as side vision is kept, and that quick treatment protects central sight.
@@ -45902,7 +45902,7 @@ PiXiE (PXE Support Group). Macular Society.
 - Gestational alloimmune liver disease (GALD) is not genetic, but comes back in most later pregnancies unless treated.
 - Ask about earlier babies who died, and test the mother’s story as well as the baby’s genes.
 ## B
-Cholestatic jaundice affects about 1 in 2,500 term babies and is never normal [@Fawaz 2017]. Biliary atresia causes 25 to 40% and single gene disorders about 25% [@Fawaz 2017]. Acute liver failure in the first month is rarer. A Birmingham series covered 126 babies over 30 years. Infection and metabolic disease became more common as causes, and fewer cases had no answer. Survival with the baby’s own liver rose from 24% in the 1990s to 55% in the last decade.
+Cholestatic jaundice affects about 1 in 2,500 term babies and is never normal [@Fawaz 2017]. Biliary atresia causes 25 to 40% and single gene disorders about 25% [@Fawaz 2017]. Acute liver failure in the first month is rarer. A Birmingham series covered 126 babies over 30 years. Infection and metabolic disease became more common as causes, and fewer cases had no answer. Survival with the baby’s own liver rose from 24% in the 1990s to 55% in the last decade [@Kelgeri 2024].
 ## T
 ### Liver failure: causes to act on
 | Cause | Clue | First act |
@@ -45971,7 +45971,7 @@ MRI or a lip biopsy for iron outside the liver. Raised ferritin alone proves not
 | Jaundice, hypoglycaemia, micropenis | Hypopituitarism |
 ## X
 ### Sum 1: GALD after one affected baby
-Without treatment, only 30% of pregnancies in 151 affected women gave a healthy baby. With immunoglobulin, 94% did. For every 100 treated pregnancies, that is about 64 more healthy babies. Past pregnancies were chosen because one went wrong, so the true gain is a little smaller.
+Without treatment, only 30% of pregnancies in 151 affected women gave a healthy baby [@Whitington 2018]. With immunoglobulin, 94% did. For every 100 treated pregnancies, that is about 64 more healthy babies. Past pregnancies were chosen because one went wrong, so the true gain is a little smaller.
 ### Sum 2: metabolic cause
 Recessive: 1 in 4 for the next baby. With a new, unrelated partner and a carrier rate of 1 in 150: 1/2 × 1/150 × 1/2 = 1 in 600.
 ### Sum 3: GALD with a new partner
@@ -46442,7 +46442,7 @@ Fats travel in blood wrapped in protein. ApoB carries LDL and chylomicrons, apoA
 | LAL deficiency | LIPA | LDL high, HDL low |
 | Tangier; LCAT | ABCA1; LCAT | HDL near zero |
 ### More on APOE
-E2/E2 is found in about 1 in 150 people. Only about 15% of them get type III disease, and they need a second hit such as weight gain, diabetes, hypothyroidism or menopause. About 10% of cases are dominant, from rare APOE variants. E2 does not raise Alzheimer risk; E4 does. Do not report E4 by accident: say in advance what will be shared.
+E2/E2 is found in about 1 in 150 people. Only about 15% of them get type III disease, and they need a second hit such as weight gain, diabetes, hypothyroidism or menopause [@Koopal 2017]. About 10% of cases are dominant, from rare APOE variants. E2 does not raise Alzheimer risk; E4 does. Do not report E4 by accident: say in advance what will be shared.
 ### Not to be confused
 PCSK9 loss and one APOB copy also give low LDL. Such people are well, and have less heart disease. One APOB copy can cause hepatic steatosis.
 ## H
@@ -46513,7 +46513,7 @@ The child always gets one E2. Chance of a second from an untested partner: 8%. C
 - Abetalipoproteinaemia: low-fat diet, essential fats, high-dose vitamin E, with A, D and K by level. Yearly eyes, nerves and liver.
 - Sitosterolaemia: ezetimibe, low plant sterol and shellfish diet, bile resin. Avoid sterol or stanol spreads. Statins do little.
 - Type III: weight, glucose, thyroid; statin, with a fibrate if needed.
-- LAL deficiency: sebelipase alfa enzyme infusions. In a trial of 66 people, liver function tests became normal in 31% against 7% on placebo. NICE supports it for Wolman disease (2024) by its criteria. Treat babies as an emergency.
+- LAL deficiency: sebelipase alfa enzyme infusions. In a trial of 66 people, liver function tests became normal in 31% against 7% on placebo [@Burton 2015]. NICE supports it for Wolman disease (2024) by its criteria. Treat babies as an emergency.
 - LCAT: renal protection, transplant. Tangier: treat heart risk, foot care.
 - High lipoprotein(a): lower every other risk.
 ## G
@@ -46573,7 +46573,7 @@ When muscle works hard, it burns ATP down to AMP. The enzyme AMP deaminase (AMPD
 | In East Asia | Very rare |
 | Effect | Skips an exon; little enzyme |
 ### Why is it tolerated?
-Muscle has other ways to rebuild ATP. On exercise bikes, three people with no enzyme lasted as long as others, and their energy stores fell no further. In a sprint test, mean power was about 10% lower. More adenosine may even improve blood flow.
+Muscle has other ways to rebuild ATP. On exercise bikes, three people with no enzyme lasted as long as others, and their energy stores fell no further. In a sprint test, mean power was about 10% lower [@Norman 2008]. More adenosine may even improve blood flow.
 ### Primary and “acquired”
 An acquired form was proposed, in which another myopathy lowers the enzyme. The 2008 study found no evidence for it.
 ## H
@@ -46872,11 +46872,11 @@ Yearly blood pressure, renal function, liver function tests, urine PBG. After 50
 | Private genome: HMBS variant, always well | Carrier, low risk |
 ## X
 ### Sum 1: child of a woman with attacks
-Risk of the variant: 1/2. Penetrance in such families: about 23%. Risk of attacks: about 1 in 9. Daughters have more risk than sons.
+Risk of the variant: 1/2. Penetrance in such families: about 23% [@Lenglet 2018]. Risk of attacks: about 1 in 9. Daughters have more risk than sons.
 ### Sum 2: chance finding in a genome
 No family history: use 1%. The chance of ever having an attack is about 1 in 100, and drug advice is still worthwhile.
 ### Sum 3: liver cancer
-In 1,244 Swedish people with acute porphyria followed for about 19 years, 6.7% had liver cancer, against 0.2% of matched people. Over 50 with past high PBG, the rate was 1.8% each year: about 1 in 56 yearly.
+In 1,244 Swedish people with acute porphyria followed for about 19 years, 6.7% had liver cancer, against 0.2% of matched people [@Lissing 2022]. Over 50 with past high PBG, the rate was 1.8% each year: about 1 in 56 yearly.
 ### Sum 4: does givosiran work?
 Attacks fell from 12.5 to 3.2 a year: 74% fewer [@Balwani 2020].
 ## D
@@ -47225,7 +47225,7 @@ British Porphyria Association. International Porphyria Patient Network.
 - Transplant helps only before symptoms, or in slow late disease, and it is not a cure.
 - Test newborn siblings in the first days.
 ## B
-Knud Krabbe, a Danish neurologist, described it in 1916. Myelin contains galactolipids. GALC breaks these down in lysosomes. Without it, psychosine rises, and myelin-forming cells die. The nerves outside the brain are hit too, which gives hypertonic limbs with lost reflexes. Reported birth rates range from 0.3 to 2.6 per 100,000. In New York, screening of nearly 2 million babies found infantile disease in only about 1 in 394,000.
+Knud Krabbe, a Danish neurologist, described it in 1916. Myelin contains galactolipids. GALC breaks these down in lysosomes. Without it, psychosine rises, and myelin-forming cells die. The nerves outside the brain are hit too, which gives hypertonic limbs with lost reflexes. Reported birth rates range from 0.3 to 2.6 per 100,000. In New York, screening of nearly 2 million babies found infantile disease in only about 1 in 394,000 [@Orsini 2016].
 ## T
 ### By age
 | Form | Onset | Course |
@@ -47740,7 +47740,7 @@ CATS Foundation. Jnetics (carrier testing and education). Together for Short Liv
 - Fetal oedema (hydrops) can be the first sign.
 - Gene therapy trials are under way. There is no approved treatment.
 ## B
-Beta-galactosidase removes galactose from two different materials. One is GM1 ganglioside, a fat in neurons. The other is keratan sulfate, a sugar chain in cartilage and cornea. Variants that destroy the enzyme stop both jobs, and the brain fails first. Variants that mainly block keratan sulfate cause Morquio B. GM1 gangliosidosis affects about 1 in 100,000 to 200,000 births, with higher rates in Malta, in Roma groups and in parts of Brazil. Morquio B is much rarer.
+Beta-galactosidase removes galactose from two different materials. One is GM1 ganglioside, a fat in neurons. The other is keratan sulfate, a sugar chain in cartilage and cornea. Variants that destroy the enzyme stop both jobs, and the brain fails first. Variants that mainly block keratan sulfate cause Morquio B. GM1 gangliosidosis affects about 1 in 100,000 to 200,000 births, with higher rates in Malta, in Roma groups and in parts of Brazil [@Nicoli 2021]. Morquio B is much rarer.
 ## T
 ### One enzyme, several diseases
 | Gene | Beta-gal | Neuraminidase |
@@ -48683,7 +48683,7 @@ SLC22A5 p.Asn32Ser: Faroe Islands. CPT1A p.Pro479Leu: common in Inuit and other 
 - R135 for childhood cardiomyopathy: includes SLC22A5, SLC25A20 and CPT2, not CPT1A.
 - R21 (fetal) includes CPT2 and SLC25A20.
 ### Pitfall
-In one series, SLC22A5 sequencing missed about 16% of variants. If carnitine is very low and genes are unclear, ask for transport testing in skin cells.
+In one series, SLC22A5 sequencing missed about 16% of variants [@Frigeni 2017]. If carnitine is very low and genes are unclear, ask for transport testing in skin cells.
 ## V
 | Picture | Think of |
 | Boy of 3, dilated heart, carnitine almost zero | SLC22A5 |
@@ -48750,6 +48750,7 @@ SLC22A5 deficiency: excellent on lifelong treatment, and the heart can recover. 
 ## S
 Metabolic Support UK. Muscular Dystrophy UK. Cardiac Risk in the Young.
 ## R
+- [Frigeni 2017: testing SLC22A5 variants in cells](https://doi.org/10.1002/humu.23315)
 - [GeneReviews: primary carnitine deficiency](https://www.ncbi.nlm.nih.gov/books/NBK84551/)
 - [GeneReviews: CPT2 deficiency](https://www.ncbi.nlm.nih.gov/books/NBK1253/)
 - [Rasmussen 2020: sudden death](https://doi.org/10.1002/jimd.12158)
@@ -48826,7 +48827,7 @@ Her sibling is a carrier, so her chance is 1/2. With an unrelated partner: 1/2 �
 ### Sum 3: related parents
 First cousins, no family history: extra risk of any recessive disease is about 3%. For one named rare disease, once a child is affected, the risk is 1 in 4, whatever the relationship.
 ### Sum 4: survival
-In a study of 97 children, 90% lived to one year and 50% to six years. Use these as guides, not promises: care has changed since 2003.
+In a study of 97 children, 90% lived to one year and 50% to six years [@White 2003]. Use these as guides, not promises: care has changed since 2003.
 ## D
 - X-linked types: ARSL and EBP. Also MEND syndrome in boys with EBP variants.
 - Maternal lupus, vitamin K deficiency, warfarin.
@@ -49099,11 +49100,11 @@ A father with a dominant TWNK variant: 1 in 2, for sons and daughters alike.
 - Eating disorder, Crohn or coeliac disease, inflammatory neuropathy for MNGIE.
 - Primary mtDNA disease, such as Pearson or Kearns-Sayre syndrome.
 ## N
-TK2: median survival from onset was 2.6 years with onset by 12, and 24 years with later onset, in untreated people. DGUOK with liver and cerebral disease: about 11% alive at one year. MPV17: most die in infancy, though some live to adulthood. SUCLA2 disease: severe disability, with survival often into the teens or later. MNGIE: average onset at 18 and death at 35 to 37, mostly from bowel and liver complications.
+TK2: median survival from onset was 2.6 years with onset by 12, and 24 years with later onset, in untreated people. DGUOK with liver and cerebral disease: about 11% alive at one year [@Keshavan 2024]. MPV17: most die in infancy, though some live to adulthood. SUCLA2 disease: severe disability, with survival often into the teens or later. MNGIE: average onset at 18 and death at 35 to 37, mostly from bowel and liver complications.
 ## M
 - TK2: doxecitine with doxribtimine, taken by mouth. It is licensed in the US (November 2025) and EU (March 2026) for onset by age 12. The UK regulator issued an Early Access to Medicines Scheme opinion in July 2026, which can allow use before a full licence. NICE work is in progress with no date, so refer urgently to a specialist centre about access. Diarrhoea is the commonest side effect. Check liver function tests.
 - DGUOK: feeding and glucose support. In one review, 12 of 23 children died within two years of liver transplant. It is considered only when the brain is spared. Scan for liver cancer.
-- MNGIE: refer at once. Liver or bone marrow transplant can restore the enzyme. Results are best before severe weight loss, and marrow transplant mortality was 63% in very ill adults. Enzyme in red cells or peritoneal dialysis can bridge.
+- MNGIE: refer at once. Liver or bone marrow transplant can restore the enzyme. Results are best before severe weight loss, and marrow transplant mortality was 63% in very ill adults [@Hirano 2021]. Enzyme in red cells or peritoneal dialysis can bridge.
 - MNGIE: avoid unneeded abdominal surgery. Treat bacterial overgrowth and pain. Get dietetic help early.
 - Avoid valproate, and take care with linezolid and long fasts.
 - Respiratory support, cough help, vaccines, hearing aids, seizure plan.
@@ -49279,7 +49280,7 @@ Unique. Miscarriage Association.
 - Ring 22: Phelan-McDermid features, plus a tumour risk from NF2 and SMARCB1.
 - Ring 14: epilepsy, retinal pigment and infection.
 ## B
-Rings occur in about 1 in 30,000 to 60,000 births. Any chromosome can form one. About 99% are de novo. A ring that replaces a normal chromosome gives 46 chromosomes. A small extra ring gives 47 and is a type of marker chromosome. Some rings lose almost nothing, yet still cause illness, which tells us that the shape matters.
+Rings occur in about 1 in 30,000 to 60,000 births [@Peron 2020]. Any chromosome can form one. About 99% are de novo. A ring that replaces a normal chromosome gives 46 chromosomes. A small extra ring gives 47 and is a type of marker chromosome. Some rings lose almost nothing, yet still cause illness, which tells us that the shape matters.
 ## T
 ### Why a ring causes trouble
 | Mechanism | Effect |
@@ -49344,7 +49345,7 @@ A ring is in 5% of cells. In 30 cells, the chance of missing it is 0.95 to the p
 ### Sum 2: tumours in ring 22
 The lifetime risk is put at 2 to 4%, or 1 in 25 to 50. People who do have tumours often have several.
 ### Sum 3: ring 22 among Phelan-McDermid syndrome
-A ring is the cause in 10 to 20%. In a clinic of 50 people, expect 5 to 10. So offer all of them a karyotype.
+A ring is the cause in 10 to 20% [@Koza 2023]. In a clinic of 50 people, expect 5 to 10. So offer all of them a karyotype.
 ### Sum 4: recurrence
 New ring, both parents normal: usually under 1%. Mother with a ring: up to 1 in 2 pregnancies receive it, and the child is often more severely affected than she is. Miscarriage is also common.
 ## D
@@ -49470,7 +49471,7 @@ A small supernumerary marker chromosome (sSMC) is no larger than chromosome 20. 
 | Man, azoospermia, tiny marker 14 or 22 | Infertility link |
 ## X
 ### Sum 1: new marker before birth, nothing else known
-A study of 108 cases gave a 26% risk of abnormality. With a normal high-resolution scan, it fell to 18%.
+A study of 108 cases gave a 26% risk of abnormality. With a normal high-resolution scan, it fell to 18% [@Graf 2006].
 ### Sum 2: adding the array
 Suppose 26 of 100 new markers are harmful, and the array shows gene content in 90% of harmful and 10% of benign ones. Normal array: 2.6 harmful and 66.6 benign. Risk: 2.6 ÷ 69.2 = about 4%. The array figures are examples to show the method.
 ### Sum 3: inherited marker
@@ -49594,7 +49595,7 @@ XXX, XXY or XYY. In 154 molar cases the ratio was 5.7 to 6.9 to 1. So XYY is rar
 | Child, uneven body, streaky skin, syndactyly | Mosaic triploidy |
 ## X
 ### Sum 1: next pregnancy
-Triploidy happens in 1 to 2% of conceptions in everyone. After one, quote about 1% or slightly less for a later recognised pregnancy.
+Triploidy happens in 1 to 2% of conceptions in everyone [@Massalska 2021]. After one, quote about 1% or slightly less for a later recognised pregnancy.
 ### Sum 2: later molar pregnancy
 About 1 in 100 after one mole, against about 1 in 600 or less in the population.
 ### Sum 3: cancer of the placenta
@@ -49851,13 +49852,13 @@ The early embryo has more cells than the baby will use. Most become placenta. An
 | NIPT 45,X, normal girl on scan | Mother or placenta may be source |
 ## X
 ### Sum 1: mosaic CVS in general
-Of 1,001 mosaic CVS cases with amniocentesis, 13% were confirmed in the baby. So about 1 in 8 confirmed, and 7 in 8 not. UPD was found in 2.1% of about 300 at risk.
+Of 1,001 mosaic CVS cases with amniocentesis, 13% were confirmed in the baby [@Malvestiti 2015]. So about 1 in 8 confirmed, and 7 in 8 not. UPD was found in 2.1% of about 300 at risk.
 ### Sum 2: growth
 Pooled odds of a growth-restricted infant were 2.5 times higher with placental mosaicism. They were about 3 times higher without trisomy 16, and 11 times higher with trisomy 16. If the usual rate is 10%, an odds ratio of 3 gives 0.333 ÷ 1.333 = 25%.
 ### Sum 3: false negatives
 In a study of 52,673 CVS samples, 1 in 107 babies with true mosaicism had a normal outer layer. This is why NIPT cannot be perfect.
 ### Sum 4: UPD15 after trisomy 15
-With a normal amniocentesis karyotype after trisomy 15 on NIPT, UPD15 was still present in at least 11%. A karyotype alone is not enough.
+With a normal amniocentesis karyotype after trisomy 15 on NIPT, UPD15 was still present in at least 11% [@Xue 2026]. A karyotype alone is not enough.
 ## D
 - True fetal mosaicism.
 - Maternal cells in the CVS sample.
@@ -49866,7 +49867,7 @@ With a normal amniocentesis karyotype after trisomy 15 on NIPT, UPD15 was still 
 - Culture artefact.
 - Low fetal DNA fraction.
 ## N
-Most babies are healthy. In a series of 215 pregnancies, growth restriction occurred in 34%. Leaving out trisomy 16 it was still 29%. In a screened, average-risk US group, outcomes were mostly good, although babies were lighter. Long-term development appears normal in most children, but data are few.
+Most babies are healthy. In a series of 215 pregnancies, growth restriction occurred in 34% [@Eggenhuizen 2024]. Leaving out trisomy 16 it was still 29%. In a screened, average-risk US group, outcomes were mostly good, although babies were lighter. Long-term development appears normal in most children, but data are few.
 ## M
 - Growth scans, for example every 3 to 4 weeks from the late second trimester. Agree the plan locally, as no single UK schedule exists.
 - Blood pressure and urine at each visit, and aspirin if other risk factors are present.
@@ -49904,6 +49905,7 @@ Most babies are healthy. In a series of 215 pregnancies, growth restriction occu
 ## S
 Antenatal Results and Choices. Unique. Tommy’s.
 ## R
+- [Xue 2026: trisomy 15 on NIPT](https://doi.org/10.1002/uog.70106)
 - [Malvestiti 2015: 1,001 mosaic CVS cases](https://doi.org/10.1002/pd.4656)
 - [Spinillo 2022: pregnancy outcomes](https://doi.org/10.1016/j.ajog.2022.07.034)
 - [Eggenhuizen 2024: 215 cases](https://doi.org/10.1002/pd.6533)
@@ -50017,7 +50019,7 @@ Outcome depends on the chromosome. UPD15 Prader-Willi has less fair colouring th
 - Offer UPD testing after CVS trisomy or marker involving 6, 7, 11, 14, 15 or 20, and for translocations of 14 and 15.
 - Use amniotic fluid. Methylation of placenta is not reliable.
 - NIPT does not detect UPD.
-- Pooled studies: trisomy 15 on NIPT was followed by UPD15 in 20% of those tested.
+- Pooled studies: trisomy 15 on NIPT was followed by UPD15 in 20% of those tested [@Xue 2026].
 ## Q
 ? What are the imprinted chromosomes?
 = 6, 7, 11, 14, 15 and 20.
@@ -50036,6 +50038,7 @@ Outcome depends on the chromosome. UPD15 Prader-Willi has less fair colouring th
 ## S
 Unique. Prader-Willi Syndrome Association UK. AngelmanUK. Child Growth Foundation.
 ## R
+- [Xue 2026: trisomy 15 on NIPT](https://doi.org/10.1002/uog.70106)
 - [Benn 2021: origin and meaning](https://doi.org/10.1002/pd.5837)
 - [Scuffins 2021: 32,067 trios](https://doi.org/10.1038/s41436-020-01092-8)
 - [Nakka 2019: UPD in the population](https://doi.org/10.1016/j.ajhg.2019.09.016)
@@ -50116,7 +50119,7 @@ In theory there are four main outcomes from regular separation: normal, balanced
 ### Sum 2: her balanced children
 Balanced daughters may be well like her, but could switch off differently. Balanced sons may have an X-linked disease if a gene is cut, and are usually infertile.
 ### Sum 3: new finding before birth
-Ordinary new balanced translocation: about 6% risk of a serious problem. For new X;autosome cases, one review of the few published cases gave a figure as high as 50%. Reports favour affected children, so this may be too high.
+Ordinary new balanced translocation: about 6% risk of a serious problem. For new X;autosome cases, one review of the few published cases gave a figure as high as 50% [@Abrams 2004]. Reports favour affected children, so this may be too high.
 ### Sum 4: skewing
 90% or more of cells with the same X active is called strongly skewed. This occurs by chance in some well women too, and more with age.
 ## D
@@ -50221,7 +50224,7 @@ In UK Biobank, 45,X/46,XX was found in 76 per 100,000 women over 40, many times 
 - FISH on more cells, or cheek or urine cells, if signs and blood do not match.
 - Y probes: SRY and centromere, if there is a marker, virilising signs or a 45,X result with doubts.
 - With Turner features: echocardiogram and MRI, renal ultrasound, thyroid, coeliac, hearing, glucose.
-- 45,X/46,XY: pelvic scan, hormones, laparoscopy as the team advises. Turner checks in boys too, as 58% in one series had Turner signs.
+- 45,X/46,XY: pelvic scan, hormones, laparoscopy as the team advises. Turner checks in boys too, as 58% in one series had Turner signs [@Alkhunaizi 2024].
 ### NHS tests
 - R468: karyotype for sex chromosome aneuploidy, mosaicism or structure.
 - R26: common aneuploidy test after birth.
@@ -50491,7 +50494,7 @@ Full check. Undescended testes are common in boys. Look for bowel atresia at sur
 | Bowel gap closing, dilated loop inside | Closing gastroschisis: urgent |
 ## X
 ### Sum 1: bowel width at 30 to 32 weeks
-In 174 babies, 22% were complex. A width of 14 mm or more had a positive value of 75%, and a negative value of 91%. So a narrow bowel lowers the chance of complex disease from 22% to 9%.
+In 174 babies, 22% were complex. A width of 14 mm or more had a positive value of 75%, and a negative value of 91% [@Andrade 2019]. So a narrow bowel lowers the chance of complex disease from 22% to 9%.
 ### Sum 2: UK outcomes at one year
 Of 301 infants, 12 died (4%). Bowel failure, meaning a long time on feeding through a vein, occurred in 81% of complex and 41% of simple cases [@Bradnock 2011]. Unplanned further surgery was needed in 42% and 10%.
 ### Sum 3: recurrence
@@ -50616,7 +50619,7 @@ It is given as a share of the expected value for the week. Under 25% is severe. 
 | Mild hernia, isolated, liver down | Good outlook |
 ## X
 ### Sum 1: the severe trial
-Survival to leave hospital: 16 of 40 with the balloon and 6 of 40 without. That is 40% against 15%. Extra survivors: 25 in 100, so 4 women need treatment for one more survivor. But preterm birth was 75% against 29% [@Deprest 2021: severe hernia trial].
+Survival to leave hospital: 16 of 40 with the balloon and 6 of 40 without. That is 40% against 15% [@Deprest 2021: severe hernia trial]. Extra survivors: 25 in 100, so 4 women need treatment for one more survivor. But preterm birth was 75% against 29% [@Deprest 2021: severe hernia trial].
 ### Sum 2: the moderate trial
 Survival was a little higher with the balloon, but the difference could have been chance. Preterm birth was 64% against 22%.
 ### Sum 3: recurrence
@@ -50684,7 +50687,7 @@ CDH UK. Antenatal Results and Choices. Bliss.
 - Talipes with polyhydramnios and few movements: think of nerve and myopathy.
 - Isolated bilateral talipes does not qualify for R21.
 ## B
-Causes range from simple inheritance of many small risks to severe nerve, muscle and chromosome disease. A scan sees the position, not the stiffness. So some babies diagnosed before birth have a normal foot: 14% in one series. A foot that is simply pressed by the uterus corrects itself.
+Causes range from simple inheritance of many small risks to severe nerve, muscle and chromosome disease. A scan sees the position, not the stiffness. So some babies diagnosed before birth have a normal foot: 14% in one series [@Fantasia 2021]. A foot that is simply pressed by the uterus corrects itself.
 ## T
 ### Groups
 | Group | Examples |
@@ -50841,7 +50844,7 @@ In 127 unexplained cases, 37 (29%) had an answer. RASopathies were 30% of these,
 ## E
 ### On the scan
 | Look for | Meaning |
-| Fast cerebral artery flow (1.5 times the median) | Anaemia |
+| Fast cerebral artery flow (1.5 times the median) | Anaemia [@Kagan 2024] |
 | Heart rate over 180 or under 100 | Arrhythmia |
 | Cardiac size and structure | Heart cause |
 | Pleural effusion first, one side | Chylothorax |
@@ -50902,7 +50905,7 @@ Outlook follows the cause. Anaemia treated in time: most survive. Tachyarrhythmi
 - Twin transfusion: laser.
 - Birth in a unit able to drain fluid and support breathing.
 - Steroids and preterm birth only for clear reasons.
-- Mirror syndrome: treat the fetal cause or deliver. In one review, only 7.7% of babies survived, and serious illness in mothers was common.
+- Mirror syndrome: treat the fetal cause or deliver. In one review, only 7.7% of babies survived, and serious illness in mothers was common [@Biswas 2023].
 - After a loss: post-mortem, skin or cord cells, DNA store, photographs and X-rays.
 ## G
 - Families want a cause. Say what has been checked and what has not.
@@ -50932,6 +50935,7 @@ Outlook follows the cause. Anaemia treated in time: most survive. Tachyarrhythmi
 ## S
 Antenatal Results and Choices. Sands. Unique.
 ## R
+- [Kagan 2024: parvovirus in pregnancy](https://doi.org/10.1007/s00404-024-07644-6)
 - [Sparks 2020: exome in hydrops](https://doi.org/10.1056/NEJMoa2023643)
 - [Gulrajani 2025: all fetal effusions](https://doi.org/10.1016/j.ajog.2025.04.072)
 - [SMFM 2015: guideline (US)](https://doi.org/10.1016/j.ajog.2014.12.018)
@@ -51018,7 +51022,7 @@ High chloride supports Bartter syndrome, but the test is not widely offered.
 | 16 cm or more | 30 to 40% |
 These are rounded from several older studies.
 ### Sum 2: late array
-In a study of amniocentesis after 28 weeks, polyhydramnios alone gave a finding on array in 9.3%. This is higher than parents expect. It came from one centre with selected cases.
+In a study of amniocentesis after 28 weeks, polyhydramnios alone gave a finding on array in 9.3% [@Elron 2024]. This is higher than parents expect. It came from one centre with selected cases.
 ### Sum 3: MAGED2
 A mother who carries it: each son has a 1 in 2 chance, so 1 in 4 of all pregnancies. In 31 published cases, 5 of 18 babies died without repeated fluid drainage, and none of those with it. The groups were not matched.
 ### Sum 4: anomaly missed
@@ -51083,7 +51087,7 @@ Antenatal Results and Choices. TOFS. SMA UK. Cure DM.
 - Bright, large kidneys with a normal bladder can qualify for R21.
 - Scan the parents’ kidneys. It is quick and changes the recurrence risk.
 ## B
-No renal function by 22 weeks occurs in more than 1 in 2,000 pregnancies. The main causes are both kidneys absent (1 in 3,000 to 5,000), cystic or poorly formed kidneys, and a blocked urethra. Oligohydramnios presses on the baby. This gives the Potter sequence: flat face, bowed limbs and pulmonary hypoplasia. It is a sequence, not a syndrome, so the cause must still be found.
+No renal function by 22 weeks occurs in more than 1 in 2,000 pregnancies [@Jelin 2020]. The main causes are both kidneys absent (1 in 3,000 to 5,000), cystic or poorly formed kidneys, and a blocked urethra. Oligohydramnios presses on the baby. This gives the Potter sequence: flat face, bowed limbs and pulmonary hypoplasia. It is a sequence, not a syndrome, so the cause must still be found.
 ## T
 ### Causes and genes
 | Group | Examples |
@@ -51419,15 +51423,15 @@ Major brain anomalies qualify, except neural tube defects. Any corpus callosum a
 | One large ventricle and half brain | Hemimegalencephaly |
 ## X
 ### Sum 1: mild and isolated
-In pooled studies of 699 children, 7.9% had delay [@Pagani 2014]. The authors note that this is close to the general rate. In 7.4%, something was found after birth that scans had missed.
+In pooled studies of 699 children, 7.9% had delay [@Pagani 2014]. The authors note that this is close to the general rate. In 7.4%, something was found after birth that scans had missed [@Pagani 2014].
 ### Sum 2: severe and isolated, both sides
 Of 110 pregnancies that continued, about 88% survived [@Carta 2018]. Among survivors: about 42% had no disability, 19% mild or moderate, and 40% severe. So for every 100, about 37 survive without known disability.
 ### Sum 3: genetic yield
 | Test | Finding |
 | Chromosomes, isolated | 3% |
-| Chromosomes, not isolated | 13% |
+| Chromosomes, not isolated | 13% [@Sun 2021] |
 | Exome in severe, after normal array | 45% overall |
-| Exome in severe and isolated | 35% |
+| Exome in severe and isolated | 35% [@Mustafa 2023] |
 ### Sum 4: L1CAM without a test
 A boy with aqueduct stenosis and no family history: perhaps 5% have an L1CAM variant (example figure). Two affected brothers: much higher. If the mother is a carrier, each son has a 1 in 2 chance.
 ## D
@@ -51477,6 +51481,7 @@ Many mild cases return to normal before birth. Growth of the ventricles over wee
 ## S
 Antenatal Results and Choices. Shine. Harry’s HAT. CMV Action.
 ## R
+- [Sun 2021: chromosome findings](https://doi.org/10.1097/CM9.0000000000001683)
 - [Pagani 2014: mild and isolated](https://doi.org/10.1002/uog.13364)
 - [Carta 2018: severe and isolated](https://doi.org/10.1002/uog.19038)
 - [Mustafa 2023: exome in severe disease](https://doi.org/10.1016/j.ajogmf.2023.101048)
@@ -51569,7 +51574,7 @@ These come from 676 fetuses. The last two have wide uncertainty.
 ### Sum 3: Dandy-Walker with other anomalies
 Exome found a cause in 32 of 91 people (35%) [@Araji 2026]. Gene panels for cerebral malformation would have found only a quarter to a half of these.
 ### Sum 4: how often is the label wrong?
-In an older review, 28% of Dandy-Walker diagnoses made before birth were not confirmed after it. So 100 labelled fetuses include about 28 with something else, often milder.
+In an older review, 28% of Dandy-Walker diagnoses made before birth were not confirmed after it [@D’Antonio 2016]. So 100 labelled fetuses include about 28 with something else, often milder.
 ## D
 - Arachnoid cyst: presses on a normal cerebellum.
 - Normal open vermis before 20 weeks.
@@ -51840,7 +51845,7 @@ In most, the brightness fades. Isolated cases with normal tests, growth and Dopp
 ## M
 - One visit, one plan: tests today, results date, growth scans booked.
 - Aspirin only if other risk factors for placental disease are present.
-- CMV in early pregnancy: urgent specialist advice on valaciclovir. It lowered passage to the baby in one trial, from 30% to 11%.
+- CMV in early pregnancy: urgent specialist advice on valaciclovir. It lowered passage to the baby in one trial, from 30% to 11% [@Leruez-Ville 2020].
 - Wide loops: meet the surgeon, and plan birth in a surgical centre.
 - Alert the newborn team: watch for passing meconium within 24 to 48 hours.
 - Cystic fibrosis confirmed: meet the specialist team before birth.
@@ -51960,9 +51965,9 @@ Many of these fetuses had other anomalies.
 ### Sum 1: fluid decides
 A UK series had 65 fetuses with echogenic kidneys bilaterally. With normal fluid and nothing else: 23 of 23 lived beyond the newborn period. With oligohydramnios: 1 of 20 survived.
 ### Sum 2: isolated cases
-In a review of 224 isolated cases, 57% had a cause that could be tested for. Deaths in newborns: 13% with such a cause and 2% without one.
+In a review of 224 isolated cases, 57% had a cause that could be tested for. Deaths in newborns: 13% with such a cause and 2% without one [@Digby 2021].
 ### Sum 3: renal function in infancy
-Among 60 surviving isolated cases in the larger UK series, 13 (22%) had abnormal renal outcome.
+Among 60 surviving isolated cases in the larger UK series, 13 (22%) had abnormal renal outcome [@Yulia 2021].
 ### Sum 4: recurrence
 | Finding | Next child |
 | PKHD1 | 25% |
@@ -52234,7 +52239,7 @@ Woman with a chance of 1 in 100 per baby. Non-identical: at least one affected i
 In northern England, 4.1% of twins and 2.4% of singletons had a defect. By placenta: 6.3% if shared, and 3.4% if not. In most pairs, only one twin is affected.
 ### Sum 4: one twin dies after 14 weeks
 | Outcome for the other | Shared placenta | Two placentas |
-| Death | 15% | 3% |
+| Death | 15% | 3% [@Hillman 2011] |
 | Developmental problem | 26% | 2% |
 ### Sum 5: recessive disease
 Parents both carriers. Identical: both affected 1 in 4. Non-identical: both 1 in 16, exactly one 6 in 16, none 9 in 16.
@@ -52489,7 +52494,7 @@ Chances at 12 weeks are higher, as some are lost.
 ### Sum 2: counting de novo variants
 A father of 25 passes on about 40. At 45: 40 + (20 × 1.5) = 70. A mother adds about 10 to 20. About 1 to 2 in the whole set fall in coding DNA.
 ### Sum 3: putting it in words
-Severe conditions from de novo variants affect about 1 in 300 births. If a father of 50 has 1.5 times the average, that is 1 in 200. So 199 in 200 are not affected this way.
+Severe conditions from de novo variants affect about 1 in 300 births [@Wood 2022]. If a father of 50 has 1.5 times the average, that is 1 in 200. So 199 in 200 are not affected this way.
 ### Sum 4: achondroplasia
 About 1 in 25,000 births overall. If the risk is ten times higher in a father over 50, it is 1 in 2,500: 0.04%.
 ### Sum 5: older mother, younger risk
@@ -52611,7 +52616,7 @@ Beckwith-Wiedemann (loss of methylation at IC2), Silver-Russell, Angelman and Pr
 ### Sum 1: relative or actual?
 A pooled study of 57 cohorts found a relative risk of 1.33 for congenital anomalies. Starting at 3 in 100, this gives 4 in 100. So one extra baby in 100 is affected.
 ### Sum 2: Beckwith-Wiedemann
-Natural rate about 1 in 10,000. If IVF raises it four times, it is 1 in 2,500, or 0.04%. A Swedish study of 2 million births found a smaller rise of about 1.8 times. It was clearest with ICSI and frozen embryos together.
+Natural rate about 1 in 10,000. If IVF raises it four times, it is 1 in 2,500, or 0.04%. A Swedish study of 2 million births found a smaller rise of about 1.8 times [@Ye 2024]. It was clearest with ICSI and frozen embryos together.
 ### Sum 3: Y deletion through ICSI
 AZFc deletion in the father: all sons inherit it, and no daughters. Sons are likely to have oligozoospermia.
 ### Sum 4: donor carrier risk
@@ -52817,7 +52822,7 @@ Chickenpox is caused by the varicella zoster virus. It spreads by air and contac
 ## T
 ### Timing and effect
 | Mother’s rash | Effect on baby |
-| Before 20 weeks | Fetal varicella syndrome in 1 to 2% |
+| Before 20 weeks | Fetal varicella syndrome in 1 to 2% [@Ion 2025] |
 | 20 to 28 weeks | Rare damage, single cases |
 | 28 weeks to 1 week before birth | Shingles in infancy; no defects |
 | 7 days before to 7 days after birth | Severe newborn infection |
@@ -52970,7 +52975,7 @@ Sickle cell disease, spherocytosis, thalassaemia and weak immunity. In them it c
 Lacy rash on arms and legs, red cheeks, stiff small joints. Many adults have only arthralgia. Check blood pressure and swelling, for mirror syndrome.
 ### Fetal scan
 | Look for | Meaning |
-| Fast cerebral artery flow (over 1.5 times the median) | Anaemia |
+| Fast cerebral artery flow (over 1.5 times the median) | Anaemia [@Kagan 2024] |
 | Abdominal fluid | Early hydrops |
 | Cardiomegaly, regurgitant valve | Cardiac strain |
 | Thick placenta | Hydrops |
@@ -53005,7 +53010,7 @@ Take 100 women. About 9 lose the pregnancy because of it. About 3 to 11 babies d
 ### Sum 3: does transfusion help?
 Severe hydrops: survival about 5% without and 55% with transfusion. So 2 women treated for each extra survivor. Some babies with mild anaemia recover without treatment.
 ### Sum 4: later development
-In pooled data, brain scan changes or developmental problems were found in about 10% of babies who had hydrops, and in none without it. Numbers were small.
+In pooled data, brain scan changes or developmental problems were found in about 10% of babies who had hydrops, and in none without it [@Kagan 2024]. Numbers were small.
 ## D
 - Rubella: test for it too, as rashes look alike.
 - Measles, streptococcal rash, other viruses.
@@ -53116,7 +53121,7 @@ Father has BRCA2. Son’s chance: 1 in 2. If untested, his prostate risk to 80 i
 ### Sum 2: HOXB13
 Risk by 85 was 60% with no family history, and 98% with two relatives affected young [@Nyberg 2019]. The average man had 15% in that study. One figure for all carriers would mislead.
 ### Sum 3: what PSA found in BRCA2
-In the IMPACT study, cancer was found at 19 per 1,000 man-years in carriers and 12 in non-carriers. It was clinically important in 77% against 40%.
+In the IMPACT study, cancer was found at 19 per 1,000 man-years in carriers and 12 in non-carriers. It was clinically important in 77% against 40% [@Page 2019].
 ### Sum 4: polygenic screening
 In BARCODE1, 468 men in the top tenth of polygenic risk had MRI and biopsy. Cancer was found in 187 (40%) [@McHugh 2025]. In 72% of the important cancers, the usual PSA and MRI route would have missed it. No survival benefit has yet been shown.
 ## D
@@ -53393,7 +53398,7 @@ Paired tumour and blood genome is offered to children and young people with susp
 ### Sum 2: adults with glioma
 In 2,187 people, 11% had a variant. NF1 and TP53 variants had lost the second copy in nearly all tumours, so they were causes. For Lynch genes this was only 10 of 19. So a variant is not always the reason.
 ### Sum 3: SUFU at birth
-A SUFU parent has a baby. Chance of the variant: 1 in 2. Chance of medulloblastoma if carried: about 7 to 9%, or higher in Gorlin families. Untested baby: about 4%. This is enough to offer testing at birth.
+A SUFU parent has a baby. Chance of the variant: 1 in 2. Chance of medulloblastoma if carried: about 7 to 9%, or higher in Gorlin families [@Hansford 2024]. Untested baby: about 4%. This is enough to offer testing at birth.
 ### Sum 4: family history is not enough
 Half of those with a medulloblastoma gene were not recognised from their family history. So do not use it as the gatekeeper. Use tumour type, molecular group and age instead, and examine every child.
 ## D
@@ -53531,7 +53536,7 @@ Mother carries SMARCA4. Each child: 1 in 2 to inherit. A daughter has an unknown
 - Epithelioid sarcoma and kidney medullary cancer, which also lose INI1 but are seldom inherited.
 - For SCCOHT: granulosa cell tumour, small cell lung-type cancer.
 ## N
-Outlook is poor in germline disease, with 10 to 20% survival in older series [@Frühwald 2021]. It is better for older children, for one tumour, and when the whole tumour can be removed. New tumours are rare after 5. Survivors may have schwannomas or meningiomas later. SCCOHT is aggressive: about 30% of early-stage cases survive long term.
+Outlook is poor in germline disease, with 10 to 20% survival in older series [@Frühwald 2021]. It is better for older children, for one tumour, and when the whole tumour can be removed. New tumours are rare after 5. Survivors may have schwannomas or meningiomas later. SCCOHT is aggressive: about 30% of early-stage cases survive long term [@Tischkowitz 2020].
 ## M
 ### SMARCB1, proposed European plan (2021)
 | Age | Plan |
@@ -53663,7 +53668,7 @@ MIPOGG is a free app that suggests whom to refer. In 658 children it found 91% o
 | 1,120 US children, 2015 | 8.5% |
 | 961 children, 2018 | 7 to 8% |
 | 198 Danish children, all comers | 15%, of which 11% were childhood conditions [@Byrjalsen 2020] |
-| 23,429 people under 35, pooled 2026 | 9.8% |
+| 23,429 people under 35, pooled 2026 | 9.8% [@Nielsen 2026] |
 TP53, RB1 and NF1 each explained about 1% of all childhood cancer.
 ### Sum 2: is family history enough?
 In the 2015 study, 23 of 58 with a gene (40%) had a family history [@Zhang 2015]. So relying on it would miss 6 in 10.
@@ -53802,7 +53807,7 @@ Also check homocysteine, haemoglobin electrophoresis, coagulation and long cardi
 ## X
 ### Sum 1: yield
 | Group | Gene found |
-| 305 people under 50 with stroke, France | 3.9% |
+| 305 people under 50 with stroke, France | 3.9% [@Mania-Pâris 2026] |
 | The 59 of them who were tested | 20% |
 | 50 selected people aged 55 or under | 30% had a matching variant; 12% a strong match [@Ilinca 2024] |
 ### Sum 2: penetrance of NOTCH3
@@ -54014,7 +54019,7 @@ LHON Society. RNIB. Wolfram Syndrome UK. Royal Society for Blind Children.
 - Isolated defects do not qualify for R27, even if a relative has one.
 - Genes were found in 1 in 10 of 11,555 people in the largest study, and clinicians had often missed the syndrome.
 ## B
-The heart forms between weeks 3 and 8. Cells from three sources must meet, twist and divide it into four chambers. So one late or misplaced step can cause many shapes of defect. Known causes: chromosome change (about 1 in 10 babies), copy number change, single genes, diabetes, rubella, alcohol, and medicines such as lithium or valproate.
+The heart forms between weeks 3 and 8. Cells from three sources must meet, twist and divide it into four chambers. So one late or misplaced step can cause many shapes of defect. Known causes: chromosome change (about 1 in 10 babies), copy number change, single genes, diabetes, rubella, alcohol, and medicines such as lithium or valproate [@Pierpont 2018].
 ## T
 ### Defect to condition
 | Defect | Think of |
@@ -54229,7 +54234,7 @@ In the Danish study, 11 of 46 people with a result had a gene-led change of trea
 ### Sum 3: risk to relatives
 | Relative of a person with epilepsy | Chance by 40 |
 | Average person | About 1 to 2% |
-| Any first-degree relative | 4.7% (about 3 times) |
+| Any first-degree relative | 4.7% (about 3 times) [@Peljto 2014] |
 | Of someone with generalised epilepsy | About 6 times the average |
 | Single-gene dominant | Up to 50%, by penetrance |
 ### Sum 4: DEPDC5
@@ -54712,7 +54717,7 @@ CoramBAAF. Adoption UK. PAC-UK. National FASD.
 - Never let it slip out in a letter, a copy report or a shared appointment.
 - Speak to a senior and the laboratory before you speak to the family.
 ## B
-The wider name is misattributed parentage. It can also show a donor egg, a baby swap, an unknown adoption or parents who are related. Older claims of 10 to 30% came from people who already had doubts. A Swedish study of nearly two million families gave 1.7%, falling to about 1%.
+The wider name is misattributed parentage. It can also show a donor egg, a baby swap, an unknown adoption or parents who are related. Older claims of 10 to 30% came from people who already had doubts. A Swedish study of nearly two million families gave 1.7%, falling to about 1% [@Dahlén 2022].
 ## T
 ### How it comes to light
 | Finding | Other causes to exclude |
@@ -54846,7 +54851,7 @@ In UK Biobank, about 1 in 3,700 people of European ancestry had parents who were
 Real values spread around these figures. In families with many related marriages, cousins can pass 10%. So one number cannot prove a relationship.
 ### Reading the array
 | Pattern | Suggests |
-| Many long blocks on many chromosomes, over 10% in total | First- or second-degree parents |
+| Many long blocks on many chromosomes, over 10% in total | First- or second-degree parents [@Gonzales 2021] |
 | Blocks on many chromosomes, 2 to 10% | Cousins or a small community |
 | One long block on one chromosome | Uniparental disomy |
 | Many short blocks | Old shared ancestry |

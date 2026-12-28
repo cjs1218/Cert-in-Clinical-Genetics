@@ -437,9 +437,10 @@ const longDate = d => new Date(d + 'T12:00').toLocaleDateString('en-GB', { day: 
 const fold = (k, h, body, open) => `<details class="sec${k === 'W' ? ' trap' : ''}" id="s-${k}" data-k="${k}"${open ? ' open' : ''}><summary><h2>${h}</h2></summary><div>${body}</div></details>`;
 // How many statements with a figure carry a source number. Sums, summaries, questions and references are left out.
 const FIGURE = /\d ?%|\b1 in [\d,]+|\d-fold|\d times|\d per [\d,]+/;
+const MEND = /\b(1 in (2|3|4|8)|2 in 3|3 in 4|1 in 2 to 1 in 4|(12\.5|25|50|75|66|67|100) ?%|half|quarter)(?![\d,.])/g; // simple inheritance risks need no source
 function figureNote(b) {
   let all = 0, got = 0;
-  for (const [k, h] of b.full) if (!'RQSKWG'.includes(k)) for (const x of h.split(/<\/(?:li|p|tr|h3)>/)) { const t = strip(x); if (!FIGURE.test(t) || / = |×|÷/.test(t)) continue; all++; if (/class="src"><a/.test(x)) got++; }
+  for (const [k, h] of b.full) if (!'RQSKWG'.includes(k)) for (const x of h.split(/<\/(?:li|p|tr|h3)>/)) { const t = k === 'X' ? strip(x).replace(MEND, '') : strip(x); if (!FIGURE.test(t) || / = |×|÷/.test(t)) continue; all++; if (/class="src"><a/.test(x)) got++; }
   if (!all) return '';
   return b.checked ? `Figures checked against the numbered sources on ${longDate(b.checked)} (AI-assisted). “source?” marks a figure not yet traced. UKCGG figures come from its one-page guidelines, as recorded in GeneRoute in December 2026; check the current version.`
     : `${got} of ${all} statements with a figure have a numbered source so far (AI-assisted). Check the others against the key references before you quote them.`;

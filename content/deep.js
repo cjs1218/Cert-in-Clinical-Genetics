@@ -827,7 +827,7 @@ Nerve Tumours UK, Childhood Tumour Trust.
 - Modulators treat the protein fault and are chosen by genotype. They have changed the outlook.
 - A negative carrier panel lowers risk but never removes it.
 ## B
-UK birth incidence is about 1 in 2,500. CFTR lies on 7q31.2. p.Phe508del makes up about three quarters of UK disease alleles, and nearly 90% of patients have at least one copy. The disease occurs in every population, but the common panels miss more variants outside north European ancestry.
+UK birth incidence is about 1 in 2,500. CFTR lies on 7q31.2. p.Phe508del makes up about three quarters of UK disease alleles, and nearly 90% of patients have at least one copy [@Middleton 2019]. The disease occurs in every population, but the common panels miss more variants outside north European ancestry.
 CFTR-related disorders have some loss of function without meeting criteria for cystic fibrosis. Examples are absence of the vas deferens bilaterally, recurrent pancreatitis and some bronchiectasis.
 ## T
 ### Mechanism
@@ -1340,7 +1340,7 @@ In Becker, some men walk into their 60s. Heart failure can come first, so screen
 | Givinostat | NICE TA1157, May 2026, from 6 years in set circumstances | HDAC inhibitor; not limited to certain variants |
 | ACE inhibitor | From about 10, or earlier with cardiac signs | Protects the heart |
 | Delandistrogene moxeparvovec | Not established NHS care | Trial missed its main goal; fatal liver failure reported after treatment |
-In the EPIDYS trial of givinostat, stair climbing slowed less than on placebo over 72 weeks (ratio 0.86, 95% CI 0.745 to 0.989). Diarrhoea and vomiting were common (Mercuri 2024). In EMBARK, gene therapy did not significantly improve the main movement score at a year (Mendell 2025).
+In the EPIDYS trial of givinostat, stair climbing slowed less than on placebo over 72 weeks (ratio 0.86, 95% CI 0.745 to 0.989) [@Mercuri 2024]. Diarrhoea and vomiting were common (Mercuri 2024). In EMBARK, gene therapy did not significantly improve the main movement score at a year (Mendell 2025).
 ### Surveillance and support
 - Yearly ECG and echocardiogram or cardiac MRI, more often from the teens.
 - Pulmonary function, sleep studies, cough assist, night ventilation and vaccines.
@@ -3072,7 +3072,7 @@ In the Manchester study (Smith 2014), 2 of 115 people with a PTCH1 variant had m
 | Feature | Frequency |
 | First basal cell cancer before 20 | About 13% |
 | Falx calcification by 30 | About 90% |
-| Rib or vertebral anomaly | 30 to 60% |
+| Rib or vertebral anomaly | 30 to 60% [@Basal cell naevus syndrome guideline, 2022] |
 | Cleft lip or palate | About 5% |
 | Cardiac fibroma | 1 to 5% |
 ## D
@@ -3471,7 +3471,7 @@ Plan ahead for a difficult airway, limited neck extension, sleep apnoea and diff
 ### Treatments that increase growth
 | Drug | Action | Trial result |
 | Vosoritide | Copies C-type natriuretic peptide; daily injection | About 1.6 cm a year more than placebo in ages 5 to 17; smaller, uncertain effect under 5 |
-| Navepegritide | Long-acting version; weekly injection | 1.49 cm a year more than placebo in ages 2 to 11 (84 children) |
+| Navepegritide | Long-acting version; weekly injection | 1.49 cm a year more than placebo in ages 2 to 11 (84 children) [@Savarirayan 2026: navepegritide trial] |
 | Infigratinib | Oral FGFR1 to 3 inhibitor | 1.74 cm a year more than placebo in ages 3 to 17 (114 children, 2026) |
 All were measured over 1 year. Effects on skull base compression, spinal stenosis, final height and daily life are still uncertain. Growth plates must be open. NICE listed vosoritide and navepegritide as being assessed when this was checked in December 2026, so check NHS availability.
 Offer balanced information. Some families welcome treatment. Others feel that height is not a problem to be fixed.
@@ -3649,7 +3649,7 @@ About 1 in 2,000 to 2,500 girls are affected. It is one of the commonest chromos
 | 45,X/46,XX | 15 to 25% | Often milder |
 | Isochromosome Xq | 10 to 20% | More autoimmune disease and deafness |
 | Ring X or Xp deletion | 5 to 15% | Depends on lost region and XIST |
-| 45,X/46,XY | 10 to 12% | Gonadal tumour risk; range of genital appearance |
+| 45,X/46,XY | 10 to 12% | Gonadal tumour risk; range of genital appearance [@Gravholt 2024] |
 ### Why loss of one X matters
 Some genes escape X inactivation, so females need two copies.
 - SHOX in the pseudoautosomal region: short stature, short fourth hand bone, wrist changes.
@@ -3762,9 +3762,9 @@ IGF2 promotes growth. CDKN1C, expressed from the mother’s copy, slows it. Too 
 ### Causes
 | Cause | Share |
 | IC2 loss of methylation | About 50% |
-| Mosaic paternal UPD 11p15 | About 20% |
-| IC1 gain of methylation | 5 to 10% |
-| CDKN1C variant on the mother’s copy | 5%; about 40% of familial cases |
+| Mosaic paternal UPD 11p15 | About 20% [@Brioude 2018] |
+| IC1 gain of methylation | 5 to 10% [@Brioude 2018] |
+| CDKN1C variant on the mother’s copy | 5%; about 40% of familial cases [@Brioude 2018] |
 | Duplication, deletion or rearrangement | Under 5% |
 | Not found | About 20% |
 Silver-Russell syndrome is the mirror image: loss of methylation at IC1 causes faltering growth.
@@ -3797,10 +3797,10 @@ Macroglossia, birthmark on the brow, creases or pits on the ears, umbilical hern
 - Glucose monitoring for at least 48 hours, abdominal ultrasound and heart examination.
 ## V
 | Type | Typical features | Tumour risk |
-| IC1 gain | Large at birth, organomegaly | About 28%, mostly Wilms tumour |
-| Paternal UPD 11 | Unilateral overgrowth, severe hypoglycaemia | About 16%, Wilms tumour and hepatoblastoma |
+| IC1 gain | Large at birth, organomegaly | About 28%, mostly Wilms tumour [@Brioude 2018] |
+| Paternal UPD 11 | Unilateral overgrowth, severe hypoglycaemia | About 16%, Wilms tumour and hepatoblastoma [@Brioude 2018] |
 | CDKN1C | Exomphalos, cleft palate | About 7%, mostly neuroblastoma |
-| IC2 loss | Exomphalos, macroglossia | About 2.6%, rarely Wilms tumour |
+| IC2 loss | Exomphalos, macroglossia | About 2.6%, rarely Wilms tumour [@Brioude 2018] |
 Paternal UPD of the whole genome in mosaic form causes severe disease with many tumours, including in older children and adults.
 ## X
 ### Recurrence
@@ -3877,7 +3877,7 @@ Beckwith-Wiedemann Support Group.
 - Screen lungs in every affected person.
 - SMAD4 also causes juvenile polyposis and aortic disease.
 ## B
-Prevalence is about 1 in 5,000. Many people are not diagnosed, and the delay from first symptom averages over 20 years. The disease is present worldwide. Severity varies greatly within a family.
+Prevalence is about 1 in 5,000 [@Faughnan 2020]. Many people are not diagnosed, and the delay from first symptom averages over 20 years. The disease is present worldwide. Severity varies greatly within a family.
 ## T
 ### Pathway
 BMP9 and BMP10 in blood bind ALK1 (from ACVRL1) with endoglin (from ENG) on vessel lining cells. The signal passes through SMAD4 and keeps vessels stable and quiet. With half the normal protein, some capillaries fail to form between artery and vein. Lesions probably need a local second hit and a trigger, such as injury or new vessel growth. This explains why they are patchy.
@@ -4429,7 +4429,7 @@ Give hydrocortisone injection at once, with saline and glucose. Do not wait for 
 This tablet blocks the CRF1 receptor, which lowers ACTH and androgens. It allows lower steroid doses.
 | Trial (2024) | People | Result |
 | Adults | 182, 24 weeks | Steroid dose fell 27% against 10%; 63% reached a normal replacement dose, against 18% |
-| Children | 103, 28 weeks | Steroid dose fell 18%, but rose 6% on placebo |
+| Children | 103, 28 weeks | Steroid dose fell 18%, but rose 6% on placebo [@Sarafoglou 2024] |
 Long-term effects on growth, bone and heart are not yet known. Check UK licence and NHS status before discussing it.
 ## G
 - Autosomal recessive, 1 in 4.
@@ -4782,10 +4782,10 @@ GJB2 loss is usually stable, though about 1 in 5 progress. SLC26A4 loss falls in
 - British Sign Language and spoken language are both valid. Children do well with full access to at least one.
 ### Prevention
 - Before gentamicin, ask about maternal relatives with deafness after antibiotics.
-- UK guidance (CERSI-PGx, 2026): avoid aminoglycosides with m.1555A>G, m.1494C>T or m.1095T>C at any detectable level. About 1 in 330 people carry one. If the result is not ready and infection is severe, do not delay treatment.
+- UK guidance (CERSI-PGx, 2026): avoid aminoglycosides with m.1555A>G, m.1494C>T or m.1095T>C at any detectable level. About 1 in 330 people carry one [@CERSI-PGx 2026]. If the result is not ready and infection is severe, do not delay treatment.
 - Advise children with an enlarged aqueduct about head injury and contact sport.
 ### Gene therapy for OTOF
-In a 2026 study in eight Chinese centres, 42 people with OTOF deafness had one injection into the inner ear. Hearing recovered to some degree in 90%. Average thresholds improved from over 96 to about 37 dB at 2.5 years in those followed longest. Children did better than adults. There was no control group. It is not routine NHS care.
+In a 2026 study in eight Chinese centres, 42 people with OTOF deafness had one injection into the inner ear. Hearing recovered to some degree in 90% [@Jiang 2026]. Average thresholds improved from over 96 to about 37 dB at 2.5 years in those followed longest. Children did better than adults. There was no control group. It is not routine NHS care.
 ## G
 - Use the molecular result. Avoid generic figures if the gene is known.
 - Deaf couples may hope for hearing or deaf children, or have no preference. Do not assume.
@@ -5767,11 +5767,11 @@ Onset type usually runs true in siblings. This helps to decide on treatment for 
 ### Gene therapy results
 In a 2025 report, 39 treated people were compared with 49 untreated, with a median follow-up of 6.8 years.
 | Group | Alive without severe motor loss |
-| Late infantile, untreated, at 6 years | 0% |
+| Late infantile, untreated, at 6 years | 0% [@Fumagalli 2025] |
 | Late infantile, treated before symptoms, at 6 years | 100% [@Fumagalli 2025] |
-| Early juvenile, untreated, at 10 years | 11% |
-| Early juvenile, treated before symptoms, at 10 years | 88% |
-| Early juvenile, treated with early symptoms, at 10 years | 80% |
+| Early juvenile, untreated, at 10 years | 11% [@Fumagalli 2025] |
+| Early juvenile, treated before symptoms, at 10 years | 88% [@Fumagalli 2025] |
+| Early juvenile, treated with early symptoms, at 10 years | 80% [@Fumagalli 2025] |
 No cancer caused by gene insertion was found. The comparison was with natural history, not a randomised group.
 ### Family sums
 - Each sibling of an affected child: 1 in 4 affected, 1 in 2 a carrier.
@@ -6924,7 +6924,7 @@ COL11A1 can also cause Marshall syndrome, with a flatter face, thick skull and c
 | Situation | Detachment |
 | Type 1 without prevention | Over 60% by later life in several series |
 | Cambridge cryotherapy series, type 1 | Risk about five to seven times lower after treatment |
-| 2025 pooled study of laser | 6.6% of 289 treated eyes, against 36% of 111 untreated |
+| 2025 pooled study of laser | 6.6% of 289 treated eyes, against 36% of 111 untreated [@Camp 2025] |
 The 2025 study pooled six observational reports (225 people). Follow-up differed between groups, and nobody was randomised. Experts still differ about the best method (freezing or laser), timing and side effects on side vision.
 ### Family sums
 An affected parent: 1 in 2 for each child. If a parent has a full specialist ophthalmic examination that is clear, and the child’s variant is absent, the sibling risk is about 1%, from mosaicism.
@@ -7446,7 +7446,7 @@ Severity varies widely and cannot be predicted from the karyotype alone. Longer 
 | Problem | Relative risk |
 | Breast cancer | About 20 to 50 times, but lifetime risk only about 1 in 100 or less |
 | Extragonadal germ cell tumour | Raised, still rare; chest tumour in teens |
-| Thromboses | About 3 to 5 times |
+| Thromboses | About 3 to 5 times [@Davis 2025] |
 | Type 2 diabetes and metabolic syndrome | About 2 to 5 times |
 | Lupus | Similar to women’s risk |
 | Osteoporosis | Raised |
@@ -7510,6 +7510,7 @@ Examine testes and penis, offer hormone review, plan speech assessment, and writ
 ## S
 Klinefelter’s Syndrome Association, Antenatal Results and Choices, Living with XXY.
 ## R
+- [Davis 2025: adult health with an extra X or Y](https://doi.org/10.1016/j.ajhg.2025.07.017)
 - [Zitzmann 2021: European Academy of Andrology guidelines](https://doi.org/10.1111/andr.12909)
 - [Orphanet: 47,XXY syndrome](https://www.orpha.net/en/disease/detail/484)
 
@@ -8648,7 +8649,7 @@ Kabuki UK, Kabuki Syndrome Network, Unique.
 - A negative blood test does not exclude it. Mosaic NIPBL is common: test cheek cells or skin.
 - Distress is pain until proved otherwise. Think of reflux and volvulus.
 ## B
-Birth prevalence is about 1 in 10,000 to 30,000. Mild forms are under-diagnosed. The 2018 international consensus describes a spectrum: classic, non-classic, and other cohesin disorders with few typical signs. Diagnosis should use signs and gene together.
+Birth prevalence is about 1 in 10,000 to 30,000 [@Kline 2018]. Mild forms are under-diagnosed. The 2018 international consensus describes a spectrum: classic, non-classic, and other cohesin disorders with few typical signs. Diagnosis should use signs and gene together.
 ## T
 ### Cohesin
 Cohesin is a ring that holds sister chromosomes together and makes loops in DNA. The loops bring switches close to genes. Development is affected because many genes run slightly too high or too low, not because chromosomes break.
@@ -8659,7 +8660,7 @@ Cohesin is a ring that holds sister chromosomes together and makes loops in DNA.
 | SMC3 | 1 to 2% | Dominant |
 | RAD21 | Under 1% | Dominant |
 | BRD4, ANKRD11, MAU2 | Rare | Dominant |
-Fifteen to 20% of people with a classic picture have mosaic NIPBL. The blood level may be zero because healthy blood stem cells take over.
+Fifteen to 20% of people with a classic picture have mosaic NIPBL. The blood level may be zero because healthy blood stem cells take over [@Kline 2018].
 ## H
 - Pregnancy: slow growth, limb defects on scan, low PAPP-A.
 - Feeding, vomiting, arching, night waking, respiratory infections.
@@ -9026,7 +9027,7 @@ SADS UK, Arrhythmia Alliance, Cardiac Risk in the Young.
 - It can affect the right, left or both ventricles.
 - Penetrance is incomplete. One gene result does not equal disease.
 ## B
-Prevalence is about 1 in 1,000 to 5,000. It is an important cause of sudden death in athletes. The older name, arrhythmogenic right ventricular cardiomyopathy, describes the classic form. The wider name recognises left-sided disease, often from DSP or FLNC.
+Prevalence is about 1 in 1,000 to 5,000 [@Iezzi 2025]. It is an important cause of sudden death in athletes. The older name, arrhythmogenic right ventricular cardiomyopathy, describes the classic form. The wider name recognises left-sided disease, often from DSP or FLNC.
 ## T
 ### Desmosomes
 These are rivets that hold heart cells and skin cells together. Weak rivets come apart under strain. Cells die, inflammation follows, and scar and fat fill the gaps. The PKP2 protein also controls electrical links and calcium.
@@ -9822,7 +9823,7 @@ In a study of all 295 babies born with trisomy 13 in Texas from 1999 to 2008:
 | Group | Alive at 10 years |
 | All | 8.5% |
 | Full trisomy | 4.9% [@Ludorf 2025] |
-| Mosaic or partial | 25.0% |
+| Mosaic or partial | 25.0% [@Ludorf 2025] |
 ### Early figures
 Median survival is about 1 to 2 weeks with comfort-focused care. About 10% or more are alive at 1 year, and more where intensive care is offered. Figures reflect care choices as well as the condition.
 ### Pregnancy loss
@@ -10087,7 +10088,7 @@ Think of alcohol, obesity, inflammation, cancer and cell damage before genes.
 | Death | 33% | 25% |
 In women, diagnosis reached 41%, and liver disease 9% against 7%. Volunteers were healthier than average, so true risk may be higher. Compound heterozygotes had no clear excess.
 ### Modifiers (2026)
-In 2,893 people with two copies, a high polygenic score for transferrin saturation raised the chance of clinical problems in men: 65% against 52% by 80. This is not yet used in care.
+In 2,893 people with two copies, a high polygenic score for transferrin saturation raised the chance of clinical problems in men: 65% against 52% by 80 [@Lucas 2026]. This is not yet used in care.
 ### Family sums
 - Sibling: 1 in 4.
 - Child: must inherit one copy. The partner has a 1 in 10 chance of carrying, and passes it on half the time: 1 in 20.
@@ -10234,7 +10235,7 @@ Fat-soluble vitamins, special milk, liver centre. Breastfeeding is fine.
 | Fazirsiran (gene silencing) | Lower Z protein in the liver | Phase 3 |
 | BEAM-302 (DNA base editing) | Turn Z back to M once | Phase 1/2 with a pivotal group |
 | WVE-006 (RNA editing) | Correct the message, repeated doses | Early trials |
-In one man of 66, a liver biopsy 10 weeks after another base editor (YOLT-202) showed correction in about 54 to 57% of copies, with no off-target change found. This is a single case. None is licensed.
+In one man of 66, a liver biopsy 10 weeks after another base editor (YOLT-202) showed correction in about 54 to 57% of copies, with no off-target change found [@Krooss 2026]. This is a single case. None is licensed.
 ## G
 - Describe as codominant: each copy adds its effect.
 - Offer testing to siblings of PiZZ people. Test partners before or during family planning if wished.
@@ -11741,7 +11742,7 @@ Average first symptom is about 18 to 24, and diagnosis 5 to 7 years later. Heari
 ### Treatment
 - Treat symptoms and threat, not every tumour.
 - Bevacizumab, through the national centres: shrinks about 40% of vestibular tumours, and hearing improves in a similar share. Watch blood pressure and renal protein. It can affect periods and fertility.
-- Brigatinib: in a trial of 40 people with growing tumours (2024), 10% of target tumours and 23% of all tumours shrank. Hearing improved in 35% of eligible ears. Best results were in meningioma and other schwannomas. It is not routine in the UK: check trial and access status.
+- Brigatinib: in a trial of 40 people with growing tumours (2024), 10% of target tumours and 23% of all tumours shrank [@Plotkin 2024]. Hearing improved in 35% of eligible ears [@Plotkin 2024]. Best results were in meningioma and other schwannomas. It is not routine in the UK: check trial and access status.
 - Surgery: aim to keep hearing and facial movement.
 - Radiosurgery: selected older people. Small risk of cancerous change.
 - Meningiomas: watch, and operate for growth or symptoms.
@@ -12886,7 +12887,7 @@ Retina UK, RNIB, Usher Kids UK.
 - Early transplant, before infection, gives over 90% survival.
 - Newborn screening runs in parts of England as an evaluation, not everywhere in the UK.
 ## B
-About 1 in 45,000 to 60,000 births, and more often where parents are related. In a seven-year Spanish programme, 9 of 420,263 babies had SCID or no thymus: 1 in 46,753.
+About 1 in 45,000 to 60,000 births, and more often where parents are related. In a seven-year Spanish programme, 9 of 420,263 babies had SCID or no thymus: 1 in 46,753 [@Argudo-Ramírez 2026].
 ## T
 ### Four ways to lose T cells
 | Fault | Genes | Cells |
