@@ -783,6 +783,20 @@ Dutch lipid score = a points score for familial hypercholesterolaemia from chole
 naloxone = a drug that quickly reverses an opioid overdose.
 mania = a period of very high or irritable mood with little sleep and risky behaviour.
 classifier = a computer model that sorts samples into groups, such as affected and not affected.
+trabeculae; trabeculations = ridges of muscle on the inner wall of the heart. Marked ones are often a normal variation.
+succinylacetone = a toxic substance found in blood and urine only in tyrosinaemia type 1. It is the marker used in newborn screening.
+nitisinone = a medicine that blocks an early step in tyrosine breakdown, so that the toxins of tyrosinaemia type 1 are not made.
+angioid streaks = cracks in a stiff layer under the retina that look like extra blood vessels.
+peau d’orange = a speckled orange-peel look of skin or retina.
+gestational alloimmune liver disease = severe liver damage in the fetus caused by antibodies from the mother. It is not inherited but often comes back.
+creatine = a store of quick energy for brain and muscle.
+MR spectroscopy = a scan that measures chemicals in the brain, such as creatine and lactate.
+gene silencer = a drug that stops cells reading the message of one gene, so that less of its protein is made.
+tetramer stabiliser = a drug that holds the four parts of transthyretin together, so that amyloid does not form.
+light chains = parts of antibodies. Raised levels of one kind can cause AL amyloid.
+sympathetic denervation = an operation that cuts nerves to the heart on the left side to reduce dangerous rhythms.
+pyrophosphate = a natural substance in blood that stops calcium settling in soft tissue.
+anti-VEGF = eye injections that block the growth of new leaking blood vessels.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

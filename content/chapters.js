@@ -4820,7 +4820,7 @@ E Low blood pressure on standing, neuropathy, tongue (large suggests AL type), h
 I ECG (low voltage) and thick walls on echo. • Bone tracer scan plus light chain tests. • R204. • Nerve conduction. • Troponin and NT-proBNP.
 D AL amyloid, wild-type TTR (older men), HCM, Fabry disease, CIDP, diabetic neuropathy, HFpEF.
 N Untreated heart disease: survival 2 to 5 years. Neuropathy: 7 to 12 years. Drugs change this greatly.
-M National Amyloidosis Centre (Royal Free). • Tafamidis or acoramidis for heart; silencers (vutrisiran, patisiran) for neuropathy by NICE criteria. • Avoid digoxin and some calcium blockers. • Pacemaker.
+M National Amyloidosis Centre (Royal Free). • Tafamidis, acoramidis or vutrisiran for heart; silencers (such as vutrisiran) for neuropathy by NICE criteria. • Avoid digoxin and some calcium blockers. • Pacemaker.
 G Autosomal dominant, 1 in 2. Penetrance depends on variant, age, sex and origin; low for p.Val142Ile. Predictive testing for adults, with monitoring from about 10 years before the family’s usual onset.
 P Prenatal testing is rare. Silencers need contraception and vitamin A.
 S UK ATTR Amyloidosis Patients’ Association.
@@ -4869,7 +4869,7 @@ I Clotting, glucose, ammonia, lactate, ferritin, AFP, bilirubin split. • HSV P
 D Galactosaemia, tyrosinaemia, DGUOK, MPV17, POLG, NBAS, urea cycle, NPC, biliary atresia (rarely failure), sepsis, hypopituitarism.
 N Mortality is high without cause-specific treatment. Mitochondrial disease with brain involvement does not benefit from transplant.
 M Stop galactose, vitamin K, aciclovir, glucose; call a liver unit (King’s, Birmingham, Leeds). • GALD: exchange transfusion and immunoglobulin. • Nitisinone if tyrosinaemia. • Transplant for some.
-G Metabolic: 1 in 4. GALD: about 90% recurrence, falling to under 5 to 10% with immunoglobulin from 14 weeks. 
+G Metabolic: 1 in 4. GALD: about 90% recurrence, falling to about 6% with immunoglobulin from 14 to 18 weeks. 
 P Record GALD clearly for all future pregnancies of the mother, with any partner.
 S Children’s Liver Disease Foundation, Metabolic Support UK.
 

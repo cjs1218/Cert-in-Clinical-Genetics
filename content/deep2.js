@@ -45227,4 +45227,1061 @@ National FASD. FASD Network UK. INFACT (valproate). Unique. SWAN UK.
 - [Kerkhof 2024: yield and reporting](https://doi.org/10.1016/j.gim.2024.101075)
 - [Lussier 2018: cheek cells in FASD](https://doi.org/10.1186/s13148-018-0439-6)
 - [Levy 2021: 57 signatures](https://doi.org/10.1016/j.xhgg.2021.100075)
+
+@left-ventricular-non-compaction
+## K
+- Deep trabeculae (muscle ridges) with a thin outer layer. It is a shape, not a diagnosis.
+- Many healthy hearts meet the scan criteria, above all in pregnancy, in athletes and in some ancestries.
+- Ask three questions: Is function normal? Is there a family history? Is there a syndrome?
+- All three reassuring: gene testing found nothing in two cohorts, so do not test.
+- When it is disease, it is usually DCM or HCM in another form, with the same genes.
+- A boy with trabeculae, infections or weakness has Barth syndrome until shown otherwise.
+- The NHS directory has no code for trabeculae alone.
+## B
+Left ventricular non-compaction (LVNC) was once blamed on heart muscle that failed to pack down in the embryo. That idea is now doubted, as the two layers seem to grow separately. The 2023 European cardiomyopathy guideline prefers “hypertrabeculation” and does not list it as a cardiomyopathy of its own. In a review of 5,327 athletes, pregnant women, people with sickle cell disease and population volunteers, between 1.3 and 37% had marked trabeculae, depending on the group and the method. The skill in clinic is to find the few with disease and to free the rest from a label.
+## T
+### Scan criteria
+| Scan | Rule | Limit |
+| Echo (Jenni) | Ratio over 2 in systole | Depends on the view |
+| MRI (Petersen) | Ratio over 2.3 in diastole | Often met in healthy people |
+### What sits behind it
+| Group | Genes or cause | Clue |
+| DCM or HCM | TTN, MYH7, MYBPC3 | Family, poor function |
+| LVNC itself | MYH7 truncating, ACTN2, PRDM16 | Trabeculae lead the picture |
+| Slow heart | HCN4 | Bradycardia, wide aorta |
+| Rhythm | RYR2 exon deletion | Collapse on exercise |
+| Barth | TAFAZZIN | Boy, low neutrophils |
+| Heart defects | NKX2-5, TBX5 | Hole in heart, thumbs |
+| Chromosome | 1p36 deletion | Delay, low tone |
+| Load | Pregnancy, sport, anaemia | May reverse |
+### How strong is the gene evidence?
+In 840 patients set against 125,748 population controls, most signals overlapped with DCM and HCM. Truncating MYH7 variants, normally thought harmless, were 20 times more common in LVNC. They can also be found in well people with mild trabeculae.
+## H
+- Why was the scan done? Chance finding, or symptoms?
+- Breathlessness, swelling, palpitations, fainting, stroke or clot.
+- Current or recent pregnancy. Hours and type of sport.
+- Sickle cell disease, thalassaemia, long-standing high blood pressure.
+- Boys: feeding, growth, infections, mouth ulcers, late walking.
+- Muscle weakness, deafness, diabetes, seizures.
+- Three generations: heart failure, transplant, pacemaker, sudden death, stillborn or infant boys on the mother’s side.
+## E
+| Look for | How | Suggests |
+| Heart failure | Neck veins, ankles, chest | Real disease |
+| Pulse | Rate, rhythm | HCN4 if slow; AF |
+| Strength | Rise from floor, grip | Barth, muscle disease |
+| Thumbs, forearms | Shape, extra bone | Holt-Oram (TBX5) |
+| Face, growth | Compare with family | 1p36, RASopathy |
+| Clots | Speech, limbs, pulses | Poor function |
+## I
+- ECG, echocardiogram with contrast if views are poor, and MRI with late enhancement (scar).
+- 24-hour or longer rhythm monitor. Exercise test in the young.
+- NT-proBNP, CK, full blood count.
+- Boys: neutrophil count more than once, urine 3-methylglutaconic acid, cardiolipin ratio.
+- Echo in parents and siblings if function is poor or there is a family history.
+### Which NHS test?
+- R132 if DCM or arrhythmogenic criteria are met: large ventricle, or ejection fraction below 45%, and onset before 65.
+- R131 if the wall is truly thick (15 mm or more in an adult).
+- R135 if onset is before 12, or there are features of a syndrome.
+- R391 for a boy with clear clinical and biochemical signs of Barth syndrome.
+- R27 or R28 if trabeculae come with malformations and delay.
+- None of these fits an isolated finding in a well adult.
+## V
+| Picture | Think of |
+| Fit rower, ejection fraction 58%, trabeculae | Athlete’s heart |
+| 30 weeks pregnant, well, new trabeculae | Normal change; rescan later |
+| Boy of 2, heart failure, neutrophils 0.4 | Barth syndrome |
+| Woman of 45, ejection fraction 32%, father had a transplant | DCM gene |
+| Resting pulse 38, wide aorta | HCN4 |
+| Baby with large fontanelle, low tone, seizures | 1p36 deletion |
+| Extra bone in thumb, hole in heart | TBX5 |
+| Collapse on exercise, normal function | RYR2 exon deletion |
+## X
+### Sum 1: how good is the scan alone?
+Take 1,000 people. Suppose 1 in 250 has a cardiomyopathy, the scan sign picks up 9 in 10 of them, and 1 in 10 healthy people also show it. That gives about 4 true and 100 false positives. Only about 1 person in 28 with the sign has disease. These are teaching figures, not trial results.
+### Sum 2: pregnancy
+In 102 first-time mothers, 26 grew new trabeculae and 8 met full criteria, about 1 in 13. Of the 26, 19 were back to normal after two years.
+### Sum 3: Barth syndrome
+A carrier mother is well. Each son has a 1 in 2 chance of being affected and each daughter a 1 in 2 chance of being a carrier. Across all pregnancies the risk of an affected child is 1 in 4.
+## D
+- Normal variant, athlete, pregnancy, anaemia.
+- DCM or HCM with trabeculae.
+- Apical HCM, clot at the apex, endomyocardial fibrosis.
+- Mitochondrial disease, Danon disease, muscular dystrophy.
+- Congenital heart disease, above all Ebstein anomaly with MYH7.
+## N
+Outlook follows function and scar, not the depth of the ridges. In a pooled review of 2,271 patients, most of them seen in hospital, 9% had clots, 4% needed a transplant and 18% had ventricular tachycardia. These figures come from sick groups. They must not be quoted to a well person with a chance finding. Isolated trabeculae with normal function, normal ECG and no family history carry a very good outlook.
+## M
+- Well, normal function, no family history: explain, and discharge or do one later scan. No sport ban.
+- Poor function: standard heart failure drugs. Device by the usual rules for DCM.
+- Anticoagulate for atrial fibrillation, past clot, or clearly poor function after cardiology advice.
+- Barth syndrome: Bristol national service; watch neutrophils, infections, glucose and growth.
+- Relatives: screen only if there is a true cardiomyopathy or a disease-causing variant.
+- Write the plain conclusion in the letter: “prominent trabeculae, normal heart function, no cardiomyopathy”.
+## G
+- “Your heart has more ridges on the inside than most. It pumps normally. On its own that is a variation, like a different fingerprint.”
+- Many people arrive after reading about sudden death. Ask what they have read.
+- Explain why you are not offering a gene test: with a normal heart, it found no answer in the studies, and it could give an uncertain result that worries everyone.
+- With true disease, use the DCM or HCM talk: usually 1 in 2 for each child, variable age, regular scans.
+- Insurance and jobs: a wrong label is hard to remove. Correct it early.
+## P
+- New trabeculae with normal function in pregnancy need no treatment. Rescan some months after birth.
+- Breathlessness, swelling or poor function: joint heart and maternity clinic at once, thinking of peripartum cardiomyopathy.
+- True cardiomyopathy: plan before conception. ACE inhibitors and similar drugs harm the fetus.
+- Fetal scan showing deep trabeculae: look for heart defects, slow rate and hydrops; ask about Barth syndrome in male losses.
+## Q
+? Is LVNC a cardiomyopathy?
+= Usually not by itself. Current European guidance treats it as a trait that can go with cardiomyopathy.
+? Panel yield in isolated trabeculae with normal function?
+= None found in an adult and a childhood cohort.
+? Which blood count helps in a boy?
+= Neutrophils, for Barth syndrome.
+? Why does pregnancy cause trabeculae?
+= More blood volume and load. Most settle after birth.
+? Which gene links slow heart rate and trabeculae?
+= HCN4.
+## W
+- Boy with heart failure and fever: check neutrophils; treat as possible sepsis.
+- Fainting on exercise: urgent cardiology, stop sport until seen.
+- Stroke or clot with poor function: same-day care.
+- Do not start cascade screening from a scan report alone.
+## S
+Cardiomyopathy UK. Barth Syndrome UK.
+## R
+- [Mazzarotto 2021: genes in 840 patients](https://doi.org/10.1038/s41436-020-01049-x)
+- [Ross 2020: yield in adults](https://doi.org/10.1038/s41439-020-00120-y)
+- [Miller 2017: yield in children](https://doi.org/10.1161/CIRCGENETICS.117.001735)
+- [Kayvanpour 2019: pooled review](https://doi.org/10.1007/s00392-019-01465-3)
+- [Gati 2014: pregnancy](https://doi.org/10.1161/CIRCULATIONAHA.114.008554)
+
+
+@hereditary-transthyretin-amyloidosis
+## K
+- Unstable transthyretin (TTR) falls apart and settles as amyloid in nerves and heart.
+- Dominant, adult onset, incomplete penetrance that depends on the variant, age and family origin.
+- UK clues: north-west Irish roots (p.Thr80Ala, old name T60A) and West African or Caribbean roots (p.Val142Ile, old name V122I).
+- Carpal tunnel in both wrists, then breathlessness or numb feet, is the classic story.
+- Now treatable: stabilisers and gene silencers slow it, but do not reverse it. Early diagnosis matters.
+- A positive bone tracer scan means TTR only after light chain (AL) amyloid is excluded by blood and urine tests.
+- Even with an older patient, test the gene: a result changes care for the family.
+## B
+TTR is made in the liver and carries thyroid hormone and vitamin A. It travels as a group of four. Variants loosen the group, and the single units misfold into fibrils. Normal TTR can do the same with age, giving wild-type disease, mostly in older men. In the United States, p.Val142Ile was found in 3.2% of 23,338 Black participants, so it is one of the commonest disease variants in any population. In the UK neuropathy clinic, p.Thr80Ala was the commonest variant: 17 of 37 people with symptoms. It traces back to a single founder in north-west Ireland.
+## T
+### Variants to know
+| Variant (old name) | Origin | Main picture |
+| p.Val50Met (V30M) | Portugal, Japan, Sweden | Nerve; early or late |
+| p.Thr80Ala (T60A) | North-west Ireland | Heart and nerve, about 60 |
+| p.Val142Ile (V122I) | West Africa | Heart, after 60 |
+| p.Ser97Tyr (S77Y) | France | Nerve and heart |
+| p.Ile88Leu (I68L) | Italy | Heart |
+| p.Thr139Met (T119M) | Europe | Protects |
+### Two ways to name a variant
+Old names leave out the first 20 amino acids. Add 20 to get the modern number: V122I is p.Val142Ile. Put both in letters.
+### How the drugs work
+| Type | Drugs | Action |
+| Stabiliser | Tafamidis, acoramidis | Holds the four units together |
+| Silencer | Vutrisiran, patisiran, eplontersen | Stops the liver making TTR |
+| Under trial | Gene editing | One dose switches TTR off |
+## H
+- Hands: tingling, surgery for carpal tunnel, one side or both, what age?
+- Feet: numbness, burning, loss of heat sense, falls.
+- Dizziness on standing, impotence, dry skin, bladder trouble.
+- Bowels: diarrhoea alternating with constipation, early fullness, weight loss.
+- Breathlessness, swelling, palpitations, pacemaker.
+- Back pain on walking (spinal stenosis), ruptured biceps tendon.
+- Floaters or cloudy vision.
+- Family: “heart failure”, “Parkinson’s”, “diabetic nerves”, early walking aids. Where were the grandparents born?
+## E
+| Look for | How | Suggests |
+| Hands | Wasting at the thumb base, scars | Carpal tunnel |
+| Feet | Pin, cold, vibration | Length-dependent neuropathy |
+| Blood pressure | Lying, then standing 3 minutes | Autonomic failure |
+| Biceps | Lump on bending the elbow | Tendon rupture |
+| Neck veins, ankles | Raised, swollen | Heart failure |
+| Tongue, eyelids | Large tongue, bruised lids | AL amyloid instead |
+| Eyes | Slit lamp | Cloudy vitreous |
+## I
+- ECG: low voltage or “normal” voltage with thick walls; old heart attack pattern; block.
+- Echo: thick walls, stiff filling, strain poor except at the apex. MRI: diffuse late enhancement.
+- Troponin and NT-proBNP. Urine protein and kidney function.
+- Serum free light chains, plus blood and urine immunofixation. Always.
+- Bone tracer scan (DPD, HMDP or PYP). Strong heart uptake with no abnormal protein makes TTR very likely.
+- Biopsy with Congo red and protein typing if a paraprotein is present.
+- Nerve conduction tests; autonomic tests; small-fibre tests if conduction is normal.
+### Genetic tests
+- R204 covers hereditary amyloidosis: restrictive heart disease, neuropathy, kidney or bowel features.
+- R131 also finds some people whose thick heart was called HCM.
+- R78 may find it when neuropathy is the only sign.
+- Predictive test for relatives once the variant is known.
+## V
+| Picture | Think of |
+| Man of 64 from Donegal, both wrists operated on, breathless | p.Thr80Ala |
+| Woman of 70, Nigerian roots, thick heart, low voltage | p.Val142Ile |
+| Portuguese man of 32, burning feet, impotence | p.Val50Met |
+| Man of 82, thick heart, no variant | Wild-type TTR |
+| Large tongue, bruised eyelids, protein in urine | AL amyloid |
+| “CIDP” that does not respond to treatment | TTR neuropathy |
+| Thick heart, burning hands since childhood, no sweat | Fabry disease |
+## X
+### Sum 1: healthy at 70
+A woman’s father had TTR disease. Say 40% of carriers in this family are ill by 70, and she is well at 70. Before: 1 in 2. Joint for carrier: 0.5 × 0.6 = 0.30. Joint for non-carrier: 0.5. Risk now: 0.30 ÷ 0.80 = 37.5%.
+### Sum 2: two carriers
+If 3.2% carry p.Val142Ile, about 1 couple in 1,000 are both carriers (0.032 × 0.032). A person with two copies passes one to every child.
+### Sum 3: what does the variant cost?
+In US cohorts, carriers of p.Val142Ile had more heart failure admissions from about 63 and more deaths from about 72. Average life lost was about 2 to 3 years. So most carriers have a near normal life span, and a few are badly affected.
+## D
+- AL amyloid: urgent, as chemotherapy is needed.
+- Wild-type TTR.
+- HCM, high blood pressure, Fabry disease.
+- Diabetic or alcohol neuropathy, CIDP, vitamin B12 lack, Charcot-Marie-Tooth disease.
+- Other hereditary amyloids: APOA1, FGA, LYZ, GSN.
+## N
+UK patients in the neuropathy cohort fell ill at 62 on average (range 38 to 75), and three in four were men. Nerve disease worsened measurably within two years. Without treatment, survival has been about 2 to 5 years from heart failure and about 7 to 12 from neuropathy. In the tafamidis trial, 29.5% died within 30 months against 42.9% on placebo. In the vutrisiran trial, deaths fell by about a third.
+## M
+- Refer to the National Amyloidosis Centre, Royal Free Hospital, London.
+- Heart: NICE supports tafamidis (2024), vutrisiran (December 2025) and acoramidis (January 2026) in adults with TTR cardiomyopathy, hereditary or wild type.
+- Nerve: silencers for walking patients, by NICE criteria.
+- Silencers lower vitamin A: give a supplement at the advised dose.
+- Diuretics with care. Digoxin, verapamil and diltiazem are often badly tolerated, and beta blockers may be too.
+- Anticoagulate for atrial fibrillation. Pacemaker for block.
+- Feet care, wrist surgery, vitrectomy, blood pressure support, diet.
+- Liver transplant is now rare.
+### Healthy carriers
+Start yearly checks about 10 years before the usual age of onset for that variant or family: symptoms, standing blood pressure, nerve tests, ECG, echo, NT-proBNP. Treatment starts at the first firm sign, not before.
+## G
+- Use the predictive testing approach: time, no pressure, a talk before and after, adults only.
+- “The gene raises the chance. It does not set a date, and many carriers never become ill.”
+- Be exact about which variant. Portuguese families have seen illness at 30; Irish families at 60.
+- Ancestry is a clue and not a verdict. Ask openly and explain why.
+- Insurance: explain the current code before a predictive test.
+- Good news is real: treatments exist, so knowing has a use.
+## P
+- Prenatal and embryo testing are possible; most requests come from early-onset families.
+- Silencers and stabilisers: effective contraception. Stop silencers well ahead and check vitamin A, as both lack and excess can harm the fetus.
+- Autonomic failure needs anaesthetic planning.
+## Q
+? Which three tests separate AL from TTR?
+= Free light chains, serum immunofixation and urine immunofixation, before you trust the bone scan.
+? What is the commonest UK variant in nerve clinics?
+= p.Thr80Ala (T60A), from north-west Ireland.
+? How do you convert V122I to modern naming?
+= Add 20: p.Val142Ile.
+? Which vitamin is needed with silencers?
+= Vitamin A.
+? Why test the gene in a man of 80 with a positive scan?
+= Because a variant changes the advice for his children.
+## W
+- Fainting or new heart block: same-day cardiology.
+- Abnormal light chains with a thick heart: urgent haematology.
+- Do not call a bone scan “TTR” without protein tests.
+- Rapid nerve decline: do not wait for the next clinic.
+## S
+UK ATTR Amyloidosis Patients’ Association. Cardiomyopathy UK.
+## R
+- [GeneReviews: hereditary TTR amyloidosis](https://www.ncbi.nlm.nih.gov/books/NBK1194/)
+- [Selvaraj 2024: p.Val142Ile](https://doi.org/10.1001/jama.2024.4467)
+- [Carr 2016: UK neuropathy](https://doi.org/10.1136/jnnp-2015-310907)
+- [Fontana 2025: vutrisiran](https://doi.org/10.1056/NEJMoa2409134)
+- [Maurer 2018: tafamidis](https://doi.org/10.1056/NEJMoa1805689)
+- [Obici 2016: carriers](https://doi.org/10.1097/WCO.0000000000000290)
+- [NICE TA1115: vutrisiran](https://www.nice.org.uk/guidance/ta1115)
+
+
+@jervell-and-lange-nielsen-syndrome
+## K
+- Deaf from birth plus a very long QT interval. Recessive.
+- KCNQ1 in about 90%, KCNE1 in the rest. KCNE1 disease is milder but not safe.
+- Half have had a cardiac event by age 3. “Epilepsy” or “breath holding” in a deaf child needs an ECG.
+- Beta blockers help only in part. Discuss a defibrillator early.
+- Parents and siblings may carry one variant and have a long QT themselves.
+- Every child with severe deafness from birth should have an ECG with the QT measured by hand.
+- Low iron is a clue: KCNQ1 is also needed to make stomach acid.
+## B
+Anton Jervell and Fred Lange-Nielsen described deaf Norwegian children who fainted and died suddenly in 1957. Norway still has the highest known rate, at least 1 in 200,000. KCNQ1 and KCNE1 join to form one potassium channel. In the inner ear, the channel fills the cochlear fluid with potassium; without it, the cochlea collapses and the child is deaf. In the heart, the same channel ends each beat when the heart rate rises. Without it, the rate goes up, the beat does not shorten, and a dangerous rhythm can start.
+## T
+### One gene, three pictures
+| Variants | Condition | Hearing |
+| Two lost copies | Jervell and Lange-Nielsen | Deaf |
+| One, harmful to partner copy | Long QT type 1 | Normal |
+| One lost copy | Often a normal or mildly long QT | Normal |
+| Two mild copies | Recessive long QT | Normal |
+### Who is at higher risk?
+| Factor | Higher | Lower |
+| Gene | KCNQ1 | KCNE1 |
+| QTc | Over 550 ms | 550 ms or less |
+| First event | Before age 1 | Later or none |
+| Sex | Male | Female |
+### Balance
+The channel also serves the balance organ. Late sitting and walking are common, and are not caused by low intelligence.
+## H
+- How and when was deafness found? Hearing aids or implant?
+- Faints, fits, “blue” spells, near drowning. What was the child doing: running, swimming, startled, angry?
+- Was an ECG done? Ask to see it, not just the report.
+- Motor milestones. Falls in the dark.
+- Tiredness, low iron, stomach trouble.
+- Medicines, including antihistamines, antibiotics and anti-sickness drugs.
+- Related parents. Deafness, faints, epilepsy, drownings, cot death or sudden death over three generations.
+## E
+Usually normal apart from hearing and balance.
+| Look for | How | Suggests |
+| Hearing | Full audiology | Severe to profound, both ears |
+| Balance | Stand on one leg, eyes closed | Poor vestibular function |
+| Pulse | Rate, pauses | Slow rate; block in babies |
+| Skin, conjunctivae | Pale | Low iron |
+| Hair, eyes, neck, ears | White streak, pits, goitre | Another syndrome |
+| Retina | Night vision, fields | Usher syndrome |
+## I
+- 12-lead ECG, repeated. Measure QT in lead II or V5 and correct for rate. JLNS average is about 550 ms.
+- Rhythm monitor. An exercise test in relatives brings out long QT type 1.
+- Potassium, calcium, magnesium. Full blood count, iron, and gastrin if iron is low.
+- Inner ear scans are normal.
+### NHS tests
+- R67: confirmed hearing loss on both sides. Check that KCNQ1 and KCNE1 are reported on the panel.
+- R127: QTc of 500 ms or more on repeated ECGs, or a risk score of 3.5 or more, or 480 ms or more with an unexplained faint or a sudden death under 60 in a first- or second-degree relative.
+- ECG in both parents and all siblings now, before the gene result.
+### Order matters
+Do the ECG before sedation for scans or hearing tests, and before a cochlear implant.
+## V
+| Picture | Think of |
+| Deaf boy of 2, fits when chased, QTc 580 | JLNS, KCNQ1 |
+| Deaf girl, QTc 480, no events | JLNS, KCNE1 |
+| Deaf, slow heart rate, normal QT | CACNA1D |
+| Deaf, late walking, later night blindness | Usher type 1 |
+| Deaf, goitre, wide aqueduct | Pendred syndrome |
+| Hearing child, faint when swimming, QTc 490 | Long QT type 1 |
+| Deaf child, GJB2 confirmed, QTc 500 | Two separate conditions |
+## X
+### Sum 1: healthy hearing sibling
+Parents are both carriers. A hearing sibling is not affected, so the chance of being a carrier is 2 in 3. That sibling still needs an ECG and gene test, as carriers can have a long QT.
+### Sum 2: that sibling’s child
+At a rate of 1 in 200,000, about 1 person in 224 is a carrier. Risk: 2/3 × 1/224 × 1/4 = about 1 in 1,340. Related partners change this completely.
+### Sum 3: a person with JLNS has children
+Every child inherits one variant. JLNS itself needs a second variant from the partner: 1/224 × 1/2 = about 1 in 450. But every child is at risk of long QT type 1 and needs an ECG from birth.
+### Sum 4: how well do drugs protect?
+In 186 patients, 51% had events despite a beta blocker, and 27% had cardiac arrest or sudden death.
+## D
+- Long QT syndrome with an unrelated cause of deafness, such as GJB2.
+- CACNA1D: deafness with a slow, irregular heart.
+- Epilepsy, reflex anoxic seizures.
+- Usher type 1, Pendred, Waardenburg syndromes.
+- Drugs or low potassium lengthening the QT.
+- Mitochondrial disease: deafness with heart muscle disease.
+## N
+In 186 patients, 86% had cardiac events. In a US registry, 93% had one by the age of 40, at a mean age of 5. Deaths despite a beta blocker reached 35% over time in that group. No deaths occurred in those with a defibrillator over about five years, but the numbers were small and defibrillators bring their own harm in small children. Hearing with an early implant is good.
+## M
+- Non-selective beta blocker (nadolol or propranolol) from diagnosis, with doses raised as the child grows. Never stop suddenly.
+- Early talk about a defibrillator in a specialist centre: strongest case with KCNQ1, QTc over 550 ms, or an event in the first year.
+- Left cardiac sympathetic denervation as an extra, or a bridge in small children.
+- Avoid drugs that lengthen the QT. Give the family the current list.
+- Swimming only with a trained adult within reach. Limit competitive sport. Avoid sudden loud alarms if hearing with an implant.
+- Treat fever, vomiting and diarrhoea early; check potassium.
+- Cochlear implant before 12 months where possible, with a cardiac anaesthetist, ECG monitoring at switch-on, and a beta blocker already in place.
+- Family and school trained in resuscitation; defibrillator at hand.
+- Iron treatment; vestibular physiotherapy.
+## G
+- Two diagnoses arrive together. Many parents had just come to terms with deafness. Slow down.
+- Book a BSL interpreter if needed, and never use a child to interpret.
+- “The same tiny channel works in the ear and in the heart.”
+- Parents may learn that they are at risk too. Offer their own cardiac appointment.
+- Do not blame anyone for fits that were treated as epilepsy.
+- Aunts, uncles and cousins: cascade testing by R code for the known variants.
+## P
+- Risk is 1 in 4 for each pregnancy. Prenatal and embryo testing are possible.
+- If not tested before birth: ECG in the first days and gene test from cord blood.
+- Slow fetal heart rate can be the first sign.
+- Women with long QT: continue the beta blocker through pregnancy and feeding. Watch closely in the months after birth too.
+- Avoid common drugs for sickness and bleeding that lengthen the QT; check each one.
+## Q
+? Which channel is missing?
+= IKs, built from KCNQ1 and KCNE1.
+? What share had events by age 3?
+= Half.
+? Which simple test should every deaf-born child have?
+= A 12-lead ECG with a measured QTc.
+? Why is iron low in some?
+= KCNQ1 is needed for stomach acid, and acid is needed to absorb iron.
+? What must you do for the hearing parents?
+= ECG and offer testing, as carriers can have long QT syndrome.
+## W
+- Collapse: start CPR, use a defibrillator, call 999.
+- QTc over 500 ms in any child: same-day cardiology.
+- Check every new drug.
+- No sedation or anaesthetic before cardiac review.
+## S
+National Deaf Children’s Society. Cardiac Risk in the Young. SADS UK.
+## R
+- [GeneReviews: Jervell and Lange-Nielsen](https://www.ncbi.nlm.nih.gov/books/NBK1405/)
+- [Schwartz 2006: 186 patients](https://doi.org/10.1161/CIRCULATIONAHA.105.592899)
+- [Goldenberg 2006: registry](https://doi.org/10.1111/j.1540-8167.2006.00587.x)
+- [Faridi 2019: KCNE1](https://doi.org/10.1002/humu.23689)
+
+
+@rare-ehlers-danlos-types
+## K
+- Thirteen types were set out in 2017. Except for the hypermobile type, each needs a gene result.
+- Think of a rare type when hypermobility comes with a floppy baby, early spine curve, clubfoot, fragile corneas, lost teeth or large bleeds.
+- Most rare types are recessive. Arthrochalasia and periodontal types are dominant.
+- Joint hypermobility alone does not meet R101. The laboratory will reject it.
+- Two UK centres run the national EDS service: London (Northwick Park) and Sheffield.
+- Some rare types carry a risk of artery rupture. The name matters for surgery and pregnancy.
+- Hearing loss with a floppy, curved spine points to FKBP14.
+## B
+The 2017 international classification lists 13 types and groups them by what has gone wrong: making collagen, folding and linking it, the matrix around it, the sugars on it, the complement system, or processes inside the cell. A fourteenth, from AEBP1, was added later. Each rare type has been described in only tens to a few hundred people. That makes numbers uncertain, and favours the most severe cases.
+## T
+### Which gene, which clue?
+| Type | Gene | Clue |
+| Kyphoscoliotic | PLOD1, FKBP14 | Floppy, early scoliosis |
+| Arthrochalasia | COL1A1, COL1A2 | Hips dislocated at birth |
+| Dermatosparaxis | ADAMTS2 | Sagging skin, short |
+| Classical-like | TNXB | Stretchy skin, no wide scars |
+| Classical-like 2 | AEBP1 | Wide scars, thin bones |
+| Spondylodysplastic | B4GALT7, B3GALT6, SLC39A13 | Short, bowed limbs |
+| Musculocontractural | CHST14, DSE | Clubfoot, adducted thumbs |
+| Brittle cornea | ZNF469, PRDM5 | Corneal rupture |
+| Myopathic | COL12A1 | Weak, tight then loose |
+| Cardiac-valvular | COL1A2, two lost copies | Severe valve leak |
+| Periodontal | C1R, C1S | Early tooth loss, shins |
+### Two traps in the laboratory
+TNXB has a near copy next door (TNXA), so variants can be missed or falsely called. It also sits beside CYP21A2: a deletion across both gives 21-hydroxylase deficiency with hypermobility.
+COL1A1 and COL1A2 variants in arthrochalasia remove exon 6. Other variants in these genes cause osteogenesis imperfecta.
+## H
+- Pregnancy and birth: early waters, breech, floppy, hips, feet, hernias.
+- Age at sitting and walking. Hearing tests.
+- Dislocations: which joints, how much force?
+- Bruises: spontaneous, large, deep? Ever needed surgery or blood?
+- Wounds: slow healing, wide or thin scars.
+- Teeth: gum disease and age of tooth loss, in the family too.
+- Eyes: short sight, blue whites, rupture after a small knock.
+- Heart valves, artery tears, bowel rupture, prolapse, pneumothorax.
+- Related parents. Relatives with early false teeth or sudden death.
+## E
+| Look for | How | Suggests |
+| Tone, spine | Lift, look from behind | PLOD1, FKBP14 |
+| Skin | Pull gently at the forearm | Stretchy; soft and doughy |
+| Scars | Knees, shins, forehead | Wide and thin, or normal |
+| Palms | Many fine creases | CHST14 |
+| Thumbs, feet | Held in; clubbed | CHST14 |
+| Shins | Brown plaques | C1R, C1S |
+| Gums | Thin, no firm pink band | C1R, C1S |
+| Eyes | Blue whites, thin cornea | PRDM5, ZNF469, PLOD1 |
+| Feet, legs | Broad, swollen ankles | TNXB |
+| Heart | Murmur | COL1A2 |
+## I
+- Photographs with consent, for the national service.
+- Echocardiogram; artery imaging by type.
+- Eye examination with corneal thickness. Hearing test.
+- Urine pyridinoline ratio: strongly raised in PLOD1 disease, normal in FKBP14.
+- CK and muscle scan if weak. Clotting screen (usually normal).
+- 17-hydroxyprogesterone if TNXB is deleted.
+- Spine films and bone density.
+### NHS test
+R101 asks for features of a rare or classical type: stretchy skin, wide scars, widespread fragility and bruising at odd sites, or rupture of a vessel or organ. The result must change care. Unclear cases are discussed with the national EDS service.
+A floppy baby may be better served by R27, or R14 if acutely ill.
+## V
+| Picture | Think of |
+| Floppy baby, scoliosis, myopia, urine ratio high | PLOD1 |
+| Same, but deaf and urine normal | FKBP14 |
+| Clubfeet, held-in thumbs, large scalp bleed after a bump | CHST14 |
+| Both hips out at birth, very loose, square scars | Arthrochalasia |
+| Teeth lost at 19, brown shins, mother the same | C1R or C1S |
+| Cornea ruptured at 6 after a tap | ZNF469 or PRDM5 |
+| Stretchy skin, neat scars, ankle swelling, prolapse | TNXB |
+| Newborn with redundant skin, hernia, large fontanelle | ADAMTS2 |
+## X
+### Sum 1: next child
+Recessive type, both parents carriers: 1 in 4 each time. Chance that at least one of two more children is affected: 1 − (3/4 × 3/4) = 7/16, or 44%.
+### Sum 2: affected adult, rare recessive type
+If the disease affects 1 in 1,000,000, about 1 person in 500 is a carrier. Risk to each child: 1/500 × 1/2 = 1 in 1,000, if the partner is not related.
+### Sum 3: periodontal type
+Dominant: 1 in 2 for each child. In the 2016 study, 17 of 19 families had a C1R or C1S variant, so testing was positive in about 90% of clear families.
+## D
+- Hypermobile EDS or hypermobility spectrum disorder: far more common.
+- Classical (COL5A1, COL5A2) and vascular (COL3A1) types.
+- Loeys-Dietz, Marfan and Larsen syndromes.
+- Osteogenesis imperfecta, cutis laxa.
+- Congenital myopathy, collagen VI disease, spinal muscular atrophy in a floppy baby.
+- Distal arthrogryposis (against CHST14).
+- Aggressive gum disease, leucocyte disorders, Papillon-Lefèvre syndrome.
+- Unexplained bruising: consider bleeding disorders and safeguarding together.
+## N
+- PLOD1: normal intelligence. Life span may be normal, but medium-sized arteries can rupture. Severe spine curves harm the lungs.
+- FKBP14: strength often improves in childhood and may fall in adult life. Severe vessel events in about 1 in 8 of 40 reported people.
+- CHST14: in 66 people, dislocations and large bleeds began at a median age of 6. Nine had died.
+- Periodontal: teeth lost early without strict care; organ rupture is uncommon.
+- Brittle cornea: sight can be lost if the eyes are not protected.
+## M
+- National EDS service for diagnosis and a written plan.
+- Joints: physiotherapy, braces, water exercise. No contact sport.
+- Spine: early orthopaedic review. Warn the surgeon and anaesthetist about vessels and skin.
+- Wounds: close without tension, in layers; leave stitches in about twice as long; tape for support.
+- Heart and vessels: PLOD1, echo about every five years from age five and blood pressure control. Avoid arteriography unless life is at risk.
+- Bleeding in CHST14 and TNXB: compress, ice, and consider desmopressin with haematology advice.
+- Eyes: polycarbonate glasses in brittle cornea at all times. No corneal laser surgery.
+- Teeth: gum specialist from early childhood, cleaning every three to six months.
+- TNXB: avoid aspirin; extra care with airway tubes and probes, as rupture has been reported.
+- Emergency card.
+## G
+- Many families have been told “it is just hypermobility” or have faced questions about bruises. Acknowledge that.
+- Name the gene and the type, not just “EDS”. Internet advice is mostly about other types.
+- A child with a rare type usually has normal learning. Say so.
+- Where hypermobility is the only finding, explain kindly why gene testing will not help, and offer the right support for pain and fatigue.
+- Recessive types: carriers are well, though TNXB carriers may be bendy.
+## P
+- Prenatal testing is possible once the variants are known.
+- PLOD1 and FKBP14: risk of miscarriage, early waters and artery rupture. Specialist centre; heart scans in pregnancy.
+- CHST14: planned caesarean in a major centre is reasonable, because of tears and bleeding.
+- TNXB: early waters, bleeding after birth and prolapse.
+- Affected babies often arrive early and floppy. Have a neonatal team ready.
+## Q
+? How many EDS types were in the 2017 list?
+= Thirteen.
+? Which urine test finds PLOD1 disease?
+= The deoxypyridinoline to pyridinoline ratio.
+? Which type causes tooth loss and brown shins?
+= Periodontal: C1R or C1S, dominant.
+? What separates TNXB from classical EDS?
+= No wide thin scars, and it is recessive.
+? Which gene next to TNXB matters for hormones?
+= CYP21A2.
+## W
+- Sudden severe pain in the chest, belly or limb: scan for artery or organ rupture.
+- Large fast swelling after a small knock: urgent care, and avoid cutting into it early.
+- Painful red eye after trauma: same-day eye review.
+- Bruises in a non-mobile baby: follow the safeguarding path even if EDS is suspected.
+## S
+Ehlers-Danlos Support UK. National EDS diagnostic service.
+## R
+- [Malfait 2017: classification](https://doi.org/10.1002/ajmg.c.31552)
+- [Minatogawa 2022: CHST14](https://doi.org/10.1136/jmedgenet-2020-107623)
+- [Giunta 2018: FKBP14](https://doi.org/10.1038/gim.2017.70)
+- [Colman 2022: FKBP14](https://doi.org/10.1002/humu.24456)
+- [Kapferer-Seebacher 2016: C1R and C1S](https://doi.org/10.1016/j.ajhg.2016.08.019)
+- [GeneReviews: PLOD1](https://www.ncbi.nlm.nih.gov/books/NBK1462/)
+
+@pseudoxanthoma-elasticum
+## K
+- Calcium builds up in elastic fibres of skin, eye and arteries.
+- ABCC6, recessive. The fault lies in the liver, not in the skin.
+- Three clues: yellow bumps on the neck, streaks in the retina, and early artery disease in the legs.
+- Sight is the main worry: new vessels under the retina need treatment within days.
+- Give every person an Amsler grid and a direct number for the eye clinic.
+- No contact sport without eye protection, no smoking, and care with aspirin.
+- R420 needs typical skin or typical retina, not a family story alone.
+## B
+Pseudoxanthoma elasticum (PXE) affects about 1 in 25,000 to 50,000 people. ABCC6 works in liver cells and lets ATP out into the blood. The ATP is broken down to pyrophosphate, which stops calcium settling in soft tissue. With low pyrophosphate, elastic fibres slowly turn chalky and brittle. The same pathway explains generalised arterial calcification of infancy (ENPP1), in which babies can die of blocked arteries. A few families have one child with each picture.
+## T
+### Genes on the pathway
+| Gene | Disorder | Clue |
+| ABCC6 | PXE | Skin, eye, legs |
+| ENPP1 | Infant arterial calcification | Heart failure at birth, later rickets |
+| ABCC6, two copies | Infant form, rarely | Same as ENPP1 |
+| GGCX | PXE-like | Loose skin, clotting factors low |
+| NT5E | Adult artery calcium | Hands and legs, normal eyes |
+### Does the variant matter?
+In 289 Dutch patients, people with one truncating and one milder variant had less artery calcium than those with two truncating variants, and less than half the odds of new vessels in the eye. Skin did not differ. In 458 French families, loss-of-function variants also went with worse eye and vessel disease. Siblings with the same variants can still differ greatly.
+### Laboratory trap
+ABCC6 has two near copies (pseudogenes). A common deletion removes exons 23 to 29. Make sure that the test looks for copy number.
+## H
+- First skin change: age and site. Often called “dirty neck” or “chicken skin”.
+- Eyes: straight lines that look bent, blur, a blow to the head.
+- Legs: cramp on walking that eases with rest.
+- Gut bleeding, black stool, long-term aspirin or ibuprofen.
+- Kidney stones, stroke, angina, high blood pressure.
+- Smoking.
+- Siblings; infants who died; related parents.
+- Sickle cell disease or thalassaemia (can copy PXE).
+## E
+| Look for | How | Suggests |
+| Neck sides | Small yellow bumps in lines | First site in most |
+| Elbows, armpits, groin, knees | Bumps, loose folds | PXE |
+| Inside the lower lip | Yellow dots | PXE |
+| Leg pulses | Feel; ankle pressure index | Artery disease |
+| Retina | Orange-peel look, streaks | Peau d’orange, angioid streaks |
+| Whole skin | Very loose, beyond folds | GGCX |
+| Blood pressure | Both arms | Kidney artery disease |
+## I
+- Retinal photographs, autofluorescence and optical coherence tomography (OCT).
+- Skin biopsy with von Kossa stain, from the neck or a scar, if skin or eye signs are unclear.
+- Ankle to arm pressure index, before and after exercise.
+- Lipids, HbA1c, blood count, kidney function, urine.
+- Clotting screen if the skin is very loose (GGCX).
+- Echo and ECG at baseline.
+### NHS tests
+- R420: typical skin papules or plaques, or calcified elastic fibres on biopsy, and/or typical retinal findings.
+- R384: arterial calcification that starts in the newborn period (ENPP1, ABCC6).
+- Test siblings for the known variants: one blood test gives a clear answer.
+## V
+| Picture | Think of |
+| Girl of 13, “plucked chicken” skin on the neck | PXE |
+| Man of 50, sudden bent lines, streaks in the retina | New vessels: urgent |
+| Woman of 38, leg pain on walking, non-smoker | PXE |
+| Loose skin on trunk and limbs, long clotting time | GGCX |
+| Newborn with heart failure and bright artery walls | ENPP1 |
+| Man with thalassaemia and neck bumps | PXE-like, acquired |
+| Neck bumps in a woman of 70, normal eyes | Ageing or sun change |
+## X
+### Sum 1: brother or sister
+Risk is 1 in 4 before any sign. If a sibling is 30 with normal skin and retina, the risk is far lower, but a gene test settles it.
+### Sum 2: children of an affected person
+At 1 in 50,000, about 1 person in 112 is a carrier. Risk to each child: 1/112 × 1/2 = 1 in 224. At 1 in 25,000, carriers are about 1 in 79, and the risk is 1 in 158.
+### Sum 3: child of a healthy sibling
+2/3 × 1/112 × 1/4 = about 1 in 670.
+### Sum 4: why families look dominant
+A parent and child can both be affected if the other parent is a carrier. That is chance, not dominant inheritance. Test the partner’s sample if it matters.
+## D
+- Sun damage and ageing of the neck.
+- GGCX disease; cutis laxa.
+- Changes in sickle cell disease and thalassaemia.
+- Long-term penicillamine.
+- Other causes of angioid streaks: Paget disease, sickle cell disease.
+- Age-related macular degeneration, for the eye bleeding.
+- Diabetes, smoking or FH, for the leg artery disease.
+## N
+Most people live a normal life span. Skin signs start in childhood or the teens. Retinal streaks follow in the twenties. In a German eye clinic, 45 of 53 patients needed eye injections, first at a median age of 53. The second eye followed at a median of about 17 months after the first. In France, kidney stones affected 11% and strokes 10%.
+## M
+- Retina specialist: yearly at first, more often once streaks reach the centre.
+- New vessels: anti-VEGF injections, soon and often for years. Those treated before a drop in vision did better.
+- Self-check each eye weekly with an Amsler grid. Report any change that day.
+- Eye and head protection for racquet and ball sports. No boxing.
+- Do not smoke. Walk daily; exercise builds side vessels in the legs.
+- Treat blood pressure, lipids and diabetes early.
+- Aspirin and anti-inflammatory drugs: only with a clear reason, because of gut bleeding.
+- Skin surgery on the neck helps some; scars are usually good.
+### Etidronate
+This older bone drug resembles pyrophosphate. In a one-year trial of 74 adults it missed its main goal, the uptake of tracer in the leg artery wall. But artery calcium fell by 4% against a rise of 8%, and there were fewer new eye vessel events (1 against 9). A later study found no bone harm over five years in people over 50. It is not standard NHS care: discuss it with a specialist centre.
+## G
+- “Your body lacks a natural softener for calcium. It builds up slowly in stretchy tissue.”
+- Fear of blindness is common. Say that complete blindness is rare, as side vision is kept, and that quick treatment protects central sight.
+- Skin changes hurt confidence, above all in teenagers. Ask.
+- Siblings: offer testing early so that eye protection can begin.
+- Carriers are usually well. There may be a small rise in artery risk, so the usual heart advice applies.
+## P
+- Fertility is normal. Most pregnancies go well, and a vaginal birth is safe for the eyes unless new vessels are active.
+- Eye and heart check early in pregnancy.
+- Older reports describe stomach bleeding. They cover only seven women, so they probably overstate the risk. Avoid aspirin unless there is a clear benefit, and decide that jointly.
+- Stop etidronate and discuss anti-VEGF drugs with the eye team before conception.
+- Prenatal testing is possible but seldom asked for.
+## Q
+? Where does ABCC6 act?
+= In the liver.
+? Name the two early retinal signs.
+= Peau d’orange and angioid streaks.
+? Which gene causes loose skin plus low clotting factors?
+= GGCX.
+? What must happen when straight lines look bent?
+= An eye clinic review within a day or two for anti-VEGF treatment.
+? Why check copy number?
+= The deletion of exons 23 to 29 is common.
+## W
+- New distortion or blur: emergency eye clinic.
+- Black stool or fainting: 999.
+- Sudden cold, painful leg: vascular emergency.
+- Newborn with stiff bright arteries: urgent cardiology and genetics.
+## S
+PiXiE (PXE Support Group). Macular Society.
+## R
+- [GeneReviews: PXE](https://www.ncbi.nlm.nih.gov/books/NBK1113/)
+- [Kranenburg 2018: etidronate trial](https://doi.org/10.1016/j.jacc.2017.12.062)
+- [Haverkamp 2027: etidronate and bone](https://doi.org/10.1016/j.bone.2026.118088)
+- [Bartstra 2021: genotype](https://doi.org/10.1016/j.atherosclerosis.2021.03.012)
+- [Legrand 2017: French cohort](https://doi.org/10.1038/gim.2016.213)
+- [Raming 2024: eye injections](https://doi.org/10.1016/j.ajo.2024.03.026)
+
+
+@liver-disease-in-the-newborn
+## K
+- Two pictures: jaundice with pale stools (cholestasis), and liver failure with bleeding.
+- Any baby still yellow at 14 days (21 if preterm) needs a split bilirubin. Look at the stool yourself.
+- Biliary atresia is the commonest cause of cholestasis. Surgery works best early, so gene tests must never delay it.
+- Liver failure: treat what is treatable before you know the cause.
+- Stop milk with galactose, give aciclovir, give vitamin K, check ammonia, and phone a liver unit.
+- Gestational alloimmune liver disease (GALD) is not genetic, but comes back in most later pregnancies unless treated.
+- Ask about earlier babies who died, and test the mother’s story as well as the baby’s genes.
+## B
+Cholestatic jaundice affects about 1 in 2,500 term babies and is never normal. Biliary atresia causes 25 to 40% and single gene disorders about 25%. Acute liver failure in the first month is rarer. A Birmingham series covered 126 babies over 30 years. Infection and metabolic disease became more common as causes, and fewer cases had no answer. Survival with the baby’s own liver rose from 24% in the 1990s to 55% in the last decade.
+## T
+### Liver failure: causes to act on
+| Cause | Clue | First act |
+| Herpes, enterovirus | Fever, very high ALT | Aciclovir now |
+| Galactosaemia | On milk, E. coli sepsis | Stop galactose |
+| GALD | Ill at birth, low ALT, high iron | Exchange, immunoglobulin |
+| Tyrosinaemia | Clotting very poor, AFP high | Nitisinone |
+| Mitochondrial | Lactate, low tone, eyes | Avoid valproate |
+| Urea cycle | High ammonia | Stop protein, metabolic team |
+| HLH | Fever, low cells, spleen | Haematology |
+### Cholestasis: genes
+| Gene | Clue |
+| JAG1, NOTCH2 | Alagille: heart, face, spine |
+| SERPINA1 | Low alpha-1 antitrypsin |
+| ATP8B1, ABCB11 | Low or normal GGT |
+| ABCB4 | High GGT |
+| SLC25A13 | Citrin: amino acids odd |
+| NPC1, NPC2 | Large spleen |
+| CYP27A1, HSD3B7 | Bile acid defects: treatable |
+| CFTR | Meconium ileus, screening result |
+### Mitochondrial liver genes
+DGUOK, MPV17, POLG, TWNK and TRMU. TRMU stands out, as babies who survive the first months often recover fully.
+## H
+- Day of onset. Ill at birth suggests GALD or infection before birth.
+- Feeds: what milk, when did vomiting start?
+- Stool and urine colour. Ask for photographs.
+- Bleeding from cord, heel or gut. Was vitamin K given?
+- Mother: fever, rash, herpes, itching, HELLP or fatty liver in pregnancy.
+- Earlier miscarriages, stillbirths, hydrops or babies who died.
+- Related parents. Ancestry. Newborn screening result.
+## E
+| Look for | How | Suggests |
+| Stool | Pale or cream | Biliary atresia |
+| Liver, spleen | Size, firmness | Storage, infection |
+| Face, heart | Forehead, chin, murmur | Alagille |
+| Eyes | Cataract; ring; red reflex | Galactosaemia; Alagille |
+| Tone, eye movement | Floppy, roving eyes | Mitochondrial, NPC |
+| Skin | Blisters, bruises | Herpes, poor clotting |
+| Genitals | Small penis | Low pituitary function |
+## I
+### Within the hour for a sick baby
+Glucose, gas, lactate, ammonia, clotting, blood count, cultures, HSV PCR, ferritin, bilirubin split, liver enzymes, electrolytes.
+### Same day
+- Galactose-1-phosphate uridyltransferase (before any transfusion), amino acids, acylcarnitines, urine organic acids and succinylacetone.
+- AFP, cortisol, thyroid, alpha-1 antitrypsin level and type.
+- Ultrasound after a fast: gallbladder, blood flow.
+- Save DNA and plasma before blood products.
+### If GALD is likely
+MRI or a lip biopsy for iron outside the liver. High ferritin alone proves nothing.
+### NHS tests
+- R14: acutely unwell child with a likely monogenic cause.
+- R171: conjugated jaundice once infection and mixed causes are excluded.
+- R317: under 2 years with acute liver failure of unknown cause, or likely mitochondrial liver disease.
+- R98: when biochemistry points to a metabolic group.
+- R28 if there are malformations.
+## V
+| Picture | Think of |
+| Well baby of 4 weeks, yellow, cream stools | Biliary atresia |
+| Failure at birth, small baby, two past stillbirths | GALD |
+| Day 7, E. coli, on breast milk, cataract | Galactosaemia |
+| Day 8, ALT 6,000, fever | Herpes or enterovirus |
+| Week 6, bleeding, ALT near normal, AFP huge | Tyrosinaemia |
+| Failure, low tone, lactate 9, roving eyes | DGUOK |
+| Jaundice, murmur, butterfly vertebra | Alagille syndrome |
+| Failure with each fever | NBAS |
+| Jaundice, low glucose, small penis | Hypopituitarism |
+## X
+### Sum 1: GALD after one affected baby
+Without treatment, only 30% of pregnancies in 151 affected women gave a healthy baby. With immunoglobulin, 94% did. For every 100 treated pregnancies, that is about 64 more healthy babies. Past pregnancies were chosen because one went wrong, so the true gain is a little smaller.
+### Sum 2: metabolic cause
+Recessive: 1 in 4 for the next baby. With a new, unrelated partner and a carrier rate of 1 in 150: 1/2 × 1/150 × 1/2 = 1 in 600.
+### Sum 3: GALD with a new partner
+The risk follows the mother. It may stay high with a new father, so offer the same treatment.
+## D
+- Sepsis and shock.
+- Severe haemolysis; red cell membrane disease (SPTA1) can cause liver failure with fetal anaemia.
+- Heart failure or poor blood flow to the liver.
+- Vitamin K lack: clotting corrects after a dose.
+- Long intravenous feeding.
+- Breast milk jaundice: bilirubin is unconjugated, stools normal.
+## N
+Outcome depends on cause. In Birmingham, 18% of babies had a transplant. Survival after transplant was 100% for GALD but 25% for herpes. Kidney injury and the need for heart drugs marked those at most risk. Biliary atresia: many keep their own liver for years after a Kasai operation, but most need a transplant by adult life.
+## M
+- Call King’s, Birmingham or Leeds early. Transfer before collapse.
+- Vitamin K by vein. Plasma only for bleeding or procedures, because it hides the trend.
+- Glucose at a high rate. Aciclovir and antibiotics until results are back.
+- Galactose-free feeds until galactosaemia is excluded.
+- GALD: exchange transfusion, then immunoglobulin, without waiting for proof.
+- Nitisinone within hours for tyrosinaemia.
+- Avoid valproate, always.
+- Mitochondrial disease with brain signs: transplant does not help the brain. A joint decision with the family and the metabolic team.
+- Biliary atresia: Kasai operation, best before 60 days or earlier.
+- Fat-soluble vitamins and special milk in cholestasis.
+## G
+- These talks happen at the bedside, at night, with exhausted parents. Give one message at a time.
+- Say which tests are for today and which are for the future.
+- GALD: “This was not in your genes, and nothing that you did caused it. We can treat you next time.”
+- If the baby is dying, ask gently about DNA, skin and a post-mortem. The answer may protect later children.
+- See the family again at six weeks. Much will not have been heard.
+## P
+- Put a clear GALD alert in the mother’s notes. Immunoglobulin starts at 14 to 18 weeks; both start times worked equally well.
+- Metabolic cause known: prenatal test, or a birth plan with treatment from the first hours.
+- Itching in pregnancy with raised bile acids can point to ABCB4 or ABCB11 in the family.
+- HELLP or acute fatty liver: check the baby for LCHAD deficiency.
+## Q
+? What bilirubin test do you ask for at two weeks?
+= Total and conjugated (direct).
+? Which cause of liver failure is not inherited but recurs?
+= Gestational alloimmune liver disease.
+? Which drug must be avoided in unexplained liver failure?
+= Valproate, because of POLG.
+? Which mitochondrial gene can recover?
+= TRMU.
+? When do you send the galactosaemia enzyme test?
+= Before a blood transfusion.
+## W
+- Pale stools: phone a liver unit that day.
+- Bleeding or glucose under 2.6: emergency.
+- Ammonia over 150 in a sick newborn: metabolic emergency.
+- Never wait for a genome before treating.
+## S
+Children’s Liver Disease Foundation. Metabolic Support UK.
+## R
+- [Fawaz 2017: cholestasis guideline](https://doi.org/10.1097/MPG.0000000000001334)
+- [Kelgeri 2024: Birmingham series](https://doi.org/10.1016/j.jpeds.2024.114245)
+- [Whitington 2018: preventing GALD](https://doi.org/10.1159/000477616)
+- [Huang 2026: transplant for GALD](https://doi.org/10.1111/petr.70470)
+- [NICE CG98: newborn jaundice](https://www.nice.org.uk/guidance/cg98)
+
+
+@tyrosinaemia-type-1
+## K
+- FAH deficiency, recessive. Succinylacetone builds up and harms liver, kidney and nerve.
+- Every baby in England has been offered screening since October 2025. Older and foreign-born children have not been screened.
+- Clue in a sick baby: very poor clotting with nearly normal liver enzymes, and a huge AFP.
+- Succinylacetone in blood or urine makes the diagnosis.
+- Nitisinone works best in the first month: none of 70 babies treated by 28 days needed a transplant or died.
+- Treatment is for life, with diet and liver cancer checks.
+- Pain crises with weakness are nerve crises, like porphyria. They are an emergency.
+## B
+Tyrosine comes from protein. The last enzyme in its breakdown is fumarylacetoacetase (FAH). When it fails, toxic products harm the cells that make them, in the liver and kidney tubules. One product, succinylacetone, also blocks a step in making haem, and so causes attacks like acute porphyria. The disease affects about 1 in 100,000 worldwide and about seven babies a year in the UK. It is far more common in Quebec, through a founder variant, and in some communities where cousins marry.
+## T
+### Three tyrosinaemias
+| Type | Gene | Picture |
+| 1 | FAH | Liver, kidney, nerve |
+| 2 | TAT | Painful eyes, sore palms and soles |
+| 3 | HPD | Mild delay, or well |
+### How nitisinone works
+It blocks an earlier step (HPD). The toxins are no longer made, but tyrosine rises. In effect, type 1 is turned into type 3. That is why a low-protein diet is still needed.
+### When it presents without screening
+| Age | Picture |
+| Under 6 months | Liver failure, bleeding, sepsis |
+| 6 to 12 months | Large liver, poor growth, rickets |
+| Later | Rickets, cirrhosis, crises, cancer |
+## H
+- Screened? In which country, and when?
+- Bleeding, bruises, vomiting, swollen belly, poor growth.
+- Smell of boiled cabbage.
+- Bowed legs, late walking, fractures.
+- Spells of pain, irritability, arched back, weakness, fast pulse. Any stay on a ventilator?
+- Related parents. Infant deaths from “hepatitis” or “sepsis”. Family roots.
+- On treatment: missed doses, painful or watering eyes, school progress, mood.
+## E
+| Look for | How | Suggests |
+| Belly | Liver edge, lumps, fluid | Cirrhosis, cancer |
+| Skin | Bruises, jaundice (often slight) | Poor clotting |
+| Wrists, legs | Wide wrists, bowing | Rickets |
+| Blood pressure | Right cuff size | Nerve crisis |
+| Power, reflexes | Weak, absent | Nerve crisis |
+| Eyes on treatment | Red, light-shy | Tyrosine crystals |
+| Growth | Weight and height chart | Poor control |
+## I
+- Succinylacetone in blood spot or urine: the key test. Send before treatment, but do not wait.
+- Clotting, albumin, glucose, bilirubin, enzymes.
+- AFP: often tens of thousands. Follow the fall, not one value, as AFP is high in every newborn.
+- Amino acids: tyrosine, methionine and phenylalanine raised. Tyrosine can be normal early, and raised in any sick or preterm baby.
+- Phosphate, bicarbonate, urine glucose and amino acids: tubule leak.
+- Ultrasound, then MRI of the liver. Wrist X-ray.
+### Gene test
+- R98 once the biochemistry points to FAH. A rapid route exists when the result changes urgent care.
+- Finding both variants allows quick tests for siblings and pregnancies.
+- A mild rise in succinylacetone with a well baby can come from GSTZ1 deficiency, which seems harmless.
+### After a positive screen
+Same-day call from the metabolic team. Clotting and repeat succinylacetone. Start nitisinone on suspicion.
+## V
+| Picture | Think of |
+| Baby of 5 weeks, INR 4, ALT 60, AFP very high | Type 1 |
+| Toddler from abroad, rickets, large liver | Type 1 |
+| Child of 3, belly pain, limp weakness, high blood pressure | Nerve crisis |
+| Boy of 6 on nitisinone, stopped tablets, AFP rising | Liver cancer |
+| Sore eyes, thick painful soles, normal liver | Type 2 |
+| Preterm baby, tyrosine high, no succinylacetone | Passing immaturity |
+| On treatment, painful red eyes | Tyrosine too high |
+## X
+### Sum 1: next baby
+1 in 4. Start planning before birth so that treatment can begin in the first days.
+### Sum 2: affected adult, unrelated partner
+At 1 in 100,000, carriers are about 1 in 158. Risk to each child: 1/158 × 1/2 = 1 in 316.
+### Sum 3: healthy sister marries her first cousin
+She is a carrier with a chance of 2/3. One of her parents’ siblings is the cousin’s parent, so the cousin’s chance is 1/4. Risk: 2/3 × 1/4 × 1/4 = 1 in 24. Carrier testing of both answers this.
+### Sum 4: timing in Quebec
+Transplants were needed by 71% with no nitisinone, 26% who began after one month, and none who began before.
+## D
+- Other newborn liver failure: galactosaemia, GALD, herpes, mitochondrial disease.
+- Raised tyrosine from any liver disease, prematurity or vitamin C lack.
+- Fanconi syndrome: cystinosis, Fanconi-Bickel syndrome.
+- Acute porphyria, lead poisoning, Guillain-Barré syndrome for a nerve crisis.
+- Hepatoblastoma for a mass with high AFP.
+## N
+Without treatment, most children died before the age of 10. With early nitisinone, survival is over 90%, and the liver and kidneys stay healthy in most. In the European study of 315 people treated for a median of 11 years, 13% of those who began at 28 days or later died or had a transplant. Liver cancer risk stays for those who start late. Attention, memory and IQ are often lower than expected, for reasons that are not settled: high tyrosine, low phenylalanine or early illness.
+## M
+- Nitisinone by mouth, dosed by weight by the metabolic team. Succinylacetone should vanish.
+- Low-tyrosine, low-phenylalanine diet with special formula. Avoid phenylalanine falling too low.
+- Blood spots at home for tyrosine, phenylalanine and drug level.
+- AFP and liver imaging at set times for life. A rise after a fall is cancer until shown otherwise.
+- Eye pain or light sensitivity: same-week slit lamp and tyrosine level.
+- Rickets: phosphate, vitamin D, bicarbonate as needed.
+- Neuropsychology before school and later.
+- Transplant: liver failure not improving on nitisinone, or suspected cancer.
+### Nerve crisis
+Glucose by vein, nitisinone, pain relief that is safe in porphyria, control of blood pressure and sodium, and watching the breathing. Do not stop nitisinone in surgery or illness.
+## G
+- A screen-positive baby looks well. Parents may doubt the result. Show what early treatment has prevented.
+- “This is one of the few liver diseases of babies where a medicine started in week one changes everything.”
+- Diet is hard, above all in the teens. Missed treatment, even for weeks, can bring a crisis.
+- Offer urgent testing of older siblings, whatever their health.
+- Cousin marriage: give the numbers calmly and offer carrier tests to relatives.
+- Have interpreters and translated diet sheets ready.
+## P
+- Prenatal test by DNA if both variants are known.
+- No prenatal test: send blood and urine on day 1, begin treatment as advised, and tell the laboratory.
+- Women on nitisinone: few pregnancies are reported, including at least two healthy babies. Stopping is dangerous. Plan jointly before conception, with good tyrosine control.
+- Exposed babies need tyrosine checks.
+## Q
+? Which marker proves the diagnosis?
+= Succinylacetone.
+? Which enzyme does nitisinone block?
+= HPD (4-hydroxyphenylpyruvate dioxygenase).
+? Why is diet needed as well?
+= Nitisinone makes tyrosine rise, which harms the eyes and perhaps the brain.
+? When must treatment start for the best result?
+= Within the first month, ideally the first days.
+? What does a rising AFP on treatment mean?
+= Possible liver cancer, or missed treatment.
+## W
+- Bleeding baby with poor clotting: same-day liver and metabolic teams.
+- Severe pain with weakness: nerve crisis; admit.
+- Vomiting child who cannot keep nitisinone down: call the metabolic team.
+- Do not trust a normal tyrosine level to exclude it.
+## S
+Metabolic Support UK. Children’s Liver Disease Foundation.
+## R
+- [GeneReviews: tyrosinaemia type 1](https://www.ncbi.nlm.nih.gov/books/NBK1515/)
+- [Spiekerkoetter 2021: 15 years of nitisinone](https://doi.org/10.1016/S2213-8587%2821%2900092-9)
+- [Larochelle 2012: Quebec](https://doi.org/10.1016/j.ymgme.2012.05.022)
+- [Chinsky 2017: consensus](https://doi.org/10.1038/gim.2017.101)
+- [UK screening blog: launch in England](https://nationalscreening.blog.gov.uk/2025/10/14/tyrosinaemia-screening-implemented-in-england/)
+
+
+@creatine-deficiency-disorders
+## K
+- Three disorders leave the brain short of creatine: GAMT, GATM (AGAT) and SLC6A8 (the transporter).
+- Think of them in delay with little speech, seizures and autism, above all in boys.
+- Two cheap tests: urine creatine to creatinine ratio, and guanidinoacetate in urine or plasma.
+- GAMT and GATM can be treated. Early treatment can give normal development.
+- SLC6A8 is far more common, X-linked, and still has no good treatment.
+- Routine brain MRI looks normal. Ask for spectroscopy.
+- A metabolic clue can rescue a “variant of uncertain significance” in SLC6A8.
+## B
+Creatine stores energy for brain and muscle. The body makes it in two steps: GATM makes guanidinoacetate, and GAMT turns that into creatine. SLC6A8 then carries it into cells. Without it, the brain is short of quick energy. In GAMT disease, guanidinoacetate also builds up and is toxic, which explains the seizures and movement disorder. About 130 people with GAMT disease, 130 males with transporter disease and only 16 with GATM disease have been described. Many more are likely to be missed.
+## T
+### Side by side
+| Test or feature | GAMT / GATM | SLC6A8 |
+| Inheritance | Recessive | X-linked |
+| Guanidinoacetate | High / low | Normal |
+| Urine creatine ratio | Low or normal | High in males |
+| Seizures | Common / not reported | Common |
+| Movement disorder | About 30% / none | Less common |
+| Treatment | Good if early | Little effect |
+### Females with SLC6A8
+Urine ratio is often normal or only slightly high. Most are well or have mild learning difficulty. A few are as severe as males. Use a gene test, not the urine test, to find carriers.
+## H
+- First words, sentences, loss of skills. Understanding compared with speech.
+- Seizure types and response to drugs.
+- Jerky or twisting movements; unsteady walk.
+- Behaviour: overactive, self-injury, autism.
+- Constipation, vomiting, slow weight gain.
+- Diet: very high meat or fish intake raises urine creatine.
+- Creatine supplements in the household.
+- Family: learning disability in males through the mother; related parents.
+## E
+| Look for | How | Suggests |
+| Build | Thin, low muscle bulk | SLC6A8 |
+| Tone and power | Floppy; weak in older people | GATM: muscle weakness |
+| Movements | Watch at rest and reaching | GAMT |
+| Face | Long, flat midface | Subtle in SLC6A8 |
+| Speech | Few words, good understanding | All three |
+| Head size | Chart | Usually normal; small in some |
+| Pulse and ECG | QTc | SLC6A8 can lengthen QT |
+## I
+- Urine creatine, creatinine and guanidinoacetate, first; repeat if abnormal, on a normal diet.
+- Plasma guanidinoacetate and creatine. Low plasma creatinine is a hint.
+- Brain MR spectroscopy: the creatine peak is missing or very low.
+- EEG if there are seizures. ECG in SLC6A8.
+- CK in GATM disease.
+### Genetic tests
+- R27 for moderate or worse delay with features that point to a single gene cause.
+- R98 when guanidinoacetate or the creatine ratio points to one gene.
+- R14 is not usual, as babies are seldom acutely ill.
+- SLC6A8 has a near copy on chromosome 16. Ask how the laboratory avoids false calls.
+### Reading an uncertain variant
+Male with an SLC6A8 missense variant: a clearly high urine ratio on two samples and a missing creatine peak are strong evidence that the variant matters. A normal ratio in a male makes disease unlikely.
+## V
+| Picture | Think of |
+| Boy of 4, few words, seizures, urine ratio high | SLC6A8 |
+| Girl of 2, seizures, dystonia, guanidinoacetate high | GAMT |
+| Two siblings, delay, weak muscles, guanidinoacetate low | GATM |
+| Toddler on a carnivore diet, ratio slightly high | Diet; repeat |
+| Boy, delay, high ratio, on creatine powder | Supplement |
+| Child with high arginine, stiff legs, high guanidinoacetate | Arginase deficiency |
+| Woman with mild learning difficulty, two affected sons | SLC6A8 carrier |
+## X
+### Sum 1: mother of one affected boy
+About a third of affected males have a new variant. So before testing, the chance that she carries it is about 2 in 3. Risk to the next son: 2/3 × 1/2 = 1 in 3.
+### Sum 2: her sister, no tests yet
+Assume that the mother’s variant came from the grandmother. Sister a carrier: 2/3 × 1/2 = 1 in 3. Her son affected: 1/3 × 1/2 = 1 in 6. This is an upper figure, as the mother’s own variant could be new.
+### Sum 3: mother tests negative
+Risk falls to a low figure, but not to zero, as she may have the variant in some egg cells. Offer prenatal testing.
+### Sum 4: GAMT sibling
+1 in 4. In 48 people with GAMT disease, the four treated before nine months had normal or almost normal development. That is why every newborn sibling is tested at birth.
+## D
+- Fragile X, Angelman and MECP2 disorders.
+- GLUT1 deficiency: another treatable cause of seizures and movement disorder.
+- Autism without a metabolic cause.
+- Urea cycle disease: arginase deficiency raises guanidinoacetate.
+- Mitochondrial disease; brain creatine can also be low.
+- Low creatinine from low muscle mass.
+## N
+- GAMT, late treatment: symptoms improve or hold, but learning disability remains. In 22 treated people, 11 became seizure free and 1 reached normal development.
+- GATM: few people known; muscle and learning improve with creatine, best if early.
+- SLC6A8: moderate to severe disability in most adult males. Almost a third speak in sentences. Life span data are sparse.
+## M
+- GAMT: creatine by mouth, high-dose ornithine, and a diet low in arginine or protein. Benzoate in some.
+- GATM: creatine alone.
+- SLC6A8: a trial of creatine with arginine and glycine is reasonable, with set goals and a stop date. Many show no gain. Trials of new drugs are running; send families to the charity registry.
+- Repeat spectroscopy to show that brain creatine is rising.
+- Kidney function yearly on creatine. Blood creatinine reads high on treatment, so use another marker such as cystatin C.
+- Seizures: usual drugs. Avoid valproate until mitochondrial disease is excluded.
+- Speech therapy with signs and devices. Bowel care. Behaviour support.
+- SLC6A8: ECG, and care with drugs that lengthen the QT.
+## G
+- “The brain is short of its quick energy store. For two of the three types we can refill it.”
+- A late GAMT diagnosis brings grief: “Could this have been found sooner?” Be honest. It is not part of UK newborn screening.
+- Some parts of the United States do screen. New York tested 263,739 babies in the first year and found none, so numbers are small.
+- SLC6A8: mothers may feel guilt. Explain that no choice of theirs caused it.
+- Females who carry it deserve their own assessment if school was hard.
+- Shop creatine is not the same as a treatment plan. Ask what is being given.
+## P
+- GAMT or GATM: prenatal test, or guanidinoacetate and gene test at birth with treatment ready.
+- Guanidinoacetate can be normal in the first days in cord blood, so repeat it and rely on the gene test.
+- SLC6A8: 1 in 2 sons of a carrier are affected. Prenatal and embryo testing are possible. A girl who carries it cannot be predicted well.
+- Women with treated GAMT or GATM: very few pregnancies; joint metabolic care.
+## Q
+? Which urine result suggests SLC6A8 disease in a boy?
+= A high creatine to creatinine ratio.
+? Which disorder has high guanidinoacetate?
+= GAMT deficiency.
+? What is added to creatine for GAMT?
+= Ornithine and a low arginine diet.
+? What share of males with SLC6A8 disease have a new variant?
+= About a third.
+? What does brain spectroscopy show?
+= A very small or missing creatine peak.
+## W
+- A treatable cause of delay must not wait for a genome: send the urine at the first visit.
+- Prolonged seizure: emergency care.
+- New sibling of a child with GAMT disease: test on day 1.
+- Fainting in SLC6A8: ECG that day.
+## S
+Association for Creatine Deficiencies. Unique. Metabolic Support UK.
+## R
+- [GeneReviews: creatine deficiency](https://www.ncbi.nlm.nih.gov/books/NBK3794/)
+- [Stockler-Ipsiroglu 2014: 48 people with GAMT](https://doi.org/10.1016/j.ymgme.2013.10.018)
+- [Khaikin 2018: treatment registry](https://doi.org/10.1016/j.ejpn.2018.02.007)
+- [van de Kamp 2013: 101 males](https://doi.org/10.1136/jmedgenet-2013-101658)
+- [Wojcik 2022: New York screening](https://doi.org/10.1016/j.ymgme.2022.01.101)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
