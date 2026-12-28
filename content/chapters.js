@@ -2251,7 +2251,7 @@ H Low tone, late walking, few words, sudden falls when startled, spine curve, he
 E Soft, fleshy, tapering fingers with loose joints, wide-set down-slanting eyes, thick everted lips, prominent brows, coarse face with age, pectus and spinal curve.
 I R27. • Hand X-ray: tufted end bones. • Echocardiogram, hearing, spine X-ray, eyes. • Family studies.
 D ATRX syndrome, Williams syndrome, FG syndrome, mucopolysaccharidosis and fragile X syndrome.
-N Learning disability is severe in most males; females range from normal to moderate. Drop attacks start at about 5 to 10 and affect about 20%. Heart valve disease and cardiomyopathy affect about 15%. Spine curvature can restrict breathing. Life span is reduced in some males.
+N Learning disability is severe in most males; females range from normal to moderate. Drop attacks start at about 5 to 10 and affect about 20%. Heart valve disease and cardiomyopathy affect about 15%. Spine curvature can restrict breathing. Life span is reduced in some males. Carers of 45% report lost skills, often in the teens (2026).
 M Prevent startle; clonazepam or valproate may help drop attacks. • Wheelchair or helmet for safety. • Spine review yearly. • Echocardiogram at diagnosis and every 5 to 10 years. • Hearing, dental and sleep care.
 G X-linked. About 70 to 80% are new. Carrier mother: sons 1 in 2 affected, daughters 1 in 2 carry it and may be mildly affected. Test the mother and allow for germline mosaicism.
 P Prenatal testing by known variant after fetal sexing. PGT is available.
@@ -2261,7 +2261,7 @@ S Coffin-Lowry Syndrome Foundation, Unique.
 B ATRX at Xq21.1 remodels chromatin at repeats and alpha-globin genes. Reduced alpha-globin gives HbH inclusions. Prevalence is about 1 in 30,000 to 40,000 males.
 H Low tone, feeding, vomiting, drooling, constipation, episodes of distress, seizures, absent speech. • Males with learning disability on the mother’s side.
 E Flat midface, wide-set eyes, small triangular nose, tented upper lip, open mouth, everted lower lip, gaps between front teeth, small head, and genital anomaly from hypospadias to female-appearing.
-I Stain for HbH inclusions (in about 85%, may be sparse). • Mean cell volume may be normal. • R27 and methylation signature (R431). • Kidney scan, echocardiogram and karyotype if genitals are unclear.
+I Stain for HbH inclusions (about 85% in older reports, but only 30% in a 2025 Dutch group). A normal film does not rule it out. • Mean cell volume may be normal. • R27 and methylation signature (R431). • Kidney scan, echocardiogram and karyotype if genitals are unclear.
 D Alpha thalassaemia with 16p deletion (ATR-16), Coffin-Lowry, Angelman, MECP2 duplication and Smith-Lemli-Opitz syndromes.
 N Learning disability is severe to profound. Many walk late and few speak. Infant deaths follow aspiration or infection. Reflux, bowel twist and swallowing problems are serious. Seizures affect about a third.
 M Treat reflux and constipation actively. • Urgent review for green vomiting or distended belly. • Manage drooling. • Remove dysgenetic gonads where at risk. • Communication support. • Avoid iron unless deficient.
@@ -2276,7 +2276,7 @@ E W index over 1.95 (inner corners displaced) in type 1. Brilliant blue or two-c
 I R67 or R236. • Audiogram. • CT or MRI of the inner ear (SOX10: absent or enlarged canals). • Rectal biopsy if bowel symptoms. • Neurology if type 4 with neuropathy (PCWH).
 D Piebaldism (KIT: no deafness), albinism, Tietz syndrome, vitiligo, isolated blue eyes with deafness by chance, and Hirschsprung disease alone.
 N Hearing loss is present from birth and mostly stable: about 60% in type 1 and 80 to 90% in type 2. Learning is normal, except in some SOX10 disease. Type 4 adds bowel disease.
-M Hearing aids or cochlear implant, with good results. • Bowel surgery in type 4. • Sun protection for pale skin. • SOX10: smell and puberty checks.
+M Hearing aids or cochlear implant, with good results. • Balance tests, as problems are common (64% in 2025). • Bowel surgery in type 4. • Sun protection for pale skin. • SOX10: smell and puberty checks.
 G Autosomal dominant, 1 in 2, with nearly full penetrance but variable hearing. EDNRB and EDN3 can be recessive. Two PAX3 variants cause severe type 3. New SOX10 variants are common, with some mosaicism.
 P PAX3: small rise in spina bifida, so discuss high-dose folic acid and a detailed scan. Deafness cannot be predicted from the variant.
 S National Deaf Children’s Society.
@@ -2287,7 +2287,7 @@ H Seizures (absences), speech, autism, aggression, mental illness. • Relatives
 E Usually normal for 15q13.3. 15q24: high front hairline, wide brows, wide-set eyes, long smooth philtrum, and genital or hand anomalies.
 I Microarray (R28). • Test both parents. • EEG for staring spells. • R27 if severity is more than expected, or if two copies are deleted.
 D Other neurosusceptibility changes, SLC2A1 or GABRA1 epilepsy, fragile X syndrome.
-N 15q13.3: estimated penetrance about 80% for any problem in clinical series, lower in populations. Learning disability in about half, seizures in about a quarter, schizophrenia in about 10%. Two-copy deletion: severe epileptic encephalopathy with visual loss. 15q24: moderate disability.
+N 15q13.3: about 80% of published carriers have some diagnosis, but a 2026 estimate for intellectual disability alone is 22%. For 15q11.2 deletion it is 1.3%. Learning disability in about half, seizures in about a quarter, schizophrenia in about 10%. Two-copy deletion: severe epileptic encephalopathy with visual loss. 15q24: moderate disability.
 M Treat seizures. • Development, autism and mental health support. • 15q24: heart, genital, hearing and growth checks. • No action for 15q11.2 beyond the child’s own needs.
 G 15q13.3: 1 in 2 to inherit, usually from a parent who is well or mildly affected. Outcome cannot be predicted. 15q24: usually new. Keep looking for a second cause.
 P Laboratories in the UK do not usually report 15q11.2 BP1 to BP2 changes before birth. For 15q13.3, explain the wide range.
@@ -2301,24 +2301,24 @@ I Microarray (R28). • Test parents. • EEG if seizures. • Spine X-ray if cu
 D Fragile X syndrome, PTEN disease with large head, other microdeletions, and FOXP2 speech disorder.
 N Deletion: speech and motor planning problems in most, average IQ about 25 points below relatives, autism in about 20 to 25%, seizures in 20 to 25%, and obesity in over half of adults. Duplication: ADHD, low weight, small head, wider range of outcome, and schizophrenia risk raised about 8 to 10 times.
 M Early speech therapy. • Healthy eating from childhood in deletion. • Seizure treatment; carbamazepine for PRRT2-type movement attacks. • Autism, ADHD and mental health support. • Spine review.
-G Deletion: about 80% new or more. Duplication: usually inherited. 1 in 2 to pass on. Compare the child with the family’s own background, since the change shifts ability down from there.
+G Deletion: about 93% new. Duplication: usually inherited. 1 in 2 to pass on. Compare the child with the family’s own background, since the change shifts ability down from there.
 P Often found by chance. Discuss range of outcomes without ranking worst first.
 S Unique, Simons Searchlight.
 
 @22q11-2-duplication
-B The same repeats that cause the 22q11.2 deletion can duplicate the region. It is found in about 1 in 700 to 850 people, so it is commoner than the deletion. Most carriers are never diagnosed.
+B The same repeats that cause the 22q11.2 deletion can duplicate the region. It is found in about 1 in 700 to 1,200 people, so it is commoner than the deletion. Most carriers are never diagnosed.
 H Development, speech, autism, attention, feeding, hearing, seizures. • Whether each parent carries it and how they did at school.
 E Often normal. Look for palate problems, wide-set eyes, low tone, slow growth and heart murmur.
 I Microarray (R28). • Parental testing. • Echocardiogram at diagnosis in children with signs. • Palate, hearing and eye review. • Look for a second genetic cause (R27) if disability is marked.
 D 22q11.2 deletion, cat eye syndrome (extra 22 marker with coloboma), other neurosusceptibility changes and autism of other cause.
-N Ranges from no effect to learning disability. Autism is found in about 15 to 25% of those in clinics. Heart defects affect about 15%. Schizophrenia risk seems lower than average, unlike the deletion.
+N Ranges from no effect to learning disability. A 2026 estimate puts the added chance of intellectual disability at 4%. Autism is found in about 15 to 25% of those in clinics. Heart defects affect about 15%. Schizophrenia risk seems lower than average, unlike the deletion.
 M Guided by findings. • Speech, learning and autism support. • Heart and palate care where needed. • No routine calcium or immune screening.
 G About 70% are inherited, often from a well parent. 1 in 2 to pass on. Testing healthy siblings is not usually helpful.
-P An uncertain finding before birth. Many UK laboratories have a reporting policy: check it. Offer a detailed heart scan if reported.
+P An uncertain finding before birth. UK guidance (BSGM, 2026) advises against reporting it as a chance finding. Check local policy. Offer a detailed heart scan if reported.
 S Unique, Max Appeal.
 
 @simpson-golabi-behmel-syndrome
-B GPC3 at Xq26 restrains growth signals at the cell surface. About 40 to 70% have a GPC3 variant or deletion. OFD1 was linked to a lethal form (type 2). A few hundred families are known.
+B GPC3 at Xq26 restrains growth signals at the cell surface. GPC3 variants explain most typical cases, and about 4 in 10 are deletions or duplications. OFD1 was linked to a lethal form (type 2). A few hundred families are known.
 H Excess fluid, large birthweight, low glucose, feeding and breathing. • Male relatives with large size or infant deaths.
 E Coarse face, wide-set eyes, large mouth and tongue, central groove of lower lip, extra nipples, extra digits, broad thumbs, pectus, hernias, large liver and heart murmur.
 I GPC3 sequencing with copy number (R27, or R50 with overgrowth). • Glucose for the first days. • Echocardiogram, ECG, kidney scan and spine X-ray. • Hearing and eyes.

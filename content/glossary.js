@@ -389,6 +389,18 @@ Howell-Jolly bodies = small dots in red blood cells. They show that the spleen i
 suction rectal biopsy = a tiny sample from the lining of the rectum, used to look for missing bowel nerves.
 selfish selection = when a variant helps sperm-forming cells to multiply, so it becomes commoner in the sperm of older men.
 astrocyte; astrocytes = star-shaped support cells in the brain that help nerve cells to work.
+neutropenia = too few neutrophils, the white cells that fight bacteria. Fever then needs same-day review.
+HbH; HbH inclusions; HbH inclusion = haemoglobin made of four beta chains. It shows as dots in red cells when alpha-globin is short.
+melanocyte; melanocytes = a cell that makes pigment. The inner ear also needs these cells to work.
+heterochromia = eyes of two different colours, or two colours in one eye.
+W index = a number from three eye measurements. Over 1.95 means that the inner eye corners are set apart.
+hyperekplexia = a disorder with an exaggerated startle and stiffness, from birth.
+macula = the centre of the retina, used for sharp sight and reading.
+low-copy repeats; low-copy repeat = near-identical blocks of DNA. They can pair wrongly and cause a deletion or duplication.
+glypican-3 = the protein made by GPC3. It holds back growth signals at the cell surface.
+hepatoblastoma = a rare liver cancer of early childhood. Blood AFP is usually high.
+semicircular canals; semicircular canal = three small tubes in the inner ear that sense turning of the head.
+neurosusceptibility = a raised chance of learning, behaviour or mental health problems, with many carriers staying well.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

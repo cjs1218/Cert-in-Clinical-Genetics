@@ -11668,4 +11668,1188 @@ Mowat-Wilson Syndrome Foundation, Unique, Bowel Research UK, Contact, Epilepsy A
 - [Collins 2026: RET pattern](https://doi.org/10.1155/humu/1822472)
 - [Cheng 2025: bowel surgery outcome](https://doi.org/10.1016/j.jpedsurg.2025.162217)
 - [Ivanovski 2020: growth charts](https://doi.org/10.1186/s13023-020-01418-4)
+
+@cohen-syndrome
+## K
+- Two faulty copies of VPS13B at 8q22.2.
+- Think of a floppy baby, then a cheerful child with short sight, falls, mouth ulcers and a low neutrophil count.
+- The face becomes clear in later childhood. Visible front teeth are a strong clue.
+- Neutrophils can be normal on one day. Repeat the count.
+- Copy number changes are common. If only one variant is found, keep looking.
+- Sight is the main long-term worry. Night blindness starts at about 7.
+## B
+Rare: fewer than about 1,000 people are described. It is found in all populations. It is commoner where one ancestor’s variant is shared, or where parents are related.
+## T
+| Group | What is known |
+| Finland | One 2-base deletion, c.3348_3349del, makes up about 75% of variants |
+| Old Order Amish | A founder form exists |
+| Mediterranean | Shared deletion of exons 6 to 16 |
+| Other groups | Many private variants, mostly loss-of-function |
+### Biology
+VPS13B is a very large protein. It acts as a bridge that moves fats between membranes near the Golgi, the cell’s sorting office. Without it the Golgi breaks up, and proteins get the wrong sugars. Work from 2024 to 2026 also shows harm to mitochondria and lysosomes. This may explain why so many tissues are affected.
+## H
+- Low tone, poor feeding, weak or high cry, slow weight gain.
+- Late sitting and walking. Trips and falls.
+- Mouth ulcers, sore gums, skin or ear infections.
+- Glasses: from what age? Trouble in the dark?
+- Weight: thin first, then a round trunk from the teens.
+- Mood: friendly, sociable.
+- Puberty: often late.
+- Related parents, or a shared home village.
+## E
+| Look at | Find |
+| Hair and brows | Thick hair, low hairline, full brows, long lashes |
+| Eyes | Wave-shaped, slanting down; droopy lids |
+| Nose | High, prominent root and bulbous tip |
+| Mouth | Short groove; upper lip does not cover the front teeth |
+| Head | Small, mostly after birth |
+| Hands and feet | Narrow, slim fingers, gap at the first toe |
+| Body | Slim limbs with fat on the trunk; loose joints |
+| Spine | Curve |
+How to check the mouth sign: ask the person to rest with the lips relaxed. The upper central teeth stay in view, because the groove above the lip is short. Ask for a smile afterwards.
+## I
+- R27. Use R32 when retinal disease is the main problem.
+- Ask whether copy number was tested. Array (R28) can find larger deletions and duplications.
+- Blood count with neutrophils, on several days.
+- Eye review: refraction, retinal photographs, OCT and an electroretinogram.
+- Glucose, HbA1c and lipids from the teens.
+- Echocardiogram once; mild valve changes are reported.
+- Parents: confirm that the two variants are on different copies.
+### If one variant is found
+In older studies, 18% of people with the condition had only one variant found and 12% had none. Copy number changes made up 42% of variants in one series. So ask for copy number and then for genome or RNA work.
+## V
+### Neutropenia (2026 review)
+Of 293 published people, 77% had low neutrophils.
+| Group in the review | Low neutrophils |
+| White European | 91% |
+| Arab | 59% |
+| Asian | 47% |
+Serious infections were few. Mouth problems were common. Some had immune system overactivity, such as autoimmune disease. So a normal count does not rule out the condition, above all outside Europe.
+### Swelling at the centre of the retina (2021)
+Eight of 10 people had cysts in the macula, the youngest at 4 years. Carbonic anhydrase inhibitor drugs did not clearly help. Some improved with time as light cells were lost. An OCT scan finds this early.
+### Wider reports
+Early diabetes is described in single cases. This supports checking glucose, but does not give a risk figure.
+## X
+| Feature | How often, about |
+| Learning disability | Nearly all; mild to severe |
+| Neutropenia | 77% in published cases |
+| Retinal disease | Most by the teens |
+| Short stature | 65% |
+| Late puberty | 74% |
+| Obesity | 60% |
+| Mouth ulcers or gum disease | Over 65% |
+The last four figures come from one patient registry, and may differ elsewhere.
+### Worked example: one variant found
+A child has the typical picture. Sequencing finds one harmful VPS13B variant. Is it chance?
+- Say 1 in 300 healthy people carry a harmful variant.
+- In true cases, the test finds only one variant in about 18%.
+- 0.18 ÷ 0.0033 = 54. One variant is about 54 times more likely in a true case than by chance.
+- So with a good clinical fit, one variant is strong support. Look hard for the second.
+### Recurrence
+| Relative | Chance |
+| Next child of the same parents | 1 in 4 |
+| Well brother or sister is a carrier | 2 in 3 |
+| Child of an affected person | Low, unless the partner is a carrier or related |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-prader-willi-syndrome">Prader-Willi</a> | Strong hunger; sight normal |
+| <a href="#ref-bardet-biedl-syndrome">Bardet-Biedl</a> | Extra digits, kidneys |
+| Alström | Light sensitivity as a baby, deafness, heart muscle |
+| Mirhosseini-Holmes-Walton | Now known to be the same condition |
+| Cyclic or congenital neutropenia | Normal development |
+| <a href="#ref-angelman-syndrome">Angelman</a> | Fits, ataxia |
+| Mitochondrial disease | Loss of skills, high lactate |
+| Usher syndrome | Deaf, normal learning |
+## N
+| Age | What to expect |
+| Baby | Floppy, feeding slowly |
+| 2 to 7 | Late walking; short sight from about 4 to 5 |
+| 7 to teens | Night blindness, narrow visual field, mouth ulcers |
+| Teens | Trunk fat, late puberty |
+| 30s and later | Severe sight loss in many; diabetes and gum disease |
+Learning disability is stable. If skills drop, look for sight loss, low mood, pain or illness. Life span is thought to be near normal, but adult data are few.
+## M
+| Need | Plan |
+| Eyes | Yearly review; glasses early; low vision and mobility support |
+| Neutropenia | Haematology advice; fever plan; G-CSF for serious or repeated infections |
+| Teeth and gums | Frequent dental care from the first teeth |
+| Tone | Physiotherapy, occupational therapy |
+| Speech | Therapy early |
+| Weight | Healthy pattern before the teens |
+| Glucose and lipids | Yearly from the teens is reasonable |
+| Puberty | Refer if late |
+| Sight and learning | Tell school. Register as sight impaired when criteria are met |
+| Anaesthetic | Small mouth opening and floppy airway: warn the team |
+## G
+- “Both copies of a gene that helps cells to sort and send proteins are not working.”
+- Speak about sight early, with hope and with practical help. Families often remember how this was told.
+- In communities with a founder variant, discuss carrier testing kindly and without blame.
+- Offer testing to a brother or sister with delay or sight trouble. Do not test well children just for carrier status.
+- A named eye clinic and one care plan help most.
+## P
+- No reliable scan signs. Small head may appear late.
+- Two known variants: CVS, amniocentesis or PGT.
+- If only one variant is known, linkage may help. Talk to the laboratory before pregnancy.
+## Q
+? Which simple blood test supports the diagnosis?
+= A neutrophil count, repeated on several days.
+? Which mouth sign is typical?
+= Front teeth that show when the lips are relaxed.
+? Why must copy number be tested?
+= Deletions and duplications are common in VPS13B.
+? What eye problem comes first?
+= Short sight, then night blindness.
+? A well brother asks for his carrier chance. What is it?
+= 2 in 3.
+## W
+- Fever with low neutrophils: same-day medical review.
+- Sudden drop in sight: urgent eye review.
+- Thirst, passing more urine and tiredness: check glucose the same day.
+## S
+Unique, RNIB, Retina UK, Contact, Cohen Syndrome Association.
+## R
+- [GeneReviews: Cohen syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1482/)
+- [Rotulo 2026: neutropenia review](https://doi.org/10.1016/j.pedneo.2025.08.010)
+- [Gabrielle 2021: macular cysts](https://doi.org/10.1038/s41598-021-95743-8)
+- [Ugur 2024: where VPS13B works](https://doi.org/10.1083/jcb.202311189)
+
+@coffin-lowry-syndrome
+## K
+- X-linked. Loss of RPS6KA3 at Xp22.12.
+- Feel the hands: soft, fleshy and tapering. This sign is there from early life, in males and many females.
+- Sudden falls when startled are typical. The person stays awake.
+- Look after the spine and heart. They affect life span.
+- Lost skills in the teens are reported by almost half of carers (2026). Look for a cause.
+- Always examine the mother’s hands and offer her a test.
+## B
+About 1 in 50,000 to 100,000. Females are under-diagnosed because signs can be mild.
+## T
+| Variant | Seen with |
+| Stop, frameshift, splice | Classic picture in males |
+| Frameshift | More startle falls and fits (2026 review) |
+| Splice | Spasticity and heart muscle disease in a few |
+| Some missense or in-frame | Milder learning disability, few body signs |
+### Biology
+RPS6KA3 makes RSK2, an enzyme at the end of the RAS-MAPK pathway. It passes growth signals to the nucleus, and helps memory and bone cells to work. Here the signal is too weak. In <a href="#ref-noonan-syndrome">Noonan syndrome</a> and its relatives, it is too strong.
+## H
+- Low tone, late walking, late speech.
+- Falls: what set them off? A noise, a touch, a joke?
+- Awake during the fall? How long?
+- Hearing, sight, teeth lost early.
+- Breathlessness, sleep and snoring.
+- Back pain, change in walking or bladder.
+- Skills lost, mood changes.
+- Mother and her relatives: school, hands, short height, mental health.
+## E
+| Look at | Find |
+| Hands | Large, soft, wide at the base, thin at the tips; short fingers; extra crease on the outer palm |
+| Eyes | Wide-set, slanting down |
+| Brows | Heavy ridge |
+| Nose | Wide, thick nostrils |
+| Mouth | Large, thick turned-out lips; wide gaps between teeth; deep groove in the tongue |
+| Chest and back | Pectus, kyphosis, scoliosis |
+| Heart | Murmur of mitral, tricuspid or aortic valve |
+| Growth | Short, small head |
+How to check the hands: hold the person’s relaxed hand in yours. It feels like a soft cushion. The fingers bend back easily and narrow from base to tip. Compare with the mother’s hand.
+The baby’s face may be only slightly unusual. It becomes heavier through childhood.
+## I
+- R27. If one male in the family is known, use targeted testing (R240).
+- No variant but a strong fit: ask for copy number and RNA studies.
+- Hand X-ray: tufted, drumstick-like end bones.
+- Spine X-ray. MRI if walking changes: ligaments near the cord can thicken with calcium.
+- ECG and echocardiogram.
+- Hearing, eyes, dental X-ray.
+- EEG with video if falls or fits are unclear. A startle fall has no epileptic discharge.
+- Sleep study if snoring.
+## V
+### Loss of skills (2026)
+Carers of 93 people filled in a survey. 45% reported that skills had been lost.
+| Area | Of those who lost skills |
+| Language | 100% |
+| Thinking | 76% |
+| Mood or psychiatric change | 67% |
+| Movement | 55% |
+The median age was 15 years. Infection and hormone changes were common triggers. A few carers felt that immune treatment had helped. This is not proof. People with problems are also more likely to answer a survey.
+### What published cases show (2026)
+A review of 72 published people included 50 males and 22 females. Startle falls were seen in 12.5%, fits in 15% and a curved spine in 33%. These are lower than clinic figures, since old case reports often leave signs out.
+### Anaesthetic risk
+Case reports describe a hard airway, and one collapse during spine surgery in a person with a heart out of place. Plan early with heart and airway experts.
+## X
+| Feature | Males | Females |
+| Learning disability | Severe in most | None to moderate |
+| Curved spine | At least 47% | 32% |
+| Heart disease | 14% | 5% |
+| Hearing loss | 16% | 5% |
+| Death reported | 13.5% | 4.5% |
+Startle falls affect about 20%, and start at a mean of 8.6 years. In reported deaths, the mean age was 20.5 years. Severe cases are more likely to be published.
+### Worked example: is the mother a carrier?
+A boy is the first affected person in the family. About 70 to 80% have no family history. Take a two in three chance that his mother carries the variant before testing. This is the classic figure for an X-linked condition that males do not pass on.
+- She also has two healthy sons. If she is a carrier, the chance of this is ½ × ½ = ¼.
+- Carrier: 2/3 × 1/4 = 2/12. Not a carrier: 1/3 × 1 = 4/12.
+- Chance that she is a carrier = 2 ÷ (2 + 4) = 1/3.
+A test of the mother replaces this sum. A clear blood test leaves a small risk from mosaic eggs.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-atrx-syndrome">ATRX syndrome</a> | HbH cells, genital changes |
+| <a href="#ref-fragile-x-syndrome">Fragile X</a> | Long face, large testicles |
+| <a href="#ref-williams-syndrome">Williams</a> | Chatty, aortic narrowing |
+| Mucopolysaccharidosis | Stiff hands, large organs |
+| FG syndrome (MED12) | Constipation, broad thumbs, large head |
+| Startle disease (hyperekplexia) | Stiff baby, normal learning |
+| Cataplexy | Sleepiness; set off by laughter |
+| Atonic seizures | EEG change |
+## N
+- Preschool: low tone and delay.
+- School age: startle falls begin, and spine curve grows.
+- Teens: falls may get worse. A wheelchair may be needed for safety. Skills can be lost.
+- Adults: heart valve disease, breathing trouble from the spine, tooth loss, stiff legs.
+- Females: learning problems, depression or psychosis in some, and spine curve.
+## M
+| Need | Plan |
+| Startle falls | Warn before touch or noise; seat belt; helmet. Clonazepam, valproate or an SSRI may be tried, often with little effect |
+| Heart | Check yearly; echo by 10, then every 5 to 10 years |
+| Spine | Every visit to adult life; early surgery review |
+| Breathing | Sleep study; lung function if curved |
+| Hearing, teeth, eyes | Regular checks |
+| Cord pressure | New weakness, falls or bladder change: urgent MRI |
+| Lost skills | Thyroid, infection, pain, sleep, EEG, MRI, mood, medicines |
+| Behaviour | Find the cause first; risperidone only with a specialist |
+| Women | Ask about mood and offer support |
+| Valproate | Follow current UK safety rules |
+## G
+- “The gene is on the X chromosome. Boys have one copy, so they are affected more.”
+- Carrier mother: each son 1 in 2 affected. Each daughter 1 in 2 carries it and may have signs.
+- An affected man’s daughters would all inherit it, and none of his sons.
+- Tell women that carriers can have learning or mood problems. Ask how she is, not only whether she carries it.
+- Clear mother: a small risk remains, so offer prenatal testing.
+## P
+- No specific scan pattern.
+- Fetal sexing from maternal blood (NIPD), then CVS in a male, or in both sexes if the couple wish.
+- Outcome in a female cannot be predicted.
+- PGT for couples who qualify.
+## Q
+? What do the hands feel like?
+= Soft, fleshy and tapering, with loose joints.
+? Is the person awake during a startle fall?
+= Yes.
+? Which gene and pathway?
+= RPS6KA3, at the end of the RAS-MAPK pathway.
+? How often do carers report lost skills?
+= In 45% in a 2026 survey.
+? By what age should the echocardiogram be done?
+= By 10, then every 5 to 10 years.
+## W
+- New leg weakness or bladder change: same-day spine assessment.
+- Breathlessness or fainting: urgent heart review.
+- Falls with injury: review drugs, helmet and seating.
+- Rapid loss of skills: urgent assessment.
+## S
+Coffin-Lowry Syndrome Foundation, Unique, Contact, Scoliosis Support and Research.
+## R
+- [GeneReviews: RPS6KA3-related intellectual disability](https://www.ncbi.nlm.nih.gov/books/NBK1346/)
+- [Kazerooni 2026: loss of skills](https://doi.org/10.1186/s11689-026-09739-4)
+- [Maity 2026: review of published cases](https://doi.org/10.3389/fgene.2025.1715229)
+- [Ghose 2024: airway care, one case](https://doi.org/10.1186/s12871-024-02667-7)
+
+@atrx-syndrome
+## K
+- X-linked. Changes in ATRX at Xq21.1 affect males. Carrier women are nearly always well.
+- Think of severe delay, low tone, few words, reflux, and genital changes in a boy.
+- HbH inclusions help, but a normal blood film does not rule it out.
+- Bowel problems can kill. Green vomiting or a swollen belly is an emergency.
+- Methylation testing helps with uncertain variants.
+- Inherited ATRX disease is different from ATRX changes found only in a tumour.
+## B
+Often quoted at 1 in 30,000 to 40,000 males, though this is an estimate. It is likely to be missed when anaemia is absent.
+## T
+| Place in ATRX | Linked with |
+| ADD domain (N-terminal), about half of variants | More severe learning and genital problems |
+| Helicase domain, about a third | Often milder genital signs |
+| Early stop, p.Arg37Ter | Milder; protein made from a later start |
+| Full loss of ATRX | Thought not to survive |
+### Biology
+ATRX opens up chromatin at repeats. It places histone H3.3 there with its partner DAXX. The alpha-globin genes sit close to such repeats. When ATRX is weak, less alpha-globin is made. Extra beta chains form HbH (four beta chains), which shows as golf-ball dots in red cells.
+Many genes are read a little too much or too little. This explains the wide picture.
+## H
+- Pregnancy usually normal. Low tone at birth.
+- Feeding, vomiting, drooling, choking.
+- Periods of refusing food and drink. These can last for days.
+- Constipation, bloating, distress without a clear cause.
+- Fits. Sleep. Self-soothing or self-injury.
+- Few words. Understanding may be better.
+- Boys with learning disability on the mother’s side.
+- Mother: any anaemia? Usually none.
+## E
+| Look at | Find |
+| Head | Small, mostly after birth |
+| Eyes | Wide-set, inner eyelid folds |
+| Midface | Flat; small triangular nose with upturned nostrils |
+| Mouth | Tent-shaped upper lip, full lower lip, open, tongue forward |
+| Teeth | Wide gaps between the upper front teeth |
+| Genitals | Undescended testicles, hypospadias, small penis, or female appearance |
+| Hands and feet | Tapered fingers, bent little finger, club foot |
+| Spine | Curve |
+The face coarsens with age. Genital type tends to be the same within a family.
+## I
+- R27, with the mother’s sample if possible.
+- Blood count: mean cell volume may be normal. HbH test: brilliant cresyl blue stain, looking at many cells.
+- Uncertain variant: methylation profile (R431).
+- Unclear genitals: chromosomes, hormones and joint DSD team (R146).
+- Echocardiogram, kidney scan, hearing, eyes.
+- Swallow test and reflux assessment.
+- EEG if events are unclear.
+- Do not treat small red cells with iron unless iron is low.
+## V
+### Dutch group, 22 people (2025)
+The oldest was 68. This is the largest group examined in person so far.
+| Finding | How often |
+| Behaviour problems | 86% |
+| Constipation | 72% |
+| Genital change | 70% |
+| Sleep problems | 64% |
+| Sight problems | 61% |
+| Reflux | 59% |
+| Curved spine | 48% |
+| Periods of not eating or drinking | 45% |
+| Hearing loss | 38% |
+| Epilepsy | 33% |
+| Alpha thalassaemia | 30% |
+### Why do blood figures differ?
+Older reports found HbH in about 85%. Many of those people were found because of their blood film. Now most are found by gene tests. So the true share may be lower. Numbers also depend on how long the laboratory looks.
+### Treatment research
+5-ALA, a compound that changes how ATRX targets are read, has been given to a few people in Japan. The reports are tiny, with no control group. We found no UK approval when checked.
+## X
+### Worked example: who is a carrier?
+A boy is the only affected person. Often quoted: about 80 to 85% of mothers are carriers.
+- Mother’s chance before a test: 0.85.
+- Her sister’s chance: the mother may have a new variant or an inherited one. If you assume that she inherited it in two of three families, this is 0.85 × 0.67 × 0.5 = 0.28.
+- A test of the mother gives a firm answer. If she is clear, her sister is at population risk.
+### Skewed X-inactivation: a Bayes sum
+Over 95% of carriers show marked skewing in blood. So do about 10% of women who are not carriers.
+| Step | Carrier | Not a carrier |
+| Before the test | 0.5 | 0.5 |
+| Skewed result | 0.95 | 0.10 |
+| Product | 0.475 | 0.05 |
+| After the test | 0.90 | 0.10 |
+So skewing supports carrier status in a daughter of a carrier, but gene testing decides.
+### Recurrence
+| Setting | Chance |
+| Carrier mother, son | 1 in 2 affected |
+| Carrier mother, daughter | 1 in 2 carrier |
+| Mother clear in blood | Low, but mosaic eggs are possible |
+## D
+| Condition | Tells it apart |
+| ATR-16 (16p end deletion) | Milder; both sexes; array |
+| Acquired HbH in an older adult | Bone marrow disease |
+| <a href="#ref-coffin-lowry-syndrome">Coffin-Lowry</a> | Soft hands, startle falls |
+| <a href="#ref-angelman-syndrome">Angelman</a> | Ataxia, EEG |
+| MECP2 duplication | Chest infections, stiff legs |
+| <a href="#ref-smith-lemli-opitz-syndrome">Smith-Lemli-Opitz</a> | Joined toes, low cholesterol |
+| Pitt-Hopkins | Breathing spells |
+| WT1 or SF1 disorders | Genital change, normal learning |
+## N
+- First 2 years are the most risky. Deaths follow aspiration, chest infection or bowel blockage.
+- Many walk late in childhood. Some never walk.
+- Most have few or no words, and show joy, distress and choice in other ways.
+- Behaviour is often gentle, with swings to sudden distress.
+- Bowel twist, slow stomach emptying and ulcers can appear at any age.
+- Adults live into their 40s and beyond, and one Dutch man was 68.
+- Few have severe anaemia. Transfusion is rarely needed.
+## M
+| Need | Plan |
+| Feeding | Swallow team; tube feeding when unsafe |
+| Reflux | Treat early; look for bleeding |
+| Constipation | Regular medicine; watch for blockage |
+| Food refusal | Exclude pain, ulcer, infection. Plan fluids by tube |
+| Drooling | Medicine, posture, saliva team |
+| Unexplained distress | Teeth, ears, stomach, bowel twist, testicle, fracture |
+| Genitals | Joint DSD clinic. Testicles that did not form well may need removal because of tumour risk |
+| Seizures | Standard care |
+| Communication | Eye gaze, symbols, touch cues |
+| Spine and hips | Regular checks |
+| Anaemia | Avoid iron unless iron is proven low |
+| Adults | Yearly health check and hospital passport |
+## G
+- “ATRX helps to organise DNA so that the right genes are read.”
+- Carrier women are healthy. Say this first.
+- Offer testing to sisters and maternal aunts who are adults or planning a family.
+- A normal blood film in the mother does not rule out a carrier.
+- If a tumour report shows an ATRX change, explain that this is nearly always limited to the tumour.
+- Give the family a written bowel emergency plan.
+## P
+- Fetal sexing by NIPD, then CVS with the known variant in a male.
+- Genital change with XY cell-free DNA can be the first sign. Think of ATRX with a small head or slow growth.
+- PGT for carriers.
+- Mother clear in blood: still offer testing in later male pregnancies.
+## Q
+? What does HbH contain?
+= Four beta-globin chains.
+? A boy has the typical picture but a normal blood film. What now?
+= Test ATRX. A normal film does not rule it out.
+? What is the usual X-inactivation pattern in carriers?
+= Strongly skewed, over 95% of carriers.
+? He vomits green fluid and his belly is swollen. What do you fear?
+= A twisted or blocked bowel. Send as an emergency.
+? Should small red cells be treated with iron?
+= Only if iron is proven low.
+## W
+- Green vomiting or swollen, tender belly: emergency.
+- Not drinking for a day: urgent fluids.
+- Fast breathing after a feed: aspiration.
+- New sudden distress: check testicles, teeth, ears, bones and bowel.
+## S
+ATR-X Syndrome Foundation, Unique, Contact, dsdfamilies.
+## R
+- [Noordhuis-Zijderveld 2025: 22 people in the Netherlands](https://doi.org/10.1016/j.ejmg.2025.105026)
+- [GeneReviews: alpha-thalassaemia X-linked syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1449/)
+
+@waardenburg-syndrome
+## K
+- A pigment and hearing condition. Pigment cells fail to reach the inner ear, eye, hair or skin.
+- Type 1 has inner eye corners set apart. Type 2 does not. Type 3 adds arm changes. Type 4 adds Hirschsprung disease.
+- Look at every relative: hair dye and contact lenses hide signs.
+- In 2025, most children tested had balance problems, above all with SOX10. Test balance.
+- Cochlear implants work well in about 90%.
+- PAX3: discuss folic acid before pregnancy.
+## B
+About 1 in 40,000. It explains around 2 to 5% of deafness from birth. All populations are affected, and pale signs stand out more in darker skin.
+## T
+| Type | Genes | Main clue |
+| 1 | PAX3 | Inner eye corners apart |
+| 2 | SOX10, MITF; rarely SNAI2, KITLG, EDNRB | Normal eye corners; more deafness |
+| 3 | PAX3 | Type 1 plus arm and hand changes |
+| 4 | SOX10, EDNRB, EDN3 | Hirschsprung disease |
+| PCWH | SOX10 (escape from decay) | Type 4 plus nerve and brain myelin disease |
+### Biology
+Neural crest cells travel to become pigment cells (melanocytes). The inner ear needs these cells to keep its fluid charged. Without them the hair cells die, and the child is born deaf.
+PAX3 and SOX10 switch on MITF. MITF is the master switch for pigment cells. EDN3 and its receptor EDNRB guide both pigment cells and bowel nerves.
+SOX10 also has a rule worth knowing. Early stop variants lose the protein and cause type 2 or 4. Stops in the last exon escape decay, and make a harmful protein. This causes the severe PCWH picture.
+## H
+- Newborn hearing test result. One ear or both?
+- Balance: late sitting or walking, clumsy in the dark.
+- White lock at birth, or early grey (before 30).
+- Eye colour; skin patches from birth.
+- First stool, constipation.
+- Weak arms or stiff hands.
+- Smell and puberty (SOX10).
+- Family: deaf relatives, bowel surgery, hair dye.
+## E
+| Look at | Find |
+| Eyes | Bright pale blue, or two colours, or a wedge of blue in a brown eye |
+| Inner corners | Set apart, with the pupils normally spaced; the lower tear points lie near the iris |
+| Hair | White forelock at the front; early grey |
+| Brows | Meet in the middle or flare |
+| Nose | High wide root, thin nostrils |
+| Skin | Pale patches |
+| Arms | Stiff or thin, joined fingers (type 3) |
+How to check the eye corners: shine a light and look at the lower lid. In type 1, the small tear hole sits directly below the edge of the iris. In other people it lies further in.
+## I
+- R67 if deafness leads. R236 if pigment signs lead.
+- Ask for SOX10 copy number: whole-gene deletions occur.
+- Hearing test in both ears. Relatives too.
+- Inner ear imaging before an implant, and in all with SOX10.
+- Balance testing in children with hearing loss.
+- Rectal biopsy if constipation from birth.
+- SOX10: smell, puberty hormones, nerve tests and brain MRI if signs.
+### Clinical diagnosis of type 1
+Two major features, or one major and two minor.
+| Major | Minor |
+| Deafness from birth | Pale skin patches from birth |
+| White forelock | Brows that meet or flare |
+| Eye colour change | High, wide nasal root |
+| W index over 1.95 | Thin nostrils |
+| Affected close relative (in some lists) | Grey hair before 30 |
+## V
+### Balance (2025)
+French children with a gene diagnosis and hearing loss were tested. 64% had a balance problem, mostly in the semicircular canals. All with SOX10 variants had an unusual inner ear shape. This was rare with other genes.
+### Cochlear implants
+| Study | Finding |
+| Pooled review of 192 people (2023) | Good result in 90%; surgical problems in 5% |
+| 610 implant patients in Korea (2026) | SOX10 had the shortest cochlea of all causes, so the surgeon may need a shorter electrode |
+### Type and gene do not always match
+In a Japanese group quoted by GeneReviews, 61% of people with a W index over 1.95 had MITF, SOX10 or EDNRB variants. So use a panel, not one gene. In Hong Kong (2025), a gene cause was found in 65%.
+## X
+| Feature in type 1 | How often, about |
+| Hearing loss | 47 to 58% |
+| White forelock | 43 to 48% |
+| Two-coloured eyes | 15 to 31% |
+| Early grey | 23 to 38% |
+| Brow flare | 63 to 73% |
+Hearing loss is commoner in type 2, at about 80%.
+### Worked example: the W index
+Measure in millimetres. Inner corners a = 38, pupils b = 58, outer corners c = 88.
+- X = (2a − (0.2119c + 3.909)) ÷ c = (76 − 22.56) ÷ 88 = 0.61
+- Y = (2a − (0.2479b + 3.909)) ÷ b = (76 − 18.29) ÷ 58 = 0.99
+- W = X + Y + a ÷ b = 0.61 + 0.99 + 0.66 = 2.26
+This is over 1.95, so it supports type 1. With a = 30, b = 54 and c = 84, W is 1.80, which does not.
+Use the family average if you can. The cut-off was set in few populations.
+### Worked example: will the baby be deaf?
+A mother has a PAX3 variant.
+- Chance that the child inherits it: 1 in 2.
+- Chance of hearing loss if so: about 55%.
+- Both: 0.5 × 0.55 = 0.28, or a little over 1 in 4.
+The mother’s own hearing does not tell you about the child’s.
+## D
+| Condition | Tells it apart |
+| Piebaldism (KIT) | White lock and patches; hearing normal |
+| Tietz (MITF) | Even pale skin and hair, deafness in all |
+| <a href="#ref-oculocutaneous-albinism">Albinism</a> | Poor sight, nystagmus |
+| Vitiligo | Starts later, spreads |
+| <a href="#ref-mowat-wilson-syndrome">Mowat-Wilson</a> | Hirschsprung disease with delay |
+| Kallmann syndrome | No smell; think of SOX10 if also deaf |
+| Craniofacial-deafness-hand | PAX3; small midface |
+## N
+- Hearing loss is there from birth, and mostly stays the same.
+- Learning is normal, apart from some with SOX10 disease or a large deletion.
+- Type 4: bowel disease sets the early course.
+- PCWH: weakness, ataxia, stiffness and delay.
+- Skin patches change little. Pale patches burn.
+- Life span is normal in types 1 and 2.
+## M
+| Need | Plan |
+| Hearing | Aids or implant early; sign language as the family choose |
+| Balance | Vestibular physiotherapy; care with swimming and in the dark |
+| Bowel | Hirschsprung surgery and follow-up |
+| Eyes | Sun glasses if light hurts |
+| Skin | Sun protection on pale patches |
+| SOX10 | Puberty check at 11 to 13; smell; nerve signs |
+| Arms | Hand surgery and therapy |
+| School | Teacher of the deaf; class seating |
+| Follow-up | Repeat hearing tests if there is concern; loss is usually stable |
+## G
+- Autosomal dominant: 1 in 2. The same variant can cause deafness in one relative and only grey hair in another.
+- Many deaf people do not see deafness as a disorder. Ask what the family want to know, and use an interpreter.
+- New variants are common with SOX10. Mosaic parents are reported.
+- EDN3 and EDNRB: one copy may give mild signs, while two copies give type 4.
+- Two PAX3 variants cause a severe form of type 3. Think of this when both parents have signs.
+## P
+- PAX3: a few families have had babies with spina bifida. The best folic acid dose is not known. Many UK clinicians discuss 5 mg daily before pregnancy. Agree this with the GP or specialist.
+- Detailed scan of the spine.
+- Known variant: prenatal testing and PGT are possible in law, but hearing cannot be predicted. Few couples ask.
+- SOX10: absent semicircular canals may be seen on fetal MRI.
+- Plan an early hearing test after birth.
+## Q
+? Which feature separates type 1 from type 2?
+= Inner eye corners set apart (dystopia canthorum).
+? Which gene causes inner ear shape changes?
+= SOX10.
+? Deafness, pale eyes and Hirschsprung disease: which type?
+= Type 4.
+? White forelock with normal hearing in three generations. Which gene?
+= KIT, for piebaldism.
+? What proportion of cochlear implants gave a good result?
+= About 90%.
+## W
+- Swollen belly or no stool in a newborn: urgent surgery review.
+- Meningitis risk with an unusual inner ear or implant: keep vaccines up to date. Fever with stiff neck is an emergency.
+- New weakness or unsteady walk: neurology.
+## S
+National Deaf Children’s Society, RNID, Changing Faces, Unique.
+## R
+- [GeneReviews: Waardenburg syndrome type 1](https://www.ncbi.nlm.nih.gov/books/NBK1531/)
+- [Benifla 2025: balance](https://doi.org/10.3390/biomedicines13082021)
+- [Vanstrum 2023: cochlear implants](https://doi.org/10.1016/j.ijporl.2023.111738)
+- [Shin 2026: short cochlea with SOX10](https://doi.org/10.1007/s00405-026-10046-w)
+- [Poon 2025: Hong Kong](https://doi.org/10.1002/ajmg.a.64193)
+- [Pingault 2010: review of the genes](https://doi.org/10.1002/humu.21211)
+
+@15q13-3-and-other-15q-microdeletions
+## K
+- “15q deletion” is not one diagnosis. Read the break points first.
+- 15q11.2 (BP1 to BP2): very common, very low effect. It should not be the final answer for a child with clear disability.
+- 15q13.3 (BP4 to BP5): a real risk factor for epilepsy, learning problems and schizophrenia. Often inherited from a well parent.
+- 15q24: rare, and nearly always causes a clear syndrome.
+- Newer penetrance figures (2026) are much lower than older ones.
+- UK guidance from 2026 says not to report 15q11.2 deletion as a chance finding.
+## B
+| Change | How common |
+| 15q11.2 deletion | About 1 in 250 to 400 people |
+| 15q13.3 deletion | About 1 in 5,500 |
+| 15q24 deletion | Very rare |
+## T
+| Region | Key genes | Meaning |
+| BP1 to BP2 | NIPA1, NIPA2, CYFIP1, TUBGCP5 | Weak effect |
+| BP2 to BP3 | UBE3A, SNRPN | <a href="#ref-prader-willi-syndrome">Prader-Willi</a> or <a href="#ref-angelman-syndrome">Angelman</a> if lost |
+| BP4 to BP5 | CHRNA7, OTUD7A | 15q13.3 deletion |
+| 15q24 | SIN3A | Witteveen-Kolk syndrome |
+### Biology
+Repeats at BP1 to BP6 pair wrongly in meiosis. CHRNA7 makes part of a receptor for acetylcholine. OTUD7A supports synapses. Both are likely to matter. No small variant in CHRNA7 alone has been proven to cause the condition.
+Loss of BP1 to BP2 is also part of the larger Prader-Willi and Angelman deletions. A parent-of-origin effect does not apply to BP1 to BP2.
+## H
+- Staring spells or fits.
+- Speech, learning, autism, attention.
+- Anger or sudden aggression.
+- Teenagers and adults: hearing voices, withdrawal, low mood.
+- Family: epilepsy, special schooling, mental illness. Ask about both sides.
+- 15q24: feeding, hernias, hypospadias, growth.
+## E
+| Change | Find |
+| 15q11.2 | Normal |
+| 15q13.3 | Normal, or mild and non-specific |
+| 15q24 | High front hairline, wide inner brows, down-slanting wide-set eyes, long smooth groove, full lower lip |
+| 15q24, body | Small stature, loose joints, hand and thumb changes, hypospadias, hernia |
+## I
+- R28 microarray, with exact coordinates and gene list.
+- Parents: test both for 15q13.3 and 15q24.
+- 15q11.2: parental testing rarely changes care.
+- Go on to R27 when disability is moderate or worse, even if a 15q change is found.
+- EEG if staring or fits. Absence patterns are typical with 15q13.3.
+- 15q13.3 with severe epilepsy and poor sight: ask if both copies are lost. TRPM1 is in the region, and loss of both copies affects the retina.
+- 15q24: heart, kidney, hearing, eyes and growth.
+## V
+### Penetrance has been re-counted (2026)
+An Australian group used a new formula that takes away the background risk. It looks at intellectual disability only.
+| Change | Older figure | New figure |
+| 15q11.2 deletion | 10% | 1.3% |
+| 15q11.2 duplication | 5% | 0% |
+| 15q13.3 deletion | 59% | 22% |
+| 15q13.3 duplication (CHRNA7) | 8% | 0.7% |
+| 15q24 deletion | 100% | 100% (range 23 to 100) |
+These do not cover epilepsy, autism or schizophrenia. So for 15q13.3 the chance of any problem is higher than 22%.
+### Did the 15q11.2 change explain the child? (2024)
+In 35 Italian children with a 15q11.2 change, exome testing found another clear cause in 11 of 32 (34%). A further array finding was present in 3. So do not stop at 15q11.2.
+### Before birth (2026)
+A Chinese centre followed 20 babies with 15q11.2 deletion for up to nearly 4 years. None had developmental problems. Pooled cases with proper follow-up gave 5.5%.
+### Heart defects (2026)
+In a US heart registry, 15q11.2 deletion was about 4 times commoner than in controls. It was linked with one rare defect of the lung veins. The absolute risk stays small, and extra scans for all are not proven.
+## X
+| Feature of 15q13.3 deletion | How often in published cases |
+| Any developmental or psychiatric diagnosis | 80% |
+| Learning problems | 59% |
+| Behaviour | 35% |
+| Seizures | 30% |
+| Schizophrenia | 11% |
+| Autism | 10% |
+| Inherited from a parent | 85% |
+### Worked example: old and new penetrance
+Take 100,000 children. Intellectual disability affects 1.1%, so 1,100 have it. A made-up change is found in 0.5% of those with it and 0.1% of the rest.
+- With disability and the change: 1,100 × 0.005 = 5.5.
+- Without disability but with the change: 98,900 × 0.001 = 99.
+- Share of carriers with disability: 5.5 ÷ 104.5 = 5.3%.
+- But 1.1% would have it anyway. The extra risk is about 4.2%.
+Say to parents: “About 95 in 100 children with this change do not have a learning disability.”
+### Recurrence
+| Setting | Chance |
+| Parent has 15q13.3 deletion | 1 in 2 to inherit; effect uncertain |
+| 15q13.3 new in the child | Under 1% |
+| 15q24 new in the child | Under 1% |
+| Both parents have 15q13.3 | 1 in 4 for a severe two-copy form |
+## D
+| Condition | Tells it apart |
+| 15q11-q13 duplication from the mother | Low tone, hard epilepsy, autism |
+| <a href="#ref-prader-willi-syndrome">Prader-Willi</a> | Floppy, then hungry |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Heart, palate, calcium |
+| SLC2A1 disease | Fits before meals; low sugar in spinal fluid |
+| <a href="#ref-fragile-x-syndrome">Fragile X</a> | Family pattern |
+| SPG6 (NIPA1) | Stiff legs from a gain-of-function variant, not from loss |
+## N
+- 15q11.2: usual life in nearly all. Small average effects on reading and maths have been shown in groups.
+- 15q13.3: from no effect to moderate disability. Fits often start in childhood and are mostly generalised. Mental illness can start in the late teens.
+- Two copies of 15q13.3 lost: severe delay, low tone, hard epilepsy and poor sight.
+- 15q24: moderate disability, with better understanding than speech. Growth and hearing problems.
+## M
+| Need | Plan |
+| 15q11.2 | Treat the child’s own needs. No special screening |
+| 15q13.3, fits | Usual epilepsy care; valproate has helped some. Follow UK safety rules |
+| 15q13.3, mind | Know early signs of psychosis; quick referral. Avoid cannabis |
+| 15q13.3, school | Speech, learning and attention support |
+| 15q24 | Heart, growth, hearing, eyes, hernia, genital review |
+| All | Do not let the label stop a search for another cause |
+## G
+- For 15q11.2: “This is a common variation. It is not the cause of the main problem.” Avoid the name of a syndrome.
+- For 15q13.3: “This raises the chance of some difficulties. Many people who carry it are well.”
+- A well parent who carries it may feel guilt. Nothing they did caused it.
+- Offer tests to relatives by need, not to all.
+- Children who are well should not usually be tested.
+- Write down what was not explained, so that a later doctor does not repeat the tests.
+## P
+- UK guidance advises against reporting low-penetrance neurosusceptibility changes before birth. The 15q11 deletion is the usual example.
+- The 2026 BSGM guidance on chance findings gives the same advice for 15q11.2 deletion in general testing.
+- 15q13.3: laboratories may report it. Know your local policy.
+- If reported: test both parents, offer a detailed scan, and give real numbers. Scans cannot show the outcome.
+- 15q24: report. Discuss the clear syndrome.
+## Q
+? Which 15q deletion should not be blamed for severe disability?
+= 15q11.2, BP1 to BP2.
+? Which 15q13.3 gene codes for a receptor part?
+= CHRNA7.
+? What is the new penetrance figure for intellectual disability with 15q13.3 deletion?
+= About 22%.
+? A child has a 15q11.2 deletion and severe delay. What next?
+= R27. Another cause is likely.
+? Which gene explains 15q24 deletion?
+= SIN3A, for Witteveen-Kolk syndrome.
+## W
+- Hearing voices, fear or withdrawal in a teenager: urgent mental health review.
+- Many staring spells in a day: early EEG.
+- Severe epilepsy with poor sight: check both copies of 15q13.3.
+## S
+Unique, Epilepsy Action, Young Epilepsy, Contact, Mind.
+## R
+- [Goh 2026: new penetrance figures](https://doi.org/10.1038/s41431-025-01948-0)
+- [Ellard 2026: BSGM guidance on incidental findings](https://doi.org/10.1136/jmg-2026-111522)
+- [Meossi 2024: other causes with 15q11.2 changes](https://doi.org/10.3390/genes15111441)
+- [Yu 2026: 15q11.2 before birth](https://doi.org/10.1186/s40246-026-00997-w)
+- [Wright 2026: heart defects](https://doi.org/10.1002/ajmg.a.70273)
+- [Luo 2025: 15q13.3 before birth](https://doi.org/10.1007/s00404-025-08150-z)
+- [GeneReviews: 15q13.3 deletion](https://www.ncbi.nlm.nih.gov/books/NBK50780/)
+
+@16p11-2-deletion-and-duplication
+## K
+- Two mirror changes at BP4 to BP5: deletion and duplication of about 600 kb.
+- Deletion: speech is hard to plan, weight rises, head is larger.
+- Duplication: thinner, smaller head, ADHD, raised risk of psychosis.
+- Most people with either change do not have intellectual disability.
+- Compare the person with their own family, not only with the average.
+- Deletions are mostly new. Duplications are mostly inherited.
+## B
+Deletion: about 1 in 3,000 people. Duplication: about 1 in 2,000 to 2,500. Together they are found in about 1% of people with autism.
+## T
+| Region | Size | Effect |
+| BP4 to BP5 (proximal) | 600 kb, about 29 genes | Speech, weight, autism |
+| BP2 to BP3 (distal) | 220 kb, SH2B1 | Early obesity and insulin resistance |
+| BP1 to BP3 or larger | Bigger | More severe; check gene list |
+| PRRT2 | In BP4 to BP5 | Infant fits and movement attacks |
+| TBX6 | In BP4 to BP5 | Spine changes with a second weak copy |
+### Biology
+Repeats on each side line up wrongly in meiosis. The two changes have opposite effects on weight and head size. This is called a mirror effect. It shows that the number of copies matters. No single gene explains the whole picture.
+### TBX6 and the spine
+Loss of one TBX6 copy is not enough by itself. If the other copy carries a common weak form, vertebrae can form badly. This happens more in people of East Asian origin, where the weak form is common.
+## H
+- First words, clear speech, therapy so far.
+- Weight from age 2; hunger, portion size.
+- Fits in the first year, now gone?
+- Brief jerks or twisting when starting to run (PRRT2).
+- Autism features, attention, worry.
+- Clumsiness. Back curve.
+- Teenagers and adults: psychosis, mood.
+- Parents: school, weight, mental health, their own array.
+## E
+| Look at | Deletion | Duplication |
+| Weight | High | Low |
+| Head | Large | Small |
+| Face | Not distinctive | Not distinctive |
+| Spine | Curve, vertebral change | Less often |
+| Nerves | Clumsy; brisk or weak reflexes | Tremor in some |
+Plot the head, height and weight. This is the most useful part of the examination.
+## I
+- R28 microarray, with break points.
+- Test both parents.
+- R27 if disability is moderate or worse, or if features do not fit.
+- Spine X-ray at diagnosis for deletion.
+- Hearing test.
+- EEG for fits. Do not mistake movement attacks for epilepsy: the person stays awake, and each attack lasts seconds.
+- From age 2: BMI at each visit. If overweight, blood pressure, glucose or HbA1c and lipids.
+- Echocardiogram only if there are signs: about 6% have a heart defect.
+## V
+### New penetrance figures (2026)
+Chance of intellectual disability above the background rate:
+| Change | Older figure | New figure |
+| Proximal deletion | 53% | 18% |
+| Proximal duplication | 36% | 9% |
+| Distal deletion (SH2B1) | 38% | 10% |
+Speech, weight and autism are not in these figures.
+### Language in school-age children (2024)
+Belgian researchers tested 33 children. Severe language problems were found in 70%, with either change. Children with the deletion found speaking harder than understanding. Word knowledge was a strength.
+### Adults in UK Biobank (2024)
+The team studied 73 people with the deletion and 89 with the duplication. The deletion affected far more health measures. Much of the heart and metabolic risk came through weight. So weight care may prevent some later illness.
+### Thinking skills (2025)
+In a large international study, the duplication group had the greatest trouble with complex reasoning. People with either duplication (16p or 22q) were slower than those with deletions.
+### Arbaclofen
+A randomised, placebo-controlled phase 2 trial in 60 young people with the deletion has been described (2026). We found no published result when checked.
+## X
+| Feature of the deletion | How often, about |
+| Trouble planning speech | 80% |
+| Language disorder | 80 to 90% |
+| Obesity by adult life | 75% |
+| Poor coordination | 60% |
+| Autism or marked features | 20 to 25% |
+| Seizures | 25% |
+| Vertebral change | 21% |
+| Movement attacks | 9% or less |
+| New in the child | About 93% |
+### Worked example: family background
+In one study, the average IQ was 83 with the deletion and 110 in relatives. The fall is about 27 points.
+| Parents’ average | Expected with the deletion, about |
+| 120 | 93 |
+| 100 | 73 |
+| 85 | 58 |
+So the same deletion can leave one child in the normal range and another with a learning disability. These are averages from families seen in clinics. They do not predict one child.
+### Recurrence
+| Setting | Chance |
+| Deletion, both parents clear | Under 1% |
+| Parent has either change | 1 in 2 |
+| Both parents have a change | Take specialist advice |
+### Duplication and schizophrenia
+The risk is raised about 8 to 10 times. Baseline lifetime risk is about 0.7 to 1%.
+- 0.7% × 9 = about 6%.
+- So about 94 in 100 people with the duplication do not get schizophrenia.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-pten-hamartoma-tumour-syndrome">PTEN disease</a> | Very large head, skin signs |
+| FOXP2 disorder | Speech disorder in a dominant family |
+| <a href="#ref-prader-willi-syndrome">Prader-Willi</a> | Low tone at birth, constant hunger |
+| <a href="#ref-monogenic-obesity">Single-gene obesity</a> | Severe hunger before 5 |
+| <a href="#ref-15q13-3-and-other-15q-microdeletions">15q13.3 deletion</a> | Absence fits |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Palate and heart |
+| Paroxysmal movement disorder (PRRT2 variant) | Normal learning |
+## N
+| Age | Deletion |
+| Baby | Low tone; short run of fits in some |
+| Toddler | Late and unclear speech |
+| By 5 | Weight begins to climb |
+| School | Language, reading, coordination, attention |
+| Adult | Obesity, diabetes risk; many live independently |
+With the duplication, the range is wider. Some are well parents who are found after their child. Others have learning disability, ADHD or psychosis.
+## M
+| Need | Plan |
+| Speech | Early, frequent motor speech therapy; signs or devices do not hold speech back |
+| Weight (deletion) | Family eating plan from age 2, before weight rises |
+| Severe obesity | Specialist service. Ask about distal deletion (SH2B1) |
+| Low weight (duplication) | Dietitian if falling |
+| Seizures | Usual care. Many infant fits stop |
+| Movement attacks | Low-dose carbamazepine often works very well |
+| Spine | Check each visit until growth ends |
+| Autism, ADHD | Usual routes |
+| Mind | Teach early signs of psychosis, above all with duplication |
+| Men | Undescended testicles; ask about fertility. A 2026 study found more of these changes in unexplained low sperm count |
+## G
+- “A small piece is missing (or extra). It changes the chance of some difficulties. It does not decide the future.”
+- Avoid a list of every feature. Start with speech and weight, where help works.
+- Parent with the same change: ask kindly about their own story. Offer support for them too.
+- Test well brothers and sisters only if there is a clear reason.
+- Adults: 1 in 2 in each pregnancy. Outcome cannot be predicted.
+## P
+- Often a chance finding. Scan signs may include vertebral change, but most scans are normal.
+- Test both parents. New deletion: discuss speech, weight, autism and the usual range of learning.
+- Give the chance of a good outcome first and last.
+- UK policy: changes with low penetrance are not usually reported before birth. Laboratories may treat the deletion and the duplication differently, so check.
+- PGT may be possible for some families. Ask about HFEA licensing.
+## Q
+? Which change goes with obesity and a larger head?
+= The deletion.
+? Which gene explains brief movement attacks, and which drug helps?
+= PRRT2; carbamazepine.
+? Which change carries a raised schizophrenia risk?
+= The duplication.
+? Why can two children with the same deletion differ so much?
+= Family background, other variants and chance.
+? Which gene in the region is linked with vertebral defects?
+= TBX6.
+## W
+- Fast weight gain before 5: early referral.
+- Hearing voices or new fear: urgent mental health review.
+- Clusters of fits in a baby: same-day review.
+## S
+Unique, Simons Searchlight, Afasic, Contact.
+## R
+- [Goh 2026: new penetrance figures](https://doi.org/10.1038/s41431-025-01948-0)
+- [Verbesselt 2024: language](https://doi.org/10.1044/2024_JSLHR-24-00257)
+- [Auwerx 2024: UK Biobank](https://doi.org/10.1016/j.ajhg.2024.08.014)
+- [Gur 2025: thinking skills](https://doi.org/10.1038/s41380-024-02661-y)
+- [Rea 2026: arbaclofen trial design](https://doi.org/10.1080/14737175.2026.2655767)
+- [Kikas 2026: male infertility](https://doi.org/10.1093/humrep/deaf231)
+- [GeneReviews: 16p11.2 deletion](https://www.ncbi.nlm.nih.gov/books/NBK11167/)
+
+@22q11-2-duplication
+## K
+- An extra copy of the same region that is lost in <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion syndrome</a>.
+- Common, and mostly mild or silent. About 70% inherit it from a parent.
+- New figures put the extra chance of intellectual disability at about 4%.
+- It is not a mirror illness: calcium and immune problems are not expected.
+- It seems to lower the risk of schizophrenia.
+- UK guidance from 2026 says not to report it as a chance finding.
+## B
+About 1 in 700 to 1,200 people, depending on the study. It is commoner than the deletion, because it causes less harm and is passed on.
+## T
+| Region | Notes |
+| LCR22 A to D (3 Mb) | Most common; includes TBX1 |
+| A to B (1.5 Mb) | Includes TBX1 |
+| B to D, C to D | No TBX1; includes LZTR1; weak effect |
+| D onwards (distal) | Separate; read the gene list |
+| Three or more extra copies | Think of cat eye syndrome |
+### Biology
+Four main repeat blocks, called LCR22 A to D, lie across the region. They pair wrongly in meiosis. One product is the deletion and the other is this duplication. Studies in 2026 mapped these blocks in full. They differ greatly in size between people, and some versions protect against a deletion.
+## H
+- Why was the test done? Start with that problem.
+- Speech, learning, attention, autism, behaviour.
+- Feeding, nasal speech, ear infections.
+- Fits.
+- Heart murmur or surgery.
+- Parents’ and grandparents’ schooling and health.
+- Pregnancy screening result.
+## E
+| Look at | Find |
+| Growth | Usually normal; some small |
+| Face | No reliable pattern; wide-set or down-slanting eyes in some |
+| Palate | Look and feel for a cleft or notch |
+| Tone | Low in some children |
+| Heart | Murmur |
+| Eyes | Squint |
+How to check for a hidden cleft: shine a torch, and ask the child to say “ah”. Look for a split uvula and a pale line in the middle. Then feel for a notch at the back edge of the hard palate.
+## I
+- R28 microarray. Ask for size, break points and copy number.
+- Parents: useful when it may explain a child’s problems.
+- R27 if disability is moderate or worse, or if there are major birth defects. Look for a second cause.
+- Child with the change found for a reason: listen to the heart, check palate, hearing and eyes. Do an echocardiogram if there are signs, or once if local policy advises.
+- Well parent: no tests are needed.
+- Calcium and immune tests: only if signs suggest a need.
+## V
+### Penetrance (2026)
+| Change | Older figure | New figure |
+| Duplication | 20% | 4% (3 to 5) |
+| Deletion | 89% | 63% (50 to 80) |
+These are for intellectual disability above the background rate.
+### Thinking skills
+Two studies (2023 and 2025) used the same computer tests. People with the duplication made fewer errors than those with the deletion, but were slower. Allow extra time at school and in tests. The people came from clinics, so well carriers are under-counted.
+### Schizophrenia (2014)
+In 47,005 people, the duplication was found in 0.014% of those with schizophrenia and 0.085% of controls. The odds ratio was 0.17. This was the first change of this kind that seemed to protect. The numbers of carriers were small.
+### Pregnancy screening in Denmark (2024)
+| Measure | Classic duplication |
+| PAPP-A | Low, about 0.6 MoM |
+| High-chance combined test | 47%, against 4.5% in others |
+| Structural finding | 17% |
+So the duplication is often found by chance after a high-chance trisomy result.
+### Two diagnoses
+A 2026 report describes a baby with fluid overload, the duplication and an LZTR1 form of Noonan syndrome. The duplication alone would have been a poor explanation.
+## X
+| Setting | What it means |
+| Found in a child with delay | May add to risk; look for more |
+| Found in a well parent | Usually no action |
+| Found in pregnancy by chance | Usually not reported in the UK |
+### Worked example: how much does it explain?
+A child has a mild learning disability and the duplication. Take 10,000 people with the duplication.
+- 1.1% would have a disability anyway: 110.
+- An extra 4% have it because of the duplication: 400.
+- Of 510 with disability, 400 (78%) owe it at least partly to the duplication.
+- But 9,490 of 10,000 have no intellectual disability.
+So it may be a real part of the answer for this child, and still be harmless for most carriers.
+### Worked example: the well father
+A child has the duplication, and so does the healthy father.
+- Does this prove that it is harmless? No. A 4% effect means that most carrier parents are well.
+- Does it prove that it caused the problem? Also no.
+- So the parent’s test does not settle the question. Say so before testing.
+### Inheritance
+| Setting | Chance |
+| Parent has it | 1 in 2 |
+| Both parents clear | Under 1% |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Palate, calcium, immune, psychosis |
+| Cat eye syndrome | Four copies; coloboma, anal defect, ear pits |
+| Emanuel syndrome | Extra der(22) from t(11;22); severe |
+| <a href="#ref-noonan-syndrome">Noonan syndrome</a> (LZTR1) | Sequence variant in the same region |
+| <a href="#ref-16p11-2-deletion-and-duplication">16p11.2 changes</a> | Weight, speech |
+| <a href="#ref-fragile-x-syndrome">Fragile X</a> | Family pattern |
+## N
+- Many people never know that they have it.
+- In clinics: speech delay, learning problems, autism in 15 to 25%, attention problems, and sleep problems.
+- Heart defects are reported in about 15% of clinic patients. The rate in well carriers is much lower.
+- Progress is steady. Loss of skills is not expected, so look for another cause.
+- Adult health is not known to need special follow-up.
+## M
+| Need | Plan |
+| Learning and speech | Usual support, with extra time |
+| Autism and ADHD | Usual assessment routes |
+| Palate | Cleft team if nasal speech or a cleft |
+| Hearing | Test, as for any speech delay |
+| Heart | By findings |
+| Seizures | Usual care |
+| Calcium, immune, thymus | No routine checks |
+| Live vaccines | As normal |
+| Letters | State clearly “duplication, not deletion”, as mix-ups cause needless tests |
+## G
+- “This is an extra copy of a small part of chromosome 22. Many healthy people have it.”
+- Do not let the name DiGeorge enter the notes. Families will search for it and be frightened.
+- Offer parent tests as a choice. Explain first how little the result may tell them.
+- Well brothers and sisters need no test.
+- If a parent carries it, ask how they felt at school. Avoid the word “affected”.
+- Record that other causes were looked for.
+## P
+- Low-penetrance changes should not usually be reported before birth in the UK.
+- The 2026 BSGM guidance names the TBX1 duplication as an example that should not be reported as a chance finding.
+- If it is reported: give the 4% figure, offer a detailed scan with heart views, and offer parent tests as a choice.
+- Baby with heart defects or fluid: do not stop at the duplication. Consider R21.
+- Low PAPP-A may also signal poor placental function. Plan growth scans by local policy.
+- NIPT that includes 22q is not an NHS test.
+## Q
+? Is the duplication commoner than the deletion?
+= Yes, about 1 in 700 to 1,200 people.
+? What does it seem to do to schizophrenia risk?
+= Lower it.
+? A well father has the same duplication as his child. Is it harmless in the child?
+= That is not proven. Most carriers are well.
+? What first-trimester blood result is typical?
+= Low PAPP-A.
+? The array shows four copies near the centromere of 22q, and the baby has a coloboma. What is this?
+= Cat eye syndrome.
+## W
+- Severe delay, birth defects or lost skills: look for a second diagnosis.
+- Notes that say “22q”: check whether it is a deletion or a duplication before acting.
+- Feeding trouble with milk through the nose: check the palate soon.
+## S
+Unique, Max Appeal, Contact, Afasic.
+## R
+- [Goh 2026: new penetrance figures](https://doi.org/10.1038/s41431-025-01948-0)
+- [Ellard 2026: BSGM guidance on incidental findings](https://doi.org/10.1136/jmg-2026-111522)
+- [Rees 2014: schizophrenia](https://doi.org/10.1038/mp.2013.156)
+- [Gadsbøll 2024: Danish pregnancies](https://doi.org/10.1002/uog.27466)
+- [O’Hora 2023: thinking skills](https://doi.org/10.1002/aur.3049)
+- [Gur 2025: 22q and 16p compared](https://doi.org/10.1038/s41380-024-02661-y)
+- [Porubsky 2026: the repeat blocks](https://doi.org/10.1038/s41467-026-71905-y)
+
+@simpson-golabi-behmel-syndrome
+## K
+- X-linked overgrowth in boys. GPC3 at Xq26.2.
+- It looks like <a href="#ref-beckwith-wiedemann-syndrome">Beckwith-Wiedemann syndrome</a>, but growth goes on after birth.
+- Clues: central groove in the lower lip or tongue, extra nipples, wide mouth, extra digits.
+- Look for diaphragmatic hernia, heart defects and rhythm problems.
+- Wilms tumour and hepatoblastoma: scan every 3 months from diagnosis.
+- About 4 in 10 GPC3 changes are deletions or duplications. Ask for copy number.
+## B
+A few hundred people are known. The true number is likely to be higher, as mild adults are missed. In 2026 one man was first thought to have too much growth hormone.
+## T
+| Change | Notes |
+| GPC3 sequence variant | About 57% of GPC3 changes |
+| GPC3 exon or whole-gene deletion or duplication | About 43% |
+| GPC3 with GPC4 deletion | Similar picture |
+| GPC4 duplication | A few families |
+| “Type 2” | A lethal ciliary disorder linked to OFD1; a different disease |
+### Biology
+Glypican-3 sits on the cell surface. It holds back growth signals, chiefly the hedgehog pathway. Without it, tissues grow too much. Fetal liver and kidney make a lot of it, which fits with the tumours seen.
+Do not mix this up with tumour markers. Pathologists stain for glypican-3 in liver cancer. That is a different use of the same protein.
+## H
+- Pregnancy: excess fluid, large baby, raised AFP.
+- Birth: weight, breathing, feeding, low sugar, hernia repair.
+- Growth since birth.
+- Milestones, speech clarity (tongue).
+- Faints, fast heartbeat.
+- Lumps, belly swelling.
+- Boys who died young or were very large, on the mother’s side.
+- Mother: tall, extra nipples, wide mouth?
+## E
+| Look at | Find |
+| Size | Tall and heavy; large head |
+| Face | Coarse, wide-set eyes, wide nasal bridge, large jaw |
+| Mouth | Wide; large tongue; groove down the middle of the lower lip or tongue |
+| Chest | Extra nipples, pectus, extra ribs |
+| Hands | Broad, short; extra little finger; joined second and third fingers; small index nail |
+| Belly | Hernia, spread midline muscles, large liver, spleen or kidneys |
+| Genitals | Undescended testicles, hypospadias |
+| Spine | Curve |
+How to find extra nipples: draw a line in your mind from the armpit to the groin, through the nipple. Look along it for small brown spots with a dimple.
+## I
+- R27, or R50 when overgrowth or a large tongue leads. Check that GPC3 copy number is covered.
+- 11p15 methylation if Beckwith-Wiedemann is possible.
+- Echocardiogram and ECG. 24-hour ECG if there are spells.
+- Kidney and abdominal scan. AFP.
+- Glucose in the first days. GeneReviews now says that low sugar is uncommon, but it must be treated fast.
+- Chest X-ray, spine, hearing, eyes.
+- Test the mother (R240 or R242).
+- Unsolved with a strong fit: ask for genome or structural studies. A hidden rearrangement was found this way in 2026.
+## V
+### Tumour risk (2024)
+Two sources quote it in different ways.
+| Source | Figure |
+| International surveillance update | Wilms tumour 5.1% and hepatoblastoma 5.1%, in 189 reported people |
+| GeneReviews, 2024 | 15.8% for any tumour |
+Mean age was 28 months for Wilms tumour (up to 7 years) and 17 months for hepatoblastoma (up to 3 years). Other tumours are single reports. One brain tumour was added in 2026. Published cases over-count tumours.
+### Females
+Nine women or girls with clear signs are described. In 2026 a woman with a mosaic GPC3 change had features and lung problems. There are too few data for a fixed scan plan in girls. Consider scans if she has signs, and decide with the family.
+### Variant tests
+Missense variants need laboratory work. In 2025 and 2026, two groups showed how a missense change can stop the protein from being processed properly.
+## X
+| Feature in males | How often, about |
+| Overgrowth after birth | 89% |
+| Large mouth | 84% |
+| Large tongue | 81% |
+| Large organs | 60% |
+| Extra nipples | 59% |
+| Kidney changes | 58% |
+| Learning disability | 58% |
+| Heart defect | 46% |
+| Diaphragmatic hernia | 30% |
+Mild cases are often missed, so these are likely to be too high.
+### Worked example: how many scans?
+Diagnosis at birth, with scans every 3 months to age 7.
+- 7 years × 4 = 28 kidney scans. The first 12 are full abdominal scans with AFP.
+- If about 1 in 10 boys gets one of these two tumours, 9 in 10 have 28 clear scans.
+- After age 3 with no liver tumour, AFP can stop.
+### Worked example: carrier risk
+A woman’s brother had the condition, and her mother is a proven carrier. She has two healthy sons.
+- Before: 1/2 carrier, 1/2 not.
+- Two well sons: 1/4 if a carrier, 1 if not.
+- Carrier: 1/8. Not a carrier: 1/2, or 4/8.
+- Chance that she is a carrier = 1 ÷ (1 + 4) = 1/5.
+Gene testing replaces this sum. Mild signs in a son would change it, so examine them first.
+### AFP in babies
+AFP is very high at birth and falls over months. Compare with age charts, not adult limits. One high value needs a repeat. A rise is what counts.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-beckwith-wiedemann-syndrome">Beckwith-Wiedemann</a> | Ear creases, one side larger, growth slows |
+| <a href="#ref-sotos-syndrome">Sotos</a> | Long face, advanced bones, learning problems |
+| Perlman | Kidney dysplasia, early death; recessive |
+| <a href="#ref-pallister-killian-syndrome">Pallister-Killian</a> | Thin temple hair, skin streaks |
+| Fryns | Hernia, small nails; recessive |
+| <a href="#ref-costello-syndrome">Costello</a> | Fails to thrive |
+| Maternal diabetes | Growth settles |
+| Acromegaly in an adult | High IGF-1 |
+## N
+- Newborn period is the most risky: hernia, heart, airway, infection.
+- Survivors often do well. About 4 in 10 have no learning disability.
+- Speech is late, partly from the tongue and mouth shape.
+- Tall into adult life. Features get coarser.
+- Heart rhythm problems can appear later, and sudden death is reported.
+- Tumour risk is highest under 3, and low after 7.
+## M
+| Need | Plan |
+| Hepatoblastoma | AFP and full abdominal ultrasound every 3 months to age 3 |
+| Wilms tumour | Kidney ultrasound every 3 months to age 7 |
+| Examination | Specialist review every 6 months |
+| Newborn sugar | Early feeds and checks |
+| Airway | Sleep study if snoring; tongue surgery in a few |
+| Heart | Cardiology; ECG at diagnosis and with symptoms |
+| Kidneys | Follow cysts, reflux or stones |
+| Spine | Check through growth |
+| Speech | Therapy; dental and jaw review |
+| Hearing and eyes | Yearly in childhood |
+| Anaesthetic | Large tongue, heart rhythm |
+UK practice for Beckwith-Wiedemann differs in how it uses AFP and which types are scanned. For this syndrome, agree the plan with the oncology team.
+## G
+- “A brake on growth is missing.”
+- X-linked: carrier mother, 1 in 2 sons affected and 1 in 2 daughters carriers.
+- Carriers can be tall, with extra nipples or a wide mouth. Some have clear signs.
+- An affected man: all daughters are carriers, no sons are affected.
+- Mother clear: low risk, but mosaic eggs are possible.
+- Tell families why scans are so often. Offer a contact number for worry between scans.
+## P
+- Large baby, excess fluid, diaphragmatic hernia, thick neck, extra digits, large kidneys or liver.
+- Raised AFP in the mother’s blood is reported.
+- Think of it in a male with a hernia who is large, not small.
+- Known variant: fetal sexing, then CVS, amniocentesis or PGT.
+- Plan the birth: shoulder dystocia, airway, glucose and surgery.
+## Q
+? Which gene, and what does it normally do?
+= GPC3. It holds back growth signals.
+? How does growth differ from Beckwith-Wiedemann syndrome?
+= It goes on after birth and into adult life.
+? Until what age do kidney scans go on?
+= Age 7.
+? Sequencing of GPC3 is normal. What else must be tested?
+= Copy number.
+? Name two mouth signs.
+= A large tongue, and a groove in the middle of the lower lip or tongue.
+## W
+- New belly swelling, blood in the urine or weight loss: scan the same day or next.
+- Fainting or fast heartbeat: urgent ECG.
+- Jittery or sleepy newborn: glucose now.
+- Pauses in breathing: airway review.
+## S
+Child Growth Foundation, Unique, CDH UK, Contact, Children with Cancer UK.
+## R
+- [Kalish 2024: tumour surveillance update](https://doi.org/10.1158/1078-0432.CCR-24-2100)
+- [Nisbet 2024: 22 new people and a review](https://doi.org/10.1002/ajmg.a.63840)
+- [Vaisfeld 2024: clinical review](https://doi.org/10.1002/ajmg.c.32088)
+- [Mokkedem 2026: hidden rearrangement](https://doi.org/10.1002/bdr2.70146)
+- [GeneReviews: Simpson-Golabi-Behmel syndrome type 1](https://www.ncbi.nlm.nih.gov/books/NBK1219/)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
