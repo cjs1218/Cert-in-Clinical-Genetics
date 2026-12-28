@@ -5006,13 +5006,13 @@ P DNA by CVS; enzyme possible. PGT available.
 S Alex TLC.
 
 @niemann-pick-disease-a-and-b
-B Acid sphingomyelinase deficiency (ASMD) lets sphingomyelin collect. Types A, A/B and B form a spectrum, about 1 in 250,000. Type A founders are found in Ashkenazi Jewish people (carriers about 1 in 90).
+B Acid sphingomyelinase deficiency (ASMD) lets sphingomyelin collect. Types A, A/B and B form a spectrum, about 1 in 250,000. Type A founders are found in Ashkenazi Jewish people (carriers about 1 in 90 to 1 in 200).
 H Large belly, poor growth, chest infections, bleeding, loss of skills from 6 to 12 months (A). • Related parents.
 E Liver, spleen, height, chest, cherry-red spot or halo, neurology, bones.
 I R282: enzyme and SMPD1. • Lyso-sphingomyelin. • Platelets, lipids (low HDL). • Lung CT and gas transfer. • Liver stiffness.
 D Gaucher disease, Niemann-Pick type C, LIPA deficiency, leukaemia, thalassaemia.
 N Type A: death by about 3. Type B: many reach adult life; lung, liver and bleeding problems limit it. p.Arg610del (R608del) protects from brain disease.
-M Olipudase alfa treats non-brain disease but is not recommended by NICE for routine NHS use. • Avoid spleen removal and contact sport. • Statin with care. • Type A: palliative care.
+M Olipudase alfa treats non-brain disease but is not recommended by NICE for routine NHS use. • Avoid removing the whole spleen, and contact sport. • Statin with care. • Type A: palliative care.
 G Autosomal recessive, 1 in 4. SMPD1 carriers may have slightly raised Parkinson risk.
 P Prenatal testing by enzyme or DNA. Specialist advice if on enzyme treatment.
 S Niemann-Pick UK.
@@ -5072,7 +5072,7 @@ E Head size, tone, retina (bull’s eye), blood pressure, pallor, gait.
 I Homocysteine, methylmalonic acid, methionine (low), B12, blood film. • Holotranscobalamin. • Urine protein (Imerslund-Gräsbeck). • R98. • Mother’s B12.
 D Maternal deficiency, MMUT disease (normal homocysteine), CBS and MTHFR deficiency, atypical HUS, leukaemia.
 N Early cobalamin C: visual loss and disability common despite treatment. Late onset does better. TCN2: excellent if treated early.
-M Hydroxocobalamin injections, high dose. • Betaine, folinic acid. • Do not restrict protein strongly in cobalamin C. • No nitrous oxide. • Eye, heart, kidney checks.
+M Hydroxocobalamin injections, high dose. • Betaine, folinic acid. • Do not restrict protein in cobalamin C. • No nitrous oxide. • Eye, heart, kidney checks.
 G Autosomal recessive, 1 in 4. HCFC1: X-linked look-alike. Test siblings by homocysteine.
 P Treating the mother with hydroxocobalamin before birth has been used in cobalamin C. Prenatal testing by DNA.
 S Metabolic Support UK.
@@ -5081,12 +5081,12 @@ S Metabolic Support UK.
 B ALDH7A1 loss traps active vitamin B6; PNPO loss stops it being made. PLPBP controls it. Together about 1 in 65,000 to 250,000, and under-recognised.
 H Seizures in hours or days, abnormal movements before birth, irritability, asphyxia-like start, poor response to drugs. • Siblings who died.
 E Jittery, vomiting, swollen belly, tone, breathing.
-I Do not wait: treat first. • Urine or blood AASA and pipecolic acid (ALDH7A1). • R14, or R98. • EEG. • Spinal fluid if done. • Low glucose or lactate can mislead.
+I Do not wait: treat first. • Urine or blood AASA and pipecolic acid (ALDH7A1). • R14, or R98 (R98 does not include PLPBP). • EEG. • Spinal fluid if done. • Low glucose or lactate can mislead.
 D Hypoxic injury, KCNQ2, sulfite oxidase and molybdenum cofactor deficiency, GLUT1, biotinidase, hypophosphatasia (ALPL also causes B6-responsive seizures), non-ketotic hyperglycinaemia.
 N Seizures usually stop with treatment, though three quarters have some learning difficulty. Relapse if vitamin is stopped.
 M Pyridoxine 100 mg by vein with apnoea watch, then daily; try pyridoxal phosphate if no response. • Lysine-restricted diet with arginine. • Avoid very high doses (nerve damage). • Double dose in fever.
 G Autosomal recessive, 1 in 4.
-P Pyridoxine to the mother from early pregnancy and to the baby from birth is advised until tested.
+P Pyridoxine for the mother in the second half of pregnancy may be considered. Treat the baby from birth, or watch closely, until tested.
 S Metabolic Support UK, Young Epilepsy.
 
 @menkes-disease

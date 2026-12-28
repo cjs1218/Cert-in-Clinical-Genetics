@@ -808,6 +808,16 @@ protoporphyrin = the last building block of haem. It builds up in erythropoietic
 psychosine = a toxic fat that kills myelin-making cells in Krabbe disease.
 corticospinal tracts = the nerve pathways that carry movement signals from brain to spinal cord.
 xanthine stones = kidney stones that can form when allopurinol lowers urate too far.
+foam cell; foam cells = scavenger cells filled with fat droplets, seen in storage diseases.
+gelastic cataplexy = sudden loss of muscle tone triggered by laughing.
+dermal melanocytosis = blue-grey skin patches present from birth. Common and usually harmless.
+remethylation = turning homocysteine back into methionine, using folate and vitamin B12.
+folinic acid = an active form of folate that reaches the brain better than folic acid.
+betaine = a medicine that turns homocysteine into methionine by a second route.
+hydroxocobalamin = the injected form of vitamin B12 used in inherited B12 disorders.
+transcobalamin = the blood protein that carries vitamin B12 into cells.
+pyridoxine = the common vitamin B6 medicine. The body must convert it to the active form.
+pyridoxal phosphate = the active form of vitamin B6, used by more than 100 enzymes.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

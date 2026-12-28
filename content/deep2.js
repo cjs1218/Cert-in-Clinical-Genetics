@@ -47349,4 +47349,898 @@ Alex TLC (leukodystrophy charity). Together for Short Lives.
 - [Orsini 2016: eight years of screening](https://doi.org/10.1038/gim.2015.211)
 - [Ream 2025: evidence for screening](https://doi.org/10.1542/peds.2024-069152)
 - [Hwang 2024: Korean patients](https://doi.org/10.1111/cge.14523)
+
+@niemann-pick-disease-a-and-b
+## K
+- One gene, SMPD1, and one enzyme, acid sphingomyelinase. The modern name is acid sphingomyelinase deficiency (ASMD).
+- Type A: a baby with a huge liver and spleen, a cherry-red spot and loss of skills. Most die before the third birthday.
+- Type B: liver, spleen, lung and blood fat problems without brain disease. Many reach adult life.
+- Type A/B lies between the two. Some brain involvement, often slow.
+- It is not the same disease as Niemann-Pick type C, which is a cholesterol transport disorder.
+- p.Arg610del (older name R608del) protects against brain disease, even in one copy.
+- Olipudase alfa helps every organ except the brain. NICE did not recommend it for routine NHS use (April 2025).
+## B
+Acid sphingomyelinase breaks down sphingomyelin, a fat found in every cell membrane. Without it, scavenger cells swell with fat and become “foam cells” in the spleen, liver, bone marrow, lymph nodes and lungs. In type A, nerve cells store it too. A common estimate is 1 in 250,000 for all types together. The 2023 guideline gives a wide range, 1 in 100,000 to 1 in a million, and mild type B is probably missed. Type A has founder variants in Ashkenazi Jewish people, where carrier estimates run from about 1 in 90 to 1 in 200.
+## T
+### Type follows enzyme left over
+| Type | Enzyme and variant | Result |
+| A | Almost none; two null copies | Brain and organs |
+| A/B | Low; mixed | Organs, slow brain signs |
+| B | Some left; often p.Arg610del | Organs only |
+### Three Ashkenazi founders
+p.Arg498Leu, p.Leu304Pro and p.Phe333Serfs*52 explain most type A in this group. Numbering changed by two amino acids over the years, so older reports may show different numbers for the same variant.
+### Why the lipids look odd
+HDL is low, and LDL and triglycerides are raised. This looks dangerous for arteries, but the guideline found no proof of early heart disease.
+## H
+- When the belly swelled. In type A this is usually by three months.
+- Feeding, vomiting, growth; delayed puberty in type B.
+- Best skill ever reached, and any skill lost. In type A, development does not pass about 12 months.
+- Chest infections, breathlessness on stairs, oxygen use.
+- Nosebleeds, bruises, heavy periods, bleeding after dental work.
+- Bone pain, fractures, limb pain.
+- Tiredness, belly fullness after small meals.
+- Ancestry and related parents. Babies who died young.
+## E
+| Look for | How | Suggests |
+| Spleen and liver | Feel from the pelvis upward | Storage; may be massive |
+| Macula | Eye clinic view after drops | Cherry-red spot (A); grey halo (some B) |
+| Chest | Oxygen level, crackles, clubbing | Interstitial lung disease |
+| Tone, reflexes | Floppy, reflexes lost early | Type A |
+| Height, puberty | Growth chart | Type B in children |
+| Skin | Bruises, spider marks | Low platelets, liver scarring |
+| Eye movements | Quick look up and down | If slow, think type C |
+A cherry-red spot is the normal red centre of the retina seen against pale, fat-filled nerve cells around it.
+## I
+- Enzyme: acid sphingomyelinase in white cells or a dried blood spot, usually under 10% of normal. Ask for glucocerebrosidase at the same time, to exclude Gaucher disease.
+- Lyso-sphingomyelin in blood: raised, and useful for follow-up.
+- Blood count, clotting, liver tests, fasting lipids.
+- Ultrasound or MRI volumes of liver and spleen; liver stiffness.
+- High-resolution chest CT and gas transfer (how well oxygen crosses the lung).
+- Heart scan, bone density, eye review.
+- The enzyme level cannot tell type A from type B. Use the variants and the neurological examination.
+- Lyso-sphingomyelin, PPCS and lyso-Gb1 together separate ASMD, type C and Gaucher disease.
+- Bone marrow is not needed if the enzyme test is available.
+### NHS tests
+- R282 is the direct test, when clinical and laboratory features fit.
+- R276 for a storage disorder that cannot be narrowed down.
+- R171 (cholestasis), R98 and R27 also include SMPD1.
+- Two variants need parental testing to show they are on different copies.
+### Pitfall
+p.Gln294Lys, common in Czech and Slovak families, can look normal with some artificial test substrates. It usually causes type A/B. If the picture fits, sequence the gene.
+## V
+| Picture | Think of |
+| Baby of 6 months, huge spleen, cherry-red spot, floppy | Type A |
+| Man of 30, spleen, low HDL, breathless | Type B |
+| Baby, cherry-red spot, startle, normal spleen | Tay-Sachs disease |
+| Teenager, spleen, cannot look down quickly | Type C |
+| Adult, spleen, bone crises, low platelets | Gaucher disease |
+| Slim child, fatty liver, low HDL | Acid lipase deficiency |
+| Child, spleen, coarse face, stiff joints | MPS |
+## X
+### Sum 1: brother of a child with type A
+Parents are both Ashkenazi Jewish. The brother is well, so his carrier risk is 2/3. His Ashkenazi partner: say 1/100. Their child: 2/3 × 1/100 × 1/4 = 1 in 600.
+### Sum 2: a woman with type B
+She always passes on a variant. If her partner is unrelated and from the general population (carriers about 1 in 250): 1 × 1/250 × 1/2 = 1 in 500. Offer partner testing, as it changes this figure.
+### Sum 3: from frequency to carriers
+Frequency 1 in 250,000. Square root: 1 in 500 chromosomes carries a variant. Double it: about 1 in 250 people are carriers.
+## D
+- Gaucher disease: bone crises, raised lyso-Gb1.
+- Niemann-Pick type C: eye movement problem, jaundice as a baby, normal enzyme.
+- Wolman disease and acid lipase deficiency.
+- GM1 gangliosidosis, sialidosis and Farber disease in an infant.
+- Leukaemia, lymphoma, thalassaemia, portal hypertension.
+- Sarcoidosis or other interstitial lung disease in an adult.
+## N
+Type A: loss of skills through the second year, weight loss, chest infections, and death usually before three. Type A/B: ataxia, neuropathy, learning problems and a very variable lifespan. Type B: the liver and spleen grow slowly, gas transfer falls, and lipids stay abnormal. Lung disease and then liver failure are the main causes of death in type B. A normal neurological examination after early childhood with p.Arg610del is reassuring.
+## M
+- Specialist lysosomal centre for everyone. An international guideline with 39 statements was published in 2023.
+- Olipudase alfa by drip every two weeks. In five adults treated for 6.5 years, spleen volume fell by 60%, liver by 44%, and gas transfer rose by 55%. Dose rises slowly, because fast breakdown of stored fat releases toxic ceramide.
+- NICE (HST32, April 2025) did not recommend it for type AB or type B. People already on treatment can continue. Ask the centre about trials.
+- Avoid removing the whole spleen: lung and liver disease can worsen. If there is no choice, partial removal or partial blocking of its artery is preferred. Avoid contact sport with a large spleen.
+- Vaccines, prompt chest infection treatment, oxygen if needed.
+- Statins: decide on overall heart risk, and watch liver tests.
+- Bleeding plan before any operation.
+- Type A: feeding, comfort, sleep and seizure care with children’s palliative care from diagnosis.
+- Surveillance: yearly blood count, liver, lipids and lung function; heart scan and bone density every two to four years.
+## G
+- Autosomal recessive: 1 in 4 for each pregnancy.
+- Say clearly which type is expected and how sure you are. p.Arg610del is strong evidence against brain disease.
+- Explain that types A and B share a name with type C but have a different gene and different treatments. Families often read the wrong page.
+- Carriers are well. Some studies link SMPD1 carriers with a small rise in Parkinson disease. This is not a reason to test.
+- A treatment that exists but is not funded is painful news. Acknowledge it plainly.
+## P
+- Prenatal diagnosis on CVS by known variants, or enzyme activity.
+- Women with type B can have healthy pregnancies. Check platelets, clotting, liver and lung function early, and plan the birth with an obstetric and haematology team.
+- Olipudase alfa is not advised in pregnancy because of animal findings.
+- Preimplantation testing is possible once variants are known.
+## Q
+? Which enzyme and gene are affected?
+= Acid sphingomyelinase, SMPD1.
+? Which variant predicts no brain disease?
+= p.Arg610del, also written R608del.
+? What is the usual lipid pattern?
+= Low HDL with raised LDL and triglycerides.
+? Why must olipudase alfa be started slowly?
+= Rapid breakdown of sphingomyelin releases ceramide, which causes a severe reaction.
+? How does type C differ?
+= A cholesterol transport problem (NPC1 or NPC2), with abnormal vertical eye movements.
+## W
+- Sudden left-sided belly or shoulder pain: possible torn spleen. Emergency.
+- Major bleeding with low platelets.
+- Falling oxygen level or new breathlessness.
+- Fever or collapse after an olipudase dose.
+## S
+Niemann-Pick UK. MPS Society. Children’s hospice services. Metabolic Support UK.
+## R
+- [GeneReviews: acid sphingomyelinase deficiency](https://www.ncbi.nlm.nih.gov/books/NBK1370/)
+- [Geberhiwot 2023: consensus guideline](https://doi.org/10.1186/s13023-023-02686-6)
+- [Lachmann 2023: 6.5 years of olipudase alfa](https://doi.org/10.1186/s13023-023-02700-x)
+- [Raebel 2024: family experience](https://doi.org/10.1186/s13023-024-03020-4)
+- [NICE HST32: olipudase alfa](https://www.nice.org.uk/guidance/hst32)
+
+
+@niemann-pick-disease-type-c
+## K
+- A defect in moving cholesterol out of lysosomes. NPC1 causes about 95% and NPC2 about 5%.
+- Four clues: long newborn jaundice, a big spleen, slow vertical eye movements, and falling down when laughing.
+- Adults may present with psychosis, early dementia or ataxia, and wait years for the diagnosis.
+- Blood biomarkers have replaced the skin biopsy as the first test.
+- R380 is the direct NHS test.
+- Miglustat is established treatment. Levacetylleucine and arimoclomol are newer, and access depends on the country.
+- Age at the first neurological sign predicts the pace of the disease better than the spleen does.
+## B
+NPC1 sits in the lysosome wall and NPC2 floats inside. They work as a pair to hand cholesterol out to the cell. When either fails, cholesterol and sphingolipids build up. Brain cells, especially Purkinje cells in the cerebellum, die. Exome data suggest about 1 in 89,000 conceptions, with an adult-onset form that may be more common still. The sphingomyelinase enzyme is normal, so this is a separate disease from types A and B.
+## T
+### Two genes, one picture
+| Gene | Share | Note |
+| NPC1 | About 95% | Large protein; many private variants |
+| NPC2 | About 5% | Often severe lung disease in infancy |
+### Useful variants
+p.Ile1061Thr is common in people of western European ancestry and usually gives childhood onset. p.Pro1007Ala goes with a milder “variant” biochemical type.
+### Form by age
+| Onset of brain signs | First clues | Pace |
+| Before 2 years | Floppy, delay | Fast |
+| 2 to 6 years | Clumsy, falls | Fairly fast |
+| 6 to 16 years | School decline, cataplexy | Moderate |
+| Over 16 | Psychosis, ataxia | Slow |
+These are the age groups in the 2025 guideline. Adults may be up to a third of all patients.
+## H
+- Pregnancy: swelling (hydrops) or fluid in the belly.
+- Newborn jaundice lasting more than two weeks, even if it fully cleared. Ask every adult with unexplained ataxia or psychosis.
+- Sudden drop of the head or knees when laughing: gelastic cataplexy.
+- Falls on stairs. People cannot look down quickly.
+- Handwriting, school marks, attention, speech, swallowing.
+- Hallucinations, poor response to antipsychotics.
+- Seizures, sleep, hearing.
+- Related parents, siblings with liver disease.
+## E
+| Look for | How | Suggests |
+| Fast eye movements | Look quickly from ceiling to floor and back | Vertical gaze palsy; down often fails first |
+| Following | Slow target, up and down | Often still normal |
+| Spleen | Scan if not felt | Can be small in adults |
+| Gait | Heel to toe | Ataxia |
+| Hands, face | Odd postures, grimace | Dystonia |
+| Mind | Memory, planning tests | Dementia |
+| Hearing | Audiogram | High-tone loss |
+Patients often blink or throw the head to start an eye movement. That trick is a clue.
+## I
+- Biomarkers: cholestane-triol (an oxysterol), lyso-SM-509 (also called PPCS), or a bile acid marker. A raised result needs two variants to confirm the diagnosis.
+- All these markers also rise in ASMD, so add lyso-sphingomyelin: clearly high in ASMD, normal or slightly high in type C. Oxysterol also rises in acid lipase deficiency, cerebrotendinous xanthomatosis and newborn cholestasis.
+- Suspicion Index: a scoring tool, with one version for under fours and one for older people.
+- Filipin staining of skin cells: reserve for unclear variants.
+- Chitotriosidase can be normal.
+- MRI: normal, or non-specific shrinkage. Nerve studies are normal, unlike many look-alikes.
+- Swallow study, hearing test, EEG, sleep study.
+- Liver tests and lung imaging in infants.
+### NHS tests
+- R380 when clinical and laboratory features fit.
+- NPC1 and NPC2 are also on R171 (cholestasis), R98, R54 and R55 (ataxia), R276 and R21 (fetal).
+- A single variant plus a high biomarker: ask for copy number and intron analysis.
+## V
+| Picture | Think of |
+| Girl of 9, knees buckle when she laughs, slurred speech | Type C |
+| Man of 28, psychosis, cannot look down | Type C |
+| Baby, jaundice for six weeks, big spleen, biopsy like hepatitis | Type C |
+| Teenager, liver disease, tremor, low caeruloplasmin | Wilson disease |
+| Child, horizontal gaze slow, big spleen | Gaucher type 3 |
+| Older adult, falls, vertical gaze palsy | Progressive supranuclear palsy |
+| Teenager, cataplexy, sleep attacks, no ataxia | Narcolepsy |
+| Adult, ataxia, tendon lumps, cataracts | Cerebrotendinous xanthomatosis |
+## X
+### Sum 1: healthy sibling
+Frequency 1 in 89,000. Square root: about 1 in 300. Carriers: about 1 in 150. A well adult sibling is a carrier with chance 2/3. Child: 2/3 × 1/150 × 1/4 = 1 in 900.
+### Sum 2: when is a sibling “well”?
+A brother of 6 with no signs has not passed the age of onset. His risk of being affected is still close to 1 in 4, not zero. Do not use 2/3 yet.
+### Sum 3: a biomarker in a clinic
+Suppose 1 in 100 people tested in an ataxia clinic has type C, and the marker is 95% sensitive and 95% specific. Of 1,000: 10 have it and about 10 test high. Of 990 without it, about 50 test high. So a raised result means about a 1 in 6 chance. Confirm with genes. These test figures are examples only.
+## D
+- Newborn: biliary atresia, alpha-1 antitrypsin deficiency, other cholestasis, infection.
+- Child: Gaucher type 3, Wilson disease, late Tay-Sachs disease, Batten disease.
+- Adult: schizophrenia, frontotemporal dementia, multiple system atrophy, genetic ataxias, progressive supranuclear palsy.
+- Cataplexy: narcolepsy type 1.
+## N
+Some babies die of liver or lung failure within months. In most, jaundice clears by three to four months. Many of these children later develop brain disease, sometimes decades on. After neurological onset, swallowing usually fails before breathing does, and pneumonia is the commonest cause of death. Many with childhood onset die in the late second or third decade. Adults may live for decades with slow change. Siblings often have a similar course, but not always.
+## M
+- Follow the 2025 consensus guideline from the international Niemann-Pick groups. It says to consider miglustat for everyone, levacetylleucine for anyone with neurological signs, and arimoclomol added to miglustat.
+- Miglustat reduces the making of some stored fats and can slow neurological decline. Diarrhoea and weight loss are common: a low-lactose diet helps. Tremor and low platelets can occur.
+- Levacetylleucine: in a crossover trial of 60 people over 12 weeks, the ataxia score improved by 1.3 points more than on placebo. Follow-up to 18 months suggested slower decline, against past patients rather than controls.
+- Arimoclomol: a 12-month trial in 50 children showed slower worsening. The US regulator approved it with miglustat in 2024. The European regulator advised refusal. NICE work was still in progress when checked in December 2026.
+- Do not promise a drug. Ask the specialist centre what is funded now.
+- Cataplexy: specialist drugs from a sleep or neurology team.
+- Early swallow review, then a feeding tube discussion before a crisis.
+- Seizures, dystonia, bowel, hearing, sleep and mental health.
+- School, driving and work advice. Talk early about wishes for the future.
+- Avoid alcohol and drugs that worsen ataxia or cause drooling.
+## G
+- Autosomal recessive, 1 in 4.
+- Offer each sibling a discussion about testing. The guideline advises case-by-case decisions, especially for well children, with formal counselling. A positive result in a well child brings years of watching, so prepare for it.
+- Do not predict from the spleen. Predict from the age at which brain signs began.
+- Many adults were first told they had schizophrenia. Correct the record and say so to the family.
+- Some carriers show mild laboratory changes. Carrier status does not cause type C.
+## P
+- Fetal swelling, fluid in the belly or a big spleen can be the first sign. R21 includes both genes.
+- CVS testing with known variants; preimplantation testing is possible.
+- Miglustat is avoided in pregnancy and around conception. Men should also ask for advice, because of animal data on sperm.
+## Q
+? What is the most useful bedside test?
+= Fast vertical eye movements (saccades).
+? What is gelastic cataplexy?
+= Sudden loss of muscle tone triggered by laughing.
+? Which biomarkers are used?
+= Cholestane-triol, lyso-SM-509 (PPCS) or a bile acid marker.
+? What is the enzyme level of acid sphingomyelinase?
+= Normal, or slightly low as a secondary effect.
+? What best predicts the pace?
+= Age when neurological signs began.
+## W
+- Choking, weight loss or repeated chest infections: urgent swallow review.
+- Newborn with liver failure or low oxygen.
+- Suicidal thoughts or severe psychosis.
+- Prolonged seizures.
+## S
+Niemann-Pick UK. Ataxia UK. Children’s hospices. Metabolic Support UK.
+## R
+- [GeneReviews: Niemann-Pick disease type C](https://www.ncbi.nlm.nih.gov/books/NBK1296/)
+- [Hiwot 2026: consensus guideline](https://doi.org/10.1002/jimd.70185)
+- [Bremova-Ertl 2024: levacetylleucine trial](https://doi.org/10.1056/NEJMoa2310151)
+- [Mengel 2021: arimoclomol trial](https://doi.org/10.1002/jimd.12428)
+- [Wassif 2016: how common is it?](https://doi.org/10.1038/gim.2015.25)
+
+
+@tay-sachs-and-sandhoff-disease
+## K
+- Both store GM2 ganglioside in nerve cells. HEXA causes Tay-Sachs disease and HEXB causes Sandhoff disease.
+- Classic baby: startles at every sound, loses skills after about 8 to 10 months, has a cherry-red spot.
+- Spleen is normal in Tay-Sachs. Sandhoff disease can have a big liver and spleen.
+- Adults look different: weak thighs, ataxia, psychosis, and no cherry-red spot.
+- Carrier testing before pregnancy is the classic example of community genetics.
+- Test the enzyme and the DNA together. Pseudodeficiency variants give a false alarm.
+- Gene therapy has been given to a few children. It slows but does not cure.
+## B
+Beta-hexosaminidase A is built from one alpha chain (HEXA) and one beta chain (HEXB). Hexosaminidase B is two beta chains. A helper protein, GM2A, presents the fat to the enzyme. If any part fails, GM2 collects in neurons, which swell and die. About 1 in 25 to 30 Ashkenazi Jewish people carries a HEXA variant, against about 1 in 250 to 300 in most other groups. French Canadian, Cajun and Irish groups also have raised rates. Community testing since the 1970s has cut births in Jewish families by more than 90%, so most new cases are now in others.
+## T
+### Read the enzyme result
+| Gene | Hex A | Hex B or total |
+| HEXA | Low | Normal or high |
+| HEXB | Low | Low |
+| GM2A | Normal | Normal |
+### Variants to know
+- HEXA c.1274_1277dup and c.1421+1G>C: infantile, Ashkenazi founders.
+- HEXA p.Gly269Ser: adult onset, even with one severe variant on the other copy.
+- HEXA p.Arg247Trp and p.Arg249Trp: pseudodeficiency. The enzyme fails the artificial test but works in the body. These are harmless.
+- HEXB large deletion of about 16 kb: common in Sandhoff disease, so ask for copy number testing.
+## H
+- Startle to sound that does not settle with repetition.
+- Best skills reached, then lost: sitting, rolling, smiling, following.
+- Seizures, poor feeding, choking, sight.
+- Child: clumsiness, slurred speech and falls from about age two to five.
+- Adult: trouble rising from a chair or climbing stairs, falls, stammer as a child, tremor.
+- Any episode of psychosis or mania, and which drugs made things worse.
+- Ancestry of all four grandparents. Ask everyone, not only people who appear to belong to a group.
+## E
+| Look for | How | Suggests |
+| Startle | Clap softly, repeat | Does not fade |
+| Macula | Eye clinic | Cherry-red spot in infants |
+| Head size | Plot over time | Grows fast after one year |
+| Liver, spleen | Feel | Large in Sandhoff |
+| Thighs | Straighten knee, lift hip | Weak hip flexion and quadriceps (adult) |
+| Triceps | Push elbow straight | Weak early (adult) |
+| Speech, gait | Heel to toe | Cerebellar signs |
+## I
+- Hexosaminidase A and total activity in white cells or plasma.
+- In pregnancy, on the contraceptive pill, or with liver disease or diabetes, use white cells. Plasma gives false results.
+- MRI in infants: bright thalamus on CT, later white matter change. Adults: small cerebellum, even without ataxia.
+- Nerve tests in adults: motor nerve cell loss, sometimes with sensory change in Sandhoff disease.
+- Normal enzyme with a classic picture: think of GM2A.
+### NHS tests
+- R286 for HEXA. R285 for HEXB.
+- GM2A is on R276, R98, R57 and R27, not on either single-gene test.
+- HEXA and HEXB are on R54 and HEXB on R55, for ataxia.
+- R246: partner of a known carrier or affected person, at population risk.
+- R244: known family variant in a relative.
+## V
+| Picture | Think of |
+| Baby of 9 months, startles, cherry-red spot, no spleen | Tay-Sachs disease |
+| The same with a big spleen | Sandhoff disease |
+| The same, coarse face, blue-grey skin patches | GM1 gangliosidosis |
+| Man of 25, weak thighs, tremor, psychosis | Late-onset Tay-Sachs |
+| Child, seizures, loss of sight, no startle | Batten disease |
+| Baby, stiff, crying, raised spinal fluid protein | Krabbe disease |
+| Healthy woman, low Hex A, no severe variant | Pseudodeficiency |
+## X
+### Sum 1: two Ashkenazi parents, no family history
+1/30 × 1/30 × 1/4 = 1 in 3,600.
+### Sum 2: a carrier with a tested partner
+The partner is Ashkenazi (prior 1 in 30). A DNA panel that finds 94% of carriers is negative. Carrier and missed: 1/30 × 0.06 = 0.0020. Not a carrier: 29/30 = 0.967. Remaining risk: 0.0020 ÷ 0.969 = about 1 in 480. Child: 1 × 1/480 × 1/4 = about 1 in 1,900. Adding an enzyme test lowers it further.
+### Sum 3: well brother of an affected child
+His carrier chance is 2/3. With a partner from a low-risk group (1 in 300): 2/3 × 1/300 × 1/4 = 1 in 1,800. With an Ashkenazi partner: 1 in 180.
+## D
+- GM1 gangliosidosis, sialidosis, Niemann-Pick type A, Krabbe disease, Batten disease.
+- Hyperekplexia: startle and stiffness from birth, no loss of skills.
+- Adult: SMA type 3 or 4, motor neurone disease, Kennedy disease, Friedreich and other ataxias, schizophrenia or bipolar disorder.
+## N
+Infantile: loss of skills from 8 to 10 months, seizures by about one year, then blindness and spasticity. Most die between two and five years. Juvenile: onset from about two to five years, death usually in the second decade. Adult: slow. In a French series with published cases, half used a wheelchair after more than 20 years of disease. Mood disorder and psychosis were seen in Tay-Sachs but not in Sandhoff disease.
+## M
+- No approved drug changes the course.
+- Infant: seizure control, safe feeding, secretions, comfort, sleep and early palliative care.
+- Adult: physiotherapy, falls plan, speech therapy, mental health review.
+- Haloperidol, risperidone and chlorpromazine have been linked with worsening. Agree drug choice with a specialist psychiatrist.
+- Gene therapy: in 2025 results from nine children, enzyme rose and infants kept safe feeding for longer. The effect peaked at 12 weeks and was falling by 24. Dystonia worsened in the older children.
+- Offer research contacts honestly: trials aim first at safety.
+- After a death, plan follow-up for grief and future pregnancies.
+## G
+- Autosomal recessive, 1 in 4.
+- Carriers are healthy. Say this first.
+- Testing works best before pregnancy, with both partners offered it together.
+- Respect the views of the community. Some families prefer anonymous matching schemes.
+- Do not reassure from a DNA panel alone if the partner has mixed or unknown ancestry: add the enzyme or full gene sequence.
+- p.Gly269Ser with a severe variant means possible adult disease, not a baby with Tay-Sachs. Explain the uncertainty.
+## P
+- Carrier found in pregnancy: test the partner urgently. Do not wait for one result before taking the next sample.
+- CVS from 11 weeks or amniocentesis, using known variants. Enzyme alone is unsafe if a pseudodeficiency variant is present.
+- Preimplantation testing is available for eligible couples.
+- Parents who continue an affected pregnancy need a birth and palliative plan.
+## Q
+? How do you separate Tay-Sachs from Sandhoff disease on enzymes?
+= Tay-Sachs: low Hex A only. Sandhoff: low Hex A and Hex B.
+? What is pseudodeficiency?
+= Low activity on the artificial test, with normal function in the body.
+? Which sample in pregnancy?
+= White cells, not plasma.
+? What are the clues in adults?
+= Weak hip flexors and quadriceps, triceps weakness, ataxia and psychosis.
+? Normal hexosaminidase with a classic baby?
+= GM2A, the activator.
+## W
+- Prolonged seizure or choking.
+- Pregnant couple, both carriers: same-week genetics appointment.
+- New psychosis with risk to self or others.
+- Rapid swallowing decline in an adult.
+## S
+CATS Foundation. Jnetics (carrier testing and education). Together for Short Lives.
+## R
+- [GeneReviews: HEXA disorders](https://www.ncbi.nlm.nih.gov/books/NBK1218/)
+- [Masingue 2020: adult disease](https://doi.org/10.1002/ana.25689)
+- [Eichler 2025: gene therapy trial](https://doi.org/10.1038/s41591-025-03822-4)
+- [Flotte 2022: first two children](https://doi.org/10.1038/s41591-021-01664-4)
+
+
+@gm1-gangliosidosis-and-morquio-b
+## K
+- One gene, GLB1, and one enzyme, beta-galactosidase, but two very different diseases.
+- GM1 gangliosidosis affects the brain. Morquio B (MPS IVB) affects the skeleton, with normal learning.
+- Infantile form: coarse face, big liver and spleen, cherry-red spot, bone changes, and skin patches of blue-grey colour.
+- Adult form: slurred speech and dystonia, with flat or beaked vertebrae.
+- Low beta-galactosidase can mislead: always check neuraminidase, to exclude galactosialidosis (CTSA).
+- Fetal swelling (hydrops) can be the first sign.
+- Gene therapy trials are under way. There is no approved treatment.
+## B
+Beta-galactosidase removes galactose from two different materials. One is GM1 ganglioside, a fat in nerve cells. The other is keratan sulfate, a sugar chain in cartilage and cornea. Variants that destroy the enzyme stop both jobs, and the brain fails first. Variants that mainly block keratan sulfate cause Morquio B. GM1 gangliosidosis affects about 1 in 100,000 to 200,000 births, with higher rates in Malta, in Roma groups and in parts of Brazil. Morquio B is much rarer.
+## T
+### One enzyme, several diseases
+| Gene | Beta-gal | Neuraminidase |
+| GLB1 | Low | Normal |
+| CTSA | Low | Low |
+| NEU1 | Normal | Low |
+| GNPTAB | Low in cells | Low in cells |
+### Variants to know
+- p.Trp273Leu: the classic Morquio B variant.
+- p.Ile51Thr: adult GM1 gangliosidosis, common in Japan.
+- p.Arg59His: infantile disease, seen in Roma and Brazilian families.
+More than 260 variants are known. GLB1 also makes a second protein used in building elastic fibres, which may explain heart and skin signs in some babies.
+## H
+- Pregnancy: swelling, poor growth, large or vacuolated placenta.
+- Baby: poor suck, floppiness, puffy face or ankles, startle, seizures.
+- Best skill reached and skills lost.
+- Child: falls, slurred speech and school decline after a normal start.
+- Adult: speech change, cramps, odd postures, slowing, small stature.
+- Bone form: short trunk, knock knees, hip pain, neck pain, tingling hands.
+- Related parents, ancestry, babies who died.
+## E
+| Look for | How | Suggests |
+| Face | Compare with parents | Coarse in type I |
+| Back, buttocks | Wide blue-grey patches | Dermal melanocytosis |
+| Spine | Lump at the waist | Gibbus |
+| Macula | Eye clinic | Cherry-red spot, about half of infants |
+| Liver, spleen | Feel | Large in type I |
+| Hands, neck | Joint laxity | Morquio B |
+| Reflexes, grip | Brisk legs, weak hands | Cord pressed at the neck |
+| Face, limbs | Grimace, twisting | Dystonia in type III |
+Dermal melanocytosis is common in healthy babies. It is a clue only when wide, dark and spreading, with other signs. Record it so it is not mistaken for bruising.
+## I
+- Beta-galactosidase in white cells, with neuraminidase and a second lysosomal enzyme.
+- Urine oligosaccharides; urine glycosaminoglycans with keratan sulfate.
+- Blood film: vacuoles (holes) in lymphocytes.
+- Skeletal X-rays: beaked vertebrae, broad ribs, thick long bones. Morquio B: flat vertebrae, small odontoid peg.
+- Heart scan and ECG: cardiomyopathy or valve disease.
+- MRI: slow myelination in infants, T2 change in the basal ganglia in type III.
+- Flexion and extension views or MRI of the neck in Morquio B.
+### NHS tests
+- R288 is for GLB1 (GM1 gangliosidosis and MPS IVB).
+- R287 is for MPS IVA (GALNS), the main look-alike of Morquio B.
+- R276 for a storage disorder with an abnormal screen that cannot be narrowed.
+- R104 (skeletal dysplasia), R57, R98 and R21 (fetal) also include GLB1. CTSA is on R276, R104 and R21.
+## V
+| Picture | Think of |
+| Newborn, hydrops, coarse, vacuolated lymphocytes | GM1 type I |
+| Baby of 8 months, cherry-red spot, big spleen, bone changes | GM1 type I |
+| Boy of 5, falls, slurred speech, mild vertebral beaking | GM1 type II |
+| Woman of 25, grimacing dystonia, short, flat vertebrae | GM1 type III |
+| Child, knock knees, loose wrists, normal learning | Morquio A or B |
+| Coarse baby, both enzymes low | Galactosialidosis |
+| Teenager, myoclonus, cherry-red spot, normal learning | Sialidosis type I |
+## X
+### Sum 1: cousins
+A child has type I. The mother’s healthy sister plans a baby with her own first cousin on the shared side. She is a carrier with chance 1/2. Her cousin’s chance is 1/8: half, that the variant came down the side they share, times 1/4 for a cousin on that side. Child: 1/2 × 1/8 × 1/4 = 1 in 64. Draw it to check.
+### Sum 2: population partner
+Frequency 1 in 160,000. Square root: 1 in 400. Carriers: 1 in 200. For a well brother: 2/3 × 1/200 × 1/4 = 1 in 1,200.
+### Sum 3: adult with type III
+She has two variants, so every child gets one. With an unrelated partner: 1 × 1/200 × 1/2 = 1 in 400.
+## D
+- Sandhoff disease, Niemann-Pick type A, sialidosis, galactosialidosis.
+- MPS I (Hurler), mucolipidosis II (I-cell disease).
+- Morquio A: corneal clouding and severe bone disease, GALNS.
+- Spondyloepiphyseal dysplasias.
+- Adult dystonia or parkinsonism of other causes, including DYT genes and Wilson disease.
+## N
+Type I: rapid loss of skills, blindness, deafness, seizures; life expectancy two to three years. Type II late infantile (onset one to three years): survival into mid-childhood or beyond. Type II juvenile (three to ten years): slower, often into adult life. Type III: very slow; dystonia and speech cause the main disability, and thinking is affected late. Morquio B: bone disease worsens, and most adults need walking aids, but lifespan does not appear to be shortened.
+## M
+- Care is supportive, through a metabolic centre.
+- Feeding and swallow review, seizures, secretions, reflux, comfort.
+- Yearly checks of hips, spine and neck; heart scan and eye check every one to three years.
+- Anaesthetic risk is real: narrow airway and unstable neck. Use an experienced centre.
+- Dystonia: specialist movement clinic. Be cautious with psychotropic drugs.
+- Enzyme for Morquio A (elosulfase alfa) does not treat Morquio B.
+- Gene therapy: in a 2026 report of nine children with type II, one drip of vector raised enzyme in spinal fluid. Global scores were about stable at three years, though some skills still fell. All had raised liver enzymes.
+- Miglustat has been tried; good evidence is lacking.
+- Palliative care from diagnosis in type I.
+## G
+- Autosomal recessive, 1 in 4.
+- Siblings usually have the same broad type, so past family experience helps to guide the outlook.
+- Bone and brain disease can overlap. Avoid firm promises in a baby with novel variants.
+- Trials often need early diagnosis and good function. Refer quickly, and be honest that benefit is unproven.
+- Explain blue-grey patches to health visitors and social care in writing.
+## P
+- Unexplained fetal hydrops: ask for lysosomal testing. R21 includes GLB1.
+- CVS testing by known variants, or by enzyme with care.
+- Women with Morquio B: pelvis, neck and airway review before birth; joint plan with anaesthetics.
+- Preimplantation testing is possible.
+## Q
+? What two diseases does GLB1 cause?
+= GM1 gangliosidosis and Morquio B.
+? Why measure neuraminidase too?
+= Both enzymes are low in galactosialidosis.
+? What skin sign may appear in infants?
+= Wide dermal melanocytosis.
+? How does the adult form present?
+= Dystonia and slurred speech, with mild spine changes.
+? Does elosulfase alfa work in Morquio B?
+= No. It replaces a different enzyme.
+## W
+- New weakness, tingling or loss of bladder control: possible cord compression at the neck.
+- Any anaesthetic without airway and neck planning.
+- Prolonged seizure or choking.
+- Fetal hydrops: urgent fetal medicine review.
+## S
+CATS Foundation. MPS Society. Together for Short Lives.
+## R
+- [GeneReviews: GLB1-related disorders](https://www.ncbi.nlm.nih.gov/books/NBK164500/)
+- [Lewis 2026: gene therapy in type II](https://doi.org/10.1056/NEJMoa2510935)
+- [Nicoli 2021: review](https://doi.org/10.3389/fgene.2021.734878)
+- [Giugliani 2019: adult GM1](https://doi.org/10.1002/jmd2.12067)
+
+@folate-disorders-and-mthfr
+## K
+- Two things share the name MTHFR. One is a very rare, severe brain disease. The other is a harmless common variant.
+- Severe MTHFR deficiency: very high homocysteine with low or normal methionine and normal methylmalonic acid.
+- Betaine started early saves lives and development. It is the best-proven treatment in this group.
+- Common variants (c.677C>T, c.1298A>C): do not test, do not treat, do not change folic acid advice.
+- FOLR1 deficiency: a toddler who loses skills, with very low folate in spinal fluid but normal blood folate.
+- Hereditary folate malabsorption (SLC46A1): a baby with anaemia, infections, diarrhoea and seizures.
+- FOLR1 and SLC46A1 are treated with folinic acid, not folic acid.
+## B
+Folate carries single carbon units. Cells use them to make DNA and to turn homocysteine back into methionine, the source of methyl groups for myelin and brain chemicals. MTHFR makes 5-methyltetrahydrofolate (5-MTHF), the form that does this last step. When MTHFR is almost absent, homocysteine rises, methionine falls and the brain suffers. Blood cell formation is usually spared, because the DNA pathway still works. That contrast with vitamin B12 disorders is a favourite exam point.
+## T
+### Five genes
+| Gene | Job | Main picture |
+| MTHFR | Makes 5-MTHF | Brain, clots |
+| SLC46A1 | Gut and brain uptake | Anaemia, infection |
+| FOLR1 | Carries into brain | Regression at 2 to 3 |
+| DHFR | Activates folate | Anaemia, seizures |
+| MTHFD1 | Links carbon steps | Immune failure, HUS |
+### Severe against common
+| Feature | Severe | c.677C>T, two copies |
+| How often | A few hundred reported | About 1 in 10 |
+| Enzyme | Often under 20% | About 30 to 50% |
+| Homocysteine | Often over 100 | Normal or slightly up |
+Among 171 families in a 2016 review, 109 severe variants were found, and most were seen in one family only. The commonest was c.1530A>G, which looks silent but damages splicing.
+## H
+- Baby: poor feeding, sleepiness, pauses in breathing, floppiness, seizures.
+- Child: delay, falling head growth, regression, walking trouble.
+- Teenager or adult: spastic legs, neuropathy, psychosis, stroke or clot.
+- Mouth ulcers, diarrhoea, repeated or unusual infection (SLC46A1).
+- Methotrexate, anti-seizure drugs, nitrous oxide (medical or recreational).
+- Mother’s diet, B12 and folate in pregnancy.
+- Related parents; infant deaths.
+- For a referral “MTHFR positive”: who asked for the test, and what worries the person now?
+## E
+| Look for | How | Suggests |
+| Head size | Plot serial values | Small later; hydrocephalus in infants |
+| Tone, reflexes | Limbs, ankle clonus | Spastic legs |
+| Gait | Walk, stand on heels | Ataxia, neuropathy |
+| Movements | Watch at rest | Chorea, tremor (FOLR1) |
+| Mouth, skin | Ulcers, pallor | SLC46A1 |
+| Mind | Mental state | Late MTHFR |
+| Eyes | Lens position | Dislocated lens suggests CBS instead |
+## I
+- Total homocysteine in plasma. Spin the tube within an hour, or keep it cold. Do not ask for free homocystine, which can miss the disease.
+- Before treatment: methionine, methylmalonic acid, B12 and folate.
+- Blood count and film. Large red cells point to B12 or folate disorders, not MTHFR.
+- MRI: white matter change, small brain, sometimes hydrocephalus.
+- Spinal fluid 5-MTHF if FOLR1 or SLC46A1 is suspected. Very low with normal blood folate suggests FOLR1.
+- Immunoglobulins in SLC46A1.
+### NHS tests
+- R98 includes MTHFR, FOLR1, SLC46A1, DHFR and MTHFD1. Ask for the rapid route if biochemistry points to one gene.
+- FOLR1 is also on ataxia panels R54 and R55, and on R57.
+- SLC46A1 and MTHFD1 are on R15 (immune disorders). DHFR is on R92 (rare anaemia).
+- R14 for an acutely unwell child.
+- There is no NHS test for c.677C>T, and none is needed.
+### Newborn screening trap
+UK screening looks for CBS homocystinuria by high methionine. MTHFR deficiency has low methionine, so screening does not find it.
+## V
+| Picture | Think of |
+| Baby, apnoea, homocysteine 160, methionine low, MMA normal | Severe MTHFR deficiency |
+| Same with high MMA and large red cells | Cobalamin C |
+| Child, lens dislocation, methionine high | CBS deficiency |
+| Girl of 3, regression, tremor, seizures, blood folate normal | FOLR1 |
+| Baby of 4 months, pancytopenia, Pneumocystis | SLC46A1 |
+| Well woman, two miscarriages, “MTHFR positive” | Common variant; not the cause |
+| Boy of 16, spastic legs, psychosis, homocysteine 130 | Late MTHFR deficiency |
+## X
+### Sum 1: how common is TT?
+If the T version has a frequency of 0.33, two copies occur in 0.33 × 0.33 = 0.11, or about 1 in 9. Something carried by 1 in 9 healthy people cannot explain a rare event on its own.
+### Sum 2: does TT explain a clot?
+If TT is found in 11% of people with clots and 11% of people without, the likelihood ratio is 1. The result leaves the chance unchanged.
+### Sum 3: a sibling in severe disease
+1 in 4 for each pregnancy. In a well older brother, the carrier chance is 2/3. The population carrier rate is not well known but is low, so his children have a very small risk.
+### Sum 4: the value of early betaine
+In a review of 36 patients, normal development followed in 5 of 5 treated early and 0 of 19 survivors treated late. All 11 deaths were in people untreated or treated late.
+## D
+- Cobalamin C, D, E, F, G and J.
+- Diet, or a mother with low B12.
+- CBS homocystinuria.
+- Kidney failure, low thyroid, drugs: mild homocysteine rise.
+- Folate receptor antibodies and Kearns-Sayre syndrome: low spinal fluid folate.
+- Dihydropteridine reductase deficiency.
+- Severe combined immunodeficiency (for SLC46A1).
+## N
+Untreated severe MTHFR deficiency in a baby often ends in coma and respiratory failure. Later forms may be stable for years, then decline fast. FOLR1 deficiency progresses to severe disability but can improve a great deal with early treatment. In SLC46A1 disease, the blood recovers quickly, and brain outcome depends on early high doses. The common variants have a normal outlook.
+## M
+- Severe MTHFR deficiency: betaine at once when homocysteine is high and methionine low. Doses in the guideline are 100 to 250 mg/kg a day in children and 5 to 20 g a day in adults, set by a metabolic team.
+- Give hydroxocobalamin by injection to anyone with a suspected remethylation disorder until the cause is known.
+- Avoid folic acid and nitrous oxide. Do not restrict protein. 5-MTHF or folinic acid may be added; proof is limited.
+- FOLR1: high-dose folinic acid by mouth, checked by spinal fluid folate. Avoid folic acid, which blocks the receptor.
+- SLC46A1: folinic acid, ideally by injection. Avoid phenytoin and valproate. Treat infections early.
+- Clot prevention around surgery and pregnancy.
+- Common variants: usual health advice. Cancel unneeded supplements, repeat tests and blood thinners through the referring team.
+## G
+- Severe forms are autosomal recessive, 1 in 4. Test newborn siblings straight away.
+- For a common variant say: “About one in ten people has this result. It does not cause miscarriage, clots or autism, and your children do not need testing.”
+- Acknowledge the worry. Many have read alarming pages or bought special vitamins.
+- The American College of Medical Genetics advises against testing in clot or miscarriage work-ups.
+- The variant can matter in one setting: some studies link it with more side effects from high-dose methotrexate. That is for the cancer team, and evidence is mixed.
+## P
+- Common variants: folic acid 400 micrograms daily before conception and to 12 weeks, like everyone else. Use 5 mg only for the usual reasons.
+- Severe MTHFR deficiency: continue betaine, plan clot prevention and deliver with a metabolic team.
+- Avoid nitrous oxide (gas and air) in labour. Put this in the birth plan.
+- SLC46A1: secure folinic acid well before conception.
+- Known variants can be tested on CVS.
+## Q
+? How do you separate MTHFR deficiency from cobalamin C?
+= Methylmalonic acid is normal and red cells are usually normal in MTHFR deficiency.
+? Which treatment is proven?
+= Betaine, started early.
+? Which test finds FOLR1 deficiency?
+= Low 5-MTHF in spinal fluid, then the gene.
+? Why avoid folic acid in FOLR1 deficiency?
+= It binds tightly to the receptor and blocks natural folate.
+? Should c.677C>T be tested after miscarriage?
+= No.
+## W
+- Baby with apnoea or coma: homocysteine now, then treat without waiting.
+- New weakness, confusion or seizure after nitrous oxide.
+- Headache, vomiting or drowsiness on betaine: very high methionine can swell the brain. Check the same day.
+- Fever in untreated SLC46A1 disease.
+## S
+Metabolic Support UK. Contact (for families with disabled children).
+## R
+- [Huemer 2017: remethylation guideline](https://doi.org/10.1007/s10545-016-9991-4)
+- [Diekman 2014: betaine review](https://doi.org/10.1001/jamaneurol.2013.4915)
+- [Hickey 2013: do not test common variants](https://doi.org/10.1038/gim.2012.165)
+- [GeneReviews: FOLR1](https://www.ncbi.nlm.nih.gov/books/NBK599286/)
+- [GeneReviews: hereditary folate malabsorption](https://www.ncbi.nlm.nih.gov/books/NBK1673/)
+
+
+@vitamin-b12-disorders
+## K
+- Vitamin B12 (cobalamin) runs two enzymes. Failure raises homocysteine, methylmalonic acid (MMA), or both.
+- Cobalamin C (MMACHC) is the commonest inherited type, and raises both.
+- Blood B12 is normal in most inherited cell defects. A normal level does not exclude them.
+- Think of it with unexplained haemolytic uraemic syndrome (HUS), clots, spinal cord disease or psychosis at any age.
+- Treat first with hydroxocobalamin injections. Confirm later.
+- Do not restrict protein, unlike in isolated methylmalonic acidaemia.
+- Always check the mother’s B12 if a baby is affected.
+## B
+Food B12 is released in the stomach, joined to intrinsic factor and absorbed in the last part of the small bowel by cubilin and amnionless. Transcobalamin carries it to cells. Inside, MMACHC strips and prepares it. One part then helps methionine synthase in the cell fluid; the other helps methylmalonyl-CoA mutase in mitochondria. A block high in the pathway affects both, and a block lower down affects only one. Cobalamin C affects about 1 in 100,000 births in Europe and is far more common in parts of China.
+## T
+### Read the pathway
+| Step | Genes | Result |
+| Absorption | CBLIF (GIF), CUBN, AMN | Low B12 |
+| Transport | TCN2 | B12 normal; both high |
+| Shared step | MMACHC, MMADHC, LMBRD1, ABCD4 | Both high |
+| Methionine arm | MTR, MTRR | Homocysteine high |
+| Mitochondrial arm | MMAA, MMAB, MMUT | MMA high |
+### Cobalamin C variants
+| Variant | Usual onset | Note |
+| c.271dup | Early | About 30% of all variants |
+| c.331C>T | Early | Severe |
+| c.394C>T | Later | Often psychiatric |
+| c.482G>A | Later | Often milder |
+| c.609G>A | Mixed | Common in China |
+### Two traps
+- HCFC1 (X-linked) controls MMACHC. Boys have severe epilepsy, with mild or absent biochemistry.
+- Epi-cobalamin C: one MMACHC variant, plus a PRDX1 variant that silences the other copy by methylation. PRDX1 is not on the current NHS panels checked, so ask the laboratory.
+## H
+- Fetal growth, swelling or heart muscle disease.
+- Baby: feeding, sleepiness, floppiness, seizures, wandering eyes.
+- Mouth sores, diarrhoea, infections (TCN2).
+- Kidney failure, blood in urine, high blood pressure.
+- Breathlessness: pulmonary hypertension.
+- Teenager or adult: school decline, psychosis, numb feet, poor balance, bladder trouble, clots.
+- Mother: vegan diet, pernicious anaemia, bowel or stomach surgery, metformin.
+- Nitrous oxide use. Ask directly and without judgement.
+## E
+| Look for | How | Suggests |
+| Eyes | Fix and follow, nystagmus | Early cobalamin C |
+| Retina | Eye clinic | Bull’s eye macula |
+| Head size | Plot | Small, or hydrocephalus |
+| Joint position, vibration | Toes, tuning fork | Spinal cord dorsal columns |
+| Reflexes | Knee brisk, ankle absent | Cord plus nerve |
+| Blood pressure | Right cuff | HUS |
+| Tongue, skin | Smooth, pale, ulcers | Deficiency, TCN2 |
+## I
+- Total homocysteine: often over 100 in untreated disease. Spin or chill the sample quickly.
+- MMA in urine or plasma, methionine (low), acylcarnitines (raised C3).
+- B12, folate, blood film. Large red cells and hypersegmented neutrophils.
+- Take these before the first injection, but never delay the injection.
+- Holotranscobalamin: low in TCN2.
+- Urine protein: raised in Imerslund-Gräsbeck syndrome (CUBN, AMN), usually harmless.
+- Eye check at diagnosis for everyone, with electrical tests of the retina. Echocardiogram and kidney tests.
+- MRI brain and spine as needed.
+### NHS tests
+- R98 covers the main genes for cell processing, transport and absorption, and HCFC1.
+- R201 (atypical HUS) and R257 include MMACHC.
+- R92 (rare anaemia) includes TCN2, CUBN, AMN, GIF, MTR and MTRR. R15 includes TCN2.
+- R54 and R55 (ataxia) and R21 (fetal) include MMACHC.
+- One variant only with a clear biochemical picture: look for a deletion or epi-cobalamin C.
+## V
+| Picture | Think of |
+| Baby of 3 weeks, HUS, nystagmus, large red cells | Cobalamin C |
+| Girl of 15, psychosis, leg clot, homocysteine 120 | Late cobalamin C |
+| Baby of 2 months, pancytopenia, infections, B12 normal | TCN2 deficiency |
+| Child of 4, low B12, protein in urine | Imerslund-Gräsbeck |
+| Breastfed baby, regression, tremor, vegan mother | Maternal deficiency |
+| Man of 22, tingling legs, uses balloons | Nitrous oxide |
+| Baby, acidosis, high ammonia, MMA high, homocysteine normal | MMUT or cobalamin A/B |
+| Boy, intractable seizures, mild MMA, mother’s brother affected | HCFC1 |
+## X
+### Sum 1: how often is c.271dup found?
+If it makes up 30% of variants: two copies in 0.3 × 0.3 = 9%. No copy in 0.7 × 0.7 = 49%. So 51% of patients carry at least one. A test for this variant alone misses half.
+### Sum 2: well brother
+Frequency 1 in 100,000. Square root: 1 in 316. Carriers: about 1 in 160. Child: 2/3 × 1/160 × 1/4 = 1 in 960.
+### Sum 3: HCFC1
+A carrier mother: each son has a 1 in 2 chance of being affected. Before the sex is known, the risk is 1 in 4 for each pregnancy. No affected females have been described.
+## D
+- Diet, pernicious anaemia, bowel disease, nitrous oxide, metformin.
+- Severe MTHFR deficiency; CBS homocystinuria.
+- Isolated methylmalonic acidaemia.
+- Complement-related atypical HUS.
+- Leukaemia, Pearson syndrome, orotic aciduria, thiamine-responsive anaemia.
+- Non-accidental injury has been wrongly suspected in infants with B12 disorders.
+## N
+Early cobalamin C: deaths have fallen with injections, from about 30% in an older series to 11% in a later one. Blood and kidney problems improve. Sight and learning often do not, even with prompt treatment. Late cobalamin C: many improve and some recover fully. In 85 Chinese patients, a longer delay to diagnosis meant a worse outcome. TCN2 deficiency does very well if injections start early and never stop.
+## M
+- Hydroxocobalamin by injection, 1 mg daily to start, then set by response. Tablets do not work in cobalamin C, and cyanocobalamin is less effective.
+- Add betaine when homocysteine is high and methionine low.
+- Folinic acid and carnitine are often used; benefit is unproven.
+- Keep methionine normal. Do not restrict protein, and avoid methionine-free formula.
+- Avoid nitrous oxide.
+- Emergency letter: avoid long fasts; keep injections going in illness.
+- HUS: treat the B12 disorder. Complement blockers do not correct the cause.
+- Follow growth, development, eyes, heart, kidneys, blood pressure and mental health.
+- Maternal deficiency: treat baby and mother.
+- Teach families to inject. Agree a plan for missed supplies.
+## G
+- Autosomal recessive (1 in 4), except HCFC1, which is X-linked.
+- Offer tests to siblings of any age, because adults can be affected and treatable.
+- UK newborn screening does not look for cobalamin C.
+- Be honest: treatment protects life, blood and kidneys better than sight.
+- A person treated for years for a psychiatric illness may feel anger and relief. Allow time.
+## P
+- DNA testing on CVS or amniotic fluid when variants are known.
+- Giving the mother hydroxocobalamin during an affected pregnancy may be considered. Evidence is a few cases only.
+- Give the first dose to an at-risk newborn after samples are taken, without waiting for results.
+- Women with cobalamin C: raise monitoring, continue hydroxocobalamin and betaine, consider clot prevention, and avoid gas and air.
+- Screen and treat low B12 in vegan mothers or after stomach surgery.
+## Q
+? Which two markers define cobalamin C?
+= High homocysteine and high methylmalonic acid, with low or normal methionine.
+? Which form of B12 is used?
+= Hydroxocobalamin by injection.
+? A child with low B12 and protein in the urine?
+= Imerslund-Gräsbeck syndrome, CUBN or AMN.
+? Why is protein not restricted?
+= Methionine is already low, and lowering it further harms growth and brain.
+? Which anaesthetic gas is dangerous?
+= Nitrous oxide. It inactivates methionine synthase.
+## W
+- HUS, coma, stroke or clot: homocysteine and MMA urgently, then inject.
+- Sudden breathlessness: pulmonary hypertension or clot.
+- Leg weakness with bladder change: spinal cord emergency.
+- Any plan to stop injections because blood B12 is “too high”.
+## S
+Metabolic Support UK. Pernicious Anaemia Society. RNIB.
+## R
+- [GeneReviews: intracellular cobalamin disorders](https://www.ncbi.nlm.nih.gov/books/NBK1328/)
+- [Huemer 2017: guideline](https://doi.org/10.1007/s10545-016-9991-4)
+- [Arhip 2024: late-onset review](https://doi.org/10.1186/s13023-024-03021-3)
+- [Ding 2023: 85 patients](https://doi.org/10.1186/s13023-023-02890-4)
+- [Lemoine 2019: kidney disease](https://doi.org/10.1016/j.nephro.2019.03.011)
+
+
+@vitamin-b6-dependent-epilepsy
+## K
+- Seizures in a newborn that resist standard drugs: try vitamin B6 early. This is treatable, and delay harms.
+- Three main genes: ALDH7A1 (commonest), PNPO and PLPBP.
+- ALDH7A1 has a marker in urine and blood, called AASA. PNPO and PLPBP have no simple marker.
+- A clear response does not prove the diagnosis, and a poor first response does not exclude it.
+- Pyridoxine works in ALDH7A1. Some babies with PNPO need the active form, pyridoxal phosphate.
+- PLPBP is not on panel R98. Use R14 or R27 with the right panels, and ask the laboratory.
+- Seizure control alone does not protect learning. In ALDH7A1, add a lysine-reducing diet.
+## B
+The active form of vitamin B6, pyridoxal phosphate (PLP), helps more than 100 enzymes, including those that make the calming signal GABA. In ALDH7A1 deficiency, the breakdown of lysine is blocked. A by-product traps PLP and uses it up. PNPO deficiency stops PLP being made from food. PLPBP is a carrier that keeps PLP safe and available. ALDH7A1 deficiency affects about 1 in 64,000 births by DNA estimates, so many babies are probably missed.
+## T
+### Three genes
+| Gene | What fails | Marker |
+| ALDH7A1 | Lysine breakdown | AASA high |
+| PNPO | Making PLP | None reliable |
+| PLPBP | Handling PLP | None reliable |
+### Response to vitamins
+| Gene | Pyridoxine | PLP |
+| ALDH7A1 | Good | Good |
+| PNPO | About 40% | About 60% |
+| PLPBP | Often good | Often good |
+### Others that can respond
+ALPL (severe hypophosphatasia), hyperprolinaemia type II, and genetic or dietary lack of B6. KCNQ2 epilepsy sometimes seems to respond as well.
+## H
+- Fetal movements like hiccups or fluttering, often in the last weeks.
+- Age at first seizure: hours to days in most. Late-onset ALDH7A1 can start up to about three years.
+- Seizure types: jerks, stiffening, spasms, odd eye movements, long seizures.
+- Irritability, vomiting, poor sleep.
+- Drugs tried, and any response to a vitamin given by chance.
+- “Birth asphyxia” with an easy birth and normal cord gases.
+- Brothers or sisters who died with seizures. Related parents.
+- Isoniazid, or very high maternal B6.
+## E
+| Look for | How | Suggests |
+| Alertness | Settling, eye contact | Encephalopathy |
+| Belly | Swollen, vomiting | Seen in ALDH7A1 |
+| Eyes | Rolling, darting | PLPBP, PNPO |
+| Tone | Floppy, then stiff | All types |
+| Chest, limbs | Soft skull, short limbs | Hypophosphatasia |
+| Skin, hair | Rash, thin hair | Biotinidase deficiency |
+| Feet (treated) | Ankle jerks, vibration | Pyridoxine nerve damage |
+## I
+- Do not wait for tests before treating.
+- Urine and plasma AASA, or the related marker P6C. They stay high on pyridoxine, so later testing still works.
+- Pipecolic acid: raised in ALDH7A1, but also in peroxisomal disease.
+- AASA is also high in molybdenum cofactor and sulfite oxidase deficiency. Check urate and urine sulfite.
+- Glucose, lactate, ammonia, amino acids, calcium, magnesium, alkaline phosphatase. Low glucose and high lactate occur in B6 disorders and can mislead.
+- EEG with video, before and after the dose if it causes no delay. Burst suppression is common but can be normal.
+- MRI: often normal; thin corpus callosum or bleeding in some.
+### NHS tests
+- R14: rapid genome for an acutely unwell child. Start here for a baby in intensive care.
+- R98 includes ALDH7A1, PNPO and ALPL, but not PLPBP.
+- R27 and R21 (fetal) include ALDH7A1 and PLPBP. R27 also has PNPO.
+- R102, R104 and R100 include ALPL.
+## V
+| Picture | Think of |
+| Newborn, seizures at 6 hours, stops within minutes of pyridoxine, AASA high | ALDH7A1 |
+| Preterm baby, burst suppression, brief response to pyridoxine, better on PLP | PNPO |
+| Baby, seizures, small head, AASA normal, good response | PLPBP |
+| Newborn, seizures, soft bones, very low alkaline phosphatase | Hypophosphatasia |
+| Newborn, seizures, low urate, MRI like asphyxia | Molybdenum cofactor deficiency |
+| Newborn, seizures day 3, father had the same | KCNQ2 |
+| Baby, hiccups, coma, high glycine in spinal fluid | Non-ketotic hyperglycinaemia |
+| Child of 2, seizures, long fevers, partial control | Late ALDH7A1 |
+## X
+### Sum 1: carriers
+Frequency 1 in 64,000. Square root: 1 in 253. Carriers: about 1 in 127. Well brother of an affected child: 2/3 × 1/127 × 1/4 = about 1 in 760.
+### Sum 2: reading a vitamin trial
+These figures are invented to show the method. Of 100 babies with resistant seizures, 5 have a B6 disorder and 95% of them respond (about 5). Of the other 95, 10% settle by chance in the same hour (about 10). So of 15 who “respond”, 5 have the disorder: 1 in 3. This is why a marker and gene test must follow.
+### Sum 3: next baby
+1 in 4. Of three well siblings, the chance that all are unaffected was 3/4 × 3/4 × 3/4 = 42%. One affected child in four is not reassurance for the fifth.
+## D
+- Low oxygen at birth, infection, low glucose, low calcium, stroke.
+- KCNQ2, KCNQ3, SCN2A, STXBP1 and other early epilepsies.
+- GLUT1 deficiency, biotinidase deficiency, cerebral folate deficiency, serine disorders: all treatable.
+- Molybdenum cofactor deficiency type A: treatable with fosdenopterin if very early.
+- Non-ketotic hyperglycinaemia, Zellweger spectrum, mitochondrial disease.
+## N
+Untreated, these disorders can kill through prolonged seizures. In ALDH7A1 deficiency, most become seizure-free on pyridoxine, but at least 75% have learning difficulty or delay. In PNPO deficiency about 60% have developmental problems, more often after late diagnosis. In PLPBP deficiency about 60% need another seizure drug, and just over half have some developmental difficulty. Seizures return within days if the vitamin stops.
+## M
+- Acute trial, in intensive care: pyridoxine 100 mg into a vein with breathing support ready, because sudden apnoea can occur. Follow the local protocol. Repeat or continue by mouth, since some respond over days.
+- If the response is absent or partial, change to PLP. Continue until marker and gene results are back.
+- Long-term ALDH7A1 doses in the consensus guideline: newborn 100 mg a day; infants 30 mg/kg a day, maximum 300 mg; older children and adults 30 mg/kg a day, maximum 500 mg.
+- Too much pyridoxine damages sensory nerves. Check vibration and ankle jerks.
+- PLP needs liver monitoring. Use the lowest dose that works, split over the day.
+- ALDH7A1: lysine-restricted diet, with or without arginine, through a metabolic dietitian. The gain is greatest when started in the first months.
+- Fever or illness: the daily pyridoxine dose may be doubled for a few days, under the written plan.
+- Drugs such as carbamazepine, valproate, phenytoin and phenobarbital can lower PLP. Review with neurology.
+- Emergency letter, home supply and a “never stop” alert.
+## G
+- Autosomal recessive, 1 in 4 for all three genes.
+- Explain that the vitamin is a medicine for life, not a supplement.
+- Say plainly that good seizure control and learning problems can go together.
+- If a sibling died with seizures, offer to look for stored blood spots.
+- Late diagnosis brings guilt. Nobody could see it without the right test.
+## P
+- Offer prenatal testing where it would change care at birth, or preimplantation testing.
+- GeneReviews suggests considering pyridoxine 50 to 100 mg a day for the mother in the second half of pregnancy, if the baby is affected or at risk. Evidence is small. Use pyridoxine, not PLP.
+- Treat the newborn from birth, or watch with EEG, until the gene result is known.
+- Plan birth where intensive care is on site.
+## Q
+? Which marker is raised in ALDH7A1 deficiency?
+= Alpha-aminoadipic semialdehyde (AASA).
+? Which other disorder raises AASA?
+= Molybdenum cofactor or sulfite oxidase deficiency.
+? Why have breathing support ready?
+= The first dose can cause sudden apnoea.
+? What diet is added, and why?
+= Low lysine, to reduce the toxic by-product and protect learning.
+? What does too much pyridoxine do?
+= Sensory nerve damage.
+## W
+- Newborn with resistant seizures: B6 trial now.
+- Apnoea after a dose.
+- Vomiting, missed doses or fever in a treated child: seizures may return.
+- Unsteady walking or numb feet: check the dose.
+## S
+Metabolic Support UK. Young Epilepsy. Epilepsy Action.
+## R
+- [GeneReviews: ALDH7A1](https://www.ncbi.nlm.nih.gov/books/NBK1486/)
+- [GeneReviews: PNPO](https://www.ncbi.nlm.nih.gov/books/NBK581452/)
+- [GeneReviews: PLPBP](https://www.ncbi.nlm.nih.gov/books/NBK589231/)
+- [Coughlin 2021: consensus guideline](https://doi.org/10.1002/jimd.12332)
+- [Johnstone 2019: PLPBP](https://doi.org/10.1093/brain/awy346)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
