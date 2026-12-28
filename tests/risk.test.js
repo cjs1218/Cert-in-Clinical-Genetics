@@ -112,6 +112,12 @@ const goes = i => i.startsWith('topic-') ? T.has(i.slice(6)) : bid.has(i);
 for (const m of C.MAPS) { ok(/^[a-z-]+$/.test(m.id) && C.AREAS.some(a => a.id === m.area) && m.name && m.sub && m.tip && m.rows.length >= 4 && m.rows.length <= 6 && m.rows.every(r => r[0] && r[1] && r[2].length), 'mind map ' + m.id); for (const l of JSON.stringify(m.rows).matchAll(/\[([^\]|"\[]+)\|([^\]]+)\]/g)) ok(goes(l[2]), 'mind map link ' + m.id + ' ' + l[2]); ok(!/\|/.test(JSON.stringify(m.rows).replace(/\[[^\]|"\[]+\|[^\]]+\]/g, '')), 'mind map brackets ' + m.id); }
 for (const [i, l] of C.SEARCH_NAMES) ok(goes(i) && l.length, 'search name ' + i);
 { const { print } = require('../tools/dates.js'); ok(C.BOOK.every(b => C.DATES[b.id] && C.DATES[b.id][0] === print(b)), 'chapter dates are out of date: run node tools/dates.js'); }
+// In a chapter marked as checked, every figure must carry a source number or an open "source?" mark.
+{ const stat = /\d ?%|\b1 in [\d,]+|\d-fold|\d times|\b(HR|RR|OR) \d/, sum = /^[^%]*(1 in 2|1 in 4)\b(?!\d)|×|first cousins|(close to|near) 50%/; let n = 0, open = 0;
+  for (const b of C.BOOK.filter(b => b.checked)) { ok(/^\d{4}-\d\d-\d\d$/.test(b.checked), 'checked date ' + b.id);
+    for (const [k, h] of b.full) if (!'RQSKWG'.includes(k)) for (const x of h.split(/<\/(?:li|p|table|h3)>/)) { const plain = x.replace(/<sup.*?<\/sup>/g, '').replace(/<[^>]+>/g, ' '); if (!stat.test(plain) || sum.test(plain)) continue; n++; ok(x.includes('class="src"'), `no source beside a figure in ${b.id} ${k}: ${plain.slice(0, 90)}`); }
+    open += b.full.map(p => p[1]).join('').split('source?</sup>').length - 1; }
+  console.log(C.BOOK.filter(b => b.checked).length + ' chapters with traced figures: ' + n + ' passages, ' + open + ' marks still open'); }
 { const c = C.BOOK.flatMap(b => [...b.full.find(p => p[0] === 'Q')[1].matchAll(/<summary>(.*?)<\/summary><p>(.*?)<\/p>/g)].map(m => b.id + m[1])); ok(new Set(c).size === c.length, 'flashcards repeated: ' + c.filter((x, i) => c.indexOf(x) !== i)); console.log(c.length + ' flashcards, ' + C.MAPS.length + ' mind maps'); }
 console.log(bad ? bad + ' problems' : 'All checks passed');
 process.exit(bad ? 1 : 0);

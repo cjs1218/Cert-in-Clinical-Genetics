@@ -109,3 +109,10 @@ button.back{margin:0 0 14px}#s-D a{text-decoration:underline;text-underline-offs
 .gal{display:grid;gap:18px}.gal .pict{margin:0;width:100%}@media(min-width:900px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
 #report{width:min(620px,calc(100vw - 24px));max-height:calc(100dvh - 32px);overflow-y:auto;border:0;border-radius:14px;padding:20px;background:var(--bg);color:var(--ink);box-shadow:0 12px 48px rgb(0 0 0/.35)}#report::backdrop{background:rgb(8 24 28/.6)}#report h2{margin:0 0 8px}#report label{display:block;margin:12px 0 6px}#report pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:16px;background:var(--soft);padding:12px 14px;border-radius:8px;margin:12px 0}
 @media print{.rep,.hide{display:none}}
+
+/* Source numbers beside figures */
+.src { font-size: .72em; line-height: 0; margin-left: 1px; white-space: nowrap; }
+.src a { padding: 6px 4px; font-weight: 600; }
+.src + .src { margin-left: 2px; }
+.src:not(:has(a)) { color: var(--mute); font-style: italic; }
+.refs { padding-left: 1.6em; }

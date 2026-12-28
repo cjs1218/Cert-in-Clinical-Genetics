@@ -48,6 +48,12 @@ Every page has a Report a problem button. Reports are kept in the reader’s bro
 
 The readers are doctors. Use the medical term in chapters, questions and answers (trachea, metastasis, hypotonia, intellectual disability), and explain harder terms in `content/glossary.js`. Plain words belong in the glossary, in what a patient says, and in examples of what to say to a patient.
 
+## Sources beside figures
+
+In `content/deep.js` and `deep2.js`, write `[@Yang 2020]` after a figure. It becomes a small numbered link to the reference in `## R` whose label starts with those words. A paper named in the text ("Yang 2020") gets its number automatically. `[@?]` shows "source?" and means that nobody has traced the figure yet.
+
+When every figure in a chapter has a source or an open `[@?]`, add `## F` with the date. The tests then fail if a figure in that chapter has neither. Only write a source that you have read and that gives that figure.
+
 ## Add or correct a question
 
 Edit the file for that area in `content/`. Each single best answer question looks like this:

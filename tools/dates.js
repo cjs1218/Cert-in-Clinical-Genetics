@@ -2,7 +2,8 @@
 const fs = require('fs'), path = require('path'), vm = require('vm'), dir = path.join(__dirname, '../content/');
 const files = [...fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8').matchAll(/content\/(\w+)\.js/g)].map(m => m[1]).filter(f => f !== 'dates');
 const BOOK = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\nBOOK');
-const print = b => { const t = JSON.stringify([b.full, b.key, b.look]); let h = 5381; for (let i = 0; i < t.length; i++) h = (h * 33 ^ t.charCodeAt(i)) >>> 0; return h.toString(36); };
+// Added source numbers are not a change of content.
+const print = b => { const t = JSON.stringify([b.full, b.key, b.look]).replace(/<sup class=.{1,2}src.*?<\/sup>/g, '').replace(/<ol class=.{1,2}refs.{1,2}>(.*?)<\/ol>/g, '<ul>$1</ul>'); let h = 5381; for (let i = 0; i < t.length; i++) h = (h * 33 ^ t.charCodeAt(i)) >>> 0; return h.toString(36); };
 module.exports = { print };
 if (require.main === module) {
   let old = {}; try { old = vm.runInNewContext(fs.readFileSync(dir + 'dates.js', 'utf8') + '\nDATES'); } catch (e) { /* first run */ }
