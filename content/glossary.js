@@ -829,6 +829,20 @@ plasmalogens = special fats made in peroxisomes. The eye, brain and bone need th
 phytanic acid = a fat from dairy, meat and fish that builds up when peroxisomes do not work.
 ketogenic diet = a high-fat, very low carbohydrate diet that gives the brain ketones as fuel.
 thymidine phosphorylase = the enzyme missing in MNGIE. Without it, thymidine rises and harms mitochondrial DNA.
+pericentric = including the centromere. A pericentric inversion turns round a piece that contains the centromere.
+paracentric = not including the centromere. The turned piece lies within one arm of the chromosome.
+recombinant chromosome = a new, unbalanced chromosome made when crossover happens inside an inversion loop.
+marker chromosome; marker chromosomes = a small extra chromosome that cannot be identified by banding alone.
+diandric = with two sets of chromosomes from the father.
+digynic = with two sets of chromosomes from the mother.
+partial mole; partial molar = a placenta with cysts and an extra set of chromosomes from the father.
+trisomy rescue = loss of the extra chromosome from an embryo that began with three copies.
+isodisomy = two identical copies of one chromosome, both from the same parent.
+heterodisomy = both of one parent’s two different copies of a chromosome, with none from the other parent.
+chimera; chimerism = a person with cells from two different embryos or people.
+idic = short for isodicentric: a mirror-image chromosome with two centromeres.
+non-convulsive status epilepticus = a long seizure without shaking. The person may seem confused or vacant.
+XIST = the gene on the X chromosome that switches off the X it sits on.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

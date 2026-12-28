@@ -49136,4 +49136,1157 @@ The Lily Foundation. Muscular Dystrophy UK. Children’s Liver Disease Foundatio
 - [Hirano 2021: MNGIE consensus](https://doi.org/10.1002/jimd.12300)
 - [Keshavan 2024: DGUOK](https://doi.org/10.1016/j.ymgme.2024.108554)
 - [NICE: TK2 project](https://www.nice.org.uk/guidance/indevelopment/gid-hst10063)
+
+@chromosome-inversions
+## K
+- A piece of chromosome breaks out, turns round and rejoins. Carriers are nearly always well.
+- Pericentric inversions include the centromere. Paracentric ones do not.
+- The danger is one crossover inside the inverted loop during egg or sperm formation.
+- Pericentric: the bigger the inverted piece, the smaller the imbalance, and the more likely a baby survives with problems.
+- Paracentric: imbalance is usually lethal very early, so liveborn risk is low.
+- Common harmless variants: inv(9), inv(2)(p11q13), inv(10)(p11q21), and some of chromosomes 1, 16 and Y.
+- An array in the carrier is normal. You need a karyotype or genome sequencing.
+## B
+About 1 to 2% of people carry inv(9), a normal variant. Other pericentric inversions are found in about 1 in 1,000 or fewer people, and paracentric in a similar number. Most are inherited from a well parent. They come to light through infertility, miscarriage, an affected child, or chance. Small inversions that break a gene can cause disease directly, such as the F8 inversions in severe haemophilia A.
+## T
+### Two types compared
+| Feature | Pericentric | Paracentric |
+| Centromere | Inside | Outside |
+| After crossover | Extra one end, missing the other | Two centromeres or none |
+| Liveborn imbalance | Possible | Rare |
+| Miscarriage | Some increase | Little or some increase |
+### Sperm studies
+| Inverted share of chromosome | Unbalanced sperm |
+| Under 30% | None seen |
+| 30 to 50% | Few |
+| Over 50% | Many, up to about 38% |
+### Known recurrent syndromes
+- rec(8), San Luis Valley syndrome: from inv(8)(p23q22), in families of Hispanic origin in the United States. Heart defects and delay.
+- rec(18): extra 18q with missing 18p, or the reverse.
+- rec(4): one form looks like Wolf-Hirschhorn syndrome.
+## H
+- How was the inversion found? This is the best guide to risk.
+- Children or relatives with birth defects or delay.
+- Miscarriages and stillbirths, with weeks.
+- Time to conceive; semen results.
+- Exact breakpoints from the report.
+- Who else in the family has been tested?
+- If a child is affected: did the array show one end gained and the other lost?
+## E
+| Look for | How | Suggests |
+| Carrier | Brief general check | Usually normal |
+| Affected child, face | Compare with syndromes at each end | Recombinant chromosome |
+| Child, heart | Murmur, scan | rec(8), rec(4) |
+| Child, growth | Chart | Imbalance |
+| Carrier with a disease | Match to genes at the break | Broken gene |
+## I
+- Draw the chromosome. Measure the inverted piece as a share of the whole.
+- Work out both recombinants: extra p end with missing q end, and the reverse.
+- Look for liveborn reports of each imbalance in DECIPHER, Unique and PubMed.
+- Array on the child. Terminal gain at one end and terminal loss at the other of the same chromosome strongly suggests a parental pericentric inversion.
+- Genome sequencing can place the breaks and show a damaged gene.
+### NHS tests
+- R463: karyotype or targeted study for a suspected rearrangement in the proband.
+- R465: cascade testing for a known rearrangement.
+- R464: parents after recurrent miscarriage when tissue is not available. R466: unexplained infertility.
+- R22 for array on a prenatal sample or pregnancy loss.
+## V
+| Picture | Think of |
+| Well man, inv(9)(p12q13) found by chance | Normal variant; no action |
+| Baby, heart defect, 8q gain and 8p loss | rec(8) |
+| Baby, 4p loss with 4q gain | rec(4), parental inversion |
+| Couple, two miscarriages, inv(3)(p25q26), 70% of chromosome | Real liveborn risk |
+| Fetus, inv(7)(q11q31), father has it | Paracentric; good outlook |
+| Boy, severe haemophilia, normal F8 sequence | F8 intron 22 inversion |
+## X
+### Sum 1: how big is it?
+Chromosome of 150 Mb. Inverted piece 105 Mb: 70%. Each end is about 22 Mb. The recombinant gains one end and loses the other. Losses of this size may survive in some regions, so check the genes.
+### Sum 2: working figures
+| Situation | Liveborn affected child |
+| Pericentric, found through an affected child | About 5 to 15% |
+| Pericentric, found another way | About 1% or less |
+| Paracentric | Usually well under 1% |
+| inv(8)(p23q22) | About 6% |
+### Sum 3: children of a carrier
+Among healthy children, half carry the inversion and half have normal chromosomes.
+### Sum 4: new inversion before birth
+In a large US and Canadian survey, 3 of 32 fetuses (9.4%) with a new balanced inversion had a serious anomaly. The number is small, so the true figure is uncertain. Array, sequencing and scans now refine it.
+## D
+- Insertion within a chromosome: looks like a paracentric inversion but has a much higher risk, up to 50% of pregnancies unbalanced in theory. Ask the laboratory if it is certain.
+- Reciprocal translocation.
+- Simple terminal deletion or duplication.
+- Normal variant of the centromere region.
+- Complex rearrangement, if three or more breaks are found.
+## N
+Carriers have normal health and lifespan. Some men have low sperm counts. The risk is the same in each pregnancy. Women with some inversions seem more likely than men to have a recombinant child, for example with chromosome 18.
+## M
+- No medical care for the carrier.
+- Normal variants: reassure, do not test the family, and do not offer prenatal tests for them. A study of 65 families with inv(10)(p11.2q21.2) found no recombinant child.
+- Others: written summary, breakpoints and a named contact for early pregnancy.
+- Affected child: manage by the imbalance found.
+- Couples with infertility: treat other causes too.
+## G
+- Use a ribbon or strip of paper to show the loop.
+- Say which outcomes can happen: normal, same inversion, unbalanced.
+- Explain why a large inversion can carry more risk than a small one. This surprises people.
+- Offer testing to adult relatives, starting with parents and siblings.
+- Correct any earlier alarm caused by a harmless variant.
+- Give the family a one-page summary with the exact breakpoints, so that a future laboratory can repeat the right test quickly.
+## P
+- Prenatal testing by CVS or amniocentesis with array, plus karyotype if carrier status matters.
+- NIPT is not designed to find these imbalances.
+- PGT for structural change is possible when risk is real.
+- Same balanced inversion as a well parent: outlook as for any pregnancy.
+## Q
+? Why does a large pericentric inversion carry more liveborn risk?
+= The two ends are small, so the imbalance is small enough to survive.
+? What array pattern suggests a parental inversion?
+= Gain at one end and loss at the other end of the same chromosome.
+? Should relatives be tested for inv(9)(p12q13)?
+= No. It is a normal variant.
+? What happens after a crossover in a paracentric loop?
+= Chromosomes with two centromeres or none, which are usually lethal.
+? What must a paracentric inversion not be confused with?
+= An insertion within the chromosome, which carries far more risk.
+## W
+- Do not quote translocation risks for an inversion.
+- Do not label a normal variant as the cause of miscarriage.
+- Terminal gain and loss on one chromosome: always test both parents.
+## S
+Unique. Miscarriage Association.
+## R
+- [Anton 2005: sperm studies](https://doi.org/10.1159/000086903)
+- [Morel 2007: size and risk](https://doi.org/10.1093/humrep/del317)
+- [Collinson 1997: inversion 10 is a variant](https://doi.org/10.1007/s004390050609)
+- [Wang 2023: recombinant 18](https://doi.org/10.1038/s10038-023-01157-x)
+- [Unique: rare chromosome guides](https://rarechromo.org/)
+
+
+@ring-chromosomes
+## K
+- Both ends of a chromosome break or fuse, and the chromosome closes into a circle.
+- Effects come from three things: lost end pieces, unstable cell division, and the ring shape itself.
+- “Ring syndrome”: poor growth with few other signs, whatever the chromosome.
+- Rings are lost or doubled during cell division, so mosaicism is common.
+- Ring 20: a child with hard-to-treat epilepsy and a normal array. Only a karyotype finds it.
+- Ring 22: Phelan-McDermid features, plus a tumour risk from NF2 and SMARCB1.
+- Ring 14: epilepsy, retinal pigment and infection.
+## B
+Rings occur in about 1 in 30,000 to 60,000 births. Any chromosome can form one. About 99% are new. A ring that replaces a normal chromosome gives 46 chromosomes. A small extra ring gives 47 and is a type of marker chromosome. Some rings lose almost nothing, yet still cause illness, which tells us that the shape matters.
+## T
+### Why a ring causes trouble
+| Mechanism | Effect |
+| Loss of end genes | Syndrome of that deletion |
+| Rings tangle in division | Cells die: poor growth |
+| Ring lost | Monosomy cells |
+| Ring doubled | Trisomy-like cells |
+| Genes near ends silenced | Disease without deletion |
+### Rings to know
+| Ring | Clues |
+| r(13) | Thumbs, brain, retinoblastoma if 13q14 lost |
+| r(14) | Epilepsy, retina, infections |
+| r(15) | Growth; heart, IGF1R loss |
+| r(18) | Mix of 18p and 18q loss |
+| r(20) | Epilepsy, normal looks |
+| r(21) | Often well; infertility |
+| r(22) | Speech, autism, tumours |
+| r(X) | Turner; severe if XIST lost |
+## H
+- Birth size, growth, puberty.
+- Development and speech; loss of skills when seizures began.
+- Seizures: age, night-time fear, long spells of confusion.
+- Vision, hearing, infections, skin patches.
+- Has a karyotype ever been done, or only an array?
+- Fertility: men with low sperm count, women with miscarriages.
+- Parents’ karyotypes.
+- Headache, balance or hearing change in ring 22.
+## E
+| Look for | How | Suggests |
+| Growth | Height, weight, head | Ring syndrome |
+| Skin | Pale and dark patches | Mosaicism |
+| Thumbs | Size, position | r(13) |
+| Retina | Eye clinic | r(14) pigment; r(13) tumour |
+| Hearing, balance | Test | r(22) schwannoma |
+| Neck, hands, heart | Turner signs | r(X) |
+| Behaviour in clinic | Vacant spells | r(20) status |
+## I
+- Karyotype with at least 50 to 100 cells when mosaicism is likely. State “ring chromosome” on the form.
+- Array: size of deletions. A normal array does not exclude a ring.
+- FISH for end regions, and for XIST in ring X.
+- Skin sample if blood is normal but suspicion is high.
+- EEG, including sleep, in ring 20 and 14. Runs of slow waves at the front are typical in ring 20.
+- Parents’ karyotypes always.
+- Heart, kidney and hormone checks by chromosome.
+### NHS tests
+- R463: karyotype for a suspected ring or other rearrangement.
+- R265: extended count for mosaicism. This is the one to request for ring 20 when an array or genome is normal.
+- R298: FISH. R468: sex chromosome structure.
+- R465 for parents and relatives.
+- Epilepsy gene sequencing, exome or genome may miss a ring. Tell the laboratory what you suspect.
+## V
+| Picture | Think of |
+| Girl of 7, night terrors with seizures, long confused spells, normal array | r(20) |
+| Boy, small, café-au-lait patches, mild delay, few other signs | Ring syndrome |
+| Child, autism, little speech, low tone, 22q13 loss | r(22) or deletion |
+| Baby, seizures, retinal specks, chest infections | r(14) |
+| Well man, very low sperm count, small height | r(21) |
+| Girl, short, severe learning disability, mosaic 45,X | r(X) without XIST |
+## X
+### Sum 1: how many cells?
+A ring is in 5% of cells. In 30 cells, the chance of missing it is 0.95 to the power 30 = 21%. In 100 cells it is under 1%.
+### Sum 2: tumours in ring 22
+The lifetime risk is put at 2 to 4%, or 1 in 25 to 50. People who do have tumours often have several.
+### Sum 3: ring 22 among Phelan-McDermid syndrome
+A ring is the cause in 10 to 20%. In a clinic of 50 people, expect 5 to 10. So offer all of them a karyotype.
+### Sum 4: recurrence
+New ring, both parents normal: usually under 1%. Mother with a ring: up to 1 in 2 pregnancies receive it, and the child is often more severely affected than she is. Miscarriage is also common.
+## D
+- Simple deletions at the chromosome ends.
+- Marker chromosomes.
+- Silver-Russell syndrome and other small stature.
+- Genetic epilepsies with normal imaging; autoimmune encephalitis for ring 20.
+- NF1 or mosaic skin disease.
+- Primordial dwarfism and DNA repair disease.
+## N
+Outlook depends on the chromosome and the lost genes. In ring 20, most children develop normally until seizures begin, at a median age of 7. In a review of 192 people, 88% of those with information had long non-convulsive seizures, and 80% did not respond to drugs. A higher share of ring cells goes with earlier seizures. In ring 21 without gene loss, health may be normal. Ring 14 epilepsy may ease after early childhood.
+## M
+- Follow growth, development, hearing and vision.
+- Growth hormone: evidence is limited. Discuss tumour risk and stop if there is no benefit.
+- Ring 20: specialist epilepsy centre. EEG when behaviour changes, as this may be a seizure. Surgery is seldom helpful.
+- Ring 22: the European consensus advises a personal follow-up plan for NF2-related tumours, with brain imaging at age 14 to 16. Early childhood rhabdoid tumours are a separate, rarer risk.
+- Ring 13 with 13q14 loss: retinoblastoma eye checks from birth.
+- Ring 14: eye checks, treat infection early.
+- Ring X: Turner syndrome care.
+- Avoid needless scans where no tumour gene is involved.
+## G
+- Use a bracelet to explain it: closed ends, and why copying can tangle.
+- Do not promise a mild outcome because the array is normal.
+- Mosaic level in blood guides ring 20 a little, but not other rings.
+- Parents with a ring, even if well, need reproductive advice.
+- Finding ring 20 after years of drug trials brings relief and grief together.
+## P
+- Prenatal finding of a ring: array, detailed scan, parents’ karyotypes, and more cells counted.
+- A small deletion does not guarantee a mild outcome, as growth and ring effects remain.
+- Carrier mother: CVS or amniocentesis with karyotype as well as array.
+- PGT is possible, but mosaic embryos make it harder.
+## Q
+? Which ring is missed by array and exome?
+= Ring 20, as there is often no loss.
+? What is ring syndrome?
+= Poor growth with few other signs, caused by unstable cell division.
+? Which tumour genes matter in ring 22?
+= NF2 and SMARCB1.
+? Why is a ring X without XIST severe?
+= It cannot be switched off, so its genes stay active in double dose.
+? How many cells should be counted?
+= At least 50 to 100 if mosaicism is suspected.
+## W
+- Long confusion or staring in ring 20: urgent EEG and treatment.
+- Hearing loss, headache or weakness in ring 22: MRI.
+- White pupil in ring 13: same-week eye review.
+## S
+Unique. Ring20 Research and Support UK. Phelan-McDermid Syndrome Foundation UK.
+## R
+- [Guilherme 2011: how rings form](https://doi.org/10.1186/1471-2350-12-171)
+- [Peron 2020: ring 20 review](https://doi.org/10.3389/fneur.2020.613035)
+- [Brenton 2026: ring 20 epilepsy](https://doi.org/10.1016/j.eplepsyres.2026.107874)
+- [Koza 2023: ring 22 consensus](https://doi.org/10.1016/j.ejmg.2023.104773)
+- [Ring20 Research and Support UK](https://ring20researchsupport.co.uk/)
+
+
+@marker-chromosomes
+## K
+- A small extra chromosome that cannot be identified by banding alone.
+- About 7 in 10 new ones cause no problems. The rest range from mild to severe.
+- Ask four questions: inherited or new? Which chromosome? Does it carry active genes? How many cells?
+- Same marker in a well, non-mosaic parent: reassuring.
+- Most come from chromosome 15. Large ones containing 15q11 to q13 cause a severe syndrome.
+- Always consider uniparental disomy (UPD), above all with markers from 14 and 15.
+- In Turner syndrome with a marker, look for Y material.
+## B
+A small supernumerary marker chromosome (sSMC) is no larger than chromosome 20. In pooled data from over a million tests, markers were found in 0.075% of prenatal samples, 0.044% of newborns, 0.125% of infertile people and 0.29% of people with learning disability. About 30% are inherited. Around 2.7 million people worldwide carry one, most unknowingly.
+## T
+### Shapes
+| Shape | Usual origin | Note |
+| Inverted duplication | 15, 22 | Two centromeres |
+| Tiny centric piece | 13, 14, 15, 21, 22 | Often harmless |
+| Small ring | Any | Often mosaic |
+| Isochromosome | 12p, 18p, 9p | Known syndromes |
+| Neocentric | Chromosome ends | Rare, often harmful |
+### Named syndromes
+| Marker | Syndrome |
+| idic(15) with 15q11-q13 | Dup15q: low tone, epilepsy, autism |
+| i(12p) | Pallister-Killian |
+| i(18p) | Tetrasomy 18p |
+| inv dup(22)(q11) | Cat eye |
+| der(22)t(11;22) | Emanuel |
+| i(9p) | Tetrasomy 9p |
+## H
+- Why was the test done: age, scan, screening, infertility, delay?
+- Either parent known to have a marker?
+- Father’s fertility: markers are over-represented in men with low counts.
+- Child: tone, seizures, feeding, growth, behaviour.
+- Anal, eye, ear or heart problems (cat eye).
+- Previous miscarriages.
+- Pregnancy scan findings.
+## E
+| Look for | How | Suggests |
+| Tone, seizures | Infant examination | Dup15q |
+| Hair, face | Sparse at temples | Pallister-Killian |
+| Iris | Lower gap | Cat eye |
+| Ears | Pits, tags | Cat eye, Emanuel |
+| Anus | Position | Cat eye |
+| Skin | Streaks of colour | Mosaicism |
+| Well parent | Brief check | Harmless marker |
+## I
+- Array first: shows any active gene content, and its origin.
+- If the array is normal, the marker holds little or no active DNA.
+- FISH or karyotype for shape, and to find those that arrays miss.
+- Parents’ karyotypes, quickly.
+- UPD test for chromosomes with imprinted genes: 6, 7, 11, 14, 15 and 20.
+- Mosaic level: count more cells, and consider a second tissue.
+- In dup15q: methylation shows whether the extra copies are maternal, which is the harmful type.
+### NHS tests
+- R463: characterise an abnormal chromosome. R298: FISH.
+- R465: parents. R265: extended count for mosaicism.
+- R22: prenatal array. R28: array in a child.
+- R263: UPD. R47 or R48 for methylation of 15q11.
+- R468 when the marker may come from X or Y.
+## V
+| Picture | Think of |
+| Fetus, marker, normal scan, same in well father | Low concern |
+| Baby, floppy, later spasms, 15q11-q13 at four copies | idic(15) |
+| Newborn, iris gap, ear pits, imperforate anus | Cat eye syndrome |
+| Child, sparse temple hair, streaky skin, normal blood | Pallister-Killian |
+| Baby, tiny marker 15, floppy, poor suck | Prader-Willi by UPD |
+| Girl, short, 45,X with marker, large clitoris | Y material |
+| Man, no sperm, tiny marker 14 or 22 | Infertility link |
+## X
+### Sum 1: new marker before birth, nothing else known
+A study of 108 cases gave a 26% risk of abnormality. With a normal high-resolution scan, it fell to 18%.
+### Sum 2: adding the array
+Suppose 26 of 100 new markers are harmful, and the array shows gene content in 90% of harmful and 10% of harmless ones. Normal array: 2.6 harmful and 66.6 harmless. Risk: 2.6 ÷ 69.2 = about 4%. The array figures are examples to show the method.
+### Sum 3: inherited marker
+If a well parent carries it in all cells: half of children receive it, and the added risk is small. If the parent is mosaic, it may be harmful in the child, who could have it in every cell.
+### Sum 4: population
+Prenatal 0.075% is about 1 in 1,330. A unit with 3,000 births a year and wide testing might meet two.
+## D
+- Ring chromosome replacing a normal one.
+- Unbalanced translocation, such as Emanuel syndrome: test the mother for t(11;22).
+- Double minutes or acquired change in leukaemia.
+- Culture artefact, if in one cell only.
+- Trisomy 21 or 18 mosaicism, when a small extra chromosome has been misread.
+## N
+Harmless markers have no effect on life. Harmful ones follow the genes they carry. Maternal idic(15): severe delay, autism, epilepsy often hard to control, and a raised risk of sudden death in epilepsy. Tetrasomy 18p: moderate delay with spasticity. Cat eye syndrome: from no signs to severe malformation, even in one family. The level in blood does not predict severity well.
+## M
+- Harmless: reassure, record clearly in notes, and say no follow-up is needed.
+- Dup15q: sleep EEG, seizure plan, development and behaviour support.
+- Cat eye: heart, kidney, anus, eye and palate checks.
+- Pallister-Killian: diaphragm, hearing, seizures.
+- Y material in Turner syndrome: discuss gonad removal. In one Chinese series, 10 of 11 tested girls with a marker had SRY.
+- Infertile men: usual treatment, with genetic counselling.
+## G
+- Avoid “abnormal chromosome” until you know what it holds.
+- 30 to 50% of pregnancies with a marker have been ended, though most babies would have been well. Get the facts before decisions, and quickly.
+- Tell parents what is known, what is not, and when the next result comes.
+- Relatives: offer testing if it changes care.
+- A well parent with the same marker is the most reassuring fact you can find, so test both parents at once.
+- Markers from chromosome 15 without active genes are common and safe to call harmless once UPD is excluded.
+## P
+- Order together: array, parents’ karyotypes, FISH, UPD if relevant, detailed scan and heart scan.
+- Set a date for the joint appointment.
+- New marker from 14 or 15: UPD test even if the array is normal.
+- Emanuel syndrome: recurrence of a few percent for carrier mothers.
+- Later pregnancies after a new marker: risk is low, under 1%. Offer testing if wanted.
+## Q
+? What share of new markers are harmless?
+= About 70%.
+? What does a normal scan do to the risk?
+= Lowers it from about 26% to 18%.
+? Which imprinting test is needed for a marker 15?
+= Methylation or UPD testing for Prader-Willi and Angelman syndromes.
+? What does a marker in Turner syndrome suggest?
+= X or Y material; Y material raises tumour risk.
+? Why ask whether a carrier parent is mosaic?
+= The child may have the marker in all cells and be affected.
+## W
+- Never counsel on a marker without knowing its origin, if time allows testing.
+- Floppy newborn with a tiny marker 15: test methylation now.
+- Seizures or vacant spells in dup15q: urgent EEG.
+## S
+Unique. Dup15q Alliance UK. Prader-Willi Syndrome Association UK.
+## R
+- [Graf 2006: risk before birth](https://doi.org/10.1136/jmg.2005.037887)
+- [Liehr 2009: handling markers in pregnancy](https://doi.org/10.1586/erm.09.17)
+- [Liehr 2005: marker 15 and UPD](https://doi.org/10.1016/j.ejmg.2005.01.004)
+- [Chen 2021: markers in Turner syndrome](https://doi.org/10.1080/09513590.2021.1911992)
+
+
+@triploidy
+## K
+- Three full sets of chromosomes: 69 in all. It affects 1 to 2% of conceptions.
+- Nearly all miscarry. Rare liveborn babies die within hours to weeks.
+- The parent who gave the extra set decides the picture.
+- Father’s extra set (diandric): partial molar placenta, very high hCG, mother may be ill.
+- Mother’s extra set (digynic): tiny placenta, tiny body, large head.
+- It is a chance event. Recurrence is about 1% or less, and age is not the cause.
+- After a partial mole, register the woman with a UK trophoblast centre.
+## B
+Triploidy makes up about 10% of first-trimester losses with a chromosome cause. Extra paternal sets usually come from two sperm entering one egg. Extra maternal sets come from an egg or polar body that failed to separate. The effect of the parent of origin is a perfect lesson in imprinting: paternal genes drive placental growth, and maternal genes hold it back.
+## T
+### Two pictures
+| Feature | Diandric | Digynic |
+| Extra set | Father | Mother |
+| Placenta | Large, cystic | Small |
+| Fetus | Fair size, small head | Very small, big head |
+| hCG | Very high | Very low |
+| PAPP-A | Slightly low | Very low |
+| Mother | Sick, early pre-eclampsia | Usually well |
+| Loss | Mostly early | May last longer |
+### Sex chromosomes
+XXX, XXY or XYY. In 154 molar cases the ratio was 5.7 to 6.9 to 1. So XYY is rare, and always means two paternal sets.
+### Not the same
+| Term | Chromosomes |
+| Complete mole | 46, all from father |
+| Partial mole | 69, two sets from father |
+| Mesenchymal dysplasia | 46, patchy; often Beckwith-Wiedemann |
+## H
+- Vomiting, bleeding, early high blood pressure, thyroid symptoms.
+- Screening results: hCG and PAPP-A values.
+- Scan: size, head, placenta, fluid.
+- NIPT result: some methods miss triploidy.
+- Last pregnancy, previous mole, IVF method.
+- What do the parents understand so far? Who is with them?
+## E
+| Look for | How | Suggests |
+| Fingers | Third and fourth joined | Triploidy |
+| Head and body | Compare size | Digynic if head far larger |
+| Placenta | Look for cysts | Partial mole |
+| Spine, belly | Gaps | Neural tube defect, exomphalos |
+| Genitals (XXY) | Small, unclear | Common |
+| Mother | Pressure, thyroid, womb size | Diandric |
+## I
+- QF-PCR on CVS or amniotic fluid: gives the answer in days. Three copies of all tested chromosomes.
+- Karyotype or SNP array confirms it. A standard comparative array can miss full triploidy.
+- Compare with the parents’ DNA to learn the origin. This matters for the mother’s follow-up.
+- Maternal hCG, blood pressure, urine protein, thyroid, blood group.
+- Placenta to pathology after any loss. Pathology alone missed about a quarter of diandric cases in one series, so add DNA tests.
+### NHS tests
+- R401: rapid common aneuploidy test in pregnancy.
+- R22: fetus or loss with features of a chromosome cause.
+- R318: tissue from the third or later miscarriage.
+- NIPT is for trisomies 21, 18 and 13. A test with no result should lead to a scan, as triploidy is one cause.
+## V
+| Picture | Think of |
+| 12 weeks, very high hCG, cystic placenta, vomiting | Diandric triploidy |
+| 13 weeks, very low hCG and PAPP-A, big head, thin body | Digynic triploidy |
+| 20 weeks, severe growth restriction, joined fingers 3 and 4 | Triploidy |
+| Cystic placenta, normal fetus, normal chromosomes | Mesenchymal dysplasia |
+| Snowstorm womb, no fetus | Complete mole |
+| Twin: one normal baby, one mole | Special centre care |
+| Child, uneven body, streaky skin, joined fingers | Mosaic triploidy |
+## X
+### Sum 1: next pregnancy
+Triploidy happens in 1 to 2% of conceptions in everyone. After one, quote about 1% or slightly less for a later recognised pregnancy.
+### Sum 2: later molar pregnancy
+About 1 in 100 after one mole, against about 1 in 600 or less in the population.
+### Sum 3: cancer of the placenta
+Combined studies of proven triploid moles found no cases, with an upper limit of 1.4%. UK advice uses about 0.5 to 1%. So the risk is low, but follow-up is still advised.
+### Sum 4: reading QF-PCR
+Three equal peaks (1:1:1) or a 2:1 pattern at every chromosome tested means triploidy, not trisomy 21.
+## D
+- Trisomy 18: small baby, clenched hands.
+- Trisomy 13: brain, cleft, extra fingers.
+- Placental failure with severe growth restriction.
+- Beckwith-Wiedemann syndrome and placental mesenchymal dysplasia.
+- Tetraploidy: four sets; also lethal, but commoner as a culture artefact.
+- Confined placental mosaicism.
+- Twin pregnancy in which one sac holds a complete mole. The other baby may be normal, so expert scanning matters before any decision.
+## N
+Most losses occur before 12 weeks. Digynic pregnancies are more often seen in the second trimester. Non-mosaic triploid babies who are born alive usually live hours or days. Mosaic diploid and triploid people survive with delay, uneven growth, joined fingers and skin patches. Blood may be normal, so a skin sample is needed.
+## M
+- Discuss options calmly: end the pregnancy, or continue with palliative planning.
+- Diandric: check pressure, urine and thyroid often, because pre-eclampsia can begin before 20 weeks.
+- Suspected mole: surgical evacuation is preferred when fetal size allows. Anti-D if RhD negative.
+- Register partial moles with London, Sheffield or Dundee. RCOG guidance: follow-up ends after hCG is normal and a repeat test confirms it.
+- Avoid pregnancy until the centre agrees.
+- Mosaic child: hearing, growth, development, spine and leg length.
+## G
+- Chance event. Nothing the parents did or did not do.
+- Not linked with the mother’s age, unlike most trisomies.
+- Parental karyotypes are not needed.
+- Partners are often left out. Ask how each of them is coping, and offer a follow-up visit once all results are back.
+- Explain “mole” before the parents search online. Say how small the cancer risk is, and why monitoring is still wise.
+- Offer memory-making, choices about the body, and bereavement care whatever the gestation.
+## P
+- Next pregnancy: early scan at 7 to 9 weeks, usual screening, and a scan at 11 to 14 weeks.
+- Invasive testing is not required, but can be discussed for anxiety.
+- After a mole, check hCG after later pregnancies only if the centre advises. Many no longer do this for partial moles.
+- Repeated moles: consider NLRP7 or KHDC3L variants, usually with complete, biparental moles.
+## Q
+? Which type causes a partial mole?
+= Diandric triploidy, with two sets from the father.
+? What are the screening clues to digynic triploidy?
+= Very low hCG and PAPP-A.
+? Which hand sign is typical?
+= Joined third and fourth fingers.
+? Which array can miss triploidy?
+= A comparative (non-SNP) array.
+? Is recurrence linked to maternal age?
+= No.
+## W
+- High blood pressure before 20 weeks: think of molar change.
+- Heavy bleeding, breathlessness or severe vomiting: hospital.
+- Rising or flat hCG after a loss: urgent trophoblast centre.
+## S
+Antenatal Results and Choices. Miscarriage Association. Molar Pregnancy Support and Information. Sands.
+## R
+- [Massalska 2021: clinical review](https://doi.org/10.1111/cge.14003)
+- [Massalska 2020: maternal illness](https://doi.org/10.1007/s00404-020-05515-4)
+- [Scholz 2015: 154 molar cases](https://doi.org/10.1371/journal.pone.0142545)
+- [Benítez 2021: DNA against pathology](https://doi.org/10.3390/diagnostics11101811)
+- [RCOG: gestational trophoblastic disease](https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/)
+
+@mosaic-trisomy-8-and-trisomy-16
+## K
+- Some cells have three copies of a chromosome, others two.
+- Trisomy 8: in full form lethal; in mosaic form it gives deep sole and palm creases, stiff joints and mild to moderate delay.
+- Trisomy 16: the commonest trisomy in miscarriage. In mosaic form it affects growth, the heart and the mother’s blood pressure.
+- Blood can be normal. Test skin when the signs fit.
+- The percentage in any one sample does not predict outcome well.
+- Trisomy 8 found on CVS: a normal amniocentesis does not fully exclude it in the baby.
+- Most children seen with trisomy 16 before birth do well at school.
+## B
+Mosaic trisomy 8, once called Warkany syndrome, occurs in about 1 in 25,000 to 50,000 births, more often in boys. It usually starts as an error after fertilisation. Trisomy 16 almost always starts in the egg, and one copy is later lost in the cells that form the baby. This is trisomy rescue. It leaves a trisomic placenta, and in about a third of cases two copies from the mother.
+## T
+### How they compare
+| Feature | Trisomy 8 | Trisomy 16 |
+| Origin | After fertilisation | Egg |
+| Placenta | Often normal | Very often abnormal |
+| Pregnancy | Usually uneventful | Small baby, high pressure |
+| Clue | Deep creases | High hCG, high AFP |
+| Blood test | May miss | Usually normal |
+| Later | Leukaemia risk | Catch-up growth |
+### Other mosaic trisomies
+| Chromosome | Main features |
+| 9 | Severe: heart, brain, joints |
+| 12 | Wide range; skin patches |
+| 14 | Growth, skin patches, heart |
+| 20 | Usually normal after amniocentesis finding |
+| 22 | Uneven body, growth, heart, ears |
+| 7 | Growth; test UPD7 |
+| 2 | Growth; small babies |
+## H
+- Pregnancy: screening values, growth, pressure, CVS or NIPT result.
+- Birth weight and time in hospital.
+- Development, speech, schooling.
+- Joints that do not fully bend or straighten; kneecaps.
+- Skin patches or streaks.
+- Kidney, heart or eye problems.
+- Tiredness, bruising, infections (blood disease in trisomy 8).
+- Mouth ulcers and bowel pain: trisomy 8 can cause a Behçet-like illness.
+## E
+| Look for | How | Suggests |
+| Soles and palms | Deep long furrows, best in infancy | Trisomy 8 |
+| Kneecaps | Feel for small or absent | Trisomy 8 |
+| Joints | Bend each one | Trisomy 8 |
+| Face | Long, full lower lip, prominent forehead | Trisomy 8 |
+| Left and right | Measure legs and arms | Any mosaic |
+| Skin | Wood lamp | Any mosaic |
+| Heart | Murmur, scan | 16, 9, 14, 22 |
+| Birth passages | Hypospadias, anus | Trisomy 16 |
+## I
+- Array finds mosaicism above roughly 10 to 15%. Ask the laboratory for its limit.
+- Extended karyotype, 50 to 100 cells, for lower levels.
+- Skin sample, from both a pale and a dark area if patchy. Cheek cells help too.
+- Trisomy 8 is lost from blood over time, so an older child may have a normal blood test.
+- UPD test if an imprinted chromosome is involved.
+- Kidney scan, heart scan, spine and joint films, eyes, hearing.
+- Full blood count in trisomy 8 if there are symptoms.
+### NHS tests
+- R343: array for mosaicism, for example with streaky skin.
+- R265: extended karyotype for mosaicism.
+- R298: FISH. R28: array for delay with malformations.
+- R22: prenatal array. R401: rapid test for 13, 18 and 21 only.
+- R263: UPD confirmation.
+## V
+| Picture | Think of |
+| Toddler, deep sole furrows, stiff fingers, mild delay | Mosaic trisomy 8 |
+| Teen, trisomy 8 signs, bruising, low counts | Myelodysplasia |
+| CVS trisomy 16, small fetus, mother’s pressure rising | Trisomy 16 placenta |
+| Baby, 32 weeks, tiny, hole in heart, catches up by 3 | Mosaic trisomy 16 |
+| Amnio 10% trisomy 20, normal scan | Usually normal child |
+| Child, one side smaller, streaky skin, ear pits | Mosaic trisomy 22 |
+| Adult blood, trisomy 8 only, new anaemia | Acquired blood disease |
+## X
+### Sum 1: trisomy 8 on CVS
+Combined data from 97 pregnancies: 18 babies were affected, which is 18.6%, or almost 1 in 5.
+### Sum 2: after a “placenta only” conclusion
+Of 70 thought before birth to be placental only, 8 were truly affected: 11.4%, or about 1 in 9. So a normal amniocentesis lowers risk but does not remove it.
+### Sum 3: trisomy 16 outcomes
+Registry of 44 families: birth weight below the 10th centile in 74%, early birth in 71%, malformations in 60%. Yet 82% of school-age children were wholly in mainstream classes. Families who join a registry may not represent everyone.
+### Sum 4: missed mosaicism
+True level 10%. Chance that 30 cells are all normal: 0.9 to the power 30 = 4%. With 50 cells it is 0.5%.
+## D
+- Pallister-Killian syndrome: tetrasomy 12p.
+- Freeman-Sheldon and other joint contracture conditions for trisomy 8.
+- Silver-Russell syndrome for uneven growth.
+- PIK3CA-related overgrowth.
+- Hypomelanosis of Ito: a skin sign, not a diagnosis.
+- Laboratory artefact: one abnormal colony only.
+## N
+Trisomy 8: life span is often normal. Learning ranges from normal to moderate disability. Joint stiffness can progress. Leukaemia and myelodysplasia are more common, though the exact figure is not known. Trisomy 16: late pregnancy is the risky time. Children who leave hospital usually grow well, though heart or genital surgery may be needed.
+## M
+- Trisomy 8: physiotherapy, hand therapy, splints, orthopaedics, speech and learning support.
+- Low threshold for a blood count. There is no agreed routine schedule.
+- Trisomy 16 pregnancy: growth scans, detailed heart scan, blood pressure and urine checks, birth in a unit with neonatal care. Discuss aspirin early with obstetrics.
+- Measure leg length yearly while growing.
+- Repeat development checks before school.
+## G
+- Use coloured beads in two jars, blood and skin, to show why tests differ.
+- Do not promise that 5% is mild or that 60% is severe.
+- Recurrence is low, about 1% or less. Parents do not need karyotypes for a simple mosaic trisomy.
+- An affected adult could in theory have a child with full trisomy, so offer prenatal advice.
+- Fertility is often normal in mosaic trisomy 8.
+## P
+- CVS with trisomy 8: offer amniocentesis, with uncultured and cultured cells and FISH, plus expert scans. Explain the remaining risk.
+- CVS or genome-wide NIPT with trisomy 16: offer amniocentesis, heart scan and growth plan.
+- Next pregnancy: early scan and choice of testing.
+## Q
+? Which skin sign suggests trisomy 8?
+= Deep furrows on the soles and palms.
+? Why may blood be normal?
+= Trisomic cells can be absent or lost from blood.
+? What does trisomy 16 do to the pregnancy?
+= Small baby, early birth and high blood pressure in the mother.
+? What is trisomy rescue?
+= Loss of the extra copy, which can leave two copies from one parent.
+? Is trisomy 8 in an adult’s blood always present from birth?
+= No. It is often acquired in myeloid disease.
+## W
+- Bruising, pallor or infections with trisomy 8: same-day blood count.
+- Severe headache or high pressure in a trisomy 16 pregnancy: urgent maternity review.
+- Do not reassure fully from a normal amniocentesis in trisomy 8.
+## S
+Unique. Antenatal Results and Choices.
+## R
+- [Thomsen 2021: trisomy 8 on CVS](https://doi.org/10.1002/pd.5875)
+- [Cassina 2018: trisomy 8 before birth](https://doi.org/10.1016/j.ejogrb.2017.12.012)
+- [Sparks 2017: trisomy 16 outcomes](https://doi.org/10.1038/gim.2017.23)
+- [Neiswanger 2006: variable outcomes](https://doi.org/10.1002/pd.1437)
+- [Kovaleva 2024: 1,266 mosaic cases](https://doi.org/10.3390/genes15060778)
+
+
+@confined-placental-mosaicism
+## K
+- The placenta has a chromosome change that the baby does not.
+- Mosaicism is found in about 2% of CVS samples. About 13% of those are confirmed in the baby.
+- It explains many false-positive NIPT results, since NIPT reads placental DNA.
+- The placenta may work poorly. Watch growth, whichever chromosome is involved.
+- Trisomy 16 carries the highest risk.
+- For chromosomes 6, 7, 11, 14, 15 and 20, think of uniparental disomy.
+- Never act on a mosaic CVS result alone when the scan is normal.
+## B
+The early embryo has more cells than the baby will use. Most become placenta. An abnormal cell line may stay there. This happens in two ways. In mitotic cases, a normal embryo gains an abnormal placental cell line. In meiotic cases, the embryo began with a trisomy and the baby’s cells lost the extra copy. The second type has higher levels, more placental failure and a risk of UPD.
+## T
+### Three types
+| Type | Abnormal layer | Notes |
+| 1 | Outer layer only | Usually mild; NIPT positive |
+| 2 | Inner core only | Often trisomy 2 or 7; NIPT normal |
+| 3 | Both layers | Often meiotic; most risk |
+### Which sample reads what?
+| Test | Tissue |
+| NIPT | Outer layer |
+| CVS direct or QF-PCR | Mostly outer, some core |
+| CVS culture | Inner core |
+| Amniocentesis | Baby’s skin, bladder, lung |
+| Cord blood | Baby’s blood only |
+### NIPT by chromosome, one large laboratory
+| Trisomy | True if not mosaic | True if mosaic |
+| 21 | 99.3% | 50% |
+| 18 | 97.6% | 22.7% |
+| 13 | 93.9% | None seen |
+## H
+- Why was CVS or NIPT done? What was the chance before?
+- Weeks now, and time left for more tests.
+- Growth so far, fluid, placenta appearance.
+- Blood pressure, screening hormones.
+- IVF, embryo testing, and whether a mosaic embryo was transferred.
+- What have the parents been told, and what do they fear most?
+## E
+| Look for | How | Suggests |
+| Fetal size | Serial scans | Placental failure |
+| Artery flow | Doppler | Placental failure |
+| Heart | Specialist scan | True fetal mosaicism |
+| Nuchal, hands, brain | Detailed scan | True trisomy 13, 18, 21 |
+| Mother | Pressure, urine | Pre-eclampsia |
+| Newborn | Full check, weight | Reassurance or signs |
+## I
+- Ask the laboratory: which cell layers, what level, how many cells and colonies?
+- QF-PCR pattern: three different peaks (tri-allelic) means the trisomy was there from conception. A 2:1 pattern may be placental only.
+- Wait for cultured cells before any decision if the scan is normal.
+- Amniocentesis from 15 weeks. Test uncultured and cultured cells.
+- UPD testing on amniotic fluid when the chromosome is imprinted.
+- Detailed scan and heart scan.
+- After birth: placental samples can prove the diagnosis but rarely change care.
+### NHS tests
+- R401: rapid aneuploidy test. R22: array.
+- NIPT covers trisomies 21, 18 and 13 only: R445 is for a previous affected pregnancy.
+- R263: UPD confirmation. R268, R47, R48 or R452 for the specific imprinting condition.
+- R265: extended karyotype when mosaicism needs measuring.
+## V
+| Picture | Think of |
+| NIPT high chance for 13, normal scan, no risk factors | Placental mosaicism likely |
+| CVS 2:1 pattern for 21, normal scan | Wait for culture |
+| CVS trisomy 15, normal amnio karyotype | Test for UPD15 |
+| CVS trisomy 16, small fetus | High-risk placenta |
+| CVS trisomy 21 in all cells, large nuchal | True trisomy |
+| NIPT 45,X, normal girl on scan | Mother or placenta may be source |
+## X
+### Sum 1: mosaic CVS in general
+Of 1,001 mosaic CVS cases with amniocentesis, 13% were confirmed in the baby. So about 1 in 8 confirmed, and 7 in 8 not. UPD was found in 2.1% of about 300 at risk.
+### Sum 2: growth
+Pooled odds of a small baby were 2.5 times higher with placental mosaicism. They were about 3 times higher without trisomy 16, and 11 times higher with trisomy 16. If the usual rate is 10%, an odds ratio of 3 gives 0.333 ÷ 1.333 = 25%.
+### Sum 3: false negatives
+In a study of 52,673 CVS samples, 1 in 107 babies with true mosaicism had a normal outer layer. This is why NIPT cannot be perfect.
+### Sum 4: UPD15 after trisomy 15
+With a normal amniocentesis karyotype after trisomy 15 on NIPT, UPD15 was still present in at least 11%. A karyotype alone is not enough.
+## D
+- True fetal mosaicism.
+- Maternal cells in the CVS sample.
+- Vanished twin with a trisomy.
+- Mother’s own chromosome change, or rarely her cancer, on NIPT.
+- Culture artefact.
+- Low fetal DNA fraction.
+## N
+Most babies are healthy. In a series of 215 pregnancies, growth restriction occurred in 34%. Leaving out trisomy 16 it was still 29%. In a screened, average-risk US group, outcomes were mostly good, although babies were lighter. Long-term development appears normal in most children, but data are few.
+## M
+- Growth scans, for example every 3 to 4 weeks from the late second trimester. Agree the plan locally, as no single UK schedule exists.
+- Blood pressure and urine at each visit, and aspirin if other risk factors are present.
+- Consultant-led care for trisomy 16 and for any small fetus.
+- Birth plan by growth and flow, not by karyotype.
+- Newborn check. No blood karyotype is needed if amniocentesis was normal and the baby is well, except in special cases such as trisomy 8.
+## G
+- Draw a circle with two colours: placenta outside, baby inside.
+- “High chance” is not a diagnosis.
+- Give one written plan with dates, as weeks of waiting are hard.
+- Explain the 1 in 200 miscarriage figure for CVS or amniocentesis.
+- No blame: this is a chance event.
+- Say clearly what the next test can and cannot answer. A normal amniocentesis is very reassuring for most chromosomes, though not perfect.
+- Offer one named person to phone.
+- Recurrence is not raised in most families.
+## P
+- Next pregnancy: NIPT may be offered in the usual way. Amniocentesis avoids placental confusion if a diagnostic test is wanted.
+- Previous growth restriction: follow the small-baby pathway.
+- After transfer of a mosaic embryo: offer amniocentesis in preference to CVS.
+## Q
+? What share of mosaic CVS results are confirmed in the baby?
+= About 13%.
+? What does a tri-allelic QF-PCR result mean?
+= The trisomy was present at conception.
+? Which trisomy gives the worst placenta?
+= Trisomy 16.
+? What extra test follows trisomy 15 on CVS?
+= UPD15 testing on amniotic fluid.
+? Why can NIPT be wrong without a laboratory mistake?
+= It reads placental DNA, not the baby’s.
+## W
+- No decision to end a pregnancy on NIPT, or on a mosaic CVS with a normal scan, before confirmation.
+- Falling growth or reduced movements: same-day review.
+- Trisomy 14 or 15: do not forget UPD.
+## S
+Antenatal Results and Choices. Unique. Tommy’s.
+## R
+- [Malvestiti 2015: 1,001 mosaic CVS cases](https://doi.org/10.1002/pd.4656)
+- [Spinillo 2022: pregnancy outcomes](https://doi.org/10.1016/j.ajog.2022.07.034)
+- [Eggenhuizen 2024: 215 cases](https://doi.org/10.1002/pd.6533)
+- [Flowers 2025: mosaic NIPT results](https://doi.org/10.1093/clinchem/hvaf076)
+- [NHS screening handbook: prenatal diagnosis](https://www.gov.uk/government/publications/fetal-anomaly-screening-programme-handbook/prenatal-diagnosis)
+
+
+@uniparental-disomy
+## K
+- Both copies of a chromosome come from one parent.
+- It causes disease in three ways: imprinting, a recessive condition from one carrier parent, or a hidden trisomy cell line.
+- Imprinted chromosomes: 6, 7, 11, 14, 15 and 20.
+- Isodisomy: two identical copies. Heterodisomy: the parent’s two different copies.
+- A SNP array sees isodisomy but misses pure heterodisomy. Parents’ DNA is needed.
+- UPD of most other chromosomes is harmless.
+- Recurrence is usually very low, unless a parent has a translocation.
+## B
+In more than 32,000 exome trios, whole-chromosome UPD was found in 0.31%, or 1 in 320. It explained the child’s condition in under half of those. In healthy people it is much rarer, at roughly 1 in 2,000. Most cases begin with a trisomy that loses one copy. By chance, one time in three the two that remain come from the same parent. This is linked with older mothers.
+## T
+### Conditions by chromosome
+| Chromosome | From mother | From father |
+| 6 | No clear syndrome | Neonatal diabetes, passing |
+| 7 | Silver-Russell | None known |
+| 11 | Rare growth failure | Beckwith-Wiedemann (mosaic) |
+| 14 | Temple | Kagami-Ogata |
+| 15 | Prader-Willi | Angelman |
+| 20 | Growth and feeding failure | Low calcium (PHP 1B) |
+### How it arises
+| Event | Usual type |
+| Trisomy rescue | Heterodisomy, often mixed |
+| Monosomy rescue | Whole isodisomy |
+| Swap after fertilisation | Part of a chromosome, mosaic |
+| Two unbalanced gametes | Rare; heterodisomy |
+### Which test?
+| Test | Isodisomy | Heterodisomy |
+| SNP array, child | Yes | Missed |
+| SNP array, trio | Yes | Yes |
+| Methylation | Yes, if imprinted | Yes, if imprinted |
+| Microsatellites, trio | Yes | Yes |
+| Standard array | Missed | Missed |
+## H
+- Pregnancy: CVS or NIPT with a trisomy, small baby, excess fluid.
+- Tone and feeding at birth.
+- Growth, body shape, one side larger.
+- Low blood sugar, neonatal diabetes, later calcium problems.
+- Recessive disease with only one carrier parent.
+- Parents’ chromosomes, mainly 14 and 15.
+- Are the parents related? This changes what a SNP array means.
+## E
+| Look for | How | Suggests |
+| Tone | Floppy newborn | UPD15 or 14, maternal |
+| Chest | Small, bell-shaped | UPD14, paternal |
+| Head against body | Large head, small body | UPD7, maternal |
+| Tongue, belly, sides | Size and symmetry | UPD11, paternal |
+| Puberty | Early signs | UPD14, maternal |
+| Movement, laughter | Jerky, happy | UPD15, paternal |
+| Hands | Small | UPD15 or 14, maternal |
+## I
+- Suspected imprinting condition: methylation first. It finds deletion, UPD and imprinting faults together, but often cannot tell them apart.
+- Then compare the child with both parents.
+- SNP array showing one long stretch without variation on one chromosome: suspect UPD. Several stretches on many chromosomes: parents are probably related.
+- A stretch in the middle can mark the crossovers of a mixed UPD.
+- Homozygous rare variant with one carrier parent: check UPD, a deletion on the other copy, new variant and parentage.
+- Look for mosaic trisomy if signs do not fit.
+### NHS tests
+- R263: confirm uniparental disomy.
+- R47 Angelman, R48 Prader-Willi, R49 Beckwith-Wiedemann.
+- R452: Silver-Russell and Temple syndromes.
+- R268: Kagami-Ogata syndrome.
+- R22: prenatal array after a scan finding.
+## V
+| Picture | Think of |
+| Floppy newborn, poor suck, normal array | UPD15, maternal |
+| Large placenta, excess fluid, coat-hanger ribs | UPD14, paternal |
+| Girl, small at birth, early puberty, chubby | Temple syndrome |
+| Cystic fibrosis, only mother a carrier, small child | UPD7, maternal |
+| Baby with diabetes that fades by 3 months | UPD6, paternal |
+| CVS trisomy 16, UPD16, normal scan | Watch the placenta |
+| Small, will not feed, high calcium | UPD20, maternal |
+## X
+### Sum 1: one in three
+A trisomy has two copies from the mother and one from the father. Lose one at random. Chance of losing the father’s: 1 in 3, which leaves maternal UPD.
+### Sum 2: recessive disease with one carrier parent
+Mother carries, father does not. The next child: UPD again is far under 1%. So the family risk is not 1 in 4. This is a favourite examination question.
+### Sum 3: Robertsonian carrier
+A fetus has a balanced translocation involving 14 or 15. UPD risk is about 0.6 to 0.8%, roughly 1 in 130 to 170. Offer the test.
+### Sum 4: parents related or UPD?
+First cousins share about 6% of the genome as identical stretches in their child, spread over many chromosomes. UPD puts it all on one.
+## D
+- Deletion of the other copy: looks the same on simple sequencing.
+- Imprinting centre fault: may carry up to a 50% recurrence.
+- Close parental relationship.
+- Gene variants: UBE3A, CDKN1C, IGF2, MAGEL2, GNAS.
+- Acquired copy-neutral loss in blood cancer, in older adults.
+- Non-paternity or a sample mix-up.
+## N
+Outcome depends on the chromosome. UPD15 Prader-Willi has less fair colouring than the deletion form, and more autism and psychosis. UPD Angelman is often milder than deletion. Kagami-Ogata: breathing support early, then slow improvement. UPD16 by itself does not seem to cause disease.
+## M
+- Treat the condition found, by its own guideline.
+- Prader-Willi: early growth hormone and diet plan; watch mental health.
+- Beckwith-Wiedemann with paternal UPD11: tumour checks as advised for that group.
+- Isodisomy: review recessive genes on that chromosome only if the child has signs that need explaining.
+- Harmless UPD: explain, record and discharge.
+## G
+- Use two playing cards from the same suit to explain it.
+- UPD does not show that a parent has done anything, or that parentage is wrong. Say this early.
+- Tell families before a trio test that it may reveal close parental relationship or parentage.
+- Recurrence for new UPD: under 1%. With a 14/15 rearrangement or a 15;15 or 14;14 carrier parent, seek specialist advice.
+- A person with UPD usually passes on one normal copy, so their children are at low risk.
+## P
+- Offer UPD testing after CVS trisomy or marker involving 6, 7, 11, 14, 15 or 20, and for translocations of 14 and 15.
+- Use amniotic fluid. Methylation of placenta is not reliable.
+- NIPT does not detect UPD.
+- Pooled studies: trisomy 15 on NIPT was followed by UPD15 in 20% of those tested.
+## Q
+? What are the imprinted chromosomes?
+= 6, 7, 11, 14, 15 and 20.
+? Which type is missed by a child-only SNP array?
+= Complete heterodisomy.
+? How can a child have cystic fibrosis with one carrier parent?
+= Maternal or paternal isodisomy of chromosome 7, among other causes.
+? What does UPD14 from the father cause?
+= Kagami-Ogata syndrome.
+? What is the usual recurrence risk?
+= Under 1%.
+## W
+- Floppy baby with a normal array: still send methylation.
+- Do not quote 1 in 4 before both parents have been tested.
+- Trisomy 14 or 15 on CVS: test amniotic fluid for UPD, not only a karyotype.
+## S
+Unique. Prader-Willi Syndrome Association UK. AngelmanUK. Child Growth Foundation.
+## R
+- [Benn 2021: origin and meaning](https://doi.org/10.1002/pd.5837)
+- [Scuffins 2021: 32,067 trios](https://doi.org/10.1038/s41436-020-01092-8)
+- [Nakka 2019: UPD in the population](https://doi.org/10.1016/j.ajhg.2019.09.016)
+- [ACMG 2020: testing points (US)](https://doi.org/10.1038/s41436-020-0782-9)
+
+
+@x-autosome-translocations
+## K
+- A piece of the X has swapped with a piece of another chromosome.
+- A balanced woman usually switches off her normal X. This keeps the other chromosome’s genes working.
+- If a gene on the X is broken, she can have a full X-linked disease, such as Duchenne.
+- Breaks from Xq13 to Xq26 often cause early loss of ovarian function.
+- Men who carry one are nearly always infertile.
+- Children can be unbalanced, and X switching makes the outcome hard to predict.
+- X-inactivation in blood helps, but does not settle prognosis.
+## B
+They occur in about 1 to 3 in 10,000 births. Many are found because of infertility, early menopause, or an affected child. They are special for two reasons. First, one X is silenced in each female cell. Second, sperm formation needs the X and Y to be shut away from other chromosomes, and a translocation disturbs that.
+## T
+### Balanced woman: three outcomes
+| X switched off | Result |
+| Normal X in all cells | Usually well |
+| Normal X, but gene broken | X-linked disease |
+| Translocated X in some cells | Delay, malformation |
+### Where is the break?
+| Site | Watch for |
+| Xp21 | Duchenne (DMD) |
+| Xq13 to q21 | Early ovarian loss |
+| Xq23 to q26 | Early ovarian loss |
+| Xq28 | Fewer ovarian problems; IDS, MECP2 dose |
+| Xp22 | Skin and eye disease, STS, SHOX |
+### Unbalanced child
+| Karyotype | Effect |
+| Girl, extra X piece without XIST | Severe: piece stays active |
+| Girl, extra piece with XIST | Often silenced; milder |
+| Boy, extra Xq28 | MECP2 duplication |
+| Missing autosome piece | As that deletion |
+## H
+- Periods: start, regularity, menopause in the family.
+- Miscarriages, infertility, semen results.
+- Walking late, muscle weakness, calf size.
+- Learning, behaviour, vision, infections.
+- Affected boys on the mother’s side.
+- Is the change new, or carried by a well mother?
+- Fertility plans now, as time may be short.
+## E
+| Look for | How | Suggests |
+| Height, neck, elbows | Turner signs | X material lost |
+| Calves, thighs | Get up from floor | DMD broken |
+| Skin | Streaks, pale lines | Mosaic silencing |
+| Eyes | Size, retina | Xp22 loss |
+| Puberty stage | Breast, periods | Ovarian loss |
+| Face, joints, belly | Coarse, stiff, large liver | IDS (Hunter) |
+## I
+- Karyotype first: name both breaks.
+- Array: finds loss or gain at the breaks and in the child.
+- Genome sequencing: shows exactly which genes are cut. This is now the most useful extra test.
+- X-inactivation: skewed to the normal X is expected. A random pattern raises concern.
+- Creatine kinase if the break is at Xp21.
+- FSH and anti-Müllerian hormone in women with Xq breaks.
+- Parents’ karyotypes. Test the mother first.
+### NHS tests
+- R463: characterise the rearrangement. R465: relatives.
+- R111: X-inactivation testing.
+- R468: X or Y structural change. R402: premature ovarian insufficiency.
+- R466: karyotype for unexplained infertility.
+- R22: prenatal array. R298: FISH.
+## V
+| Picture | Think of |
+| Girl of 6, waddling, large calves, CK 15,000 | t(X;autosome) at Xp21 |
+| Woman of 31, periods stopped, mother at 34 | Xq break |
+| Well man, no sperm, normal hormones | t(X;autosome) or t(Y;autosome) |
+| Girl, Hunter syndrome | Break at Xq28 with full skew |
+| Boy, floppy, infections, little speech | MECP2 dose gain |
+| Scan normal, new t(X;6) on amniocentesis | Careful counselling |
+## X
+### Sum 1: a carrier mother
+In theory there are four main outcomes from regular separation: normal, balanced and two unbalanced. Many unbalanced ones miscarry. The liveborn risk is often quoted at 20 to 40%, but depends on the breaks. Work it out for each family.
+### Sum 2: her balanced children
+Balanced daughters may be well like her, but could switch off differently. Balanced sons may have an X-linked disease if a gene is cut, and are usually infertile.
+### Sum 3: new finding before birth
+Ordinary new balanced translocation: about 6% risk of a serious problem. For new X;autosome cases, one review of the few published cases gave a figure as high as 50%. Reports favour affected children, so this may be too high.
+### Sum 4: skewing
+90% or more of cells with the same X active is called strongly skewed. This occurs by chance in some well women too, and more with age.
+## D
+- Turner variants: isochromosome Xq, ring X, Xp deletion.
+- Manifesting carrier of DMD without a translocation.
+- Fragile X premutation for early menopause.
+- Autosomal reciprocal translocation.
+- X-linked disease in a girl through 45,X or UPD.
+- A small X deletion with skewed silencing, which an array will show.
+## N
+Most women found by chance are well. Early ovarian loss affects about half of those with breaks in the critical region. A normal X-inactivation result does not guarantee normal development, because brain and blood may differ. Women with a cut gene follow the course of that disease, sometimes as severely as boys.
+## M
+- Xp21 break: neuromuscular and heart clinic.
+- Xq break: early fertility clinic. Discuss egg freezing before decline.
+- Early ovarian insufficiency: hormone treatment until the usual age of menopause.
+- Men: sperm retrieval has a very low chance of success. Discuss donor sperm.
+- Children: development checks and care by gene content.
+- Balanced daughters found in childhood: plan a talk about periods and fertility before puberty, and refer early if puberty is late.
+## G
+- Use two light switches to show X silencing.
+- Separate three questions: her health, her fertility, her children.
+- Offer tests to her mother, sisters and brothers.
+- Be honest that blood tests cannot show what happens in the brain.
+- Allow time: this is one of the hardest conversations in cytogenetics.
+- Write down what is known about each break, what is not, and who will review it. New gene knowledge may change the advice, so suggest a review when she plans a pregnancy.
+## P
+- PGT can select embryos. Some methods can also tell normal from balanced embryos, which matters here.
+- CVS or amniocentesis with array and karyotype.
+- New finding in a fetus: genome sequencing of the breaks where available, detailed scan, both parents’ karyotypes, joint counselling.
+- Male fetus: check for cut X genes.
+## Q
+? Which X is usually switched off in a balanced woman?
+= The normal one.
+? How can a girl have Duchenne?
+= A translocation cuts DMD, and her normal X is switched off.
+? Where is the critical region for ovarian function?
+= Xq13 to Xq26.
+? Why are male carriers infertile?
+= The rearrangement disturbs shutting away of the X and Y during sperm formation.
+? Why is an X piece without XIST harmful?
+= It cannot be silenced.
+## W
+- Girl with a classic X-linked disease: request a karyotype.
+- Do not delay fertility advice for women with Xq breaks, even if periods are still regular.
+- A balanced fetus is not always a well baby.
+- Never predict development from blood X-inactivation alone.
+## S
+Unique. The Daisy Network. Muscular Dystrophy UK.
+## R
+- [Abrams 2004: new cases before birth](https://doi.org/10.1111/j.0009-9163.2004.00255.x)
+- [Yuan 2021: risks and embryo testing](https://doi.org/10.1016/j.rbmo.2021.03.010)
+- [Schluth 2007: limits of X-inactivation](https://doi.org/10.1016/j.patbio.2006.04.003)
+- [Lonardo 2014: Hunter syndrome in a female](https://doi.org/10.1002/ajmg.a.36667)
+
+
+@sex-chromosome-mosaicism
+## K
+- Two or more cell lines differ in the X or Y, such as 45,X/46,XX or 45,X/46,XY.
+- How it was found matters most. Chance findings are usually much milder than clinic cases.
+- 45,X/46,XX by chance in a well woman: usually near-normal height, periods and fertility.
+- 45,X/46,XY found before birth with male genitals on scan: more than 9 in 10 are boys with typical genitals.
+- Any Y material in a girl with Turner features: discuss the tumour risk in the gonads.
+- A few 45,X cells in an older woman’s blood is normal ageing.
+- Blood level does not predict features well.
+## B
+In UK Biobank, 45,X/46,XX was found in 76 per 100,000 women over 40, many times more often than full 45,X at 12 per 100,000. In Danish records, 45,X/46,XY was diagnosed in 5.6 per 100,000 males and 2.1 per 100,000 females. Loss of a chromosome in an early cell division explains most cases.
+## T
+### Common patterns
+| Karyotype | Typical picture |
+| 45,X/46,XX | None to Turner |
+| 45,X/47,XXX | Mild Turner; periods more often |
+| 45,X/46,X,i(Xq) | Turner; thyroid disease |
+| 45,X/46,X,r(X) | Turner; severe if no XIST |
+| 45,X/46,XY | Boy, girl or unclear genitals |
+| 46,XY/47,XXY | Milder Klinefelter |
+| 46,XX/46,XY | Two embryos joined (chimera) |
+### 45,X/46,XY: found how?
+| Setting | Usual finding |
+| Before birth, by chance | Typical boy |
+| Unclear genitals | Mixed gonads |
+| Short girl | Turner, streak gonads |
+| Infertile man | Low or no sperm |
+## H
+- Reason for the test, age and exact cell counts.
+- Height, parents’ heights, growth hormone.
+- Puberty, periods, fertility, menopause.
+- Genital surgery, undescended testes, hernias.
+- Heart checks, blood pressure, thyroid, hearing.
+- Learning, especially maths and social confidence.
+- What does the person already know? Full honest disclosure at the right age matters.
+## E
+| Look for | How | Suggests |
+| Height | Against parents | X loss |
+| Neck, chest, elbows, nails | Turner signs | 45,X line |
+| Heart, both arms’ pressure | Murmur, weak leg pulses | Aortic narrowing |
+| Genitals | Phallus, opening, gonads | 45,X/46,XY |
+| Groin | Feel for gonads | Testis present |
+| Virilising in a girl | Clitoris, hair, voice | Y material, tumour |
+| Testis size | Orchidometer | Klinefelter line |
+## I
+- Karyotype of at least 30 cells. This excludes 10% mosaicism with 95% confidence.
+- FISH on more cells, or cheek or urine cells, if signs and blood do not match.
+- Y probes: SRY and centromere, if there is a marker, virilising signs or a 45,X result with doubts.
+- With Turner features: heart scan and MRI, kidney scan, thyroid, coeliac, hearing, glucose.
+- 45,X/46,XY: pelvic scan, hormones, laparoscopy as the team advises. Turner checks in boys too, as 58% in one series had Turner signs.
+### NHS tests
+- R468: karyotype for sex chromosome aneuploidy, mosaicism or structure.
+- R26: common aneuploidy test after birth.
+- R265: extended count. R298: FISH.
+- R146: differences in sex development. R411: Y chromosome deletions in infertile men.
+## V
+| Picture | Think of |
+| Woman of 62, 4% 45,X cells | Ageing |
+| Girl of 9, short, 45,X/46,XX, wide neck | Turner syndrome |
+| Fetus, 45,X/46,XY on amnio, male on scan | Likely typical boy |
+| Newborn, one testis felt, unclear genitals | 45,X/46,XY |
+| Teen girl, 45,X with marker, deeper voice | Y material; tumour |
+| Man, few sperm, short, 45,X/46,XY | Mosaic; heart check |
+| NIPT 45,X, normal scan, mother well | Test the mother too |
+## X
+### Sum 1: how many cells rule out mosaicism?
+Level 10%, 30 cells: 0.9 to the power 30 = 4%. So 96% sure. For 5% mosaicism, count 59 cells to be 95% sure.
+### Sum 2: 45,X/46,XY before birth
+If 95% have typical male genitals, 1 in 20 does not. A clear male scan improves this further. Growth, fertility and tumour checks still matter.
+### Sum 3: chance findings
+UK Biobank: 186 women had the 45,X/46,XX mosaic and 30 had full 45,X. That is six mosaics to one. In Turner clinics the full form is far more common. This is ascertainment bias.
+### Sum 4: tumours in 45,X/46,XY
+In 100 people from one centre, 5 tumours were found, all in those raised as girls. That is 5% overall, but the risk is higher in abdominal gonads.
+## D
+- Full Turner or Klinefelter syndrome.
+- Age-related loss of X or Y in blood.
+- Structurally changed X or Y.
+- Other differences in sex development: androgen insensitivity, SF1 variants.
+- Chimerism, or a bone marrow transplant.
+- Placental mosaicism on NIPT or CVS.
+## N
+Women with 45,X/46,XX found by chance had normal reproductive lifespan and no excess heart disease in UK Biobank. Those with Turner features have milder but real risks. In Danish data, 45,X/46,XY was linked to higher mortality: twice in males and four times in females. In an international registry, near-final height averaged about 158 to 160 cm. Growth hormone made no clear difference, but the groups were small.
+## M
+- Turner features: follow the Turner guideline in full, whatever the percentage.
+- No features, chance finding: one heart and fertility discussion, then little or no follow-up.
+- Y material in a girl: specialist team; gonad removal is often advised.
+- Boys with 45,X/46,XY: testes brought down, regular examination and scans, growth, heart scan, fertility.
+- All with unclear genitals: national DSD team, psychology from day one. No rushed surgery.
+- Pregnancy: heart checks beforehand for any woman with Turner syndrome, mosaic included.
+## G
+- Say “some cells” rather than “part Turner”.
+- Avoid labelling a healthy woman. Explain that population studies are reassuring.
+- Women with mosaic Turner features: 80% of their recorded UK pregnancies were natural. Fertility may still end early.
+- Children of a mosaic parent: small added risk of sex chromosome change. Offer prenatal testing.
+- Peer support helps young people with DSD.
+- Ask permission before sharing the karyotype in letters to school or work.
+## P
+- NIPT positive for 45,X: many are false. Placenta or mother can be the source. Offer amniocentesis, a detailed scan and heart scan.
+- CVS mosaicism: confirm with amniocentesis.
+- 45,X/46,XX before birth: compared with clinic cases, these girls more often had normal growth and puberty and fewer kidney defects.
+- 45,X/46,XY: expert genital scan, and a meeting with the DSD team before birth.
+## Q
+? What do most fetuses with 45,X/46,XY look like?
+= Typical boys, in over 9 in 10.
+? Why look for Y material in Turner syndrome?
+= It raises the risk of gonadal tumours.
+? How many cells exclude 10% mosaicism?
+= About 30, with 95% confidence.
+? What does 3% 45,X mean at age 70?
+= Usually normal ageing.
+? Why do clinic series look worse than population data?
+= People are tested because they have problems.
+## W
+- Virilising girl: urgent hormone tests and pelvic scan.
+- Chest or back pain in anyone with Turner features: exclude aortic dissection.
+- Newborn with unclear genitals: do not guess the sex; check salts and call the DSD team.
+## S
+Turner Syndrome Support Society UK. Klinefelter’s Syndrome Association UK. dsdfamilies.
+## R
+- [Tuke 2019: mosaic Turner in UK Biobank](https://doi.org/10.1038/s41436-018-0271-6)
+- [Tokita 2016: found before birth](https://doi.org/10.1002/ajmg.a.37551)
+- [Alkhunaizi 2024: 100 people with 45,X/46,XY](https://doi.org/10.1002/ajmg.a.63451)
+- [Stochholm 2024: national 45,X/46,XY data](https://doi.org/10.1016/j.gim.2023.100987)
+- [Cauldwell 2022: pregnancy in the UK](https://doi.org/10.1111/1471-0528.17025)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
