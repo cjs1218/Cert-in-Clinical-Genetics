@@ -9,7 +9,7 @@ const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { cons
 const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 
 // Progress lives only in this browser.
-const KEY = 'cgr.v1'; let db = { q: {}, risk: {}, saq: {}, days: [], daily: '' }, saved = true;
+const KEY = 'cgr.v1'; const EMPTY = () => ({ q: {}, risk: {}, saq: {}, cards: {}, days: [], daily: '' }); let db = EMPTY(), saved = true;
 try { db = Object.assign(db, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { saved = false; }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(db)); } catch (e) { saved = false; } };
 const day = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -59,6 +59,7 @@ function home() {
     <div class="in"><h2>Choose an area</h2><ul class="tiles">${AREAS.map(a => `<li><a href="#${a.id === 'risk' ? 'risk' : 'area-' + a.id}">${pic(a.id, 120)}<b>${a.name}</b><span>${Math.round(areaMastery(a) * 100)}%</span></a></li>`).join('')}</ul><div class="two"><section><h2>Learn</h2><ul class="list">
       <li><a href="#topics"><b>All topics</b><span>${TOPICS.length} topics, ${SBA.length} questions, ${CASES.length} cases</span><i>${Math.round(mastery(SBA) * 100)}%</i></a></li>
       <li><a href="#reference"><b>Reference</b><span>${BOOK.length} conditions and clinic problems, each with a full chapter</span></a></li>
+      <li><a href="#maps"><b>Mind maps</b><span>${MAPS.length} overview maps, and one for every condition</span></a></li>
       <li><a href="#papers"><b>Key papers</b><span>${PAPERLIST.length} recent studies, with findings, limits and exam use</span></a></li>
       <li><a href="#consensus"><b>UK consensus statements</b><span>What UK cancer geneticists agreed, and what they did not</span></a></li>
       <li><a href="#glossary"><b>Glossary</b><span>${GLOSSARY.length} technical words explained</span></a></li>
@@ -66,6 +67,7 @@ function home() {
       <li><a href="#curriculum"><b>Curriculum checklist</b><span>Find where each condition is covered</span></a></li>
       <li><a href="#europe"><b>European syllabus</b><span>All 24 groups of conditions for the ECMGG</span></a></li></ul></section>
     <section><h2>Practise for the exam</h2><ul class="list">
+      <li><a href="#cards"><b>Flashcards</b><span>About ${Math.floor(allCards().length / 100) * 100} short viva questions${dueCards(allCards()).length ? `, ${dueCards(allCards()).length} due today` : ''}</span></a></li>
       <li><a href="#mock"><b>ECMGG written paper</b><span>Timed single best answers</span></a></li>
       <li><a href="#saq"><b>RCPath short answers</b><span>Write, then mark against a model</span></a></li>
       <li><a href="#oral"><b>ECMGG oral stations</b><span>For two or three people</span></a></li></ul></section></div></div>`, 1);
@@ -75,7 +77,7 @@ function home() {
 function area(id) {
   const a = areaOf(id); if (!a) return topicsPage(); if (id === 'risk') return riskList();
   const ts = topicsIn(id), ids = ts.map(t => t.id), cs = CASES.filter(c => ids.includes(c.t)), ss = SAQ.filter(c => ids.includes(c.t));
-  page(`<p class="crumb"><a href="#topics">All topics</a></p><div class="head">${pic(id, 96)}<h1>${a.name}</h1></div><div class="row"><a class="btn pri" href="#practice-in-${id}">Practise ${plural(inArea(id).length, 'question')}</a></div><ul class="list">${ts.map(topicRow).join('')}</ul>
+  page(`<p class="crumb"><a href="#topics">All topics</a></p><div class="head">${pic(id, 96)}<h1>${a.name}</h1></div><div class="row"><a class="btn pri" href="#practice-in-${id}">Practise ${plural(inArea(id).length, 'question')}</a>${BOOK.some(b => b.area === id) ? `<a class="btn" href="#cards-in-${id}">Flashcards</a>` : ''}</div>${MAPS.some(m => m.area === id) ? `<h2>Mind maps</h2><ul class="chips">${MAPS.filter(m => m.area === id).map(m => `<li><a href="#maps-${m.id}">${m.name}</a></li>`).join('')}</ul><h2>Topics</h2>` : ''}<ul class="list">${ts.map(topicRow).join('')}</ul>
     ${cs.length ? `<h2>Cases</h2><ul class="list">${cs.map(c => `<li><a href="#${c.id}"><b>${c.title}</b><span>${topic(c.t).name}, ${c.steps.length} decisions</span></a></li>`).join('')}</ul>` : ''}
     ${ss.length ? `<h2>Short answers</h2><ul class="list">${ss.map(c => `<li><a href="#${c.id}"><b>${c.title}</b><span>${topic(c.t).name}</span></a></li>`).join('')}</ul>` : ''}`);
 }
@@ -83,7 +85,7 @@ const topicRow = t => `<li><a href="#topic-${t.id}"><b>${t.name}</b><span>${t.ge
 function topicsPage() {
   page(`<h1>All topics</h1><label for="find"><b>Find a topic, gene or condition</b></label><input type="text" id="find" autocomplete="off"><div class="row"><a class="btn" href="#curriculum">Curriculum checklist</a><a class="btn" href="#europe">European syllabus</a><a class="btn" href="#practice-all">Practise everything</a></div><div id="found"></div>`);
   const draw = () => {
-    const q = $('#find').value.trim().toLowerCase(), hit = t => !q || [t.name, t.genes, t.codes.join(' '), t.trap, ...t.points.flat()].join(' ').toLowerCase().includes(q);
+    const q = norm($('#find').value), hit = t => !q || norm([t.name, t.genes, t.codes.join(' '), t.trap, ...t.points.flat()].join(' ')).includes(q);
     const h = AREAS.filter(a => a.id !== 'risk').map(a => { const ts = topicsIn(a.id).filter(hit); return ts.length ? `<div class="head sm">${pic(a.id, 56)}<h2><a href="#area-${a.id}">${a.name}</a></h2></div><ul class="list">${ts.map(topicRow).join('')}</ul>` : ''; }).join('');
     $('#found').innerHTML = h || '<p>No topic matches. Try a gene name or a shorter word.</p>';
   };
@@ -146,7 +148,7 @@ const dailySet = () => { const d = shuffle(due()), un = shuffle(SBA.filter(q => 
 /* ---------- Exam practice ---------- */
 function exams() {
   page(`<h1>Exam practice</h1><p>RCPath and the ECMGG test the same knowledge in different ways. From 2028, only the ECMGG will be available to UK trainees.</p>
-    <ul class="list"><li><a href="#mock"><b>ECMGG written paper</b><span>The real paper has 110 questions in 137 minutes. Try the full paper, or a shorter one at the same pace.</span></a></li>
+    <ul class="list"><li><a href="#cards"><b>Flashcards</b><span>Quick viva questions, with the ones you miss coming back.</span></a></li><li><a href="#mock"><b>ECMGG written paper</b><span>The real paper has 110 questions in 137 minutes. Try the full paper, or a shorter one at the same pace.</span></a></li>
     <li><a href="#oral"><b>ECMGG oral stations</b><span>The real exam has six stations: 2 minutes to read, 8 minutes to answer.</span></a></li>
     <li><a href="#saq"><b>RCPath short answers</b><span>Two full papers of 18 questions in 3 hours, or one question at a time.</span></a></li></ul>
     <h2>Official information</h2><ul class="links"><li><a href="https://www.rcpath.org/trainees/examinations/examinations-by-specialty/medical-genetics.html" target="_blank" rel="noopener">RCPath Certificate in Medical Genetics, with sample paper</a></li><li><a href="https://www.uems-ecmgg.org/Home.html" target="_blank" rel="noopener">ECMGG dates and registration</a></li><li><a href="https://www.thefederation.uk/training/specialties/clinical-genetics" target="_blank" rel="noopener">Clinical genetics curriculum</a></li></ul>`);
@@ -330,27 +332,79 @@ const consSec = id => { const l = CONSENSUS.filter(x => x.links.includes(id)); r
 function consensusPage() {
   page(`<h1>UK consensus statements</h1><p>${CONSENSUS.length} statements on cancer genetics, mostly from UK Cancer Genetics Group meetings. Each shows what was agreed, and where experts could not agree. They fill gaps between the gene guidelines.</p><p class="draft">Draft, waiting for clinician review. Checked 27 December 2026. Each entry says whether it was written from the paper itself or only its abstract.</p>${CONSENSUS.map(consBox).join('')}<h2>More</h2><ul class="links"><li><a href="https://www.ukcgg.org/information-education/ukcgg-consensus-meetings/" target="_blank" rel="noopener">UKCGG consensus meetings</a></li><li><a href="https://www.cangene-canvaruk.org/canvig-uk-guidance" target="_blank" rel="noopener">CanVIG-UK: classifying variants in cancer genes</a></li></ul>`);
 }
+let paperState = { q: '', a: '', y: '', n: 25 };
+const yearOf = x => +(x.cite.match(/(\d{4})(?!.*\d{4})/) || [0, 0])[1];
 function papersPage() {
-  page(`<h1>Key papers</h1><p>${PAPERLIST.length} studies and guidelines from peer-reviewed journals, 2020 to 2026. Each has what it found, its limits and how to use it in an answer.</p><p class="draft">Draft, waiting for clinician review. Summaries were written from the abstracts on 27 December 2026. Where a paper differs from UK guidance, follow the guidance.</p>${AREAS.filter(a => PAPERLIST.some(x => x.area === a.id)).map(a => `<h2>${a.name}</h2>${PAPERLIST.filter(x => x.area === a.id).map(paperBox).join('')}`).join('')}`);
+  const years = PAPERLIST.map(yearOf).filter(Boolean), recent = Math.max(...years) - 1;
+  page(`<h1>Key papers</h1><p>${PAPERLIST.length} studies and guidelines from peer-reviewed journals. Each has what it found, its limits and how to use it in an answer.</p><p class="draft">Draft, waiting for clinician review. Summaries were written from the papers or their abstracts in December 2026. Where a paper differs from UK guidance, follow the guidance.</p>
+    <label for="find"><b>Find a gene, condition, author or journal</b></label><input type="text" id="find" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <div class="two"><div><label for="pick"><b>Area</b></label><select id="pick"><option value="">All areas</option>${AREAS.filter(a => PAPERLIST.some(x => x.area === a.id)).map(a => `<option value="${a.id}">${a.name}</option>`).join('')}</select></div><div><label for="year"><b>Year</b></label><select id="year"><option value="">Any year</option><option value="${recent}">${recent} onwards</option><option value="2020">2020 onwards</option></select></div></div><p id="count" aria-live="polite"></p><div id="found"></div><div class="row"><button id="more">Show more</button></div>`);
+  $('#find').value = paperState.q; $('#pick').value = paperState.a; $('#year').value = paperState.y;
+  const text = x => x.nt || (x.nt = norm([x.title, x.cite, x.design, x.found, x.use, ...x.links.map(l => (BOOK.find(b => 'ref-' + b.id === l) || {}).name || '')].join(' ')));
+  const draw = () => {
+    const w = norm(paperState.q).split(' ').filter(Boolean), l = PAPERLIST.filter(x => (!paperState.a || x.area === paperState.a) && yearOf(x) >= (+paperState.y || 0) && w.every(y => text(x).includes(y))).sort((a, b) => yearOf(b) - yearOf(a));
+    $('#count').textContent = l.length ? `${plural(l.length, 'paper')}, newest first.` : 'No paper matches. Try fewer words.'; $('#found').innerHTML = l.slice(0, paperState.n).map(paperBox).join(''); $('#more').hidden = l.length <= paperState.n;
+  };
+  const set = () => { paperState = { q: $('#find').value, a: $('#pick').value, y: $('#year').value, n: 25 }; draw(); };
+  $('#find').oninput = set; $('#pick').onchange = set; $('#year').onchange = set; $('#more').onclick = () => { paperState.n += 25; draw(); }; draw();
 }
 
 /* ---------- Desk reference ---------- */
 const gene = b => `https://www.ncbi.nlm.nih.gov/books/NBK1116/?term=${encodeURIComponent(b.gene)}`;
 const codeList = cs => cs.length ? `<ul class="links">${cs.map(k => `<li><a href="${GR + k}" target="_blank" rel="noopener">${k}: ${CODE_NAMES[k]}</a></li>`).join('')}</ul>` : '';
+// Search: ignores accents, punctuation and ae/e or oe/e spelling; ranks names first; corrects small typing mistakes.
+const norm = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’']/g, '').replace(/ae|oe/g, 'e').replace(/[^a-z0-9.]+/g, ' ').replace(/\.(?!\d)/g, ' ').replace(/ +/g, ' ').trim();
+const strip = h => h.replace(/<[^>]+>/g, ' ');
+let INDEX = null;
+function searchIndex() {
+  if (INDEX) return INDEX;
+  const alias = new Map(), put = (id, n) => { if (!alias.has(id)) alias.set(id, new Set()); alias.get(id).add(norm(n)); };
+  LINKS.forEach((id, n) => { if (id !== '-') put(id, n); }); SEARCH_NAMES.forEach(([id, l]) => l.forEach(n => put(id, n)));
+  const items = BOOK.map(b => ({ b, id: 'ref-' + b.id, name: norm(b.name), alias: [...(alias.get(b.id) || [])], genes: b.genes ? b.genes.split(/[,;/ ]+/).map(norm).filter(g => g.length > 1) : [], codes: b.codes.map(norm), short: norm(b.kind === 'c' ? [b.key, b.dx].join(' ') : [b.look, b.think, b.ask].join(' ')), body: '' }));
+  TOPICS.forEach(t => { if (alias.has('topic-' + t.id)) items.push({ t, id: 'topic-' + t.id, name: norm(t.name), alias: [...alias.get('topic-' + t.id)], genes: [], codes: [], short: '', body: '' }); });
+  const words = new Set(); items.forEach(x => [x.name, ...x.alias, ...x.genes].forEach(n => n.split(' ').forEach(w => { if (w.length > 3) words.add(w); })));
+  return INDEX = { items, words: [...words] };
+}
+const bodyOf = x => x.body || (x.body = ' ' + norm(x.b ? strip(x.b.full.filter(p => p[0] !== 'R').map(p => p[1]).join(' ')) : JSON.stringify(x.t.points)) + ' ');
+// Edit distance, counting a swap of two letters as one mistake.
+function dist(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return max + 1; let p2 = [], p = [...Array(b.length + 1).keys()];
+  for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) { c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) c[j] = Math.min(c[j], p2[j - 2] + 1); } p2 = p; p = c; }
+  return p[b.length];
+}
+const WEAK = new Set(['syndrome', 'disease', 'the', 'of', 'in', 'a', 'and', 'with', 'disorder', 'disorders', 'baby', 'child']);
+function find(raw, area) {
+  const { items, words } = searchIndex(); let q = norm(raw), fixed = '';
+  const pool = items.filter(x => !area || (x.b ? x.b.area : x.t.area) === area); if (!q) return { main: pool, more: [], fixed };
+  const starts = (t, w) => (' ' + t).includes(' ' + w);
+  const run = q => {
+    const all = q.split(' '), w = all.filter(x => !WEAK.has(x)), k = w.length ? w : all, core = k.join(' '), out = [], more = [];
+    for (const x of pool) {
+      const names = [x.name, ...x.alias], bare = n => n.split(' ').filter(y => !WEAK.has(y)).join(' ');
+      let s = x.name === q || bare(x.name) === core ? 100 : x.alias.some(n => n === q || bare(n) === core) ? 95 : x.genes.includes(q) ? 90 - Math.min(x.genes.length, 9) : x.codes.includes(q) ? 80 : x.name.startsWith(q) ? 78 : x.alias.some(n => n.startsWith(q)) ? 74 : names.some(n => k.every(y => starts(n, y))) ? 70 : k.every(y => names.some(n => starts(n, y)) || x.genes.some(g => g.startsWith(y))) ? 60 : q.length > 2 && starts(x.short, q) ? 40 : k.length > 1 && k.every(y => starts(x.short, y)) ? 34 : 0;
+      if (s) out.push([s, x]); else if (q.length > 2) { const t = bodyOf(x), n = t.split(' ' + q).length - 1; if (n) more.push([10 + Math.min(n, 9), x]); else if (k.length > 1 && k.every(y => t.includes(' ' + y))) more.push([1, x]); }
+    }
+    const by = (a, b) => b[0] - a[0] || a[1].name.localeCompare(b[1].name); return { main: out.sort(by).map(y => y[1]), more: more.sort(by).map(y => y[1]), top: out.length ? out[0][0] : 0 };
+  };
+  let r = run(q);
+  if (r.top < 60) {
+    const fix = q.split(' ').map(w => { if (w.length < 5 || words.includes(w) || words.some(v => v.startsWith(w))) return w; const max = w.length > 7 ? 2 : 1; let best = w, d = max + 1; for (const v of words) { if (v.length < 4) continue; const e = dist(w, v, max); if (e < d) { d = e; best = v; } } return best; }).join(' ');
+    if (fix !== q) { const f = run(fix); if (f.top > r.top) { r = f; fixed = fix; } }
+  }
+  return Object.assign(r, { fixed });
+}
 let refState = { q: '', a: '' };
 function reference() {
-  page(`<h1>Reference</h1><p>${BOOK.filter(b => b.kind === 'c').length} conditions and ${BOOK.filter(b => b.kind === 'a').length} common clinic problems. Each has a full chapter.</p><p class="draft">Draft, waiting for clinician review</p>
-    <label for="find"><b>Find a condition, gene, sign or R code</b></label><input type="text" id="find" autocomplete="off">
+  page(`<h1>Reference</h1><p>${BOOK.filter(b => b.kind === 'c').length} conditions and ${BOOK.filter(b => b.kind === 'a').length} common clinic problems. Each has a mind map and a full chapter.</p><p class="draft">Draft, waiting for clinician review</p>
+    <label for="find"><b>Find a condition, gene, sign or R code</b></label><input type="text" id="find" autocomplete="off" autocapitalize="off" spellcheck="false">
     <label for="pick"><b>Area</b></label><select id="pick"><option value="">All areas</option>${AREAS.filter(a => BOOK.some(b => b.area === a.id)).map(a => `<option value="${a.id}">${a.name}</option>`).join('')}</select><div id="found" aria-live="polite"></div>`);
   $('#find').value = refState.q; $('#pick').value = refState.a;
-  const row = b => `<li><a href="#ref-${b.id}"><b>${b.name}</b><span>${b.kind === 'c' ? b.genes : 'Look for: ' + b.think}${b.deep ? ' <em class="deep">In depth</em>' : ''}</span></a></li>`;
+  const row = x => { const b = x.b; return `<li><a href="#${x.id}"><b>${b ? b.name : x.t.name}</b><span>${b ? (b.kind === 'c' ? b.genes : 'Clinic problem. Think of: ' + b.think) : 'Topic: ' + x.t.genes}</span></a></li>`; }, ul = l => `<ul class="list">${l.map(row).join('')}</ul>`;
   const draw = () => {
-    const q = refState.q = $('#find').value.trim().toLowerCase(), a = refState.a = $('#pick').value, w = q.split(/\s+/).filter(Boolean);
-    const text = b => Object.values(b).flat(2).join(' ').toLowerCase();
-    let l = BOOK.filter(b => (!a || b.area === a) && w.every(x => text(b).includes(x)));
-    const rank = b => q && (b.name + ' ' + (b.genes || '')).toLowerCase().includes(q) ? 0 : 1;
-    const cs = l.filter(b => b.kind === 'c').sort((x, y) => rank(x) - rank(y) || x.name.localeCompare(y.name)), as = l.filter(b => b.kind === 'a').sort((x, y) => x.name.localeCompare(y.name));
-    $('#found').innerHTML = (as.length && !q ? `<h2>How to approach</h2><ul class="list">${as.map(row).join('')}</ul>` : '') + (cs.length ? `<h2>Conditions${q ? '' : ' A to Z'}</h2><ul class="list">${cs.map(row).join('')}</ul>` : '') + (as.length && q ? `<h2>How to approach</h2><ul class="list">${as.map(row).join('')}</ul>` : '') || '<p>Nothing matches. Try a gene name or fewer words.</p>';
+    refState.q = $('#find').value; refState.a = $('#pick').value; const r = find(refState.q, refState.a), q = refState.q.trim(), az = (a, b) => a.name.localeCompare(b.name), of = k => r.main.filter(x => x.b && x.b.kind === k).sort(az);
+    if (!q) return $('#found').innerHTML = (of('a').length ? `<h2>How to approach</h2>${ul(of('a'))}` : '') + (of('c').length ? `<h2>Conditions A to Z</h2>${ul(of('c'))}` : '');
+    const top = r.main.slice(0, 25), more = [...r.main.slice(25), ...r.more];
+    $('#found').innerHTML = `${r.fixed ? '<p>Nothing spelled exactly like that. These are the closest matches.</p>' : ''}${top.length ? `<h2>Best matches</h2>${ul(top)}` : ''}${more.length ? `<details class="eu"${top.length ? '' : ' open'}><summary><b>Also mentioned in ${plural(more.length, 'chapter')}</b></summary>${ul(more.slice(0, 60))}${more.length > 60 ? '<p class="small">Showing the first 60. Add another word to narrow the list.</p>' : ''}</details>` : ''}${top.length || more.length ? '' : '<p>Nothing matches. Try a gene name or fewer words.</p>'}`;
   };
   $('#find').oninput = draw; $('#pick').onchange = draw; draw();
 }
@@ -375,17 +429,94 @@ function backLink() {
 }
 const PARTS = { K: 'Key points', B: 'Background', T: 'Molecular genetics', V: 'Genotype and phenotype', X: 'Risks in numbers', Q: 'Viva practice', R: 'Key references', H: 'History', E: 'Examination', C: 'Diagnostic criteria', I: 'Investigations', D: 'Differential diagnosis', N: 'Natural history', M: 'Management and surveillance', G: 'Genetic advice', P: 'Pregnancy and prenatal diagnosis', S: 'Support groups', W: 'Do not miss' };
 const partBody = x => { if (x[0] === '<') return x; const l = x.split(' \u2022 '); return l.length > 1 ? `<ul>${l.map(y => `<li>${y}</li>`).join('')}</ul>` : `<p>${x}</p>`; };
+// Sections start folded, apart from the key points and the warnings. The site remembers what was open while the page stays loaded.
+const openSec = new Map(), ALWAYS = ['K', 'W'];
+const longDate = d => new Date(d + 'T12:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+const fold = (k, h, body, open) => `<details class="sec${k === 'W' ? ' trap' : ''}" id="s-${k}" data-k="${k}"${open ? ' open' : ''}><summary><h2>${h}</h2></summary><div>${body}</div></details>`;
 function refPage(id) {
   const b = BOOK.find(x => x.id === id); if (!b) return reference();
-  const t = topic(b.topic), rows = b.kind === 'c' ? [['Genes', b.genes], ['Inheritance', b.inh], ['Key features', b.key], ['Diagnosis', b.dx], ['Management', b.mx], ['Family and recurrence', b.fam]] : [['Ask about', b.ask], ['Look for', b.look], ['Think of', b.think], ['Tests', b.test], ['Do not miss', b.warn]];
-  const dl = r => `<dl>${r.map(x => `<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join('')}</dl>`;
-  page(`<article class="ref"><p class="crumb"><a href="#reference">Reference</a></p><h1>${b.name}</h1><p class="draft">Draft, waiting for clinician review. Written 27 December 2026.${b.compared ? ` Key figures compared with GeNotes on ${b.compared}.` : ''}${b.deep ? ' In-depth chapter.' : ''}</p>
-    ${b.full ? `${b.kind === 'c' ? dl(rows.slice(0, 3)) : ''}<div class="jump" role="group" aria-label="Jump to a section">${b.full.map(p => `<button data-to="s-${p[0]}">${PARTS[p[0]]}</button>`).join('')}</div>${b.full.map(p => `<section id="s-${p[0]}"${p[0] === 'W' ? ' class="trap"' : ''}><h2 tabindex="-1">${PARTS[p[0]]}</h2>${partBody(p[1])}</section>`).join('')}` : dl(rows)}
-    ${consSec('ref-' + b.id)}${paperSec('ref-' + b.id)}
+  const t = topic(b.topic), was = openSec.get(id) || new Set(ALWAYS), order = [...b.full].sort((x, y) => (y[0] === 'K') - (x[0] === 'K') || (y[0] === 'W') - (x[0] === 'W')), nCards = cardsFor(b).length, ps = papersFor('ref-' + b.id), cs = CONSENSUS.filter(x => x.links.includes('ref-' + b.id));
+  page(`<article class="ref"><p class="crumb"><a href="#reference">Reference</a></p><h1>${b.name}</h1><p class="draft">Draft, waiting for clinician review. Updated ${longDate(DATES[b.id][1])}.${b.compared ? ` Key figures compared with GeNotes on ${b.compared}.` : ''}</p>
+    ${mindMap(mapOf(b), b.name, b.kind === 'c' ? b.genes : 'Clinic problem')}
+    <div class="row"><a class="btn pri" href="#cards-ref-${b.id}">Test yourself: ${plural(nCards, 'flashcard')}</a><button id="all" aria-pressed="false">Open every section</button></div>
+    ${order.map(p => fold(p[0], PARTS[p[0]], partBody(p[1]), was.has(p[0]))).join('')}
+    ${cs.length ? fold('cons', `UK consensus statements (${cs.length})`, cs.map(consBox).join(''), was.has('cons')) : ''}${ps.length ? fold('papers', `Recent key papers (${ps.length})`, ps.map(paperBox).join(''), was.has('papers')) : ''}
     ${b.upd.length ? `<section class="upd"><h2>Recent guidance</h2>${b.upd.map(u => `<p>${u[0]} <a href="${u[1]}" target="_blank" rel="noopener">${u[2]}</a></p>`).join('')}</section>` : ''}
     <div class="two">${b.codes.length ? `<section><h2>Tests</h2>${codeList(b.codes)}<p class="small">Codes match Test Directory v9.2, November 2026. GeneRoute shows the full criteria.</p></section>` : ''}
     <section><h2>Learn more</h2><ul class="links"><li><a href="#topic-${t.id}">Revise and practise: ${t.name}</a></li>${b.notes ? `<li><a href="https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/${b.notes}/" target="_blank" rel="noopener">GeNotes (NHS England)</a></li>` : ''}${b.gene ? `<li><a href="${gene(b)}" target="_blank" rel="noopener">Search GeneReviews</a></li>` : ''}${t.refs.filter(k => b.area === 'cancer' && /UKCGG/.test(REFS[k][0])).map(k => `<li>${src([k])}</li>`).join('')}</ul></section></div><p class="small">${report(b.name)}</p></article>`);
-  main.querySelectorAll('.jump button').forEach(x => { x.onclick = () => { const h = $('#' + x.dataset.to + ' h2'); h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true }); }; });
+  const secs = [...main.querySelectorAll('.sec')], all = $('#all'), keep = () => { openSec.set(id, new Set(secs.filter(x => x.open).map(x => x.dataset.k))); const on = secs.every(x => x.open); all.textContent = on ? 'Fold the sections' : 'Open every section'; all.setAttribute('aria-pressed', on); };
+  secs.forEach(x => x.addEventListener('toggle', keep)); keep();
+  all.onclick = () => { const on = !secs.every(x => x.open); secs.forEach(x => { x.open = on || ALWAYS.includes(x.dataset.k); }); };
+}
+addEventListener('beforeprint', () => main.querySelectorAll('details').forEach(x => { x.open = true; }));
+
+/* ---------- Mind maps ---------- */
+const ICON = {
+  gene: 'M8 3c0 6 8 6 8 12s-8 3-8 6M16 3c0 6-8 6-8 12s8 3 8 6M9 6h6M9 18h6', family: 'M4 4h6v6H4zM17 4a3 3 0 110 6 3 3 0 010-6zM10 7h4M12 7v7M9 17a3 3 0 106 0 3 3 0 00-6 0', eye: 'M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12zM12 9a3 3 0 110 6 3 3 0 010-6z', test: 'M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3M8 15h8', care: 'M12 20s-8-5-8-11a4 4 0 018-2 4 4 0 018 2c0 6-8 11-8 11z', warn: 'M12 3L2 20h20zM12 10v4M12 17v.5', ask: 'M4 5h16v11h-9l-4 4v-4H4zM8 9h8M8 12h5', idea: 'M9 18h6M10 21h4M12 3a6 6 0 00-4 10c1 1 1 2 1 3h6c0-1 0-2 1-3a6 6 0 00-4-10z', dot: 'M12 8a4 4 0 110 8 4 4 0 010-8z'
+};
+const icon = k => `<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="${ICON[k] || ICON.dot}"/></svg>`;
+const mapOf = b => b.kind === 'c' ? [['Inheritance', b.inh, 'gene'], ['Key features', b.key, 'eye'], ['Diagnosis', b.dx, 'test'], ['Management', b.mx, 'care'], ['Family', b.fam, 'family'], ['Do not miss', warnOf(b), 'warn']] : [['Ask', b.ask, 'ask'], ['Look for', b.look, 'eye'], ['Think of', b.think, 'idea'], ['Tests', b.test, 'test'], ['Do not miss', b.warn, 'warn']];
+// The first warning from the chapter fills the last branch.
+const warnOf = b => { const w = (b.full.find(p => p[0] === 'W') || ['', ''])[1], m = w.match(/<li>(.*?)<\/li>/) || w.match(/<p>(.*?)<\/p>/); return m ? strip(m[1]).trim() : ''; };
+function mindMap(rows, title, sub, level = 'h2') {
+  rows = rows.filter(r => r[1]);
+  return `<section class="mm"><div class="mm-c"><b>${title}</b>${sub ? `<span>${sub}</span>` : ''}</div><svg class="mm-l" aria-hidden="true"></svg><ul>${rows.map((r, i) => `<li class="b${i % 6}"><button class="mm-t" aria-expanded="true">${icon(r[2])}<span>${r[0]}</span></button><div class="mm-a">${r[1]}</div></li>`).join('')}</ul><button class="mm-h" aria-pressed="false">Hide the answers</button></section>`;
+}
+const branches = box => [...box.querySelectorAll(':scope > ul > li')];
+// Draws a curved branch from the centre to each box.
+function drawBranches(box) {
+  const svg = box.querySelector('.mm-l'), o = box.getBoundingClientRect(), c = box.querySelector('.mm-c').getBoundingClientRect(); if (!o.width) return;
+  svg.setAttribute('viewBox', `0 0 ${o.width} ${o.height}`);
+  const lis = branches(box), last = lis[lis.length - 1].getBoundingClientRect(), trunk = last.left > c.left && last.top > c.bottom && last.left < c.right ? `<path class="trunk" d="M${c.left - o.left + 22} ${c.bottom - o.top - 2}V${last.top - o.top + 12}"/>` : '';
+  svg.innerHTML = trunk + branches(box).map(li => {
+    const r = li.getBoundingClientRect(), wide = c.top > r.top || r.left > c.right || r.right < c.left, y = r.top - o.top + 28;
+    if (!wide) { const x = c.left - o.left + 22, x1 = r.left - o.left; return `<path class="${li.className}" d="M${x} ${y - 17}Q${x} ${y} ${x1} ${y}"/>`; }
+    const left = r.right < c.left + 1, x0 = (left ? c.left : c.right) - o.left, y0 = c.top + c.height / 2 - o.top, x1 = (left ? r.right : r.left) - o.left, m = (x0 + x1) / 2; return `<path class="${li.className}" d="M${x0} ${y0}C${m} ${y0} ${m} ${y} ${x1} ${y}"/>`;
+  }).join('');
+}
+const watch = new ResizeObserver(l => l.forEach(e => drawBranches(e.target)));
+function startMaps() {
+  watch.disconnect();
+  main.querySelectorAll('.mm').forEach(box => {
+    const lis = branches(box), h = box.querySelector('.mm-h');
+    const set = (li, on) => { li.classList.toggle('shut', !on); li.querySelector('.mm-t').setAttribute('aria-expanded', on); };
+    lis.forEach(li => { li.querySelector('.mm-t').onclick = () => { set(li, li.classList.contains('shut')); drawBranches(box); }; });
+    h.onclick = () => { const hide = h.getAttribute('aria-pressed') !== 'true'; lis.forEach(li => set(li, !hide)); h.setAttribute('aria-pressed', hide); h.textContent = hide ? 'Show the answers' : 'Hide the answers'; box.classList.toggle('quiz', hide); drawBranches(box); };
+    watch.observe(box); drawBranches(box);
+  });
+}
+const mapLink = l => l.replace(/\[([^\]|]+)\|([a-z0-9-]+)\]/g, (m, a, id) => `<a href="#${id.startsWith('topic-') ? id : 'ref-' + id}">${a}</a>`);
+const mapHTML = m => mindMap(m.rows.map(r => [r[0], `<ul>${r[2].map(x => `<li>${mapLink(x)}</li>`).join('')}</ul>`, r[1]]), m.name, m.sub);
+function mapsPage(id) {
+  const m = MAPS.find(x => x.id === id);
+  if (m) return page(`<p class="crumb"><a href="#maps">Mind maps</a></p><h1>${m.name}</h1><p class="draft">Draft, waiting for clinician review</p>${mapHTML(m)}<p>${m.tip}</p><div class="row"><a class="btn pri" href="#area-${m.area}">Revise ${areaOf(m.area).name}</a><a class="btn" href="#cards-in-${m.area}">Flashcards</a></div>`);
+  page(`<h1>Mind maps</h1><p>Start here to see how a subject fits together. Tap a condition to open its page. Hide the answers, then say each branch aloud before you tap it.</p>${AREAS.filter(a => MAPS.some(x => x.area === a.id)).map(a => `<div class="head sm">${pic(a.id, 56)}<h2>${a.name}</h2></div><ul class="list">${MAPS.filter(x => x.area === a.id).map(x => `<li><a href="#maps-${x.id}"><b>${x.name}</b><span>${x.rows.map(r => r[0]).join(', ')}</span></a></li>`).join('')}</ul>`).join('')}<p>Every condition and clinic problem in the <a href="#reference">reference</a> has its own mind map too.</p>`);
+}
+
+/* ---------- Flashcards: the viva questions from every chapter ---------- */
+const hash = t => { let h = 5381; for (let i = 0; i < t.length; i++) h = (h * 33 ^ t.charCodeAt(i)) >>> 0; return h.toString(36); };
+const cardsFor = b => b.cards || (b.cards = [...(b.full.find(p => p[0] === 'Q') || ['', ''])[1].matchAll(/<summary>(.*?)<\/summary><p>(.*?)<\/p>/g)].map(m => ({ id: b.id + '~' + hash(m[1]), q: m[1], a: m[2], b })));
+let CARDS = null; const allCards = () => CARDS || (CARDS = BOOK.flatMap(cardsFor));
+const dueCards = l => l.filter(c => db.cards[c.id] && db.cards[c.id][1] <= day());
+function cardsPage(id) {
+  if (id) return runCards(id);
+  const all = allCards(), seen = all.filter(c => db.cards[c.id]), known = seen.filter(c => db.cards[c.id][0] > 0).length, d = dueCards(all).length, set = a => all.filter(c => c.b.area === a);
+  page(`<h1>Flashcards</h1><p>${all.length.toLocaleString('en-GB')} questions from the chapters. Answer aloud, then turn the card. Cards you miss come back tomorrow. Cards you know wait longer each time.</p><p>${seen.length} seen, ${known} known, ${d} due today.</p><div class="row">${d ? `<a class="btn pri" href="#cards-due">Review ${plural(d, 'card')} due</a>` : ''}<a class="btn${d ? '' : ' pri'}" href="#cards-all">15 mixed cards</a></div>
+    <ul class="list">${AREAS.filter(a => set(a.id).length).map(a => { const l = set(a.id), k = l.filter(c => (db.cards[c.id] || [0])[0] > 0).length; return `<li><a href="#cards-in-${a.id}"><b>${a.name}</b><span>${plural(l.length, 'card')}</span><i>${Math.round(k / l.length * 100)}%</i></a></li>`; }).join('')}</ul><p class="small">Draft, waiting for clinician review.</p>`);
+}
+function runCards(id) {
+  const ref = id.startsWith('ref-') && BOOK.find(b => b.id === id.slice(4)), ar = id.startsWith('in-') && areaOf(id.slice(3)), pool = ref ? cardsFor(ref) : ar ? allCards().filter(c => c.b.area === ar.id) : allCards();
+  const d = shuffle(dueCards(pool)), fresh = shuffle(pool.filter(c => !db.cards[c.id])), rest = shuffle(pool), l = ref ? pool : id === 'due' ? d.slice(0, 30) : [...new Set([...d, ...fresh, ...rest])].slice(0, 15), title = ref ? ref.name : ar ? ar.name : id === 'due' ? 'Cards due' : 'Mixed cards'; let i = 0, ok = 0;
+  if (!l.length) return page('<h1>Flashcards</h1><p>Nothing is due today.</p><div class="row"><a class="btn pri" href="#cards">All flashcards</a></div>');
+  const mark = good => { const c = l[i], r = db.cards[c.id] || [0]; const box = good ? Math.min(r[0] + 1, 4) : 0; db.cards[c.id] = [box, later(GAP[box])]; ok += good; active(); save(); i++; i < l.length ? show() : done(); };
+  const done = () => { page(`<div class="q"><h1>${title}</h1><p class="big">${ok} of ${l.length}</p><p>${ok === l.length ? 'You knew them all.' : 'The ones you missed come back tomorrow.'}</p><div class="row"><button class="pri" id="again">${ref ? 'Go again' : 'Another set'}</button>${ref ? `<a class="btn" href="#ref-${ref.id}">Back to the chapter</a>` : ''}<a class="btn" href="#cards">All flashcards</a></div></div>`); $('#again').onclick = route; main.focus({ preventScroll: true }); scrollTo(0, 0); };
+  const show = () => {
+    const c = l[i];
+    page(`<div class="q"><div class="meta"><span>${title}: card ${i + 1} of ${l.length}</span><a href="#${ref ? 'ref-' + ref.id : 'cards'}">Stop</a></div><div class="bar"><div style="width:${i / l.length * 100}%"></div></div><div class="card">${ref ? '' : `<p class="small">${c.b.name}</p>`}<h1 class="stem" tabindex="-1" id="stem">${c.q}</h1><div id="out" aria-live="polite"></div></div><div class="row" id="act"><button class="pri" id="turn">Show the answer</button></div></div>`);
+    if (i) { scrollTo(0, 0); $('#stem').focus({ preventScroll: true }); }
+    $('#turn').onclick = () => { $('#out').innerHTML = `<p class="ans-t">${c.a}</p>${ref ? '' : `<p class="small"><a href="#ref-${c.b.id}">Open the chapter</a></p>`}`; $('#act').innerHTML = '<button id="no">Missed it</button><button class="pri" id="yes">Knew it</button>'; $('#no').onclick = () => mark(0); $('#yes').onclick = () => mark(1); $('#yes').focus({ preventScroll: true }); };
+  };
+  show();
 }
 
 /* ---------- Curriculum checklist ---------- */
@@ -400,11 +531,25 @@ function europe() {
 }
 
 /* ---------- Progress and about ---------- */
+// Only the expected shapes are accepted, so a damaged or edited code cannot put anything else on the page.
+const plain = o => !!o && typeof o === 'object' && !Array.isArray(o), num = v => typeof v === 'number' && isFinite(v) && v >= 0, dated = v => typeof v === 'string' && /^\d{4}-\d\d-\d\d$/.test(v);
+const goodProgress = x => plain(x) && ['q', 'risk', 'saq', 'cards'].every(k => x[k] === undefined || plain(x[k])) && Array.isArray(x.days);
+function joinProgress(x) {
+  const Q = new Set(SBA.map(q => q.id)), C = new Set(allCards().map(c => c.id)), G = new Set(RISK.map(g => g.id)), A = new Set(SAQ.map(s => s.id));
+  for (const [k, r] of Object.entries(x.q || {})) if (Q.has(k) && plain(r) && [r.n, r.ok, r.box].every(num) && dated(r.due) && (!db.q[k] || r.n > db.q[k].n)) db.q[k] = { n: r.n, ok: r.ok, box: Math.min(r.box | 0, 4), last: r.last ? 1 : 0, missed: !!r.missed, due: r.due };
+  for (const [k, r] of Object.entries(x.cards || {})) if (C.has(k) && Array.isArray(r) && num(r[0]) && dated(r[1]) && (!db.cards[k] || r[1] > db.cards[k][1])) db.cards[k] = [Math.min(r[0] | 0, 4), r[1]];
+  for (const [k, r] of Object.entries(x.risk || {})) if (G.has(k) && plain(r) && num(r.n) && num(r.ok) && (!db.risk[k] || r.n > db.risk[k].n)) db.risk[k] = { n: r.n, ok: r.ok };
+  for (const [k, r] of Object.entries(x.saq || {})) if (A.has(k) && plain(r) && Array.isArray(r.t) && !db.saq[k]) db.saq[k] = { a: Object.fromEntries(Object.entries(plain(r.a) ? r.a : {}).filter(e => /^\d$/.test(e[0]) && typeof e[1] === 'string')), t: r.t.filter(v => /^\d-\d+$/.test(v)), marked: r.marked ? 1 : 0 };
+  db.days = [...new Set([...db.days, ...x.days.filter(dated)])].sort();
+}
 function progress() {
-  const seen = SBA.filter(q => db.q[q.id]).length, pb = (n, v) => `<div class="pb"><span>${n}</span><div class="bar"><div style="width:${v * 100}%"></div></div><span>${Math.round(v * 100)}%</span></div>`;
-  page(`<h1>Your progress</h1><p>${seen} of ${SBA.length} questions tried. ${plural(streak(), 'day')} in a row. ${plural(due().length, 'mistake')} due for review.</p>${due().length ? '<div class="row"><a class="btn pri" href="#mistakes">Review mistakes</a></div>' : ''}<div class="mapbox"><svg id="map" role="group" aria-label="Curriculum map"></svg><p class="key">Each shape fills as you answer that area’s questions correctly.</p></div><h2>Correct at last try</h2>${AREAS.map(a => pb(`<a href="#area-${a.id}">${a.name}</a>`, areaMastery(a))).join('')}
-    <h2>Your data</h2><p>${saved ? 'Progress is saved only in this browser on this device. Nobody else can see it. Clearing your browser data removes it.' : 'This browser is blocking storage, so progress will be lost when you close the page.'}</p><div class="row"><button id="wipe">Delete my progress</button></div>`);
-  drawMap(); $('#wipe').onclick = e => { if (!e.target.dataset.sure) { e.target.dataset.sure = 1; e.target.textContent = 'Delete everything? Press again'; return; } db = { q: {}, risk: {}, saq: {}, days: [], daily: '' }; save(); progress(); };
+  const known = allCards().filter(c => (db.cards[c.id] || [0])[0] > 0).length, seen = SBA.filter(q => db.q[q.id]).length, pb = (n, v) => `<div class="pb"><span>${n}</span><div class="bar"><div style="width:${v * 100}%"></div></div><span>${Math.round(v * 100)}%</span></div>`;
+  page(`<h1>Your progress</h1><p>${seen} of ${SBA.length} questions tried. ${plural(streak(), 'day')} in a row. ${plural(due().length, 'mistake')} due for review. ${plural(known, 'flashcard')} known.</p>${due().length ? '<div class="row"><a class="btn pri" href="#mistakes">Review mistakes</a></div>' : ''}<div class="mapbox"><svg id="map" role="group" aria-label="Curriculum map"></svg><p class="key">Each shape fills as you answer that area’s questions correctly.</p></div><h2>Correct at last try</h2>${AREAS.map(a => pb(`<a href="#area-${a.id}">${a.name}</a>`, areaMastery(a))).join('')}
+    <h2>Your data</h2><p>${saved ? 'Progress is saved only in this browser on this device. Nobody else can see it. Clearing your browser data removes it.' : 'This browser is blocking storage, so progress will be lost when you close the page.'}</p><div class="row"><button id="wipe">Delete my progress</button></div>
+    <h2>Move to another device</h2><p>Copy your progress code here. On the other device, open this page, paste the code and press Add. Both sets are joined, and nothing is lost.</p><div class="row"><button id="copy">Copy my progress code</button></div><label for="code"><b>Progress code</b></label><textarea id="code" rows="3" autocomplete="off" spellcheck="false"></textarea><div class="row"><button id="paste">Add to this device</button></div><p id="moved" role="status"></p>`);
+  $('#copy').onclick = async () => { const c = $('#code'); c.value = btoa(unescape(encodeURIComponent(JSON.stringify(db)))); c.select(); let ok = false; try { await navigator.clipboard.writeText(c.value); ok = true; } catch (e) { try { ok = document.execCommand('copy'); } catch (f) { ok = false; } } $('#moved').textContent = ok ? 'Copied. Send it to yourself, for example in a note.' : 'Select all the text in the box and copy it.'; };
+  $('#paste').onclick = () => { let x; try { x = JSON.parse(decodeURIComponent(escape(atob($('#code').value.replace(/\s/g, ''))))); } catch (e) { x = null; } if (!goodProgress(x)) { $('#moved').textContent = 'That code is not complete. Copy it again and paste all of it.'; return; } joinProgress(x); save(); progress(); $('#moved').textContent = 'Added to this device.'; };
+  drawMap(); $('#wipe').onclick = e => { if (!e.target.dataset.sure) { e.target.dataset.sure = 1; e.target.textContent = 'Delete everything? Press again'; return; } db = EMPTY(); save(); progress(); };
 }
 function about() {
   page(`<h1>About this site</h1><p>A free revision site for UK clinical genetics trainees. It follows the 2021 curriculum, updated in January 2026.</p><h2>How questions are made</h2><p>Questions were drafted with AI. Each topic lists sources for checking and further reading, and the date it was written. A topic stays marked as a draft until a named clinician has reviewed it. There are ${TOPICS.length} topics, ${SBA.length} single best answer questions and ${SAQ.length} short answer questions. Test criteria come from the National Genomic Test Directory, version 9.2 (November 2026). Where cancer guidelines differ, this site follows UKCGG.</p><h2>Help improve it</h2><p>Consultants and trainees can suggest or correct questions. <a href="${REPO}" target="_blank" rel="noopener">See the project on GitHub</a>.</p><h2>Limits</h2><p>This is for exam revision only. Check current guidance before any clinical decision. Never enter patient details.</p>`);
@@ -429,11 +574,11 @@ new MutationObserver(() => linkCodes(main)).observe(main, { childList: true, sub
 function route() {
   stopClock(); const h = location.hash.slice(1) || 'home', [a, ...r] = h.split('-'), id = r.join('-');
   if (h === 'main') return;
-  const V = { home, glossary: glossaryPage, papers: papersPage, consensus: consensusPage, bayes: bayesPage, topics: topicsPage, curriculum, europe, exams, reference, ref: () => refPage(id), progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), paper: () => paper(id), risk: () => id ? risk(id) : riskList(),
+  const V = { home, cards: () => cardsPage(id), maps: () => mapsPage(id), glossary: glossaryPage, papers: papersPage, consensus: consensusPage, bayes: bayesPage, topics: topicsPage, curriculum, europe, exams, reference, ref: () => refPage(id), progress, about, mock: mockStart, area: () => area(id), topic: () => topicPage(id), case: () => caseRun(h), oral: () => id ? oral(h) : oralList(), saq: () => id ? saq(h) : saqList(), paper: () => paper(id), risk: () => id ? risk(id) : riskList(),
     daily: () => runSBA(dailySet(), { title: 'Daily five', daily: 1 }), mistakes: () => runSBA(shuffle(due()).slice(0, 15), { title: 'Mistakes', empty: 'Nothing is due today. Missed questions come back the next day.' }),
     practice: () => runSBA(shuffle(id === 'all' ? SBA : areaOf(id.slice(3)) && id.startsWith('in-') ? inArea(id.slice(3)) : inTopic(id)), { title: id === 'all' ? 'All topics' : id.startsWith('in-') ? (areaOf(id.slice(3)) || {}).name : (topic(id) || {}).name || 'Practice', empty: 'There are no questions here yet.' }) };
-  closeTerm(); (V[a] || home)(); if (a === 'ref') linkConditions(id); backLink(); if (['ref', 'topic', 'papers', 'consensus', 'bayes'].includes(a)) dotTerms(main); scrollTo(0, backTo); backTo = 0;
-  const sec = ['risk', 'bayes'].includes(a) ? 'risk' : ['reference', 'ref', 'papers', 'consensus', 'glossary'].includes(a) ? 'reference' : ['exams', 'mock', 'saq', 'paper', 'oral'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'europe', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
+  closeTerm(); (V[a] || home)(); if (a === 'ref') linkConditions(id); backLink(); startMaps(); if (['ref', 'topic', 'papers', 'consensus', 'bayes'].includes(a)) dotTerms(main); scrollTo(0, backTo); backTo = 0;
+  const sec = ['risk', 'bayes'].includes(a) ? 'risk' : ['reference', 'ref', 'papers', 'consensus', 'glossary', 'maps'].includes(a) ? 'reference' : ['exams', 'mock', 'saq', 'paper', 'oral', 'cards'].includes(a) ? 'exams' : a === 'progress' ? 'progress' : ['topics', 'curriculum', 'europe', 'area', 'topic', 'case', 'practice'].includes(a) ? 'topics' : '';
   document.querySelectorAll('nav a').forEach(n => n.getAttribute('href') === '#' + sec ? n.setAttribute('aria-current', 'page') : n.removeAttribute('aria-current'));
 }
 addEventListener('hashchange', () => { route(); main.focus({ preventScroll: true }); }); route();

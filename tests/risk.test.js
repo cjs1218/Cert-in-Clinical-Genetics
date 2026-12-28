@@ -2,7 +2,7 @@
 const { RISK, parseAnswer, isRight, val } = require('../js/risk.js');
 const fs = require('fs'), path = require('path'), vm = require('vm'), dir = path.join(__dirname, '../content/');
 const files = [...fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8').matchAll(/content\/(\w+)\.js/g)].map(m => m[1]);
-const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM, BOOK, CODE_NAMES, EURO, PAPERS, PAPERLIST, GLOSSARY, LINKS, linkPieces, CONSENSUS })');
+const C = vm.runInNewContext(files.map(f => fs.readFileSync(dir + f + '.js', 'utf8')).join('\n') + '\n({ REFS, TOPICS, SBA, SAQ, CASES, ORAL, AREAS, CURRICULUM, BOOK, CODE_NAMES, EURO, PAPERS, PAPERLIST, GLOSSARY, LINKS, linkPieces, CONSENSUS, MAPS, SEARCH_NAMES, DATES })');
 const N = 3e6, R = Math.random; let bad = 0;
 const ok = (c, m) => { if (!c) { bad++; console.log('FAIL', m); } };
 // Each simulation returns [counted, hits] from first principles.
@@ -94,5 +94,11 @@ console.log(C.CONSENSUS.length + ' consensus statements');
 ok(C.EURO.length === 24, 'European syllabus has 24 groups');
 for (const g of C.EURO) for (const [label, to] of g.items) { const [k, ...x] = to.split('-'), id = x.join('-'); ok(k === 'ref' ? bid.has(id) : k === 'topic' && T.has(id), `European syllabus: ${label} > ${to}`); }
 console.log(C.EURO.reduce((a, g) => a + g.items.length, 0) + ' European syllabus items linked');
+// Mind maps, search names and chapter dates.
+const goes = i => i.startsWith('topic-') ? T.has(i.slice(6)) : bid.has(i);
+for (const m of C.MAPS) { ok(/^[a-z-]+$/.test(m.id) && C.AREAS.some(a => a.id === m.area) && m.name && m.sub && m.tip && m.rows.length >= 4 && m.rows.length <= 6 && m.rows.every(r => r[0] && r[1] && r[2].length), 'mind map ' + m.id); for (const l of JSON.stringify(m.rows).matchAll(/\[([^\]|"\[]+)\|([^\]]+)\]/g)) ok(goes(l[2]), 'mind map link ' + m.id + ' ' + l[2]); ok(!/\|/.test(JSON.stringify(m.rows).replace(/\[[^\]|"\[]+\|[^\]]+\]/g, '')), 'mind map brackets ' + m.id); }
+for (const [i, l] of C.SEARCH_NAMES) ok(goes(i) && l.length, 'search name ' + i);
+{ const { print } = require('../tools/dates.js'); ok(C.BOOK.every(b => C.DATES[b.id] && C.DATES[b.id][0] === print(b)), 'chapter dates are out of date: run node tools/dates.js'); }
+{ const c = C.BOOK.flatMap(b => [...b.full.find(p => p[0] === 'Q')[1].matchAll(/<summary>(.*?)<\/summary><p>(.*?)<\/p>/g)].map(m => b.id + m[1])); ok(new Set(c).size === c.length, 'flashcards repeated: ' + c.filter((x, i) => c.indexOf(x) !== i)); console.log(c.length + ' flashcards, ' + C.MAPS.length + ' mind maps'); }
 console.log(bad ? bad + ' problems' : 'All checks passed');
 process.exit(bad ? 1 : 0);

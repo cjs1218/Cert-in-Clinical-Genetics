@@ -3180,7 +3180,7 @@ Do not assume a cause from background alone. New dominant and chromosome conditi
 | Second cousins | 3% |
 | First cousins | 4 to 6% |
 | Double first cousins | Higher; few good figures |
-| Siblings or parent and child | 30% or more, with learning disability |
+| Siblings or parent and child | About 40% severe in one small study (9 of 21) |
 ### Born in Bradford
 This study followed 11,396 babies. Congenital anomalies were about twice as common when parents were first cousins, rising from about 3% to 6%. The link remained after allowing for poverty. Say both parts: “The risk doubles, and 94 in 100 babies do not have such a problem.”
 ### Worked example 1: known recessive condition
@@ -48324,6 +48324,7 @@ Twelve newborns treated within 22 days: 92% alive at a median of 4.6 years. Fift
 Untreated classic disease: decline from two to three months, death often by three years, from infection, vessel problems or seizures. With early copper some boys walk and talk; many still have disability. Loose tissue and bladder problems persist, because copper corrects lysyl oxidase poorly. Occipital horn syndrome: normal or slightly reduced learning, with low standing blood pressure and vessel swellings.
 ## M
 - Copper histidinate by injection under the skin, as early as possible, through a specialist metabolic centre. Oral copper does not work.
+- The US regulator approved it in January 2026 (Zycubo), the first licensed treatment. Median survival was 177 months with early treatment, against about 18 months in untreated controls from earlier records. It is not for occipital horn syndrome. Check UK access.
 - The US regulator licensed it in January 2026. I found no UK licence, so ask the centre and pharmacy about supply on the day.
 - Check copper, caeruloplasmin, blood count, kidney and liver tests on treatment.
 - After symptoms begin, copper may ease irritability but seldom changes the outcome. Discuss aims honestly.

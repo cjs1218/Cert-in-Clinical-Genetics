@@ -23,6 +23,9 @@ Open `index.html` in a browser. There is nothing to install or build.
 | `content/consensus.js` | UK consensus statements, shown on their own page and in linked chapters |
 | `content/papers.js` | Key papers, with links to the chapters and topics that show them |
 | `content/chapters.js` | Full chapters for reference entries. Section letters are explained at the top of the file |
+| `content/maps.js` | Overview mind maps. Each reference entry also gets its own map, made from its short summary in `reference.js` or `euro.js` |
+| `content/search.js` | Other names the reference search understands |
+| `content/dates.js` | Date each chapter last changed. Made by `node tools/dates.js`; run it after editing a chapter |
 | `content/genotes.js` | Links from reference entries to GeNotes pages |
 | `content/saq2.js` | Second short answer paper, and `PAPERS`: the 18 questions in each timed paper |
 | `content/curriculum.js` | Curriculum checklist. The tests check that every item is covered |
