@@ -50289,4 +50289,1046 @@ Turner Syndrome Support Society UK. Klinefelter’s Syndrome Association UK. dsd
 - [Alkhunaizi 2024: 100 people with 45,X/46,XY](https://doi.org/10.1002/ajmg.a.63451)
 - [Stochholm 2024: national 45,X/46,XY data](https://doi.org/10.1016/j.gim.2023.100987)
 - [Cauldwell 2022: pregnancy in the UK](https://doi.org/10.1111/1471-0528.17025)
+
+@approach-exomphalos
+## K
+- Bowel, with or without liver, sits in a sac inside the base of the cord. The cord joins the top of the sac.
+- It is linked with other problems far more often than gastroschisis is.
+- First question: is it isolated? Look at the heart, brain, spine, hands, growth and tongue.
+- Offer CVS or amniocentesis with rapid aneuploidy test and array.
+- Think of trisomy 18, trisomy 13 and Beckwith-Wiedemann syndrome.
+- Beckwith-Wiedemann needs its own methylation test. An array does not exclude it.
+- Truly isolated: UK parent guidance says over 95% make a full recovery.
+## B
+It affects about 4 in 10,000 babies in England. Bowel normally lies in the cord until about 11 to 12 weeks, so a small bowel-only bulge before then may be normal. Liver in the cord is never normal. In a Swedish birth register, 62% had another malformation or genetic condition, and deaths in the first year were 13%.
+## T
+### Two belly wall problems
+| Feature | Exomphalos | Gastroschisis |
+| Sac | Yes | No |
+| Site | In the cord | Right of the cord |
+| Liver out | Often | Rare |
+| Chromosome problem | Common | Rare |
+| Mother | Older | Younger |
+| Heart scan | Always | By local policy |
+### Which contents?
+- Bowel only, small: higher chance of a chromosome problem.
+- Liver out: lower chance of a chromosome problem, but harder lung and surgical course.
+### Genes and groups
+Trisomies 18 and 13, triploidy, Beckwith-Wiedemann (11p15), Donnai-Barrow (LRP2), Simpson-Golabi-Behmel (GPC3), and many copy number changes.
+## H
+- Weeks and dating. Was bowel seen in the cord too early to call?
+- Screening result: trisomy chance.
+- IVF: imprinting conditions are a little more common.
+- Previous large babies, low glucose, big tongue, or belly wall repair in the family.
+- Mother’s own history of exomphalos, ear creases or kidney problems (CDKN1C is passed on by the mother).
+- Diabetes, valproate and other exposures.
+- Previous losses. Are the parents related?
+## E
+### On the scan
+| Look for | Suggests |
+| Clenched hands, small baby, heart defect | Trisomy 18 |
+| Brain, cleft, extra fingers | Trisomy 13 |
+| Big tongue, large kidneys, cystic placenta, excess fluid | Beckwith-Wiedemann |
+| Defect above the cord, heart outside the chest | Pentalogy of Cantrell |
+| Bladder not seen, low cord, split pubis | Bladder or cloacal exstrophy |
+| Small bell-shaped chest, coat-hanger ribs | Kagami-Ogata |
+| Very bent spine, stuck to placenta | Body stalk anomaly |
+### After birth
+Look at the ears for creases and pits, the tongue, the size of each side, birthmarks and the genitals. Check glucose.
+## I
+| Step | Test |
+| First | R401 rapid aneuploidy test |
+| Next | R22 array |
+| Signs of overgrowth, or isolated | R49 for Beckwith-Wiedemann |
+| Several major anomalies | R21 after team review |
+| Bell-shaped chest | R268 for Kagami-Ogata |
+| All | Fetal heart scan |
+### Limits of the Beckwith-Wiedemann test
+Three European laboratories tested 646 prenatal samples. About 10% were positive. Many cases are mosaic, so a normal result lowers the chance but cannot rule it out. CDKN1C sequencing should be included.
+### Lung size
+Fetal MRI can estimate lung volume in large defects.
+## V
+| Picture | Think of |
+| 12 weeks, bowel only, large nuchal | Trisomy 18 or 13 |
+| 20 weeks, liver out, normal array, big tongue | Beckwith-Wiedemann |
+| Exomphalos, sternal gap, heart defect | Cantrell |
+| Exomphalos, no bladder, spine defect | OEIS complex |
+| Exomphalos with diaphragm hernia, wide-set eyes | Donnai-Barrow |
+| Boy, large, extra nipples, family history on mother’s side | Simpson-Golabi-Behmel |
+| Bulge at 10 weeks only, gone at 13 | Normal development |
+## X
+### Sum 1: from the first trimester
+153 fetuses were seen before 14 weeks. In 74 there was a chromosome problem or another malformation (48%). Of 79 isolated cases, 54 were born alive (68%). Of those, 50 survived the newborn period (93%), and 48 had no lasting problem. Some losses were parents’ decisions, so do not read 68% as natural survival.
+### Sum 2: lung volume on MRI
+| Measured against expected | Deaths |
+| 50% or more | 1 in 36 |
+| 25 to 49.9% | 3 in 14 |
+| Under 25% | 4 in 4 |
+The size of the gap itself did not predict death. Numbers are small.
+### Sum 3: Beckwith-Wiedemann after a normal test
+Start with a 10% chance. If the test finds 80% of cases, the chance left is 2 ÷ 92 = about 2%. The 80% is an example figure.
+## D
+- Gastroschisis.
+- Umbilical hernia: covered by skin.
+- Cord cyst or cord hernia.
+- Normal bowel in the cord before 12 weeks.
+- Urachal cyst.
+## N
+Small defects are closed in one operation, usually soon after birth. Very large ones may be covered with a silo, or treated with dressings so that skin grows over the sac, with repair later. Feeding problems, reflux and chest infections are common at first and usually improve. The main threats are other anomalies, small lungs and early birth.
+## M
+- Joint clinic: fetal medicine, genetics and paediatric surgery.
+- Scans every 3 to 4 weeks, with growth and fluid. Size estimates are less accurate, as the belly measurement is unreliable.
+- Vaginal birth is usual. Caesarean may be advised if the liver is out in a very large sac.
+- Birth where neonatal surgery is available.
+- Newborn: glucose checks for the first days in case of Beckwith-Wiedemann. Heart scan and genetics review.
+- If Beckwith-Wiedemann is confirmed: tumour checks by molecular type.
+## G
+- Say “isolated so far”. The picture can change with each scan.
+- Two different stories: small gap with normal tests, or a gap that is part of a wider condition.
+- Recurrence if isolated with normal tests: under 1%.
+- Beckwith-Wiedemann from IC2 loss or UPD: low. From CDKN1C passed by the mother: up to 1 in 2.
+- Trisomy: use the usual figures by age and history.
+- Allow parents to meet the surgeon before they decide anything.
+- Explain which results are still awaited, and when each is due.
+## P
+- Next pregnancy: scan at 12 to 13 weeks and again at 18 to 20.
+- Known CDKN1C or parental 11p15 change: CVS or amniocentesis. Embryo testing may be an option.
+- Mothers of a baby with Beckwith-Wiedemann from a chance cause need no extra tests.
+## Q
+? Which feature separates exomphalos from gastroschisis?
+= A sac, with the cord joining it.
+? Which finding makes a chromosome problem more likely: liver in or liver out?
+= Bowel only, with the liver in.
+? Array is normal. Which test is still needed?
+= Methylation at 11p15 for Beckwith-Wiedemann.
+? What does a cystic placenta add?
+= It points to Beckwith-Wiedemann or triploidy.
+? What must be checked in the newborn?
+= Blood glucose, heart, tongue and both sides of the body.
+## W
+- Low glucose in the first days can harm the brain. Test early.
+- Ruptured sac at birth: cover, keep warm, call the surgeon.
+- Do not label a bowel-only bulge before 12 weeks.
+## S
+GEEPS. Antenatal Results and Choices. BWS Support UK.
+## R
+- [NHS England: exomphalos for parents](https://www.gov.uk/government/publications/exomphalos-description-in-brief/abdominal-wall-defects-exomphalos-information-for-parents)
+- [Tassin 2013: found before 14 weeks](https://doi.org/10.1002/pd.4102)
+- [Connolly 2026: prenatal Beckwith-Wiedemann tests](https://doi.org/10.1002/pd.70206)
+- [Dadoun 2024: lung volume and outcome](https://doi.org/10.1016/j.ajogmf.2024.101457)
+
+
+@approach-gastroschisis
+## K
+- Bowel floats free in the fluid through a small gap, nearly always to the right of a normal cord. There is no sac.
+- It is not usually genetic. Chromosome tests are not routine when nothing else is seen.
+- It is most common in mothers under 20.
+- Simple or complex? Complex means blocked, torn, dead or missing bowel. This decides the outcome.
+- About 9 in 10 babies make a full recovery.
+- Babies are often small, and stillbirth is more common late in pregnancy, so scans are frequent.
+- If the picture is not typical, think again: it may be a ruptured exomphalos or amniotic band.
+## B
+About 5 in 10,000 babies in England have it. Rates rose in many countries from the 1980s. The cause is not known. Ideas include poor blood flow to the belly wall, or failure of the body folds near the cord. Because the bowel touches amniotic fluid, it becomes swollen and thick.
+## T
+### Risk factors
+| Factor | Evidence |
+| Mother under 20 | Strong and consistent |
+| First pregnancy | About double in a Finnish study |
+| Smoking | Small rise, not certain |
+| Obesity | Lower risk |
+| Family history | Small rise |
+### Genetics in one line
+No single gene is known for isolated gastroschisis. Amyoplasia, a chance joint contracture condition, is linked with it, which fits a blood flow cause.
+### Simple or complex?
+| Feature | Simple | Complex |
+| Bowel | Whole | Gap, hole or dead bowel |
+| Share | About 4 in 5 | About 1 in 5 |
+| Time to full feeds | Shorter | About 3 weeks longer |
+## H
+- Age, first pregnancy, smoking, cannabis, cocaine, decongestants.
+- Diet, money and home support. Many mothers are very young.
+- Is she safe? Ask about pressure and violence, alone.
+- Fetal movements.
+- Family history of belly wall problems or joint contractures.
+- Plans for travel to a surgical centre.
+## E
+### On the scan
+| Look for | Meaning |
+| Loops free in fluid, no cover | Gastroschisis |
+| Cord insertion normal, gap to its right | Typical |
+| Bowel inside the belly 14 mm or wider at 30 to 32 weeks | Complex more likely |
+| Stomach large, excess fluid | Blockage |
+| Small belly measurement | Expected; growth hard to judge |
+| Liver out, gap on the left, bent spine | Not typical: rethink |
+| Joint contractures | Amyoplasia |
+### After birth
+Full check. Undescended testes are common in boys. Look for bowel atresia at surgery.
+## I
+- Specialist scan to confirm that it is isolated.
+- No routine chromosome test for a typical isolated case. Offer R401 and R22 if there is any other anomaly, a small baby early on, or doubt.
+- Heart scan: by local policy, or if any view is not normal.
+- Growth, fluid and Doppler scans, usually every 2 to 4 weeks, then more often from about 32 weeks.
+- Heart rate monitoring late in pregnancy, as the local team advises.
+- Alpha-fetoprotein in the mother is high, but adds nothing once the scan is clear.
+### NHS tests
+- R401 and R22 when not typical.
+- R21 is not for isolated gastroschisis, as a single-gene cause is unlikely.
+- R83 if there are contractures.
+## V
+| Picture | Think of |
+| Mother of 18, free bowel loops, normal cord | Typical gastroschisis |
+| Free liver and bowel, bent spine, short cord | Body stalk anomaly |
+| Free bowel, missing fingers, odd cleft | Amniotic bands |
+| Free loops, thick membrane edge at the cord | Ruptured exomphalos |
+| Gastroschisis with stiff straight arms | Amyoplasia |
+| Bowel gap closing, dilated loop inside | Closing gastroschisis: urgent |
+## X
+### Sum 1: bowel width at 30 to 32 weeks
+In 174 babies, 22% were complex. A width of 14 mm or more had a positive value of 75%, and a negative value of 91%. So a narrow bowel lowers the chance of complex disease from 22% to 9%.
+### Sum 2: UK outcomes at one year
+Of 301 infants, 12 died (4%). Bowel failure, meaning a long time on feeding through a vein, occurred in 81% of complex and 41% of simple cases. Unplanned further surgery was needed in 42% and 10%.
+### Sum 3: recurrence
+Usually quoted at 2 to 4% for a sibling, although some studies are lower. The population rate is 0.05%. So the relative risk sounds alarming (over 40 times), but the chance of an unaffected baby is still at least 96%.
+### Sum 4: how rare is a trisomy?
+Not raised much above the risk for the mother’s age. A woman of 20 has a 1 in 1,500 chance of Down’s syndrome in pregnancy.
+## D
+- Exomphalos, intact or ruptured.
+- Body stalk anomaly: severe and lethal.
+- Amniotic band sequence.
+- Bladder or cloacal exstrophy.
+- Loops of cord mistaken for bowel. Use colour Doppler.
+## N
+Babies are often born early and small. Bowel is put back at once, or slowly through a silo over several days. Feeding through a vein lasts for weeks. Most go home after one to two months. A few with very short bowel need long-term feeding support or, rarely, transplant. Development is close to other babies born at the same stage. Tummy pain or blockage from scar bands can appear years later.
+## M
+- Early visit to the surgeon and the neonatal unit.
+- Birth in a surgical centre. Vaginal birth is safe in most cases.
+- Induction is usual at 36 to 40 weeks, and often planned near 37.
+- Planned birth before 37 weeks for all has not been shown to help. The one small trial had 40 babies and could not settle it.
+- At birth: bowel bag or film, baby on the right side, stomach tube, warmth, fluids and glucose.
+- Support for young parents: family nurse, travel, benefits, mental health.
+- Encourage expressed breast milk.
+## G
+- “This is a gap that surgeons can close. Nothing you did caused it.”
+- Say clearly that this is not usually genetic, and most babies grow up well.
+- Avoid blame over age or smoking. Offer help to stop smoking.
+- Stillbirth is uncommon but real, at a few percent in older series. Explain why movements matter.
+- Show photographs only if parents want them.
+- Explain why a genetics appointment is not usually needed, so that parents do not feel something is being missed.
+## P
+- Next pregnancy: 12-week and 20-week scans. No invasive test needed.
+- Folic acid, no smoking, and a good diet are sensible for general health.
+- Affected adults: their children have a small added risk. Offer a scan.
+## Q
+? Which side of the cord is the gap?
+= The right, nearly always.
+? Is karyotype needed for typical isolated gastroschisis?
+= Not routinely.
+? What does “complex” mean?
+= Bowel that is blocked, torn, dead or partly missing.
+? What scan sign predicts complex disease?
+= Wide bowel loops inside the belly.
+? Which joint condition is linked with gastroschisis?
+= Amyoplasia.
+## W
+- Reduced movements: same-day assessment.
+- Green vomiting at any age after repair: blocked or twisted bowel until proved otherwise.
+- Bowel turning dark at birth: untwist, support, and call the surgeon at once.
+## S
+GEEPS. Antenatal Results and Choices. Bliss.
+## R
+- [NHS England: gastroschisis for parents](https://www.gov.uk/government/publications/gastroschisis-description-in-brief/abdominal-wall-defects-gastroschisis-guide-for-parents)
+- [Bradnock 2011: UK one-year outcomes](https://doi.org/10.1136/bmj.d6749)
+- [Andrade 2019: bowel width on scan](https://doi.org/10.1002/uog.20367)
+- [Raitio 2020: risk factors](https://doi.org/10.1002/bdr2.1703)
+
+
+@approach-diaphragmatic-hernia
+## K
+- A gap in the diaphragm lets bowel, stomach or liver into the chest. The lungs stay small and their blood vessels are stiff.
+- About 85% are on the left.
+- Three things decide outcome: lung size, liver position, and other anomalies or a genetic cause.
+- About 4 in 10 have another anomaly. All need an array and a heart scan.
+- UK parent guidance: about 5 in 10 survive. Isolated, mild cases do much better than this.
+- A balloon in the windpipe (FETO) improved survival in severe left-sided cases, at the cost of early birth.
+- Recurrence after an isolated case is about 2%.
+## B
+It affects about 4 in 10,000 babies. The diaphragm forms between 4 and 12 weeks. The genes that build it also build the heart and lungs, which is why these problems travel together. New damaging variants explain part of the risk, and they matter for outlook as well as for cause.
+## T
+### Known causes
+| Cause | Clues |
+| Trisomy 18, 13, 21 | Usual scan signs |
+| Tetrasomy 12p | Large baby, short limbs; blood normal |
+| 15q26 loss | Small baby, heart |
+| 8p23.1 loss (GATA4) | Heart defect |
+| 1q41-q42 loss | Face, seizures |
+| Fryns (PIGN and others) | Small nails and end bones, cloudy eyes |
+| Donnai-Barrow (LRP2) | Wide-set eyes, no corpus callosum |
+| Cornelia de Lange (NIPBL) | Arms, growth, face |
+| MYRF, WT1 | Genital difference, heart |
+| ZFPM2, NR2F2 | Heart, or isolated |
+### Share with damaging new variants
+In one trio study, damaging new variants contributed to 21% of complex cases and 12% of isolated cases. Not every one is proved to be the cause.
+## H
+- Parents related? Previous baby who died soon after birth?
+- Family history of heart defects, genital difference, or a high diaphragm on X-ray.
+- Mycophenolate, allopurinol, or low vitamin A intake.
+- Diabetes.
+- Fetal movements, fluid build-up, breathlessness.
+- How far does the family live from a surgical centre?
+## E
+### On the scan
+| Look for | Meaning |
+| Stomach beside the heart | Left hernia |
+| Heart pushed to the right | Left hernia |
+| Liver above the diaphragm | Worse outlook |
+| Lung area against head size | Severity |
+| Short limbs, thick neck, large baby | Tetrasomy 12p |
+| Small end bones, cleft | Fryns |
+| Arms, eyelashes, small baby | Cornelia de Lange |
+### Parents and newborn
+Look at nails, eyes, genitals, hair at the temples, and streaky skin.
+## I
+| Step | Test |
+| Now | R401, then R22 array on amniotic fluid |
+| Suspected 12p tetrasomy | Amniotic fluid cells or skin; blood misses it |
+| With another major anomaly | R21, agreed by the team |
+| Every case | Fetal heart scan |
+| Severity | Lung area ratio and fetal MRI |
+| Unanswered after birth | R27 if syndromic |
+Isolated hernia alone does not usually meet R21. Ask the laboratory, as rules change.
+### Reading the lung ratio
+It is given as a share of the expected value for the week. Under 25% is severe. 25 to 34.9% is moderate (up to 44.9% with the liver up).
+## V
+| Picture | Think of |
+| Left hernia, short limbs, large baby, normal blood karyotype | Pallister-Killian |
+| Hernia, small nails, cleft, excess fluid, related parents | Fryns |
+| Hernia, exomphalos, no corpus callosum | Donnai-Barrow |
+| Hernia, growth restriction, short forearm | Cornelia de Lange |
+| XY fetus with female genitals, hernia, heart defect | MYRF or WT1 |
+| Hernia, small left heart, 8p loss | GATA4 region |
+| Mild hernia, isolated, liver down | Good outlook |
+## X
+### Sum 1: the severe trial
+Survival to leave hospital: 16 of 40 with the balloon and 6 of 40 without. That is 40% against 15%. Extra survivors: 25 in 100, so 4 women need treatment for one more survivor. But early birth was 75% against 29%.
+### Sum 2: the moderate trial
+Survival was a little higher with the balloon, but the difference could have been chance. Early birth was 64% against 22%.
+### Sum 3: recurrence
+Isolated, normal array: 2 in 100. With trio testing normal, probably lower, though the figure is not well measured. Recessive syndrome: 25%.
+### Sum 4: what a genetic finding adds
+In 647 newborns, isolated cases with a likely damaging variant had death rates like those with several anomalies. At age 2, development scores were 12 to 17 points lower in children with such variants.
+## D
+- Cystic lung lesion (CPAM) or sequestration: stomach is in the right place.
+- Bronchogenic cyst.
+- Raised, thin diaphragm (eventration).
+- Heart on the right for another reason, such as situs inversus or small right lung.
+- Fluid around the lung.
+## N
+Lung blood pressure is the main danger in the first days. The hernia is repaired once the baby is stable, not as an emergency. Survivors may have chest infections, reflux, poor weight gain, hearing loss, a curved spine, or the hernia coming back. Many children do very well.
+## M
+- Refer to a centre with fetal medicine, neonatal surgery and advanced breathing support.
+- Discuss the balloon only for severe, isolated left-sided cases, in an expert centre. It must be removed before birth, usually at 34 weeks. Parents must stay near.
+- Plan birth at about 39 weeks if stable. Vaginal birth is suitable.
+- At birth: breathing tube at once, no mask ventilation, stomach tube.
+- Later: hearing tests to age 3 or more, growth, spine, lungs, development.
+- Offer palliative care planning when the outlook is very poor.
+## G
+- Give a range, not one number, and review it after each test.
+- Explain survival figures: hospital figures miss babies who died before arrival.
+- Genetic tests help with outlook, not only with future pregnancies.
+- A new variant: under 1% recurrence, allowing for hidden mosaicism in a parent.
+- Offer examination, photographs and DNA storage if a baby dies.
+- Older children and adults who had a hernia often never had modern genetic testing. Offer review if they have learning needs, a heart defect, or are planning a family.
+## P
+- Next pregnancy: scans at 12, 16 and 20 weeks, and once more in the third trimester.
+- Known cause: CVS, amniocentesis or embryo testing (R448 for a known family variant).
+- Folic acid as usual. No vitamin A tablets.
+## Q
+? Which mosaic condition needs amniotic fluid or skin rather than blood?
+= Pallister-Killian syndrome, tetrasomy 12p.
+? Which two scan findings best predict outcome?
+= Lung size and liver position.
+? For whom did the balloon improve survival?
+= Severe isolated left-sided hernia.
+? What is the sibling risk after an isolated case?
+= About 2%.
+? Which method of breathing help is avoided at birth?
+= Mask ventilation, which fills the bowel with air.
+## W
+- Sudden breathing trouble in a newborn with a flat belly: think of hernia.
+- A woman with a balloon in place who starts labour: emergency transfer, as the airway is blocked.
+- Later vomiting or chest pain: the hernia may be back.
+## S
+CDH UK. Antenatal Results and Choices. Bliss.
+## R
+- [NHS England: diaphragmatic hernia for parents](https://www.gov.uk/government/publications/cdh-description-in-brief/congenital-diaphragmatic-hernia-cdh-information-for-parents)
+- [Deprest 2021: severe hernia trial](https://doi.org/10.1056/NEJMoa2027030)
+- [Deprest 2021: moderate hernia trial](https://doi.org/10.1056/NEJMoa2026983)
+- [Qiao 2020: variants and outcome](https://doi.org/10.1038/s41436-020-0908-0)
+- [Longoni 2017: new variants](https://doi.org/10.1007/s00439-017-1774-y)
+
+
+@approach-talipes
+## K
+- Clubfoot: the foot points down and in, and cannot be moved to a normal position.
+- It affects about 1 in 1,000 babies. Half have both feet affected. Boys are affected twice as often.
+- Most are isolated, and treatment with casts (Ponseti method) works very well.
+- The key question: is it isolated? Check the other joints, movement, spine, brain, growth and fluid.
+- Offer array if parents want it. The yield is about 2 to 4% when isolated, and much higher when not.
+- Clubfoot with excess fluid and few movements: think of nerve and muscle disease.
+- Isolated bilateral talipes does not qualify for R21.
+## B
+Causes range from simple inheritance of many small risks to severe nerve, muscle and chromosome disease. A scan sees the position, not the stiffness. So some babies diagnosed before birth have a normal foot: 14% in one series. A foot that is simply pressed by the womb corrects itself.
+## T
+### Groups
+| Group | Examples |
+| Isolated | Many genes, small effects; PITX1, TBX4 rare |
+| Nerve or spine | Spina bifida, SMA, congenital neuropathy |
+| Muscle | Myotonic dystrophy, congenital myopathy, arthrogryposis |
+| Chromosome | Trisomy 18, 22q11.2 deletion, sex chromosome change |
+| Skeletal | Diastrophic dysplasia (SLC26A2) |
+| Connective tissue | Loeys-Dietz, Larsen (FLNB) |
+| Outside pressure | Low fluid, twins, bands |
+### Family pattern
+About 1 in 4 people with isolated talipes has an affected relative. The rarer sex carries a higher risk for their relatives. This is the Carter effect.
+## H
+- Family: clubfoot, high arches, weakness, stiff joints, early cataract, trouble with anaesthetics.
+- Mother: does her grip relax slowly? Shake hands. (Myotonic dystrophy.)
+- Mother: droopy eyelids, double vision, tiredness (myasthenia gravis).
+- Fetal movements.
+- Early amniocentesis, smoking, leaking fluid.
+- Related parents. Previous babies with stiff joints or early death.
+- Diabetes, valproate, misoprostol.
+## E
+### On the scan
+| Look for | Meaning |
+| Sole and both leg bones in one view | Talipes |
+| Watch 30 minutes for movement | Fixed or moving? |
+| Knees, hips, elbows, hands | Arthrogryposis |
+| Back of the head, spine | Spina bifida |
+| Fluid high, stomach small | Poor swallowing, muscle disease |
+| Hitch-hiker thumbs, short limbs | Diastrophic dysplasia |
+| Clenched hands, small baby, heart | Trisomy 18 |
+| Knees bent backwards, flat face | Larsen syndrome |
+### Newborn
+Gently move the foot. Check hips, spine, base of the back, tone, reflexes, skin and hands.
+## I
+| Situation | Test |
+| Isolated | Discuss R401 and R22; detailed scan; repeat scan later |
+| Other anomaly | R401, R22; then R21 if criteria are met |
+| Several stiff joints | R83 after birth, or R21 in pregnancy |
+| Few movements, excess fluid | R70 (SMA), R72 (myotonic dystrophy) |
+| Mother weak or tired | Acetylcholine receptor antibodies |
+| Spine or brain doubt | Fetal MRI |
+| Rash, small baby, travel | Zika, CMV |
+### Yield
+| Study | Isolated | Not isolated |
+| Israel, 269 | 3.9% | 17.5% |
+| France, 214 both feet | 1.9% array | Not studied |
+## V
+| Picture | Think of |
+| One foot, boy, father had casts | Isolated |
+| Both feet, all joints stiff, no movement | Arthrogryposis or akinesia |
+| Both feet, excess fluid, mother’s grip slow | Congenital myotonic dystrophy |
+| Both feet, lemon-shaped skull | Spina bifida |
+| Both feet, heart outlet defect | 22q11.2 deletion |
+| Both feet, short limbs, thumbs out | Diastrophic dysplasia |
+| Both feet, wide-set eyes, split uvula, curved spine | Loeys-Dietz |
+## X
+### Sum 1: how often is something else found?
+In pooled studies of 1,567 fetuses with isolated talipes, another anomaly was seen on later scans in 7.8%, and at birth in 7.0%. A normal scan at 20 weeks is therefore not the last word.
+### Sum 2: is amniocentesis worthwhile?
+Array finds a problem in 1.9 to 3.9%. Procedure loss is about 0.5%. So 4 to 8 findings are made for each loss. Parents weigh this very differently.
+### Sum 3: sibling risk
+| Family | Next child |
+| One affected boy | About 2% |
+| One affected girl | About 5% |
+| Parent and child affected | 10 to 25% |
+### Sum 4: false alarms
+If 14 in 100 scan diagnoses are not confirmed, tell parents that about 1 in 7 babies has normal or flexible feet at birth.
+## D
+- Positional foot: moves fully.
+- Metatarsus adductus: only the front of the foot turns in.
+- Vertical talus: rocker-bottom sole. Think of trisomy 18 and arthrogryposis.
+- Calcaneovalgus foot: turns up and out. Harmless, but check hips.
+- Amniotic band.
+- Cavus foot from a nerve condition such as Charcot-Marie-Tooth disease, which appears later in childhood and not at birth.
+## N
+Ponseti treatment: weekly casts for 5 to 8 weeks, a small cut in the heel tendon in most, then boots and bar full time for 3 months, and at night until age 4 to 5. The foot may be a little smaller and the calf thinner. Children run and play sport. Relapse is common if boots are stopped early. Syndromic feet are stiffer and need more care.
+## M
+- Visit the Ponseti clinic before birth, if wished.
+- Repeat scan at 28 to 32 weeks. Check joints, movement and fluid.
+- Ordinary birth plans. No special delivery is needed.
+- First clinic within 2 weeks of birth. It is not an emergency.
+- Hip check and scan by local policy.
+- Late walking, weakness or falls: check creatine kinase and refer.
+- Relapse after good early treatment, or a foot that resists casts, is a reason to look again for a nerve, muscle or spine cause.
+## G
+- “Clubfoot can be treated. It will not stop your child from walking.”
+- Do not let the diagnosis on its own lead to a rushed decision.
+- Explain that some causes cannot be seen on a scan.
+- A normal array does not test for myotonic dystrophy or SMA.
+- Offer the parent support group early.
+- Discuss neuromuscular tests openly: SMA carrier status is common (about 1 in 40 to 50 people), so agree beforehand what a result would mean.
+- If parents decline tests, plan a careful newborn check of tone, feeding and joints, and a review at 6 months.
+## P
+- Next pregnancy: detailed scan at 18 to 20 weeks.
+- Known gene: R448 or embryo testing.
+- Myotonic dystrophy: refer the mother’s relatives, and arrange an anaesthetic alert.
+## Q
+? Which three things turn talipes into a likely genetic diagnosis?
+= Other stiff joints, reduced movement and excess fluid.
+? Does isolated bilateral talipes qualify for R21?
+= No. It is excluded.
+? Which handshake sign helps?
+= Slow release of grip, for myotonic dystrophy.
+? What is the Carter effect here?
+= Relatives of affected girls have a higher risk, as girls are less often affected.
+? Which condition has hitch-hiker thumbs?
+= Diastrophic dysplasia.
+## W
+- Fluid rising with few movements: urgent fetal medicine review.
+- Floppy newborn with talipes: plan breathing support.
+- Mother with myotonic dystrophy: heart rhythm and anaesthetic risks.
+## S
+STEPS. Arthrogryposis Group (TAG). Antenatal Results and Choices.
+## R
+- [Di Mascio 2019: outcome of isolated talipes](https://doi.org/10.1111/aogs.13637)
+- [Singer 2020: array results](https://doi.org/10.1016/j.earlhumdev.2020.105047)
+- [Leyne 2024: both feet affected](https://doi.org/10.1111/aogs.14716)
+- [Fantasia 2021: accuracy of scans](https://doi.org/10.1016/j.ejogrb.2021.07.009)
+
+@approach-hydrops
+## K
+- Fluid in at least two places: skin, chest, around the heart, belly. A thick placenta and excess fluid often go with it.
+- It is a sign, not a diagnosis. Most cases are now non-immune.
+- Do not miss the treatable causes: anaemia, parvovirus, fast heart rhythm, twin transfusion and chest fluid.
+- Same-day or next-day fetal medicine review. Measure brain artery flow to look for anaemia.
+- Array first, then R21 if isolated hydrops is seen at or after the 18 to 20-week scan.
+- Sequencing finds a cause in about 1 in 4 after normal chromosomes. RASopathies lead.
+- The mother can become ill: mirror syndrome.
+## B
+Hydrops occurs in roughly 1 in 1,700 to 3,000 pregnancies. Fluid builds up when the heart fails, the blood is too thin, lymph cannot drain, or protein is low. Before 20 weeks, chromosome changes are most common. Later, heart disease, anaemia, infection and single-gene disease take over. Anti-D has made immune hydrops rare, but it still occurs, also with Kell and c antibodies.
+## T
+### Causes by mechanism
+| Group | Examples |
+| Heart | Structure, fast rhythm, heart block (anti-Ro), cardiomyopathy |
+| Blood | Red cell antibodies, haemoglobin Barts, parvovirus, bleed into mother |
+| Chromosome | 45,X; trisomies 21, 18, 13 |
+| Lymph | RASopathy, PIEZO1, EPHB4, FOXC2, FLT4, SOX18 |
+| Storage and metabolic | Mucopolysaccharidosis VII, GM1, Gaucher, sialic acid, PMM2 |
+| Muscle and movement | Akinesia, RYR1, myotonic dystrophy |
+| Chest | Diaphragm hernia, lung cyst, chylothorax |
+| Infection | Parvovirus, CMV, syphilis, toxoplasma |
+| Placenta, twins | Transfusion syndrome, chorioangioma |
+### Genetic diagnoses found by sequencing
+In 127 unexplained cases, 37 (29%) had an answer. RASopathies were 30% of these, metabolic and muscle conditions 11% each.
+## H
+- Rash, fever, contact with children (parvovirus). Partner or job at a school?
+- Blood group and antibodies, earlier transfusions, previous jaundiced babies.
+- Ancestry of both parents: South East Asian, Chinese, Greek, Turkish, Cypriot (haemoglobin Barts).
+- Mother: dry eyes and mouth, lupus (anti-Ro).
+- Related parents. Earlier hydrops, stillbirth or infant death (storage disease).
+- A fall, bleeding or fewer movements (bleed into the mother).
+- Swelling of her own legs, breathlessness, headache.
+- Parents’ height, heart surgery, leg swelling or droopy lids.
+## E
+### On the scan
+| Look for | Meaning |
+| Fast brain artery flow (1.5 times the median) | Anaemia |
+| Heart rate over 180 or under 100 | Rhythm problem |
+| Heart size and structure | Heart cause |
+| Chest fluid first, one side | Chylothorax |
+| Bright bowel, brain or liver spots | CMV |
+| Large neck fluid with walls | 45,X, RASopathy |
+| Fixed joints | Akinesia |
+| Large liver, thick bones or skin | Storage disease |
+| Second twin | Transfusion |
+### Mother
+Blood pressure, urine, oxygen level, swelling, weight gain.
+## I
+| Step | Test |
+| Same day | Blood group, antibody screen, full blood count, film |
+| Same day | Parvovirus, CMV, toxoplasma, syphilis serology |
+| Same day | Kleihauer test for fetal bleed |
+| Both parents | Red cell size and haemoglobin tests |
+| Slow heart | Anti-Ro and anti-La |
+| Fetus | R401, R22; fetal blood if anaemic |
+| Array normal | R21, if criteria are met |
+| Fluid sample | Lymphocytes over 80%: chylous |
+| No answer | Store DNA; enzyme tests for storage disease |
+### R21 wording
+Isolated non-immune hydrops at or after the 18 to 20-week scan, with fluid in at least two compartments and a normal array.
+## V
+| Picture | Think of |
+| 22 weeks, teacher, fast artery flow | Parvovirus |
+| 24 weeks, both parents small red cells | Haemoglobin Barts |
+| Heart rate 240 | Fast rhythm; drugs through mother |
+| Chest fluid, broad neck, thick heart muscle | RASopathy |
+| Third hydropic baby, related parents | Storage disease |
+| Hydrops fades before birth, well baby | PIEZO1, parvovirus |
+| 13 weeks, large hygroma, short femur | 45,X |
+## X
+### Sum 1: yield in steps
+Take 100 fetuses. Suppose array or rapid test solves 25 and other tests solve 20. Of 55 left, sequencing solves about 25%: 14. So about 41 have no answer. The first two figures are examples and vary with the week of diagnosis.
+### Sum 2: more than one fluid?
+In a US study of 118 pregnancies with any fetal fluid and normal chromosomes, sequencing was positive in 27 (23%). Single effusions had similar yields. A thick neck fold or hygroma alone gave none in 17.
+### Sum 3: recurrence
+| Cause | Next baby |
+| Parvovirus | Not raised |
+| 45,X | Not raised |
+| New dominant variant | Under 1% |
+| Recessive storage disease, Barts | 25% |
+| Untested, unexplained | About 5% (estimate) |
+### Sum 4: red cell antibodies
+Father has one copy of the antigen gene: each baby has a 1 in 2 chance of carrying it. A blood test in the mother can type the fetus for D, c, E and K.
+## D
+- Skin swelling alone in a large baby.
+- Chest fluid alone, or belly fluid alone (bowel tear, urine leak).
+- Normal thin dark line near the belly wall (false ascites).
+- Cystic hygroma without other fluid.
+## N
+Outlook follows the cause. Anaemia treated in time: most survive. Fast rhythm: good if it is controlled. Chromosome causes: usually poor. Early hydrops is worse than late. Overall about half of continuing pregnancies are lost in older series. Development may be normal in survivors of parvovirus, though severe anaemia can harm the brain.
+## M
+- Anaemia: transfusion into the cord, in a specialist centre.
+- Fast rhythm: medicine to the mother, with cardiology.
+- Large chest fluid: drain or shunt.
+- Twin transfusion: laser.
+- Birth in a unit able to drain fluid and support breathing.
+- Steroids and early birth only for clear reasons.
+- Mirror syndrome: treat the fetal cause or deliver. In one review, only 7.7% of babies survived, and serious illness in mothers was common.
+- After a loss: post-mortem, skin or cord cells, DNA store, photographs and X-rays.
+## G
+- Families want a cause. Say what has been checked and what has not.
+- Keep samples. A test in two years’ time may answer it.
+- Test parents for RASopathy signs before calling a variant new.
+- Offer haemoglobin testing to relatives in Barts families.
+- Hope and honesty can sit together: name one treatable cause at a time.
+## P
+- Next pregnancy: early scan, 12, 16, 20 weeks, and brain artery flow later.
+- Known variant: R448, CVS, or embryo testing.
+- Antibodies: refer to a specialist at booking.
+## Q
+? How many fluid sites define hydrops?
+= At least two.
+? Which scan test looks for anaemia?
+= Speed of blood flow in the brain artery (middle cerebral artery).
+? Which gene group is most often found by sequencing?
+= RASopathy genes.
+? When can R21 be used for isolated hydrops?
+= At or after the 18 to 20-week scan, with a normal array.
+? What is mirror syndrome?
+= The mother becomes swollen and ill alongside a hydropic fetus.
+## W
+- Fetal anaemia or fast rhythm: treat within hours to days.
+- Mother swollen, breathless or with high pressure: hospital now.
+- Do not wait for the array before testing for parvovirus.
+## S
+Antenatal Results and Choices. Sands. Unique.
+## R
+- [Sparks 2020: exome in hydrops](https://doi.org/10.1056/NEJMoa2023643)
+- [Gulrajani 2025: all fetal effusions](https://doi.org/10.1016/j.ajog.2025.04.072)
+- [SMFM 2015: guideline (US)](https://doi.org/10.1016/j.ajog.2014.12.018)
+- [Biswas 2023: mirror syndrome](https://doi.org/10.1016/j.ajogmf.2023.101067)
+
+
+@approach-too-much-amniotic-fluid
+## K
+- Polyhydramnios: deepest pool of 8 cm or more, or an index of 24 or 25 cm or more.
+- Mild cases (8 to 11 cm) are mostly unexplained and turn out well.
+- Severe cases (16 cm or more) usually have a cause. Look hard.
+- Think in two groups: too much urine, or too little swallowing.
+- First tests: glucose tolerance test, detailed scan, antibody screen, infection when signs suggest it.
+- Excess fluid with few movements: SMA, myotonic dystrophy, akinesia.
+- Severe fluid before 28 weeks with a normal scan: Bartter syndrome, above all MAGED2 in a boy.
+## B
+It affects 1 to 2% of pregnancies. After 16 weeks, amniotic fluid is mostly fetal urine. The fetus swallows it back. So the level reflects kidneys, swallowing, gut, muscles and brain. Diabetes in the mother and fetal anomalies are the main causes. In mild cases over half have no cause.
+## T
+### Mechanisms
+| Path | Examples |
+| Too much urine | Diabetes, Bartter syndrome, recipient twin, anaemia, strong heart output |
+| Gut blocked | Oesophagus, duodenum, small bowel |
+| Cannot swallow | SMA, myotonic dystrophy, myopathy, akinesia |
+| Mouth or jaw | Cleft, small jaw, tumour, goitre |
+| Pressed chest | Diaphragm hernia, lung cyst |
+| Growth and imprinting | Beckwith-Wiedemann, Kagami-Ogata, Prader-Willi, Costello |
+| Placenta | Chorioangioma |
+### Bartter types before birth
+| Gene | Notes |
+| SLC12A1, KCNJ1 | Recessive; salt loss, kidney calcium |
+| BSND | Recessive; deafness |
+| CLCNKB | Milder, later |
+| MAGED2 | X-linked; severe before birth, then fades |
+## H
+- Diabetes, large babies, glucose test result.
+- When did it start, and how fast has it grown?
+- Movements: fewer, weaker, later?
+- Mother: slow grip release, cataract, tiredness. Family cramps or anaesthetic problems.
+- Boys lost or born very early on the mother’s side (MAGED2).
+- Related parents.
+- Breathlessness, pain, tightenings, leaking.
+- Lithium use.
+## E
+### On the scan
+| Look for | Suggests |
+| Stomach small or absent | Oesophageal atresia, poor swallow |
+| Double bubble | Duodenal atresia; trisomy 21 |
+| Open mouth, still limbs, talipes | Nerve or muscle disease |
+| Large kidneys, tongue, belly | Beckwith-Wiedemann |
+| Bell-shaped chest | Kagami-Ogata |
+| Curled hands, large head, soft skin folds | Costello, Noonan |
+| Small jaw | Pierre Robin, Treacher Collins |
+| Fast brain artery flow | Anaemia |
+| Neck mass | Goitre, teratoma |
+### Mother
+Shake hands. Look at the face for thin, long features and droopy lids.
+## I
+| Situation | Test |
+| All | Glucose test, antibody screen, detailed scan |
+| Any anomaly, or severe | R401, R22 |
+| Few movements | R70, R72; then R21 if other anomalies |
+| Overgrowth | R49 |
+| Bell-shaped chest | R268 |
+| Severe, early, normal scan | Bartter genes (R198); ask the team about MAGED2 |
+| Double bubble | R401 for trisomy 21 |
+| Signs of infection | CMV, toxoplasma, parvovirus |
+R21 does not cover excess fluid alone. Exome-type testing in severe, unexplained cases needs a team decision.
+### Amniotic fluid chemistry
+High chloride supports Bartter syndrome, but the test is not widely offered.
+## V
+| Picture | Think of |
+| 24 weeks, boy, huge volume, normal scan, brother lost | MAGED2 |
+| 30 weeks, still, both feet turned, mother’s slow grip | Congenital myotonic dystrophy |
+| 28 weeks, no stomach seen | Oesophageal atresia |
+| 32 weeks, large baby, high glucose | Diabetes |
+| 26 weeks, coat-hanger ribs | Kagami-Ogata |
+| 34 weeks, 9 cm pool, normal scan and glucose | Unexplained, likely fine |
+| Shared placenta, one large and one empty sac | Twin transfusion |
+## X
+### Sum 1: severity matters
+| Deepest pool | Chance of an anomaly, about |
+| 8 to 11.9 cm | 5 to 10% |
+| 12 to 15.9 cm | 10 to 20% |
+| 16 cm or more | 30 to 40% |
+These are rounded from several older studies.
+### Sum 2: late array
+In a study of amniocentesis after 28 weeks, excess fluid alone gave a finding on array in 9.3%. This is higher than parents expect. It came from one centre with selected cases.
+### Sum 3: MAGED2
+A mother who carries it: each son has a 1 in 2 chance, so 1 in 4 of all pregnancies. In 31 published cases, 5 of 18 babies died without repeated fluid drainage, and none of those with it. The groups were not matched.
+### Sum 4: anomaly missed
+Even with a normal expert scan in mild cases, about 1 in 100 to 1 in 50 babies has a problem found after birth, most often in the gullet.
+## D
+- Wrong dates with a large baby.
+- Twins.
+- Fibroid or ovarian cyst making the belly large.
+- Measuring error, as the index changes from day to day. Repeat.
+## N
+Risks: early labour, waters breaking with cord prolapse, abnormal position, placental separation, and heavy bleeding after birth. Mild unexplained fluid often settles. MAGED2 disease fades within weeks of birth, though early birth does the harm. Other Bartter types last for life and need salt and medicine.
+## M
+- Mild and unexplained: normal labour plans and no early induction for this alone.
+- Severe with breathlessness: drain fluid (amnioreduction).
+- Indomethacin only to lower fluid is not advised, as it can close the fetal duct and harm kidneys.
+- Steroids if early birth is likely.
+- Severe: birth in a unit with neonatal surgery and genetics.
+- At birth: pass a stomach tube before the first feed if the gullet is in doubt. Check tone and glucose.
+- Bartter suspected: early salts, urine chloride and fluid balance.
+## G
+- Mild: “We often find no reason, and most babies are well.”
+- Severe: “This is telling us something. We will look step by step.”
+- A mother may learn of her own myotonic dystrophy. Allow time, and do not deliver this news in passing.
+- Store DNA before discharge or loss.
+- Explain that a normal scan and array do not test for muscle disease, Bartter syndrome or a narrow gullet, so a careful newborn check still matters.
+- Give a number to call for tightenings, leaking or breathlessness.
+## P
+- Next pregnancy: growth and fluid scans from 20 weeks.
+- MAGED2: carrier testing for the mother, fetal sexing (R320), and planned drainage in a specialist centre.
+- SMA or myotonic dystrophy: R448, CVS, or embryo testing.
+## Q
+? What are the two main mechanisms?
+= Too much urine and too little swallowing.
+? Which X-linked gene causes severe early excess fluid that later fades?
+= MAGED2.
+? Which bedside test in the mother is useful?
+= Ask her to grip and let go, for myotonia.
+? What does double bubble suggest?
+= Duodenal atresia, with about a 1 in 3 chance of trisomy 21.
+? Should mild unexplained fluid lead to early induction?
+= No, not for that alone.
+## W
+- Waters break with excess fluid: go to hospital at once, as the cord may slip down.
+- Newborn who froths or chokes: do not feed; think of oesophageal atresia.
+- Fast-growing fluid with a shared placenta: same-day review.
+## S
+Antenatal Results and Choices. TOFS. SMA UK. Cure DM.
+## R
+- [SMFM 2018: evaluation (US)](https://doi.org/10.1016/j.ajog.2018.07.016)
+- [Laghmani 2016: MAGED2](https://doi.org/10.1056/NEJMoa1507629)
+- [Walsh 2024: treating MAGED2 before birth](https://doi.org/10.1002/pd.6508)
+- [Elron 2024: array in the third trimester](https://doi.org/10.1055/s-0044-1786514)
+
+
+@approach-too-little-amniotic-fluid
+## K
+- Oligohydramnios: deepest pool under 2 cm. Anhydramnios: none at all.
+- Four causes: leaking waters, no urine, blocked bladder, or a poorly working placenta.
+- After 16 weeks, no fluid with normal growth means no urine until proved otherwise.
+- Lungs need fluid between about 16 and 26 weeks. Early, complete loss is usually fatal.
+- Look for both kidneys, both kidney arteries and the bladder.
+- Bright, large kidneys with a normal bladder can qualify for R21.
+- Scan the parents’ kidneys. It is quick and changes the recurrence risk.
+## B
+No kidney function by 22 weeks occurs in more than 1 in 2,000 pregnancies. The main causes are both kidneys absent (1 in 3,000 to 5,000), cystic or poorly formed kidneys, and a blocked urethra. Low fluid presses on the baby. This gives the Potter sequence: flat face, bent limbs and small lungs. It is a sequence, not a syndrome, so the cause must still be found.
+## T
+### Causes and genes
+| Group | Examples |
+| Both kidneys absent | GREB1L, RET, ITGA8, FGF20, GFRA1, PAX2 |
+| Large bright cysts | PKHD1, PKD1 (two hits), HNF1B |
+| Tubules missing | ACE, AGT, AGTR1, REN |
+| Syndromes | Fraser (FRAS1), Meckel, Bardet-Biedl, branchio-oto-renal |
+| Blocked bladder | Valves in boys; CHRM3, MYH11, ACTG2 |
+| Chromosome | 22q11.2, 17q12 loss, trisomies |
+| Medicines | ACE inhibitors, ARBs, anti-inflammatories |
+### Drugs copy genes
+ACE inhibitors and renal tubular dysgenesis give the same picture: normal-looking kidneys, no fluid, and a wide skull gap. Always ask about blood pressure tablets.
+## H
+- Leaking fluid, even a little. When?
+- Blood pressure medicine, ibuprofen, others.
+- Kidney disease, dialysis, one kidney, diabetes or gout in the family (HNF1B).
+- Womb or vaginal differences in women relatives.
+- Hearing loss, neck cysts, ear pits (branchio-oto-renal).
+- Related parents. Previous babies lost at birth.
+- Mother’s diabetes.
+- Growth, pressure, smoking (placenta).
+## E
+### On the scan
+| Look for | Suggests |
+| No kidneys, flat adrenal glands, no kidney arteries | Agenesis |
+| Large bright kidneys | Recessive or early dominant cysts |
+| Large bladder with keyhole shape | Valves in a boy |
+| Extra fingers, brain sac | Meckel |
+| Fused eyelids, webbed fingers | Fraser |
+| Small baby, poor flow | Placenta |
+| Normal kidneys, full bladder seen | Leak likely |
+| Wide skull gap | Tubular dysgenesis or drugs |
+### Parents
+Kidney scan, blood pressure, ear pits, eyes (PAX2).
+## I
+| Step | Test |
+| First | Test for leaking waters |
+| Next | Detailed scan with colour flow; MRI if views are poor |
+| Fetus | R401, R22 |
+| Large bright kidneys, normal bladder | R21 |
+| Several anomalies | R21 |
+| After a loss | Post-mortem, DNA; R27 or R412 |
+| Family with several affected | R199 |
+| Cysts after birth | R193 |
+| Tubules missing after birth or loss | Ask about ACE, AGT, AGTR1, REN |
+CVS may be easier than amniocentesis when there is no fluid.
+## V
+| Picture | Think of |
+| 20 weeks, no fluid, no kidney arteries | Bilateral agenesis |
+| 22 weeks, boy, keyhole bladder | Posterior valves |
+| 24 weeks, large bright kidneys, related parents | PKHD1 |
+| Bright kidneys, extra digits, brain sac | Meckel |
+| Bright kidneys, father has cysts | PKD1 or HNF1B |
+| No fluid, normal kidneys, ramipril | Drug effect |
+| 26 weeks, small baby, poor flow | Placental failure |
+| Girl, huge bladder, small bowel problem | Megacystis (ACTG2) |
+## X
+### Sum 1: recurrence after both kidneys absent
+| Setting | Next baby |
+| Parents’ scans normal, no gene | About 3 to 6% |
+| Parent with one kidney | Up to about 15 to 20% |
+| Recessive gene | 25% |
+| Dominant gene (GREB1L) | Up to 50% inherit; effect varies |
+### Sum 2: infusing fluid for absent kidneys
+In a US trial, 14 of 17 liveborn babies (82%) lived 14 days with dialysis access. Only 6 of 17 (35%) went home. All were born early. This shows that lungs can be helped, but the burden is heavy. It is not standard NHS care.
+### Sum 3: waters broken early
+The outlook depends on the week and the depth of fluid left. At 24 weeks or later with some fluid, most lungs develop well enough. At 16 to 18 weeks with no fluid, survival is low.
+## D
+- Leaking waters is the great imitator.
+- Poor views, so a wrong diagnosis of absent kidneys.
+- Post-dates pregnancy.
+- Donor twin with a shared placenta.
+- Adrenal glands mistaken for kidneys. They look long and flat when the kidney is missing.
+- One kidney in the pelvis, missed because it is in an unusual place. Look there, and with MRI, before saying that both are absent.
+## N
+Both kidneys absent: death within hours from small lungs, without treatment. Bright kidneys with some fluid: from kidney failure at birth to good health for years. Blocked bladder: about a third of surviving boys reach kidney failure in childhood. Low fluid near term with a well baby: outlook is good.
+## M
+- Stop ACE inhibitors, ARBs and anti-inflammatories in pregnancy.
+- Joint meeting: fetal medicine, kidney doctors, genetics and palliative care.
+- Fluid infusions and bladder shunts: only in expert centres or research.
+- Leaking waters: antibiotics, steroids and hospital plan by week.
+- Parents who continue: birth plan with comfort care, time and memories.
+- Survivors: kidney clinic, blood pressure, growth, hearing.
+- If a genetic cause is found, check eyes, ears, heart, glucose and womb by gene.
+## G
+- Explain “Potter” as an effect of low fluid. See <a href="#ref-potter-sequence">Potter sequence</a>.
+- Be exact: “no working kidneys” is clearer than “renal anomaly”.
+- Post-mortem changes the recurrence advice in many families. Offer it kindly, with limited or scan-only options.
+- Offer parents’ kidney scans on the same day if possible.
+- A parent may discover their own missing or cystic kidney. Say this before scanning, and arrange blood pressure and kidney function checks afterwards.
+- Explain that a normal array does not exclude a single-gene kidney disease.
+- Families from a community with a known recessive kidney condition may value testing of relatives before pregnancy.
+## P
+- Next pregnancy: scan at 12 weeks for the bladder, and at 16 weeks for kidneys and fluid.
+- Known gene: R448, CVS, or embryo testing.
+- Good diabetes control before conception.
+## Q
+? Which vessels help confirm absent kidneys?
+= The kidney arteries, seen with colour Doppler.
+? Which drugs mimic renal tubular dysgenesis?
+= ACE inhibitors and ARBs.
+? Which kidney finding is named in the R21 criteria?
+= Large echogenic kidneys with a normal bladder.
+? Why scan the parents?
+= A missing or cystic kidney raises recurrence risk and points to a gene.
+? What is the most common imitator?
+= Leaking waters.
+## W
+- Fever, pain or smelly fluid with leaking waters: sepsis, same-day treatment.
+- Boy with a large bladder and falling fluid: urgent referral.
+- Do not give a recurrence figure before parents have been scanned.
+## S
+Antenatal Results and Choices. Kidney Care UK. Sands.
+## R
+- [Miller 2023: fluid infusion trial](https://doi.org/10.1001/jama.2023.21153)
+- [Kirschen 2024: genes for absent kidneys](https://doi.org/10.1002/pd.6516)
+- [Jelin 2020: no fluid early in pregnancy](https://doi.org/10.1002/pd.5658)
+- [Mustafa 2024: blocked bladder consensus](https://doi.org/10.1002/uog.27684)
+
+
+@approach-fetal-growth-restriction
+## K
+- Small is not the same as growth-restricted. Many small babies are healthy.
+- Small for dates: estimated weight or belly size under the 10th centile.
+- Growth restriction: under the 3rd centile, or small with signs that the placenta is failing.
+- Most is due to the placenta. Genetics matters most when it is early, severe or symmetrical, with normal placental blood flow, or with another anomaly.
+- Array adds about 3 to 4% when isolated and 10% with malformations.
+- Do not mistake a skeletal dysplasia for growth restriction, or the reverse.
+- Test for Silver-Russell and Temple syndromes if the head is large for the body.
+## B
+Growth restriction affects about 3 to 10% of pregnancies, depending on the definition. Early onset means before 32 weeks. It is rarer and more severe, and often comes with pre-eclampsia. Late onset is milder and easily missed, and it is an important cause of stillbirth. RCOG updated its UK guideline in 2024.
+## T
+### Causes
+| Source | Examples |
+| Placenta | Pre-eclampsia, poor flow, mosaic trisomy 16 |
+| Mother | Smoking, kidney disease, lupus, medicines |
+| Infection | CMV, toxoplasma, malaria, Zika, syphilis |
+| Chromosome | Trisomy 18, 13, digynic triploidy, 4p loss, 22q11.2 change |
+| Imprinting | Silver-Russell, Temple |
+| Single gene | Cornelia de Lange, Seckel, Bloom, 3-M, Smith-Lemli-Opitz |
+| Skeletal | Thanatophoric, osteogenesis imperfecta |
+| Glucose sensing | GCK variant in the baby but not the mother |
+### Pattern
+| Pattern | Leans towards |
+| Head spared, belly small | Placenta |
+| All parts small, early | Chromosome, infection, gene |
+| Head very large, body tiny | Digynic triploidy, Silver-Russell |
+| Long bones shortest | Skeletal dysplasia |
+## H
+- Dates: early scan? IVF?
+- Mother’s own birth weight, and both parents’ heights.
+- Smoking, alcohol, cocaine, anti-epileptic drugs.
+- Pre-eclampsia, clots, lupus, kidney disease, high pressure.
+- Previous small baby, stillbirth, early birth.
+- Related parents. Small relatives with small heads.
+- Fever, rash, travel, young children at home.
+- Screening: low PAPP-A. CVS or NIPT with trisomy 16, 7, 14 or 15.
+- Mother with mild raised glucose, lean (GCK).
+## E
+### On the scan
+| Look for | Suggests |
+| Artery flow high resistance | Placenta |
+| Normal flow with excess fluid | Genetic cause: high suspicion |
+| Clenched hands, heart, cyst in brain | Trisomy 18 |
+| Bright bowel, brain spots | CMV |
+| Short forearm, small jaw, long lashes | Cornelia de Lange |
+| Femur far shorter than the rest | Dysplasia, or early placental disease |
+| Small brain | Infection, Seckel, microcephaly genes |
+### Baby and parents
+Head size against length, one side larger, face, hands, café-au-lait patches.
+## I
+| Situation | Test |
+| Early or severe | Fetal medicine scan, Dopplers, CMV and toxoplasma tests |
+| Early, severe, or with anomaly | Offer R401 and R22 |
+| Several major anomalies | R21 |
+| Head large for body | R452 (often after birth) |
+| After trisomy 7, 14 or 15 on CVS | UPD test (R263) |
+| Bones very short | R21 for dysplasia, once growth restriction has been excluded |
+| After birth, height still low | R453 or R27, R452 |
+| After stillbirth | R22, placenta to pathology |
+Growth restriction alone does not meet R21.
+### What else to send
+The placenta. It is the most useful single test after birth.
+## V
+| Picture | Think of |
+| 23 weeks, tiny, normal flow, excess fluid, fists | Trisomy 18 |
+| 26 weeks, high pressure, reversed flow | Placental disease |
+| 24 weeks, bright bowel, large brain spaces | CMV |
+| Small baby, big head, one leg shorter | Silver-Russell |
+| Small, short forearm, diaphragm hernia | Cornelia de Lange |
+| Small, red face rash in sun, infections | Bloom |
+| 13 weeks, tiny body, big head, very low hCG | Digynic triploidy |
+| Lean mother, glucose 6.5, small baby | GCK in mother, not baby |
+## X
+### Sum 1: array
+In 22 studies of 2,275 fetuses, the extra yield over karyotype was 3% when isolated and 10% with malformations. So test about 33 isolated cases to find one more answer.
+### Sum 2: sequencing after a normal array
+| Group | Extra yield |
+| Isolated, 146 fetuses in 8 studies | 12% |
+| Isolated with placental failure | 4%; could be nil |
+| With other anomalies | 30% |
+The lesson: poor placental flow makes a gene cause less likely.
+### Sum 3: is this baby just small?
+Of babies on the 9th centile, most are healthy. Of those under the 3rd, far more are at risk. By definition, 10 in 100 babies fall below the 10th centile.
+### Sum 4: next pregnancy
+After a small baby from placental disease, the chance of another is about 1 in 5. A new chromosome change: about 1% or less.
+## D
+- Wrong dates.
+- Healthy small baby of small parents.
+- Skeletal dysplasia.
+- Low fluid from kidney disease or leaking waters.
+- Measurement error. Repeat after 2 to 3 weeks.
+## N
+Placental type: outlook depends on weeks at birth, weight and Doppler. Most catch up by age 2. About 1 in 10 stays short, and may be offered growth hormone. Adults who were small have more heart disease and diabetes. Genetic types follow their own course, often without catch-up.
+## M
+- Aspirin 150 mg at night, from about 12 weeks (some UK pathways from 8 weeks) to 36, for women at higher risk. Ask about allergy, asthma and ulcers.
+- Stop smoking: the best treatment.
+- Scan every 2 to 3 weeks, and more often if flow is poor.
+- Steroids and magnesium before early birth, by local guidance.
+- Under the 3rd centile and otherwise well: UK pathways plan birth at 37 weeks.
+- No caesarean for fetal distress in a lethal condition, if parents choose comfort care. Decide early and write it down.
+- Child: glucose, feeding, growth to age 2, then endocrine review if still under -2.5 SD.
+## G
+- Start with the most common cause and give the evidence for it.
+- “The placenta is not feeding the baby well” is not blame.
+- Parents may feel pressed for time. Give two or three clear options with dates.
+- Late amniocentesis is possible, and may guide care at birth.
+- MTHFR and common clotting gene tests are not advised.
+## P
+- Previous growth restriction: aspirin, growth scans every 3 to 4 weeks, early plan.
+- Known variant or parental translocation: CVS or amniocentesis with R448 or R465.
+- Healthy weight, no smoking, and pressure controlled before conception.
+## Q
+? What separates small from growth-restricted?
+= Size under the 3rd centile, or small with signs of placental failure.
+? Which combination strongly suggests a genetic cause?
+= Early small size with normal flow and normal or excess fluid.
+? How much does array add in isolated cases?
+= About 3 to 4%.
+? Which imprinting conditions should be considered?
+= Silver-Russell and Temple syndromes.
+? Does isolated growth restriction qualify for R21?
+= No.
+## W
+- Fewer movements: same-day check, always.
+- Headache, visual changes, pain under the ribs: pre-eclampsia.
+- Absent or reversed artery flow: specialist unit now.
+## S
+Tommy’s. Child Growth Foundation. Bliss. Action on Pre-eclampsia.
+## R
+- [RCOG 2024: Green-top Guideline 31](https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/small-for-gestational-age-fetus-investigation-and-management-green-top-guideline-no-31/)
+- [Sapantzoglou 2026: array yield](https://doi.org/10.1002/pd.70022)
+- [Pauta 2023: sequencing, isolated](https://doi.org/10.1002/pd.6339)
+- [Mone 2023: sequencing by group](https://doi.org/10.1016/j.ajog.2022.09.045)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

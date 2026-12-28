@@ -5622,6 +5622,78 @@ M Turner care if features. • Specialist team if Y material.
 G Over 9 in 10 with 45,X/46,XY found before birth are typical boys.
 P Confirm NIPT or CVS findings by amniocentesis, with a genital and heart scan.
 S Turner Syndrome Support Society UK. dsdfamilies.
+
+@approach-exomphalos
+B Bowel, with or without liver, in a sac inside the cord. About 4 in 10,000 babies. Often part of a wider condition.
+H Weeks, trisomy screening, IVF, large babies, big tongue, exposures, family history on the mother’s side.
+E Heart, brain, spine, hands, growth, tongue, kidneys and placenta. After birth: ears, glucose and each side of the body.
+D Trisomies 18 and 13, triploidy, Beckwith-Wiedemann, Donnai-Barrow, Cantrell, exstrophy, Kagami-Ogata.
+I R401 and R22. • R49 for Beckwith-Wiedemann, even if the array is normal. • Heart scan. • R21 if several major anomalies.
+G Isolated with normal tests: over 95% make a full recovery in UK guidance, and recurrence is under 1%.
+W A bowel-only bulge before 12 weeks can be normal. Check newborn glucose early.
+
+@approach-gastroschisis
+B Bowel floats free through a gap to the right of the cord, with no sac. About 5 in 10,000 babies, mostly of young mothers.
+H Age, first pregnancy, smoking, drugs, fetal movements, home support.
+E Cord insertion, bowel width, growth, fluid and joints.
+D Ruptured exomphalos, body stalk anomaly, amniotic bands, exstrophy.
+I Chromosome tests are not routine if typical and isolated. • R401 and R22 if not typical. • Regular growth and Doppler scans.
+G Not usually genetic. About 9 in 10 recover fully. Sibling risk is about 2 to 4%.
+W Reduced movements need same-day review. Green vomiting after repair may mean a blocked bowel.
+
+@approach-diaphragmatic-hernia
+B A gap in the diaphragm lets organs into the chest, so lungs stay small. About 4 in 10,000 babies.
+H Related parents, earlier baby deaths, heart or genital differences, mycophenolate, diabetes.
+E Side, liver position, lung size, heart, limbs, face and growth.
+D Trisomies, Pallister-Killian, 15q26 and 8p23 loss, Fryns, Donnai-Barrow, Cornelia de Lange, MYRF. • Lung cyst.
+I R401 and R22 on amniotic fluid. • Heart scan and lung ratio. • R21 with other major anomalies.
+G Survival is about half overall, and better if isolated and mild. Sibling risk is about 2% if isolated.
+W Blood can miss Pallister-Killian syndrome. Avoid mask ventilation at birth.
+
+@approach-talipes
+B A foot fixed down and inwards, in about 1 in 1,000 babies. Most are isolated and do well with casts.
+H Family clubfoot, weakness, stiff joints, mother’s grip, movements, leaking fluid.
+E All joints, movement, spine, brain, fluid and growth.
+D Arthrogryposis, spina bifida, SMA, myotonic dystrophy, trisomy 18, 22q11.2 deletion, Loeys-Dietz, diastrophic dysplasia.
+I Discuss R401 and R22. • R70 and R72 if few movements or excess fluid. • Repeat scan at 28 to 32 weeks.
+G Array finds a cause in about 2 to 4% if isolated. About 1 in 7 scan diagnoses is not confirmed at birth.
+W Isolated bilateral talipes is excluded from R21. Rising fluid with few movements is urgent.
+
+@approach-hydrops
+B Fluid in at least two places. A sign with many causes, some treatable.
+H Rash, blood group, ancestry, bleeding, earlier losses, related parents, mother’s swelling.
+E Brain artery flow, heart rate and structure, chest, joints, liver and placenta.
+D Anaemia, heart rhythm, 45,X, trisomies, RASopathy, haemoglobin Barts, storage disease, parvovirus, lymph disorders.
+I Antibodies, parvovirus, CMV, Kleihauer and parents’ blood counts the same day. • R401 and R22. • R21 if isolated at or after 18 to 20 weeks with a normal array.
+G Outlook and recurrence follow the cause. Sequencing answers about 1 in 4 after normal chromosomes.
+W Fetal anaemia and fast rhythm are emergencies. Mirror syndrome can harm the mother.
+
+@approach-too-much-amniotic-fluid
+B Deepest pool of 8 cm or more. Caused by too much urine or too little swallowing. Mild cases are often unexplained.
+H Diabetes, movements, mother’s grip, boys lost early on the mother’s side, speed of growth.
+E Stomach, bowel, jaw, chest, limbs, kidneys and brain artery flow.
+D Diabetes, oesophageal or duodenal atresia, SMA, myotonic dystrophy, Bartter syndrome, Beckwith-Wiedemann, Kagami-Ogata, twin transfusion.
+I Glucose test and detailed scan. • R401 and R22 if severe or with an anomaly. • R70, R72, R49, R268 or R198 by pattern.
+G Mild with normal tests: most babies are well. Severe: usually has a cause.
+W Waters breaking with excess fluid risks cord prolapse. A frothing newborn may have oesophageal atresia.
+
+@approach-too-little-amniotic-fluid
+B Deepest pool under 2 cm. Leaking waters, no urine, a blocked bladder or a failing placenta. Early loss harms the lungs.
+H Leaking, blood pressure tablets, family kidney disease, related parents, hearing, earlier losses.
+E Both kidneys and their arteries, bladder, digits, skull, growth and flow.
+D Absent kidneys, cystic kidneys, posterior valves, renal tubular dysgenesis, Fraser, Meckel, 17q12 loss, ACE inhibitors.
+I Test for leaking waters. • R401 and R22. • R21 for large bright kidneys with a normal bladder. • Scan the parents’ kidneys.
+G Both kidneys absent: about 3 to 6% recurrence if parents’ scans are normal, and more if a parent has one kidney.
+W Leaking waters can be mistaken for kidney disease and can cause sepsis.
+
+@approach-fetal-growth-restriction
+B Under the 3rd centile, or small with signs of a failing placenta. Most is placental. Early, severe or symmetrical cases may be genetic.
+H Dates, parents’ sizes, smoking, medicines, blood pressure, earlier small babies, infection, CVS or NIPT results.
+E Pattern of growth, artery flow, fluid, brain, bowel, hands and long bones.
+D Trisomy 18, triploidy, mosaic trisomy 16, CMV, Silver-Russell, Temple, Cornelia de Lange, skeletal dysplasia, healthy small baby.
+I Dopplers and CMV test. • Offer R401 and R22 if early, severe or with an anomaly. • R452 if the head is large for the body. • Placenta to pathology.
+G Array adds about 3 to 4% if isolated and 10% with malformations.
+W Fewer movements need same-day review. Growth restriction alone does not meet R21.
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [id, ...rows] = x.trim().split('\n').filter(Boolean), b = BOOK.find(e => e.id === id.slice(1));
   if (!b) throw Error('No reference entry ' + id);

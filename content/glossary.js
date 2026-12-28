@@ -843,6 +843,17 @@ chimera; chimerism = a person with cells from two different embryos or people.
 idic = short for isodicentric: a mirror-image chromosome with two centromeres.
 non-convulsive status epilepticus = a long seizure without shaking. The person may seem confused or vacant.
 XIST = the gene on the X chromosome that switches off the X it sits on.
+silo = a clear bag that holds bowel outside the body, so that it can be eased back over several days.
+amnioreduction = draining extra amniotic fluid through a needle to ease pressure.
+FETO = a balloon placed in the fetal windpipe to help small lungs grow. It is removed before birth.
+Ponseti method = weekly casts, then boots and a bar, to correct clubfoot.
+Potter sequence = the effects of very low amniotic fluid: flat face, bent limbs and small lungs.
+mirror syndrome = swelling and illness in the mother at the same time as hydrops in the fetus.
+chylothorax = lymph fluid collecting around the lungs.
+Kleihauer test = a blood test in the mother that looks for bleeding from the fetus.
+middle cerebral artery = an artery in the brain. Fast flow in the fetus suggests anaemia.
+posterior urethral valves = folds in the urethra of boys that block urine leaving the bladder.
+echogenic = brighter than normal on an ultrasound scan.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
