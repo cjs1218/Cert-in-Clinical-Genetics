@@ -737,6 +737,16 @@ torticollis = a tilted or twisted neck, often from a tight muscle in babies.
 spasmus nutans = fine eye shimmer with head nodding and tilt in a young child, which usually settles.
 sclerocornea = a cornea that is white and blends into the white of the eye.
 cranial dysinnervation disorder = a condition in which nerves to the eye or face muscles grew along the wrong path.
+clinodactyly = a finger that curves sideways, most often the little finger.
+polydactyly = extra fingers or toes, on the thumb side or the little finger side.
+radial ray = the thumb, the thumb side of the wrist and the radius bone, which form together.
+lymphoedema = swelling caused by poor drainage of lymph fluid from the tissues.
+Madelung deformity = a bowed wrist with a prominent ulna, typical of SHOX deficiency.
+positional plagiocephaly = a flattened head shape caused by pressure from lying in one position.
+hair collar sign = a ring of dark coarse hair around a scalp defect, which can mark brain tissue beneath.
+talon cusp = an extra claw-shaped point on the back of a front tooth, seen in Rubinstein-Taybi syndrome.
+faltering growth = weight gain slower than expected for age, also called failure to thrive.
+lateralised overgrowth = one side or part of the body growing larger than the other, once called hemihypertrophy.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

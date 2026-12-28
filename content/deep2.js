@@ -39675,4 +39675,1277 @@ Restricted Growth Association. Brittle Bone Society. British Thyroid Foundation.
 ## R
 - [Kiesler 2003: the abnormal fontanelle](https://pubmed.ncbi.nlm.nih.gov/12825844/)
 - [Machol: cleidocranial dysplasia, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1513/)
+
+@approach-flat-or-uneven-head-shape
+## K
+- Most flat heads come from lying on one spot. The question is whether a skull seam (suture) has fused.
+- Look from above. Ear pushed forward on the flat side: positional. Ear pulled back, with a ridge: fused lambdoid suture, which is rare.
+- Present and fixed at birth, or getting worse after 6 months: think of fusion.
+- Positional flattening is commonest at about 7 weeks and improves with age.
+- A helmet did no better than time in a randomised trial.
+- More severe flattening goes with slightly lower school scores. It marks risk; it is not proven to cause it.
+- No gene test for positional flattening.
+## B
+Positional plagiocephaly means a slanted head from outside pressure. In a review, up to 22% of babies had it at 7 weeks and about 3% at 2 years. Placing babies on their backs to sleep prevents sudden infant death and must continue. Craniosynostosis, where a suture fuses early, affects roughly 1 in 2,000 to 2,500 and needs a craniofacial unit.
+## T
+### Shape tells you the suture
+| Shape | Suture | Genes to think of |
+| Long, narrow | Sagittal | Usually none; SMAD6, ERF |
+| Triangle at the front | Metopic | SMAD6; 9p and 11q deletion |
+| One flat forehead | One coronal | TWIST1, TCF12, FGFR3, EFNB1 |
+| Short, tall, wide | Both coronal | FGFR2, FGFR3, TWIST1, TCF12 |
+| Flat back, one side | Lambdoid | Rare; often none |
+| Many sutures, late | Any | ERF, IL11RA |
+### Why babies flatten
+A soft skull, fast growth and one resting position. Risks in the review were first birth, male sex, assisted delivery, time spent on the back, and neck problems.
+## H
+- When was it first seen? At birth, or after some weeks?
+- Better, same or worse?
+- Which way does the baby turn? Is one side hard?
+- Tummy time when awake; time in car seats and bouncers.
+- Preterm, twin, breech, low fluid, forceps.
+- Development, hips, feeding.
+- Valproate in pregnancy (metopic fusion). Mother’s thyroid disease or baby’s high thyroid level.
+- Family: head surgery, webbed fingers, droopy lids, hearing loss.
+- Pressure: vomiting, poor sleep, irritability, squint.
+## E
+| Look for | How | Suggests |
+| View from above | Baby on lap, look down | Leaning box shape: positional |
+| Ears | Compare from above | Forward on flat side: positional |
+| Forehead | Same view | Bulges on flat side: positional |
+| Ridge | Run a finger along each suture | Fusion |
+| Fontanelle | Feel upright | Tense: pressure |
+| Neck | Turn chin to each shoulder; ear to shoulder | Tight: torticollis |
+| Face | From the front | Raised brow: one coronal |
+| Thumbs, toes | Width and direction | Pfeiffer, Apert, Muenke |
+| Fingers 2 and 3 | Skin web | Saethre-Chotzen |
+| Hips | Standard check | Dysplasia goes with torticollis |
+| Tone | Pull to sit | Weak baby lies still |
+## I
+### Positional
+None. Skull X-rays add little and expose the child to radiation. Review in 6 to 8 weeks with a photograph from above.
+### Suspected fusion
+Refer to a craniofacial centre, ideally in the first weeks. The team chooses ultrasound of the suture, CT or MRI. Eye examination looks for swollen discs, but normal discs do not rule out pressure in a baby.
+### Genetic tests
+- R99: one or both coronal sutures, or a recognisable syndrome.
+- R100: rare syndrome or several sutures, after R99 is negative.
+- R416: confirmed fusion of the metopic or sagittal suture.
+- R23: clear Apert syndrome.
+- R28 or R27: with other anomalies or delay.
+## V
+| Picture | Think of |
+| Flat back, ear forward, forehead forward, one side | Positional |
+| Flat all across the back, wide | Positional brachycephaly |
+| Head tilt, lump in neck muscle | Torticollis |
+| Long head, ridge on top | Sagittal fusion |
+| Pointed forehead, close-set eyes | Metopic fusion |
+| Mitten hands, tall head | Apert syndrome |
+| Low hairline, droopy lids, small ear | Saethre-Chotzen syndrome |
+| One coronal, mild deafness, normal hands | Muenke syndrome |
+| Flat head, floppy, late milestones | Neuromuscular disease or delay |
+## X
+### Sum 1: positional
+No increased genetic risk. The next baby has the population risk.
+### Sum 2: isolated sagittal fusion, no gene found
+Low: usually quoted at about 1 to 3% for a sibling.
+### Sum 3: Muenke syndrome (FGFR3 p.Pro250Arg) in the father
+1 in 2 to inherit. Some carriers have no fused suture, so test him even if his head looks normal.
+### Sum 4: TCF12 found in a child with one fused coronal suture
+Test both parents. Often one is a healthy carrier. The chance of passing it on is 1 in 2, but the chance of a fused suture is lower, because penetrance is reduced.
+## D
+- Moulding after birth: settles in a week or two.
+- Bleeding under the scalp lining: a firm lump within one bone.
+- Preterm head: long and narrow from side lying.
+- Overlapping seams from slow brain growth: small head, delay.
+- Family head shape.
+- Fluid around the brain: large square forehead.
+## N
+Mild and moderate flattening is hidden by hair and head growth in most children. In a Dutch trial of 84 babies aged 5 to 6 months, 26% recovered fully with a helmet and 23% without. In a US study of 187 school-age children, those with moderate or severe flattening scored a little lower on thinking and school tests, while mild cases were like controls.
+## M
+### Positional
+- Always sleep on the back. Alternate which end of the cot the head lies.
+- Tummy time when awake and watched, from the first days, several times daily.
+- Hold and carry more; less time in seats.
+- Physiotherapy for a tight neck, early.
+- Check development when flattening is marked.
+### Helmets
+All parents in the trial reported side effects, such as sweating or skin irritation. Full recovery was no more likely. The authors advised against routine use. They are not usually funded by the NHS.
+### Fusion
+Surgery is planned by age and suture, often in the first year. Then follow pressure, sight, speech and learning.
+## G
+- “The bones are not joined. The head has been pressed, and it will round out as your baby sits up.”
+- Parents often feel blamed. Praise safe sleeping.
+- Explain clearly why helmets are not offered.
+- If a suture is fused, tell them the unit’s name, the wait, and the warning signs of pressure.
+## P
+Shape is hard to judge in the womb. A fused suture may show as an odd outline or lost gaps late in pregnancy. Look at hands and feet. Offer testing for Apert syndrome if the hands are joined.
+## Q
+? Which ear position goes with positional plagiocephaly?
+= The ear on the flat side is pushed forward.
+? What did the HEADS trial show?
+= Helmet and natural course were the same: 26% and 23% full recovery at 2 years.
+? A baby has one flat forehead and a raised brow. Which test code?
+= R99, after referral to a craniofacial unit.
+? A healthy father carries the Muenke variant. How can that be?
+= Reduced penetrance.
+? Should a flat-headed baby sleep on the tummy?
+= No. Back to sleep always; tummy only when awake and watched.
+## W
+- A ridge, a closed fontanelle early, or a shape that worsens: refer.
+- Vomiting, drowsiness, sunset eyes: same-day assessment.
+- Floppiness or delay behind a flat head: look for the cause.
+- Unexplained bruising or scalp swelling: safeguarding.
+## S
+Headlines Craniofacial Support. The Lullaby Trust (safe sleep). Contact.
+## R
+- [van Wijk 2014: helmet trial](https://doi.org/10.1136/bmj.g2741)
+- [Bialocerkowski 2008: how common, who and what next](https://doi.org/10.1111/j.1469-8749.2008.03029.x)
+- [Collett 2019: school-age outcomes](https://doi.org/10.1542/peds.2018-2373)
+
+@approach-scalp-defects
+## K
+- Aplasia cutis means skin missing at birth. The scalp crown is the usual place.
+- A single small patch in a well baby is usually isolated and heals.
+- Always check fingers, toes and heart: Adams-Oliver syndrome.
+- A ring of dark hair, a midline site, a lump or a vascular stain: image before any procedure.
+- Large or deep defects can bleed from the vein below. This is an emergency risk.
+- Scalp patch with small eyes, cleft, extra digits or heart defect: trisomy 13.
+- Ask about carbimazole or methimazole.
+- Do not label it as a birth injury until you have thought about this.
+## B
+Aplasia cutis is uncommon: often quoted at about 1 to 3 in 10,000 births. In a Korean series of 59 patients, 71% of lesions were on the scalp, and two thirds of patients had scalp disease with no other major problem. Three had an affected relative. Frieden’s 1986 grouping into nine types is still used.
+## T
+### Frieden’s groups, simplified
+| Group | Picture |
+| 1 | Scalp only |
+| 2 | Scalp with limb defects: Adams-Oliver |
+| 3 | Scalp with a birthmark (epidermal or sebaceous) |
+| 4 | Over a deeper brain or spine malformation |
+| 5 | Trunk and limbs, twin lost in pregnancy |
+| 6 | With skin fragility: epidermolysis bullosa |
+| 7 | Limbs only, no blistering |
+| 8 | Drug or infection |
+| 9 | Part of another syndrome |
+### Adams-Oliver genes
+| Gene | Inheritance | Note |
+| NOTCH1 | Dominant | Commonest, about 10%; heart defects |
+| DLL4, RBPJ, ARHGAP31 | Dominant | 6%, 2%, 3% |
+| DOCK6 | Recessive | 6%; brain and eye disease |
+| EOGT | Recessive | 3% |
+| VCP | Dominant | 2026: lung pressure disease |
+In 194 European families with scalp defects, limb defects or both, a gene was found in 30%.
+### Isolated scalp disease
+BMS1 has been reported in a family. Most cases have no gene found.
+## H
+- Seen at birth? Skin intact, ulcer or scar? Any bleeding?
+- Twin pregnancy or a lost twin.
+- Thyroid drugs, methotrexate, misoprostol, valproate, cocaine.
+- Chickenpox, herpes or rubella in pregnancy.
+- Delivery: forceps, scalp electrode, blood sampling. Position of the mark.
+- Blisters with handling.
+- Family: bald patch from birth, short fingertips, missing toenails, heart murmur, sudden early death.
+- Feeding, breathing, colour.
+## E
+| Look for | How | Suggests |
+| Site | Crown, midline or side | Side and symmetrical: focal facial dermal |
+| Depth | Gently look; do not probe | Bone missing: large type |
+| Hair collar | Ring of long dark hair | Brain tissue below |
+| Skull | Feel round the edge | Gap or lump |
+| Fingertips, toes | Count joints, nails | Short ends: Adams-Oliver |
+| Skin of body | Marbling that stays when warm | Adams-Oliver |
+| Heart | Pulses, murmur, saturations | Defect; high lung pressure |
+| Eyes | Small, coloboma, red reflex | Trisomy 13, DOCK6 |
+| Mouth, hands | Cleft, extra digits | Trisomy 13 |
+| Hair, teeth, breasts | Thin hair; nipples | Ectodermal; KCTD1 |
+| Parents’ scalp, feet | Part the hair, socks off | Dominant with mild signs |
+## I
+### Small, single, not midline, no hair collar
+Clinical diagnosis. Photograph and review.
+### Large, midline, hair collar, lump or stain
+Ultrasound first, then MRI of brain and vessels. In the Korean series, 8 of 30 scans were abnormal.
+### With limb or skin signs
+Echocardiogram, including lung pressure, eye examination, brain imaging if delay or small head, liver ultrasound (portal vein disease).
+### Genetic tests
+- Single isolated patch: none.
+- R27 for Adams-Oliver features or another syndrome. R28 if a chromosome condition is likely. R26 for rapid trisomy testing.
+- R164 for blistering or skin fragility. R163 for ectodermal dysplasia.
+## V
+| Picture | Think of |
+| Crown patch, short toes, marbled skin | Adams-Oliver syndrome |
+| Several crown ulcers, small eyes, cleft | Trisomy 13 |
+| Scalp patch, seizures, delay, small head | 4p deletion |
+| Scalp nodules, odd ears, no nipples | Scalp-ear-nipple (KCTD1) |
+| Temples, like forceps marks, two sides | Focal facial dermal dysplasia |
+| Streaky thin skin, girl, split hand | Focal dermal hypoplasia (PORCN) |
+| Star-shaped, trunk, both sides | Lost twin |
+| Lower leg, blisters | Epidermolysis bullosa |
+| Yellow-orange hairless plaque | Sebaceous naevus |
+## X
+### Sum 1: single scalp patch, parents examined and clear
+Low, usually quoted at about 1% or less. If a parent has a bald patch from birth: up to 1 in 2.
+### Sum 2: Adams-Oliver, NOTCH1 found in the mother
+1 in 2 to inherit. Severity cannot be predicted from hers. Offer her a heart check too.
+### Sum 3: Adams-Oliver, DOCK6, two variants
+1 in 4.
+### Sum 4: Adams-Oliver, no gene found, parents clear
+Between low (new dominant) and 25% (recessive). Related parents push it towards 25%. Say plainly that it is uncertain.
+## D
+- Scalp electrode or forceps injury.
+- Herpes at the electrode site: urgent if the baby is unwell.
+- Birth hair loss from pressure (a ring).
+- Dermoid cyst, meningocele, haemangioma.
+- Ringworm later.
+## N
+Small patches heal to a hairless scar over weeks to months. Skull gaps under small lesions usually close. Large defects carry risks of bleeding, infection and clots. In Adams-Oliver syndrome, outlook depends on heart, lungs and brain. A 2026 study linked VCP variants to six of seven families with high lung pressure; marbled skin, prominent veins and slow growth in the womb were warning signs.
+## M
+- Keep moist and clean with simple dressings. Do not let a deep one dry out.
+- Large or deep: plastic surgery and neurosurgery at once.
+- Never biopsy, probe or excise a midline lesion before imaging.
+- Scar removal or hair work later, if the child wants it.
+- Sun protection for the scar.
+- Adams-Oliver with marbled skin: repeat echocardiograms in infancy.
+## G
+- “The skin did not finish forming here. Nobody injured your baby.” Write it in the notes, as it may be mistaken for harm later.
+- Ask to see the parents’ scalps and feet, and explain why.
+- Carbimazole: treating the mother’s thyroid was needed. Plan the drug choice before the next pregnancy.
+## P
+Small lesions are not seen on scans. Raised alpha-fetoprotein with normal anatomy has been described. In a known family, look at the skull, hands, feet, heart and growth.
+## Q
+? Which two body parts must you examine in every baby with a scalp defect?
+= Hands and feet, with the heart.
+? Which gene is the commonest known cause of Adams-Oliver syndrome?
+= NOTCH1.
+? What does the hair collar sign mean?
+= Possible brain tissue or a skull defect underneath. Image first.
+? A baby has several scalp ulcers, a cleft and extra fingers. Diagnosis?
+= Trisomy 13.
+? Which thyroid drugs are linked?
+= Carbimazole and methimazole.
+## W
+- Bleeding from a midline scalp defect: emergency.
+- Do not assume injury or harm.
+- Do not miss herpes.
+- Breathlessness with marbled skin: check lung pressure.
+## S
+Changing Faces. SOFT UK (trisomy 13). Reach. DEBRA for skin fragility.
+## R
+- [Meester 2018: genes in Adams-Oliver syndrome](https://doi.org/10.1002/humu.23567)
+- [Lehman 2026: VCP and lung pressure](https://doi.org/10.1016/j.gim.2026.102579)
+- [Frieden 1986: classification](https://doi.org/10.1016/s0190-9622%2886%2970082-0)
+- [Yang 2020: 59 patients](https://doi.org/10.1111/ped.14192)
+
+@approach-short-fingers
+## K
+- Name the short bone: palm bone (metacarpal), or first, middle or end finger bone (phalanx).
+- Make a fist: a dimple instead of a knuckle means a short metacarpal.
+- Then ask: is the child also short? Any delay, low calcium or odd hair?
+- Short middle bone of the little finger, and a short broad thumb tip, are common normal variants.
+- Short 4th and 5th metacarpals: check parathyroid hormone and calcium, and check chromosomes in a girl.
+- Type E with short stature and normal calcium: PTHLH.
+- Pear-shaped nose with thin hair: TRPS1.
+- High blood pressure from childhood with type E: PDE3A.
+## B
+Brachydactyly means short digits. Isolated types are mostly dominant with variable severity. Types A3 (little finger) and D (thumb) are common; the others are rare. The task in clinic is to separate a harmless family hand from a skeletal, hormone or chromosome disorder.
+## T
+### The Bell types
+| Type | What is short | Gene |
+| A1 | All middle bones | IHH |
+| A2 | Middle bone, index | BMPR1B, BMP2, GDF5 |
+| A3 | Middle bone, little finger | Common variant |
+| B | End bones and nails | ROR2, NOG |
+| C | Middle bones 2, 3, 5; ring finger spared | GDF5 |
+| D | End bone of thumb | HOXD13; common variant |
+| E | Metacarpals | HOXD13, PTHLH |
+### Why the genes make sense
+IHH and PTHLH set the pace at which cartilage turns into bone. BMP, GDF5 and NOG shape the joints. Too much braking or too little gives a short bone.
+### Type E with more
+| Extra sign | Think of |
+| High parathyroid hormone, round face | GNAS (pseudohypoparathyroidism) |
+| Short, normal hormones | PTHLH |
+| Delay, autism, round face | 2q37 deletion (HDAC4) |
+| High blood pressure | PDE3A |
+| Hormone resistance, flat nose | PRKAR1A, PDE4D (acrodysostosis) |
+## H
+- Whose hands do these look like? Ask for photographs.
+- Height of parents and siblings. Early puberty or growth that stopped early.
+- Cramps, tingling, seizures, cataract, thyroid tablets.
+- Delay, behaviour, weight gain in infancy.
+- Hair that grows slowly. Hip pain.
+- Late periods, heart murmur (Turner).
+- Blood pressure and stroke in relatives.
+- Hand function: buttons, jars, piano.
+- Injury, frostbite, infection or infusion in infancy.
+## E
+| Look for | How | Suggests |
+| Knuckles | Clenched fist | Dimple: short metacarpal |
+| Hand ratio | Middle finger to total hand length | Under about 0.42: short fingers |
+| Creases | Count finger creases | One crease: fused or tiny bone |
+| Nails | Small or missing | Type B |
+| Thumb | Wide end, short nail | Type D; Rubinstein-Taybi |
+| Joints | Can they bend? | Stiff: symphalangism (NOG) |
+| Lumps under skin | Hard, any site | Bone in skin: GNAS |
+| Height, limbs | Measure span and sitting height | Skeletal dysplasia |
+| Hair, nose | Thin, pear-shaped | TRPS1 |
+| Feet | Short 4th toe | Type E, Turner |
+| Blood pressure | Right cuff | PDE3A |
+## I
+- X-ray of both hands (and feet if affected). Add the parents’ hands.
+- Type E or short: calcium, phosphate, parathyroid hormone, thyroid function, vitamin D.
+- Girl who is short: chromosomes.
+- Cone-shaped growth plates: TRPS1, acrodysostosis, PTHLH.
+- Skeletal survey if height, spine or joints are abnormal.
+### Genetic tests
+- Family type A3 or D, well: none.
+- R104 for a clear skeletal pattern, including familial type A1, B, C or E.
+- R28 for delay or short stature with type E (2q37, 12p11 including PTHLH). R27 for delay or several anomalies.
+- R453 for height below -3 SD with normal screening.
+- R293 for suspected pseudohypoparathyroidism. R26 for Turner syndrome.
+## V
+| Picture | Think of |
+| Round face, short 4th and 5th knuckles, tetany | Pseudohypoparathyroidism |
+| Thin hair, bulbous nose, bent fingers | Trichorhinophalangeal syndrome |
+| Short girl, wide neck, puffy feet at birth | Turner syndrome |
+| Missing nails and end bones, family | Type B |
+| Short boy, wide-set eyes, shawl scrotum | Aarskog syndrome |
+| Short limbs, three-pronged hand | Achondroplasia |
+| Severe short stature, flat face, fused spine | Robinow syndrome (ROR2) |
+| Short middle bones, small head, narrow gut | Feingold syndrome |
+| Dislocations, extra ossification centres | Desbuquois, Larsen group |
+## X
+### Sum 1: dominant isolated type, affected parent
+1 in 2. Hands vary, but function is usually good.
+### Sum 2: GNAS variant in the mother
+1 in 2 to inherit. If inherited from her: hormone resistance as well. From the father: body signs without hormone resistance, and sometimes bone in the skin.
+### Sum 3: PTHLH deletion in a short father with type E
+1 in 2 for each child. Expect short stature and possible failure of teeth to erupt.
+### Sum 4: two parents with the same dominant hand type
+1 in 4 has two copies. For some genes, such as GDF5 or IHH, this can cause a severe skeletal dysplasia. Check before reassuring.
+## D
+- Osteoarthritis or psoriasis of end joints.
+- Frostbite, thorn injury, meningococcal disease, which stop growth unevenly.
+- Sickle cell dactylitis.
+- Amniotic bands: uneven, ring marks.
+- End bone loss with age: acro-osteolysis, scleroderma.
+## N
+Isolated types do not shorten life. Hands usually work well. Growth in type E may stop early, so metacarpals become obvious only at 8 to 10 years. A normal hand in a toddler does not rule it out. In a family with type E, repeat the fist check and a hand X-ray at about 10 years.
+### When the parents ask about sport and work
+Most people manage every job and instrument. Wide chords on a piano and small tools can be awkward.
+## M
+- Function first: hand therapy, adapted grips.
+- Surgery is seldom needed.
+- PTHLH or GNAS: endocrine follow-up of growth, thyroid and calcium.
+- PDE3A: check blood pressure from childhood and treat early.
+- TRPS1: hips, growth, hair advice. Hip pain can look like Perthes disease on X-ray.
+- 2q37 deletion: heart and kidney scans, and development support.
+## G
+- Many people like “having Grandad’s hands”. Follow their lead.
+- State clearly whether it is only the hands.
+- If a parent is also short with aches or cramps, test them for their own sake.
+## P
+Not usually tested in isolated types. Short fingers on scan with short long bones need a skeletal dysplasia review. Mothers with GNAS disease need calcium and thyroid care.
+## Q
+? How do you find a short 4th metacarpal at the bedside?
+= Ask for a fist: a dimple replaces the knuckle.
+? Type E, short stature, learning difficulty, normal calcium. Two tests?
+= Array for 2q37 and 12p11 deletions, and parathyroid hormone.
+? Which gene causes type E with high blood pressure?
+= PDE3A.
+? Which type spares the ring finger?
+= Type C (GDF5).
+? Which two types are common in the population?
+= A3 and D.
+## W
+- Check calcium before surgery or if there are cramps.
+- Do not miss Turner syndrome in a short girl.
+- Blood pressure belongs in the hand examination.
+## S
+Child Growth Foundation. Reach. Restricted Growth Association. Turner Syndrome Support Society. Unique.
+## R
+- [Temtamy 2008: brachydactyly review](https://doi.org/10.1186/1750-1172-3-15)
+- [Klopocki 2010: PTHLH](https://doi.org/10.1016/j.ajhg.2010.01.023)
+- [Elli 2022: PTHLH and TRPS1](https://doi.org/10.1002/jbmr.4490)
+
+@approach-broad-thumbs
+## K
+- Broad end only and well: usually type D brachydactyly, a family variant.
+- Broad thumbs and big toes, with delay and characteristic face: Rubinstein-Taybi syndrome.
+- Broad and bent away, with odd head shape: Pfeiffer or Apert syndrome.
+- Broad or double thumb, big toe turned in, large head: Greig syndrome.
+- Broad thumb may be a hidden double thumb. X-ray it.
+- Always look at the big toes and the skull.
+- Rubinstein-Taybi: plan anaesthetics, eyes, teeth, constipation and sleep. A consensus guideline was published in 2024.
+## B
+There is no single accepted cut-off. In practice, a thumb is broad if the end is as wide as or wider than the joint above and clearly wider than the other fingers. Rubinstein-Taybi syndrome affects about 1 in 100,000 to 125,000 births.
+## T
+### Causes by gene
+| Condition | Gene | Clue |
+| Rubinstein-Taybi 1 | CREBBP | Classic face, broad angled thumbs |
+| Rubinstein-Taybi 2 | EP300 | Milder; thumbs may be normal |
+| Greig | GLI3 | Extra digits, large head |
+| Pfeiffer | FGFR1, FGFR2 | Fused sutures |
+| Apert | FGFR2 | Joined fingers |
+| Saethre-Chotzen | TWIST1 | Big toe broad or split |
+| FOP | ACVR1 | Short bent big toe |
+| Otopalatodigital | FLNA | Boys, deaf, cleft |
+| Robinow | ROR2, WNT5A and others | Short, flat face |
+| Type D | HOXD13 | Thumbs only |
+### Rubinstein-Taybi yield
+Reports give CREBBP in about 55 to 70% and EP300 in 5 to 10% of clinically diagnosed people. CBP and p300 add acetyl groups to histones, which opens chromatin. A blood methylation pattern (episignature) can help with uncertain variants.
+## H
+- Growth: poor weight gain in infancy, then weight gain in the teens.
+- Feeding, reflux, constipation, chest infections.
+- Development, speech, friendly nature, anxiety in the teens.
+- Eyes: watering (blocked duct), glaucoma, squint.
+- Heart, kidney, undescended testes.
+- Scars that thicken; lumps under skin.
+- Snoring; past problems with anaesthesia.
+- Family: thumbs, head shape surgery, extra digits.
+- Painful swellings after injury (FOP).
+## E
+| Look for | How | Suggests |
+| Which part | Compare end and base | End only: type D |
+| Angle | Rest hand on table | Bent outwards: RSTS, Pfeiffer |
+| Big toes | Socks off | Broad: RSTS; short and bent: FOP |
+| Extra digit | Count, X-ray | Greig, double thumb |
+| Webs | Spread fingers | Apert, Greig, Saethre-Chotzen |
+| Skull | Shape, ridges, size | Fused suture; large: Greig; small: RSTS |
+| Nose | Side view | Partition hangs below sides: RSTS |
+| Smile | Ask to smile | Eyes nearly shut, grimace: RSTS |
+| Teeth | Back of front teeth | Talon cusp: RSTS |
+| Skin | Keloid, hard lumps | RSTS |
+## I
+- X-ray hands and feet: double end bone, triangular bone, short first toe bone.
+- Suspected Rubinstein-Taybi: echocardiogram, kidney ultrasound, eye pressure, hearing, and spine MRI if there are leg or bladder signs (tethered cord).
+- Fused suture: craniofacial referral.
+### Genetic tests
+- Thumb end only, family feature, well: none.
+- R27 for delay with this pattern.
+- R28 if a chromosome cause is likely (16p13.3 deletion, 7p14 deletion).
+- R99 for a recognisable suture syndrome. R23 for Apert syndrome.
+- R104 for a skeletal pattern. R67 with deafness.
+## V
+| Picture | Think of |
+| Broad thumbs and toes, long nose partition, delay | Rubinstein-Taybi |
+| Broad thumbs, big toe webs, large head | Greig |
+| Tall head, prominent eyes | Pfeiffer |
+| Joined fingers, thumb free or joined | Apert |
+| Low hairline, droopy lids, split big toe | Saethre-Chotzen |
+| Boy, deaf, cleft, tree-frog toes | Otopalatodigital |
+| Short bent big toes from birth | FOP |
+| Broad thumbs, tiny jaw, joint dislocations | Larsen syndrome (FLNB) |
+| Broad thumb tips, family, nothing else | Type D |
+## X
+### Sum 1: Rubinstein-Taybi, new variant
+Usually quoted at under 1%, for hidden mosaicism in a parent. An affected person has a 1 in 2 chance of passing it on.
+### Sum 2: Greig syndrome in a parent
+1 in 2.
+### Sum 3: Pfeiffer, new FGFR2 variant
+Under 1%. Older fathers have a higher chance of new FGFR variants.
+### Sum 4: type D
+1 in 2 on paper, with some carriers not showing it. No health effect.
+## D
+- Double thumb with a shared nail.
+- Clubbing: soft nail bed, all digits.
+- Trigger thumb: bent, with a nodule.
+- Swelling from infection, PIK3CA overgrowth (one side only).
+- Habit of sucking.
+## N
+Most people with Rubinstein-Taybi syndrome live to adulthood. Learning disability is usually moderate, milder with EP300. In all 87 Dutch patients known by 2015, benign tumours of the brain lining (meningioma) and hair follicle (pilomatricoma) were more common than in the population. There was no clear rise in cancer, though numbers were too small to exclude it. Adults often need support with daily living, and some become more anxious and less sociable with age.
+## M
+### Rubinstein-Taybi, from the consensus and usual care
+- Feeding and reflux care; treat constipation.
+- Eyes: check early for glaucoma, then regularly.
+- Teeth: a dentist who knows about talon cusps.
+- Anaesthetics: difficult airway, reflux and possible heart rhythm effects. Plan ahead with a senior anaesthetist.
+- Sleep apnoea: ask every year.
+- Teenagers: weight, periods, anxiety, keloid.
+- New headaches or seizures in adults: scan for meningioma.
+- Thumb surgery only if the angle spoils grip.
+- Neck and spine: ask about gait, bladder and leg weakness, because of tethered cord and an unstable upper neck.
+### Greig, Pfeiffer and Apert
+Hand and craniofacial teams plan together, so that one anaesthetic can cover more than one step.
+### FOP
+No biopsy, no injections into muscle and no elective surgery.
+## G
+- Point out strengths: sociable, warm, good at routine.
+- Offer the support group early. Growth charts for the syndrome exist.
+- For family thumbs, say it once and stop.
+- When a variant in CREBBP or EP300 is uncertain, explain that a methylation test on blood may settle it.
+## P
+A broad or bent thumb is hard to see on scan. With known variants, CVS or preimplantation testing is possible. Ask to see the big toes: a short, bent toe has allowed early diagnosis of FOP.
+## Q
+? Two genes for Rubinstein-Taybi syndrome?
+= CREBBP and EP300.
+? Which tooth sign helps?
+= Talon cusps on the back of the permanent front teeth.
+? A baby has short, bent big toes. What must be avoided?
+= Biopsy, muscle injections and surgery, until FOP is excluded.
+? A thumb looks broad with a wide nail. What do you X-ray for?
+= A double end bone.
+? Which adult symptom needs a brain scan in Rubinstein-Taybi syndrome?
+= New headache or seizure, because of meningioma.
+## W
+- Think of FOP before any procedure on lumps.
+- A normal thumb does not exclude EP300 disease.
+- Look for raised eye pressure in a watering eye.
+## S
+Rubinstein-Taybi Syndrome Support Group UK. FOP Friends. Headlines. Reach. Unique.
+## R
+- [Lacombe 2024: international consensus](https://doi.org/10.1136/jmg-2023-109438)
+- [Van Gils 2021: genetics review](https://doi.org/10.3390/genes12070968)
+- [Boot 2018: tumours](https://doi.org/10.1002/ajmg.a.38603)
+
+@approach-thumb-side-arm-defects
+## K
+- The radial ray is the thumb, the thumb side of the wrist, and the radius.
+- Three of four have something else. Examine everything.
+- Every child needs a full blood count, heart scan and kidney ultrasound. Add spine X-ray.
+- Do a chromosome breakage test, even if the blood count is normal.
+- Radius absent but thumb present: TAR syndrome.
+- Triphalangeal thumb with heart defect: Holt-Oram. With deafness and eye movement problem: SALL4. With closed anus: Townes-Brocks or VACTERL. With anaemia: Diamond-Blackfan.
+- Clear Fanconi anaemia before surgery, transfusion plans or a sibling donor.
+## B
+In a French register of 387,067 births, radial defects occurred in 2.1 per 10,000. Of 83 cases, 76% had other anomalies: 22% a chromosome disorder, 28% a syndrome or association, and 26% several anomalies without a name. In a US hand surgery group of 164 patients, 25 had TAR, 22 had VACTERL, 7 had Holt-Oram and 1 had Fanconi anaemia.
+## T
+### Sort by thumb and extra signs
+| Condition | Gene | Inheritance |
+| Holt-Oram | TBX5 | Dominant |
+| SALL4 disorders | SALL4 | Dominant |
+| Townes-Brocks | SALL1 | Dominant |
+| TAR | RBM8A | Deletion plus variant |
+| Fanconi | FANCA and over 20 others | Recessive; FANCB X-linked |
+| Diamond-Blackfan | RPS19 and others | Dominant |
+| LADD | FGFR2, FGFR3, FGF10 | Dominant |
+| Baller-Gerold group | RECQL4 | Recessive |
+| Roberts | ESCO2 | Recessive |
+| Nager | SF3B4 | Dominant |
+### TAR: an exam favourite
+One copy carries a 1q21.1 deletion that includes RBM8A. The other carries a common mild variant in the control region. The parent with the deletion is well.
+### Not genetic, or not proven
+VACTERL, valproate, thalidomide and diabetes in pregnancy.
+## H
+- Diabetes, valproate, other drugs, assisted conception.
+- Scan findings: heart, kidneys, single artery in the cord.
+- Choking or frothing at birth; bowel opening.
+- Bruising, pallor, infections, transfusion, cow’s milk intolerance (TAR).
+- Growth, small head, hearing, sight.
+- Family: thumbs, heart rhythm, pacemaker, sudden death, leukaemia, early breast or throat cancer, relatedness.
+## E
+| Look for | How | Suggests |
+| Thumb present? | Count and move | Present, no radius: TAR |
+| Thumb type | Small, floppy, finger-like | Holt-Oram, SALL4, Fanconi |
+| Pad of thumb | Press the muscle; oppose | Flat: mild radial defect |
+| Forearm turn | Palm up, palm down | Limited: fused bones |
+| Both sides? | Compare, X-ray | Both: more often genetic |
+| Skin | Brown and pale patches | Fanconi |
+| Head size, height | Plot | Small: Fanconi |
+| Eyes | Look sideways | Duane: SALL4 |
+| Ears | Shape, pits, hearing | Townes-Brocks, LADD |
+| Anus, spine | Position; curve | VACTERL, SALL1 |
+| Knees | Bend | Stiff: TAR |
+| Parents’ thumbs | Same checks | Mild dominant disease |
+## I
+### For all
+Full blood count with film and platelets, echocardiogram and ECG, kidney ultrasound, spine X-ray, hearing test, forearm and hand X-rays.
+### Genetic tests
+- R260 for chromosome breakage: use the diepoxybutane or mitomycin C test. R229 for the gene after a positive result.
+- R28 for array: trisomy 18, 1q21.1, 22q11.2, 13q deletion.
+- R27 for several anomalies. Ask the laboratory to look at RBM8A if there is a 1q21.1 deletion.
+- Holt-Oram syndrome has no code of its own: use R27, or ask the laboratory.
+- R92 for suspected Diamond-Blackfan anaemia.
+- If blood is mosaic, breakage may look normal: use skin cells.
+## V
+| Picture | Think of |
+| Finger-like thumb, atrial septal defect, slow heartbeat | Holt-Oram |
+| Small thumb, eye that will not turn out | SALL4 |
+| Low platelets, thumbs present | TAR |
+| Small, patches, small eyes and kidneys | Fanconi |
+| Three-jointed thumb, pale baby | Diamond-Blackfan |
+| Closed anus, spine, windpipe link | VACTERL |
+| Extra thumb, lop ears, anus | Townes-Brocks |
+| Small jaw, no lower lashes | Nager |
+| Cup ears, dry mouth, no tears | LADD |
+| Overlapping fingers, tiny, heart | Trisomy 18 |
+## X
+### Sum 1: isolated, one side, all tests normal
+Usually quoted at about 1 to 2%.
+### Sum 2: Holt-Oram in a parent
+1 in 2 to inherit, with almost full penetrance for thumb or wrist signs on X-ray.
+### Sum 3: Fanconi (FANCA)
+1 in 4. Test siblings, well or not, before anyone gives bone marrow.
+### Sum 4: TAR
+If one parent carries the deletion and the other one copy of the mild variant, the chance is 1/2 x 1/2 = 1/4. If the deletion is new, it is much lower. Test both parents.
+## D
+- Trigger thumb: normal bones.
+- Clasped thumb: stiff joint or L1CAM in a boy.
+- Amniotic bands: ring marks, uneven.
+- Little finger side (ulnar) loss: ulnar-mammary (TBX3), Cornelia de Lange.
+- Constriction or injury.
+## N
+Depends on the cause. A mild small thumb alone has fewer problems: 9 of 26 in the US group had another anomaly, compared with 102 of 138 with a radius defect. TAR platelets usually rise after infancy. Fanconi anaemia brings marrow failure and cancer. Holt-Oram rhythm problems can appear in adults.
+### Severity helps
+The shorter the radius, the more likely another anomaly. A small thumb alone still needs the full set of checks, since Fanconi anaemia can present this way.
+## M
+- Stretching and splints from birth. Hand surgeon in the first months.
+- New thumb from the index finger if the thumb is absent or unstable.
+- TAR: avoid injury, circumcision and surgery in infancy; platelets for bleeding or operations.
+- Holt-Oram: ECG yearly, even with a normal heart scan.
+- Fanconi: haematology for life. Reduced chemotherapy doses.
+- Diamond-Blackfan: steroids or transfusion, with specialist care.
+## G
+- Explain why a thumb leads to blood tests.
+- A normal blood count at birth is not enough.
+- Look at parents’ hands kindly; one may find out about their own heart.
+- Children adapt early. Introduce a family who has been through it.
+- If all tests are normal, say so, and explain that a blood count should still be checked if bruising, pallor or repeated infection appears.
+## P
+- Seen on scan from about 12 to 14 weeks. Check heart, spine, kidneys, stomach bubble and growth.
+- Offer array, then exome (R21 after specialist review).
+- Fanconi breakage can be tested on fetal cells.
+- TAR: vaginal birth and blood sampling need platelet planning.
+## Q
+? Radii absent, thumbs present, platelets low. Mechanism?
+= 1q21.1 deletion with a low-activity RBM8A variant on the other copy.
+? Which test rules out Fanconi anaemia?
+= Chromosome breakage with diepoxybutane or mitomycin C.
+? Breakage is normal in blood but suspicion is high. Next?
+= Test skin fibroblasts for mosaicism.
+? Thumb defect with failure to look outwards: gene?
+= SALL4.
+? What share of babies with radial defects have other anomalies?
+= About three quarters.
+## W
+- Platelets before any procedure.
+- Never use a sibling donor before testing.
+- Slow pulse or fainting in Holt-Oram: urgent ECG.
+## S
+Reach. Fanconi Hope. TAR Syndrome Association. VACTERL Association UK. DBA UK. British Heart Foundation.
+## R
+- [Stoll 2025: register study](https://doi.org/10.1002/ajmg.a.63874)
+- [Goldfarb 2006: 164 patients](https://doi.org/10.1016/j.jhsa.2006.05.012)
+- [Bhat 2020: treatment](https://doi.org/10.1016/j.jcot.2020.05.027)
+
+@approach-joined-fingers-or-toes
+## K
+- Webbing of toes 2 and 3 alone is a common family variant and needs no test.
+- Record which digits, how far, skin or bone, and which limbs.
+- Fingers 3 and 4: isolated type I. Ring and little finger: GJA1; check teeth, eyes and nerves.
+- Extra digit inside the web of 3 and 4: HOXD13.
+- Mitten hands with a tall head: Apert syndrome, whatever the scan said.
+- Webbing with fainting or a slow heart in a baby: Timothy syndrome. Do an ECG.
+- One hand, short fingers: look at the chest muscle on that side (Poland).
+- Webbed toes with delay and poor growth: think of Smith-Lemli-Opitz syndrome.
+## B
+Fingers separate at 6 to 8 weeks when cells between them die. If that signal fails, they stay joined. In Hunan, China, syndactyly was recorded in 0.74 per 1,000 births (2016 to 2020), and it is more common in boys’ hands. At least nine isolated types are described, and it is a part of more than 300 syndromes.
+## T
+### Isolated types worth knowing
+| Type | Digits | Gene |
+| I | Fingers 3 and 4; toes 2 and 3 | 2q35 region (IHH) for some |
+| II | Fingers 3 and 4 with an extra digit | HOXD13 |
+| III | Fingers 4 and 5 | GJA1 |
+| IV | All fingers, cupped hand | ZRS region of SHH |
+| V | Palm bones 4 and 5 fused | HOXD13 |
+| VII | All, with forearm fusion | LRP4; GREM1 region |
+Most are dominant.
+### Syndromes by pathway
+| Pathway | Conditions |
+| FGF receptor | Apert, Pfeiffer |
+| Hedgehog | Greig, Smith-Lemli-Opitz |
+| Skin and gap junction | Oculodentodigital dysplasia (GJA1) |
+| Heart channel | Timothy syndrome (CACNA1C) |
+| Skin adhesion | Popliteal webs (IRF6), cleft with ectodermal disease (TP63, NECTIN1) |
+| DNA repair and cohesin | Fanconi, Roberts, Cornelia de Lange |
+## H
+- Family hands and feet, looked at rather than asked about.
+- Feeding, growth, development, seizures.
+- Fainting, blue spells, sudden death.
+- Head shape or skull surgery.
+- Teeth: small, crumbling, early loss. Eyes: small, glaucoma. Later: stiff legs, bladder trouble (GJA1).
+- Hidden testes, hypospadias.
+- Bands or fluid leak in pregnancy.
+- Mother’s diabetes, methotrexate.
+## E
+| Look for | How | Suggests |
+| Extent | Web to nail, or part way | Full: earlier surgery |
+| Bone | Move fingers separately | Fixed: bony |
+| Nails | One nail across | Bony tip fusion: Apert |
+| Extra digit | Feel inside web; X-ray | HOXD13, Greig |
+| Ring marks | Look for a gap at the base | Amniotic bands |
+| Chest | Raise arms, compare | Missing muscle: Poland |
+| Skull | Ridges, shape | Apert, Saethre-Chotzen |
+| Nose, eyes | Thin nose, small eyes | Oculodentodigital |
+| Palate, lips | Pits, cleft | IRF6, TP63 |
+| Behind knees | Web of skin | Popliteal webs |
+| Pulse, ECG | Rhythm strip | Timothy |
+## I
+- Hand X-ray before surgery; not needed for simple toe webs.
+- ECG in a baby with several webbed fingers, faints or a slow pulse.
+- Sterols (7-dehydrocholesterol) when there is delay, small head or genital difference.
+- Echocardiogram and kidney scan with other anomalies.
+### Genetic tests
+- Toes 2 and 3, well, familial: none.
+- Isolated finger type I: none usually. Discuss HOXD13 or GJA1 if the pattern fits and the family wants it.
+- R23 for Apert syndrome. R99 for other recognised suture syndromes.
+- R27 or R28 with other anomalies or delay.
+- R127 for long QT, with CACNA1C in mind. R163 for ectodermal dysplasia.
+- R260 when growth, thumb, skin or blood signs suggest Fanconi anaemia.
+## V
+| Picture | Think of |
+| Mitten hands and feet, tall flat head | Apert syndrome |
+| Ring and little finger, thin nose, poor teeth | Oculodentodigital dysplasia |
+| Long QT, webs, autism | Timothy syndrome |
+| Short webbed fingers one side, flat chest | Poland sequence |
+| Webbed toes, small head, cleft, hypospadias | Smith-Lemli-Opitz |
+| Extra big toe, large head | Greig syndrome |
+| Fingertips joined, gaps at base, ring marks | Amniotic bands |
+| Split hand, cleft, thin hair | EEC syndrome (TP63) |
+| Hidden eyes, web, kidneys absent | Fraser syndrome |
+| Toes 2 and 3 only, parent same | Normal variant |
+## X
+### Sum 1: isolated finger webs, parent affected
+1 in 2 to inherit the variant. Some carriers show little or nothing.
+### Sum 2: Apert syndrome, new variant, parents well
+Under 1%. The variant nearly always comes from the father’s copy and is linked with his age. The affected person has a 1 in 2 chance.
+### Sum 3: Timothy syndrome
+Usually new. Allow for hidden mosaicism in a parent: several families have had more than one affected child, so test parents and do their ECGs.
+### Sum 4: HOXD13, both parents affected
+1 in 4 has two copies, with much more severe hands and feet.
+## D
+- Amniotic bands: uneven, never follow a gene pattern.
+- Burn or skin disease scars; epidermolysis bullosa causes late mitten hands.
+- Short fingers that look webbed.
+- Normal skin web that reaches a little further.
+## N
+Isolated types cause no illness. Function is good after surgery, though scars may creep and need revision with growth. In syndromes, outlook depends on brain, heart and airway.
+## M
+- Border digits (thumb and index, ring and little) are separated early, often at 6 to 12 months, because they grow at different speeds. The middle pair can wait until 12 to 24 months.
+- Release one side of a finger at a time to protect its blood supply.
+- Toe webs rarely need surgery.
+- Timothy syndrome: heart team first. Anaesthetic risk is high.
+- GJA1: dentist, eye pressure checks, and yearly neurological questions.
+- Hand therapy and school help with pencils.
+## G
+- For toe webs: “This is a family feature, like ear shape.”
+- Ask what the child thinks about surgery if it is for looks only.
+- Explain in GJA1 disease why eyes, teeth and legs are checked.
+- Older children often welcome meeting others with hand differences.
+## P
+Hands that stay in a mitten shape on scan should prompt a careful look at the skull and brain. Apert syndrome can be confirmed by testing two common FGFR2 variants. Toe webs are not seen and do not matter.
+## Q
+? Webbing of fingers 4 and 5 with small teeth and small eyes. Gene?
+= GJA1.
+? What must you do before anaesthetic in a baby with several webbed fingers?
+= An ECG, to look for long QT (Timothy syndrome).
+? How do amniotic bands differ from gene causes?
+= Uneven, ring marks, tips joined with a gap at the base.
+? Which gene causes an extra digit within the web?
+= HOXD13.
+? Toes 2 and 3 are webbed in a well child. Test?
+= None.
+## W
+- Long QT kills. Ask about faints.
+- Do not miss a fused skull.
+- Tight band with a swollen end: urgent surgery.
+## S
+Reach. Headlines Craniofacial Support. PIP-UK (Poland). Changing Faces.
+## R
+- [Malik 2012: types and genes](https://doi.org/10.1038/ejhg.2012.14)
+- [Cassim 2022: genetics review](https://doi.org/10.1186/s13023-022-02339-0)
+- [Zhou 2024: how common](https://doi.org/10.1186/s12884-024-06417-y)
+
+@approach-one-sided-overgrowth
+## K
+- Decide which side is wrong: is one too big, or the other too small?
+- Too small with short stature and a big forehead: Silver-Russell syndrome.
+- Isolated one-sided overgrowth can be the only sign of Beckwith-Wiedemann spectrum.
+- In a UK series, 16% of 94 patients had a Beckwith-Wiedemann change, but only 3 of 48 with isolated overgrowth.
+- Blood may be normal. Test affected tissue.
+- Tumour risk depends on cause. Some types need regular scans; others do not.
+- A 2025 US statement says the risk in unexplained isolated cases is probably lower than once thought.
+- Never cut or biopsy a vascular limb without a plan for clots.
+## B
+Terms have changed. “Hemihypertrophy” is now “lateralised overgrowth”: a clear difference in length, girth or both between the sides. A small difference between legs (up to about 1 cm) is common in healthy people. The cause is nearly always mosaic, which means that only some cells carry the change.
+## T
+### Who carries which risk?
+| Cause | Gene | Tumour plan |
+| Beckwith-Wiedemann | 11p15 | Regular ultrasound |
+| PIK3CA spectrum | PIK3CA | Low Wilms risk; practice varies |
+| PTEN disease | PTEN | Lifelong adult plan |
+| Proteus | AKT1 | Rare tumours; clots matter most |
+| RASA1, EPHB4, GNAQ | Vessels | None |
+| NF1 | NF1 | NF1 plan |
+### Molecular groups in 11p15
+Gain of methylation at IC1 and paternal uniparental disomy carry the highest Wilms risk. Loss at IC2 has the lowest. One-sided growth is typical of mosaic paternal disomy.
+## H
+- Seen at birth or later? Getting worse faster than the child grows?
+- Pregnancy: assisted conception, fluid, large placenta.
+- Birth weight, low glucose, big tongue, navel hernia.
+- Pain, colour change, veins, bleeding, limp.
+- Feeding and poor weight gain (Silver-Russell).
+- Lumps in the tummy, blood in urine.
+- Family: thyroid, breast or bowel cancer, large heads (PTEN).
+- Development, seizures (brain on the same side).
+## E
+| Look for | How | Suggests |
+| Leg length | Lying, hips level; blocks under short foot | Real difference |
+| Girth | Same distance from the kneecap, both sides | Muscle or fat |
+| Arms, hands | Palms together | Long side |
+| Face, tongue | Stick tongue out | Beckwith-Wiedemann |
+| Ears | Lobe creases, pits behind | Beckwith-Wiedemann |
+| Skin | Red mark, veins, raised brown streak | PIK3CA, Proteus |
+| Toes | Wide gap 1 to 2, webs, large | PIK3CA |
+| Soles | Deep brain-like folds | Proteus |
+| Head size | Plot | Large: PTEN, PIK3CA |
+| Patches | Lamp and light | NF1; McCune-Albright |
+| Height, forehead | Plot | Short: Silver-Russell |
+| Nerves | Power, reflexes, wasting | Weak small side |
+## I
+- Kidney and abdominal ultrasound at first visit in a young child.
+- MRI of a bulky limb; ultrasound with Doppler for vessels. D-dimer if there are large veins.
+- Leg X-ray for length when it affects walking.
+### Genetic tests
+- R50: isolated hemihypertrophy or isolated large tongue.
+- R49: features of Beckwith-Wiedemann. One-sided overgrowth counts as a cardinal feature.
+- R110: segmental overgrowth with vessel, skin, brain or digit signs. Send affected tissue.
+- R452: Silver-Russell features.
+- R222 for neurofibromatosis. PTEN testing if the head is large.
+### If blood is normal
+Repeat on skin or on tissue removed at surgery. A cheek swab may help, but the level can be low.
+## V
+| Picture | Think of |
+| One leg bigger, large tongue, ear creases | Beckwith-Wiedemann |
+| Port wine mark, veins, big leg | PIK3CA (Klippel-Trenaunay) |
+| Fatty trunk, wide foot, scoliosis | CLOVES (PIK3CA) |
+| Normal birth, then distorted growth | Proteus (AKT1) |
+| Large head, lipomas, penile freckles | PTEN |
+| Fast flow, warm limb, small pink marks | RASA1 or EPHB4 |
+| Small, triangular face, one side short | Silver-Russell |
+| Large limb with café-au-lait patches | NF1 |
+| Bone pain, jagged patch, early periods | McCune-Albright |
+## X
+### Sum 1: mosaic PIK3CA or AKT1
+Not inherited in practice. The recurrence chance is about that of anyone, under 1%.
+### Sum 2: mosaic paternal disomy 11p15
+Under 1% for siblings and offspring.
+### Sum 3: PTEN variant in blood
+1 in 2 for children, with cancer screening. Test parents.
+### Sum 4: tumour chance
+Suppose Wilms risk is 7% in one group and 0.2% in another. Among 100 children scanned every 3 months, 7 and fewer than 1 have a tumour to find. This is why the molecular group matters.
+## D
+- Hip dislocation or a short thigh bone.
+- Weak or stroke-affected limb: small side.
+- Lymphoedema: pits, foot first.
+- Haemangioma or deep mass.
+- Past infection, fracture or arthritis near a growth plate.
+- Curved spine tilting the pelvis.
+## N
+Beckwith-Wiedemann overgrowth usually slows, and the difference in proportion stays stable. Proteus overgrowth is relentless. None of the 48 children with isolated overgrowth in the UK series had developed a childhood tumour by last follow-up, though follow-up was incomplete.
+## M
+### Tumour checks
+- Proven Beckwith-Wiedemann: follow the schedule on that page.
+- Idiopathic, tested in blood only: opinions differ. Many units offer kidney ultrasound every 3 months to the 7th birthday. The US statement asks clinicians to weigh site, estimated risk, local practice and family wishes.
+- Teach parents to report a lump, but do not rely on it.
+### Limb
+- Shoe raise from about 1 to 2 cm if there is a limp. Timed growth plate surgery if a difference over 2 cm is predicted.
+- PIK3CA: specialist vascular and overgrowth clinic. Alpelisib has been used for severe disease; check current NHS access.
+- Clot prevention around surgery, travel and pregnancy in CLOVES, Klippel-Trenaunay and Proteus.
+## G
+- Use a drawing of a patchwork: “the change is in some cells, not all.”
+- Explain why a normal blood test does not end the search.
+- Discuss scan worry openly. Agree when scans will stop.
+- Ask about clothes, shoes and comments at school.
+## P
+A large limb, vessel lump, big kidneys, exomphalos or thick placenta may be seen on scan. Mosaic change can be missed in amniotic cells. Plan newborn glucose checks and airway if Beckwith-Wiedemann is likely.
+## Q
+? A 2-year-old has one large leg and nothing else. Which code?
+= R50.
+? Why test tissue?
+= The change is mosaic and may be absent from blood.
+? Which 11p15 group has the lowest Wilms risk?
+= Loss of methylation at IC2.
+? How do you tell Proteus from PIK3CA disease by history?
+= Proteus is mild or absent at birth, then grows fast and distorts.
+? What is the first question in any asymmetry?
+= Is the big side too big, or the small side too small?
+## W
+- Tummy lump: scan the same day.
+- Painful, swollen, purple leg with large veins: clot.
+- Do not stop at normal blood methylation.
+## S
+Beckwith-Wiedemann Support Group UK. CLOVES Syndrome Community. Proteus Syndrome Foundation UK. Child Growth Foundation. STEPS.
+## R
+- [Erwin 2025: US statement on tumour screening](https://doi.org/10.1016/j.gim.2025.101480)
+- [Radley 2021: UK series of 94](https://doi.org/10.1111/cge.13997)
+- [Griff 2020: tumour risk by syndrome](https://doi.org/10.3389/fped.2020.613260)
+
+@approach-poor-weight-gain
+## K
+- NICE calls it faltering growth. It is a pattern on a chart, not a diagnosis.
+- Most children eat too little for their needs. Few have a rare disease.
+- A careful history and examination find nearly all the rest. Blind tests rarely help.
+- Genetics matters when there is more: odd features, floppiness, delay, low glucose, large liver, infections, or loss of siblings.
+- Plot length and head size too. Weight falls first in poor intake. Head and length small from birth point to a primary cause.
+- Consider cystic fibrosis even with a normal newborn screen.
+- Do not miss a metabolic crisis in a baby who is vomiting.
+## B
+In a prospective US hospital study of 92 children, 63 grew with feeding support alone. In a clinic study, 89% of 91 children followed up had no organic disease, and laboratory tests were positive in 3%. In a classic series of 185, only 1.4% of tests helped, and every organic diagnosis had been suggested by history or examination.
+## T
+### NICE thresholds (NG75)
+| Birth weight centile | Concern if weight falls by |
+| Below 9th | 1 or more centile spaces |
+| 9th to 91st | 2 or more |
+| Above 91st | 3 or more |
+| Any | Current weight below 2nd centile |
+### Five mechanisms with genetic examples
+| Mechanism | Examples |
+| Cannot eat | Noonan group, 22q11.2, CHARGE, Prader-Willi, muscle disease |
+| Loses it (vomit, stool) | Cystic fibrosis, Shwachman-Diamond, enzyme and transport defects |
+| Cannot use it | Urea cycle, organic acid, mitochondrial, glycosylation |
+| Needs more | Heart disease, lung disease, infection, thyroid excess |
+| Cells grow less | Silver-Russell, chromosome disorders, Cornelia de Lange |
+## H
+- Birth weight, gestation, all weights plotted by you.
+- What, how much, how often, how long? Who feeds? Ask to watch a feed.
+- Choking, sweating, tiring, vomiting, stool type and number.
+- Salt craving, thirst, wet nappies (kidney tubules).
+- Infections, rash, long-lasting diarrhoea (immune).
+- Development; skills lost.
+- What happens with illness or fasting: drowsy, fast breathing?
+- Dislikes protein or fruit (urea cycle; fructose).
+- Parents’ heights, relatedness, infant deaths.
+- Mood after birth, money, food, safety. Ask without blame.
+## E
+| Look for | How | Suggests |
+| Three charts | Weight, length, head | Which fell first |
+| Fat and muscle | Inner thigh, buttocks | Wasting |
+| Fat pads | Above buttocks; nipples turned in | Glycosylation disorder |
+| Face, hands | Whole child | Syndrome |
+| Palate | Look and feel | Hidden cleft |
+| Tone | Pull to sit | Prader-Willi, muscle |
+| Heart | Murmur, liver edge, breathing | Failure |
+| Liver, spleen | From the groin up | Storage, glycogen |
+| Skin, hair | Rash, brittle hair | Zinc, Netherton, Menkes |
+| Smell, breathing | Deep, fast | Acidosis |
+| Limb length | Compare sides | Silver-Russell |
+| Carer and child | Watch together | Support needs |
+## I
+### Well child
+NICE: consider urine infection, and coeliac blood tests if gluten has been eaten. Do more only if the assessment suggests it.
+### Child with signs
+| Sign | Tests |
+| Vomiting, drowsy | Glucose, gas, ammonia, lactate, amino acids, acylcarnitines, urine organic acids |
+| Loose fatty stool | Sweat test, stool elastase |
+| Low neutrophils | Blood film, pancreas scan |
+| Thirst, acidosis | Electrolytes, urine calcium and phosphate |
+| Infections | Immunoglobulins, lymphocytes |
+| Floppy, fat pads | Transferrin isoforms |
+### Genetic tests
+- R184 for cystic fibrosis, with a sweat test. Newborn screening can miss cases.
+- R28 or R27 with malformation, delay or several systems.
+- R98 for a likely metabolic disorder; R14 if acutely unwell.
+- R452 for Silver-Russell. R48 for Prader-Willi.
+- Poor weight alone, well child: none.
+## V
+| Picture | Think of |
+| Small from birth, big forehead, one side short | Silver-Russell |
+| Floppy, weak suck, small genitals | Prader-Willi (early stage) |
+| Hungry, bulky stool, salty skin | Cystic fibrosis |
+| Low neutrophils, fatty stool, short | Shwachman-Diamond |
+| Vomits, prefers no meat, drowsy | Urea cycle disorder |
+| Heart murmur, droopy lids, tube fed | Noonan group |
+| Odd fat, squint, small cerebellum | PMM2 disorder |
+| Bright, thin, alert, vomiting, eye wobble | Brain tumour (diencephalic) |
+| Polyuria, rickets, pale hair | Cystinosis |
+| Rash round mouth and bottom | Zinc transport defect |
+## X
+### Sum 1: cystic fibrosis found
+1 in 4 for the next child. Aunts and uncles have a 1 in 2 chance of being carriers.
+### Sum 2: Silver-Russell, 11p15 loss of methylation
+Under 1%. Maternal uniparental disomy of 7: under 1% if the mother’s chromosomes are normal.
+### Sum 3: does a positive test mean disease?
+Suppose 1 in 200 of these children has a disorder, and a test finds 95% with a 2% false positive rate. Of 10,000: 50 have it and 47.5 test positive; 199 of the 9,950 others test positive too. Only about 1 in 5 positive results is true. Targeted testing raises this.
+## D
+- Small, healthy child of small parents, following a line.
+- “Catch-down” of a large newborn to the family centile by 18 months.
+- Prematurity, using corrected age.
+- Alcohol exposure before birth.
+- Neglect: may exist together with disease.
+- Reflux, cow’s milk allergy, tongue tie.
+## N
+Most children recover with support and end within the family height range. Longer hospital stays and slower gain went with organic disease in the US study. In genetic causes, feeding often improves after 1 to 3 years, but special growth charts are needed.
+## M
+- One plan, one lead person, weights not too often.
+- Dietitian, feeding therapist, health visitor. Energy-rich food before drinks.
+- Tube feeding only when there are serious concerns, a specialist team has assessed the child, and other steps have failed.
+- Treat the cause. Give an emergency plan for metabolic disease.
+- Silver-Russell: avoid pushing weight too high.
+- Noonan and 22q11.2: treat reflux, check calcium.
+## G
+- Start with: “You are not failing. Let’s work out why he is not gaining.”
+- Name what has been excluded, and what would make you test again.
+- Broad genetic tests can give uncertain results. Agree why you are doing one.
+## P
+Small size before birth with early onset: check dating, placenta flow, infection, structure and array. See the Silver-Russell page for later testing. After a metabolic death in the family, plan the first feeds and tests before delivery.
+## Q
+? How many centile spaces must a baby born on the 50th centile fall to meet the NICE threshold?
+= Two or more.
+? Which two tests does NICE suggest considering in a well child?
+= Urine infection and coeliac disease (if eating gluten).
+? A thin, cheerful baby has nystagmus. What do you fear?
+= A tumour near the hypothalamus.
+? Fat pads and inverted nipples: which test?
+= Transferrin isoforms.
+? A newborn screen was normal. Does that rule out cystic fibrosis?
+= No. Do a sweat test if the picture fits.
+## W
+- Vomiting with drowsiness: glucose and ammonia now.
+- Refeeding a very thin child can drop phosphate. Involve a specialist team.
+- Consider safeguarding early and fairly.
+## S
+Child Growth Foundation. Cystic Fibrosis Trust. Metabolic Support UK. PWSA UK. Home-Start. Unique.
+## R
+- [NICE NG75: faltering growth](https://www.nice.org.uk/guidance/ng75)
+- [Larson-Nath 2018: hospital study](https://doi.org/10.1177/0009922817698803)
+- [Larson-Nath 2016: clinic study](https://doi.org/10.1097/MPG.0000000000001099)
+- [Sills 1978: classic series](https://doi.org/10.1001/archpedi.1978.02120350031003)
+
+@approach-minor-anomalies
+## K
+- A minor anomaly is an unusual feature with no medical effect: a single palm crease, an ear pit, an extra nipple.
+- One is common. Three or more should make you look for a major one.
+- The old figure of 90% is wrong for well newborns. Larger studies found 20% and 10%.
+- Check the parents before you call anything abnormal.
+- Some small signs matter by themselves: short bent big toe, sacral pit high up, puffy feet, loose neck skin.
+- Doctors agree poorly on what counts. Measure.
+- The pattern matters more than the number.
+## B
+About 15% of newborns have a minor anomaly by a commonly used estimate, though counts vary with the list and the ancestry of the babies. In a study of 3,345 Chinese newborns, 45% had at least one. A feature found in over 4% of a population is a normal variant for that population.
+## T
+### What do three or more predict?
+| Study | Major anomaly found |
+| Marden 1964 | 90% (small number) |
+| Leppig 1987, 4,305 US babies | 19.6% |
+| Tsai 1999, 3,345 Chinese babies | 10.1% |
+| Stillborn and late loss, 2,397 | 67% with three |
+Why so different? Study groups, lists and how hard the major anomaly was looked for. This is spectrum bias, and examiners like it.
+### Why do they happen?
+Creases form at 7 to 14 weeks and show early finger movement. Hair direction reflects brain growth at 10 to 16 weeks. Ear folds need normal muscles. A small sign can therefore date a problem.
+## H
+- Pregnancy: movements, fluid, bleeding, diabetes, alcohol, valproate, other drugs.
+- Breech: this doubled the rate in the Chinese study.
+- Growth, feeding, tone, hearing.
+- Development so far.
+- Family likeness, with photographs at the same age.
+- Relatedness, losses, early deaths.
+- Ethnic background, asked to choose the right chart.
+## E
+Go from top to toe in the same order each time.
+| Area | Common minor signs | Look further for |
+| Scalp | Extra whorl, low hairline | Small head |
+| Eyes | Skin folds, slant | Spacing, coloboma |
+| Ears | Pit, tag, simple folds | Deafness, kidneys |
+| Mouth | Notched gum, bifid uvula | Hidden cleft |
+| Neck | Loose skin | Turner, Noonan |
+| Chest | Extra nipple, wide spacing | Heart |
+| Hands | Single crease, curved 5th finger | Down, alcohol |
+| Feet | Toe gap, webs 2 and 3 | SLOS, trisomy 21 |
+| Back | Dimple | Cord problem |
+| Skin | One café-au-lait patch | Six or more: NF1 |
+### Sacral dimple rules
+Low, small, midline, base seen: no scan. Within the cleft is reassuring. More than 2.5 cm from the anus, over 5 mm wide, off midline, or with hair, lump, stain or discharge: ultrasound in the first months, or MRI.
+## I
+- One or two, well baby, family feature: none.
+- Three or more: full examination, hearing screen result, low threshold for echocardiogram and kidney ultrasound, and review at 6 to 12 months.
+- With major anomaly, delay, small size or odd tone: genetic testing.
+### Genetic tests
+- R26 for a recognisable trisomy or Turner syndrome.
+- R28 for a chromosome pattern or malformation.
+- R27 for delay or several anomalies when a single gene disorder is likely. The directory excludes isolated facial difference unless clinical genetics agrees.
+## V
+| Group of small signs | Think of |
+| Slanted eyes, single crease, toe gap, floppy | Down syndrome |
+| Smooth lip groove, thin upper lip, short eye openings | Alcohol exposure |
+| Puffy feet, neck skin, wide nipples, girl | Turner syndrome |
+| Thin upper lip, small nails, fused brows | Valproate or phenytoin |
+| Fused brows, long lashes, small hands | Cornelia de Lange |
+| Finger pads, long eye openings, cup ears | Kabuki syndrome |
+| Extra nipple, wide mouth, large baby | Simpson-Golabi-Behmel |
+| Webbed toes 2 and 3, small nose, delay | Smith-Lemli-Opitz |
+| Ear pits, neck pits, deaf | Branchio-oto-renal |
+| Sparse brows on the outside, small nails | Coffin-Siris syndrome |
+## X
+### Sum 1: use the US figure
+Risk of a major anomaly in any baby is about 2 to 3%. With three or more minor signs it was 19.6%, so odds rise roughly eightfold to tenfold. Yet 4 in 5 of these babies have no major anomaly.
+### Sum 2: single palm crease and Down syndrome
+Suppose 45% of babies with Down syndrome have it and 4% of others do. Likelihood ratio = 45 / 4, about 11. If the prior is 1 in 1,000, the chance after seeing the crease is about 1 in 90. A single sign rarely makes the diagnosis.
+### Sum 3: combine two independent signs, each with a ratio of 10
+1 in 1,000 becomes about 1 in 11. This shows why patterns work.
+## D
+- Normal variant in the family or population.
+- Pressure in the womb: folded ear, turned foot, head shape. These improve.
+- Prematurity: soft flat ears, thin skin.
+- Swelling or bruising from birth.
+## N
+Minor signs do no harm. The meaning comes from what goes with them. Some become clearer with age and some fade, so a second look at 1 to 3 years is one of the best tests in clinical genetics.
+## M
+- Write what you see and the measurement, not “dysmorphic”.
+- Photograph with consent.
+- Plan one review date with a reason.
+- Remove an extra digit tag or skin tag only if wanted and simple.
+## G
+- Ask first: “Who does she look like?”
+- Avoid listing features in front of the family. Say, “I am checking whether small things fit together.”
+- If normal, close the file clearly. Parents remember words such as “low-set ears” for years.
+- Avoid “funny looking” in speech and notes.
+## P
+Soft markers on scan are the prenatal version. Most have small effects, and results from cell-free DNA change their meaning. After a loss, record small signs carefully: in 2,397 stillborn or late miscarried babies, major anomalies rose from 7% with no minor signs to 67% with three.
+## Q
+? What did Leppig find for three or more minor anomalies?
+= A 19.6% chance of a major anomaly.
+? Why was the older figure 90%?
+= Small numbers and a different study design.
+? When does a feature count as a normal variant?
+= When it is found in more than about 4% of that population.
+? A dimple lies 3 cm above the anus with a tuft of hair. Next?
+= Image the lower spine.
+? What does an absent palm crease suggest?
+= Little finger movement before about 14 weeks.
+## W
+- Short bent big toe: think of FOP before any injection or biopsy.
+- Puffy feet in a girl: check the heart and chromosomes.
+- High or hairy dimple: cord problem.
+## S
+Contact. Unique. SWAN UK (children without a diagnosis).
+## R
+- [Leppig 1987: 4,305 newborns](https://doi.org/10.1016/s0022-3476%2887%2980543-7)
+- [Tsai 1999: 3,345 newborns](https://doi.org/10.1080/08035259950170114)
+- [McPherson 2016: stillbirth and late loss](https://doi.org/10.1002/ajmg.a.37386)
+
+@approach-puffy-hands-and-feet
+## K
+- Newborn girl with puffy feet: Turner syndrome until chromosomes say otherwise.
+- Both feet from birth, with a family history: Milroy disease (FLT4).
+- Any baby with puffy feet: feel the leg pulses, scan the heart, plot the head.
+- Small head plus puffy feet: KIF11; check the retina.
+- Later onset with warts, infections or low blood counts: GATA2. This can lead to leukaemia.
+- Swelling everywhere is a different problem: heart, kidney, liver, protein loss.
+- Itchy swelling that comes and goes over hours to days: angioedema.
+## B
+Lymphoedema is swelling from failed lymph drainage. Most primary lymphoedema is thought to be genetic, but a causal variant is found in only about one third of patients. In the newborn, swelling on the back of the hands and feet is the usual picture, and it often improves in the first years.
+## T
+### Main genes
+| Gene | Condition | Extra sign |
+| FLT4 | Milroy | Birth, below knee, big veins |
+| VEGFC | Milroy-like | Birth |
+| FOXC2 | Lymphoedema-distichiasis | Extra lashes, teens |
+| GATA2 | Emberger | Deafness, low monocytes |
+| SOX18 | Sparse hair, small red vessels | Sometimes kidney |
+| GJC2 | Four-limb swelling | Arms too |
+| KIF11 | Small head | Retinal folds |
+| CCBE1, FAT4 | Hennekam | Gut loss, delay |
+| PIEZO1, EPHB4 | Fluid before birth | Hydrops, then mild |
+| PTPN11 and others | Noonan group | Heart, short |
+### Loss of X
+Puffy hands and feet with neck webbing are traces of fluid under the skin at 10 to 14 weeks.
+## H
+- Present at birth, or from what age? One limb or more?
+- Increased neck fluid, hydrops or chest fluid in pregnancy.
+- Better overnight? Pain, redness, fever (infection)?
+- Diarrhoea, weight loss, breathlessness (lymph loss inside).
+- Warts, chest infections, nosebleeds, bruising, deafness.
+- Sore eyes, removed lashes, droopy lid (FOXC2).
+- Development, sight.
+- Family swelling, clots, leukaemia, heart defects.
+- Travel to tropical areas; surgery; tight bands.
+## E
+| Look for | How | Suggests |
+| Pit | Press 10 seconds | Early or general fluid |
+| Toe pinch | Lift skin at base of 2nd toe | Cannot lift: lymphoedema |
+| Nails | Small, turned up | Long-standing, before birth |
+| Veins | Feet and legs | Large: FLT4, FOXC2 |
+| Eyelashes | Turn lids, light from side | Extra row: FOXC2 |
+| Neck, nipples, elbows | Look from the back | Turner, Noonan |
+| Pulses, blood pressure | Arm and leg | Narrow aorta |
+| Head size | Plot | Small: KIF11 |
+| Skin | Warts, red patches, pale streaks | GATA2, vessel disease |
+| Hair | Sparse | SOX18 |
+| Whole body | Face, scrotum, tummy | Protein loss |
+| Finger joints | Swollen, blue | Arthritis, chilblains |
+## I
+- Newborn girl: rapid chromosomes, echocardiogram, kidney ultrasound.
+- All: albumin, urine protein, blood count with monocytes and lymphocytes.
+- Stool alpha-1 antitrypsin if albumin or lymphocytes are low.
+- Lymph scan (lymphoscintigraphy) at a specialist centre when the diagnosis is unclear.
+- Eye check for KIF11 or FOXC2.
+### Genetic tests
+- R26 for Turner syndrome.
+- R136 for primary lymphoedema, with or without other signs. The directory names Derby and St George’s for advice.
+- R27 or R28 for a wider syndrome. R110 if it is part of overgrowth or a vessel malformation.
+- R21 for unexplained fluid before birth, after specialist review.
+## V
+| Picture | Think of |
+| Girl, neck webbing, weak leg pulses | Turner syndrome |
+| Both feet, father the same | Milroy disease |
+| Droopy lids, pulmonary stenosis, boy or girl | Noonan syndrome |
+| Small head, poor sight | KIF11 |
+| Teen swelling, double lashes | FOXC2 |
+| Teen swelling, warts, deaf | GATA2 |
+| Low albumin, diarrhoea, face swelling | Hennekam or gut lymph loss |
+| One leg, red mark, big toes | PIK3CA |
+| Puffy hands, coarse face, stiff fingers | Storage disease |
+| Hands and feet, short, high PTH, no pit | Pseudohypoparathyroidism (short bones) |
+| Painful swelling, African or Caribbean family | Sickle cell dactylitis |
+## X
+### Sum 1: Milroy disease in a parent
+1 in 2 to inherit the variant. About 85 to 90% of carriers are usually said to show swelling, so 0.5 x 0.85 gives about 43%.
+### Sum 2: Turner syndrome
+No clear rise in risk for the next pregnancy. A parent with a structural X change is an exception.
+### Sum 3: GATA2 found in a teenager
+Half are new. If a parent has it, each sibling has a 1 in 2 chance. Test before using a sibling as a bone marrow donor.
+### Sum 4: no gene found, one affected child, parents examined
+Low but uncertain, often quoted at up to 5%.
+## D
+- Heart, kidney or liver disease; poor protein intake.
+- Lipoedema: fat legs, feet spared, painful.
+- Deep vein clot: one leg, sudden, pain.
+- Hereditary angioedema: C4 low, no itch or weals.
+- Arthritis, infection, tight band or hair tied round a toe.
+- Deep fluid from pressure in breech position: gone in days.
+## N
+Turner swelling usually settles by about 2 years and may return in the teens or with oestrogen. Milroy disease stays below the knee and changes little. Life span is normal unless there is heart disease, body-wide lymph disease or GATA2 deficiency.
+## M
+- Refer to a lymphoedema service. Compression begins when the child is walking or earlier by expert plan.
+- Skin: wash, dry, moisturise; treat cracks and fungus.
+- Skin infection: antibiotics at once.
+- Wide soft shoes. Exercise and swimming help.
+- Water tablets do not help.
+- GATA2: haematology, vaccines, lung checks.
+- FOXC2 pregnancy: watch for fluid in the baby.
+## G
+- In a newborn girl, tell parents what you are testing for before the blood is taken.
+- “The drains are slow. The skin needs care for life, but she can do everything.”
+- Look at parents’ feet, lashes and nails.
+## P
+Neck fluid, foot swelling or chest fluid on scan: offer array, then exome. A baby with FOXC2, EPHB4 or PIEZO1 disease can have hydrops and later do well, so avoid firm predictions. Milroy foot swelling can be seen on a mid-pregnancy scan.
+## Q
+? A newborn girl has puffy feet and poor femoral pulses. Diagnosis?
+= Turner syndrome with a narrow aorta.
+? How do you do the toe pinch test?
+= Try to lift the skin at the base of the second toe. If you cannot, this supports lymphoedema.
+? Which gene links lymphoedema with leukaemia?
+= GATA2.
+? Which sign on the eyelid goes with FOXC2?
+= A second row of lashes.
+? In what share of primary lymphoedema is a gene found?
+= About one third.
+## W
+- Weak leg pulses in a newborn: urgent heart scan.
+- Hair or thread round a toe: remove it now.
+- Low monocytes with lymphoedema: phone haematology.
+- Hot red limb with fever: treat as infection.
+## S
+Lymphoedema Support Network. Turner Syndrome Support Society. Noonan Syndrome Association.
+## R
+- [Brouillard 2021: primary lymphoedema](https://doi.org/10.1038/s41572-021-00309-7)
+- [Sudduth 2022: genetics and care](https://doi.org/10.1089/wound.2020.1338)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

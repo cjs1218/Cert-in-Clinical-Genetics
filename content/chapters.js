@@ -5334,6 +5334,96 @@ D Raised pressure, congenital hypothyroidism, rickets, Down syndrome, achondropl
 I Thyroid, calcium, phosphate, alkaline phosphatase, vitamin D. • R104, R24, R102 or R154.
 G By cause. Cleidocranial dysplasia: 1 in 2. Zellweger spectrum: 1 in 4.
 W A bulging fontanelle in a drowsy baby is an emergency.
+
+@approach-flat-or-uneven-head-shape
+B Most flat heads are positional: up to 22% of babies at 7 weeks and about 3% at 2 years. Suture fusion is rare.
+H When first seen, sleeping side, neck turning, birth, valproate, family head surgery.
+E From above: ear and forehead position. Sutures, fontanelle, neck, thumbs, toes.
+D Positional, torticollis, craniosynostosis (Apert syndrome, Pfeiffer syndrome, Saethre-Chotzen syndrome, Muenke syndrome).
+I None if positional. • Craniofacial referral, then R99, R416 or R100.
+G Positional: no genetic risk. Muenke and TCF12: 1 in 2 to inherit, with reduced penetrance.
+W Always sleep on the back. Helmets were no better than time in a trial.
+
+@approach-scalp-defects
+B Skin missing at birth, usually on the crown. Most are small, single and isolated.
+H Lost twin, carbimazole, infection, delivery. • Parents’ scalps and feet.
+E Site, depth, hair collar, fingers, toes, marbled skin, heart, eyes.
+D Isolated, Adams-Oliver syndrome, trisomy 13, 4p deletion, epidermolysis bullosa and focal dermal hypoplasia.
+I None if small and single. • Ultrasound and MRI if midline or large. • R27, R28, R26 or R164.
+G Adams-Oliver syndrome can be dominant (NOTCH1) or recessive (DOCK6, EOGT).
+W Large midline defects can bleed from the vein below.
+
+@approach-short-fingers
+B Name the short bone. Types A3 and D are common variants; type E needs hormone and chromosome checks.
+H Family hands, height, cramps, delay, hair, periods, blood pressure.
+E Dimpled knuckles on a fist, nails, creases, thumbs, height, feet.
+D Isolated types, pseudohypoparathyroidism, trichorhinophalangeal syndrome, 2q37 deletion, Turner syndrome, Aarskog syndrome and achondroplasia.
+I Hand X-ray, calcium, parathyroid hormone. • R104, R28, R293 or R26.
+G Isolated types are mostly dominant: 1 in 2.
+W Check calcium. Check blood pressure (PDE3A).
+
+@approach-broad-thumbs
+B A broad end alone is usually a family variant. Broad thumbs and toes with delay suggest Rubinstein-Taybi syndrome.
+H Growth, feeding, delay, watering eyes, anaesthetics, family thumbs.
+E Thumb angle, big toes, extra digits, skull, nose, smile, teeth, skin lumps.
+D Type D variant, Rubinstein-Taybi syndrome, Greig syndrome, Pfeiffer syndrome, Apert syndrome and fibrodysplasia ossificans progressiva.
+I X-ray. • R27, R28, R99 or R104. • Heart, eyes, kidneys and hearing in Rubinstein-Taybi syndrome.
+G Rubinstein-Taybi syndrome: usually new, under 1% recurrence.
+W Short bent big toes: no biopsy or muscle injection.
+
+@approach-thumb-side-arm-defects
+B About 2 per 10,000 births. Three in four have other anomalies.
+H Diabetes, valproate, bruising, heart rhythm, leukaemia, family thumbs.
+E Is the thumb present? Both sides, forearm turning, skin, eyes, ears, anus, spine.
+D Fanconi anaemia, TAR syndrome, Holt-Oram syndrome, SALL4 disease, VACTERL association, Diamond-Blackfan anaemia and trisomy 18.
+I Blood count, echocardiogram, ECG, kidney scan, spine X-ray. • R260, R28, R27 or R92.
+G Holt-Oram and SALL4: 1 in 2. Fanconi and TAR: usually 1 in 4.
+W Exclude Fanconi anaemia before surgery or using a sibling donor.
+
+@approach-joined-fingers-or-toes
+B Toes 2 and 3 alone are a common variant. Which fingers are joined points to the gene.
+H Family feet and hands, faints, delay, teeth, eyes, bands.
+E Extent, bone or skin, nails, extra digit, chest muscle, skull, palate, pulse.
+D Isolated types, Apert syndrome, oculodentodigital dysplasia, Timothy syndrome, Poland sequence, Greig syndrome, Smith-Lemli-Opitz syndrome and amniotic bands.
+I X-ray before surgery. • ECG in a baby with several webs. • R23, R99, R27 or R28.
+G Isolated types: usually dominant. Apert: under 1% if parents are well.
+W Long QT with webs is dangerous.
+
+@approach-one-sided-overgrowth
+B First decide whether one side is too big or the other too small. The cause is nearly always mosaic.
+H At birth or later, speed, low glucose, big tongue, veins, pain, family cancer.
+E Length, girth, tongue, ears, skin, toes, soles, head size, height.
+D Beckwith-Wiedemann syndrome, PIK3CA overgrowth, Proteus syndrome, PTEN, NF1, McCune-Albright syndrome and Silver-Russell syndrome.
+I Kidney ultrasound. • R50, R49 or R110 on affected tissue. • R452 for a small side.
+G Mosaic changes: under 1%.
+W Tumour checks depend on the cause. Normal blood does not end the search.
+
+@approach-poor-weight-gain
+B Most children need more food, not more tests. History and examination find most of the rest.
+H Plot all growth. Feeds, vomiting, stool, infections, illness effects, skills.
+E Wasting, fat pads, face, palate, tone, heart, liver, skin, limb length.
+D Low intake, cystic fibrosis, heart disease, Silver-Russell syndrome, Prader-Willi syndrome, Noonan syndrome, urea cycle disorders and Shwachman-Diamond syndrome.
+I Consider urine and coeliac tests if well. • R184, R28, R27, R98 or R452 with signs.
+G By cause.
+W Vomiting and drowsy: glucose and ammonia now.
+
+@approach-minor-anomalies
+B One is common. With three or more, 10 to 20% of newborns had a major anomaly in large studies, not 90%.
+H Pregnancy, drugs, movements, growth, development, family likeness.
+E Same order each time, measured, with the parents.
+D Family variant, Down syndrome, Turner syndrome, alcohol exposure, Cornelia de Lange syndrome, Kabuki syndrome and Smith-Lemli-Opitz syndrome.
+I None for one or two in a well baby. • Heart and kidney scans for three or more. • R26, R28 or R27 for a pattern.
+G By cause. None for a family variant.
+W Short bent big toe, puffy feet and a hairy dimple matter by themselves.
+
+@approach-puffy-hands-and-feet
+B In a newborn girl, think of Turner syndrome first. A gene is found in about one third of primary lymphoedema.
+H Age at start, neck fluid, infections, warts, diarrhoea, deafness, family.
+E Toe pinch, leg pulses, lashes, neck, head size, veins, nails.
+D Turner syndrome, Milroy disease, Noonan syndrome, FOXC2, GATA2 deficiency, KIF11, Hennekam syndrome and low albumin.
+I Chromosomes, echocardiogram, albumin, blood count. • R26, R136 or R27.
+G Milroy disease: 1 in 2 to inherit; most show swelling.
+W GATA2 deficiency can lead to leukaemia.
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [id, ...rows] = x.trim().split('\n').filter(Boolean), b = BOOK.find(e => e.id === id.slice(1));
   if (!b) throw Error('No reference entry ' + id);
