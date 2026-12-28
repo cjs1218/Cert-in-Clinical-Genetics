@@ -273,8 +273,8 @@ H Breast cancer in close relatives, because it alters advice more than the gene 
 E Not usually needed.
 I R208. • Check the exact variant: CHEK2 p.Ile157Thr and many missense changes carry little added risk. • CanRisk with full family history, hormones and density where available.
 D Polygenic familial breast cancer and high-risk genes.
-N Truncating variants raise breast cancer risk about two to two and a half times, giving a lifetime risk of roughly 20 to 30%. CHEK2 cancers are mostly oestrogen receptor positive. Prostate risk is modestly raised in both. ATM also raises pancreatic risk about fourfold, with one lifetime estimate of 5 to 14%. ATM c.7271T>G gives a breast cancer risk of about 50%, with a wide range.
-M Screening by personal risk. Moderate (17 to 29%): mammography yearly 40 to 49. High (30% or more): yearly 40 to 59. • Very high risk programme from 30 if the 10-year risk meets the threshold (8% at 30 to 39, 12% at 40 to 49). • Direct entry from 30 for ATM c.7271T>G and for two CHEK2 variants. • Discuss mastectomy only if lifetime risk is 30% or more. • PSA can be considered from 50.
+N Truncating variants raise breast cancer risk about two to two and a half times. UKCGG gives a lifetime risk of 20 to 50% for CHEK2, depending on family history, and says that the ATM figure is not well defined. CHEK2 cancers are mostly oestrogen receptor positive. Prostate risk is modestly raised in both. ATM also raises pancreatic risk about four to six times, with one estimate of 9.5% by 80. ATM c.7271T>G gives a breast cancer risk of about 50%, with a wide range.
+M Screening by personal risk. Moderate (17 to 29%): mammography yearly 40 to 49. High (30% or more): yearly 40 to 59. • Very high risk programme from 30 if the 10-year risk meets the threshold (8% at 25 to 39, 12% at 40 to 49). • Direct entry from 30 for ATM c.7271T>G and for two CHEK2 variants. • Discuss mastectomy only if lifetime risk is 30% or more. • PSA can be considered from 50.
 G Autosomal dominant, 1 in 2, with low to moderate penetrance. A relative without the variant is not a true negative: she may still have raised risk from family history. Two ATM variants cause ataxia-telangiectasia, so discuss partner testing when relevant.
 P PGT is not usually offered for moderate-risk variants. For ataxia-telangiectasia it is.
 S Breast Cancer Now, A-T Society.
@@ -285,7 +285,7 @@ H Ovarian cancer histology, breast cancer, and Fanconi anaemia in relatives.
 E Not usually needed.
 I R207 (all three genes) or R208 (RAD51C and RAD51D). • CanRisk gives ovarian and breast estimates.
 D BRCA1, BRCA2, PALB2 and Lynch syndrome.
-N Ovarian cancer risk to 80 is about 10 to 13% for RAD51C and RAD51D, and about 6% for BRIP1. Risk before 50 is low. Breast cancer risk is about 20% for RAD51C and RAD51D, more with family history. BRIP1 does not clearly raise breast risk.
+N Ovarian cancer risk to 80 is about 10 to 13% for RAD51C and RAD51D, and about 5 to 15% for BRIP1 (5.8% in one study). Risk before 50 is low. Breast cancer risk is about 20% for RAD51C and RAD51D, more with family history. BRIP1 does not clearly raise breast risk.
 M Consider salpingo-oophorectomy from 50 if lifetime ovarian risk is 5% or more (RAD51C, RAD51D), and at 50 for BRIP1. Earlier surgery needs an individual assessment. • Breast screening by CanRisk for RAD51C and RAD51D, and by family history only for BRIP1. • No ovarian screening.
 G Autosomal dominant, 1 in 2, with moderate penetrance. Two RAD51C or BRIP1 variants cause Fanconi anaemia. A clear predictive result does not remove risk from other family history.
 P Consider partner testing if Fanconi anaemia is a realistic concern.
@@ -321,9 +321,9 @@ H Rectal bleeding, change in habit, and age at colectomy or death in relatives. 
 E Skull and jaw osteomas, epidermoid cysts (especially before puberty), abdominal wall masses, and teeth. • CHRPE on ophthalmic examination: four or more, or in both eyes, is suggestive.
 I Colonoscopy with polyp count and histology. • R211 panel, or R414 in children with signs outside the bowel. • Test blood and polyps if mosaicism is likely.
 D MUTYH, NTHL1, POLE, POLD1, GREM1 and MSH3 polyposis, serrated polyposis, and constitutional MMR deficiency.
-N Classic FAP: hundreds to thousands of adenomas from the early teens, with cancer by 40 to 50 in nearly all if untreated. Attenuated FAP: under 100 adenomas and cancer about 15 years later. After colectomy, duodenal cancer (about 5%) and desmoids (10 to 25%) are the main threats.
+N Classic FAP: hundreds to thousands of adenomas from the early teens, with cancer by 40 to 50 in nearly all if untreated. Attenuated FAP: under 100 adenomas and cancer about 15 years later. After colectomy, duodenal cancer (5 to 10%) and desmoids (about 15%) are the main threats.
 M Colonoscopy from 12 to 14 every 1 to 3 years. • Colectomy timed by polyp burden, symptoms, school and family plans. • Rectum or pouch endoscopy every 6 to 12 months after surgery. • Upper GI endoscopy from 25, spaced by Spigelman stage. • Avoid unneeded abdominal surgery because of desmoids. • No routine liver or thyroid screening in UK guidance.
-G Autosomal dominant, 1 in 2, with near complete penetrance. De novo variants cause 20 to 25%, and up to a fifth of these are mosaic. Offer testing at 12 to 14, earlier if symptoms or anxiety justify it.
+G Autosomal dominant, 1 in 2, with near complete penetrance. De novo variants cause 20 to 25%, and up to a fifth of these are mosaic. Offer testing at 10 to 12, before colonoscopy starts.
 P Prenatal testing and PGT are available. Pregnancy and surgery may stimulate desmoids. Pouch surgery can lower fertility in women.
 S FAP Gene Support Group, Polyposis Registry at St Mark’s Hospital.
 
@@ -489,9 +489,9 @@ H Histology of every gastric cancer (diffuse or intestinal), lobular breast canc
 E Lips and palate. Otherwise normal.
 I R215. • Expert pathology. • Endoscopy with the Cambridge protocol: many random and targeted biopsies in a specialist centre.
 D Sporadic gastric cancer, H. pylori disease, GAPPS, Lynch syndrome and Li-Fraumeni syndrome.
-N Risk estimates have fallen. A 2024 JAMA study of 213 families gave a lifetime risk of advanced gastric cancer of 10% in men and 7% in women, rising to about 38% with three affected first-degree relatives. Other recent studies gave 30 to 40%, and older studies of severe families up to 70%. Breast cancer risk in women was 37% in the 2024 study, with a reported range of 23 to 68%. Tiny early cancer foci are found in most removed stomachs, but not all would progress.
-M Total gastrectomy is recommended between 20 and 30 in confirmed families, after careful preparation. • Yearly specialist endoscopy for those who defer. • Breast MRI in the very high risk programme from 30; mastectomy can be considered. • Treat H. pylori. • After gastrectomy: lifelong B12, dietitian and bone care.
-G Autosomal dominant, 1 in 2. Predictive testing from 16 to 18. Interpret CDH1 missense variants cautiously. A variant found by chance on a breast panel needs different counselling from one in a classic family.
+N Risk estimates have fallen. A 2024 JAMA study of 213 families gave a lifetime risk of advanced gastric cancer of 10% in men and 7% in women, rising to about 38% with three affected first-degree relatives. Other recent studies gave 30 to 40%, and older studies of severe families up to 70%. Breast cancer risk in women was 37% in the 2024 study, and is 42 to 55% in UKCGG guidance. Tiny early cancer foci are found in most removed stomachs, but not all would progress.
+M Total gastrectomy is recommended between 20 and 30 in confirmed families, after careful preparation. Be cautious if the variant was found by chance or with lobular breast cancer only. • Yearly specialist endoscopy for those who defer. • Breast MRI in the very high risk programme from 30; mastectomy can be considered. • Treat H. pylori. • After gastrectomy: lifelong B12, dietitian and bone care.
+G Autosomal dominant, 1 in 2. Predictive testing is usually offered in adulthood. Interpret CDH1 missense variants cautiously. A variant found by chance on a breast panel needs different counselling from one in a classic family.
 P Women can have healthy pregnancies after gastrectomy with nutrition support. PGT may be considered.
 S No Stomach For Cancer, OG Cancer support groups.
 

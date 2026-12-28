@@ -635,13 +635,14 @@ The site of the germline variant influences the second hit. Tumours select a lev
 CHRPE is usual with variants in the middle of the gene, from about codon 460 to 1440, and absent at the ends. Variation within a family is wide, so genotype guides planning but does not replace colonoscopy.
 ## X
 | Complication | Lifetime risk |
-| Colorectal cancer, untreated classic FAP | Close to 100%; 87% by 45 [@GeneReviews] |
+| Colorectal cancer, untreated classic FAP | Close to 100%; 7% by 21; average age 39 [@UKCGG APC]. 87% by 45 [@GeneReviews] |
+| Colorectal cancer under surveillance | 3 to 10% [@UKCGG APC] |
 | Duodenal cancer | 5 to 10% without surveillance [@UKCGG APC]; about 5% in the 2019 UK guideline [@Monahan 2020]; adenomas in 50 to 90% [@GeneReviews]. In a Nordic and Dutch study, 90% had adenomas by 70 and 4.5% had cancer by 57 [@Bülow 2004] |
-| Desmoid | About 15% [@UKCGG APC][@Monahan 2020]; 12% in a meta-analysis of 4,625 patients, with 80% of them by 40 [@Sinha 2011] |
-| Papillary thyroid cancer | 1 to 12%, mostly women, often cribriform-morular [@GeneReviews] |
-| Hepatoblastoma | About 2%, mostly from 1 to 4 years [@Zaffaroni 2024] |
+| Desmoid | About 15%, of which 70% are intra-abdominal. More likely with a variant 3′ to codon 1399 or a family history [@UKCGG APC]; 12% in a meta-analysis of 4,625 patients, with 80% of them by 40 [@Sinha 2011] |
+| Papillary thyroid cancer | 2 to 12%, often cribriform-morular [@UKCGG APC]; mostly women |
+| Hepatoblastoma | Under 2%, before age 3 [@UKCGG APC]; the European guideline says mostly from 1 to 4 years [@Zaffaroni 2024] |
 | Brain tumour, usually medulloblastoma | About 1% [@GeneReviews] |
-| Gastric cancer | Low in Western groups, higher in East Asia and in GAPPS |
+| Gastric cancer | About 2% in Western groups, but increasing; much higher in Japan. Fundic gland polyps affect about 50% [@UKCGG APC] |
 ## D
 | Condition | Clue |
 | MUTYH polyposis | Recessive, 10 to 100s of adenomas, no affected parents |
@@ -671,12 +672,12 @@ Upper endoscopy from 25. The Spigelman score sets the interval.
 | Dysplasia | Low grade | – | High grade |
 Stage I is 1 to 4 points, II is 5 to 6, III is 7 to 8 and IV is 9 to 12. In one prospective study, 4 of 11 people with stage IV disease (36%) developed cancer within 10 years, against 2% with stage II or III, so surgery is discussed [@Groves 2002]. The score does not capture ampullary disease well.
 ### Elsewhere
-- Desmoids: watch first. Use drug treatment for growth, and avoid surgery for mesenteric disease where possible.
+- Desmoids: manage in, or with, a centre in the Rare Disease Collaborative Network for Inherited Polyposes. Watch first. Use drug treatment for growth, and avoid surgery for mesenteric disease where possible.
 - UK guidance does not advise routine thyroid or liver screening. Other European and US guidance differs: some advise thyroid ultrasound, and some offer liver ultrasound and AFP in early childhood.
 - NSAIDs reduce adenomas but do not replace surgery or surveillance.
 ## G
 - Autosomal dominant, 1 in 2, with near full penetrance in classic disease.
-- Predictive testing is usually offered at 12 to 14, just before colonoscopy starts. Involve the young person in the decision.
+- Predictive testing is usually done at 10 to 12, just before colonoscopy starts at 12 to 14 [@UKCGG APC]. Involve the young person in the decision.
 - Parents clear and no variant in blood: the risk to brothers and sisters is about 1%, from gonadal mosaicism.
 - A mosaic parent can have a child with full classic disease. The child has the variant in every cell.
 ## P
@@ -700,7 +701,6 @@ PGT-M and prenatal testing are available. Pouch surgery can reduce fertility in 
 FAP Gene Support Group, Polyposis Registry at St Mark’s Hospital, Colorectal cancer UK.
 ## R
 - [GeneReviews: APC-associated polyposis](https://www.ncbi.nlm.nih.gov/books/NBK1345/)
-- [UKCGG guidelines](https://www.ukcgg.org/)
 - [GeNotes: familial adenomatous polyposis](https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/familial-adenomatous-polyposis/)
 - [Groves 2002: duodenal cancer over 10 years](https://doi.org/10.1136/gut.50.5.636)
 - [Bülow 2004: duodenal adenomas in FAP](https://doi.org/10.1136/gut.2003.027771)
@@ -2469,7 +2469,9 @@ ATM is a kinase that senses double-strand breaks. It phosphorylates many targets
 | ATM c.7271T>G | High breast risk, similar to BRCA2 in some studies |
 | CHEK2 c.1100del | The standard moderate-risk founder variant |
 | CHEK2 c.470T>C (p.Ile157Thr) | Common, with very low added risk; not acted on by itself |
-| Other CHEK2 missense variants | Often low or uncertain risk |
+| CHEK2 c.1283C>T (p.Ser428Phe) | Low added risk; not acted on by itself [@UKCGG CHEK2] |
+| CHEK2 c.349A>G (p.Arg117Gly) | Missense, but with a risk similar to truncating variants [@UKCGG CHEK2] |
+| Other CHEK2 missense variants | Most have a relative risk under 2; not acted on by themselves [@UKCGG CHEK2] |
 CHEK2 has several pseudogenes for its later exons. These can cause false results, so laboratories need a specific method.
 ## H
 - Breast cancer in first and second-degree relatives, with ages.
@@ -2490,11 +2492,12 @@ Not usually needed for carriers. In a child with suspected ataxia-telangiectasia
 - Tumours in both groups are mostly oestrogen receptor positive. Triple negative cancer makes another gene more likely.
 ## X
 | Cancer | ATM | CHEK2 truncating |
-| Female breast | 21 to 24% by 80 [@UKCGG ATM]. Newer French family data gave 40% (31 to 51) by 80 in French families [@Jiao 2026]. c.7271T>G: 52% by 70 (28 to 80) [@Bernstein 2006] | About 20 to 50% by 80, depending on family history [@UKCGG CHEK2]. Average for c.1100del about 23%, against 11% in the population [@Schmidt 2016] |
-| Breast, odds ratio [@Breast Cancer] | 2.10 (1.71 to 2.57) | 2.54 (2.21 to 2.91) |
+| Female breast | UKCGG says lifetime risk is not well defined [@UKCGG ATM]. French family data gave 40% (31 to 51) by 80 [@Jiao 2026]. c.7271T>G: 52% by 70 (28 to 80) [@Bernstein 2006] | About 20 to 50% by 80, depending on family history [@UKCGG CHEK2]. Average for c.1100del about 23%, against 11% in the population [@Schmidt 2016] |
+| Breast, odds ratio, pooled studies [@Rowlands 2024] | 2.16 (1.93 to 2.41); c.7271T>G 3.76 (2.76 to 5.21) [@UKCGG ATM] | 2.40 (2.21 to 2.62); c.1100del 2.54 (2.21 to 2.91) [@Breast Cancer]; c.349A>G 2.69 (1.46 to 4.94) [@UKCGG CHEK2] |
+| Second breast cancer within 10 years [@Yadav 2023] | No clear increase | 13% if premenopausal, 4% if postmenopausal |
 | Pancreas | 9.5% by 80 (5.0 to 14.0), 6.5 times the risk of non-carriers [@UKCGG ATM][@Hsu 2021]; 8.1% in women and 5.1% in men in French families [@Jiao 2026] | No clear increase |
 | Prostate | Studies conflict: raised about 2.6 to 4.4 times in some, often aggressive [@UKCGG ATM], but not in the 2026 French family study [@Jiao 2026] | Raised: OR 3.29 for c.1100del [@UKCGG CHEK2]; 1.6 times in a Danish population study [@Hanson 2023] |
-| Male breast | Slightly raised [@UKCGG ATM] | Raised about 3 times (OR 3.13, 1.94 to 5.07) [@Hanson 2023]; up to 1% [@UKCGG CHEK2] |
+| Male breast | Not listed by UKCGG | Raised about 3 times (OR 3.13, 1.94 to 5.07) [@Hanson 2023]; up to 1% [@UKCGG CHEK2] |
 | Ovary | Little or no increase | No clear increase |
 | Bowel | No clear increase | Studies conflict |
 A CHEK2 carrier with two affected first-degree relatives may reach the high-risk group. A carrier with no family history may stay in the moderate or near-population group.
@@ -2512,7 +2515,8 @@ Most carriers never develop breast cancer. Incidence rises through the 40s and 5
 | CanRisk result | Screening |
 | Moderate: lifetime 17 to 29% [@NICE CG164] | Yearly mammography from 40 to 49, then the national programme |
 | High: lifetime 30% or more [@NICE CG164] | Yearly mammography from 40 to 59 |
-| 10-year risk at least 8% at 30 to 39, or 12% at 40 to 49 [@UKCGG CHEK2] | Very high risk programme with MRI, from 30 or 40 |
+| 10-year risk at least 8% at 25 to 29 or 30 to 39, or 12% at 40 to 49 [@UKCGG CHEK2] | Very high risk programme: yearly MRI from 30 and mammography from 40 |
+| Other missense variants (including CHEK2 p.Ile157Thr and p.Ser428Phe) | By family history only. Predictive testing is not generally indicated [@UKCGG CHEK2] |
 | ATM c.7271T>G, or two CHEK2 variants | Very high risk programme from 30, no score needed |
 - Mothers of children with ataxia-telangiectasia should have at least moderate-risk screening.
 - Discuss risk-reducing mastectomy only if lifetime risk is 30% or more, after full counselling [@UKCGG CHEK2].
@@ -2520,8 +2524,8 @@ Most carriers never develop breast cancer. Incidence rises through the 40s and 5
 ### Radiotherapy
 ATM carriers can have standard breast radiotherapy when it is needed. People with ataxia-telangiectasia are highly sensitive and must not have usual doses.
 ### Other sites
-- Pancreas: EUROPAC if there is a family history.
-- Prostate: PSA can be considered from 50.
+- Pancreas (ATM): surveillance only in a research study such as EUROPAC [@UKCGG ATM].
+- Prostate: yearly PSA can be considered from 50, or earlier with a significant family history [@UKCGG CHEK2]. There is no formal programme.
 - Bowel: by family history only.
 - Cancer treatment: international CHEK2 guidance (2023) recommends no targeted treatment on the basis of the variant alone.
 - No ovarian surgery on the basis of these genes alone.
@@ -2530,7 +2534,7 @@ ATM carriers can have standard breast radiotherapy when it is needed. People wit
 - Offer predictive testing with a clear explanation of limits. Relatives who test negative still need a family history risk assessment.
 - Avoid language such as “the breast cancer gene”. Use personal figures.
 ### Ataxia-telangiectasia risk
-An ATM carrier’s unrelated partner has about a 1 in 300 chance of being a carrier (between the two figures above). Risk to a child = 1/300 × 1/4 = 1 in 1,200. Discuss partner testing if they are related, share a founder background, or want it. Results can include uncertain variants, which may cause worry in pregnancy.
+UKCGG uses a carrier frequency of about 1 in 200 for an ATM carrier’s unrelated partner. Risk to a child = 1/200 × 1/4 = 1 in 800. Partner testing is not routinely offered, but offer it if the couple are related [@UKCGG ATM]. Results can include uncertain variants, which may cause worry in pregnancy.
 ### Two CHEK2 variants
 This is not a childhood syndrome. Adults have a high breast cancer risk and need individual advice.
 ## P
@@ -2554,6 +2558,8 @@ This is not a childhood syndrome. Adults have a high breast cancer risk and need
 ## S
 Breast Cancer Now, A-T Society.
 ## R
+- [Yadav 2023: second breast cancers in carriers](https://doi.org/10.1200/JCO.22.01239)
+- [Rowlands 2024: breast cancer genes, meta-analysis](https://doi.org/10.1016/j.annonc.2024.07.244)
 - [UKCGG ATM guideline, 2025](https://www.ukcgg.org/media/12728/ukcgg_atm_guideline_version-1_feb-2025.pdf)
 - [UKCGG CHEK2 guideline, 2025](https://www.ukcgg.org/media/12726/ukcgg_chek2_guideline_version-2_feb-2025.pdf)
 - [Breast Cancer Association Consortium 2021: risk genes in 113,000 women](https://doi.org/10.1056/NEJMoa1913948)
@@ -11117,7 +11123,7 @@ Colorectal cancer UK, The Polyposis Registry at St Mark’s.
 - Cancer risk is raised, but newer corrected figures are lower than the classic ones.
 - Look for precocious puberty and large testes in boys.
 ## B
-Prevalence estimates vary widely: 1 in 8,300 to 1 in 29,000 in the UK guideline [@Monahan 2020], and 1 in 50,000 to 200,000 in other sources [@?]. About a quarter are new in the family [@?]. It affects all ancestries and both sexes equally.
+The prevalence is estimated at 1 in 8,300 to 1 in 29,000 in the UK guideline [@Monahan 2020]. About a quarter are new in the family [@?]. It affects all ancestries and both sexes equally.
 ## T
 ### The master switch for energy
 STK11 makes LKB1, an enzyme that turns on AMPK when a cell lacks energy. This calms mTOR and holds cell shape. Loss lets glands and smooth muscle grow together into branching polyps.
@@ -11162,12 +11168,13 @@ Some studies link truncating variants to earlier polyps and more surgery than mi
 ### Cancer figures, old and new
 | Source | Result |
 | Pooled families, 419 people (Hearle 2006) | Any cancer by 70: 85%. Stomach, bowel or pancreas by 60: 33%. Breast in women by 60: 31% |
+| Same pooled families: gastrointestinal cancer by age | 1% by 30, 9% by 40, 15% by 50, 33% by 60 and 57% by 70, likely overestimates [@Monahan 2020] |
 | French network 2026, 161 people [@Rémond 2026], corrected for how families were found | By 70: 18% in men, 37% in women |
 The French study found breast, lung and cervical cancer most often. The small bowel had the highest relative risk. Pancreatic risk was raised about 12-fold at 50, much lower than earlier reports [@Rémond 2026]. Lung cancer was unexpectedly high. Small numbers mean wide uncertainty, and a correction to the paper was issued in July 2026, so check it before you quote exact figures.
 ### Other figures
 | Outcome | Chance, about |
 | Intussusception by 20 | 50% [@van Lier 2011]; 50 to 68% in childhood in the UK guideline [@Monahan 2020] |
-| Laparotomy by 18, without surveillance | 30% [@?] |
+| Surgery for intussusception before 10 | 15 to 30% [@Monahan 2020] |
 | Ovarian sex cord tumour | Many women, small and benign |
 ### Inheritance
 Child 1 in 2. If a parent has no signs and no variant, sibling risk is about 1% or less [@?].
@@ -11184,6 +11191,7 @@ Child 1 in 2. If a parent has no signs and no variant, sibling risk is about 1% 
 Spots appear by 1 to 5 years and fade after puberty, save inside the mouth. Polyps cause pain and bleeding from about 10. In adults, cancer becomes the main concern, mostly after 30. Women have excess risk at young ages, from breast and gynaecological cancer.
 ## M
 ### Surveillance
+UKCGG has no one-page STK11 guideline. The bowel plan below is from the 2020 BSG, ACPGBI and UKCGG guideline [@Monahan 2020].
 | Site | Plan |
 | Stomach, small and large bowel | From 8. If polyps: every 3 years. If clear: again at 18, then every 3 years. Earlier with symptoms |
 | Breast | Yearly MRI in the NHS very high risk programme from 30, then by programme rules |
@@ -11890,7 +11898,7 @@ Nerve Tumours UK, NF2 BioSolutions UK, RNID.
 - Use CanRisk, because family history changes the estimate.
 - Ovarian screening is not recommended.
 ## B
-Each gene explains well under 1% of ovarian cancer on its own, and together they explain about 2%: RAD51C 0.6%, RAD51D 0.5% and BRIP1 0.9% in a US series [@Hanson 2023]. About 1 in 2,000 women without breast cancer carried a truncating variant in RAD51C, 1 in 2,000 in RAD51D, and 1 in 680 in BRIP1 [@Breast Cancer].
+BRIP1-related ovarian cancer is mostly diagnosed after 50, at an average of about 63 to 65 [@UKCGG BRIP1]. Each gene explains well under 1% of ovarian cancer on its own, and together they explain about 2%: RAD51C 0.6%, RAD51D 0.5% and BRIP1 0.9% in a US series [@Hanson 2023]. About 1 in 2,000 women without breast cancer carried a truncating variant in RAD51C, 1 in 2,000 in RAD51D, and 1 in 680 in BRIP1 [@Breast Cancer].
 ## T
 ### Repairing broken DNA
 Homologous recombination mends double-strand breaks without errors. BRCA2 loads RAD51 onto broken DNA. RAD51C and RAD51D are helper proteins that steady the RAD51 thread. BRIP1 is a helicase that binds BRCA1 and unwinds DNA at crosslinks.
@@ -12002,7 +12010,7 @@ Ovacome, Target Ovarian Cancer, The Eve Appeal.
 - [NICE NG241: ovarian cancer risk](https://www.nice.org.uk/guidance/ng241)
 - [UKCGG RAD51C guideline, 2022](https://www.ukcgg.org/media/12647/ukcgg_rad51c_guideline_v1_13122022.pdf)
 - [UKCGG RAD51D guideline, 2022](https://www.ukcgg.org/media/12648/ukcgg_rad51d_guideline_v1_13122022.pdf)
-- [UKCGG BRIP1 guideline, 2023](https://www.ukcgg.org/media/12630/ukcgg_brip1_guideline_v2_31032023.pdf)
+- [UKCGG BRIP1 guideline, version 2, May 2025](https://www.ukcgg.org/media/12630/ukcgg_brip1_guideline_v2_31032023.pdf)
 ## F
 2026-12-28
 @hereditary-diffuse-gastric-cancer
@@ -12065,7 +12073,7 @@ A 2026 review pooled 967 carriers from 21 studies. Of removed stomachs, 79% had 
 ### Endoscopy results
 | Study | Result |
 | Paris 2026, 20 people, mean 5 years [@Benusiglio 2026] | Six had pT1a foci. None developed deeper cancer |
-| Boston 2026, 40 under endoscopy [@?] | Two deeper cancers found at a treatable stage. No deaths |
+| Boston 2026, 40 under endoscopy [@Li 2026] | Two deeper cancers, both in the 20 people followed for 3 years or more (median 5.1), found at a treatable stage. No deaths from gastric cancer |
 | US national study 2025, 104 aged 39 or younger [@Gallanis 2025] | No advanced cancer at a median of 2.5 years |
 Numbers are small, and follow-up is short.
 ## D
@@ -12082,19 +12090,21 @@ Early foci can be present in the teens and lie still for many years. Average age
 ### Stomach
 | Option | Points |
 | Gastrectomy | International guidelines still recommend considering it for CDH1 carriers in families with gastric cancer, usually between 20 and 30 |
+| Variant found by chance, or lobular breast cancer only | Caution about gastrectomy, as gastric risk is lower [@UKCGG CDH1] |
 | Yearly expert endoscopy | For those who defer or decline, have CTNNA1, or have no family gastric cancer |
-| pT1a on biopsy | No longer an automatic reason for surgery, in some expert centres. Discuss at a specialist MDT |
+| pT1a on biopsy | UKCGG (2024) recommends gastrectomy if a biopsy is positive [@UKCGG CDH1]. Some expert centres no longer treat pT1a as an automatic reason for surgery. Discuss at a specialist MDT |
 | Deeper cancer or a worrying lesion | Prompt surgery |
+Gastrectomy and surveillance are not usually advised over 70. Eradicate H. pylori if found [@UKCGG CDH1].
 The share of carriers who had surgery fell from 83% to 68% over 25 years in pooled studies, although the trend was not statistically clear [@Corso 2026].
 ### Life after gastrectomy
 Weight loss of 15 to 20% [@?], small frequent meals, dumping (faintness after sugar), reflux, fatigue, lifelong B12, iron, calcium and vitamin D. Death from planned surgery is under 1% in a young, healthy adult with an experienced surgeon [@GeneReviews]. Some regret or depression follows: arrange dietitian and psychology support before and after.
 ### Breast
-Yearly MRI through the NHS very high risk programme from 30, then by programme rules. Discuss risk-reducing mastectomy.
+Yearly MRI through the NHS very high risk programme from 30 to 50, with yearly mammography from 40. Mastectomy can be considered, but not usually under 30 or after 60. Preventive drugs can be offered, but absorption may be reduced after gastrectomy [@UKCGG CDH1].
 ### Bowel
 No routine extra screening.
 ## G
 - Autosomal dominant, 1 in 2, with incomplete penetrance.
-- Predictive testing from about 16 to 18, with time and a joint clinic. Do not rush.
+- Predictive testing is usually offered in adulthood [@UKCGG CDH1]; the 2020 international guideline allows it from the age of consent, 16 to 18 [@Blair 2020]. Allow time and a joint clinic. Do not rush.
 - Say where your risk figure comes from and which families it describes.
 - A person found on a breast panel with no gastric cancer in the family should hear lower, less certain figures.
 - Offer contact with someone who chose surgery and someone who chose endoscopy.
@@ -12122,6 +12132,7 @@ No routine extra screening.
 ## S
 No Stomach For Cancer, OG Cancer support groups, Breast Cancer Now.
 ## R
+- [Li 2026: long-term endoscopic surveillance](https://doi.org/10.1158/1940-6207.CAPR-26-0102)
 - [UKCGG BRCA1 guideline, 2025](https://www.ukcgg.org/media/12847/ukcgg_brca1_guideline_v2pt2-2025.pdf)
 - [Corso 2026: gastrectomy over 25 years](https://doi.org/10.1136/jmg-2026-111804)
 - [Benusiglio 2026: endoscopic surveillance](https://doi.org/10.1136/jmg-2025-111222)
