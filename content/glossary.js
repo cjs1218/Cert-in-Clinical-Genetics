@@ -870,6 +870,14 @@ lambda sign = a wedge of placenta between twin sacs on a scan, showing two place
 T sign = a thin membrane meeting the placenta at a right angle, showing one shared placenta.
 intervillositis = immune cells filling the space around placental villi, which can cause repeated loss.
 aplastic crisis = a sudden stop in red cell production, often from parvovirus in people with sickle cell disease.
+INI1; BAF47 = the protein made by SMARCB1. Its loss on a tumour stain supports a rhabdoid tumour.
+BAF complex = a set of proteins that opens packed DNA so that genes can be read.
+rhabdoid tumour = a very aggressive tumour of infants that has lost SMARCB1 or SMARCA4.
+rhabdomyosarcoma = a cancer that resembles young muscle, mostly in children.
+chordoma = a rare tumour of the skull base or spine from leftover early spinal tissue.
+medulloblastoma = a cancer of the cerebellum, mostly in children.
+paired sequencing = reading the DNA of tumour and blood together, to tell inherited from acquired changes.
+PSA = prostate specific antigen, a blood protein that rises with prostate cancer and with harmless enlargement.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

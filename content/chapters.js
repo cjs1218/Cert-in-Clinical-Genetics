@@ -5811,6 +5811,54 @@ D Haemoglobin Barts, rhesus antibodies, bleed into the mother, trisomy, RASopath
 I IgG and IgM. • Repeat at one month if both are negative. • Compare with booking blood. • Serial scans for 12 weeks.
 G Infected before 20 weeks: about 7 to 9% extra loss. No rise in the next pregnancy.
 W Hydrops needs same-day referral. Transfusion raises survival from about 5% to 55%.
+
+@approach-family-history-of-prostate-cancer
+B About 1 in 8 men, and 1 in 4 Black men, have prostate cancer. Most family clusters are polygenic. BRCA2 is the key gene.
+H Number, age and side of affected relatives; breast, ovarian, pancreatic, bowel and womb cancer; Jewish, Whalsay or Black ancestry.
+E Not needed for genetic risk. Symptoms need a PSA and the urgent pathway.
+D BRCA2, HOXB13, BRCA1, ATM, CHEK2, PALB2, MSH2, chance in older men.
+I R430: under 50, spread disease under 60, Jewish or Whalsay ancestry, or CanRisk over 10%. • R242 for a known variant.
+G UKCGG high risk includes a father at 50 or under, or a brother at 55 or under. National PSA screening is for BRCA2 with a family history, 45 to 61.
+W HOXB13 is not on R430. Back pain with leg weakness is an emergency.
+
+@approach-sarcoma
+B Rare and varied. A cancer gene is found in about 1 in 6 to 1 in 4 people tested.
+H Exact tumour type and age, radiotherapy, other cancers; breast, brain, adrenal and leukaemia in relatives.
+E Café-au-lait patches, bone lumps, eye loss, skin lumps, head size, limb swelling.
+D TP53, NF1, RB1, DICER1, RECQL4, WRN, SDHx, APC, POT1, KIT, TBXT.
+I Specialist pathology and paired genome. • R216 by TP53 criteria. • R457 by criteria. • R223 for SDH-lacking GIST.
+G Up to 1 in 5 TP53 variants are new, so a clear family does not rule it out. Test parents soon.
+W Think of TP53 before radiotherapy. New painful growth in NF1 needs urgent review.
+
+@approach-brain-tumours
+B About 1 in 6 children with a brain tumour, and 1 in 10 adults with glioma, have a cancer gene variant.
+H Tumour type and molecular group, radiotherapy, skin patches, relatedness, polyps, hearing, family cancers.
+E Skin, head size, palms, jaw, eyes, hearing, balance.
+D SUFU, PTCH1, ELP1, TP53, APC, SMARCB1, NF1, NF2, SMARCE1, CMMRD, VHL, POT1.
+I R456 for SHH medulloblastoma under 25 or rhabdoid tumour. • R216 choroid plexus carcinoma. • R221 for meningioma by criteria. • R225 haemangioblastoma.
+G Test siblings when it would start screening now. A variant is not always the cause in adults.
+W Gorlin and Li-Fraumeni syndromes change radiotherapy. Morning vomiting needs same-day imaging.
+
+@rhabdoid-tumour-predisposition
+B Loss of SMARCB1 or SMARCA4 stops young cells maturing. A quarter to a third of children with a rhabdoid tumour have a germline variant.
+H Age at onset, more than one tumour, sibling deaths, ovarian cancer or high calcium in young women, painful nerve lumps.
+E Head size, eyes, belly, neck and skin lumps. Nails and development for Coffin-Siris syndrome.
+I INI1 stain, then BRG1. • R456 with dosage at any age. • Test both parents and siblings.
+D Medulloblastoma, Wilms tumour, neuroblastoma, Li-Fraumeni syndrome, epithelioid sarcoma.
+N Most appear before 2. Survival is 10 to 20% in germline disease, and better if fully removed. New tumours are rare after 5.
+M Scans every 1 to 3 months to age 5 by European proposal, then yearly whole-body MRI. • SMARCA4: discuss ovary removal after family is complete.
+G Autosomal dominant, 1 in 2. Many are new. Mosaic eggs or sperm occur, so offer testing in each pregnancy.
+P CVS, amniocentesis or PGT-M for a known variant. Test and scan newborns at once.
+S Children’s Cancer and Leukaemia Group. • The Brain Tumour Charity.
+
+@approach-childhood-cancer
+B About 1 in 10 children with cancer has a predisposition gene. Over half of these have no family history.
+H Tumour type, age, second tumours, severe treatment effects, birth weight, infections, birth defects, relatedness.
+E Skin, growth, thumbs, eyes, tongue, belly, genitals, body symmetry.
+D TP53, RB1, NF1, WT1, DICER1, SMARCB1, RET, CMMRD, Beckwith-Wiedemann, RASopathy, Fanconi anaemia.
+I Paired tumour and blood genome. • R456, R457, R216, R219, R364 or R210 by picture. • R260 before chemotherapy if Fanconi anaemia is possible.
+G Test parents and siblings when it helps now. New dominant variants recur in under 1%.
+W Use skin, not blood, as the normal sample in leukaemia. Test sibling donors for the family variant.
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [id, ...rows] = x.trim().split('\n').filter(Boolean), b = BOOK.find(e => e.id === id.slice(1));
   if (!b) throw Error('No reference entry ' + id);

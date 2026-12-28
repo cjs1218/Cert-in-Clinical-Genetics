@@ -53046,4 +53046,672 @@ Antenatal Results and Choices. Tommy’s. Sands.
 - [Kagan 2024: review](https://doi.org/10.1007/s00404-024-07644-6)
 - [Creswell 2025: careful watching](https://doi.org/10.1111/aogs.70055)
 - [Boissiere 2024: management](https://doi.org/10.1097/OGX.0000000000001263)
+
+@approach-family-history-of-prostate-cancer
+## K
+- Ask three things: how many relatives, how old, and which side of the family.
+- Look beyond the prostate: breast, ovary, pancreas, bowel and womb.
+- BRCA2 is the gene that changes most: earlier, more aggressive cancer.
+- R430 tests an affected man: under 50, spread disease under 60, Jewish or Whalsay ancestry, or CanRisk over 10%.
+- New UK advice (UKCGG, late 2026) sorts well men into near-population, moderate and high risk by family history.
+- National PSA screening is planned only for BRCA2 with a family history, from 45 to 61.
+- Most family clusters come from many common variants, not one gene.
+## B
+About 1 in 8 men in the UK have prostate cancer in life, and about 1 in 4 Black men. It is one of the most heritable common cancers. A single high-risk gene explains only a small share. It is found in about 5% of men whose cancer is confined to the prostate, and in about 12% of men with spread disease.
+## T
+### Genes
+| Gene | Effect | On R430? |
+| BRCA2 | Risk 27% by 80 or more; aggressive | Yes |
+| HOXB13 p.Gly84Glu | About 3 to 4 times the risk; northern Europe | No |
+| BRCA1 | Little or uncertain rise | Yes |
+| ATM, CHEK2, PALB2 | Modest rise, evidence varies | Yes |
+| MSH2, MSH6, MLH1 | Raised, most of all MSH2 | Yes |
+### Polygenic score
+Hundreds of common variants each add a little. CanRisk-Prostate joins BRCA2, HOXB13, BRCA1, 268 common variants and family history. In UK Biobank, the half of men at highest predicted risk had 86% of the cancers found in 10 years.
+## H
+- Each relative with prostate cancer: age, spread, cause of death.
+- Same side of the family? First- or second-degree?
+- Breast, ovarian, pancreatic, bowel and womb cancers, with ages.
+- Grandparents from a Jewish community, or from Whalsay.
+- Black ancestry: raises risk and changes the UKCGG thresholds.
+- Has any relative had a gene test?
+- Past PSA tests and biopsies. Urinary symptoms, bone pain, weight loss.
+- What does he fear most?
+## E
+No examination is needed for genetic risk. A man with symptoms needs a PSA and an urgent pathway, not a genetics clinic. Look for signs of other syndromes only if the family suggests them, such as sebaceous skin tumours.
+## I
+### Affected man: R430, any one
+- Prostate cancer under 50.
+- Spread prostate cancer under 60.
+- Ashkenazi Jewish ancestry, or a grandparent from Whalsay, at any age.
+- CanRisk score over 10%, when R207, R208 and R210 do not apply.
+### Unaffected man
+Test an affected relative first. If the family variant is known, use R242.
+### Before a PSA test
+Wait 48 hours after ejaculation or hard exercise, 6 weeks after a urine infection, and a week after a prostate examination.
+## V
+| Pattern | Think of |
+| Prostate, breast, ovary, pancreas | BRCA2 |
+| Prostate with bowel, womb, bladder | Lynch, most often MSH2 |
+| Many men, young, no other cancer | HOXB13 or polygenic |
+| Spread cancer at 55 | BRCA2: tests may guide PARP treatment |
+| Father at 78, no others | Near-population risk |
+| Pancreas and young breast cancer | ATM, PALB2, BRCA2 |
+## X
+### UKCGG groups for well men (short form, 2026)
+| Group | Examples |
+| High | Father at 50 or under; brother at 55 or under; two first-degree relatives, mean age 65 or under; four or more relatives |
+| Moderate | Father at 50 to 70; brother at 55 to 70; two first-degree relatives, mean age over 65 |
+| Near population | None; one first-degree relative at 70 or over; one second-degree relative |
+For Black men, one first-degree relative under 70 is enough for the high group, and one second-degree relative under 70 for the moderate group. Use the full table in clinic.
+### Sum 1: BRCA2 in a son
+Father has BRCA2. Son’s chance: 1 in 2. If untested, his prostate risk to 80 is about (0.5 × 27%) + (0.5 × 13%) = 20%.
+### Sum 2: HOXB13
+Risk by 85 was 60% with no family history, and 98% with two relatives affected young. The average man had 15% in that study. One figure for all carriers would mislead.
+### Sum 3: what PSA found in BRCA2
+In the IMPACT study, cancer was found at 19 per 1,000 man-years in carriers and 12 in non-carriers. It was clinically important in 77% against 40%.
+### Sum 4: polygenic screening
+In BARCODE1, 468 men in the top tenth of polygenic risk had MRI and biopsy. Cancer was found in 187 (40%). In 72% of the important cancers, the usual PSA and MRI route would have missed it. No survival benefit has yet been shown.
+## D
+- Common cancer, by chance: several men over 75.
+- Benign enlargement, recorded as cancer in family stories.
+- Bladder or bowel cancer mistaken for prostate.
+- Shared Black ancestry, with no single gene.
+## N
+Most prostate cancers grow slowly, and many men die with it, not of it. BRCA2 cancers are diagnosed a few years earlier, have a higher grade and spread more often. After spread, BRCA2 tumours may respond to PARP inhibitors.
+## M
+### Well men
+| Group | Plan |
+| High | Refer to family history or genetics service |
+| Moderate | Consider referral, by local pathway; else GP care |
+| Near population | Reassure; PSA by shared choice |
+- BRCA2: UKCGG advises PSA yearly from 40. The national plan is every 2 years from 45 to 61, with a family history. It is expected from 2027.
+- MSH2 or MLH1: PSA can be considered from 40.
+- BRCA1: outside the national plan.
+- The older national programme (PCRMP) was withdrawn in 2026, so do not cite it.
+### Affected men
+Pass the gene result to oncology quickly. It can open PARP treatment, and cascade testing for sisters and daughters.
+### Harms to explain
+False alarms, biopsies, and treatment of slow cancers, with leaks and erection problems.
+## G
+- “Your risk comes from both sides of the family, and from more than one kind of cancer.”
+- Daughters matter: a father’s BRCA2 raises their breast and ovarian risk.
+- Family screening for PSA studies found no lasting harm to mood.
+- Men often come late. Offer phone clinics and plain letters.
+- Private polygenic scores: do not change care on them alone.
+## P
+- PGT-M is licensed for BRCA2.
+- Treatment can end fertility. Discuss sperm storage early.
+## Q
+? A man of 48 has prostate cancer with no family history. Does he meet R430?
+= Yes. Cancer under 50 is enough.
+? Which prostate gene is not on the R430 panel?
+= HOXB13.
+? A Black man of 44 has a father diagnosed at 66. Which UKCGG group?
+= High: any Black man with a first-degree relative under 70.
+? Who will the national PSA programme invite?
+= Men aged 45 to 61 with BRCA2 and a family history of breast, ovarian, pancreatic or prostate cancer.
+? Why ask about daughters?
+= A variant such as BRCA2 affects them too.
+## W
+- Back pain with leg weakness in prostate cancer: emergency scan for cord compression.
+- Blood in urine or bone pain: urgent referral, whatever the genetic risk.
+- Do not call a normal R430 result “no risk”.
+## S
+Prostate Cancer UK. Tackle Prostate Cancer.
+## R
+- [Cancer Research UK toolkit, from UKCGG advice, 2026](https://assets.ctfassets.net/u7vsjnoopqo5/6SObg4zJu7kNaMXyBxw0VA/d3a24015cf98288a80fef897ab7b3794/prostate_cancer_risk_toolkit.pdf)
+- [UK NSC 2026: prostate screening](https://nationalscreening.blog.gov.uk/2026/05/28/minutes-published-of-uk-nsc-march-2026-meeting/)
+- [Page 2019: IMPACT study](https://doi.org/10.1016/j.eururo.2019.08.019)
+- [Nyberg 2023: CanRisk-Prostate](https://doi.org/10.1200/JCO.22.01453)
+- [Pritchard 2016: genes in spread disease](https://doi.org/10.1056/NEJMoa1603144)
+
+
+@approach-sarcoma
+## K
+- Sarcoma is rare, and a useful clue: a cancer gene is found in roughly 1 in 6 to 1 in 4 people tested.
+- TP53 is the key gene. Think also of NF1, RB1, DICER1, APC and SDHx.
+- Exact cell type matters. Ask for the full pathology report.
+- R457 covers sarcoma with no typical gene fusion under 25, a family history, or more than one sarcoma.
+- Radiotherapy can cause sarcoma, more so with TP53 or RB1.
+- Do not wait for a “classic” family history. Many cases are new or first in the family.
+- Chordoma families may have an extra copy of TBXT, which routine reports can miss.
+## B
+Over 5,000 people a year in the UK have a sarcoma, about 1 in 100 cancers. In children it is over 1 in 10. There are more than 100 types, from bone, fat, muscle, vessel and nerve. Two broad groups help: those with one fusion gene (such as Ewing) and those with many broken chromosomes. Inherited risk is commoner in the second group.
+## T
+### Tumour type to gene
+| Tumour | Gene |
+| Osteosarcoma | TP53, RB1; RECQL4, WRN (recessive) |
+| Embryonal rhabdomyosarcoma, anaplastic | TP53 |
+| Rhabdomyosarcoma of cervix or bladder | DICER1 |
+| Rhabdomyosarcoma, other | NF1, HRAS |
+| Malignant nerve sheath tumour | NF1 |
+| Leiomyosarcoma | TP53, RB1; rarely FH |
+| Angiosarcoma, heart | POT1 |
+| GIST | SDHx, NF1, KIT, PDGFRA |
+| Desmoid | APC, if CTNNB1 is normal |
+| Chordoma | TBXT, TSC1, TSC2, SMARCB1 |
+| Chondrosarcoma with many bone lumps | EXT1, EXT2; IDH1, IDH2 (mosaic) |
+### New biology
+A study of 1,644 people found more rare variants in two pathways: telomere protection (such as POT1) and the cell’s division spindle. These are research findings, and not yet a reason to test.
+## H
+- Exact tumour name, site, and age.
+- Any radiotherapy, and to which area?
+- Other cancers in the same person.
+- Family: breast cancer under 40, brain, adrenal, leukaemia, sarcoma.
+- Childhood eye cancer. Bone lumps. Fibroids. Goitre.
+- Café-au-lait patches. Learning difficulty.
+- Long-term arm or leg swelling.
+## E
+| Look for | Suggests |
+| Café-au-lait, neurofibromas | NF1 |
+| Bone lumps | EXT1 or EXT2 |
+| Artificial eye, eye scars | RB1 |
+| Painful skin lumps | FH |
+| Thin skin, small build, early cataract | WRN |
+| Rash since infancy, absent thumbs | RECQL4 |
+| Large head, bumps | PTEN |
+| Blood vessel lumps with many cartilage tumours | Maffucci syndrome |
+## I
+### Order
+- Full pathology with a specialist sarcoma centre.
+- Paired tumour and blood genome for eligible people. This often answers the germline question.
+- R216 if TP53 criteria are met.
+- R457 if paired sequencing has not been done.
+### R457: any one
+- Sarcoma with no typical fusion, under 25.
+- Sarcoma with a first- or second-degree relative with sarcoma, at any age.
+- More than one primary sarcoma.
+- Malignant nerve sheath tumour under 25.
+- Chordoma: under 25, several, or with a close relative.
+### What R457 leaves out
+The panel includes TP53, NF1, RB1, DICER1, RECQL4, WRN and TBXT. It does not include SDHx, POT1, APC, KIT, FH or BRCA2. Choose the matching test for these.
+## V
+| Picture | Think of |
+| Osteosarcoma at 14, mother’s breast cancer at 32 | TP53 |
+| Sarcoma in an old radiotherapy field | TP53, RB1 |
+| Pelvic mass, NF1, fast growing and painful | Malignant nerve sheath tumour |
+| Stomach GIST at 18 | SDHx |
+| Several GISTs, dark skin patches | KIT |
+| Belly wall desmoid after birth of a child, bowel polyps | APC |
+| Skull base chordoma, father too | TBXT duplication |
+| Heart angiosarcoma in a brother and sister | POT1 |
+## X
+### Sum 1: how often is a gene found?
+| Study | Result |
+| 488 people sent for panel testing, 2026 | 26%, against 11% of controls |
+| 41 Norwegian children, 2024 | 17% |
+| 299 children with rhabdomyosarcoma | 11%; 30% of these were new |
+Controls also carry variants, so not every finding is the cause.
+### Sum 2: a TP53 prior
+Practice numbers, not from a study. Osteosarcoma at 15: suppose 4% carry TP53. Suppose a mother with breast cancer at 32 is 10 times more likely if they do. Odds: 0.04/0.96 × 10 = 0.42. Chance: 29%. The family history has turned a small chance into a strong reason to test.
+### Sum 3: a parent’s risk
+A child has a TP53 variant. About 1 in 7 to 1 in 5 are new. So a parent carries it in about 80 to 93%. Test both parents soon: an affected parent needs screening now.
+### Sum 4: age is a poor filter
+In the 2026 panel study, age at sarcoma did not differ between those with and without a variant. Test by criteria, not by age alone.
+## D
+- Chance.
+- Sarcoma caused by radiation or swelling.
+- Secondary cancer spread that looks like sarcoma.
+- Benign lumps: lipoma, fibroma, fibroid.
+- Acquired TP53 change in blood.
+## N
+Outcome depends on type, size, grade and spread. People with TP53 variants may have more sarcomas later, including in treated areas. In NF1, lifetime risk of a malignant nerve sheath tumour is about 8 to 16%.
+## M
+- Care in a sarcoma centre. Never remove an unexplained deep lump over 5 cm without imaging and planned biopsy.
+- Tell the team about TP53 early: surgery may be chosen over radiotherapy when results are equal.
+- After TP53 is found: whole-body and brain MRI each year, and breast MRI.
+- SDH-lacking GIST: imatinib does not work well. Check for paraganglioma.
+- Familial chordoma: UK experts published the first agreed plan for surveillance in 2026. Refer to the chordoma team.
+- NF1: teach “new pain, fast growth, new weakness”.
+## G
+- “We test because the answer may change your treatment and protect your family.”
+- Many people are very unwell. Keep the first visit short, and store DNA.
+- Test parents of a child before brothers and sisters, unless screening is urgent.
+- A normal result lowers the chance, but does not explain the cancer.
+## P
+- Chemotherapy can harm fertility: offer storage first.
+- PGT-M is available for TP53, NF1, RB1 and others.
+## Q
+? Which sarcoma under 46 with a relative fits Li-Fraumeni criteria?
+= Most soft tissue sarcomas and osteosarcoma, with a close relative who had a core cancer under 56.
+? Does R457 test for SDHx?
+= No. Use R223 or tumour SDHB staining for a GIST.
+? Why might a normal genome report miss familial chordoma?
+= The cause is a small duplication with TBXT. In one 2026 case it was seen only when experts looked at the raw data.
+? What does a normal CTNNB1 test in a desmoid suggest?
+= Look for APC.
+? Why does past retinoblastoma matter?
+= RB1 raises the risk of sarcoma, most of all after radiotherapy.
+## W
+- Deep, growing or painful lump: urgent sarcoma referral.
+- NF1 with a new painful lump: urgent PET and specialist review.
+- Do not give radiotherapy to a child with sarcoma before thinking about TP53.
+## S
+Sarcoma UK. Bone Cancer Research Trust. George Pantziarka TP53 Trust.
+## R
+- [Rodriguez-Hernandez 2026: genes in 488 people](https://doi.org/10.1093/jnci/djaf294)
+- [Ballinger 2023: telomere and spindle genes](https://doi.org/10.1126/science.abj4784)
+- [Ballinger 2016: 1,162 people](https://doi.org/10.1016/S1470-2045%2816%2930147-4)
+- [Luckie 2027: rhabdomyosarcoma](https://doi.org/10.1002/ijc.70705)
+- [Law 2026: familial chordoma plan](https://doi.org/10.1136/jmg-2026-111837)
+
+
+@approach-brain-tumours
+## K
+- Name the tumour first. Type and molecular group point to the gene.
+- SHH medulloblastoma: a gene is found in up to 40% of children.
+- WNT medulloblastoma with no CTNNB1 change: test APC.
+- Optic pathway glioma: NF1. Subependymal giant cell tumour: tuberous sclerosis.
+- Clear cell meningioma at any age: SMARCE1, through R221.
+- Hypermutated high-grade glioma in a child: think of CMMRD.
+- Know the gene before radiotherapy: Gorlin syndrome, Li-Fraumeni syndrome and NF1 all change the plan.
+## B
+Brain tumours are the commonest solid cancer of childhood. About 1 in 6 children with one has a cancer gene variant. In adults with glioma, about 1 in 10 has one, but it often did not cause the tumour. Radiation is the best-proven outside cause.
+## T
+### Tumour to gene
+| Tumour | Gene |
+| Medulloblastoma, SHH, infant | SUFU, PTCH1, GPR161 |
+| Medulloblastoma, SHH, 5 to 14 | ELP1, TP53 |
+| Medulloblastoma, WNT | APC |
+| Medulloblastoma with repair signature | BRCA2, PALB2 (two copies) |
+| Choroid plexus carcinoma | TP53 |
+| Rhabdoid (ATRT) | SMARCB1, SMARCA4 |
+| Optic pathway glioma | NF1 |
+| High-grade glioma, child | TP53, CMMRD, NF1 |
+| Oligodendroglioma, families | POT1 |
+| Meningioma | NF2, SMARCE1, SUFU, LZTR1, BAP1, PTEN |
+| Haemangioblastoma | VHL |
+| Spinal ependymoma | NF2 |
+| Pineoblastoma | DICER1, RB1 |
+| Dysplastic cerebellar gangliocytoma | PTEN |
+| Giant cell tumour (SEGA) | TSC1, TSC2 |
+### Two hits again
+Most of these genes are tumour suppressors. The tumour has lost the second copy. When it has not, the inherited variant may be a bystander.
+## H
+- Age, side, exact report, molecular group, mutation count.
+- Past radiotherapy to the head.
+- Cancers in the family: brain, breast, sarcoma, bowel, melanoma.
+- Skin patches from birth. Seizures. Hearing loss.
+- Related parents.
+- Polyps, bleeding. Jaw cysts, pits.
+- Kidney, eye or adrenal tumours.
+## E
+| Look for | Suggests |
+| Café-au-lait, freckling | NF1, CMMRD |
+| Pale patches, facial bumps | Tuberous sclerosis |
+| Large head | Gorlin, PTEN |
+| Palm pits, jaw swelling | Gorlin |
+| Hearing, balance, cataract | NF2 |
+| Retina | VHL, NF2, RB1 |
+| Early puberty, virilising | TP53 (adrenal) |
+| Osteomas, retinal spots | APC |
+## I
+### By tumour
+| Tumour | NHS route |
+| SHH medulloblastoma under 25 | R456, if not already done by paired genome |
+| Rhabdoid tumour, any age | R456 |
+| Choroid plexus carcinoma | R216 |
+| Schwannoma or meningioma by criteria | R221 |
+| Haemangioblastoma | R225 |
+| Suspected CMMRD | R210 |
+| Glioma with NF1 signs | R222 |
+### R221 for meningioma: any one
+- Diagnosed under 20.
+- Any clear cell meningioma.
+- Two under 50, or more than two at any age.
+- Meningioma with a proven schwannoma.
+### Children
+Paired tumour and blood genome is offered to children and young people with suspected cancer in England. Ask for the germline result.
+## V
+| Picture | Think of |
+| Age 1, nodular SHH medulloblastoma | SUFU |
+| Age 8, SHH medulloblastoma, chromosome 9q loss | ELP1 |
+| Age 10, SHH medulloblastoma, chaotic genome | TP53 |
+| Age 9, WNT medulloblastoma, normal CTNNB1 | APC |
+| Age 12, glioblastoma, skin patches, cousins as parents | CMMRD |
+| Man of 30, clear cell spinal meningioma | SMARCE1 |
+| Woman of 35, cerebellar cyst with bright nodule | VHL |
+| Family with glioma, melanoma and leukaemia | POT1 |
+| Adult with glioma, MMR loss | Lynch syndrome |
+## X
+### Sum 1: yield in children
+| Study | Result |
+| 1,022 with medulloblastoma | 5 to 6% overall; 14 to 20% if SHH |
+| Children with SHH, after ELP1 was found | 40% |
+| 280 with glioma, California | 11%; 14% if glioblastoma |
+| 108 Korean children and young adults | 16% |
+### Sum 2: adults with glioma
+In 2,187 people, 11% had a variant. NF1 and TP53 variants had lost the second copy in nearly all tumours, so they were causes. For Lynch genes this was only 10 of 19. So a variant is not always the reason.
+### Sum 3: SUFU at birth
+A SUFU parent has a baby. Chance of the variant: 1 in 2. Chance of medulloblastoma if carried: about 7 to 9%, or higher in Gorlin families. Untested baby: about 4%. This is enough to offer testing at birth.
+### Sum 4: family history is not enough
+Half of those with a medulloblastoma gene were not recognised from their family history. So do not use it as the gatekeeper. Use tumour type, molecular group and age instead, and examine every child.
+## D
+- Metastasis, in adults.
+- Abscess, bleed, cavernoma, demyelination.
+- NF1 bright spots, which are harmless.
+- Acquired change found only in the tumour.
+- Chance finding, such as CHEK2 or one MUTYH variant.
+## N
+SHH medulloblastoma with TP53 has a poor outlook: about 1 in 4 children alive at 5 years. WNT disease does well, even with APC. NF1 optic gliomas are often quiet. SMARCE1 meningiomas often come back.
+## M
+- Tell oncology the gene result within days. It may alter radiotherapy, drugs and trials.
+- Gorlin syndrome: avoid radiotherapy where possible.
+- TP53: limit radiotherapy, but do not omit it when needed. In one series, no child treated without it was free of disease at 2 years.
+- CMMRD: temozolomide may fail; discuss immunotherapy.
+- Tuberous sclerosis: everolimus can shrink SEGA.
+- SMARCE1: MRI of brain and spine yearly to 18, then every 5 years, by US expert advice.
+- SUFU: brain MRI every 3 to 4 months to 3, then 6-monthly to 5.
+## G
+- Families are in crisis. Give one message at a time, and write it down.
+- “This gene did not come from anything you did.”
+- Offer sibling testing when screening would start now: SUFU, TP53, SMARCB1, CMMRD.
+- ELP1: risk to a healthy carrier is low. Agreed screening is lacking.
+- An adult with glioma and BRCA2: the family still needs breast and ovarian advice.
+- Offer a second visit about six weeks after the diagnosis, when people can take in more. Send a letter that names the gene, the tumour, who should be tested and what each test would change.
+- Ask how the family wants to share the news with cousins, and offer a letter for them.
+## P
+- PGT-M or prenatal testing for high-risk genes.
+- Test a new baby early for SUFU, SMARCB1 and TP53.
+## Q
+? Which medulloblastoma group has the most inherited cases?
+= SHH.
+? Which gene for clear cell meningioma?
+= SMARCE1, on the R221 panel.
+? What does WNT medulloblastoma without CTNNB1 change suggest?
+= A germline APC variant.
+? A child’s glioma is hypermutated. What next?
+= Look for café-au-lait patches and test for CMMRD through R210.
+? Why find the gene before radiotherapy?
+= Gorlin and Li-Fraumeni syndromes raise the risk of new tumours in the field.
+## W
+- Morning headache, vomiting, new squint or unsteadiness: same-day imaging.
+- Haemangioblastoma: check metanephrines before surgery.
+- Do not report a low-level TP53 result as inherited without checking.
+## S
+The Brain Tumour Charity. Brainstrust. Children’s Cancer and Leukaemia Group.
+## R
+- [Waszak 2018: genes in medulloblastoma](https://doi.org/10.1016/S1470-2045%2818%2930242-0)
+- [Waszak 2020: ELP1](https://doi.org/10.1038/s41586-020-2164-5)
+- [Nandakumar 2025: 2,187 people with glioma](https://doi.org/10.1007/s00401-025-02935-x)
+- [Hansford 2024: surveillance in childhood brain tumours](https://doi.org/10.1158/1078-0432.ccr-23-4033)
+- [Kolodziejczak 2023: TP53 and medulloblastoma](https://doi.org/10.1093/neuonc/noad114)
+
+@rhabdoid-tumour-predisposition
+## K
+- Very aggressive tumours of brain, kidney or soft tissue, mostly under 3.
+- SMARCB1 in most families. SMARCA4 in a few.
+- A quarter to a third of children with a rhabdoid tumour carry a germline variant. Test all of them, at any age (R456).
+- Truncating SMARCB1 variants cause rhabdoid tumours. Missense variants cause schwannomatosis or Coffin-Siris syndrome.
+- SMARCA4 in women: small cell cancer of the ovary with high calcium (SCCOHT).
+- A well parent can carry it, or have it only in eggs or sperm.
+- Surveillance is by expert opinion. It has not been proven to save lives.
+## B
+About 5 to 8 per million babies a year develop a rhabdoid tumour. Rates then fall fast with age. Nine in ten tumours have lost SMARCB1. Almost all inherited cases are diagnosed before 2. The names are RTPS1 (SMARCB1) and RTPS2 (SMARCA4).
+## T
+### One broken machine
+SMARCB1 and SMARCA4 build the BAF complex, which slides DNA packing apart so that genes can be read. Without it, young cells cannot mature. Rhabdoid tumours have very few other changes. This one fault is almost enough.
+### Same gene, different disease
+| SMARCB1 change | Result |
+| Truncating, whole gene or exon deletion | Rhabdoid tumour |
+| Missense or start-exon change, some function left | Schwannomatosis |
+| Missense near the end of the gene | Coffin-Siris syndrome |
+| 22q11.2 distal deletion that includes SMARCB1 | Rhabdoid tumour, plus delay |
+| SMARCA4 change | Result |
+| Truncating | SCCOHT in women; rhabdoid tumour, less often |
+| Missense | Coffin-Siris syndrome, no clear tumour risk |
+### Four hits in schwannomatosis
+The tumour carries the inherited SMARCB1 change, and loses the other chromosome 22 with a new NF2 change on the first. In rhabdoid tumours, the second SMARCB1 copy is simply lost.
+## H
+- Age at diagnosis. Under 6 months strongly suggests germline.
+- More than one tumour, such as brain and kidney.
+- Brother or sister with an early cancer, or a baby who died young.
+- Mother, aunts: ovarian cancer under 40. High calcium.
+- Painful nerve lumps in adults.
+- Learning delay, small nails, heart defect.
+## E
+| Look for | How | Suggests |
+| Head size, fontanelle | Measure and feel | Brain tumour |
+| Eyes, face, limbs | Movement and squint | Brain tumour |
+| Belly, neck, skin lumps | Feel gently | Kidney or soft tissue tumour |
+| Little finger nails, hair | Look | Coffin-Siris syndrome |
+| Heart, palate | Listen, look | 22q11.2 distal deletion |
+| Parents | Nerve lumps, pain | Schwannomatosis |
+## I
+### Tumour
+- Stain for INI1 (SMARCB1). Loss supports the diagnosis.
+- If INI1 is present, stain for BRG1 (SMARCA4).
+- Methylation class and paired genome.
+### Blood
+- R456 covers any rhabdoid tumour and SCCOHT, at any age. The panel holds both genes.
+- Dosage is essential: exon and whole gene deletions are common.
+- If delay is present, add an array.
+- Compare blood with both tumour hits. If neither is in blood, germline risk is low.
+### Known family variant
+R242 for relatives, and R240 or R448 by setting. Ask the laboratory.
+### What if blood is clear?
+Low-level mosaicism in the child is possible. Tell the family what remains uncertain.
+## V
+| Picture | Think of |
+| Baby, 3 months, brain and kidney tumours | Germline SMARCB1 |
+| Toddler of 2, single brain tumour | Sporadic more likely; still test |
+| Woman of 24, ovarian mass, high calcium | SCCOHT, SMARCA4 |
+| Adult, many painful nerve tumours | SMARCB1 or LZTR1 |
+| Child with delay, small nails, no tumour | Coffin-Siris syndrome |
+| Two affected babies, parents’ blood clear | Germline mosaicism |
+## X
+### Sum 1: germline or not?
+| Age or pattern | Chance of a germline variant |
+| Any rhabdoid tumour | 25 to 35% |
+| Present at birth | 66 to 80% |
+| Median age, germline | 4 to 7 months |
+| Median age, sporadic | About 18 months |
+### Sum 2: penetrance
+Figures over 90% by 5 years for SMARCB1 come from families found because of a sick child. True risk is probably lower. For SMARCA4, the risk is not known.
+### Sum 3: a new baby
+Parents’ blood is clear, and the first child has a germline variant. Risk is not zero, because of mosaic eggs or sperm. Say “a few per cent”, and offer testing in each pregnancy.
+### Sum 4: a carrier parent
+Mother carries SMARCA4. Each child: 1 in 2 to inherit. A daughter has an unknown but real risk of SCCOHT, which peaks from the teens to the 30s. A son’s main risk is in infancy, and is low.
+## D
+- Medulloblastoma and other embryonal brain tumours.
+- Wilms tumour and clear cell kidney sarcoma.
+- Neuroblastoma.
+- Li-Fraumeni syndrome: choroid plexus and adrenal tumours.
+- CMMRD.
+- Epithelioid sarcoma and kidney medullary cancer, which also lose INI1 but are seldom inherited.
+- For SCCOHT: granulosa cell tumour, small cell lung-type cancer.
+## N
+Outlook is poor in germline disease, with 10 to 20% survival in older series. It is better for older children, for one tumour, and when the whole tumour can be removed. New tumours are rare after 5. Survivors may have schwannomas or meningiomas later. SCCOHT is aggressive: about 30% of early-stage cases survive long term.
+## M
+### SMARCB1, proposed European plan (2021)
+| Age | Plan |
+| Birth to 6 months | Head ultrasound or MRI, belly and neck ultrasound, and examination, every 4 weeks if possible; at most 2 to 3 months apart |
+| 7 to 18 months | Brain and spine MRI, ultrasound and examination every 2 to 3 months |
+| 19 months to 5 years | Same, every 3 months |
+| Over 5 | Whole-body MRI yearly, examination 6-monthly |
+The authors call this a proposal. Few centres can deliver it in full. Agree what is realistic, and write it down. Missense variants need a different plan.
+### SMARCA4
+- No agreed plan. Belly and pelvic ultrasound every 6 months has been proposed for girls and women.
+- Removal of both ovaries may be discussed once family is complete, or earlier by choice, in a specialist team. Early menopause has its own harms.
+### Treatment
+Surgery, strong chemotherapy, and radiotherapy where age allows, through trials. EZH2 inhibitors and immunotherapy are under study.
+## G
+- Dominant, 1 in 2 from a carrier. Many are new.
+- Test both parents, and all brothers and sisters under 5, without delay.
+- Offer grandparents’ testing if a parent carries the variant.
+- “This is not caused by anything in pregnancy.”
+- Keep a palliative care and psychology team beside you from day one.
+- If a parent carries it and is well, guilt is heavy. See them alone too.
+- Chance finding of SMARCA4 on a wide panel, with no family history: seek national expert advice before surgery.
+## P
+- CVS, amniocentesis or PGT-M for a known variant.
+- Offer these even if parents’ blood is clear.
+- Third-trimester scan and prompt scans at birth if the baby carries the variant or is untested.
+## Q
+? Which stain do you ask for first in a possible rhabdoid tumour?
+= INI1 (SMARCB1). If it is present, BRG1 (SMARCA4).
+? Who should have germline testing?
+= Everyone with a rhabdoid tumour or SCCOHT, at any age.
+? Same gene, but painful nerve tumours in an adult. Which kind of variant?
+= A missense or start-exon change that leaves some function.
+? Parents’ blood is clear. Can you say there is no risk?
+= No. Germline mosaicism is recorded.
+? A woman of 24 has an ovarian mass and high calcium. Which gene?
+= SMARCA4.
+## W
+- Vomiting, big head or limpness in a baby of the family: same-day scan.
+- High calcium in a young woman with an ovarian mass: urgent treatment and cancer referral.
+- Do not apply rhabdoid risks to Coffin-Siris missense variants.
+## S
+Children’s Cancer and Leukaemia Group. The Brain Tumour Charity. Small Cell Ovarian Cancer Foundation.
+## R
+- [Frühwald 2021: European advice](https://doi.org/10.1007/s10689-021-00229-1)
+- [GeneReviews: rhabdoid tumour predisposition](https://www.ncbi.nlm.nih.gov/books/NBK469816/)
+- [Tischkowitz 2020: SCCOHT care](https://doi.org/10.1158/1078-0432.CCR-19-3797)
+- [Kim 2025: review](https://doi.org/10.3340/jkns.2025.0014)
+
+
+@approach-childhood-cancer
+## K
+- About 1 in 10 children with cancer has a predisposition gene.
+- Family history misses most: over half have none.
+- Ask four questions: which tumour, how old, how many, and is the child different in any way?
+- Some tumours always need germline testing, even alone.
+- In England, whole genome sequencing of tumour and blood is offered to children with suspected cancer.
+- A result may change treatment within days. Phone it through.
+- Test parents and siblings when it will help them now.
+## B
+About 1 in 450 to 500 children in the UK has cancer before 15. Leukaemia makes up about a third, and brain tumours about a quarter. Adult cancers collect many errors over decades. Childhood cancers need few, and often start in tissue that is still forming. So one inherited error counts for more.
+## T
+### Tumours that always need a genetic opinion
+| Tumour | Gene |
+| Retinoblastoma | RB1 |
+| Adrenocortical cancer | TP53, Beckwith-Wiedemann |
+| Choroid plexus carcinoma | TP53 |
+| Rhabdoid tumour | SMARCB1, SMARCA4 |
+| Pleuropulmonary blastoma | DICER1 |
+| Medullary thyroid cancer | RET |
+| Hypodiploid leukaemia | TP53 |
+| SHH medulloblastoma | SUFU, PTCH1, ELP1, TP53 |
+| Hepatoblastoma | APC, Beckwith-Wiedemann |
+| Phaeochromocytoma | VHL, SDHx, RET |
+| Two-sided Wilms tumour | WT1, 11p15, TRIM28, REST |
+| Juvenile myelomonocytic leukaemia | NF1, PTPN11, CBL |
+| Optic glioma | NF1 |
+| Bowel cancer or many polyps | CMMRD, APC |
+### Ways to be at risk
+- Dominant tumour suppressors, often new.
+- Recessive repair disorders: Fanconi anaemia, ataxia-telangiectasia, CMMRD.
+- Growth pathways: RASopathies, overgrowth.
+- Chromosomes: Down syndrome (leukaemia), Turner with Y material.
+- Imprinting errors.
+## H
+- Tumour name, side, site, age, molecular result.
+- Second tumours, or severe side effects of treatment.
+- Birth weight, growth, development, puberty.
+- Birth defects, infections, low blood counts.
+- Skin marks from birth.
+- Family tree over three generations: cancer under 50, childhood deaths.
+- Related parents.
+## E
+Do this from head to toe, undressed, with consent.
+| Look for | Suggests |
+| Six or more café-au-lait patches | NF1, CMMRD |
+| Big tongue, one side larger, ear creases | Beckwith-Wiedemann |
+| Missing iris | WT1 deletion (WAGR) |
+| Small, thumb defects | Fanconi anaemia |
+| Unsteady, red eye vessels | Ataxia-telangiectasia |
+| Wide-set eyes, low ears, heart murmur | RASopathy |
+| Large head | PTEN, Gorlin |
+| Undescended testes, hypospadias | WT1 |
+| Rash on sun-exposed skin | Bloom, Rothmund-Thomson |
+| Rough skin bumps, goitre | PTEN, DICER1 |
+## I
+### Steps
+- Paired tumour and blood genome. In leukaemia, use skin cells as the normal sample, since blood is the tumour.
+- Do not wait for it if treatment depends on the answer: ask for a rapid test.
+- R456 for Wilms, neuroblastoma, SHH medulloblastoma and rhabdoid tumours by criteria.
+- R457 sarcoma. R216 TP53. R219 RB1. R364 DICER1. R210 CMMRD. R414 APC. R49 Beckwith-Wiedemann.
+- R260 breakage test if Fanconi anaemia is possible, before chemotherapy.
+- Array or R27 if there are birth defects or delay.
+### Decision tools
+MIPOGG is a free app that suggests whom to refer. In 658 children it found 91% of childhood syndromes, but only 1 in 6 of those flagged had one. Use it to include, not exclude.
+## V
+| Picture | Think of |
+| Baby, Wilms tumour, big at birth | Beckwith-Wiedemann |
+| Age 3, adrenal tumour, body hair | TP53 |
+| Age 2, lung cyst and tumour | DICER1 |
+| Age 6, lymphoma, café-au-lait patches | CMMRD |
+| Age 1, neuroblastoma, Hirschsprung disease | PHOX2B |
+| Age 4, neuroblastoma, father had it too | ALK |
+| Trisomy 21, high white cells at birth | Passing blood disorder that may become leukaemia |
+| Severe reaction to first chemotherapy | Fanconi anaemia, ataxia-telangiectasia |
+| Several relatives with leukaemia, low platelets | RUNX1, ETV6 |
+## X
+### Sum 1: how common?
+| Study | Result |
+| 1,120 US children, 2015 | 8.5% |
+| 961 children, 2018 | 7 to 8% |
+| 198 Danish children, all comers | 15%, of which 11% were childhood conditions |
+| 23,429 people under 35, pooled 2026 | 9.8% |
+TP53, RB1 and NF1 each explained about 1% of all childhood cancer.
+### Sum 2: is family history enough?
+In the 2015 study, 23 of 58 with a gene (40%) had a family history. So relying on it would miss 6 in 10.
+### Sum 3: newborn blood spots
+Michigan researchers tested stored blood spots of 1,948 children who later had a solid or brain cancer by 8. A gene was found in 6.8%. That is about 1 in 27,000 births. Screening all babies is being studied. It is not NHS practice.
+### Sum 4: risk to a brother or sister
+| Situation | Cancer risk to 15 |
+| Average | About 1 in 450 to 500 |
+| Sibling affected, no syndrome | About double |
+| Recessive syndrome | 1 in 4 to have the syndrome |
+| New dominant variant, parents clear | Under 1% to carry it |
+## D
+- Chance: by far the commonest answer.
+- Previous radiotherapy or chemotherapy.
+- Acquired variants, in tumour or blood.
+- Harmless single copies, such as FANCA or MUTYH.
+- Adult-onset gene found by chance, such as BRCA2.
+## N
+Over 8 in 10 children in the UK survive 5 years. Those with a gene have more second cancers, and some have more treatment harm. With neuroblastoma, any cancer gene variant was linked with lower survival. Good surveillance finds later tumours when they are smaller.
+## M
+- Join the cancer meeting. Give the result, what it means today, and what can wait.
+- Treatment: less radiation in TP53, Gorlin syndrome and RB1; lower drug doses in Fanconi anaemia and ataxia-telangiectasia; immunotherapy in CMMRD.
+- Donor for transplant: test siblings for the family variant first.
+- Surveillance by gene, using UKCGG or European plans.
+- Late effects clinic: heart, hormones, fertility, hearing, learning.
+- Bereaved families: offer a review later, using stored samples.
+## G
+- Consent in two steps: tumour now, family meaning later.
+- Children can understand “a spelling mistake in the body’s instruction book”.
+- Teenagers: speak with them alone for part of the visit.
+- Adult-onset findings: agree before testing what will be reported.
+- “You did not cause this” should be said to both parents, more than once.
+- Many families feel lost when treatment ends. Offer contact then.
+## P
+- Prenatal testing or PGT-M for a known variant.
+- Plan newborn tests before birth when surveillance starts in the first weeks.
+## Q
+? Name four childhood tumours that need genetic testing whatever the family history.
+= Retinoblastoma, adrenocortical cancer, rhabdoid tumour and pleuropulmonary blastoma, among others.
+? What share of children with a cancer gene have a family history?
+= About 40%.
+? Which normal sample is best in leukaemia?
+= Cultured skin cells, not blood.
+? Which test comes before chemotherapy in a small child with thumb defects?
+= Chromosome breakage testing (R260) for Fanconi anaemia.
+? How should you use MIPOGG?
+= As a prompt to refer. A negative result does not rule out a syndrome.
+## W
+- White pupil, new squint, tummy mass, morning vomiting, bruising with pallor: same-day referral.
+- Severe toxicity after a first cycle: stop and think of a repair disorder.
+- Check a sibling donor before transplant.
+## S
+Children’s Cancer and Leukaemia Group. Young Lives vs Cancer. Solving Kids’ Cancer.
+## R
+- [Zhang 2015: genes in 1,120 children](https://doi.org/10.1056/NEJMoa1508054)
+- [Nielsen 2026: 23,429 young people](https://doi.org/10.1016/j.cancergen.2026.11.004)
+- [Byrjalsen 2020: Danish whole genome study](https://doi.org/10.1371/journal.pgen.1009231)
+- [Goudie 2021: the MIPOGG tool](https://doi.org/10.1001/jamaoncol.2021.4536)
+- [Diller 2026: newborn blood spots](https://doi.org/10.1038/s41467-026-76296-8)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
