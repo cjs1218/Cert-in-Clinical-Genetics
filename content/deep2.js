@@ -18687,4 +18687,1114 @@ Proteus Syndrome Foundation UK, Changing Faces, Contact.
 - [Keppler-Noreuil 2019: clots](https://doi.org/10.1002/ajmg.c.31735)
 - [Turner 2026: a mild form](https://doi.org/10.1002/ajmg.a.70344)
 - [GeneReviews: Proteus syndrome](https://www.ncbi.nlm.nih.gov/books/NBK99495/)
+
+@missing-teeth-and-oligodontia
+## K
+- Hypodontia: 1 to 5 adult teeth missing (wisdom teeth do not count). Oligodontia: 6 or more. Anodontia: none.
+- One missing tooth is common and needs no gene test.
+- Six or more missing: look at hair, nails, skin, sweat and eyes, and ask about bowel cancer.
+- WNT10A is the most common gene. EDA matters most, as sons can overheat.
+- AXIN2 links missing teeth with bowel polyps and cancer. It is rare, but it must not be missed.
+- AXIN2 is on the R163 panel. It was not on the R211 polyposis panel when we checked (December 2026).
+## B
+| Finding | How common, about |
+| Any missing adult tooth | 5 to 6% |
+| Six or more missing | 1 in 700 |
+Girls are affected a little more often. The usual teeth are lower second premolars, upper side incisors and upper second premolars.
+## T
+| Gene | Teeth that tend to be missing | Other clues |
+| WNT10A | Premolars, upper side incisors | Dry skin, thin nails, eyelid cysts, sparse hair in some |
+| EDA (X-linked), EDAR, EDARADD | Lower front teeth, upper side incisors | Little sweat, fine hair, cone teeth |
+| PAX9 | Molars | None |
+| MSX1 | Second premolars, wisdom teeth | Cleft; thin nails (Witkop syndrome) |
+| AXIN2 | Many | Polyps, bowel cancer; cleft in some |
+| LRP6, WNT10B | Mixed | Few |
+| PITX2 | Upper front teeth | Eye and navel signs (<a href="#ref-axenfeld-rieger-syndrome">Axenfeld-Rieger</a>) |
+### Biology
+Teeth start as buds in the gum from week 6. Wnt, BMP, FGF and EDA signals pass between the layers. Too little signal stops the bud. AXIN2 is a brake on Wnt, and its loss also stops teeth. So tooth budding needs the right amount: too much or too little both cause trouble. In the bowel, a lost Wnt brake lets polyps grow. This is the same pathway as APC.
+## H
+- Which baby and adult teeth never came? Were any taken out?
+- Chemotherapy or radiotherapy before age 8. This can stop tooth buds.
+- Sweating, fevers in hot weather, dry eyes and mouth, chest infections.
+- Hair, nails, skin of palms and soles.
+- Polyps, bowel cancer, bowel surgery in the family, with ages.
+- Cleft lip or palate, lip pits.
+- Sight, glaucoma.
+- Development and growth.
+## E
+| Look at | Find |
+| Teeth | Count them. Cone, peg or small teeth |
+| Hair and brows | Fine, sparse, light |
+| Nails | Thin, ridged, split |
+| Skin | Dry, dark around the eyes, thick palms |
+| Lips | Pits in the lower lip |
+| Eyes | Pupil shape, eyelid cysts |
+| Navel | Extra skin |
+How to look for the EDA carrier state in a mother: ask about narrow or missing teeth, thin hair, and trouble feeding from one breast. On a warm day, dry patches on the back follow curved lines.
+## I
+- Panoramic dental X-ray, best from about 9 to 10. Second premolars can form late, so do not diagnose too early.
+- R163 for a clinical diagnosis of ectodermal dysplasia. The wording asks for signs in hair, teeth or sweating. The panel has WNT10A, EDA, EDAR, EDARADD, MSX1, LRP6 and AXIN2.
+- PAX9 is not on R163. It is on R27.
+- Polyps or bowel cancer: use R211 if the criteria fit, and ask separately for AXIN2.
+- Array or R27 if there is delay or other birth defects.
+- No gene test for one or two missing teeth in a well child.
+## V
+### Which gene, which teeth? (review of 393 people, 2021)
+Twenty genes were involved. Missing molars pointed to PAX9. Missing lower front teeth and upper side incisors pointed to EDA. Published cases are chosen, so the pattern is a guide only.
+### How often is WNT10A the cause?
+| Study | Result |
+| Germany, 2019 | 10 of 20 people with oligodontia (50%). Some variants were also seen in relatives with full sets of teeth |
+| Review, 2026 | Over half of oligodontia |
+People with two variants, or the stop variant p.Cys107*, had the most teeth missing.
+### AXIN2
+| Report | Finding |
+| First family, Finland (2004) | 11 people lacked at least 8 teeth. Eight had bowel cancer or precancerous lesions |
+| 13 people from several countries (2023) | Signs varied. Three in one family had a cleft palate |
+| Review of teeth and bowel cancer (2026) | Missing teeth alone should not be used to screen for bowel cancer. Testing AXIN2 in people with both polyps and missing teeth is reasonable |
+| New variants in one small part of the gene (2026) | Five children had a different, wider condition: delay, small head, limb and eye differences |
+There is no agreed screening plan. The first family was found because of its cancers, so its risk is likely to be an overestimate.
+### Closing gaps or filling them? (London, 2026)
+Of 97 young people, 71 finished the study. Quality of life and self-esteem improved with both plans. Most parts of one score favoured closing the space. It was not randomised.
+### A drug to grow teeth
+An antibody (TRG035) that blocks USAG-1 is being developed in Japan. It is a research drug. Warn families about news headlines.
+## X
+### Worked example: how can one gene explain so much?
+Example figures. Say 1.5% of WNT10A copies carry a common variant.
+- People with two copies: 0.015 × 0.015 = 1 in 4,400.
+- Oligodontia affects 1 in 700.
+- So two-copy WNT10A disease alone could explain about 700 ÷ 4,400 = 16% of all oligodontia.
+- One-copy carriers are 3% of people. Many have full sets of teeth.
+This is why a single WNT10A variant in a well person means little.
+### Recurrence
+| Setting | Chance |
+| Dominant gene (PAX9, MSX1, AXIN2) | 1 in 2; number of teeth varies |
+| WNT10A, two variants | 1 in 4 for the severe form |
+| EDA, carrier mother | 1 in 2 sons affected; 1 in 2 daughters carriers |
+| No gene found, parent affected | Often quoted as up to 1 in 2 |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-hypohidrotic-ectodermal-dysplasia">Hypohidrotic ectodermal dysplasia</a> | Little sweat, sparse hair |
+| <a href="#ref-van-der-woude-syndrome">Van der Woude syndrome</a> | Lip pits, cleft |
+| <a href="#ref-incontinentia-pigmenti">Incontinentia pigmenti</a> | Girl with swirled skin marks |
+| <a href="#ref-tooth-eruption-root-and-early-loss-disorders">Eruption failure</a> | Teeth are there on X-ray |
+| <a href="#ref-down-syndrome">Down syndrome</a> | Known signs |
+| Childhood cancer treatment | History; short roots |
+| Ellis-van Creveld syndrome | Extra fingers, short limbs, heart |
+## N
+- Missing teeth do not come later. Bone thins where no tooth grows.
+- Baby teeth can last for decades if there is no adult tooth below. Look after them.
+- Bite and speech can be affected.
+## M
+| Age | Plan |
+| Under 7 | Partial dentures if many teeth are missing |
+| 7 to 16 | Joint clinic with orthodontist; keep baby teeth; plan spaces |
+| Adult | Bridges, or implants once growth has ended |
+| EDA disease | Cooling plan, eye drops |
+| AXIN2 | Bowel surveillance by individual plan with a polyposis specialist |
+NHS hospital dental care can include implants for severe missing teeth. Write a clear letter.
+## G
+- “The tooth buds did not form. It is not caused by diet or lost baby teeth.”
+- Explain that a variant in one person can give a different number of missing teeth in another.
+- Explain why you ask about the bowel, and give a clear plan if AXIN2 is found.
+- Offer carrier testing to women at risk of EDA disease before pregnancy.
+## P
+- No scan signs for isolated missing teeth.
+- EDA carrier: test the baby boy at birth, or watch his temperature closely.
+## Q
+? How many missing teeth define oligodontia?
+= Six or more, not counting wisdom teeth.
+? Which gene is found most often?
+= WNT10A.
+? Which gene links missing teeth and bowel cancer?
+= AXIN2.
+? Missing molars suggest which gene?
+= PAX9.
+? Which R code covers AXIN2?
+= R163.
+## W
+- Baby boy with high fevers and dry skin: think of EDA, and cool.
+- Bowel bleeding, or polyps, with missing teeth: urgent bowel review and AXIN2.
+- Eye pain or haze with missing front teeth: check for glaucoma.
+## S
+Ectodermal Dysplasia Society, Oral Health Foundation, Polyposis UK.
+## R
+- [Zhou 2021: genes and teeth in 393 people](https://doi.org/10.1038/s41368-021-00135-3)
+- [Ruiz-Heiland 2019: WNT10A](https://doi.org/10.1007/s00784-018-2731-4)
+- [WNT10A review 2026](https://doi.org/10.1111/cge.70178)
+- [Lammi 2004: AXIN2 and bowel cancer](https://doi.org/10.1086/386293)
+- [Roht 2023: 13 people with AXIN2 variants](https://doi.org/10.1002/mgg3.2157)
+- [Hashmi 2026: teeth and bowel cancer](https://doi.org/10.3389/froh.2026.1865287)
+- [Johal 2026: closing or filling gaps](https://doi.org/10.1093/ejo/cjag003)
+- [GeneReviews: tooth agenesis](https://www.ncbi.nlm.nih.gov/books/NBK572295/)
+
+@amelogenesis-imperfecta
+## K
+- Enamel is made once and never repaired. A gene fault affects all, or nearly all, teeth in both sets.
+- If only some teeth are affected, think of illness, fluoride or molar-incisor hypomineralisation.
+- Test: R340. It asks for all or nearly all teeth in both sets, with other causes excluded.
+- Two genes affect the kidney: FAM20A (calcium in the kidney) and WDR72 (acid blood). Check kidneys.
+- X-linked type: mothers show vertical stripes.
+- Pain, looks and teasing are the main burdens.
+## B
+Reports run from 1 in 700 (parts of Sweden) to 1 in 14,000 (US). Good UK figures are lacking.
+## T
+| Type | What went wrong | Looks |
+| Hypoplastic | Too little enamel | Thin, pitted or grooved; normal hardness |
+| Hypomaturation | Protein not removed | Normal thickness, mottled, chips off |
+| Hypocalcified | Mineral not laid down | Soft, orange-brown, wears fast |
+| With large pulps (taurodontism) | Mixed | DLX3 |
+### Genes to know
+| Gene | Inheritance | Extra sign |
+| FAM83H | Dominant | Soft enamel; most common in some cohorts |
+| ENAM, AMBN, COL17A1 | Mostly dominant | Thin or pitted; COL17A1 carriers of skin fragility |
+| AMELX | X-linked | Stripes in girls |
+| MMP20, KLK4, WDR72 | Recessive | Poorly matured enamel; WDR72 acidosis |
+| FAM20A | Recessive | Kidney calcium, gum overgrowth, stuck teeth |
+| CNNM4 | Recessive | Cone-rod dystrophy (Jalili syndrome) |
+| ROGDI | Recessive | Fits, loss of skills (Kohlschütter-Tönz) |
+| SLC13A5 | Recessive | Newborn fits |
+| DLX3 | Dominant | Curly hair, dense bone |
+| LTBP3 | Recessive | Short trunk; aortic widening |
+| STIM1, ORAI1 | Recessive | Immune deficiency, weak muscles |
+| PEX1, PEX6, PEX26 | Recessive | Deafness (Heimler syndrome) |
+| LAMA3, LAMB3 | One or two copies | Skin blisters |
+### Biology
+Special cells lay down a protein scaffold (amelogenin and enamelin). Enzymes MMP20 and KLK4 then remove it, so that mineral can fill the space. The cells then die. So the stage of the fault decides the look: scaffold faults give thin enamel, and removal faults give soft enamel.
+## H
+- Were baby teeth and adult teeth both affected? From the day they came through?
+- Pain with cold or brushing. Chipping.
+- Illness, fevers or long antibiotics in the first 3 years; high-fluoride water or toothpaste eaten.
+- Light sensitivity, poor night or colour vision.
+- Fits, delay. Infections. Deafness.
+- Kidney stones, poor growth, thirst.
+- Blisters or scars.
+- Relatives with crowns or false teeth when young. Consanguinity.
+## E
+| Look at | Find |
+| All teeth | Same change on left and right? |
+| Colour | White spots, yellow, orange, brown |
+| Surface | Pits, grooves, chips |
+| Pattern in girls | Vertical stripes of normal and thin enamel |
+| Bite | Open at the front |
+| Gums | Overgrown (FAM20A) |
+| Hair, nails, skin | Curls, ridges, blisters |
+| Eyes | Nystagmus, dislike of light |
+How to separate it from fluorosis: fluorosis gives fine white lines that cross the tooth, matched on both sides, and mostly spares baby teeth. Ask where the family lived.
+## I
+- Dental X-rays. Enamel looks thin, or no brighter than dentine. Unerupted adult teeth can be seen, so both sets can be judged early.
+- R340. The panel has 31 genes.
+- For all without a gene result, and for FAM20A: kidney ultrasound, calcium, phosphate, kidney function.
+- WDR72: blood gas or bicarbonate, urine pH.
+- Light sensitivity: eye examination and retinal electrical test.
+- LTBP3: echocardiogram.
+## V
+### UK families (Leeds, 2025)
+A low-cost 19-gene test was used in 181 UK families with no other signs.
+| Finding | Result |
+| Gene found | 63 families (35%) |
+| Top three genes | COL17A1, FAM83H and MMP20: about half of the solved cases |
+| Cost for each sample | About £40 |
+It was a first screen. Exome testing would find more. At least 38 genes are now known. In a larger Leeds group (2026), ACP4 explained 9 of 129 families with a proven recessive type.
+### Kidneys
+- WDR72: in 6 families, 3 people had acid blood that fits renal tubular acidosis (2019).
+- FAM20A: both affected people in one family had calcium in both kidneys with no symptoms (2018).
+These groups are small. But a kidney scan is easy, and treatment protects the kidney.
+### Unusual results are common (Sudan, 2026)
+Eight families were studied, some with high fluoride. One had two PEX6 variants with enamel disease only, and no Zellweger signs. One had two LAMB3 variants with very mild skin disease. So read a “severe” gene result with the person in front of you.
+### Two-minute check: is it genetic? (review, 2026)
+| Feature | Genetic | Molar-incisor type |
+| Teeth | All, both sets | First adult molars and front teeth |
+| Sides | Matched | Often uneven |
+| Family | Often | Not usually |
+## X
+### Worked example: a child with well parents
+Example figures. Both parents have normal enamel. You think 70% recessive, 25% a new dominant variant, and 5% something else with low recurrence.
+- Recurrence = 0.70 × 0.25 + 0.25 × 0.01 + 0.05 × 0.01.
+- = 0.175 + 0.0025 + 0.0005 = about 18%.
+Testing turns this into 25% or about 1%.
+### AMELX
+| Parent | Child |
+| Affected father | All daughters affected (stripes); no sons |
+| Affected mother | 1 in 2 of sons and daughters |
+## D
+| Condition | Tells it apart |
+| Fluorosis | Lines, area, baby teeth spared |
+| Molar-incisor hypomineralisation | Few teeth; affects about 1 in 8 children |
+| <a href="#ref-dentinogenesis-imperfecta">Dentinogenesis imperfecta</a> | Glows; pulps fill in |
+| Coeliac disease | Grooves at one level; bowel signs |
+| Autoimmune polyglandular disease (AIRE) | Low calcium, thrush |
+| <a href="#ref-junctional-epidermolysis-bullosa">Junctional epidermolysis bullosa</a> | Blisters |
+| Vitamin D-dependent rickets | Bone signs, low calcium |
+## N
+- Enamel does not get worse by itself, but wear and decay build up.
+- Without care, back teeth can wear to the gum in childhood.
+- With early crowns, most keep their teeth.
+## M
+| Stage | Care |
+| Baby teeth | Steel crowns on molars; high-fluoride paste; pain control |
+| Mixed teeth | Protect first molars as they come; white coverings for front teeth |
+| Teens | Early ceramic crowns are used in some centres |
+| Adult | Crowns, bite rebuilding |
+- Refer to hospital children’s dentistry at the first tooth.
+- Give a school letter about looks, pain and cold drinks.
+- Offer psychology.
+## G
+- “The shell of the teeth did not form as it should. It is not from poor brushing.”
+- Look at the mother’s teeth under a bright light for stripes.
+- Pictures of grandparents can help.
+- Say what else the gene may affect, and what it does not.
+## P
+- No effect in pregnancy. Prenatal testing is rarely asked for.
+- Dental care is free in pregnancy on the NHS.
+## Q
+? Which two things does R340 ask for?
+= All or nearly all teeth in both sets, and other causes excluded.
+? Which gene needs a kidney scan?
+= FAM20A. WDR72 needs an acid check.
+? What do carrier women with AMELX show?
+= Vertical stripes.
+? Light sensitivity with enamel disease suggests which gene?
+= CNNM4 (Jalili syndrome).
+? Why can enamel not heal?
+= The cells that make it are lost once the tooth comes through.
+## W
+- Fits with enamel disease: neurology, and think of ROGDI and SLC13A5.
+- Repeated serious infections: immunology, and think of STIM1 or ORAI1.
+- Facial swelling: same-day dental care.
+- Known FAM20A with fever or loin pain: urgent kidney check.
+## S
+Contact, Oral Health Foundation, Changing Faces.
+## R
+- [Hany 2025: 181 UK families](https://doi.org/10.1155/humu/8942542)
+- [Liu 2026: ACP4](https://doi.org/10.1007/s00223-026-01512-y)
+- [Zhang 2019: WDR72 and acidosis](https://doi.org/10.1177/0022034518824571)
+- [Koruyucu 2018: FAM20A and kidneys](https://doi.org/10.1159/000486607)
+- [Mudawi 2026: families in Sudan](https://doi.org/10.1177/00220345261502419)
+- [Laouina 2026: genetic or not?](https://doi.org/10.7759/cureus.112445)
+
+@sturge-weber-syndrome
+## K
+- A port-wine birthmark on the forehead, with blood vessel changes over the brain and in the eye.
+- GNAQ p.Arg183Gln, mosaic. Not inherited.
+- Risk depends on where the mark is. Any part of the forehead, including the upper eyelid, is high risk.
+- Eye pressure first: check within a month of birth.
+- A normal early MRI does not exclude brain disease.
+- Weakness after a seizure can last for days and look like a stroke.
+## B
+About 1 in 20,000 to 50,000. A port-wine mark anywhere on the body is seen in about 1 in 300 babies. Most of these babies do not have the syndrome.
+## T
+| Type | Skin | Brain | Eye |
+| 1 (most common) | Yes | Yes | Often |
+| 2 | Yes | No | Maybe |
+| 3 (rare) | No | Yes | Usually no |
+### Biology
+One change in GNAQ in a vessel cell keeps a growth signal on. Early in pregnancy, the same small area of cells goes on to form vessels of the forehead, eye and the brain covering. This explains the link. The vessels over the brain are leaky and slow. Blood is “stolen”, and the brain below shrinks and gathers calcium. GNA11 is a rare cause. It can overlap with pigment marks (phacomatosis pigmentovascularis).
+## H
+- Age at first seizure. Type: one-sided? How long? Weak afterwards?
+- Bouts of weakness with headache or vomiting, with no seizure.
+- Watery eye, dislike of light, one eye larger.
+- Development, handedness before 1 year (this suggests weakness on the other side).
+- Headache and migraine.
+- Growth, tiredness (thyroid and growth hormone).
+- Head knocks: small bumps can set off a stroke-like bout.
+## E
+| Look at | Find |
+| Mark | Map it: draw a line from the outer corner of the eye to the top of the ear. Above it is forehead |
+| Eyes | Size, haze, squint, red reflex colour, dilated surface vessels |
+| Limbs | Strength, size, reflexes |
+| Vision | Loss of one half |
+| Mouth | Gum and lip overgrowth |
+| Rest of skin | Pigment marks, other stains, large limb |
+A mark and a true port-wine stain differ: a “stork mark” is pale, in the midline of the forehead and nape, and fades. A port-wine stain is darker, often one-sided, and stays.
+## I
+- Eye pressure and examination within the first month, then often.
+- MRI with contrast. See the timing below.
+- EEG in some units, for early signs.
+- Thyroid function if tired or on many drugs.
+- R327 on skin tissue if the diagnosis is unclear. Blood is negative.
+### Should a well baby with a high-risk mark have an MRI?
+| Source | Advice |
+| Great Ormond Street study (2014) | Brain MRI and urgent eye review for any forehead mark |
+| US consensus (2021) | No routine scan in a baby with no symptoms; select cases only. Neurology and eye follow-up for all |
+Reasons for: to plan rescue treatment, and early drugs in some. Reasons against: scans can be falsely normal, need sedation, and cause worry. Follow your regional neurology unit.
+## V
+### Where the mark lies
+| Study | Result |
+| UK, 192 children with facial marks (2014) | Any forehead mark was the best skin predictor. MRI was better still |
+| France, 66 infants with upper face marks (2015) | 11 (17%) had the syndrome, and 4 more were suspected. Half-face or midline marks were highest risk |
+Both clinics saw severe cases. The old rule about the first branch of the trigeminal nerve is out of date. The pattern follows how the face forms.
+### The gene (2013)
+GNAQ p.Arg183Gln was found in affected tissue from 23 of 26 people with the syndrome (88%) and 12 of 13 with an isolated mark (92%). It made up only 1 to 18% of the DNA. So the gene test cannot tell the syndrome from a simple birthmark.
+### Eyes (North American experts, 2026)
+All babies with a facial port-wine mark should be checked for glaucoma within a month of birth. Under 4 years, surgery is usually first. From 4 years, drops are tried first. They could not agree how often to check after that.
+### Drugs under study
+| Drug | Study | Result |
+| Sirolimus | 10 people, 6 months (2021) | Faster thinking speed. Three had shorter recovery from stroke-like bouts |
+| Cannabidiol | 10 people, 6 months (2023) | Better scores for neurology, anxiety and quality of life. One left early |
+Neither had a comparison group. Neither proves benefit.
+## X
+### Worked example: a normal scan at 6 weeks
+A baby has a high-risk mark. Start with 17%. Say an early MRI finds 70% of brain disease.
+- Brain disease, normal scan: 0.17 × 0.3 = 0.051.
+- No brain disease: 0.83.
+- Chance after a normal scan = 0.051 ÷ 0.881 = 6%.
+So parents still need a seizure plan.
+### Recurrence
+| Person | Chance |
+| Brothers and sisters | Not raised |
+| Children of an affected person | Not raised |
+## D
+| Condition | Tells it apart |
+| Simple port-wine mark | Normal eyes and brain |
+| <a href="#ref-capillary-and-arteriovenous-malformation">CM-AVM</a> | Many small patches, family history |
+| PHACE syndrome | Raised strawberry mark that grows after birth |
+| Megalencephaly with capillary marks (PIK3CA) | Large head, joined toes |
+| <a href="#ref-klippel-trenaunay-syndrome">Klippel-Trenaunay syndrome</a> | Limb |
+| Coeliac disease with brain calcium | No mark; back of the brain |
+| Microcephaly-capillary malformation (STAMBP) | Small head, many marks, severe fits; recessive |
+## N
+- Seizures in 75 to 90% of those with brain disease, mostly in the first 2 years.
+- Worse outlook: both sides affected, seizures before 6 to 12 months, poor control.
+- Glaucoma in 30 to 70%. Peaks in infancy and in teens or young adults.
+- Learning difficulty in about half. Some have normal learning and jobs.
+## M
+| Problem | Plan |
+| First seizure | Rescue drug at home; hospital early. Fever and dehydration make it worse |
+| Epilepsy | Early drug treatment; surgery review if two drugs fail |
+| Stroke-like bouts | Fluids, treat fever and seizures; low-dose aspirin in some units |
+| Glaucoma | Specialist eye unit for life |
+| Skin | Pulsed dye laser, from infancy if the family wishes |
+| Hormones | Test growth and thyroid |
+| Mood and learning | School plan, psychology |
+Aspirin in children needs specialist advice, because of Reye syndrome. Pause it as advised in flu or chickenpox.
+## G
+- “One cell changed as your baby was forming. Nothing caused it, and it is not in your family.”
+- Show parents a video of a one-sided seizure. They can look subtle.
+- Give the emergency plan in writing, with the word “stroke-like” in it.
+- Adults with a birthmark may never have had eye checks. Ask.
+## P
+- Not seen on scans before birth in most. No prenatal test.
+- Affected women: review seizures, drugs (avoid valproate) and eye pressure before pregnancy.
+## Q
+? Which part of the face carries the risk?
+= Any part of the forehead, including the upper eyelid.
+? Which gene and variant?
+= GNAQ p.Arg183Gln, mosaic.
+? Can a gene test separate the syndrome from a simple mark?
+= No. The same variant causes both.
+? What must be checked within a month of birth?
+= Eye pressure.
+? Is it inherited?
+= No.
+## W
+- Seizure over 5 minutes, or new weakness: 999.
+- Hazy, large or watery eye in a baby: eye unit the same day.
+- Severe headache with vomiting: urgent review.
+- Early hand preference before 1 year: neurology referral.
+## S
+Sturge-Weber UK, Epilepsy Action, Glaucoma UK, Changing Faces.
+## R
+- [Waelchli 2014: UK study of the mark](https://doi.org/10.1111/bjd.13203)
+- [Dutkiewicz 2015: French study](https://doi.org/10.1016/j.jaad.2014.11.009)
+- [Shirley 2013: GNAQ](https://doi.org/10.1056/NEJMoa1213507)
+- [Sabeti 2021: US consensus](https://doi.org/10.1016/j.pediatrneurol.2021.04.013)
+- [Abbas 2026: glaucoma](https://doi.org/10.1016/j.ogla.2025.11.003)
+- [Sebold 2021: sirolimus](https://doi.org/10.1016/j.pediatrneurol.2020.10.013)
+- [Smegal 2023: cannabidiol](https://doi.org/10.1016/j.pediatrneurol.2022.10.014)
+
+@klippel-trenaunay-syndrome
+## K
+- A port-wine mark, unusual veins and an overgrown limb. Two of the three are enough.
+- Slow flow. A warm limb with a buzz is fast flow: think of Parkes Weber syndrome (RASA1).
+- Most have a mosaic PIK3CA variant. It is part of the <a href="#ref-pik3ca-overgrowth-spectrum">PIK3CA overgrowth spectrum</a>.
+- Test affected tissue (R110), not blood.
+- Clots are the main danger, most of all around surgery.
+- Not inherited.
+## B
+About 1 in 20,000 to 100,000.
+## T
+| Feature | Klippel-Trenaunay | Parkes Weber |
+| Flow | Slow | Fast |
+| Limb | Large; normal warmth | Large; warm, buzz |
+| Mark | Dark, map-like, sharp edges | Pink, blurred |
+| Gene | PIK3CA, mosaic | RASA1 or EPHB4 |
+| Family | None | May have small patches |
+| Heart | Normal | Can fail |
+### Biology
+PIK3CA makes the working part of PI3 kinase, a growth switch. Changed cells in vein, lymph and fat layers grow too much. The time and place of the first change set the pattern. A wide vein on the outer side of the leg (lateral marginal vein) is an embryo vein that should have closed. The deep veins may be small or missing.
+## H
+- Which parts are large, and since when? Is growth in step with the other side?
+- Pain, heaviness, bleeding blebs, infections.
+- Blood in urine or stools; heavy periods.
+- Clots, breathlessness.
+- Shoes: two sizes?
+- Operations so far, and vein scans before them.
+- Family: small pink patches, brain bleeds.
+## E
+| Look at | Find |
+| Mark | Sharp edge; small blood or lymph blisters on it |
+| Veins | Wide vein down the outer leg. Look when standing |
+| Limb | Measure length and girth at fixed points |
+| Feet and toes | Large, joined or wide toes |
+| Flow | Feel for buzz and warmth. Listen |
+| Trunk | Soft fatty lumps, spine curve (CLOVES) |
+| Groin and genitals | Swelling, blebs |
+How to test for fast flow: lay the back of your hand on both limbs in turn. Then use a hand-held Doppler. A constant whoosh is not normal in slow-flow disease.
+## I
+- Doppler ultrasound first: flow, deep veins and clots.
+- MRI with vein images before any procedure.
+- Blood count, D-dimer, fibrinogen. A raised D-dimer with low fibrinogen shows clotting inside the veins.
+- R110 on affected tissue with deep reads. R326 for RASA1, EPHB4 and TEK in blood if there is a family history.
+- Leg length X-ray, yearly in growth.
+## V
+### The largest series (Mayo Clinic, 252 people, 1998)
+| Finding | Share |
+| Port-wine mark | 98% |
+| Unusual veins | 72% |
+| Overgrown limb | 67% |
+| All three | 63% |
+Most were managed without surgery. Leg length surgery was advised if the final gap would be over 2 cm. This was before gene tests, so some may have had other conditions.
+### The gene (Boston, 2015)
+A PIK3CA variant was found in tissue from 19 of 21 people (90%). Five variants explained about 80% of cases across related conditions. Many samples had fewer than 10% changed cells. This is why the right tissue and a deep test matter.
+### Cancer
+| Question | Answer from a 2019 survey and review |
+| Wilms tumour in children | A few cases. Risk under 5%. Routine kidney scans are not advised |
+| Adults | Basal cell skin cancer was the most reported. Watch skin over old ulcers and swelling |
+The survey relied on what members of a support group reported.
+### Alpelisib
+| Source | Result |
+| EPIK-P1, 37 people | 27% had lesions shrink by at least 20% at 24 weeks |
+| Review of 114 treated people (2026) | 97% said to improve in some way; side effects in 56%, mainly high sugar and diarrhoea |
+The US approved it in 2022, and the EU gave conditional approval in July 2026, from age 2, for severe disease. NICE has listed the topic, but had not started its appraisal when we checked in December 2026. There was no comparison group in these studies, and some authors work with the maker. Mild disease does not need it.
+## X
+### Worked example: read the numbers yourself
+The 2026 review reports that lesions shrank in “26 of 60 evaluable cases (47.3%)”.
+- 26 ÷ 60 = 43%, and not 47%.
+- 26 ÷ 55 = 47%. So five cases may have been left out.
+- Compare with “97% improved”. This counts any improvement, in reports with no control.
+Always check the sum, and ask who was counted.
+### Recurrence
+| Person | Chance |
+| Brothers, sisters, children | Not raised |
+| If RASA1 or EPHB4 | 1 in 2 |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-capillary-and-arteriovenous-malformation">Parkes Weber syndrome</a> | Fast flow |
+| <a href="#ref-proteus-syndrome">Proteus syndrome</a> | Starts after birth; distorts; sole folds |
+| Diffuse capillary malformation with overgrowth | Pale net-like mark; in-step growth; no vein trouble |
+| <a href="#ref-primary-lymphoedema">Primary lymphoedema</a> | Swelling, no mark |
+| Venous malformation (TEK) | Soft blue lump, no overgrowth |
+| Maffucci syndrome | Bone lumps in the hands |
+| <a href="#ref-beckwith-wiedemann-syndrome">Beckwith-Wiedemann spectrum</a> | Tongue, belly wall |
+| <a href="#ref-glomuvenous-malformations">Glomuvenous malformation</a> | Painful cobbled lumps; dominant |
+## N
+- Growth of the limb follows the child’s growth and then slows.
+- Pain and ulcers often get worse in adult life.
+- Clots are reported in 10 to 40%, depending on how hard people look.
+- Bowel or bladder bleeding suggests pelvic disease.
+- Life span is normal for most.
+## M
+| Problem | Plan |
+| Swelling, heaviness | Compression from childhood; new fit as they grow |
+| Vein | Close the marginal vein early in some units, if the deep veins work |
+| Lymph blebs | Skin care, laser, injections |
+| Infection | Early antibiotics |
+| Legs | Shoe raise; growth plate surgery if the gap will exceed 2 cm |
+| Surgery, flights, plaster casts | Clot plan with haematology |
+| Contraception | Avoid oestrogen |
+| Severe disease | Sirolimus or alpelisib through a vascular anomalies centre |
+## G
+- “A few cells changed before birth. The change is only in that part of the body.”
+- Blood tests are normal. Explain this before you test.
+- Warn that vein stripping without a scan can harm.
+- Ask about looks, sport and bullying.
+- “Klippel-Trenaunay-Weber” on old letters may hide a fast-flow condition. Check again.
+## P
+- Scan may show a large limb or cystic areas.
+- Affected women: high clot risk. Plan blood thinners, and scan the pelvis and spine before birth and spinal block.
+## Q
+? Name the three features.
+= Port-wine mark, unusual veins or venous malformation, and limb overgrowth.
+? Which gene, and which sample?
+= PIK3CA, in affected tissue.
+? A warm limb with a buzz suggests what?
+= Parkes Weber syndrome (RASA1 or EPHB4).
+? Are kidney scans for Wilms tumour advised?
+= No.
+? What should you check before vein surgery?
+= That the deep veins are present and working.
+## W
+- Breathlessness, chest pain, or a hot swollen limb: same-day hospital.
+- Heavy bleeding from bowel or bladder: emergency.
+- Fever with spreading redness: antibiotics the same day.
+- New ulcer or lump on old skin changes: biopsy.
+## S
+Birthmark Support Group, Lymphoedema Support Network, Changing Faces.
+## R
+- [Jacob 1998: 252 people](https://doi.org/10.1016/S0025-6196%2811%2963615-X)
+- [Luks 2015: PIK3CA](https://doi.org/10.1016/j.jpeds.2014.12.069)
+- [Blatt 2019: cancer risk](https://doi.org/10.1089/lrb.2018.0049)
+- [Singh 2024: US approval of alpelisib](https://doi.org/10.1158/1078-0432.CCR-23-1270)
+- [Pellegrino 2026: review of alpelisib](https://doi.org/10.3390/cells15090788)
+- [GeneReviews: PIK3CA overgrowth](https://www.ncbi.nlm.nih.gov/books/NBK153722/)
+
+@glomuvenous-malformations
+## K
+- Blue-purple, cobbled skin lumps that hurt when pressed.
+- GLMN at 1p22. One copy lost in all cells, and a second change in the lump.
+- Autosomal dominant. About 90% of people with a variant have lumps.
+- Skin and fat only. No bowel, brain or muscle disease.
+- Compression garments make the pain worse. This is the opposite of ordinary venous malformations.
+- Test: R326.
+## B
+Rare. They made up 5% of venous skin lesions in a series of 1,685 people. Nearly two thirds had a family history.
+## T
+| Point | Glomuvenous | Ordinary venous malformation |
+| Gene | GLMN, inherited | TEK, mostly mosaic |
+| Family history | 64% | 1% |
+| Look | Raised, cobbled, pink to dark blue | Soft, smooth, blue |
+| Press | Hurts; does not empty fully | Empties; not painful |
+| Pain | With touch, cold | On waking, after exercise, with hormones |
+| Depth | Skin and fat | Muscle and joint too |
+| Compression | Worse | Better |
+| Clotting tests | Normal | D-dimer may be raised |
+### Biology
+Glomulin is needed for muscle cells in vein walls to mature. Without it, the cells stay round (“glomus cells”). The first change is inherited. The second is new in a local cell, as in tumour genes. This explains why lumps are scattered, why they vary, and why new ones appear.
+### Words that confuse
+These used to be called “glomangiomas”. They are not the single painful tumour under a nail (glomus tumour). They have nothing to do with glomus tumours of the neck, which are <a href="#ref-hereditary-paraganglioma-sdhx">paragangliomas</a> (SDHx).
+## H
+- When did the first lump appear? New ones since?
+- What sets off pain: touch, cold, tight clothes?
+- Parents or cousins with blue lumps, even one or two.
+- Bleeding from the bowel or anaemia (this points to another condition).
+- Lumps under nails.
+- What have others called it? What treatment was tried?
+## E
+| Look at | Find |
+| Site | Arms and legs most often; also trunk |
+| Shape | Single dot, group of nodules, or a flat plaque along one area |
+| Surface | Rough, cobbled |
+| Feel | Firm. Press gently: it hurts and stays partly full |
+| Leg down | Does not swell much |
+| Relatives | Look at their skin too |
+| Skin colour | A few families have wide darker skin |
+The plaque type is seen in newborns. It can look like a bruise and raise a safeguarding concern. A photograph and early dermatology review help.
+## I
+- Usually a clinical diagnosis.
+- Ultrasound: slow flow, in skin and fat.
+- MRI if deep disease is a concern or surgery is planned.
+- Biopsy: rows of round glomus cells in the vein wall. Take it only if the diagnosis is unclear.
+- R326 in blood. A normal result does not fully exclude it.
+- No need for D-dimer, bowel tests or brain scans in a typical case.
+## V
+### 162 families (2013)
+| Finding | Result |
+| Different variants | 40 |
+| Most common variant | In almost 45% of families |
+| People with a variant | 381 |
+| No lumps | 37, so about 90% are affected |
+| Link between variant and severity | None |
+Severity ranged from one blue dot to a large plaque within the same gene.
+### Telling the two types apart (2004)
+In 1,685 people with venous skin lesions, the features in the table above separated the two types. The results were then checked by gene or biopsy. This is the source of the advice on compression.
+### Darker skin (China, 2024)
+Five families with widespread darker skin had GLMN loss variants. Some also had vein lumps. This is a new link and needs more reports.
+### Treatment
+Evidence is weak. Small lumps can be cut out. Injections and laser help some people, less well than in ordinary venous malformations. We found no trial.
+## X
+### Worked example: a well adult son
+A woman has glomuvenous malformations. Her son is 30, with clear skin. Penetrance is 90%.
+- Has the variant, no lumps: 1/2 × 0.1 = 0.05.
+- Does not have it: 1/2 = 0.5.
+- Chance that he carries it = 0.05 ÷ 0.55 = 9%.
+- Chance that his child is affected = 0.09 × 1/2 × 0.9 = 4%.
+If the family variant is known, a blood test gives a clear answer.
+### Recurrence
+| Setting | Chance |
+| Affected parent | 1 in 2 to inherit; 45% to have lumps |
+| Isolated case, variant in blood | Test parents; one may be a well carrier |
+| Variant only in tissue | Not raised |
+## D
+| Condition | Tells it apart |
+| Venous malformation (TEK) | See the table |
+| Dominant skin and mucosa venous malformations (TEK) | Lips and mouth; soft |
+| Blue rubber bleb naevus syndrome | Rubbery nipples of skin; bowel bleeding and anaemia |
+| Glomus tumour under the nail | Severe cold pain; think of <a href="#ref-neurofibromatosis-type-1">NF1</a> |
+| Maffucci syndrome | Bone lumps |
+| Bruise | Changes colour and fades |
+| Haemangioma | Grows after birth, then shrinks |
+| <a href="#ref-hereditary-haemorrhagic-telangiectasia">HHT</a> | Tiny red spots that blanch; nosebleeds |
+## N
+- Harmless. No cancer risk.
+- Lumps grow with the child. New ones can appear for years, or after injury.
+- Most people with a variant have lumps by age 20.
+- Pain can limit sport and sleep.
+- Pregnancy may bring new lumps or pain in some.
+## M
+| Situation | Plan |
+| No pain | Leave alone; explain |
+| Small painful lump | Remove it |
+| Large plaque | Specialist team; staged surgery, injections or laser |
+| Compression sock | Stop if it hurts |
+| Sport | Padding; no other limits |
+| Pain relief | Simple painkillers; avoid cold |
+| Anaesthetic | No special steps |
+Do not start blood thinners. They are for ordinary venous malformations with clotting.
+## G
+- “This is a skin and vein condition. It does not affect your brain, bowel or life span.”
+- Correct old letters that say “blue rubber bleb”, “glomus tumours” or “haemangiomas”. Wrong labels lead to wrong tests.
+- Adults may fear cancer because of the word “glomangioma”.
+- Testing a well child is rarely needed. Wait and look.
+- Offer camouflage advice.
+## P
+- No scan signs in most. A large plaque may be seen at birth.
+- Prenatal testing is possible but rarely asked for.
+- Lumps on the back: tell the anaesthetist before a spinal block.
+## Q
+? Which gene, and how is it inherited?
+= GLMN, autosomal dominant with a second hit in the lump.
+? How does pressing help you?
+= It hurts, and the lump does not empty fully.
+? Why avoid compression?
+= It makes the pain worse.
+? What share of people with a variant have lumps?
+= About 90%.
+? Do they need a bowel or brain scan?
+= No.
+## W
+- Anaemia or black stools: the diagnosis may be blue rubber bleb naevus. Bowel tests.
+- A buzz or warmth over a lump: fast flow. Refer.
+- A bruise-like plaque in a baby: early dermatology view, with normal safeguarding steps alongside.
+- Fast-growing or bleeding lump: biopsy.
+## S
+Birthmark Support Group, Changing Faces.
+## R
+- [Brouillard 2013: 162 families](https://doi.org/10.1159/000348675)
+- [Boon 2004: how to tell them apart](https://doi.org/10.1001/archderm.140.8.971)
+- [Brouillard 2002: GLMN found](https://doi.org/10.1086/339492)
+- [Jiang 2024: darker skin](https://doi.org/10.1093/bjd/ljae108)
+
+@capillary-and-arteriovenous-malformation
+## K
+- Many small pink-brown patches in one person, often with a pale ring. Often in the family too.
+- RASA1 (type 1) or EPHB4 (type 2). Autosomal dominant.
+- The patches are harmless. The hidden danger is a fast-flow vessel tangle in brain, spine or limb.
+- Brain lesions often show in infancy. Act early in a baby.
+- EPHB4 can look like <a href="#ref-hereditary-haemorrhagic-telangiectasia">HHT</a>, with red spots on the lips and nosebleeds.
+- Test: R326. RASA1 and EPHB4 are also on R186 (HHT).
+## B
+Often quoted as about 1 in 20,000 for RASA1 and 1 in 12,000 for EPHB4. Many people are never diagnosed.
+## T
+| Point | RASA1 (type 1) | EPHB4 (type 2) |
+| Patches | About 98% | About 98% |
+| Fine red vessels on lips, chest | Uncommon | Common |
+| Nosebleeds | Uncommon | Some |
+| Fast-flow lesions | About a third | About a fifth |
+| Parkes Weber limb | 8 to 12% | Less |
+| New variant | About 30% | About 20% |
+| Extra | Lymph problems in some | Vein of Galen malformation; fetal swelling |
+### Biology
+EPHB4 sits on the surface of vein cells. It passes a signal through RASA1, which is a brake on RAS. Arteries and veins then stay separate. With the brake lost, they join up. One copy is lost from birth. The second copy is lost in one spot, and a patch or tangle grows there. A 2013 study showed this second loss in tissue.
+## H
+- Patches: number, when they came, new ones since.
+- As a baby: fast breathing, poor feeding, large head, fits.
+- Headache, weakness, back pain, change in walking or bladder.
+- Nosebleeds.
+- Swollen or longer limb.
+- Relatives with “birthmarks”, brain bleeds, early stroke or a large leg.
+- Pregnancies with fetal swelling or chest fluid.
+## E
+| Look at | Find |
+| Patches | 1 to 2 cm, round or oval, pink to brown; random sites |
+| Halo | Pale ring; or many tiny white dots with a red centre |
+| Warmth, buzz | Over a patch or limb |
+| Lips, tongue, chest | Fine red vessels (EPHB4) |
+| Limb | Longer, wider, warm (Parkes Weber) |
+| Head in a baby | Large, scalp veins, noise over the skull |
+| Heart | Fast pulse, murmur, large liver |
+| Nerves | Power, reflexes, walking |
+How to check a patch: warm your hand first. Compare the patch with skin beside it. Press with a glass: it blanches. Then listen with the bell of a stethoscope.
+## I
+- R326 in blood. Ask about copy number: large deletions were found in 5 of 60 people with RASA1 disease.
+- If the picture is of HHT, R186 has both genes on its panel.
+- R327 on tissue if there is one patch type area and no family history.
+- MRI of brain with vessels once a variant is found. Many units add the spine. In a baby with signs, do it at once.
+- Doppler of any warm area. Echocardiogram if signs of heart strain.
+- Parents: skin check and test.
+### Do all need a scan?
+There is no agreed UK plan that we could find. GeneReviews (2019) advises repeat scans only if signs appear. Many vascular centres do one brain and spine MRI at diagnosis, since most lesions are present early.
+## V
+### When to think of RASA1 (261 people, 2013)
+| Group tested | RASA1 variants |
+| Typical many small patches | 68 of 100 |
+| Ordinary port-wine mark | 0 of 100 |
+| Sturge-Weber syndrome | 0 of 37 |
+| Single AVM | 0 of 24 |
+So the pattern of patches decides who to test. A single mark or a single AVM is not enough.
+### EPHB4 (2017)
+Variants were found in 54 families with typical patches and no RASA1 variant. Fine red vessels were part of the picture. It can be mistaken for HHT.
+### A US laboratory series (2018)
+Of 69 people with a RASA1 variant, 75% had patches and 45% had a fast-flow lesion. This differs from family studies, because laboratories get samples from sicker people. Nine variants were of uncertain meaning.
+### Before birth (2023)
+Twenty-five cases are known with signs before birth. Findings were extra fluid, swelling and chest fluid. Look at the parents’ skin when a fetus has unexplained swelling.
+## X
+### Worked example: a new baby
+A father has RASA1 disease. What is the chance that his baby has a fast-flow lesion?
+- Inherits: 1/2.
+- Fast-flow lesion if inherited: about 1/3.
+- Chance = 1/2 × 1/3 = 17%.
+- After a normal gene test: close to zero, and no scan is needed.
+A cord blood or early test spares half of babies an MRI.
+### Recurrence
+| Setting | Chance |
+| Affected parent | 1 in 2; about 90 to 95% of these show signs |
+| New variant | Low; allow for mosaicism |
+| Parent with only a few patches | Count as affected. Test |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-hereditary-haemorrhagic-telangiectasia">HHT</a> | Nosebleeds, red spots, lung AVMs; no large pink patches |
+| <a href="#ref-neurofibromatosis-type-1">Café-au-lait patches</a> | Brown, do not blanch |
+| <a href="#ref-sturge-weber-syndrome">Sturge-Weber syndrome</a> | One large face mark; not inherited |
+| <a href="#ref-klippel-trenaunay-syndrome">Klippel-Trenaunay syndrome</a> | Slow flow; one limb |
+| <a href="#ref-pten-hamartoma-tumour-syndrome">PTEN disease</a> | Large head; AVMs with fat |
+| Hereditary benign telangiectasia | Fine red vessels only |
+| <a href="#ref-cerebral-cavernous-malformations">Cavernous malformations</a> | Slow flow in brain; seen on MRI |
+## N
+- Most people have patches only, and a normal life span.
+- Lesions in brain or spine can bleed, cause fits, or strain the heart. Most show before age 5.
+- Parkes Weber limb: overgrowth, pain, ulcers and heart strain in some.
+- New patches appear through childhood.
+## M
+| Finding | Plan |
+| Patches | Nothing, or camouflage. Laser gives mixed results |
+| Brain or spine AVM | Neurovascular team the same week, or the same day if ill |
+| Baby in heart failure | Specialist vein of Galen or AVM centre |
+| Parkes Weber limb | Vascular anomalies team; heart checks; avoid needless surgery |
+| Nosebleeds | As for HHT |
+| Trametinib | Used in a few people with severe disease; research only |
+Lung checks as in HHT are not routine. Use judgement if there are low oxygen levels or an unclear diagnosis.
+## G
+- “The marks are a clue. They are not dangerous, but they tell us to look inside.”
+- Look at the skin of both parents and all the children.
+- Test children early, because the result changes what you do in infancy.
+- Explain stroke signs, and when to call 999.
+- A relative with a “simple birthmark” and a brain bleed may have had this.
+## P
+- Known variant: CVS or PGT. Detailed scan of fetal brain, heart and fluid.
+- Affected women: brain and spine imaging before pregnancy or a spinal block, by specialist advice.
+- Fetal swelling with parents who have patches: test RASA1 and EPHB4 (both are on R21).
+## Q
+? Which two genes?
+= RASA1 and EPHB4.
+? Which skin pattern should make you test?
+= Many small round pink patches, often with a pale ring.
+? Which type looks like HHT?
+= Type 2, EPHB4.
+? Which limb condition belongs here?
+= Parkes Weber syndrome, fast flow.
+? Why scan babies early?
+= Brain lesions often show in infancy.
+## W
+- Baby with patches and fast breathing, poor feeding or a fast-growing head: same-day hospital.
+- Sudden headache, weakness or fits: 999.
+- Back pain with weak legs or bladder change: emergency MRI of the spine.
+- Warm, buzzing limb with ulcers: vascular team soon. Do not cut it.
+## S
+Butterfly AVM Charity, Birthmark Support Group.
+## R
+- [Revencu 2013: 261 people tested](https://doi.org/10.1002/humu.22431)
+- [Amyere 2017: EPHB4](https://doi.org/10.1161/CIRCULATIONAHA.116.026886)
+- [Wooderchak-Donahue 2018: 69 people](https://doi.org/10.1038/s41431-018-0196-1)
+- [Coccia 2023: before birth](https://doi.org/10.3390/genes14030549)
+- [GeneReviews: CM-AVM syndrome](https://www.ncbi.nlm.nih.gov/books/NBK52764/)
+
+@primary-lymphoedema
+## K
+- Swelling because lymph vessels did not form or do not work.
+- Sort by age at onset, body part, and other signs. The UK standard is the St George’s pathway.
+- From birth, both feet: Milroy disease (FLT4).
+- From puberty, with extra eyelashes: FOXC2.
+- With warts, infections, deafness or low monocytes: GATA2. This one can lead to leukaemia.
+- Girls: check chromosomes for <a href="#ref-turner-syndrome">Turner syndrome</a>.
+- Test: R136. The Directory names clinics in Derby and at St George’s for advice.
+## B
+Often quoted as about 1 in 6,000 under age 20, and 1 in 100,000 overall. The true figure is not known.
+## T
+### Five groups (St George’s)
+| Group | Examples |
+| Part of a syndrome | Turner, <a href="#ref-noonan-syndrome">Noonan</a>, KIF11 (small head, retina) |
+| With a vessel malformation or uneven growth | <a href="#ref-pik3ca-overgrowth-spectrum">PIK3CA</a>, <a href="#ref-capillary-and-arteriovenous-malformation">RASA1, EPHB4</a> |
+| General, with chest or belly fluid | PIEZO1, CCBE1, FAT4, ADAMTS3 |
+| From birth (under 1 year) | FLT4, VEGFC |
+| Later (over 1 year) | FOXC2, GATA2, GJC2, CELSR1 |
+### Biology
+VEGF-C tells lymph vessels to grow through its receptor, VEGFR-3 (FLT4). FOXC2 and GATA2 build the valves. In Milroy disease, vessels are present but do not take up fluid. In FOXC2 disease, fluid goes in but falls back through weak valves.
+## H
+- Age when swelling began. One side or both? Hands, face, genitals?
+- Swelling, fluid or thick neck on scans before birth.
+- Loose stools, poor growth, breathlessness (internal lymph leak).
+- Infections of the skin: how many a year?
+- Warts, deafness, unusual infections, anaemia, leukaemia in the family.
+- Sore, watery eyes, or eyelashes plucked for years.
+- Cleft, heart defect, varicose veins.
+- Travel, cancer, surgery, weight.
+## E
+| Look at | Find |
+| Second toe | Try to pinch the skin at its base. If you cannot lift a fold, lymphoedema is likely (Stemmer sign) |
+| Foot | Deep creases, small upturned nails, wide leg veins |
+| Eyelids | A second row of lashes at the inner edge. Use a bright light, or ask an eye clinic |
+| Lids | Droop |
+| Skin | Warts, blebs, redness, vessel marks |
+| Head | Small head (KIF11) |
+| Neck, height, chest | Turner or Noonan signs |
+| Belly and chest | Fluid |
+## I
+- R136. Karyotype or array for girls.
+- Blood count with monocytes. Low monocytes suggest GATA2.
+- Lymph scan (lymphoscintigraphy): tracer from the toes should reach the groin.
+- Leg vein ultrasound in FOXC2 disease.
+- Albumin, immunoglobulins, lymphocytes, stool alpha-1 antitrypsin for gut loss.
+- KIF11: eye examination, even with no symptoms.
+- Older adults with new swelling: exclude cancer, clots, heart, kidney and liver disease first.
+## V
+### Does the pathway work? (St George’s audit, 2020)
+| Group | Molecular diagnosis |
+| All patients | 26% |
+| Those tested | 41% |
+These are specialist clinic figures. A world review (2021) gives about a third. So most people still have no gene result, and a normal test does not mean that it is not genetic.
+### Milroy disease (GeneReviews)
+| Sign | Share |
+| Fluid around the testis in males | 37% |
+| Wide veins below the knee | 23% |
+| Skin infection | About 20% |
+| Upturned toenails | 14% |
+### FOXC2 disease (GeneReviews)
+Extra lashes are seen in 94%. About 75% have eye symptoms. One in four is a new variant. Heart defects, cleft and kidney differences occur in some.
+### GATA2 (2011)
+Eight variants were found in families with lymphoedema and acute myeloid leukaemia (Emberger syndrome). Much of the work was done in London.
+### PIEZO1 (2015, 2018)
+Two lost copies cause swelling before birth, which often clears soon after birth. Swelling of face and limbs can return in childhood. One gain-of-function copy causes a red cell condition, which can also bring fetal swelling.
+### New genes
+TIE1 was found in 3 of 755 people (2024). It is on the R136 panel. ANGPT2 was not on it when we checked.
+## X
+### Worked example: what one eyelash is worth
+Example figures. A man of 20 has new swelling of both legs. Say 5% of such people have FOXC2 disease. Extra lashes are seen in 94% with it, and in 1 in 1,000 others.
+- With lashes: 0.05 × 0.94 = 0.047. Without FOXC2: 0.95 × 0.001 = 0.001. Chance = 98%.
+- No lashes: 0.05 × 0.06 = 0.003, against 0.949. Chance = 0.3%.
+Look at the eyelids before you send the test.
+### Recurrence
+| Setting | Chance |
+| FLT4, FOXC2, GATA2 | 1 in 2; about 85 to 95% of those with FLT4 or FOXC2 variants have signs |
+| PIEZO1, CCBE1, FAT4 | 1 in 4 |
+| Unknown, no family history | Low, perhaps a few percent. No firm figure |
+| Unknown, affected parent | Up to 1 in 2 |
+## D
+| Condition | Tells it apart |
+| Lipoedema | Women; both legs; feet spared; bruises, tender |
+| Vein disease | Brown skin, ulcers |
+| Heart, kidney, liver disease | Pits easily; blood tests |
+| Cancer or its treatment | New swelling in an adult |
+| Filariasis | Travel |
+| <a href="#ref-klippel-trenaunay-syndrome">Klippel-Trenaunay syndrome</a> | Mark, veins, long limb |
+| Hereditary angioedema | Comes and goes in days |
+| Tight band or self-applied tourniquet | Sharp line |
+## N
+- Milroy: mostly stable. Some improve in the first years.
+- Later types: slow increase. Each infection does more harm.
+- Internal disease: weight loss, low proteins, infections.
+- GATA2: risk of marrow failure and leukaemia builds through teens and adult life.
+- Long-standing swelling: rare skin cancer (angiosarcoma).
+## M
+| Need | Plan |
+| Swelling | Compression garments, bandaging, exercise, raised legs |
+| Skin | Wash, moisturise, treat fungus, avoid cuts |
+| Infection | Antibiotics at once; daily low dose if repeated |
+| Weight | Support |
+| GATA2 | Haematology now; blood counts; consider transplant; HPV vaccine |
+| FOXC2 | Eye clinic for lashes; heart scan |
+| Gut loss | Low long-chain fat diet with MCT, by a specialist team |
+| Surgery | Selected cases only |
+Water tablets do not help lymphoedema.
+## G
+- “The drains under the skin are too few, or their valves leak.”
+- Tell adults that swelling can be controlled, but it needs daily care.
+- Look at the feet and eyelids of parents and children.
+- GATA2 result: this is also a leukaemia risk result. Test relatives before any is used as a donor.
+- Teens find garments hard. Ask about clothes, shoes and swimming.
+## P
+- Raised nuchal, foot swelling, chest fluid or hydrops: R21 includes the main genes.
+- Milroy disease: swollen feet may be seen from 12 to 15 weeks. Outlook is good.
+- FOXC2: fetal heart scan.
+- Affected women: refit garments; swelling may rise.
+## Q
+? Swelling of both feet from birth: which gene?
+= FLT4 (Milroy disease).
+? Extra eyelashes and leg swelling at puberty?
+= FOXC2.
+? Which gene needs a haematologist?
+= GATA2.
+? What is Stemmer sign?
+= You cannot pinch up a fold of skin at the base of the second toe.
+? Which test must a girl with lymphoedema have?
+= Chromosomes, for Turner syndrome.
+## W
+- Hot, red, spreading skin with fever: antibiotics today; hospital if unwell.
+- Low blood counts with lymphoedema: haematology this week.
+- New one-sided swelling in an adult: exclude clot and cancer.
+- Breathlessness with chest fluid: same-day review.
+- Purple lump on an old swollen limb: urgent biopsy.
+## S
+Lymphoedema Support Network, Turner Syndrome Support Society, Noonan Syndrome Association.
+## R
+- [Gordon 2020: St George’s pathway and audit](https://doi.org/10.1136/jmedgenet-2019-106084)
+- [Brouillard 2021: review](https://doi.org/10.1038/s41572-021-00309-7)
+- [Ostergaard 2011: GATA2](https://doi.org/10.1038/ng.923)
+- [Fotiou 2015: PIEZO1](https://doi.org/10.1038/ncomms9085)
+- [Brouillard 2024: TIE1](https://doi.org/10.1172/JCI173586)
+- [GeneReviews: Milroy disease](https://www.ncbi.nlm.nih.gov/books/NBK1239/)
+- [GeneReviews: lymphedema-distichiasis](https://www.ncbi.nlm.nih.gov/books/NBK1457/)
+
+@congenital-and-other-naevi
+## K
+- A naevus is a birthmark made of one type of skin cell that carries a mosaic variant.
+- Pigmented (melanocytic) naevi at birth: mostly NRAS. Epidermal and sebaceous naevi: mostly HRAS or KRAS.
+- Two or more pigmented naevi at birth, of any size: one MRI of brain and spine, best by 6 months.
+- Melanoma risk is low for most. It is highest with a very large naevus and an abnormal scan.
+- Taking off the naevus does not remove the melanoma risk.
+- One type can be passed on: epidermal naevi with KRT1 or KRT10 changes. Biopsy these.
+## B
+| Naevus | How common |
+| Any small pigmented naevus at birth | About 1 in 100 |
+| Large (over 20 cm in adult size) | About 1 in 20,000 |
+| Sebaceous or epidermal | About 1 in 1,000 |
+## T
+| Naevus | Gene (mosaic) | Watch for |
+| Melanocytic, large or many | NRAS (mostly p.Gln61); BRAF in a few | Brain, melanoma |
+| Speckled lentiginous | HRAS, NRAS | Nerve and muscle signs |
+| Sebaceous | HRAS, KRAS | Eye, brain, rickets |
+| Keratinocytic epidermal | HRAS, FGFR3, KRAS | Bones, brain |
+| Epidermolytic epidermal | KRT1, KRT10 | A child with whole-body disease |
+| Becker | ACTB | Breast or muscle small on that side |
+| Blue-grey patches (dermal melanocytosis) | GNAQ, GNA11 in large types | Eye, vessels |
+| Linear “comedo” | NEK9 | None |
+| One-sided, sharp midline | NSDHL (CHILD syndrome) | Limbs, girls |
+### Biology
+The same RAS variants in every cell would be lethal, or would cause a different condition. In one early cell, they give a naevus. The earlier the change, the more skin and other tissue is affected. If the cell can also become part of the brain, there are brain signs. For melanoma, more changes must build up.
+## H
+- How many naevi at birth, and how many now?
+- Any lump, bleeding or fast change?
+- Fits, large head, vomiting, delay.
+- Itch, dry or fragile skin, hair growth.
+- Bone pain, bowing, fractures (rickets).
+- Eye problems.
+- Has anyone in the family had scaly skin all over?
+- What do people say to the child? How do parents feel?
+## E
+| Look at | Find |
+| Size | Measure the longest side. Multiply for growth: a head naevus grows about 1.7 times, leg about 3.3 times |
+| Surface | Hair, folds, lumps. Feel each lump |
+| Satellites | Count the small ones |
+| Scalp | Yellow-orange hairless plaque (sebaceous) |
+| Lines | Do they follow Blaschko lines? |
+| Eyes | Growths on the white of the eye |
+| Nerves, head, spine | Fits, weakness, dimple |
+| Bones | Bowed legs |
+Feeling is as important as looking. Melanoma in these children often starts deep, as a firm lump under the skin.
+## I
+- MRI of brain and spine, one scan, if there were two or more pigmented naevi at birth. Before 6 months, pigment shows best.
+- R327 on naevus tissue when it will change care.
+- Phosphate, vitamin D and FGF23 in large sebaceous or epidermal naevi.
+- Biopsy of epidermal naevi with thick, fragile scale. Look for epidermolytic change.
+- Biopsy of any new hard lump. Ask for a pathologist who knows these naevi: harmless lumps in babies can look like cancer.
+## V
+### The gene (London, 2013)
+In 15 people with many naevi, 12 had an NRAS variant at position 61. The same one was found in skin and brain, but not in blood. Loss of the second copy was seen when melanoma began in two people.
+### Who has brain changes? (Great Ormond Street, 2015)
+| Finding | Result |
+| Children scanned | 289 |
+| Abnormal scan (more than one naevus at birth) | 21% |
+| Best predictor of fits, delay or brain surgery | The scan |
+| Pigment inside the brain only (28 children) | No cancer and no deaths in the study |
+| Other changes (18 children) | Mixed; needs individual advice |
+So one scan sorts most children into low and higher risk. New nerve signs need another scan, with contrast.
+### Melanoma
+Great Ormond Street reviewed 25 years of cases (2017). Risk in childhood follows how severe the naevus is. Older papers over-counted, because cancers are more likely to be published. For tumours with NRAS, MEK-blocking drugs have been used.
+### New treatment reports
+- A baby with brain covering disease started azacitidine and trametinib at 6 weeks. At 4 years he was developing normally (2026). This is one child.
+- Trametinib has eased itch and pain in a few reports. It is not a standard treatment.
+### Epidermal naevi (review of 141 people, 2026)
+| Point | Result |
+| Variant found | 79% overall; 78% in skin, 28% in blood |
+| Signs outside the skin | 28% |
+| Passed from parent to child | 15 families, mostly KRT1 or KRT10 |
+Published cases are more severe than those in clinic.
+## X
+### Worked example: what the scan tells parents
+Example figures. A group of children has a 2% lifetime melanoma risk. The scan is abnormal in 21%, and their risk is 8%.
+- Share from abnormal scans: 0.21 × 8 = 1.7.
+- What is left: 2 − 1.7 = 0.3, spread over the other 79%.
+- Risk with a normal scan: 0.3 ÷ 0.79 = about 0.4%.
+A normal scan is very good news.
+### Recurrence
+| Naevus | Chance |
+| Melanocytic, sebaceous, most epidermal | Not raised for brothers, sisters or children |
+| Epidermolytic (KRT1, KRT10) | Up to 1 in 2 if the eggs or sperm carry it. The child has whole-body <a href="#ref-autosomal-recessive-congenital-ichthyosis">ichthyosis</a> |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-approach-cafe-au-lait-patches">Café-au-lait patch</a> | Flat, even, no hair |
+| Blue-grey patch over the back | Common in darker skin; fades. Record it, as it can look like bruising |
+| <a href="#ref-incontinentia-pigmenti">Incontinentia pigmenti</a> | Blisters first; girl |
+| <a href="#ref-proteus-syndrome">Proteus syndrome</a> | Overgrowth |
+| CHILD syndrome | One side; inflamed |
+| Phacomatosis pigmentovascularis | Pigment and vessel marks together |
+| Atypical mole syndrome (CDKN2A) | Many moles later in life; <a href="#ref-melanoma-pancreatic-cancer-syndrome">family melanoma</a> |
+## N
+- Pigmented naevi often lighten in the first years. New small ones appear.
+- Most children with a normal scan develop normally.
+- Sebaceous naevi thicken at puberty. Harmless growths are common, and basal cell cancer is uncommon.
+- Living with a visible difference is often the main burden.
+## M
+| Need | Plan |
+| Large or many pigmented naevi | Refer to a specialist clinic such as Great Ormond Street |
+| Surgery | For looks or function. Explain that it does not lower cancer risk |
+| Skin | Moisturiser, sun cover, itch care |
+| New lump | See within 2 weeks |
+| Rickets with a naevus | Bone clinic: phosphate and vitamin D; FGF23-blocking drug in some |
+| Sebaceous naevus | Removal is optional; decide with the child when older |
+| Mind | Psychology, school support, camouflage |
+Avoid dermabrasion or laser as “cancer prevention”. They can hide changes.
+## G
+- “One skin cell changed very early on. All the cells that came from it carry the mark.”
+- “It is not in your eggs or sperm” is true for most, but not for epidermolytic naevi.
+- Use the family’s own word: mark, mole, naevus.
+- Give numbers for cancer risk that match this child, not the highest figure on the internet.
+- Show parents how to feel for lumps once a month.
+## P
+- Not seen on routine scans in most.
+- Adults with an epidermolytic naevus: offer advice before pregnancy, and prenatal testing if a variant is known.
+- Pigmented naevi can darken or grow in pregnancy. A new hard lump still needs a check.
+## Q
+? Which gene causes most large pigmented naevi?
+= NRAS, mosaic.
+? Who needs an MRI?
+= A baby with two or more pigmented naevi at birth, of any size.
+? Does surgery remove the melanoma risk?
+= No.
+? Which naevus can lead to a child with whole-body disease?
+= Epidermolytic epidermal naevus (KRT1 or KRT10).
+? Bowed legs with a large sebaceous naevus: what is the link?
+= FGF23 makes the kidney lose phosphate, and this causes rickets.
+## W
+- New firm lump, ulcer or bleeding: urgent specialist view within 2 weeks.
+- Fits, vomiting, fast head growth or new weakness: same-day MRI.
+- Hot, painful skin: infection; treat.
+- Bone pain or bowing: check phosphate.
+## S
+Caring Matters Now, Changing Faces, Nevus Outreach (US).
+## R
+- [Kinsler 2013: NRAS](https://doi.org/10.1038/jid.2013.70)
+- [Waelchli 2015: MRI and outcome](https://doi.org/10.1111/bjd.13898)
+- [Kinsler 2017: melanoma](https://doi.org/10.1111/bjd.15301)
+- [Raljević 2026: early drug treatment in one child](https://doi.org/10.1186/s40348-026-00233-4)
+- [Zhang 2026: epidermal naevi](https://doi.org/10.1111/1346-8138.70535)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

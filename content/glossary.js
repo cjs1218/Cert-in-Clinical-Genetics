@@ -466,6 +466,19 @@ heparan sulfate = long sugar chains on cells that hold growth signals in place.
 cerebriform = folded like the surface of the brain. Used for the thick skin on the sole in Proteus syndrome.
 lattice = thin patches at the edge of the retina that can tear.
 keloid = a raised scar that grows beyond the edge of the wound.
+hypodontia = one to five adult teeth that never formed, not counting wisdom teeth.
+oligodontia = six or more adult teeth that never formed, not counting wisdom teeth.
+fluorosis = white lines or brown marks on teeth from too much fluoride while they formed.
+port-wine stain; port-wine mark; port-wine birthmark = a flat red or purple birthmark made of wide small vessels. It does not fade.
+fast-flow = a vessel lesion where arteries feed straight into veins. It may feel warm and buzz.
+slow-flow = a vessel lesion made of veins, small vessels or lymph vessels, with no direct artery feed.
+sclerotherapy = an injection that scars a vessel closed.
+lymphoscintigraphy = a scan that follows a tracer from the feet or hands to show if lymph vessels work.
+Stemmer sign = you cannot pinch up a fold of skin at the base of the second toe. It suggests lymphoedema.
+distichiasis = an extra row of eyelashes on the inner edge of the lid.
+naevus; naevi = a birthmark or mole made of one type of skin cell.
+epidermolytic = skin cells that burst because their keratin scaffold is weak. Seen under a microscope.
+D-dimer = a blood test that rises when clots form and break down.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

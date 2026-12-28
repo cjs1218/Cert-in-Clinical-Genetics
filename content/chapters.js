@@ -2849,7 +2849,7 @@ S Proteus Syndrome Foundation UK.
 B Missing one or a few teeth affects about 5 to 6% of people. Six or more missing (oligodontia) affects about 1 in 700. WNT10A is the commonest gene. MSX1 and PAX9 affect mainly premolars or molars.
 H Baby and adult teeth missing, late eruption, sweating, hair, nails, dry eyes, clefts. • Bowel polyps or cancer. • Chemotherapy or radiotherapy in childhood.
 E Tooth number and shape (cone or peg), hair, brows, skin, nails, palate, lips for pits, and hands.
-I Dental panoramic X-ray from about 9 to 10. • R163 for ectodermal signs. • R211 criteria for AXIN2 when there are polyps or bowel cancer. • Array if there is delay.
+I Dental panoramic X-ray from about 9 to 10. • R163 for ectodermal signs (includes AXIN2 and WNT10A; PAX9 is on R27). • Polyps or bowel cancer: R211, and ask separately for AXIN2, which is not on that panel. • Array if there is delay.
 D Hypohidrotic ectodermal dysplasia, Van der Woude syndrome, incontinentia pigmenti, Axenfeld-Rieger, Down, Ellis-van Creveld and Witkop (MSX1: nails) syndromes.
 N Stable: teeth do not appear later. Jaw bone thins where teeth are missing. AXIN2 families have raised polyp and bowel cancer risk, though figures come from few families.
 M Joint dental and orthodontic care: spacing, bridges, dentures, then implants after growth. • AXIN2: discuss bowel surveillance with a polyposis specialist. • Cooling advice if sweating is reduced.
@@ -2861,7 +2861,7 @@ S Ectodermal Dysplasia Society.
 B Enamel is made once, so faults are permanent. Over 20 genes are known. It affects about 1 in 700 to 14,000 depending on the population. Patterns: thin (hypoplastic), soft (hypocalcified) or poorly matured.
 H All teeth in both sets, sensitivity, sight, seizures, kidney stones, nails, hearing. • Family pattern. • Exclude fluoride and early illness.
 E Colour, thickness, chipping, open bite, gum overgrowth. X-linked: vertical stripes in girls. Hair, nails, skin, eyes and height.
-I Dental X-ray. • R340. • Kidney ultrasound for FAM20A (enamel-renal syndrome). • Eye test with light sensitivity (CNNM4). • EEG if seizures (ROGDI).
+I Dental X-ray. • R340. • Kidney ultrasound for FAM20A (enamel-renal syndrome). • Bicarbonate for WDR72 (acid blood). • Eye test with light sensitivity (CNNM4). • EEG if seizures (ROGDI).
 D Fluorosis, molar-incisor hypomineralisation, dentinogenesis imperfecta, coeliac disease, tricho-dento-osseous syndrome (DLX3), Heimler syndrome (PEX1, PEX6), junctional epidermolysis bullosa carriers and autoimmune polyglandular disease type 1.
 N Sensitivity, wear and appearance affect eating and confidence. The condition itself does not progress, but damage builds up.
 M Early referral to specialist children’s dentistry. • Sealants, composite, crowns, desensitising. • Orthodontic plan. • Address school teasing. • FAM20A: kidney team, with calcium and kidney function checks.
@@ -2873,7 +2873,7 @@ S Amelogenesis imperfecta groups through Contact.
 B A mosaic GNAQ p.Arg183Gln variant in vessel cells affects face, brain covering and eye. GNA11 is a rare cause. It affects about 1 in 20,000 to 50,000. A facial birthmark alone, without high-risk pattern, is much commoner (about 1 in 300).
 H Seizures, usually before 1 year, often one-sided. • Headache, weakness after seizures, development, eye enlargement or watering.
 E Port-wine mark on the forehead (including any part of the upper lid or midline) carries most risk. Eye size, visual fields, limb strength, gum overgrowth and other birthmarks.
-I MRI with contrast after about 3 months if well, or at once if seizures; early scans can be falsely clear. • Eye pressure in the first weeks. • EEG. • Tissue testing (R327) in unclear cases.
+I MRI with contrast at once if there are seizures or weakness. In a well baby, units differ on whether to scan; early scans can be falsely clear. • Eye pressure within the first month. • EEG. • Tissue testing (R327) in unclear cases.
 D Isolated port-wine mark, CM-AVM (RASA1), PIK3CA overgrowth, PHACE syndrome (haemangioma), Klippel-Trenaunay syndrome, and occipital calcification with coeliac disease.
 N Seizures affect about 75 to 90% of those with brain involvement. Onset before 1 and two-sided disease predict disability. Glaucoma affects 30 to 70%, with peaks in infancy and young adults. Growth hormone lack and low thyroid function are recognised.
 M Seizure rescue plan and early drug treatment. • Low-dose aspirin is used in some centres. • Refer for epilepsy surgery early if drugs fail. • Eye checks every few months, then yearly for life. • Pulsed dye laser. • Migraine and school support.
@@ -2887,7 +2887,7 @@ H Birthmark, swelling, pain, bleeding from skin or bowel, clots, infections, gro
 E Map stain with sharp edges, side veins (lateral marginal vein), limb length and girth, feet, thrill or warmth (should be absent), blebs and pelvic signs.
 I Doppler ultrasound for flow and deep veins. • MRI with vein imaging. • Blood count, D-dimer, fibrinogen. • R110 on tissue; R326 if other vascular genes are likely. • Leg length X-ray.
 D Parkes Weber syndrome (RASA1), CLOVES, Proteus syndrome, Maffucci syndrome, venous malformation (TEK), lymphoedema, and Beckwith-Wiedemann spectrum.
-N Most live normal life spans. Clots affect about 10 to 40%, with lung clots after surgery. Pain, ulcers, cellulitis and bleeding are the main burdens. Wilms tumour risk is not clearly raised.
+N Most live normal life spans. Clots affect about 10 to 40%, with lung clots after surgery. Pain, ulcers, cellulitis and bleeding are the main burdens. Wilms tumour risk is under 5%, and routine kidney scans are not advised.
 M Compression garments and skin care. • Vascular anomalies team: laser, sclerotherapy, vein closure if deep veins work. • Clot prevention for surgery, flights and pregnancy. • Leg length treatment. • Sirolimus or alpelisib in severe disease.
 G Not inherited: no raised recurrence. A family history of small patches suggests RASA1 or EPHB4 instead.
 P Limb overgrowth may be seen on scan. In affected women, plan clot prevention and check for pelvic vessels before birth.
@@ -2901,7 +2901,7 @@ I Usually clinical. • MRI for depth: limited to skin and fat. • Biopsy: glom
 D Venous malformation (TEK: soft, empties, sporadic), blue rubber bleb naevus (bowel bleeding, TEK double variants), NF1 glomus tumours under nails, Maffucci syndrome and haemangioma.
 N Benign. Lesions grow slowly and do not affect life span. Clotting is normal, unlike in large venous malformations.
 M No treatment if painless. • Surgery for small painful areas; sclerotherapy and laser help some. • Avoid tight compression. • Reassure about bowel and brain: they are not involved.
-G Autosomal dominant, 1 in 2 to inherit. Penetrance rises to about 93% by 20. Number and size vary widely in a family. One common founder variant is c.157_161del.
+G Autosomal dominant, 1 in 2 to inherit. About 90% of people with a variant have lumps. Number and size vary widely in a family. One common founder variant is c.157_161del.
 P No special concerns.
 S Birthmark Support Group.
 
@@ -2918,7 +2918,7 @@ P Severe EPHB4 disease can cause fetal swelling or vein of Galen malformation. I
 S Butterfly AVM Charity.
 
 @primary-lymphoedema
-B Lymph vessels fail to form or work. It affects about 1 in 6,000 to 100,000 people by type. A gene is found in about 20 to 40%, depending on careful grouping. UK expertise is led from St George’s, London.
+B Lymph vessels fail to form or work. It affects about 1 in 6,000 to 100,000 people by type. A gene is found in about a quarter to a third overall, and in 41% of those tested at St George’s. UK expertise is led from St George’s, London.
 H Age at onset, legs or arms or genitals, infections, warts, chest or belly fluid, development. • Family swelling, leukaemia, fetal swelling. • Travel to tropical areas.
 E Pattern of swelling, toe skin fold (Stemmer sign), veins, upslanting toenails, double lashes, ptosis, neck, face, head size and stature.
 I R136. • Karyotype in girls. • Lymph scan (lymphoscintigraphy). • Vein ultrasound. • Blood count with monocytes (GATA2). • Albumin and immunoglobulins. • Eye examination and head size (KIF11).
