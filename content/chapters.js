@@ -4010,7 +4010,7 @@ P Wide-set eyes and midline cleft at 20 weeks. Offer fetal MRI.
 S Headlines Craniofacial Support, Changing Faces.
 
 @hemifacial-microsomia-goldenhar
-B Parts from the first and second arches are small. It affects about 1 in 3,500 to 5,600 births, the second commonest facial anomaly after clefts. Maternal diabetes, twins and assisted conception raise risk. SF3B2 is found in about 3% (more in families).
+B Parts from the first and second arches are small. It affects about 1 in 3,500 to 5,600 births, the second commonest facial anomaly after clefts. Maternal diabetes, twins and assisted conception raise risk. SF3B2 explains about 3% of one-off and 25% of familial cases (2021), and FOXI3 about 3% (2023).
 H Breathing in sleep, feeding, hearing, sight. • Diabetes, bleeding or drugs in pregnancy. • Tags in relatives.
 E Jaw and mouth asymmetry, ears, tags from ear to mouth, eye surface lumps, lid notch, facial nerve, neck movement, spine, heart.
 I Hearing test, both sides. • Spine X-ray, kidney scan, echocardiogram. • Array (R28); R27 if other signs. • CT for surgery later.
@@ -4027,7 +4027,7 @@ H Newborn collapse, laughing seizures, early puberty, noisy breathing, anal surg
 E Central extra digits and webbing, short fourth hand bone, nails, mouth ridges, anus, genitals, vision.
 I MRI: hypothalamic mass that does not enhance. • Cortisol, thyroid, growth hormone. • Airway endoscopy for split epiglottis. • R27. • Kidney scan.
 D Greig syndrome, Smith-Lemli-Opitz, McKusick-Kaufman, Bardet-Biedl, oral-facial-digital type 6 syndromes, VACTERL and Meckel syndrome.
-N Ranges from extra fingers only to death from adrenal failure in the newborn. Familial cases are usually milder. The hamartoma does not grow.
+N Ranges from extra fingers only to death from adrenal failure in the newborn. Familial cases are usually milder. The hamartoma does not grow. Fits affect about 1 in 3, and kidney anomalies about 1 in 4.
 M Hydrocortisone before thyroxine if lacking. • Do not biopsy or remove the hamartoma unless seizures are severe. • Airway plan. • Hand and anal surgery.
 G Autosomal dominant, 1 in 2. About a quarter are new, often more severe. MRI and examine parents.
 P Central polydactyly and brain mass may be seen. Check newborn cortisol at once.
@@ -4046,12 +4046,12 @@ P Digits may be seen on scan. Severity is usually mild.
 S Contact, Reach.
 
 @currarino-syndrome
-B MNX1 on 7q36 controls growth of the lower spine and gut. Variants are found in nearly all families and about 30% of isolated cases. It affects about 1 in 100,000.
+B MNX1 on 7q36 controls growth of the lower spine and gut. Variants are found in about 92% of families and 32% of one-off cases (review, 2021). It affects about 1 in 100,000.
 H Constipation from birth, urinary infections, meningitis, gynaecological problems. • Family constipation or “anal stenosis”.
 E Anus position and tightness, sacral dimple, buttock shape, leg reflexes, bladder.
 I Pelvic X-ray: sickle-shaped sacrum with S1 kept. • MRI for mass and tethered cord. • R27. • Array if delay (7q36 deletion with holoprosencephaly). • Kidney scan.
 D VACTERL, caudal regression, isolated anorectal malformation, Hirschsprung disease and simple constipation.
-N About a third of carriers have no symptoms. Mass: meningocele, teratoma or cyst, with about 1% or more cancer risk in teratomas.
+N About a third of carriers have no symptoms. Mass: meningocele, teratoma or cyst, with a small cancer risk in teratomas; neuroendocrine tumours are also reported in adults.
 M Neurosurgery and bowel surgery together. • Bowel and bladder programme. • Prompt treatment of meningitis. • Follow teratoma scars.
 G Autosomal dominant, 1 in 2, variable. X-ray the sacrum of parents and siblings; MRI if abnormal.
 P Affected women may have uterine anomalies and a mass blocking birth. Avoid spinal anaesthesia until imaged.
@@ -4065,7 +4065,7 @@ I R28, then R27. • Limb X-rays of the child and parents. • Hearing test. •
 D EEC syndrome, amniotic bands, symbrachydactyly, Adams-Oliver syndrome, Goltz syndrome, ulnar ray defects and Cornelia de Lange syndrome.
 N Function is often very good. Life span and learning depend on the syndrome.
 M Hand therapy first. • Surgery to improve pinch or footwear. • Syndrome checks.
-G TP63 and 10q24: 1 in 2, with skipped generations. BHLHA9 duplication: about a third to a half or fewer show it, more in males. WNT10B: recessive. One limb only: usually low. Mosaicism is reported.
+G TP63 and 10q24: 1 in 2, with skipped generations. BHLHA9 duplication: in families up to about half show it, more in males; if found by chance, the risk is nearer 1%. WNT10B: recessive. One limb only: usually low. Mosaicism is reported.
 P Can be seen from about 14 weeks.
 S Reach, Steps.
 
@@ -4073,7 +4073,7 @@ S Reach, Steps.
 B Extra little finger side digits occur in about 1 in 100 to 300 people of African descent and 1 in 3,000 white people. Thumb side duplication affects about 1 in 3,000 births. Three-boned thumb types come from the ZRS enhancer of SHH in LMBR1.
 H Family, removals at birth, sight, weight, learning, heart, breathing.
 E Which side, which limbs, webbing, nails, teeth and gums (Ellis-van Creveld), genitals, chest, height, face.
-I None if isolated little finger side with family history. • R27 or R107 with other signs. • X-ray for bony duplication. • Chromosome breakage if thumb is also small or there is short stature.
+I None if isolated little finger side with family history. • R27 or R107 with other signs. • Three-boned thumb: ask if the ZRS was read, as it is not in the coding part of LMBR1. • X-ray for bony duplication. • Chromosome breakage if thumb is also small or there is short stature.
 D Bardet-Biedl, Greig, Pallister-Hall, McKusick-Kaufman, Ellis-van Creveld, Smith-Lemli-Opitz, trisomy 13, Townes-Brocks, short rib dysplasias, PIK3CA overgrowth.
 N Isolated: harmless.
 M Remove skin tags in the first months; bony digits at 9 to 12 months. • Avoid tying off digits with bone. • Follow growth and weight if Bardet-Biedl is possible.
@@ -4082,7 +4082,7 @@ P Often seen at 12 to 20 weeks. Isolated with a family history needs no invasive
 S Reach.
 
 @limb-reduction-defects
-B They affect about 1 in 1,500 to 2,000 births. Transverse defects of one arm usually follow a local vessel problem. Lengthwise (radial, ulnar, fibular) defects are more often syndromic.
+B They affect about 1 in 1,500 to 2,000 births. Transverse defects of one arm usually follow a local vessel problem. Lengthwise (radial, ulnar, fibular) defects are more often syndromic: 3 in 4 radial defects come with other anomalies.
 H Early CVS (before 10 weeks), drugs (thalidomide, misoprostol), diabetes, bleeding, twins. • Family thumbs, blood problems.
 E Exact pattern, nubbins or nails, constriction rings, all other limbs, chest, face, scalp skin, spine, heart.
 I X-ray. • Radial: blood count, breakage test (R260), echocardiogram, kidney scan, array. • R27 if both sides or syndromic.

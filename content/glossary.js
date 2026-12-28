@@ -650,6 +650,18 @@ double bubble = two fluid bubbles on a scan, a sign of a blocked duodenum.
 limb bud = the small swelling in the embryo that grows into an arm or leg.
 ectrodactyly = a split hand or foot, with one or more middle rays missing.
 tear duct; tear ducts = the small tubes that drain tears from the eye to the nose.
+microtia = a small or badly formed outer ear, present from birth.
+epiglottis = the flap that covers the windpipe during swallowing.
+gelastic seizure; gelastic seizures; gelastic fits = fits that look like laughing, without joy.
+Hedgehog = a signal that tells cells in the embryo where they are, for example in the hand and brain.
+enhancer; enhancers = a stretch of DNA that turns a gene on from a distance.
+teratoma; teratomas = a growth made of several kinds of tissue. Most are benign, but some become cancer.
+meningocele = a pouch of the spinal lining, filled with fluid, that bulges through a gap in the bone.
+preaxial = on the thumb or big toe side of the limb.
+postaxial = on the little finger or little toe side of the limb.
+symbrachydactyly = one short hand with small or missing fingers, often with tiny nubbins. It is mostly not inherited.
+amniotic bands; amniotic band = strands in the womb that wrap round a part of the baby and may cut it off.
+neuroendocrine tumour; neuroendocrine tumours = a growth of cells that can make hormones. It may grow slowly or spread.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

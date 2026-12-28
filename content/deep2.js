@@ -32122,4 +32122,1116 @@ Ectodermal Dysplasia Society. CLAPA. Reach. RNIB.
 - [Wenger 2018: twins and families](https://doi.org/10.1002/ajmg.a.38516)
 - [Mathorne 2020: ovaries](https://doi.org/10.1111/cge.13725)
 - [Soğukpınar 2024: five families](https://doi.org/10.1016/j.ejmg.2024.104911)
+
+@frontonasal-dysplasia
+## K
+- Eyes too far apart, with a broad, notched or split nose. It is a description, not one disease.
+- Rule: a midline lump in the nose may hold brain. Never biopsy before an MRI.
+- Most are one-off with no gene found.
+- Recessive types: ALX3 (face only), ALX4 (skull gap, no hair), ALX1 (tiny eyes, deep face clefts).
+- New dominant type: ZSWIM6 p.Arg1163Trp, with short shin bones and extra big toes.
+- Look at the hair, eyes, skull, thumbs, shins and big toes. They tell you the type.
+- A girl with grooved nails and a fused coronal suture has craniofrontonasal syndrome (EFNB1), not this.
+- Test: R27. Think R100 if skull sutures are fused.
+## B
+Very rare; firm figures are lacking. Older names are “median cleft face” and “frontorhiny”. The Tessier system numbers the clefts round the eye. It helps surgeons but does not give the cause.
+## T
+### How the middle of the face forms
+In weeks 4 to 8 a central block grows down and meets two side blocks. The eyes start at the sides and move in. If the central block grows badly, the eyes stay apart and the nose stays in two halves.
+### The genes
+| Gene | Inheritance, and clue |
+| ALX3 | Recessive; frontorhiny: split tip, slit nostrils, two ridges under the nose |
+| ALX4 | Recessive; total hair loss, large skull gap, fused suture, small genitals |
+| ALX1 | Recessive; very small eyes, oblique clefts |
+| ZSWIM6 | New dominant (one fixed variant); fat streak in the brain, tibia, big toe |
+| SIX2 | Deletion; dominant; skull gap |
+| EFNB1 | X-linked; see craniofrontonasal syndrome |
+ALX genes are switches in neural crest cells, the cells that build the face.
+### One gene, two diseases
+One lost copy of ALX4 or MSX2 gives only holes in the skull (parietal foramina). Two lost ALX4 copies give the face type. ZSWIM6 stop variants give learning disability with no face change.
+### Folic acid and diabetes
+Case reports link maternal diabetes and some drugs. Nothing is proven.
+## H
+- Clear fluid from the nose, or meningitis: a hole to the brain.
+- Breathing and feeding; babies breathe through the nose.
+- Sight, double vision.
+- Growth, thirst, puberty: pituitary.
+- Fits, development.
+- Related parents? Skull gaps, hair loss or a cleft in relatives.
+- Pregnancy: diabetes, drugs, twins.
+## E
+| Look for | How, and meaning |
+| Eye spacing | Measure between pupils and between inner corners. If only the inner gap is wide, it is not true hypertelorism |
+| Nose | Tip split, nostrils apart, notch, tags |
+| Lip and gum | Midline notch; two ridges in ALX3 |
+| Hairline | Widow’s peak; bald patches |
+| Skull | Feel for a soft gap; shine a light through a lump: brain lumps swell on crying |
+| Lids | Droop; notch |
+| Nails | Long grooves: EFNB1 |
+| Shins, big toes | Short shin, doubled toe: ZSWIM6 |
+| Genitals | Small in ALX4 |
+## I
+- MRI of brain, face and pituitary. CT for the bone gap, once, for surgery.
+- Eye team: optic nerve, corneas, squint.
+- Hormones if there is a midline brain change.
+- Sleep study if noisy.
+- X-ray of shins and feet if the toes are odd.
+### Genetics
+- R27: ALX1, ALX3, ALX4, ZSWIM6, SIX2, EFNB1.
+- R100 if a suture is fused. It holds ALX4 and EFNB1.
+- R28 array if there is delay or other anomalies.
+- R21 in pregnancy.
+- One-off, mild and well child: a test finds little. Offer it, but be honest.
+## V
+### What the first papers show
+| Gene | Evidence |
+| ALX3 (2009) | Seven families, seven different variants, all with two copies |
+| ALX1 (2010) | Two families: a 3.7 Mb deletion and a splice variant |
+| ALX4 (2009) | Two Turkish families, same stop variant |
+| ZSWIM6 (2014) | Four children, all with the same new variant |
+A fixed new variant in all cases, as in ZSWIM6, points to a change of function and not a simple loss.
+### Mouse is not man
+Mice that lack Alx3 look normal, as Alx4 takes over. People do not have this back-up. Mice that lack Alx1 have open brains; people do not. So a mild mouse does not rule out a human gene.
+### Limits
+Numbers are tiny and most families had related parents. We do not know what share of all frontonasal dysplasia these genes explain in the UK. It is probably small.
+## X
+### Sum 1: ALX3 disease in one child
+Next child 1 in 4. The affected person’s own child: low unless the partner is a relative.
+### Sum 2: affected man marries his first cousin
+Her chance to carry his variant is about 1 in 4. Child: 1/4 × 1/2 = 1 in 8.
+### Sum 3: new ZSWIM6 variant
+Parents clear: about 1%, for hidden mosaicism. A mildly affected mosaic parent has been reported, so examine them.
+### Sum 4: one-off, no gene
+About 1%. If the parents are cousins, a hidden recessive type is more likely. Say half of such cases are recessive (example): 0.5 × 1/4 = 1 in 8.
+## D
+| Condition | Difference |
+| <a href="#ref-craniofrontonasal-syndrome">Craniofrontonasal syndrome</a> | Grooved nails, fused suture; girls worse |
+| <a href="#ref-greig-cephalopolysyndactyly">Greig syndrome</a> | Extra and joined digits; nose tip whole |
+| <a href="#ref-hemifacial-microsomia-goldenhar">Goldenhar with split nose</a> | Ear tags, eye lumps; one side |
+| Opitz G/BBB (MID1) | Swallowing, hypospadias; boys |
+| <a href="#ref-holoprosencephaly">Holoprosencephaly</a> | Eyes too close: the opposite |
+| Teebi syndrome (SPECC1L) | Dominant; arched brows |
+| <a href="#ref-noonan-syndrome">Noonan syndrome</a> | Wide eyes, normal nose, heart |
+| Amniotic bands | Clefts in odd places, ring marks |
+| <a href="#ref-septo-optic-dysplasia">Septo-optic dysplasia</a> | Small optic nerves |
+## N
+With only a face sign, learning and life span are normal. Learning problems come mainly with a brain anomaly, ALX4 disease or ZSWIM6. In ALX1 disease sight is mostly lost. Meningitis is the main danger if a skull base gap is missed.
+## M
+### First weeks
+- Airway and feeding.
+- Skull base leak: neurosurgeon the same day. No tubes through the nose.
+- Protect the eyes.
+### Later
+- Regional craniofacial centre.
+- Encephalocele: close early.
+- Moving the orbits: at about 5 to 7 or later, when tooth buds allow.
+- Nose: after growth ends.
+- Speech, hearing, teeth.
+### Mind
+Meeting people is hard when the face is different. Offer psychology before school starts and again at 11.
+## G
+- Say which type you mean. “Frontonasal dysplasia” alone gives no risk figure.
+- ALX types: test both parents to prove that the variants are on different copies.
+- A parent with a skull gap may carry one ALX4 copy.
+## P
+- Scan at 18 to 21 weeks: eye spacing on a chart, split nose, midline cleft. Look for a skull gap.
+- Fetal MRI. R21 if there are major anomalies.
+- Known variants: CVS or PGT-M.
+- Plan birth where an airway team is ready.
+## Q
+? A baby has a soft midline nose lump that swells on crying. The ENT team books a biopsy. What do you say?
+= Stop. MRI first: it may be an encephalocele.
+? A boy has a split nose tip, no hair at all and a large skull gap. His parents are cousins. Which gene?
+= ALX4.
+? A girl has wide-set eyes, one fused coronal suture and grooved nails. Her father has wide-set eyes only. Which gene, and why is she worse?
+= EFNB1. Girls have two cell types that do not mix, and so are worse.
+? A child has a split nose, short shins, doubled big toes and a missing corpus callosum. Which gene?
+= ZSWIM6.
+## W
+- Do not biopsy or cauterise a midline nose lump.
+- Do not pass a nose tube until the skull base is known to be closed.
+- Do not call folds at the inner eye “hypertelorism”.
+## S
+Headlines Craniofacial Support. Changing Faces.
+## R
+- [Farlie 2016: review](https://doi.org/10.1159/000450533)
+- [Twigg 2009: ALX3](https://doi.org/10.1016/j.ajhg.2009.04.009)
+- [Kayserili 2009: ALX4](https://doi.org/10.1093/hmg/ddp391)
+- [Uz 2010: ALX1](https://doi.org/10.1016/j.ajhg.2010.04.002)
+- [Smith 2014: ZSWIM6](https://doi.org/10.1016/j.ajhg.2014.07.008)
+@hemifacial-microsomia-goldenhar
+## K
+- One side of the face is small: jaw, ear, or both. Tags lie on a line from ear to mouth.
+- Goldenhar: add eye surface lumps and spine changes. It is one spectrum: craniofacial microsomia.
+- The second commonest face anomaly at birth after clefts.
+- Mostly one-off. SF3B2 and FOXI3 each explain about 3%.
+- Examine the parents’ ears. A tag or pit turns “2 to 3%” into “up to 1 in 2”.
+- Hearing first: the good-looking ear may be deaf too.
+- Neck X-ray before anaesthetic. The airway is hard.
+- Heart or kidney anomaly or delay: send an array. 22q11.2 is a classic hidden cause.
+- Tests: R28 if there are other signs, then R27.
+## B
+About 1 in 3,500 to 5,600 births. Slightly more boys, and the right side a little more often. More common with maternal diabetes, twins and assisted conception. Maurice Goldenhar described the eye and ear signs in 1952.
+## T
+### Arches one and two
+The jaw, cheek, ear and small ear bones come from the first two arches, filled by neural crest cells in weeks 4 to 6. Too few cells, or cells that die, leave parts small.
+| Idea | Support |
+| A small bleed at the arch | Bleeding, twins, pressor drugs; one side |
+| Too few crest cells | SF3B2 and FOXI3; animal work |
+| Copy number changes | 22q11.2, 5p, 22 marker |
+### SF3B2
+A part of the machine that splices RNA. Half a dose hurts crest cells. Other splicing genes give Nager syndrome (SF3B4) and EFTUD2 syndrome. All shape the face.
+### FOXI3
+A switch in the skin over the arches. Dominant with many well carriers. The authors think a common weak version on the other copy decides who is affected. This is like <a href="#ref-tar-syndrome">TAR syndrome</a>.
+## H
+- Diabetes, bleeding, twins, IVF, drugs such as retinoids.
+- Feeding, noisy sleep, pauses.
+- Hearing and speech.
+- Family: tags, pits, small ears, deafness, a crooked smile. Look at photos.
+- Kidneys, heart, spine.
+- How does the child feel about it?
+## E
+| Look for | How, and meaning |
+| Face from above and below | Stand behind and look down: chin and cheek off centre |
+| Mouth | Ask to open: jaw moves to the small side. Wide mouth corner: cleft |
+| Ear | Grade: small, peg only, or none. Tags, pits |
+| Eye | White or yellow lump at the outer lower edge; notch in upper lid |
+| Face nerve | Smile, close eyes, raise brows |
+| Neck | Turn and tilt; short neck: fused bones |
+| Spine, ribs, heart, belly | Curve, murmur, kidneys |
+| Thumbs | Extra or small: think Townes-Brocks or Nager |
+Surgeons score orbit, jaw, ear, nerve and soft tissue (OMENS).
+## I
+- Hearing test for both ears in the first weeks.
+- Neck and spine X-ray.
+- Kidney ultrasound. Heart scan.
+- Eye clinic.
+- Sleep study if there are any signs, and always if both sides are small.
+- CT of ear and jaw when surgery is planned.
+### Genetics
+- R28 if there is a heart, kidney or limb sign, or delay.
+- R27 with parents if there is a family history or many anomalies. It holds SF3B2 and FOXI3. SF3B2 was on no other panel when checked in December 2026.
+- R67 if deafness leads and the face is mild.
+- Isolated and mild with normal parents: testing is a choice. About 1 in 20 may get an answer.
+## V
+### Who has a gene?
+| Study | Found |
+| 146 families, mostly one-off (2021) | SF3B2 in about 3% of one-off and 25% of familial cases |
+| 670 unrelated patients (2023) | FOXI3 in 21 (3.1%); often from a well parent |
+| 54 patients (Brazil, 2020) | 22q11 change in 3 (6%). Array positive in 4 of 17 with other major signs |
+| 193 published array cases | 17 (9%), nearly all with other anomalies |
+### What this means
+- An array is for people with extra signs.
+- A well parent with a FOXI3 variant does not rule it out as a cause. But a common, weak-risk variant is hard to use for prediction.
+- Familial cases are mostly unsolved.
+### European guideline (2020)
+Expert teams wrote one guideline on breathing, feeding, eyes, hearing, jaw, spine, heart, kidneys and mind. Use it for the check list. Most advice rests on small series.
+## X
+### Sum 1: typical one-off, parents’ ears normal
+2 to 3% for the next child.
+### Sum 2: father has an ear tag
+Tags occur in about 1 in 150 people by chance. Say 10% of cases are familial, and then a parent has a sign in 60% (example). 0.10 × 0.60 = 0.060 against 0.90 × 0.0067 = 0.006. That is 10 to 1 for familial. Treat as dominant: up to 1 in 2 to inherit, though many are mild.
+### Sum 3: SF3B2 variant in a parent
+1 in 2 to inherit. Most who inherit show something, from a tag to a small jaw.
+### Sum 4: twins
+One twin is affected in most pairs, even in one-egg twins. This supports chance or blood flow as part of the cause.
+## D
+| Condition | Difference |
+| <a href="#ref-treacher-collins-syndrome">Treacher Collins syndrome</a> | Both sides alike; down-slanted eyes |
+| <a href="#ref-townes-brocks-syndrome">Townes-Brocks syndrome</a> | Thumbs, anus, kidneys |
+| <a href="#ref-branchio-oto-renal-syndrome">Branchio-oto-renal syndrome</a> | Neck pits |
+| <a href="#ref-charge-syndrome">CHARGE syndrome</a> | Coloboma, choanae, balance |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Palate, calcium, heart |
+| Nager syndrome (SF3B4) | Both sides; small thumbs |
+| EFTUD2 syndrome | Small head, delay |
+| 22 marker (cat eye) | Coloboma, anus |
+| Auriculo-condylar syndrome | Question-mark ear |
+| <a href="#ref-vacterl-association">VACTERL association</a> | Overlap is real; some have both |
+| <a href="#ref-moebius-sequence">Moebius sequence</a> | Face weak on both sides, eyes do not turn out |
+| Neck muscle tightness (torticollis) | Goes with therapy |
+## N
+Life span is normal in most. The small side stays small and can look more so with growth. Learning is normal in most, less often if there is a small eye, brain change or a copy number change. Sleep apnoea may come back in the teens. A German study asked 43 patients about quality of life (2024): their own view matters more than the scan.
+## M
+### Baby
+Airway, feeding, hearing. Soft bone conduction band if ears are closed.
+### One team
+Craniofacial or cleft centre with ENT, jaw, eye, dental, speech and psychology.
+### Timing
+| Age | What |
+| 0 to 1 | Tags, wide mouth, eye lump if it rubs |
+| 3 to 5 | Hearing implant on bone |
+| 9 to 10 | Ear made from rib, or a false ear |
+| Teens | Jaw surgery, once growth is done, unless breathing demands it earlier |
+### Anaesthetic
+Tell them about jaw and neck every time.
+### Heart, kidney, spine
+Follow what you find.
+## G
+- Look at both parents in good light before any figure.
+- Do not say “not genetic”. Say “mostly not passed on”.
+- SF3B2 or FOXI3 in a well parent: explain low and uneven penetrance.
+- Better sugar control before the next pregnancy is a real way to cut risk.
+## P
+- Tags, small ear, small chin or much fluid at 20 weeks; many are missed.
+- Look for heart, kidney and spine signs. Offer array. R21 if there are several.
+- Do not give an outlook from one tag.
+- If the jaw is very small: birth with an airway team.
+## Q
+? A boy has a small left ear, small jaw and tetralogy of Fallot. Which test first?
+= Array (R28). 22q11.2 deletion is on the list.
+? His sister has an ear pit and his mother has a tag. Which gene is likeliest, and which test?
+= SF3B2, through R27.
+? A girl has a peg ear on the right and a normal left ear. Her parents say she hears well. Do you test?
+= Yes, both ears. Loss on the good side is easy to miss.
+? What must the anaesthetist know?
+= A hard airway and possible fused or unstable neck bones.
+## W
+- Do not give 2 to 3% before you look at the parents.
+- Do not test only the ear that looks odd.
+- Do not call both-sided disease with down-slanted eyes Goldenhar.
+- Do not promise that surgery will make the face even.
+## S
+Goldenhar UK. Microtia UK. Changing Faces. National Deaf Children’s Society.
+## R
+- [Timberlake 2021: SF3B2](https://doi.org/10.1038/s41467-021-24852-9)
+- [Mao 2023: FOXI3](https://doi.org/10.1038/s41467-023-37703-6)
+- [Spineli-Silva 2020: arrays](https://doi.org/10.1002/ajmg.c.31857)
+- [European guideline 2020](https://doi.org/10.1097/SCS.0000000000006691)
+@pallister-hall-syndrome
+## K
+- Three pillars: a lump at the hypothalamus, an extra finger in the middle of the hand, and a split epiglottis.
+- Gene: GLI3, cut short in the middle third. Dominant.
+- Same gene as Greig syndrome. Where the variant lies decides which.
+- The newborn risk is adrenal failure. Test cortisol today, not next week.
+- The lump is a hamartoma. It does not grow or spread. Leave it unless fits are severe.
+- Fits are fewer and milder than with a lone hypothalamic hamartoma.
+- A quarter have kidney anomalies.
+- Family members may have only an extra finger.
+- Test: R27.
+## B
+Very rare: a 2022 review found 78 people with full details in print. Described by Judith Hall and Philip Pallister in 1980 as a lethal newborn disease. We now know most families are mild.
+## T
+### GLI3 has two jobs
+Hedgehog signal on: GLI3 stays long and turns genes on. Signal off: GLI3 is cut to a short form that turns genes off.
+| Variant | Result |
+| Cut in the middle third (about codons 667 to 1161) | Always the “off” form: Pallister-Hall |
+| Loss of a copy, or cut in the first or last third | Too little of both: Greig |
+| Some at the end | Extra digits only |
+This is one of the best examples of place in a gene setting the disease.
+### Why these organs?
+Hypothalamus, digits, larynx, anus and kidneys all need the right mix of on and off.
+### Mosaic lone hamartomas
+Some lone hypothalamic hamartomas have GLI3 or other pathway variants in the lump only. These are not inherited.
+## H
+- Newborn: collapse, low sugar, long jaundice.
+- Spells of laughing with no joy (gelastic fits).
+- Early puberty before 8 in girls or 9 in boys.
+- Noisy breathing, choking.
+- Surgery on the anus or hands. Webbing.
+- Family: finger operations, “epilepsy”, newborn deaths.
+## E
+| Look for | How, and meaning |
+| Hand | Count. Extra digit between others, or on the little finger side; Y-shaped hand bones; webbing |
+| Nails | Small |
+| Mouth | Ridges that tie lip to gum |
+| Voice, stridor | Listen at rest and on crying |
+| Anus | Closed or moved forward |
+| Genitals | Small penis: pituitary |
+| Growth, skin | Pale, slow: hormones |
+| Vision | Fields if the lump is large |
+| Limbs | Short in the severe type |
+## I
+### Newborn, same day
+Glucose, sodium, cortisol, then synacthen test, thyroid hormones (T4 as well as TSH), growth hormone. Do not start thyroxine before cortisol is safe.
+### Then
+- MRI of brain with pituitary views. The lump looks like normal grey matter and does not take up contrast.
+- Scope of larynx. A split epiglottis is rare elsewhere and so a strong clue.
+- Kidney scan, hand X-ray, EEG if spells.
+### Genetics
+- R27 for GLI3. It is also on R159 (pituitary) and R104 (skeletal), and R21 before birth.
+- Ask the lab to state the codon. “Pathogenic GLI3 variant” is not enough.
+- A lone hamartoma with fits: GLI3 blood test may be normal, as the change can be only in the lump.
+## V
+### Fits (US, 2005)
+| Group | Had fits |
+| Lone hypothalamic hamartoma | 16 of 16 |
+| Pallister-Hall syndrome | 13 of 40 |
+In the syndrome, fits began later and were easier to control. So do not import the bad outlook of the lone lump.
+### Mind (2005)
+19 people had full tests. Half of adults had a psychiatric diagnosis at some time. But no special pattern was found, and those seen were already in care.
+### Kidneys (2022)
+21 of 78 (27%) had kidney or urinary anomalies, mostly small or missing kidneys. They went with split epiglottis and genital signs.
+### More than two boxes (2010)
+In 174 referred families, many had GLI3 variants but did not meet the rules for either syndrome. Some looked like oral-facial-digital syndrome. Test on suspicion.
+## X
+### Sum 1: affected parent
+1 in 2. Severity tends to be alike within a family.
+### Sum 2: healthy parents, new variant
+Quote 1 to 2%. One family had two severe children from a well mother with the change in her eggs only.
+### Sum 3: grandmother with an extra little finger
+Extra little fingers occur in 1 in 3,000 white people. In an affected family she has a 1 in 2 prior risk if her child is affected and the variant came from her side. The finger makes her a near certain carrier: odds about 0.5 × 0.6 against 0.5 × 0.00033 = 1,800 to 1. Test her.
+### Sum 4: child with a lone hamartoma, normal hands and airway
+Chance of an inherited GLI3 variant is low. Clear signs in digits or larynx change it.
+## D
+| Condition | Difference |
+| <a href="#ref-greig-cephalopolysyndactyly">Greig syndrome</a> | Large head, thumb side of foot; no lump |
+| <a href="#ref-smith-lemli-opitz-syndrome">Smith-Lemli-Opitz syndrome</a> | Low cholesterol; toes 2 and 3 |
+| <a href="#ref-bardet-biedl-syndrome">Bardet-Biedl or McKusick-Kaufman</a> | Eyes, weight; fluid in the womb |
+| Oral-facial-digital type 6 | Molar tooth sign; tongue lumps |
+| <a href="#ref-vacterl-association">VACTERL association</a> | No central digit |
+| <a href="#ref-meckel-gruber-syndrome">Meckel syndrome</a> | Skull gap, large cystic kidneys |
+| <a href="#ref-hypopituitarism">Hypopituitarism</a> | Normal digits |
+| <a href="#ref-townes-brocks-syndrome">Townes-Brocks syndrome</a> | Ears, thumbs |
+| Craniopharyngioma | Grows; calcium; takes up contrast |
+## N
+Wide range. Severe newborns can die from adrenal failure or airway block. Most familial cases live a normal span. The lump stays the same size for life. Learning is normal in most.
+## M
+### Now
+- Hydrocortisone if cortisol is low, then thyroxine.
+- Steroid card, sick day rules, injection kit.
+- Airway plan. A split epiglottis alone seldom needs surgery.
+### Hamartoma
+- Watch with one or two scans. Do not biopsy.
+- Fits: drugs first. If they fail and life is spoiled, a laser through a thin probe can cut the link. In 47 people with hypothalamic hamartoma (China, 2022), 72% were free of laughing fits at a year or more. Few such patients have this syndrome.
+- Early puberty: monthly hormone blocker.
+### Hands, anus, kidneys
+Standard surgery. Yearly pressure and urine if kidneys are abnormal.
+## G
+- Dominant, 1 in 2. About a quarter are new.
+- Parents: hands X-ray, MRI, scope if willing, and the gene.
+- Tell families that a mild parent mostly has mild children, but it is not a promise.
+- Letter must say “Pallister-Hall type” or “Greig type”. The risks differ.
+## P
+- Scan: extra or central digits, small kidneys, lump from the late second trimester.
+- Known variant: CVS or PGT-M.
+- Birth: neonatal team, cortisol and glucose from day 1.
+- Affected women on hydrocortisone: raise the dose in labour.
+## Q
+? A 2-day-old has extra central fingers, a closed anus, glucose 1.8 and sodium 126. What do you give, and before what?
+= Hydrocortisone, before thyroxine.
+? A report reads GLI3 p.Phe1129Ter. Which syndrome does it predict?
+= Pallister-Hall: it is in the middle third.
+? A surgeon wants to remove a 1 cm lump at the hypothalamus in a well child with six fingers. Advice?
+= Do not. It is a hamartoma. Check hormones and GLI3.
+? Which rare airway sign should you ask ENT to look for?
+= A split epiglottis.
+## W
+- Do not wait for genetics to test cortisol.
+- Do not rely on TSH alone: it can be normal in pituitary disease.
+- Do not biopsy.
+- Do not use Greig advice for a middle-third variant.
+## S
+Contact. Pituitary Foundation. Epilepsy Action.
+## R
+- [Johnston 2010: GLI3 in 174 families](https://doi.org/10.1002/humu.21328)
+- [McClelland 2022: kidneys](https://doi.org/10.1002/ajmg.c.31999)
+- [Boudreau 2005: fits](https://doi.org/10.1111/j.0013-9580.2005.68303.x)
+- [Azzam 2005: mind](https://doi.org/10.1111/j.1399-0004.2005.00370.x)
+- [Ng 2004: mosaic mother](https://doi.org/10.1002/ajmg.a.20338)
+- [Yao 2022: laser treatment](https://doi.org/10.3390/jcm11216579)
+@greig-cephalopolysyndactyly
+## K
+- Extra and joined digits, a large head and wide-set eyes.
+- Gene: GLI3 on 7p14. One copy lost or broken. Dominant.
+- Pattern: extra on the big toe side of the feet, and the little finger side of the hands.
+- Learning is normal in over 9 in 10.
+- Not so if a large 7p14 deletion is present: delay, fits, high sugar, brain vessel lumps.
+- Same gene as Pallister-Hall. Middle-third stop variants give that, not this.
+- Extra big toe with other limb signs: GLI3 is the best single gene to test.
+- Tests: R27 for the gene, R28 for deletion.
+## B
+Estimated at 1 to 9 per million. About 200 cases were in print by 2021, but mild families are often not reported. David Greig described a mother and daughter in 1926. The long name means head, many, joined, fingers.
+## T
+### Half the dose
+GLI3 is both an “on” and an “off” switch in the Hedgehog path. The thumb side of the limb must be kept “off”. With half the GLI3, the “off” signal is weak and extra digits form there.
+| Change | Share, and result |
+| Stop, frameshift, splice in the first or last third | Most cases |
+| Missense in the zinc fingers | Some |
+| Whole-gene deletion | Some; may take neighbours |
+| Translocation through 7p14 | Rare |
+### Neighbours on 7p
+| Gene | Loss adds |
+| CCM2 | Cavernous malformations in the brain |
+| GCK | High sugar for life, mild |
+| Many others | Delay, fits |
+### Acrocallosal overlap
+A few children with GLI3 variants also lack the corpus callosum and have delay. The same picture with recessive inheritance is KIF7 disease.
+## H
+- Digits removed in infancy? See the scar, ask the family.
+- Head size: always large, or crossing lines? Headache, vomiting.
+- Development, fits.
+- Hernia repairs.
+- Family over three generations: shoes, rings, hands.
+- Diabetes in the family or in the child.
+## E
+| Look for | How, and meaning |
+| Feet | Broad or doubled big toe; web between toes 1 to 3 |
+| Hands | Small extra digit beside the little finger; web between 3 and 4; broad thumb |
+| Head | Measure child and parents; prominent forehead |
+| Eyes | True wide spacing: pupils |
+| Nose | Broad root |
+| Belly | Hernia at navel |
+| Scars | Side of hands and feet |
+Any mix can occur. One relative may have only a broad thumb.
+## I
+- X-ray of hands and feet.
+- MRI brain if head growth is fast, or if there are fits, delay or a large deletion.
+- With a deletion that takes CCM2: MRI with blood-sensitive views. With GCK: glucose and HbA1c.
+### Genetics
+- R27: GLI3 sequence. It is also on R100 (skull shape) and R104 (skeletal).
+- R28 array: deletion.
+- If all is normal and the picture is clear: ask about a translocation at 7p14 (chromosomes), or a deep change on genome data.
+- Neither fits? Think of RAB23, KIF7, PTCH1.
+### Making the diagnosis
+There are no perfect rules. A US expert (2008) says: call it likely if there are extra digits on the thumb or big toe side with webbing, wide-set eyes and a large head. Call it certain if the picture fits and GLI3 is found, or if a close relative is proven.
+## V
+### Position
+In 174 referred families (2010) the rule held: middle third gives Pallister-Hall, the rest gives Greig. Many did not meet full criteria for either. So test even if the head is normal.
+### Extra big toe (Rotterdam, 2018)
+76 patients seen by a hand team: 27 had GLI3 variants. The authors say that a lone extra big toe need not see genetics. With other limb signs, test GLI3 first.
+### Large deletions (2021)
+Only 6 people had deletions over 1 Mb that were measured exactly. The new case had lost 18 Mb. All had more than digit signs. Small numbers, so quote with care.
+### Limits
+Most series come from clinics that saw the worst. True learning problems may be rarer.
+## X
+### Sum 1: child of an affected person
+1 in 2. Nearly all with the variant have some sign.
+### Sum 2: healthy parents, new variant
+About 1%. Check chromosomes of the parents if a deletion or rearrangement was found.
+### Sum 3: lone extra big toe on both feet, no family history
+From the Rotterdam clinic 27 of 76 (36%) had GLI3, but that clinic saw complex cases. For a lone toe the chance is far lower. Look for webbing, head and eyes before you test.
+### Sum 4: head size as evidence
+A head over the 98th centile occurs in 2 in 100. Say it is seen in half of Greig cases. In a boy with an extra digit and prior odds of 1 to 4: 1 × 0.5 against 4 × 0.02 = 6 to 1. A tape measure moves the odds 25-fold.
+## D
+| Condition | Difference |
+| <a href="#ref-pallister-hall-syndrome">Pallister-Hall syndrome</a> | Central digit, brain lump, epiglottis |
+| Acrocallosal syndrome (KIF7) | Recessive; no corpus callosum; severe |
+| Carpenter syndrome (RAB23, MEGF8) | Fused sutures, weight; recessive |
+| <a href="#ref-gorlin-syndrome">Gorlin syndrome</a> | Jaw cysts, pits; large head |
+| <a href="#ref-polydactyly">Extra digit types with one gene</a> | Head normal |
+| Triphalangeal thumb type (ZRS) | Three-boned thumbs |
+| <a href="#ref-apert-syndrome">Apert</a> and <a href="#ref-pfeiffer-syndrome">Pfeiffer syndromes</a> | Fused sutures |
+| <a href="#ref-craniofrontonasal-syndrome">Craniofrontonasal syndrome</a> | Grooved nails |
+| <a href="#ref-pik3ca-overgrowth-spectrum">PIK3CA overgrowth</a> | One-sided, vessels |
+| <a href="#ref-frontonasal-dysplasia">Frontonasal dysplasia</a> | Split nose tip |
+## N
+Excellent in typical cases: normal life span, school and work. After surgery hands and feet work well, though shoes can be a bother. With large deletions there is delay, and the outlook follows the size and genes lost.
+## M
+- Hand and foot surgery from about 9 to 12 months. Thumbs come first.
+- Watch head growth: hydrocephalus is uncommon but real.
+- School: no special plan unless there is delay.
+- Large deletion: development team, glucose checks, brain vessel advice.
+- No tumour screening for GLI3 loss.
+## G
+- Dominant, 1 in 2, near full penetrance, mixed severity.
+- See both parents’ hands and feet, and X-ray if in doubt.
+- Translocation found: offer R465 to the family.
+- State clearly that this is not the Pallister-Hall type.
+## P
+- Scan at 16 to 20 weeks may show extra or joined digits, and a large head late.
+- With an isolated extra digit and a proven mild parent, most families choose no test.
+- Known variant: CVS or PGT-M is possible. Discuss that most people do well.
+- Large head: think about mode of birth.
+## Q
+? A boy has doubled big toes and webbed fingers 3 and 4. Head on the 99th centile. His mother has scars on both hands. Which gene, and his children’s risk?
+= GLI3. 1 in 2.
+? The GLI3 test is normal, but he has delay, and a blood glucose of 7. What next?
+= Array for a 7p14 deletion that includes GCK.
+? A deletion takes GLI3 and CCM2. What do you add?
+= Brain MRI with blood-sensitive views, and advice on cavernous malformations.
+? A report shows a stop variant at codon 900 of GLI3. Is this Greig syndrome?
+= No. It is in the middle third. Look for a hypothalamic lump and check cortisol.
+## W
+- Do not stop at sequencing: ask for copy number.
+- Do not label a child by the gene name alone.
+- Do not frighten a mild family with deletion data.
+- Do not miss jaw cysts and pits of Gorlin syndrome in a child with a large head and extra digits.
+## S
+Contact. Reach. Unique, for deletions.
+## R
+- [Biesecker 2008: review](https://doi.org/10.1186/1750-1172-3-10)
+- [Johnston 2010: GLI3 in 174 families](https://doi.org/10.1002/humu.21328)
+- [Burger 2018: extra big toe](https://doi.org/10.1080/17453674.2017.1383097)
+- [Kozma 2021: large deletions](https://doi.org/10.3390/genes12111674)
+@currarino-syndrome
+## K
+- Triad: sickle-shaped sacrum, tight or closed anus, and a mass in front of the sacrum.
+- Gene: MNX1 on 7q36. Dominant, very mixed.
+- Found in over 9 in 10 families, but only 1 in 3 one-off cases.
+- The common clue is plain: constipation since birth.
+- S1 is kept. If S1 is gone, think of something else.
+- The mass may be a meningocele. Germs from the gut can get in: meningitis with bowel bacteria.
+- Or a teratoma. A few turn into cancer, in adults as well.
+- About a third of carriers have no symptoms. X-ray the sacrum of relatives.
+- No spinal or epidural before an MRI.
+- Test: R27.
+## B
+About 1 in 100,000, with many missed. Named after Guido Currarino (1981). Women are found a little more often than men (1.4 to 1), partly as they have pelvic scans.
+## T
+### One split that goes wrong
+In week 3 to 4 the gut, spine and nerve tube part from each other at the tail end. If they stick, a tract stays between them. This explains bone, bowel and mass in one step.
+### MNX1
+A switch gene once called HLXB9. It guides the tail end, motor nerves and the pancreas. Half a dose is not enough in most carriers. Two damaged copies give newborn diabetes, at times with a poor sacrum.
+| Variant | Note |
+| Stop, frameshift, splice | Most |
+| Missense in the homeobox | Common |
+| Whole-gene deletion | A few; delay if large |
+| Extra alanines in a repeat | Mostly harmless; read with care |
+### Larger 7q36 loss
+SHH is close by. A bigger deletion can add <a href="#ref-holoprosencephaly">holoprosencephaly</a>, small head and delay. So a child with Currarino signs and one middle front tooth needs an array.
+### The mass
+| Type | What it is |
+| Meningocele | Pouch of the spinal lining |
+| Teratoma | Growth with several tissues |
+| Cyst or fat | Gut-type or skin-type cyst, fat |
+Many have two types at once.
+## H
+- First stool: when? Use of laxatives, washouts, stretch of the anus.
+- “Hirschsprung disease” that did not fit.
+- Meningitis, above all with gut germs (E. coli).
+- Bladder: infections, wet, cannot empty.
+- Leg weakness, back pain, pain on sitting.
+- Women: painful periods, blocked labour, heart-shaped womb.
+- Family: lifelong constipation, bowel operations, a “funny tailbone”.
+## E
+| Look for | How, and meaning |
+| Anus | Position; will a small probe or finger pass? Tight ring |
+| Back passage | Gentle finger in the older child: a mass behind |
+| Buttocks | Flat, short cleft; dimple, hair or a pit |
+| Belly | Hard stool |
+| Legs, feet | Power, reflexes, high arches: tethered cord |
+| Bladder | Full after passing urine |
+| Front teeth, eye spacing | Single tooth: SHH region |
+## I
+- X-ray of the pelvis, front and side: a half-moon sacrum with S1 whole.
+- MRI of the pelvis and whole spine: mass, link to the spinal lining, tethered cord.
+- Kidney and bladder scan. Womb scan in teenage girls.
+- Contrast study of the bowel.
+- Fever and headache: treat as meningitis with cover for gut germs.
+- Tumour markers (AFP) if a teratoma is solid.
+### Genetics
+- R27: MNX1. It is also on R104 (skeletal) and R143 (newborn diabetes, for the two-copy form).
+- R28 if there is delay, small head or face signs.
+- MNX1 is rich in G and C and hard to read. Ask if all of exon 1 was covered.
+- A negative test in a one-off case does not rule out the diagnosis: it is made on pictures.
+## V
+### How often is the gene found?
+| Group | MNX1 variant |
+| Families (review of over 60 papers, 2021) | 92% |
+| One-off cases, same review | 32% |
+| Beijing, 4 families and 13 one-off (2020) | 100% and 46% |
+So other causes exist. No second gene is proven yet.
+### Position and severity
+No link. The same variant can give a closed anus in a child and a silent sacrum in a parent.
+### Tumours
+A US paper (2021) added three people with neuroendocrine tumours in front of the sacrum to six known before. One had spread to bone and nodes. In one of the two families no MNX1 change was found. The tumours had no second hit in MNX1, so it does not act like a classic tumour gene. The rate is not known. It is low, but it means that an adult’s mass is not “harmless for ever”.
+## X
+### Sum 1: child of a carrier
+1 in 2 to inherit. About 2 in 3 of these have symptoms: 1/2 × 2/3 = 1 in 3.
+### Sum 2: one-off child, no variant found, parents’ X-rays normal
+Low: about 1 to 2%.
+### Sum 3: how much does a normal X-ray help a parent?
+Say 90% of carriers show a bone sign (example). Before: 1 in 2. After a normal X-ray: 0.5 × 0.1/(0.5 × 0.1 + 0.5) = 9%. Useful, not final. The gene test is better if the variant is known.
+### Sum 4: why test the gene in a one-off case?
+1 in 3 have a variant. If so, brothers and sisters may be at 1 in 2. Until then you cannot tell them.
+## D
+| Condition | Difference |
+| <a href="#ref-hirschsprung-disease">Hirschsprung disease</a> | Bone normal; no nerve cells on biopsy |
+| <a href="#ref-vacterl-association">VACTERL association</a> | Upper spine, heart, gullet |
+| Caudal regression (<a href="#ref-diabetic-embryopathy">mother’s diabetes</a>) | S1 and lumbar bones lost; weak legs |
+| Isolated anal malformation | Sacrum whole or only short |
+| <a href="#ref-neural-tube-defects">Spina bifida</a> | Lump at the back, not in front |
+| Sacrococcygeal teratoma | Newborn; joined to the tailbone; sacrum normal |
+| <a href="#ref-townes-brocks-syndrome">Townes-Brocks syndrome</a> | Ears, thumbs |
+| Simple constipation | Starts at weaning or potty training |
+## N
+Life span is near normal if meningitis is avoided. Bowel trouble is the lifelong burden: some need daily washouts. Bladder trouble depends on the cord. After a teratoma is out, a small number come back, so checks go on for years.
+## M
+### One plan, two surgeons
+Neurosurgeon and bowel surgeon plan together. The link to the spinal lining must be closed when or before the bowel is opened. A stoma for a time helps to prevent infection.
+### Bowel
+Laxatives, washouts, diet, school toilet plan. Specialist nurse.
+### Meningitis
+Give the family a letter. Fever with stiff neck: hospital at once.
+### Small silent mass in an adult
+Weigh surgery against watching with MRI. A solid part, growth or pain favours surgery.
+### Women
+Pelvic scan for the womb and mass before pregnancy.
+## G
+- Dominant, 1 in 2, about 2 in 3 with symptoms.
+- Offer relatives a talk, a gene test or an X-ray. MRI if either is abnormal.
+- Test children early, as constipation and meningitis can be prevented or treated.
+- Do not call a parent “unaffected” from history alone.
+## P
+- Prenatal scan may show a pelvic mass or odd sacrum; most are missed.
+- Avoid pelvic X-ray in pregnancy: use MRI.
+- A mass can block birth. Plan with MRI in mid-pregnancy.
+- No epidural or spinal until the anaesthetist has seen the MRI.
+- PGT-M is possible with a known variant.
+## Q
+? A girl of 4 has E. coli meningitis for the second time and lifelong constipation. Which plain test do you ask for?
+= Sacral X-ray, then MRI.
+? Her father takes laxatives daily. His sacrum is half-moon shaped, S1 is whole. Risk to his next child?
+= 1 in 2 to inherit.
+? A child has the triad, a small head and a single middle front tooth. What do you suspect?
+= A 7q36 deletion that takes MNX1 and SHH.
+? A pregnant woman with the syndrome asks for an epidural. What do you say?
+= Not until an MRI shows no meningocele or low cord.
+## W
+- Do not put a needle into a sacral mass: it may join the spinal fluid.
+- Do not treat constipation since birth for years without looking at the sacrum.
+- Do not rule it out by a normal gene test.
+- Do not forget the parents.
+## S
+ERIC (children’s bowel and bladder). Contact. Bladder and Bowel UK.
+## R
+- [Dworschak 2021: genetic review](https://doi.org/10.1186/s13023-021-01799-0)
+- [Han 2020: 17 patients](https://doi.org/10.1186/s13023-020-01442-4)
+- [Scott 2021: neuroendocrine tumours](https://doi.org/10.1002/ajmg.a.62145)
+@split-hand-and-foot-malformation
+## K
+- The middle rays are missing, so the hand or foot is cleft. Old name: ectrodactyly.
+- Copy number changes explain as many cases as gene variants. So array comes first.
+- Four places to know: 17p13.3 (BHLHA9 gain), 10q24 gain, 7q21 loss (DLX5, DLX6), and TP63.
+- Skips are common. A well parent may carry it.
+- One lone hand and nothing else is mostly not inherited.
+- Look for clefts, hair, teeth, tear ducts, hearing and shin bones.
+- Most common finding in Japan: BHLHA9 gain. Most people with that gain are well.
+- Tests: R28, then R27.
+## B
+About 1 in 18,000 births. Some 6 in 10 have other signs. In the past called “lobster claw”: do not use this term.
+## T
+### The ridge at the tip of the limb
+A ridge of skin cells (AER) keeps the limb growing. If its middle part dies early, the middle digits fail and the sides close in.
+### Main types
+| Place | Fault, and clue |
+| 7q21 (type 1) | Deletion or break near DLX5 and DLX6; deafness |
+| 10q24 (type 3) | Gain near FGF8; small extra signs |
+| 3q27 (type 4) | TP63; skin, cleft, tear ducts |
+| 2q31 (type 5) | Deletion with the HOXD genes; delay |
+| 12q13 (type 6) | WNT10B; recessive |
+| 17p13.3 | BHLHA9 gain; short shin bone |
+### Folding, not only genes
+At 7q21 the switches that control DLX5 and DLX6 lie inside other genes. A deletion that spares both genes can still cause the disease. The same is true of the 10q24 gain, which brings wrong switches near FGF8. Ask the lab about the position, not only the gene list.
+### Newer genes
+EPS15L1 (recessive), UBA2, LRP6 and MAP3K20: few families each.
+## H
+- Which limbs, and was it seen on scans?
+- Hearing test result. Cleft or lip surgery. Watery eyes.
+- Teeth, sweating, hair.
+- Delay.
+- Early pregnancy: bleeding, CVS before 10 weeks, misoprostol.
+- Family: joined toes, missing nail, wide gap, odd walk. Ask to see feet.
+- Related parents.
+## E
+| Look for | How, and meaning |
+| All four limbs | One limb: likely chance. Both feet: likely genetic |
+| Depth of cleft | V shape: true split hand. Wide U with nubbins: symbrachydactyly |
+| Shins | Feel along the shin; short or bowed: BHLHA9 |
+| Thigh | Forked bone end: rare, BHLHA9 |
+| Lip, palate, tear ducts | TP63 |
+| Hair, nails, teeth | TP63, and CDH3 with macular disease |
+| Skin | Streaks, fat lumps, in a girl: Goltz (PORCN) |
+| Ears | Hearing; shape |
+| Ring marks | Amniotic bands |
+| Parents’ hands and feet | Look, then X-ray |
+## I
+- X-ray of all four limbs. X-ray parents’ hands and feet.
+- Hearing test. Eye check. Teeth later.
+- Kidney scan if TP63 is likely.
+### Genetics
+- R28 array first. Tell the lab the four places. The BHLHA9 gain can be about 200 kb, near the limit of some arrays.
+- R27 next: TP63, DLX5, WNT10B, BHLHA9, CDH3, PORCN.
+- R104 (skeletal) covers the same genes if bones lead. R163 if skin leads.
+- EPS15L1 and DLX6 were on no panel when checked in December 2026.
+- One-off, one limb: testing is optional and mostly negative.
+- Break through 7q21: chromosomes or genome data show it, not an array.
+## V
+### Japan: 97 families (2019)
+A cause was found in 75 (77%). In the 41 newly tested families:
+| Cause | Families |
+| 17p13.3 gain | 21 |
+| 10q24 gain | 3 |
+| TP63 | 3 |
+| WNT10B | 3 |
+| Others, one each | About 8 |
+The high share of 17p13.3 comes from one old Japanese gain. Expect a lower total in the UK.
+### BHLHA9 gain in Japan (2014)
+27 of 51 families had it: 42 affected relatives and 22 well ones. Three copies on one chromosome gave worse disease than two. And 2 of 1,000 healthy controls had the gain.
+### France (2013)
+13 families with the gain. This shows that it is a cause in Europe too.
+### Limits
+Families are chosen since someone is affected. That makes the risk look higher than it is for a carrier found by chance.
+## X
+### Sum 1: TP63 or 10q24, affected parent
+1 in 2 to inherit. Say 80% show it: 40%.
+### Sum 2: BHLHA9 gain, affected parent
+In families, 42 of 64 carriers were affected (66%), but that count includes the first cases. A fair figure is 30 to 50%. So child risk = 1/2 × 0.4 = 20%.
+### Sum 3: the same gain found by chance in a well woman, no family history
+In Japan 1 in 500 people have it. Split hand occurs in 1 in 18,000, and say 40% of cases there have the gain. So the risk to a carrier in the public = (1/18,000 × 0.4)/(1/500) = about 1%. Compare this with 66% in families. This is a perfect lesson in how cases are found.
+### Sum 4: one-off, both feet, all tests normal, parents normal
+Quote 5 to 10%: hidden mosaicism and unknown genes. One limb only: about 1 to 2%.
+### Sum 5: WNT10B
+1 in 4.
+## D
+| Condition | Difference |
+| <a href="#ref-eec-and-other-tp63-disorders">EEC and TP63 disorders</a> | Same gene as type 4; look at skin |
+| Symbrachydactyly | One hand; nubbins with nails |
+| Amniotic bands | Rings, uneven |
+| Goltz syndrome (PORCN) | Girls; skin streaks |
+| <a href="#ref-cornelia-de-lange-syndrome">Cornelia de Lange syndrome</a> | Brows, small, ulnar side |
+| Adams-Oliver syndrome | Scalp skin gap |
+| <a href="#ref-ulnar-mammary-syndrome">Ulnar-mammary syndrome</a> | Little finger side |
+| CDH3 disorder | Thin hair, sight loss |
+| Acro-renal types | Kidneys |
+| “Split hand” in <a href="#ref-amyotrophic-lateral-sclerosis">motor neurone disease</a> | Muscle wasting in adults; no link |
+## N
+Hands with a deep cleft often work very well: people write, type and drive. Feet: finding shoes is the main problem. Learning is normal unless there is a large deletion (2q31, 7q21) or syndrome.
+## M
+- See a hand therapist before a surgeon.
+- Surgery: to free joined digits, move a thumb, or narrow a foot for shoes. Not for looks alone in a hand that works.
+- Hearing aids. Eye and dental care by type.
+- Short shin: limb centre; amputation or lengthening choices need time.
+- Peer groups: help a great deal.
+- Tell schools early. Teach the child a short answer to “What happened?”
+## G
+- Look at parents, then test them, even if normal.
+- Use words such as “may skip”. Give a range.
+- BHLHA9 found by chance in pregnancy: explain the low risk and offer a limb scan.
+- Mosaic parents: known with 10q24 and TP63.
+## P
+- Scan from 12 to 14 weeks; all digits by 20.
+- Known variant: CVS or PGT. It cannot say how severe the limb will be, or if there will be any sign.
+- New finding on scan: array and R21 if other anomalies.
+## Q
+? A baby has split feet and a short left shin. Her well father has a gain at 17p13.3. Which gene, and what do you tell him?
+= BHLHA9. He is a carrier with no signs. Each child has a 1 in 2 chance to inherit, and fewer than half of those show it.
+? A boy has split feet and deafness. The array is normal. What might it miss?
+= A break or small change near DLX5 and DLX6 at 7q21.
+? A man has one hand with four nubbins with nails. Does he need tests for his children?
+= No. This is symbrachydactyly; the risk is low.
+? A girl has split hands, thin hair and poor central sight. Which gene?
+= CDH3.
+## W
+- Do not start with a gene panel alone.
+- Do not say “new” until both parents are tested.
+- Do not use family figures for a chance finding.
+- Do not call any hand “useless”.
+## S
+Reach (upper limb). Steps (lower limb). Unique, for deletions and gains.
+## R
+- [Yamoto 2019: 97 families](https://doi.org/10.1038/s41431-019-0473-7)
+- [Nagata 2014: BHLHA9 in Japan](https://doi.org/10.1186/s13023-014-0125-5)
+- [Petit 2014: 13 families](https://doi.org/10.1111/cge.12219)
+- [Cás 2025: Brazil and MAP3K20](https://doi.org/10.1111/cge.14666)
+@polydactyly
+## K
+- Ask three things: which side, is there bone, and is anything else wrong?
+- Little finger side (postaxial), no bone, family history: harmless. No test.
+- Thumb side (preaxial), one hand: mostly chance.
+- Three-boned thumb in a family: a switch for SHH called the ZRS.
+- Extra digit in the middle: think Pallister-Hall.
+- Extra digit plus eyes, weight, kidneys, heart, chest or learning: a syndrome. Bardet-Biedl is the one not to miss.
+- Thumb side extra with short height or a small thumb elsewhere: Fanconi anaemia. Test breakage.
+- It is about 25 times more common in Black than white babies in US data.
+- Tests: none if isolated; R27 or R107 with other signs.
+## B
+| Group (Boston, 1972 to 2012) | Little finger tag |
+| Black babies | 0.91 in 100 |
+| White babies | 0.035 in 100 |
+In Mexico the rate was 6 in 10,000, more in boys, in hands and on the left. Thumb doubling is about 1 in 3,000 and is more usual in East Asia.
+## T
+### Two signals set the number of digits
+SHH is made at the little finger side of the limb bud. GLI3 holds it in check at the thumb side. Too much SHH, SHH in the wrong place, or too little GLI3 gives extra digits. Cilia carry the signal, so cilia diseases do the same.
+| Pattern | Causes |
+| Postaxial A: whole digit, on bone | GLI3, KIAA0825, IQCE, GLI1; Ellis-van Creveld; Bardet-Biedl |
+| Postaxial B: small tag | Mostly dominant, gene unknown |
+| Preaxial: double thumb | Mostly chance |
+| Preaxial: three-boned thumb | ZRS |
+| Preaxial foot | GLI3 |
+| Middle | GLI3 middle third |
+### A switch a million bases away
+The ZRS sits inside intron 5 of LMBR1 but controls SHH, 1 Mb off. One base change, or a gain of the region, turns SHH on at the thumb side. The LMBR1 gene itself is innocent. This is the textbook case of long-distance control.
+## H
+- Digits tied off or removed? Ask to see scars.
+- Family over three generations.
+- Night vision, weight, learning, periods, testes (Bardet-Biedl).
+- Feeding, growth, toes (Smith-Lemli-Opitz).
+- Heart, breathing, teeth.
+- Bruising, tiredness, short height (Fanconi).
+- Mother’s diabetes: double big toe with leg signs.
+- Related parents.
+## E
+| Look for | How, and meaning |
+| Side and limb | Draw it; all four limbs |
+| Stalk or base | Roll it between your fingers: bone or not? |
+| Joints | Bend the thumb: two joints means three bones |
+| Nails, gums | Small nails, gum ties, early teeth: Ellis-van Creveld |
+| Head size | Greig, Gorlin |
+| Toes 2 and 3 | Y-shaped web: Smith-Lemli-Opitz |
+| Genitals | Small: several syndromes |
+| Chest | Narrow: short rib diseases |
+| Eyes | Night vision history, retina by a specialist |
+| Skin | Café-au-lait marks; one-sided vessels |
+## I
+- Isolated tag, well child, family history: nothing.
+- X-ray if there is bone or a thumb.
+- Other signs: kidney scan, heart scan, sterol test (7-dehydrocholesterol), eye tests from 4 to 5 years.
+- R260 breakage test if the thumb is small or absent on either side, or growth is poor.
+### Genetics
+- R27 for syndromes. R107 for Bardet-Biedl. R104 if the skeleton leads.
+- LMBR1 is on R27 and R104. But the ZRS lies in an intron. Ask the lab if it is read. If not, ask for a genome review or array for a gain at 7q36.
+- R28 if there is delay.
+- Fetus: R21 only with other anomalies.
+## V
+### How often is a tag alone? (Boston, 2018)
+545 babies had a little finger or toe tag among 289,365. In 95% it was the only finding. The authors say it has no medical meaning.
+### Three-boned thumbs (Netherlands, 2017)
+170 people in 11 families shared one ZRS change.
+| Child against parent | Share |
+| Same | 54% |
+| Worse | 38% |
+| Milder | 8% |
+It looks as if it gets worse down the line. Part of this may be that badly affected families come forward. No unstable repeat is involved, so it is not true anticipation.
+### Cancer? (Sweden, 2024)
+6,694 people with polydactyly in national registers.
+| Group | Risk of childhood cancer against others |
+| Boys with other anomalies | 4.2 times |
+| Girls with other anomalies | 3.3 times |
+| Boys with a lone extra digit | 1.9 times |
+| Girls with a lone extra digit | No clear rise |
+This does not support cancer screening. It supports a careful look for a syndrome.
+### Rare recessive genes
+KIAA0825, IQCE, EFCAB7 and others come from families with related parents, mostly in Pakistan. KIAA0825 and IQCE are on R27. EFCAB7 was on no panel when checked in December 2026.
+## X
+### Sum 1: parent and child with little finger tags
+1 in 2 to inherit × about 0.7 to show = 1 in 3.
+### Sum 2: chance or family?
+Two white cousins both have a tag. By chance: 1 in 2,900 for the second. The two are almost surely linked by one gene.
+In a Black family it is 1 in 110, so chance is more likely than you think, but still small.
+### Sum 3: what does 1.9 times mean?
+Childhood cancer affects about 1 in 450 boys by 15. Times 1.9 = 1 in 240. So 239 of 240 will not have it.
+### Sum 4: postaxial digit and Bardet-Biedl
+Bardet-Biedl is about 1 in 100,000. About 70% have an extra digit. Little finger tags in white babies: 35 in 100,000. So of 35.7 babies with a digit, 0.7 have the syndrome: 1 in 50. Add obesity or a kidney anomaly and the odds soar.
+### Sum 5: ZRS
+1 in 2, nearly all show it. Hands may be worse than the parent’s.
+## D
+| Condition | Clue |
+| <a href="#ref-bardet-biedl-syndrome">Bardet-Biedl syndrome</a> | Weight, retina, kidneys |
+| <a href="#ref-greig-cephalopolysyndactyly">Greig syndrome</a> | Head, big toe |
+| <a href="#ref-pallister-hall-syndrome">Pallister-Hall syndrome</a> | Middle digit, cortisol |
+| Ellis-van Creveld syndrome | Short limbs, heart, teeth |
+| <a href="#ref-smith-lemli-opitz-syndrome">Smith-Lemli-Opitz syndrome</a> | Toes 2 and 3, cholesterol |
+| <a href="#ref-patau-syndrome">Trisomy 13</a> | Cleft, heart, eyes |
+| <a href="#ref-meckel-gruber-syndrome">Meckel</a> and <a href="#ref-joubert-syndrome">Joubert syndromes</a> | Brain, kidneys, liver |
+| <a href="#ref-fanconi-anaemia">Fanconi anaemia</a> | Thumb, height, blood |
+| <a href="#ref-townes-brocks-syndrome">Townes-Brocks syndrome</a> | Ears, anus |
+| <a href="#ref-gorlin-syndrome">Gorlin syndrome</a> | Large head, ribs |
+| Short rib diseases | Narrow chest |
+| <a href="#ref-pik3ca-overgrowth-spectrum">PIK3CA overgrowth</a> | One-sided, vessels |
+| <a href="#ref-diabetic-embryopathy">Diabetic mother</a> | Big toe, femur |
+| MYCN gain | Very large head |
+## N
+Alone: a normal life. Thumbs may be stiff or weak after surgery. With a syndrome: as for the syndrome.
+## M
+- Tag with a thin stalk: small operation or clip in the first months by a trained person.
+- Do not tie thread round a digit with bone: it may bleed, get infected or leave a painful lump.
+- Bony digit or double thumb: hand surgeon, about 9 to 12 months. Keep the better thumb and rebuild the joint.
+- Three-boned thumb: shorten if it gets in the way.
+- Some families value the digit. Surgery is a choice.
+- Weight and eyes in a child with a bony extra digit: check at 2 to 5 years, for Bardet-Biedl.
+## G
+- Little finger type in families: dominant with skips.
+- One-sided double thumb: under 1%.
+- Two-sided double thumb, or three bones: examine parents and offer testing.
+- Related parents: think of a recessive type, 1 in 4.
+## P
+- Seen from 12 weeks. Ask at once about family and heritage.
+- Alone, on the little finger side, with a family history: no invasive test.
+- Alone, no history: a detailed scan of heart, kidneys, brain, chest and face. If all is normal the outlook is good; discuss array.
+- With other anomalies: array, trisomy test, R21.
+## Q
+? A Black newborn has two small tags on stalks. His father had the same. Which tests?
+= None. Arrange removal if the parents wish.
+? A child of 5 has a scar by each little finger, is obese and falls over at dusk. What next?
+= Eye tests and R107.
+? Three generations have thumbs with three bones. R27 reports “no LMBR1 variant”. Are you done?
+= No. Ask if the ZRS in intron 5 was read, and for an array for a gain.
+? A girl has a double left thumb, a tiny right thumb and is on the 0.4th centile. Which test?
+= Chromosome breakage (R260).
+## W
+- Do not order a panel for a lone tag.
+- Do not trust a coding-only LMBR1 result.
+- Do not alarm families with the cancer figures.
+- Do not miss the scar.
+## S
+Reach. Bardet-Biedl Syndrome UK. Contact.
+## R
+- [Holmes 2018: little finger tags](https://doi.org/10.1002/bdr2.1184)
+- [Ortiz-Cruz 2019: Mexico](https://doi.org/10.1002/ajmg.a.61193)
+- [Baas 2017: three-boned thumbs](https://doi.org/10.1002/ajmg.a.38398)
+- [Wachtmeister 2024: cancer risk](https://doi.org/10.1038/s41416-024-02770-z)
+- [Burger 2018: extra big toe](https://doi.org/10.1080/17453674.2017.1383097)
+@limb-reduction-defects
+## K
+- Describe first: which bones, which side, how many limbs.
+- Crosswise loss of one arm with nubbins: chance. Risk under 1%.
+- Lengthwise loss on the thumb side: look hard. Three in four have other anomalies.
+- Both sides alike: genetic until shown otherwise.
+- Radius gone: do a blood count and a breakage test before anyone plans surgery.
+- Thumb present with no radius: TAR. Thumb gone too: Fanconi, Holt-Oram, SALL4, VACTERL, trisomy 18.
+- Ring marks: amniotic bands.
+- Mother’s diabetes triples the risk. Valproate and thalidomide are known causes.
+- Tests: R28, R27 and R260.
+## B
+About 4 to 6 in 10,000 births: in Norway 4.4 in 10,000 over 47 years. Arms more than legs. Radial defects are 1 to 2 in 10,000.
+## T
+### Three axes
+| Axis | Set by |
+| Shoulder to fingertip | FGF in the skin ridge |
+| Thumb to little finger | SHH from the back edge |
+| Back to palm | WNT7A; loss gives nails on both sides, or odd ulna |
+### Four ways to lose a part
+| Way | Example |
+| Never formed (gene) | TBX5, SALL4, ESCO2 |
+| Cells die (DNA repair) | Fanconi anaemia |
+| Blood flow fails | Crosswise loss; early CVS; misoprostol |
+| Cut or tied | Amniotic bands |
+### Thalidomide and SALL4 (2018)
+The drug makes human cells destroy the SALL4 protein. People born with a broken SALL4 gene look the same. Mice and rats do not destroy it, so old animal tests looked safe. This links a drug and a gene in one step.
+### Names
+- Transverse: like an amputation.
+- Longitudinal: one side of the limb. Radial (thumb), ulnar, central, tibial, fibular.
+- Phocomelia: hand near the shoulder.
+## H
+- Week by week: bleeding, fever, CVS date, tablets, fall, twins.
+- Diabetes before pregnancy; HbA1c at booking.
+- Valproate, thalidomide-like drugs, misoprostol, warfarin.
+- Family: short thumbs, heart holes, anaemia, cancer when young, eyes that do not turn out.
+- Related parents.
+- Scan pictures: when first seen?
+## E
+| Look for | How, and meaning |
+| End of the limb | Nubbins with tiny nails: symbrachydactyly. Rings or swelling: bands |
+| Thumbs | Small muscle at the base, stiff joint; compare both |
+| Elbow, shoulder | Range |
+| Chest | Missing muscle: Poland |
+| Eyes | Cannot turn out: SALL4 |
+| Scalp | Bald scar: Adams-Oliver |
+| Skin | Pale and dark marks, small: Fanconi |
+| Heart, spine, anus | VACTERL, Holt-Oram |
+| Brows, hair, size | Cornelia de Lange |
+| Legs | Femur, fibula, missing outer toes |
+| Parents’ hands and feet | Always |
+## I
+- X-ray both sides and the parents’ hands if radial.
+- Radial: full blood count with film, R260 breakage test, heart scan, kidney scan, spine X-ray.
+- Crosswise, one arm, well child: X-ray only. Heart scan if a chest sign.
+### Genetics
+| Picture | Test |
+| One arm, crosswise | None |
+| Radial, any | R260, R28, then R27 |
+| Both sides, or other anomalies | R28 and R27 |
+| Radius gone, thumbs there, low platelets | R28 for 1q21.1, then RBM8A |
+| Scalp gap | R27 (ARHGAP31, DOCK6, RBPJ, EOGT, NOTCH1, DLL4) |
+| Fetus | Array, R21, breakage |
+R104 is an option when the skeleton leads.
+## V
+### Radial defects: how many have more? (France, 2025)
+83 cases among 387,067 births:
+| Group | Share |
+| Alone | 24% |
+| Chromosome disease (trisomy 18, deletions) | 22% |
+| Named syndrome or association | 28% |
+| Several anomalies, no name | 26% |
+The commonest syndromes were TAR, VACTERL, Fanconi, Roberts and Holt-Oram. In Finland (2020) only 10 of 115 were alone.
+### Pattern (US register, 2020)
+259 patients. Those with a syndrome were twice as likely to have both sides affected. The worse the radius, the worse the thumb, except in TAR.
+### Risk factors
+| Factor | Finding |
+| Diabetes before pregnancy (Norway) | Over 3 times the risk |
+| Folate or vitamins (Norway) | 0.7 times |
+| Smoking (Norway) | No clear rise |
+| Valproate (Finland) | More radial defects |
+| Mother 35 or older (Finland) | 2.5 times, in those with syndromes |
+Folate figures come from watching, not from a trial.
+### Bands and crosswise loss are not the same (US, 2020)
+Drugs that open vessels went with bands. Drugs that tighten them went with crosswise loss. These are weak links and prove nothing for one family.
+### Array in radial defects (2013)
+8 of 54 had a change, but several were probably chance findings. Check parents.
+## X
+### Sum 1: one hand, crosswise
+Under 1%. The next pregnancy needs only a good scan.
+### Sum 2: radial, one side, all tests normal
+2 to 5%. Mother and father’s hands normal.
+### Sum 3: both sides, unknown cause, parents not related
+Could be new dominant (1%), recessive (25%) or a skipped dominant (up to 50%). If you give weights of 60%, 30% and 10% (example): 0.6 + 7.5 + 5 = 13%.
+### Sum 4: does a normal breakage test end the Fanconi question?
+Start 5% in a radial case with short height (example). The test finds about 98%. After: 0.05 × 0.02/(0.05 × 0.02 + 0.95) = 0.1%. Yes, unless blood shows mosaicism: then test skin cells.
+### Sum 5: diabetes
+4.4 in 10,000 × 3 = 13 in 10,000, or 1 in 760. High relative, low real risk.
+## D
+| Condition | Clue |
+| <a href="#ref-holt-oram-syndrome">Holt-Oram syndrome</a> | Heart, sloping shoulders |
+| <a href="#ref-fanconi-anaemia">Fanconi anaemia</a> | Blood, skin, size |
+| <a href="#ref-tar-syndrome">TAR syndrome</a> | Thumbs present |
+| SALL4 disorder | Eye turn |
+| <a href="#ref-vacterl-association">VACTERL association</a> | Spine, anus, gullet |
+| <a href="#ref-edwards-syndrome">Trisomy 18</a> | Small, clenched fists |
+| Roberts syndrome (ESCO2) | All limbs; cleft; chromosome puffs |
+| <a href="#ref-cornelia-de-lange-syndrome">Cornelia de Lange syndrome</a> | Ulnar side; brows |
+| <a href="#ref-split-hand-and-foot-malformation">Split hand</a> | Middle rays |
+| <a href="#ref-poland-sequence">Poland anomaly</a> | Chest |
+| <a href="#ref-moebius-sequence">Moebius sequence</a> | Face |
+| Femoral-facial syndrome | Mother’s diabetes |
+| <a href="#ref-thalidomide-embryopathy">Thalidomide</a> | History |
+## N
+One-sided loss: full life, work and sport. Skill comes early, as the child knows no other way. For others the syndrome decides. More babies with other anomalies die or are lost before birth.
+## M
+### First weeks
+- Meet the limb centre by about 6 weeks, with a peer family.
+- Good words: “born with a shorter arm”. Not “stump” or “deformed” in letters.
+### Arm
+Light passive arm from 6 months if wanted. Many children choose none. Active and 3D-printed hands are optional.
+### Radial
+Stretch and splint from birth. Centre the wrist or not: experts differ. New thumb from the index finger at about 1 to 2 years. Clear Fanconi first: blood, chemotherapy and anaesthesia plans change.
+### Leg
+Lengthening, or early foot removal and a leg prosthesis. Both can give an active life. Give time.
+### Bands
+A tight ring with a swollen end is urgent.
+## G
+- Name the pattern in the letter. “Limb defect” is no use to the next doctor.
+- Guilt is common. Say plainly what did not cause it.
+- Holt-Oram and SALL4: look at the parents’ thumbs, heart and eyes.
+- Before the next pregnancy: folic acid, sugar control, drug review.
+## P
+- Limbs can be seen from 11 to 13 weeks. Count long bones and hands.
+- One-sided crosswise loss, all else normal: no invasive test needed.
+- Radial: array, breakage on fetal cells, R21. Look at the heart twice.
+- CVS is done from 11 weeks: earlier tests went with limb loss.
+- Offer a visit to a limb team before birth.
+## Q
+? A baby has no left hand, with five tiny nubbins that have nails. All else is normal. Risk next time?
+= Under 1%.
+? A boy has a missing radius and thumb on the right and a small left thumb. Blood count is normal. The surgeon plans a new thumb next month. What must come first?
+= Breakage test for Fanconi anaemia, heart and kidney scans.
+? A woman has small thumbs and cannot turn her eyes outwards. Her baby has no radius. Which gene?
+= SALL4.
+? Why did tests in rats miss the harm of thalidomide?
+= Rat SALL4 is not destroyed by the drug.
+## W
+- Do not book hand surgery before the blood and breakage tests.
+- Do not call it “amniotic bands” without rings or strands.
+- Do not let a normal array stop you in a two-sided case.
+- Do not skip the parents’ hands.
+## S
+Reach (upper limb). Steps (lower limb). LimbBo Foundation. Limbless Association.
+## R
+- [Klungsøyr 2019: Norway](https://doi.org/10.1371/journal.pone.0219930)
+- [Stoll 2025: radial defects](https://doi.org/10.1002/ajmg.a.63874)
+- [Syvänen 2021: Finland](https://doi.org/10.1002/ajmg.a.62033)
+- [Forman 2020: US register](https://doi.org/10.2106/JBJS.20.00281)
+- [Donovan 2018: thalidomide and SALL4](https://doi.org/10.7554/eLife.38430)
+- [Vergult 2013: arrays](https://doi.org/10.1038/gim.2012.120)
+- [Adrien 2020: bands and crosswise loss](https://doi.org/10.1002/bdr2.1740)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
