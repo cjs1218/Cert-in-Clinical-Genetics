@@ -3425,7 +3425,7 @@ S Contact, Metabolic Support UK.
 B Faults in cell surface (MYO5B, STX3), adhesion (EPCAM), transport (SLC26A3, SLC9A3), hormones (NEUROG3) or immunity cause lasting diarrhoea. Each affects well under 1 in 100,000.
 H Excess fluid in pregnancy, onset in first days, water-like stool mistaken for urine, effect of fasting, infections, hair, face. • Related parents.
 E Dehydration, no meconium, choanal atresia, eyes (tufting disease), woolly hair and face (TTC37), skin, liver.
-I Stool sodium and chloride (over 90 mmol/l in SLC26A3). • Blood gas: alkalosis (SLC26A3) or acidosis. • R331. • Biopsy with electron microscopy. • Immune tests and R15.
+I Stool sodium and chloride (over 90 mmol/l in SLC26A3). • Blood gas: alkalosis (SLC26A3) or acidosis. • R331. • Biopsy with electron microscopy. • Immune tests and R15 (IL10RA is not on R331).
 D Infection, cow’s milk allergy, short bowel, Hirschsprung disease, IPEX, cystic fibrosis, congenital glycosylation disorder (MPI), and abetalipoproteinaemia.
 N SLC26A3: good outlook with salt, but kidney damage if untreated. Microvillus inclusion disease: lifelong intravenous feeding. EPCAM: some wean off.
 M Intravenous nutrition by an intestinal failure team. • Salt and potassium replacement. • Liver and line infection care. • Transplant in selected children.
@@ -3434,12 +3434,12 @@ P Fluid-filled bowel loops and excess fluid on scan. Prenatal testing with known
 S Short Bowel Survivor and Friends, PINNT.
 
 @hereditary-pancreatitis
-B PRSS1 variants (p.Arg122His, p.Asn29Ile) make trypsin resist shut-down. SPINK1, CTRC, CFTR, CPA1 and CEL raise risk. PRSS1 disease affects about 1 in 300,000 or more.
+B PRSS1 variants (p.Arg122His, p.Asn29Ile) make trypsin resist shut-down. SPINK1, CTRC, CFTR, CPA1 and CEL raise risk (CTRC and CPA1 are not on R175). PRSS1 disease affects about 1 in 300,000 or more.
 H Attacks of upper belly pain from about 10, age at first attack, alcohol, smoking, gallstones, drugs. • Chest or sinus disease, infertility. • Family pancreatitis, diabetes, cancer.
 E Often normal between attacks. Weight, jaundice.
 I Calcium, triglycerides, ultrasound or MRCP. • Stool elastase, HbA1c, vitamins, bone density. • R175. • Sweat test.
 D Gallstones, high triglycerides (LPL), hyperparathyroidism, annular pancreas or divisum, autoimmune pancreatitis, cystic fibrosis and trauma.
-N PRSS1: chronic pancreatitis by 20s to 30s, enzyme failure in about 40 to 50% and diabetes in half or more by 50. Pancreatic cancer risk estimates range from 10% to about 50% by 75, higher and earlier in smokers.
+N PRSS1: chronic pancreatitis by 20s to 30s, enzyme failure in about 40 to 50% and diabetes in half or more by 50. Pancreatic cancer: 2% by 50 and 6% by 60 in a large French study (2026). Older studies gave up to 40 to 50% by 70 to 75. Higher and earlier in smokers.
 M Never smoke or drink alcohol. • Enzymes, pain team, diabetes care. • Pancreatic surveillance through EUROPAC from 40 in PRSS1 disease. • Total removal with islet transplant for selected people.
 G PRSS1: 1 in 2, about 80 to 93% penetrance. SPINK1 and CFTR: risk factors; many carriers are well, so predictive testing is not useful. Testing well children for PRSS1 is optional and needs discussion.
 P Prenatal testing is rarely requested. PGT is possible for PRSS1.
@@ -3463,7 +3463,7 @@ H Fevers, cord infection, boils, gum disease, mouth ulcers in a cycle. • Seizu
 E Mouth, teeth, skin, nodes, growth, heart murmur and visible veins (G6PC3), pancreas signs.
 I Repeat counts twice weekly for 6 weeks. • Marrow: arrest at promyelocytes. • Neutrophil antibodies. • R313 or R15. • CSF3R tumour variants over time.
 D Autoimmune neutropenia of infancy, virus, drugs, Shwachman-Diamond, Cohen, WHIM (CXCR4), GATA2 and X-linked neutropenia (WAS gain of function), glycogen storage disease 1b, B12 lack.
-N Severe disease: without G-CSF most died in early childhood. Leukaemia risk is about 15 to 20% after 10 to 15 years, highest with high G-CSF needs. Cyclic disease has little leukaemia risk.
+N Severe disease: without G-CSF most died in early childhood. Leukaemia risk is about 2.3% a year after 10 years, highest with high G-CSF needs. Cyclic disease has little leukaemia risk.
 M G-CSF to lowest effective dose. • Fever plan. • Dental care. • Yearly marrow in severe disease. • Transplant if poor response or marrow change.
 G ELANE: 1 in 2; parents may be mosaic and well. HAX1, G6PC3, JAGN1: 1 in 4. Sibling donors must be tested first.
 P G-CSF can continue in pregnancy with advice. Test cord blood.
@@ -3475,7 +3475,7 @@ H Loose fatty stools in infancy, infections, short stature, learning, eczema. �
 E Height, chest shape, liver, skin, hips, development and teeth.
 I Neutrophils, often up and down. • Pancreatic isoamylase, trypsinogen, elastase. • Sweat test. • Skeletal X-rays. • R91. • Marrow with cytogenetics.
 D Cystic fibrosis, Pearson syndrome, cartilage-hair hypoplasia, Johanson-Blizzard syndrome (UBR1), Fanconi anaemia, Diamond-Blackfan anaemia, and coeliac disease.
-N Fat absorption improves by about 4 in half. Marrow failure or myeloid cancer affects about 15 to 35% by 30 to 40. TP53 changes in blood predict progression. Learning and attention problems are common.
+N Fat absorption improves by about 4 in half. Marrow cancer in 17% of a large US group. Loss of both TP53 copies in blood warns of leukaemia. Learning and attention problems are common.
 M Enzymes and fat-soluble vitamins. • Blood count every 3 to 6 months, marrow every 1 to 3 years. • G-CSF when needed. • Early transplant discussion. • Bone, growth, dental and learning support.
 G Autosomal recessive, 1 in 4. One parent may not carry a variant in about 10%, because new conversion events occur. EFL1, DNAJC21: recessive. SRP54: dominant.
 P Prenatal testing with known variants; pseudogene makes testing specialised.
@@ -3501,7 +3501,7 @@ I DHR flow test, which also shows carriers as two groups. • R15. • Cultures:
 D Other neutrophil defects, Crohn disease, tuberculosis, hyper-IgE syndrome (STAT3), sarcoidosis, and myeloperoxidase deficiency (harmless).
 N Survival into the 40s or beyond is usual with prevention; residual oxidase activity predicts better outcome. Transplant success is about 90%.
 M Co-trimoxazole and itraconazole for life. • Avoid mulch, compost, dusty barns. • No BCG. • Early transplant discussion. • Treat colitis with specialist advice.
-G CYBB: sons of a carrier 1 in 2. Large deletions can add McLeod syndrome (XK), Duchenne muscular dystrophy or retinitis pigmentosa. Recessive types: 1 in 4. Carriers with under 20% working cells may have infections.
+G CYBB: sons of a carrier 1 in 2. Large deletions can add McLeod syndrome (XK), Duchenne muscular dystrophy or retinitis pigmentosa. Recessive types: 1 in 4. Carriers with under 20% (above all under 10%) working cells may have infections. Lupus-like problems can occur at any level.
 P Prenatal testing by variant. No BCG for at-risk babies.
 S CGD Society.
 
@@ -3511,8 +3511,8 @@ H Bleeding from birth, bloody stools, eczema, ear and chest infections, autoimmu
 E Bruises, petechiae, eczema, nodes, spleen, joints.
 I Platelets under 70 with small volume. • Low IgM, high IgA and IgE, falling T cells. • R20. • WAS protein by flow.
 D Immune thrombocytopenia (normal or large platelets), hyper-IgE syndromes (DOCK8), WIPF1 deficiency, TAR syndrome, and leukaemia.
-N Classic disease: death in the first two decades without transplant, from bleeding, infection or lymphoma. Transplant before 5 from a matched donor gives over 90% survival.
-M Transplant early, or gene therapy for those without a donor under current rules. • Antibiotics, immunoglobulin, irradiated blood. • Avoid live vaccines and aspirin. • Spleen removal is generally avoided.
+N Without a cure, about half of those with a severe class of variant are alive at 30, against about 90% with a mild class. Transplant before 5 from a matched donor gives over 90% survival.
+M Transplant early. Gene therapy (approved in the USA and EU for those without a matched family donor) had no UK funding when checked. • Antibiotics, immunoglobulin, irradiated blood. • Avoid live vaccines and aspirin. • Spleen removal is generally avoided.
 G X-linked. Sons of a carrier 1 in 2. Carriers are well with skewed X-inactivation. Check platelets and variant in brothers.
 P Prenatal testing by variant. Avoid instrument delivery and scalp monitoring for at-risk boys.
 S Immunodeficiency UK.

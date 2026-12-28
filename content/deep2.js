@@ -25336,4 +25336,1151 @@ Contact. Metabolic Support UK.
 - [Andersen 2022: SI and adult health](https://doi.org/10.1053/j.gastro.2021.12.236)
 - [Puntis 2015: enzyme treatment in Leeds](https://doi.org/10.1136/archdischild-2015-308388)
 - [Henström 2018: SI and irritable bowel](https://doi.org/10.1136/gutjnl-2016-312456)
+
+@inherited-diarrhoeas-of-infancy
+## K
+- Watery stool from the first days, with no infection, is genetic until proved otherwise.
+- It is often mistaken for urine. Put a bag or cotton wool in the nappy.
+- First question: does it stop when feeds stop? If yes, it is a sugar or diet problem. If no, it is secretory.
+- Key gene groups: salt transport, cell surface, cell joints, hormones, and immune control.
+- Womb fluid in excess with swollen fetal bowel suggests SLC26A3 (chloride) or SLC9A3 and GUCY2C (sodium).
+- Test with R331. A gene is found in about half.
+- The result matters: one child needs salt, one a diet, one a gut transplant, one a bone marrow transplant.
+## B
+Each disease is rare, under 1 in 100,000. Together they make up most lasting diarrhoea that starts in the first month. They are commoner where parents are related, and in some founder groups (SLC26A3 in Finland, Poland, Kuwait and Saudi Arabia; MYO5B in Navajo people).
+## T
+### Five groups
+| Group | Genes | Clue |
+| Transport of salt or sugar | SLC26A3, SLC9A3, SLC5A1, GUCY2C | Normal biopsy |
+| Cell surface | MYO5B, STX3, STXBP2, UNC45A | Microvilli lost inside the cell |
+| Cell joints | EPCAM, SPINT2 | Tufts of cells on biopsy |
+| Hormone cells | NEUROG3, ARX, PCSK1, RFX6 | Diabetes, small penis or early obesity |
+| Immune control | FOXP3, CTLA4, LRBA, IL10RA, XIAP | Inflammation, eczema, infection |
+### Others
+| Gene | Disease |
+| TTC37, SKIV2L | Tricho-hepato-enteric: woolly hair, liver disease, low antibodies |
+| TTC7A | Blocked bowel in many places, and severe immune loss |
+| DGAT1 | Protein loss and vomiting; better on a very low fat diet |
+| MTTP, APOB, SAR1B | Fat cannot leave the cell; very low cholesterol |
+| SLC39A4 | Zinc loss: rash round mouth and bottom |
+### New genes
+The SKIC names (SKIC3 for TTC37, SKIC2 for SKIV2L) are now official. Reports may use either.
+## H
+- Excess womb fluid; early birth; loops of bowel on the scan.
+- Did the baby pass normal first stool? In chloride diarrhoea there is none, only fluid.
+- Day of onset. Volume. Effect of stopping feeds.
+- Blood in stool, fever, infections.
+- Rash, hair that breaks, eye trouble.
+- Low blood sugar or diabetes.
+- Related parents. Baby deaths called “gastroenteritis”.
+## E
+| Look at | Think of |
+| Hair woolly and easily pulled out | TTC37, SKIV2L |
+| Wide face, broad nose, wide-set eyes | TTC37, SKIV2L |
+| Red gritty eyes, blocked nose at the back, no anus opening | SPINT2 |
+| Rash round mouth, hands and bottom | SLC39A4 |
+| Eczema with diabetes in a boy | FOXP3 (IPEX) |
+| Jaundice and itch | MYO5B |
+| Swollen limbs | Protein loss: CCBE1, PLVAP, CD55 |
+| Tense round belly, no pain | SLC26A3 |
+| Small penis | ARX |
+## I
+### First day
+- Blood gas, sodium, potassium, chloride, kidney tests, glucose, magnesium, zinc, albumin.
+- Stool sodium, chloride, sugar, elastase, calprotectin, and germs.
+| Pattern | Think of |
+| Blood too alkaline; stool chloride over 90 mmol/l | SLC26A3 |
+| Blood too acid; stool sodium high; urine sodium low | SLC9A3, GUCY2C, SPINT2 |
+| Stops with fasting | SLC5A1, LCT, or bile acid loss |
+| Low cholesterol | MTTP, APOB, SAR1B |
+| High calprotectin | Immune cause |
+### Biopsy
+Ask for electron microscopy and for CD10 and EpCAM stains.
+### Genetics
+- R331: severe diarrhoea from the first 28 days that needs critical care or drip feeding and lasts 14 days or more. It also covers intestinal failure under 18 with no cause, and very short bowel from birth.
+- It holds SLC26A3, SLC9A3, GUCY2C, MYO5B, STX3, STXBP2, EPCAM, SPINT2, NEUROG3, TTC7A, TTC37, SKIV2L, DGAT1 and FOXP3.
+- IL10RA is not on it. If there is inflammation, use R15.
+- R14 for a baby in intensive care. R21 or R412 before birth.
+- UNC45A is on R171, for cholestasis.
+## V
+### How often is a gene found? (2025)
+129 babies with a likely single-gene cause had exome or genome tests. 62 (48%) had an answer. Three new genes were found: GRWD1, MYO1A and MON1A. These need more families before clinical use.
+### Genotype and outcome
+| Gene | Outcome |
+| SLC26A3 | Good with salt from birth; kidney harm and gut inflammation if late |
+| MYO5B | Drip feeding for life in most. Milder variants: only cholestasis |
+| EPCAM | Drip feeding, but some come off in later childhood |
+| NEUROG3 | Drip feeding early; diabetes later |
+| TTC37, SKIV2L | About half come off drip feeding |
+| GUCY2C (gain) | Mild to severe; bowel inflammation in adults |
+### A mirror image
+Too much GUCY2C signal causes diarrhoea. Too little causes blocked bowel at birth. The drug linaclotide turns it on to treat constipation. Cholera and E. coli toxins use the same path.
+## X
+### Sum 1: next baby, recessive type
+1 in 4.
+### Sum 2: GUCY2C, dominant
+1 in 2 from an affected parent. If both parents test clear, about 1% (mosaicism).
+### Sum 3: from half to a new figure
+Before testing, a cousin couple’s baby has a 90% chance that the disease is recessive (example). R331 finds a gene in 48%. It is negative.
+- Genetic but missed: 0.90 × 0.52 = 0.47. Not genetic: 0.10.
+- Chance still genetic: 0.47 / 0.57 = 82%.
+So a clear panel does not lower the risk to the next baby by much. Quote close to 1 in 4 to 1 in 5.
+### Sum 4: carriers
+If a disease affects 1 in 40,000 in a founder group, carriers are 1 in 100. A healthy sibling (2/3) with an untested partner from the group: 2/3 × 1/100 × 1/4 = 1 in 600.
+## D
+| Condition | Difference |
+| Infection | Stool tests; gets better |
+| Cow’s milk allergy | Blood, eczema; better on special formula |
+| <a href="#ref-sugar-malabsorption">Glucose-galactose malabsorption</a> | Stops with fasting |
+| <a href="#ref-cystic-fibrosis">Cystic fibrosis</a> | Sweat test; low elastase |
+| <a href="#ref-hirschsprung-disease">Hirschsprung disease</a> | Swollen; fever |
+| Short bowel after surgery | History |
+| Bartter syndrome | Womb fluid; alkaline blood; but urine chloride is high |
+| <a href="#ref-congenital-disorders-of-glycosylation">Glycosylation disorder (MPI)</a> | Low sugar, clots; treated with mannose |
+| Neuroblastoma | High VIP hormone |
+| <a href="#ref-congenital-adrenal-hyperplasia">Adrenal crisis</a> | High potassium |
+## N
+The main dangers are drying out in the first weeks, line infection and clots, and liver damage from drip feeding. With expert teams most now reach adult life.
+## M
+### At once
+Fluid and salts by drip. Large losses may need over 200 ml/kg a day. Move to an intestinal failure centre.
+### By gene
+| Gene | Treatment |
+| SLC26A3 | Sodium and potassium chloride for life. Butyrate helps some |
+| SLC5A1 | Fructose-based formula |
+| DGAT1 | Very low fat diet, with essential fats |
+| SLC39A4 | Zinc for life |
+| MTTP, APOB, SAR1B | Low fat; high-dose vitamin E and A |
+| PCSK1 | Hormones as well |
+| FOXP3, IL10RA, XIAP | Bone marrow transplant |
+| CTLA4, LRBA | Abatacept |
+### Long term
+Home drip feeding, line care, liver checks, growth, hearing and learning. Gut transplant when lines or liver fail.
+## G
+- Most are autosomal recessive. GUCY2C and CTLA4 are dominant. FOXP3 and XIAP are X-linked.
+- CTLA4 has reduced penetrance: test well relatives before they are donors.
+- Stored DNA or a blood spot from a baby who died can still give an answer.
+## P
+- Scan: too much womb fluid and wide, fluid-filled bowel loops in the third trimester. It can look like a blockage. Think of SLC26A3 before planning surgery.
+- Fetal MRI may show fluid in the rectum, which points away from a blockage.
+- Deliver where there is a neonatal team. Start salt on day 1.
+- CVS or PGT-M with known variants.
+## Q
+? A baby has large fluid-filled loops on scan and no first stool. The nappy is wet. Blood is alkaline. Which gene?
+= SLC26A3. Measure stool chloride and give salt.
+? A baby’s diarrhoea goes on when feeds stop. The biopsy shows microvilli inside the cells. Which gene, and what liver sign?
+= MYO5B. Itch and cholestasis with a low GGT.
+? A boy has diarrhoea, eczema and diabetes at 3 weeks. What is the cure?
+= FOXP3 disease (IPEX). Bone marrow transplant.
+? R331 is negative in a cousin couple’s child. Can you say the risk is low?
+= No. About half of cases have no gene found. Discuss genome testing.
+## W
+- Do not accept “lots of urine” in a baby who is losing weight.
+- Do not give drip feeding for years without a gene test.
+- Do not transplant bone marrow before testing sibling donors.
+## S
+PINNT, for people on drip feeding. Short Bowel Survivor and Friends. Contact.
+## R
+- [Gaibee 2025: genes in 129 babies](https://doi.org/10.1056/NEJMoa2405333)
+- [Thiagarajah 2018: how to assess](https://doi.org/10.1053/j.gastro.2018.03.067)
+- [Koglmeier 2024: UK overview](https://doi.org/10.3390/nu16172971)
+- [Duclaux-Loras 2022: UNC45A](https://doi.org/10.1172/JCI154997)
+
+@hereditary-pancreatitis
+## K
+- Repeated pancreatitis from childhood, in several generations. Main gene: PRSS1, dominant.
+- Trypsin is made in a sleeping form. In PRSS1 disease it wakes too early and digests the pancreas.
+- PRSS1 causes the disease. SPINK1, CFTR and CTRC mostly add to risk. Do not use them to predict.
+- R175 tests PRSS1, SPINK1, CFTR and CELA3B. CTRC and CPA1 are on no panel.
+- Pancreatic cancer risk is high, but newer data suggest it is lower and later than once said.
+- Smoking doubles the risk and brings cancer about 20 years sooner. This is the most useful advice.
+- NICE: offer cancer checks to people with hereditary pancreatitis and a PRSS1 variant. EUROPAC runs them.
+## B
+About 1 in 300,000 people. PRSS1 is found in about two thirds to 80% of families with the dominant pattern.
+## T
+### Trypsin: three safety locks
+| Lock | Gene | Fault |
+| Trypsin cuts and kills itself | PRSS1 | p.Arg122His removes the cut site |
+| A plug blocks stray trypsin | SPINK1 | p.Asn34Ser is linked to loss of the plug |
+| Another enzyme destroys it | CTRC | Loss of the enzyme |
+| Fluid washes it out | CFTR | Thick, slow juice |
+### Two pathways
+PRSS1: gain of function. CPA1, CEL and some rare PRSS1 variants: badly folded protein that stresses the cell.
+### Variants
+| PRSS1 variant | Share of families | First attack |
+| p.Arg122His | 52% | 10 years |
+| p.Asn29Ile | 21% | 14 years |
+| p.Ala16Val | 4% | Often no family history |
+### Numbers to know
+p.Asn34Ser in SPINK1 is found in 1 to 2% of healthy people. Fewer than 1 in 100 of them get pancreatitis.
+### Laboratory trap
+PRSS1 has near-identical neighbours. Gene conversion with PRSS2 occurs. Extra copies of the whole region also cause disease, so dosage must be tested.
+## H
+- Age at first attack. Belly pain that goes through to the back, with vomiting. In children it may be called “cyclical vomiting”.
+- Attacks, hospital stays, days off school, pain now.
+- Alcohol, smoking, gallstones, drugs (azathioprine, valproate), injury, mumps.
+- Greasy stool, weight loss, thirst.
+- Chest, sinus or fertility trouble (CFTR).
+- Three-generation tree: pancreatitis, diabetes and pancreatic cancer, with ages and smoking.
+## E
+| Look at | Find |
+| Between attacks | Often normal |
+| Skin | Orange-yellow small bumps: very high triglycerides |
+| Weight | Low, with loose skin: enzyme loss |
+| Eyes | Jaundice: blocked duct or cancer |
+| Belly | Mass, large spleen (vein clot) |
+| Nails, chest | Clubbing: cystic fibrosis |
+| Mark on the skin of the belly | Net-like brown rash from heat pads: long-term pain |
+## I
+- Attack: lipase or amylase three times the upper limit. Calcium, triglycerides, liver tests, ultrasound.
+- MRCP for ducts. CT for calcium.
+- Yearly: stool elastase, HbA1c, vitamins A, D, E and K, weight. Bone density.
+- Sweat test if two CFTR variants or chest signs.
+### Genetics
+R175 covers people with no other cause and any of these:
+- two or more attacks;
+- chronic pancreatitis;
+- a first attack before 18;
+- a first attack with an affected parent, brother, sister or child.
+Then: known variant test for relatives, after counselling. CEL is on R141 (diabetes). LPL is on R324, for very high triglycerides. TRPV6 is not on R175.
+## V
+### Cancer risk: old and new
+| Study | People | Cancer risk |
+| EUROPAC (2004) | 418 affected, 14 countries | 44% by 70 years after onset (range 8 to 80%) |
+| France (2026) | 455 with a PRSS1 variant | 2% by 50; 6% by 60 |
+In the French study, 22 people had cancer, at a middle age of 64. That was 32 times the usual rate. Diabetes raised the risk about 7 times. The old figure counts from the first symptom, comes from families found because they were ill, and has a very wide range. So do not say “40% by 70” as if it were certain.
+### Other results from France
+| Outcome | By 50 | By 60 |
+| Enzyme failure | 28% | 36% |
+| Diabetes | 20% | 27% |
+78% of carriers had symptoms, from a middle age of 12.5. EUROPAC found more failure: 37% and 48% by 50.
+### Modifiers
+SPINK1 or CFTR variants with PRSS1 may bring earlier disease. Smoking and alcohol are stronger.
+## X
+### Sum 1: child of an affected parent, PRSS1
+1/2 for the variant. With 80% penetrance: 40% chance of pancreatitis.
+### Sum 2: a well adult aged 30
+Parent affected. Say 60% of carriers have had an attack by 30 (example).
+- Carrier and well: 0.5 × 0.4 = 0.2. Not a carrier: 0.5.
+- Chance of the variant: 0.2 / 0.7 = 29%.
+### Sum 3: why SPINK1 does not predict
+Pancreatitis with no known cause: say 5 in 10,000. p.Asn34Ser raises this about 10 times: 0.5%. So 199 in 200 carriers stay well. A test in a well relative brings worry and no action.
+### Sum 4: cancer in plain numbers
+French data: of 100 carriers, about 6 have pancreatic cancer by 60, and 94 do not.
+## D
+| Condition | Difference |
+| Gallstones | Ultrasound; liver tests |
+| <a href="#ref-severe-hypertriglyceridaemia">High triglycerides</a> | Over 10 mmol/l; milky blood |
+| <a href="#ref-familial-primary-hyperparathyroidism">High calcium</a> | Parathyroid hormone |
+| <a href="#ref-cystic-fibrosis">Cystic fibrosis</a> | Sweat test; chest |
+| Pancreas divisum | MRCP; a weak cause by itself |
+| Autoimmune pancreatitis | High IgG4; steroids help |
+| <a href="#ref-shwachman-diamond-syndrome">Shwachman-Diamond syndrome</a> | Enzyme failure with no pain; low neutrophils |
+| Organic acid disorders | Acid blood, ammonia |
+| Drugs, injury, mumps | History |
+## N
+Attacks start in childhood and may settle in the 20s or 30s as the gland burns out. Then come enzyme failure and diabetes. Life span was about normal in some studies. In the 2026 French study the death rate was 3 times that of others.
+## M
+### Every person
+- No smoking, at all. No alcohol.
+- Good fluid intake, small meals, vaccines.
+- Pain team early. Avoid long-term opioids.
+- Enzymes with food, vitamins, bone care, diabetes care.
+### Procedures
+- Endoscopy or surgery to drain or remove part.
+- Total removal with the person’s own islet cells put into the liver, for severe pain. It ends the attacks and lowers cancer risk. Diabetes may follow.
+### Cancer checks
+- NICE NG85: offer surveillance. Consider a pancreatic CT. Do not use endoscopic ultrasound in hereditary pancreatitis, as scarring hides tumours.
+- EUROPAC usually starts at 40. Refer all PRSS1 families.
+- New diabetes, weight loss or new pain: urgent scan at any age.
+- It is not yet shown that checks save lives.
+## G
+### PRSS1
+- Autosomal dominant, about 80% penetrance.
+- Predictive test: adults may choose. In a well child, the gain is to avoid tobacco and to have a quick diagnosis. The harm is worry. Decide with the family.
+### SPINK1, CFTR, CTRC
+- Not dominant disease. Do not offer predictive tests.
+- Two SPINK1 variants: recessive disease can occur, some very severe in infancy.
+- CFTR: give carrier advice, and check the partner before pregnancy.
+### Not the same as
+Familial pancreatic cancer (R367), which has BRCA2, ATM, PALB2, CDKN2A and STK11.
+## P
+- Pregnancy is usually safe. Attacks are managed as usual.
+- PGT-M is possible for PRSS1. Few ask for prenatal tests.
+- Diabetes: plan with the joint clinic.
+## Q
+? A girl of 9 has a third attack of pancreatitis. Her father and aunt had it. What test, and what do you tell the father first?
+= R175. Stop smoking today, and refer him to EUROPAC.
+? Her brother is well. The laboratory found SPINK1 p.Asn34Ser in her, and no PRSS1. Test him?
+= No. It would not predict disease.
+? A PRSS1 carrier of 45 asks for his cancer risk.
+= About 2% by 50 and 6% by 60 in the newest study. Older studies gave higher figures. Smoking and diabetes raise it.
+? Which scan does NICE suggest for him?
+= A pancreatic CT. Not endoscopic ultrasound.
+## W
+- Do not quote one cancer figure without its range and source.
+- Do not report SPINK1 as “the cause” in a family.
+- Do not blame a teenager’s pancreatitis on hidden drinking.
+## S
+EUROPAC. Guts UK. Pancreatic Cancer UK.
+## R
+- [Cléry 2026: 455 carriers in France](https://doi.org/10.1016/j.cgh.2026.10.033)
+- [Howes 2004: EUROPAC](https://doi.org/10.1016/s1542-3565%2804%2900013-8)
+- [Wu 2026: review of PRSS1 studies](https://doi.org/10.1097/MPA.0000000000002668)
+- [NICE NG85](https://www.nice.org.uk/guidance/ng85/chapter/recommendations)
+- [GeneReviews: PRSS1](https://www.ncbi.nlm.nih.gov/books/NBK84399/)
+
+@inflammatory-bowel-disease
+## K
+- Crohn’s disease and ulcerative colitis are polygenic. Over 240 gene regions are known. No NHS gene test is used for the usual form.
+- A small group has a single-gene cause. Think of it when disease starts before 6, and most of all before 2.
+- Other clues: bad infections, disease round the anus, eczema, blood problems, affected boys, related parents.
+- The answer can change care: bone marrow transplant cures IL10 receptor disease and XIAP.
+- Test with R15. The onset limit written there is under 6.
+- About 1 in 6 tested children with onset before 6 had a gene found.
+- Risk to a child of one affected parent: about 5% for Crohn’s disease and 2% for colitis.
+## B
+About 1 in 120 to 200 people in the UK. A quarter start before 20. Onset before 6 is about 1 in 30 of cases in children.
+## T
+### Common form
+| Gene | What it does |
+| NOD2 | Senses bacteria. Two variants raise Crohn’s risk about 20 times; one, about 2 to 3 times |
+| IL23R | A protective variant, and a drug target |
+| ATG16L1 | Clears bacteria inside cells |
+| HLA-DRB1*01:03 | Severe colitis |
+### Single-gene form
+| Group | Genes |
+| IL10 signal | IL10RA, IL10RB, IL10 |
+| Neutrophils | CYBB, NCF1, NCF2, G6PC3, SLC37A4 |
+| Immune brake | FOXP3, CTLA4, LRBA, XIAP |
+| T and B cells | WAS, LIG4, DCLRE1C, BTK |
+| Gut lining | TTC7A, ADAM17, EPCAM, GUCY2C, COL7A1 |
+| Overactive alarm | TNFAIP3, NLRC4, MEFV |
+### Two in one
+XIAP was the second most often reported gene after the IL10 receptor genes. Boys may have Crohn’s disease alone, then a deadly reaction to glandular fever virus.
+## H
+- Age at first symptom, not at diagnosis.
+- Blood, night stools, weight, growth, puberty.
+- Abscesses round the anus; folliculitis; arthritis.
+- Infections: which germ, where, how deep?
+- Reaction to BCG or to glandular fever.
+- Eczema, hair, teeth, nails, bleeding.
+- Family: bowel disease, early deaths of boys, related parents, Jewish ancestry (NOD2).
+- Smoking: worse for Crohn’s disease.
+## E
+| Look at | Think of |
+| Height and puberty | Crohn’s disease |
+| Fistula near the anus in a baby | IL10 receptor |
+| Mouth ulcers, swollen lips | Crohn’s disease; granulomatous disease |
+| Woolly hair | TTC37, SKIV2L |
+| Sparse hair, few sweat glands, odd teeth | IKBKG |
+| Bruises, eczema | WAS |
+| Pale skin and hair, bruises | Hermansky-Pudlak |
+| Nodes, spleen | CTLA4, XIAP, granulomatous disease |
+| Blisters | COL7A1, FERMT1 |
+| Veins showing, heart murmur | G6PC3 |
+## I
+- Stool calprotectin and germs. Blood count, CRP, albumin, iron.
+- Endoscopy top and bottom, with biopsies. MRI of small bowel.
+### If onset is before 6, or the picture is odd
+- Antibody levels, T, B and NK cells, vaccine responses.
+- Neutrophil burst test (DHR).
+- XIAP and WAS protein by flow test.
+- Then genes, without waiting for all of these.
+### Genetics
+- R15: bloody stool, poor growth and severe inflammation with onset under 6, or suspected single-gene disease. It holds IL10RA, IL10RB, IL10, XIAP, CYBB, NCF1, FOXP3, CTLA4, LRBA, TTC7A, WAS and NOD2.
+- R331 if drip feeding is needed.
+- NCF1 has two copies that do not work. Ask if the method can read it.
+## V
+### 750 reported people with a single-gene cause (2022)
+| Finding | Share |
+| Onset before 6 | 63% |
+| Onset 10 to 17 | 17% |
+| Onset after 18 | 11% |
+| Other body signs before the bowel disease | 32% |
+| Other body signs at any time | 76% |
+So age under 6 is a good guide, but not a rule. And the bowel may come first.
+### Children with onset before 6 (21 centres, 2024)
+243 children. 96 had a gene test, and 15 of them (16%) had an answer. Those with a gene did worse on treatment. After about 6 years, 86% of all children were well off steroids.
+### An acquired look-alike (UK, 2026)
+Antibodies that block IL10 were found in 173 of 4,909 adults and children (3.5%), and in none of 1,006 others. They go with HLA-DRB1*01:03. This is a research test. It shows that an acquired problem can copy a gene disease.
+### European advice (2021)
+Do not test everyone. Test by age and by clues. Always test before bone marrow transplant.
+## X
+### Sum 1: figures for families
+| Affected | Crohn’s disease | Colitis |
+| One parent | About 5% | About 2% |
+| Both parents | Up to 30% | Up to 30% |
+| Brother or sister | 5 to 10% | 2 to 5% |
+| Identical twin | 30 to 50% | 10 to 15% |
+### Sum 2: say it both ways
+5% means 95 of 100 children will not have Crohn’s disease.
+### Sum 3: NOD2
+Usual lifetime risk 0.4%. With two variants, 20 times: about 8%. So over 90% stay well. This is why NOD2 is not tested.
+### Sum 4: IL10 receptor
+Autosomal recessive: 1 in 4. Test the brother or sister before they give marrow. The chance that a well sibling is a matched donor and not affected is 1/4 × 3/4 = about 19%, if the two genes are far apart.
+## D
+| Condition | Difference |
+| Infection, tuberculosis | Stool; chest; travel |
+| Cow’s milk colitis | Baby; mild |
+| <a href="#ref-chronic-granulomatous-disease">Granulomatous disease</a> | Burst test |
+| <a href="#ref-wiskott-aldrich-syndrome">Wiskott-Aldrich syndrome</a> | Small platelets |
+| <a href="#ref-hirschsprung-disease">Hirschsprung enterocolitis</a> | Biopsy |
+| Behçet disease; TNFAIP3; ELF4 | Mouth and genital ulcers |
+| Familial Mediterranean fever | Fever attacks |
+| Coeliac disease | Antibodies |
+| Bowel ulcers from SLCO2A1 | Many small ulcers; clubbing |
+## N
+Usual form: lifelong, with quiet and active times. Bowel cancer risk rises after 8 to 10 years of colitis. IL10 receptor disease: severe from weeks of age, and lymphoma risk. Transplant cures it.
+## M
+### Usual form
+Diet therapy, steroids for short times, thiopurines, biologic drugs and surgery, by NICE guidance. Bowel checks from 8 years after onset.
+### Before a thiopurine
+Check TPMT. NUDT15 matters more in people of East Asian ancestry. Boys: check glandular fever virus status.
+### Single-gene form
+| Gene | Care |
+| IL10RA, IL10RB, XIAP, FOXP3 | Transplant |
+| CTLA4, LRBA | Abatacept |
+| CYBB and others | Avoid TNF blockers unless an expert agrees: fatal infection |
+| SLC37A4, G6PC3 | Empagliflozin helps some; not licensed for this |
+| MVK, NLRC4, MEFV | IL1 or other targeted drugs |
+| TTC7A | Transplant does not cure the bowel |
+### Live vaccines
+Hold them until immune tests are back.
+## G
+- Usual form: give figures, no test. Advise no smoking.
+- Single-gene form: by gene. Boys on the mother’s side for XIAP, CYBB, FOXP3 and WAS.
+- XIAP: carriers are usually well, but some have bowel disease.
+- Family testing also finds safe donors.
+## P
+- Conceive when well. Active disease is worse for the baby than most drugs.
+- Stop methotrexate at least 1 month before (current UK advice: check). JAK blockers are not advised.
+- Babies exposed to TNF blockers: ask about delaying live vaccines.
+- CVS or PGT-M for known single-gene causes.
+## Q
+? A baby of 3 months has bloody stool and fistulas near the anus. Which genes and what cure?
+= IL10RA and IL10RB. Bone marrow transplant.
+? A boy of 12 with Crohn’s disease becomes very ill with glandular fever virus. Which gene?
+= XIAP. Test R15 and check his brothers.
+? A mother with Crohn’s disease wants a gene test for her baby.
+= No test helps. The risk is about 5%.
+? A child with colitis has liver abscesses. What before a TNF blocker?
+= A neutrophil burst test for chronic granulomatous disease.
+## W
+- Do not use onset under 6 as the only trigger.
+- Do not start TNF blockers in a baby without immune tests.
+- Do not sell NOD2 as a predictive test.
+## S
+Crohn’s & Colitis UK. CICRA. Immunodeficiency UK.
+## R
+- [Nambu 2022: 750 cases](https://doi.org/10.1016/j.cgh.2021.03.021)
+- [Uhlig 2021: European advice on testing](https://doi.org/10.1097/MPG.0000000000003017)
+- [Guz-Mark 2024: onset before 6](https://doi.org/10.1542/peds.2023-064546)
+- [Gharahdaghi 2026: IL10 antibodies](https://doi.org/10.1056/NEJMoa2513654)
+
+@severe-congenital-and-cyclic-neutropenia
+## K
+- Neutrophils under 0.5 from birth, with deep infections. Main gene: ELANE, dominant.
+- Cyclic form: the count falls for a few days every 3 weeks, with mouth ulcers and fever.
+- G-CSF injections changed survival. Without them most children died young.
+- Severe form: risk of leukaemia of about 2% a year after 10 years of treatment.
+- HAX1, G6PC3 and JAGN1 are recessive. SRP54 is dominant, and may look like Shwachman-Diamond syndrome.
+- A low count in a well person of African or Middle Eastern descent is often a normal variant (Duffy-null). No tests are needed.
+- Always test family donors before transplant.
+## B
+Severe form: about 1 in 200,000. Cyclic: about 1 in a million. Normal low count (Duffy-null): in most people of West African descent.
+## T
+### Genes
+| Gene | Pattern | Extra signs |
+| ELANE | Dominant | None. Half of severe cases, nearly all cyclic |
+| SRP54 | Dominant | Pancreas, growth, learning |
+| HAX1 | Recessive | Seizures, delay with some variants |
+| G6PC3 | Recessive | Heart defects, visible veins, bowel disease |
+| JAGN1 | Recessive | Bones, teeth; poor G-CSF response |
+| VPS45 | Recessive | Scarred marrow, large kidneys |
+| WAS (gain) | X-linked | Few signs |
+| CXCR4 | Dominant | Warts, low antibodies (WHIM) |
+| CSF3R (loss) | Recessive | G-CSF does not work |
+### How does ELANE do it?
+It makes a protein-cutting enzyme. A faulty one folds badly and kills the young neutrophil. Loss of one whole copy does no harm. So a stop variant in the middle of the gene is not expected to cause disease, but one at the very end may.
+### Steps to leukaemia
+Marrow cells first gain a CSF3R change, then often RUNX1. These are acquired, not inherited.
+## H
+- Age at first infection. Cord infection, boils, pneumonia, abscess round the anus.
+- Mouth ulcers and gum bleeding: every 3 weeks? Ask for a diary.
+- Early loss of teeth in the parent.
+- Drugs, viruses, joint disease.
+- Loose stool, short height.
+- Seizures, development.
+- Family: infant deaths, leukaemia, lost teeth, sperm donor.
+- Ancestry, and old blood counts.
+## E
+| Look at | Find |
+| Mouth | Ulcers, red gums, loose teeth |
+| Skin | Boils; scars; veins (G6PC3); warts (CXCR4) |
+| Nodes | Small or painful |
+| Anus | Abscess; do not do a finger test in a low count |
+| Heart | Murmur: G6PC3 |
+| Growth | Short: Shwachman-Diamond, SRP54 |
+| Skin and hair colour | Pale: Chediak-Higashi, Hermansky-Pudlak type 2 |
+| Eyes, hands | Cohen syndrome: big front teeth, slender fingers |
+## I
+- Repeat the count. Two or three a week for 6 weeks shows cycles.
+- Film, antibodies to neutrophils, B12, copper, viruses, immunoglobulins.
+- Duffy blood group, if the count is mild and the person is well.
+- Bone marrow: cells stop at the promyelocyte stage in the severe form.
+- Stool elastase, lactate, fasting glucose if other signs.
+### Genetics
+- R313: ELANE alone. For low neutrophils with no other signs and no recessive pattern.
+- R15 or R91 for other genes, or if ELANE is clear. Both hold ELANE, HAX1, G6PC3, SRP54, JAGN1, VPS45, CSF3R and WAS.
+- ACKR1 (Duffy) was on no panel. Use the blood group test.
+## V
+### 374 people on G-CSF (2010)
+Risk of marrow cancer levelled off at 2.3% a year after 10 years. People who need high doses and still have low counts do worst.
+### 307 people with ELANE (2015)
+104 different variants. All 19 frameshift variants caused the severe form. Some variants cause either form, even in one family. p.Gly214Arg and p.Cys151Tyr had a high leukaemia risk.
+### Two forms compared
+| Feature | Severe | Cyclic |
+| Count | Always low | Falls every 21 days |
+| Leukaemia | About 2% a year on treatment | Rare |
+| G-CSF | Daily, higher dose | Low dose |
+| Life span | Shorter | Near normal |
+### New drugs
+Mavorixafor, a tablet, is approved in the USA and the EU for WHIM syndrome. For other low-neutrophil diseases it was still in a trial at the end of 2026. Gene editing of ELANE is laboratory work.
+## X
+### Sum 1: long-term leukaemia risk
+2.3% a year for 10 years: 1 − 0.977 to the power 10 = 21%.
+### Sum 2: ELANE, parents well and test clear
+About 1 to 2% or a little more, as mosaic parents are well described. One sperm donor passed it to several children.
+### Sum 3: mosaic father
+Variant in 20% of blood DNA reads means about 40% of cells carry it. If sperm are the same, the risk is 20%.
+### Sum 4: HAX1
+Both parents carriers: 1 in 4. An affected adult and an unrelated partner (carrier 1 in 500): 1/500 × 1/2 = 1 in 1,000.
+## D
+| Condition | Difference |
+| Autoimmune neutropenia | Age 5 to 15 months; mild; ends by 5 years |
+| Virus, drugs | Short |
+| Duffy-null | Well; count 1.0 to 1.5 |
+| <a href="#ref-shwachman-diamond-syndrome">Shwachman-Diamond syndrome</a> | Greasy stool, bones |
+| <a href="#ref-cohen-syndrome">Cohen syndrome</a> | Learning disability, eyes |
+| <a href="#ref-glycogen-storage-disease">Glycogen disease 1b</a> | Low sugar, big liver |
+| Leukaemia | Film; marrow |
+| <a href="#ref-x-linked-agammaglobulinaemia-bruton">Bruton disease</a> | No B cells; count falls in illness |
+| GATA2 | Low monocytes, warts, swelling |
+## N
+Before G-CSF most died in early childhood. Now most live to adult life. Infection still kills about 1% a year. The cyclic form may ease with age, though teeth suffer.
+## M
+### Daily life
+- G-CSF at the lowest dose that keeps the count above 1.0 and stops infection.
+- Fever of 38°C: hospital within the hour, antibiotics at once. Give a letter.
+- Dentist every 3 to 6 months.
+- Usual vaccines, live ones too if T and B cells are normal.
+### Marrow checks
+Severe form: count every 3 months, marrow every year. Add CSF3R and RUNX1 tests where offered. The cyclic form does not need yearly marrow.
+### Transplant
+For poor response, very high dose, or early marrow change. Do it before leukaemia.
+### G6PC3 and glycogen disease 1b
+Empagliflozin clears a toxic sugar and raises neutrophils in small series. It is not licensed for this.
+## G
+- ELANE: 1 in 2. Severe and cyclic forms do not always run true.
+- A new variant is common in the severe form. Test both parents with a deep method.
+- Test all family donors, even if well.
+- Duffy-null: do not call it a disease. It can wrongly stop people from having drugs.
+## P
+- G-CSF can go on in pregnancy, from registry data and expert advice.
+- Test the newborn: count at birth and at 2 weeks, plus the gene.
+- Leave out fetal scalp clips when the baby may be affected.
+- CVS or PGT-M with known variants.
+## Q
+? A baby of 2 months has a liver abscess and neutrophils of 0.1. The marrow stops at promyelocytes. Which test?
+= R313 for ELANE. If clear, or if parents are related, R15.
+? Neutrophils are 1.2 in a well Ghanaian man before chemotherapy. What do you check?
+= The Duffy group. If null, this is his normal.
+? A mother has mouth ulcers every 3 weeks and few teeth. Her son is septic. What links them?
+= One ELANE variant. It can cause either form.
+? The sister is a tissue match for transplant and looks well. Is she ready to donate?
+= Not until her ELANE test is clear.
+## W
+- Do not wait for a temperature chart in a child with severe neutropenia.
+- Do not label a normal low count as disease.
+- Do not trust one count in the cyclic form.
+## S
+Immunodeficiency UK. Contact. Severe Chronic Neutropenia International Registry.
+## R
+- [Rosenberg 2010: leukaemia risk](https://doi.org/10.1111/j.1365-2141.2010.08216.x)
+- [Makaryan 2015: ELANE variants](https://doi.org/10.1097/MOH.0000000000000105)
+- [Skokowa 2017: overview](https://doi.org/10.1038/nrdp.2017.32)
+
+@shwachman-diamond-syndrome
+## K
+- Three parts: a pancreas that makes too little enzyme, low neutrophils, and bone changes.
+- Gene: SBDS in over 90%. Autosomal recessive. It helps to build ribosomes.
+- After cystic fibrosis it is the next inherited cause of pancreatic enzyme failure. The sweat test is normal.
+- Greasy stool often gets better by 4 to 5 years. So an older child may show only low counts and short height.
+- About 1 in 6 had a marrow cancer in the largest North American group.
+- Once leukaemia starts, few survive. So checks and early transplant matter.
+- A blood TP53 change in both copies is the warning sign.
+## B
+About 1 in 75,000 to 170,000 births. Many mild cases are missed.
+## T
+### Ribosomes
+SBDS and EFL1 push off a cap, called eIF6, from the large part of the ribosome. If the cap stays on, the two parts cannot join. The cell makes too little protein.
+### Why nearly everyone has the same variants
+Beside SBDS lies a broken copy, SBDSP1, 97% the same. Pieces of the broken copy get pasted into the real gene. This is gene conversion.
+| Variant | Effect |
+| c.258+2T>C | Splice change; leaves a little protein. In nearly all patients |
+| c.183_184delinsCT | Stop |
+Two copies of the stop variant are hardly ever seen. Total loss is thought to be fatal.
+### Other genes
+| Gene | Pattern |
+| EFL1 | Recessive |
+| DNAJC21 | Recessive |
+| SRP54 | Dominant |
+## H
+- Loose, greasy, smelly stool; poor growth in the first year.
+- Infections; mouth ulcers; bruising.
+- Breathing trouble at birth from a small chest.
+- Eczema, late teeth, tooth decay.
+- Late speech, poor attention, anxiety.
+- Tested for cystic fibrosis?
+- Brother or sister with short height or low counts.
+- Related parents, though most are not.
+## E
+| Look at | Find |
+| Height | Short from birth, even with good weight |
+| Chest | Narrow, bell shaped, flared lower ribs |
+| Skin | Eczema or fish-scale skin |
+| Liver | Large in the first years |
+| Hips and knees | Limp, bow legs |
+| Teeth | Weak enamel, ulcers |
+| Heart | Rare early heart failure |
+| Development | Speech and attention |
+## I
+### Pancreas
+| Age | Best test |
+| Under 3 | Low trypsinogen |
+| Over 3 | Low pancreatic amylase (isoamylase) |
+| Any | Stool elastase; fat-soluble vitamins |
+### Blood
+Neutrophils under 1.5 on and off. Large red cells, raised HbF, low platelets. Marrow with chromosome tests.
+### Bones
+X-rays of hips, knees and chest. Vitamin D and bone density.
+### Genetics
+- R91 (low blood counts, not Fanconi anaemia). It holds SBDS, EFL1, DNAJC21 and SRP54. R15 does too.
+- Exclude cystic fibrosis (R184) and, if needed, Fanconi anaemia by chromosome breakage.
+- Because of the broken copy, the lab must use a method that reads SBDS only. Ask if a “clear” exome is safe.
+- Test both parents to show that the variants are on different copies.
+- In a 2025 mouse and cell study, less eIF6 helped cells. There is no treatment from this yet.
+## V
+### 153 people in North America (2022)
+| Finding | Number |
+| Marrow failure that needed transplant | 8, most before age 8 |
+| Marrow cancer | 26 (17%) |
+| Middle age at MDS | 12 |
+| Middle age at leukaemia | 28 |
+| Deaths due to blood disease | 17 of 20 |
+Neutrophils rose with age, but platelets and marrow cells fell. Counts did not match the marrow. So a good count is not proof of a good marrow.
+### 102 people in France (2012)
+By 20, 24% had severe low counts. Signs before 3 months and low counts at diagnosis predicted trouble. The variant did not.
+### Good clones and bad clones (2021)
+Many people have blood clones early in life.
+| Clone | Meaning |
+| EIF6 loss | The cell has fixed itself. Low leukaemia risk |
+| One TP53 change | Common. Watch |
+| Both TP53 copies lost | Leukaemia is near |
+| Loss of 20q | Removes EIF6. Usually harmless |
+| Isochromosome 7q | Usually harmless |
+### Transplant (2020)
+| Reason | Alive |
+| Marrow failure | 72% at 5 years |
+| MDS or leukaemia | 2 of 13 |
+## X
+### Sum 1: next baby
+1 in 4 when both parents are carriers.
+### Sum 2: one parent is not a carrier
+This happens in about 10%, because gene conversion can be new. The next baby’s risk is then very low, about 1% or less. So always test both parents before quoting 1 in 4.
+### Sum 3: child of an affected adult
+At 1 in 100,000 births, gene frequency is 1/316 and carriers 1 in 158. Risk = 1/158 × 1/2 = 1 in 316.
+### Sum 4: change of risk with marrow
+17 in 100 had marrow cancer. If a yearly test finds a two-copy TP53 loss in 80% of those going on to cancer and in 2% of others (example), the odds go from 17:83 to 13.6:1.66. That is 89%.
+## D
+| Condition | Difference |
+| <a href="#ref-cystic-fibrosis">Cystic fibrosis</a> | Sweat test |
+| Pearson syndrome | Mitochondrial deletion; acid blood; ring cells |
+| <a href="#ref-fanconi-anaemia">Fanconi anaemia</a> | Thumbs, café-au-lait marks; breakage test |
+| <a href="#ref-diamond-blackfan-anaemia">Diamond-Blackfan anaemia</a> | Red cells only |
+| Cartilage-hair hypoplasia | Very short; thin hair |
+| Johanson-Blizzard syndrome | Small nose; deafness |
+| <a href="#ref-severe-congenital-and-cyclic-neutropenia">ELANE neutropenia</a> | No pancreas signs |
+| Coeliac disease | Antibodies |
+## N
+Growth stays low but steady. Half stop needing enzymes. Blood problems can come at any age, and adults need checks as much as children do. Learning, attention and mood affect daily life more than parents expect.
+## M
+### Gut and growth
+Enzymes with food, vitamins A, D, E and K, dietitian. Do not give growth hormone without a blood and hormone team.
+### Blood checks
+| Check | How often |
+| Full blood count | Every 3 to 6 months |
+| Marrow with chromosomes | Every 1 to 3 years; every year if changing |
+| TP53 in blood or marrow | Where offered |
+### Infection
+Fever plan. G-CSF for bad infection; many need it only at times. Dentist.
+### Transplant
+For severe low counts or early marrow change. Use gentler drugs, as heart and lungs are sensitive. Do it before leukaemia.
+### Support
+Speech and learning help from the start. Hip checks. A clear move to adult care.
+## G
+- Autosomal recessive. Carriers are well.
+- Test brothers and sisters: mild cases are common, and donors must be clear.
+- Tell adults with a known diagnosis not to stop their checks.
+- Late diagnosis: ask in adults with MDS before 40, short height and past greasy stool.
+## P
+- Scan may show short bones or a small chest late.
+- CVS or PGT-M, in a lab that can tell the gene from its copy.
+- Mothers with the syndrome: counts may fall. Plan with haematology.
+## Q
+? A child of 2 has low elastase, a normal sweat test and neutrophils of 0.8. Which test?
+= R91 for SBDS.
+? The parents want another baby. The mother is not a carrier. What is the risk?
+= Very low. One variant was new.
+? Marrow shows loss of 20q. The parents are frightened. What do you say?
+= In this disease it is often harmless and may even help the cell. Keep checking.
+? Why not wait for leukaemia before transplant?
+= Only 2 of 13 were alive after transplant for MDS or leukaemia, against 72% for marrow failure.
+## W
+- Do not drop the diagnosis when the stools improve.
+- Do not accept a clear exome if the lab cannot read past the copy gene.
+- Do not use family donors before testing.
+## S
+Shwachman-Diamond Syndrome Support UK.
+## R
+- [Furutani 2022: blood changes with age](https://doi.org/10.1182/bloodadvances.2021005539)
+- [Donadieu 2012: French group](https://doi.org/10.3324/haematol.2011.057489)
+- [Kennedy 2021: good and bad clones](https://doi.org/10.1038/s41467-021-21588-4)
+- [Myers 2020: transplant](https://doi.org/10.1016/j.bbmt.2020.04.029)
+- [Tan 2019: EFL1](https://doi.org/10.1182/blood.2018893404)
+
+@x-linked-agammaglobulinaemia-bruton
+## K
+- Boys make no B cells and so no antibodies. Gene: BTK, on the X chromosome.
+- Well for the first 6 months, as the mother’s antibodies last that long. Then ears, chest and sinuses, again and again.
+- Clue on the couch: no tonsils and no lymph nodes in a child with many infections.
+- Blood: B cells under 2%, and IgG, IgA and IgM very low.
+- Antibody treatment for life gives a good life span. Starting early protects the lungs.
+- Up to half have no family history.
+- No live vaccines. Diagnose infections by PCR, not by antibody tests.
+## B
+About 1 in 200,000 boys. BTK causes about 85% of cases with no B cells. The rest are recessive or dominant and affect girls too.
+## T
+### What BTK does
+It passes the “grow” signal inside the young B cell. Without it, the cell stops in the marrow. T cells are normal, so viruses and fungi are mostly handled well. The exception is enterovirus.
+### Variants
+Over 900 are known. A third are missense. Some large deletions also take the next gene, TIMM8A, and add deafness and dystonia (Mohr-Tranebjaerg syndrome).
+### A link to medicine
+BTK blockers such as ibrutinib treat B cell cancers. They copy the disease, and patients on them get infections.
+### Other genes for “no B cells”
+| Gene | Pattern |
+| IGHM, IGLL1, CD79A, CD79B, BLNK | Recessive |
+| TCF3, PIK3R1 | Dominant or recessive |
+| SLC39A7 | Recessive, with blisters |
+## H
+- Age at first infection, and number of courses of antibiotics.
+- Which germs? Pneumococcus and Haemophilus lead. Giardia in the gut.
+- Meningitis, joint infection, skin infection.
+- Slow change in walking, speech or hearing: enterovirus in the brain.
+- Polio vaccine by mouth, abroad.
+- Boys on the mother’s side: early deaths, “weak chest”, regular injections.
+- Hearing, or late dystonia (TIMM8A).
+## E
+| Look at | How to check |
+| Tonsils | Open wide with a light. None seen, with no operation |
+| Lymph nodes | Feel neck and groin. None, even with infection |
+| Ears | Perforation, glue ear; test hearing |
+| Chest | Wet cough, crackles, clubbing |
+| Joints | One swollen joint |
+| Growth | Often normal once treated |
+| Nerves | Gait, eye movements, hearing |
+## I
+- IgG, IgA, IgM. In the first months, IgG is the mother’s.
+- B cells by flow (CD19). This works from birth.
+- BTK protein by flow. A mother who carries it has two groups of cells.
+- Vaccine responses, if B cells are not zero.
+- Neutrophils may be low in illness.
+- Chest CT and lung tests from about 6.
+### Genetics
+- R233: males with likely disease and low or absent BTK protein, or males with no B cells.
+- R15 if BTK is clear or the patient is a girl. It holds IGHM, CD79A, CD79B, BLNK, TCF3 and PIK3R1.
+- Array or dosage test if there is deafness or dystonia.
+## V
+### 231 people in the USA (2022)
+- 88% had chest or airway infections.
+- Of 17 deaths with a known cause, 12 were from infection. Nine had chronic lung disease.
+- Each year of delay in starting treatment raised the odds of chest infection by 22%.
+### 783 people in 32 countries (2019)
+| Finding | Share |
+| Over 2 years to diagnosis | 34% |
+| Deaths due to lungs | 41% |
+| Bowel, immune or other problems | 20% |
+| Alive past 20: Europe, Americas, Australia | Over 70% |
+| Alive past 20: Africa | 22% |
+### Over 55 (2025)
+48 men. 73% had chronic lung disease, but 80% of those alive had good daily function. Missense variants went with better lungs and fewer deaths. So the variant does carry some news, although it does not guide treatment.
+### Families (Italy, 2024)
+33 sisters. All were offered counselling. 40% chose carrier testing. Many wished to wait until they planned a baby.
+## X
+### Sum 1: first boy in the family
+For an X-linked disease in which affected males had few children, the mother is a carrier in about 2/3. Test her: do not guess. Treated men now have children, so this figure rises.
+### Sum 2: mother’s test is clear
+Mosaicism: risk for the next son is small, about 3 to 5% at most. Offer newborn testing.
+### Sum 3: her sister, mother not tested
+Mother carrier 2/3; grandmother carrier about half of those (1/3). Aunt: 1/3 × 1/2 = 1/6. With two healthy sons: 1/6 × 1/4 = 1/24 against 5/6. New chance = 1/21, about 5%.
+### Sum 4: children of an affected man
+All daughters are carriers. No sons are affected.
+## D
+| Condition | Difference |
+| Transient low antibodies of infancy | B cells normal; ends by 4 |
+| Common variable immunodeficiency | Later start; B cells present |
+| <a href="#ref-severe-combined-immunodeficiency">SCID</a> | T cells low; thrush; poor growth |
+| X-linked hyper-IgM (CD40LG) | IgM normal or high; low neutrophils; PCP |
+| XLP (SH2D1A) | After glandular fever virus |
+| Recessive forms | Girls; related parents |
+| <a href="#ref-cystic-fibrosis">Cystic fibrosis</a> and ciliary disease | Sweat test; nasal test |
+| Protein loss from gut or kidney | Low albumin |
+## N
+With early treatment many reach their 60s and beyond. Lung damage is the main problem. Others: Crohn’s-like bowel disease, joint disease, skin infection with Helicobacter species, liver disease and stomach or bowel cancer.
+## M
+### Antibodies
+Immunoglobulin by vein every 3 to 4 weeks, or under the skin every week or two at home. Aim for the level that stops infections, often a trough IgG over 8 g/l. It holds IgG only, so the nose and gut stay at risk.
+### Infection
+Antibiotics early and for longer. Keep a home supply. Many take azithromycin through winter.
+### Checks
+| Check | How often |
+| IgG level, liver tests | 3 to 6 months |
+| Lung tests | Yearly |
+| Chest CT, low dose | Every few years, or on change |
+| Bowel symptoms, weight | Each visit; scope early |
+| Hearing and nerves | Each visit |
+### Vaccines
+No live vaccines: BCG, MMR, rotavirus, nasal flu, oral typhoid, yellow fever. Family should have their usual vaccines.
+### Cure?
+Transplant is rarely done, as antibodies work well. Gene therapy is not in use.
+## G
+- X-linked recessive. Test the mother, then her sisters and daughters.
+- Carriers are well. All their working B cells use the good X.
+- Protein test in the mother can be normal if she is mosaic.
+- Children and sisters: offer the test when they can choose. Explain that treatment is good.
+## P
+- Known carrier: fetal sex test, then choices. CVS, PGT-M, or a test at birth.
+- Baby boy: B cells and gene from cord blood. No BCG and no rotavirus vaccine until clear.
+- Start antibodies by 2 to 3 months, before the mother’s run out.
+- UK newborn screening for SCID counts T cells, so it does not find this.
+## Q
+? A boy of 11 months has a third pneumonia. You see no tonsils. What two tests?
+= Immunoglobulins and B cells by flow. Then R233.
+? His newborn brother has a normal IgG. Is he clear?
+= No. That is his mother’s. Count his B cells.
+? A man with this disease has slow loss of balance. What infection?
+= Enterovirus in the brain. Send PCR on spinal fluid.
+? A girl has the same picture. What next?
+= R15 for IGHM, CD79A and others. Ask if the parents are related.
+## W
+- Do not test for hepatitis or HIV by antibodies. Results reflect the donor.
+- Do not give oral or other live vaccines.
+- Do not wait for bronchiectasis before treating.
+## S
+Immunodeficiency UK.
+## R
+- [O’Toole 2022: US registry](https://doi.org/10.1007/s10875-022-01237-1)
+- [El-Sayed 2019: world survey](https://doi.org/10.1016/j.waojou.2019.100018)
+- [Chin 2025: people over 55](https://doi.org/10.1016/j.jaip.2025.06.025)
+- [Pulvirenti 2024: carriers and choices](https://doi.org/10.1016/j.jacig.2024.100384)
+
+@chronic-granulomatous-disease
+## K
+- Neutrophils eat germs but cannot kill some of them. Abscesses and lumps of inflammation (granulomas) follow.
+- Five germs to know: Staphylococcus aureus, Burkholderia, Serratia, Nocardia and Aspergillus.
+- X-linked in 65 to 70% (CYBB). The rest are recessive, mostly NCF1.
+- One blood test does it: the DHR burst test. It also shows carriers.
+- Co-trimoxazole and itraconazole every day prevent most infections.
+- Transplant cures: over 90% survive in good hands.
+- CYBB carriers are not always well. Those with few working cells can get the same infections, and many have lupus-like rashes.
+## B
+About 1 in 200,000 to 250,000. NCF1 disease is commoner where parents are related.
+## T
+### The oxidase
+Six proteins join to make superoxide, which starts the killing.
+| Gene | Protein | Pattern | Share |
+| CYBB | gp91 | X-linked | 65 to 70% |
+| NCF1 | p47 | Recessive | 20 to 25% |
+| CYBA | p22 | Recessive | Under 5% |
+| NCF2 | p67 | Recessive | Under 5% |
+| NCF4 | p40 | Recessive | Rare, milder |
+| CYBC1 | EROS | Recessive | Rare; listed as C17orf62 on R15 |
+### NCF1 and its two copies
+Next to it lie two broken copies, each missing two letters (GT). Swapping moves this loss into the real gene. So nearly all patients have the same variant, delGT. Standard sequencing may miss or misread it.
+### Neighbours of CYBB
+A large Xp21 deletion can add McLeod syndrome (XK), Duchenne muscular dystrophy or eye disease (RPGR).
+## H
+- Lymph node, liver, bone or skin abscess, and age at each.
+- Pneumonia that needs weeks of treatment.
+- A lump at the BCG site.
+- Bloody stool, abscess near the anus, slow growth.
+- Blocked stomach or bladder.
+- Mulch, compost, hay, wood chips, building dust, cannabis.
+- Mother and her sisters: mouth ulcers, sun rash, joint pain, bowel disease.
+- Boys who died; related parents.
+## E
+| Look at | Find |
+| Nodes | Large, scarred, draining |
+| Liver, spleen | Large |
+| Skin | Boils round nose; slow scars; BCG scar |
+| Mouth | Ulcers, red gums |
+| Anus | Fistula, tags |
+| Chest | Few signs even with bad fungus infection |
+| Growth | Small; catches up later |
+| Mother’s skin | Red coin-shaped patches in light |
+## I
+- DHR flow test: cells should glow after a trigger.
+| DHR result | Meaning |
+| No shift | CYBB, CYBA |
+| Small shift | NCF1 |
+| Two peaks | Carrier of CYBB |
+- Falsely low in myeloperoxidase deficiency, which is harmless.
+- CT chest and ultrasound of liver, even with little fever. Get tissue: germs decide the drug.
+- ESR and CRP show hidden infection.
+- Protein by blot or flow points to the gene.
+### Genetics
+- R15 holds CYBB, CYBA, NCF1, NCF2, NCF4 and CYBC1.
+- Ask how the lab reads NCF1 delGT.
+- Array if there is weakness, eye disease or odd red cells.
+- McLeod: check Kell blood group before any transfusion. The wrong blood makes later transfusion almost impossible.
+## V
+### Residual oxidase and survival (2010)
+287 people. Those who made even a little superoxide lived longer, whichever gene was involved. Curves parted after the teens. Most missense CYBB variants and NCF1 leave some. Stop, frameshift and deletion variants leave none.
+### CYBB carriers (2018)
+Working cells averaged 46%.
+| Working cells | Meaning |
+| Under 10% | Very strong link to infection (odds 99 times) |
+| Under 20% | Raised (odds 12 times) |
+| Any level | Lupus-like and immune problems can occur |
+Levels were stable over years. A daughter’s level cannot be told from her mother’s.
+### Transplant with gentler drugs (2014)
+56 people aged up to 40, most at high risk. 93% were alive at about 2 years, and 89% well with a working graft.
+### Gene therapy
+| Study | Result |
+| Lentivirus, CYBB (2020) | 9 people. Two died early from old illness. Six of the other seven had 16 to 46% working cells at 1 year |
+| Prime editing, NCF1 (2026) | 2 people. Working cells within 1 month, still there at 4 to 6 months |
+Prime editing fixes the two missing letters. This was the first time it was used in people. Neither treatment was licensed when we checked.
+## X
+### Sum 1: CYBB carrier mother
+Each son 1 in 2. Each daughter 1 in 2 to be a carrier.
+### Sum 2: mother with a normal DHR
+One peak only. If the DHR misses 5% of carriers with extreme skewing (example), and prior is 2/3: missed 0.033, not carrier 0.333. Chance she is a carrier = 9%. So test the gene too.
+### Sum 3: NCF1
+Both parents carriers: 1 in 4. In a population of 1 in 1,000,000 births, carriers are 1 in 500.
+### Sum 4: a carrier’s own risk
+22% of carriers fall outside the 20 to 80% range. Half of these, about 1 in 9, are on the low side. They need advice and maybe daily antibiotics.
+## D
+| Condition | Difference |
+| <a href="#ref-inflammatory-bowel-disease">Crohn’s disease</a> | Normal burst test |
+| Tuberculosis | Culture |
+| Sarcoidosis | Adult; lung nodes; normal burst test |
+| Hyper-IgE syndrome (STAT3) | Eczema, high IgE, baby teeth stay |
+| Leucocyte adhesion defect | Late cord loss; no pus; very high count |
+| <a href="#ref-severe-congenital-and-cyclic-neutropenia">Neutropenia</a> | Low count |
+| G6PD deficiency, very severe | Red cell breakdown too |
+| Interferon-gamma pathway defects | Only mycobacteria and Salmonella |
+## N
+Most now live to 40 and beyond. Aspergillus is the main killer. Bowel disease affects about half of those with CYBB. NCF1 disease is milder early, but diabetes and vessel disease may come later.
+## M
+### Every day
+- Co-trimoxazole and itraconazole for life or until cured. Watch drug mixing with itraconazole.
+- Interferon gamma: used in some countries, seldom in the UK.
+- Avoid mulch, compost, hay, damp leaves and building dust. Mulch pneumonia kills in days: hospital, antifungals and steroids.
+- No BCG. Other vaccines are safe, but avoid live Salmonella (oral typhoid).
+### Infection
+Low threshold for CT and biopsy. Long courses. Liver abscess: antibiotics with steroids may avoid surgery.
+### Bowel
+Steroids, azathioprine. Avoid TNF blockers unless an expert team agrees, as fatal infections occur.
+### Transplant
+Talk about it at diagnosis. Best when young and free of infection. Test family donors first; a CYBB carrier sister may be used only if many cells work.
+## G
+- CYBB: X-linked. Offer the DHR and gene test to mother, sisters, aunts and daughters.
+- Carrier result is also about her own health. Ask about rash, ulcers, joints and infections. Sun cream.
+- NCF1 and others: autosomal recessive.
+- Sisters may be asked to donate. Give them their own appointment.
+## P
+- CVS or PGT-M by gene. NCF1 needs an expert lab.
+- Cord blood: DHR within a day, and gene.
+- No BCG until the result is known. Start preventive drugs soon after birth if affected.
+- Co-trimoxazole near birth can raise jaundice: ask the team.
+## Q
+? A boy of 2 has a liver abscess with Staphylococcus aureus. Which test?
+= The DHR burst test, then R15.
+? His mother has mouth ulcers and a light rash. Why?
+= She is probably a CYBB carrier. Check her DHR and refer her.
+? A man with this disease has a high fever two days after spreading mulch. What is it?
+= Mulch pneumonia from fungus. Admit: antifungals and steroids.
+? A boy with CYBB deletion needs blood. What must be checked first?
+= Kell type, for McLeod syndrome.
+## W
+- Do not give BCG to a newborn at risk.
+- Do not call carriers healthy without a DHR and a history.
+- Do not wait for fever before scanning.
+## S
+CGD Society. Immunodeficiency UK.
+## R
+- [Kuhns 2010: residual oxidase](https://doi.org/10.1056/NEJMoa1007097)
+- [Marciano 2018: carriers](https://doi.org/10.1016/j.jaci.2017.04.035)
+- [Güngör 2014: transplant](https://doi.org/10.1016/S0140-6736%2813%2962069-3)
+- [Kohn 2020: gene therapy](https://doi.org/10.1038/s41591-019-0735-5)
+- [Gori 2026: prime editing](https://doi.org/10.1056/NEJMoa2509807)
+
+@wiskott-aldrich-syndrome
+## K
+- Boys with small platelets that bleed, eczema and infections. Gene: WAS, on Xp11.
+- Small platelets are the key. A low count with a small mean volume is this disease until proved otherwise.
+- It is often mislabelled immune thrombocytopenia (ITP).
+- One gene, three diseases: full syndrome, low platelets only, and low neutrophils (gain of function).
+- The variant class predicts life span. This is new and useful.
+- Transplant cures. Do it before 5 years.
+- A gene therapy was approved in the USA in December 2025 and in the EU in January 2026.
+## B
+About 1 in 100,000 to 250,000 boys. A third or more have no family history.
+## T
+### The protein
+WASP builds the inner frame of blood cells. Without it, immune cells cannot crawl or form contacts. Platelets come out small and are cleared by the spleen.
+### Three diseases
+| Disease | Variant and protein |
+| Full syndrome | Stop, frameshift, most splice variants. Protein absent |
+| X-linked thrombocytopenia | Missense in exons 1 and 2; c.559+5G>A. Protein reduced |
+| X-linked neutropenia | Missense that unlocks the protein (p.Leu270Pro). Overactive |
+### Like it, but not WAS
+| Gene | Clue |
+| WIPF1 | Girls too; recessive |
+| ARPC1B | Girls too; vessel inflammation; recessive |
+| DOCK8 | Warts, allergy, normal platelets |
+## H
+- Bruises, bloody stool in the first weeks, bleeding after circumcision, bleeding in the head.
+- Eczema: age and severity.
+- Ears, chest, meningitis, herpes, bad chickenpox.
+- Red cell breakdown, vessel rash, kidney or bowel disease.
+- “ITP” that did not respond to treatment.
+- Mother’s brothers and uncles: ITP, spleen removed, lymphoma, infant deaths.
+## E
+| Look at | Find |
+| Skin | Tiny red spots, bruises, eczema with blood specks |
+| Mouth and nose | Bleeding, thrush, cold sores |
+| Ears | Discharge |
+| Nodes, spleen | Large: infection, or lymphoma |
+| Joints | Swelling |
+| Growth | May be slow |
+| Nerves | Any new sign: think of bleeding |
+## I
+- Platelets usually under 70. Mean platelet volume small (under about 7 fl). Look at the film, as machines miss small ones.
+- IgM low, IgG normal, IgA and IgE high. Poor response to sugar-coat vaccines.
+- T cells fall with age.
+- WASP by flow. Absent, low or normal.
+- CRP, virus PCR, DAT.
+### Genetics
+- R20: picture that suggests it and low or absent WASP. The Directory says to think of it in any male with small platelets.
+- R90 (bleeding and platelets), R91 or R15 for wider tests. WIPF1 is on R15 and R91; ARPC1B is on R15 and R90.
+- Test the mother. A female with signs: consider extreme X-inactivation skewing.
+- Transfusion or transplant changes blood DNA: use skin or buccal cells afterwards.
+## V
+### 577 people in 26 countries (2024)
+| Feature | Class I | Class II |
+| Variant | Missense in exon 1 or 2, or c.559+5G>A | All others |
+| Alive at 15 | 93% | 71% |
+| Alive at 30 | 91% | 48% |
+These figures stop at transplant or gene therapy. Bleeding, infection and immune disease came later in class I. Cancer risk was the same in both. So mild does not mean safe.
+### Old score
+A score of 1 to 5 by signs is still used. It changes with age: a baby with “mild” disease may not have had time to show more.
+### Transplant (Europe, 2022)
+197 people, 2006 to 2017. 89% were alive at 3 years. Donor type made no clear difference. Being over 5 made it worse.
+### Gene therapy (2026)
+27 people had their own stem cells corrected with a lentivirus.
+| Outcome | Before | After |
+| Severe infections a year | 2.0 | 0.15 |
+| Moderate or severe bleeds a year | 2.0 | 0.8 |
+96% were alive at 5 years. No leukaemia from the virus was seen. An older gammaretrovirus did cause leukaemia in many. Platelets rise, but often stay below normal. The work was paid for by a charity that also holds the licence.
+### UK access
+We found no UK licence, NICE guidance or NHS funding when checked in December 2026. Ask the transplant centres in London and Newcastle.
+## X
+### Sum 1: carrier mother
+Each son 1 in 2. Each pregnancy, sex not known: 1 in 4.
+### Sum 2: isolated boy, mother’s test clear
+About 3 to 5% at most for the next son, from mosaicism. Offer a test at birth.
+### Sum 3: her sister
+Mother is a proven carrier, grandmother not tested. Grandmother carrier about 1/2 to 2/3 or more. Test her first. If she is a carrier, the aunt has 1 in 2.
+### Sum 4: ITP or this disease?
+Boys under 2 with low platelets: say 1 in 200 has a WAS variant (example). Small platelets are found in 90% of these and 2% of ITP. Odds: 1/199 × 45 = 0.23. New chance about 18%. That is well worth a test.
+## D
+| Condition | Difference |
+| Immune thrombocytopenia | Sudden; platelets normal or large |
+| Baby’s mother has platelet antibodies | First weeks only |
+| TAR syndrome | Arms |
+| Congenital amegakaryocytic (MPL) | Marrow empty; size normal |
+| RUNX1, ANKRD26, ETV6 | Dominant; leukaemia; normal size |
+| MYH9 | Large platelets; kidney; hearing |
+| Atopic eczema | Normal platelets |
+| Hyper-IgE syndromes | Normal platelets |
+| Leukaemia | Film and marrow |
+## N
+### Full syndrome, no transplant
+Early deaths from bleeding, infection and lymphoma. About half have immune disease. Lymphoma in 10 to 20%, often linked to glandular fever virus.
+### Thrombocytopenia only
+Good life span, but with bleeds, immune disease and cancer. Life is not free of risk.
+## M
+### From diagnosis
+- Helmet and soft play for toddlers; no aspirin or ibuprofen; no contact sport.
+- Platelets only for bad bleeding or surgery. Irradiated, CMV-safe blood.
+- Preventive antibiotics, immunoglobulin, aciclovir as advised.
+- Eczema care.
+- No live vaccines.
+### Spleen
+Removal raises platelets, but adds a lifelong risk of deadly infection. Avoid it, most of all if transplant is planned.
+### Platelet-raising drugs
+Eltrombopag or romiplostim can be a bridge.
+### Cure
+| Option | When |
+| Matched donor transplant | First choice for the full syndrome, before 5 |
+| Other donor | Good results now |
+| Gene therapy | No matched family donor, where funded |
+| Low platelets only | Discuss case by case |
+### After cure
+Check fertility, hormones, growth, teeth and immune disease. Low-level mixing of cells can bring immune disease.
+## G
+- X-linked recessive. Carriers are well, and their blood cells all use the good X.
+- So X-inactivation tests can hint at carrier state, but the gene test is better.
+- Look again at every “ITP” in the mother’s family.
+- X-linked neutropenia: carriers may have mild low counts.
+- After transplant the variant is still in sperm: all daughters will be carriers.
+## P
+- Fetal sex from the mother’s blood. CVS, PGT-M or test at birth.
+- Boy at risk: no scalp clip, no forceps or suction. Plan the birth.
+- Cord blood: platelets, size, WASP and gene. Head ultrasound.
+- No injections into muscle, no circumcision and no live vaccines until clear.
+- Tissue type early: save time to transplant.
+## Q
+? A boy of 8 months with “ITP” has platelets of 30, small in size, and eczema. What next?
+= WASP by flow and R20.
+? His variant is a stop variant. What do you tell the parents about outlook?
+= Class II: about half alive at 30 without cure. So plan transplant or gene therapy now.
+? His uncle is 40 with low platelets and the same family name for it. He feels well. Is he safe?
+= Test him. Bleeding, immune disease and lymphoma can still occur.
+? Why check a mildly affected man for cancer?
+= Cancer risk did not differ by variant class.
+## W
+- Do not treat a baby boy as ITP without looking at platelet size.
+- Do not remove the spleen as a quick fix.
+- Do not promise gene therapy on the NHS.
+## S
+Immunodeficiency UK. Wiskott-Aldrich Foundation (USA).
+## R
+- [Vallée 2024: variant class and survival](https://doi.org/10.1182/blood.2023021411)
+- [Ferrua 2026: gene therapy](https://doi.org/10.1056/NEJMoa2515005)
+- [Albert 2022: transplant](https://doi.org/10.1182/blood.2021014687)
+- [Vallée 2025: how to treat](https://doi.org/10.1182/blood.2024026288)
+- [EMA: Waskyra](https://www.ema.europa.eu/en/medicines/human/EPAR/waskyra)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

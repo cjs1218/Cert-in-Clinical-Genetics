@@ -551,6 +551,21 @@ lactase = the gut enzyme that digests lactose, the sugar in milk.
 lactase persistence = keeping the lactase enzyme into adult life, due to a dominant switch variant.
 convergent evolution = the same trait arising separately in different groups.
 sacrosidase = an enzyme medicine taken with food that digests table sugar.
+neutrophil; neutrophils = the white blood cell that kills bacteria and fungi.
+G-CSF = an injected growth signal that makes the bone marrow release more neutrophils.
+parenteral nutrition = feeding straight into a vein through a drip.
+calprotectin = a protein in stool that is high when the bowel is inflamed.
+immunoglobulin; immunoglobulins = antibodies. As a treatment, they are pooled from many blood donors.
+B cell; B cells = the white blood cells that grow into antibody makers.
+granuloma; granulomas = a small lump of immune cells that forms round something the body cannot clear.
+DHR test = a blood test that shows if neutrophils can make the burst of chemicals that kills germs.
+gene conversion = part of one gene is overwritten by a copy of a similar gene nearby.
+prime editing = a way to rewrite a short piece of DNA without cutting both strands.
+trypsin = an enzyme from the pancreas that digests protein.
+exocrine = the part of the pancreas that makes digestive enzymes. The endocrine part makes insulin.
+mean platelet volume = the average size of the platelets, shown on a full blood count.
+Duffy-null = a common blood group in people of African descent that goes with a lower but healthy neutrophil count.
+petechiae = tiny red spots of bleeding in the skin that do not fade when pressed.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
