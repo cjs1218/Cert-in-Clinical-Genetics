@@ -36394,4 +36394,1024 @@ Epilepsy Action. Epilepsy Society. Contact. Unique.
 - [Liu 2017: 100 patients classified by pattern](https://doi.org/10.1016/j.eplepsyres.2017.03.005)
 - [Mandelstam 2013: bilateral posterior heterotopia](https://doi.org/10.3174/ajnr.A3427)
 - [Meliota 2022: heart, brain and lung in one newborn](https://doi.org/10.1097/ANC.0000000000000878)
+
+@cerebellar-malformations
+## K
+- Read the MRI before the gene list. The pattern of the malformation decides which test to send and what to say about outcome.
+- Dandy-Walker malformation means inferior vermian hypoplasia with an enlarged tegmentovermian angle, not simply a big posterior fossa.
+- Posterior fossa size and the position of the torcula have been removed from the modern imaging definition.
+- Vermian hypoplasia with a Blake pouch cyst is a different, much milder thing, and is often mistaken for Dandy-Walker on scan.
+- Pontocerebellar hypoplasia is a progressive, usually recessive, usually fatal group (TSEN54, EXOSC3, RARS2). CASK gives a similar scan but is X-linked.
+- Rhombencephalosynapsis means the two halves of the cerebellum are fused with no vermis between them.
+- Rhombencephalosynapsis is nearly always sporadic, and most people with the isolated form have normal intelligence.
+- Unilateral cerebellar hypoplasia is usually an old bleed, not a gene, and often does well.
+- Before 22 to 24 weeks the vermis has not finished rotating, so a vermis cannot be called abnormal.
+## B
+Cerebellar malformations are found increasingly often on fetal scans and on childhood MRI done for delay or seizures. They are not one disease. They range from a harmless large cisterna magna through the Dandy-Walker phenotype, in which outcome depends almost entirely on what else is present, to pontocerebellar hypoplasia, in which children rarely reach adult life. The genetics follows the same split: isolated malformations often have no identified cause and a low recurrence risk, while the recessive and X-linked syndromes carry high risks and are testable.
+## T
+### Development, and why the timing matters
+The cerebellum develops late. The vermis grows from above downwards and completes its rotation around the fourth ventricle between 18 and 24 weeks. The choroid plexus and tela choroidea mark where that rotation has reached. In the Dandy-Walker malformation the inferior vermis never forms properly, the tela choroidea is displaced outwards and downwards, and the angle between the brainstem and the vermis opens up.
+### The modern imaging definition
+A multicentre re-reading of 446 fetal and postnatal scans tested each of the old criteria. Dandy-Walker malformation is now defined by inferior predominant vermian hypoplasia, an enlarged tegmentovermian angle, inferolateral displacement of the tela choroidea and choroid plexus, an obtuse fastigial recess and an unpaired caudal lobule. Posterior fossa size and the position of the torcula were not significant discriminators either before or after birth and have been dropped.
+### What that means in clinic
+| Picture on MRI | What it usually is |
+| Inferior vermis small, wide tegmentovermian angle | Dandy-Walker malformation |
+| Small vermis, normal fastigial recess | Vermian hypoplasia |
+| Vermis rotated up by a cyst that communicates | Blake pouch cyst, often benign |
+| Large cisterna magna, normal vermis | Normal variant |
+### The pontocerebellar hypoplasias
+Here both the pons and the cerebellum are small, and they get smaller with time. TSEN54 causes types 2 and 4, with a dragonfly appearance on coronal imaging, severe dystonia and chorea, and death usually in infancy or childhood. EXOSC3 causes type 1 with anterior horn cell loss, so the baby is weak and areflexic and the picture overlaps spinal muscular atrophy. RARS2 causes type 6 with lactate elevation and intractable seizures. CASK causes a different, X-linked picture, mostly in girls, with a small head, a small pons and cerebellum, and variable but usually significant disability.
+### Rhombencephalosynapsis
+The vermis is absent and the hemispheres, dentate nuclei and superior cerebellar peduncles run continuously across the midline. No gene has been found. It is associated with the Gomez-Lopez-Hernandez syndrome of parietal alopecia and trigeminal anaesthesia, and with the VACTERL-H group.
+## H
+- The pregnancy: scan findings, when the vermis was first called abnormal, infection screen, bleeding, drugs, alcohol.
+- Prematurity and any neonatal bleed, which explains most one-sided cerebellar hypoplasia.
+- Head size at birth and now, and the shape of the growth curve.
+- Feeding, breathing pauses, swallowing, abnormal movements, head shaking.
+- Developmental milestones in detail, and whether skills have been lost.
+- Consanguinity, stillbirths, infant deaths, and other children with any neurological problem.
+- Family history of migraine, seizures, aortic or vessel disease.
+## E
+| Look for | How, and what it means |
+| Head size | Plot it; small favours CASK, ARFGEF2 or an infection |
+| Hair over the parietal region | Patches of alopecia suggest Gomez-Lopez-Hernandez |
+| Corneal sensation | Reduced in Gomez-Lopez-Hernandez; test gently with cotton wool |
+| Eye movements | Oculomotor apraxia points towards Joubert syndrome |
+| Breathing | Episodic fast then absent breathing suggests Joubert syndrome |
+| Tone and reflexes | Absent reflexes with weakness suggests EXOSC3 |
+| Movements | Chorea and dystonia suggest TSEN54 |
+| Face, digits, genitals | Extra digits, cleft, ambiguous genitalia widen the differential |
+| Skin and liver | Jaundice, abnormal fat pads suggest a glycosylation disorder |
+## I
+- MRI of the brain, reported by someone who reads paediatric neuroradiology, with sagittal images through the midline. This is the single most useful test.
+- Chromosomal microarray in every case, because 3q24 deletions involving ZIC1 and ZIC4 and other copy number changes are a recurring cause of the Dandy-Walker phenotype.
+- R84 for cerebellar anomalies, or R87 where the cortex is also abnormal.
+- Transferrin isoforms if there is any multi-system involvement, to look for a congenital disorder of glycosylation.
+- Creatine kinase, which is high in the dystroglycanopathies.
+- Lactate and cerebrospinal fluid studies where a metabolic cause is suspected.
+- Eyes, kidneys and liver, since Joubert syndrome and the ciliopathies involve all three.
+- Congenital infection screen in a newborn, including cytomegalovirus on the dried blood spot.
+## V
+### Dandy-Walker malformation
+Outcome follows what else is present. Isolated disease, with a normal karyotype and array and no other anomaly, is compatible with normal or near-normal development in roughly half or more of children. Hydrocephalus develops in a substantial proportion and needs a shunt or a ventriculostomy. Added brain anomalies, a chromosome abnormality or extra-neurological malformations each push the outcome markedly worse, and this is the single most important thing to establish before counselling.
+### Pontocerebellar hypoplasia
+This is a different conversation. Children are usually severely affected from birth, with poor feeding, abnormal movements and no developmental progress, and most die in infancy or childhood. Parents need to know this early and gently, and to be offered palliative care alongside investigation.
+### Rhombencephalosynapsis
+A single-centre series of six new patients, pooled with twelve published reports to give 28 people with non-syndromic disease, found that 68 per cent had normal cognitive skills, 18 per cent borderline intellectual functioning and 14 per cent moderate to severe disability; for motor outcome 72 per cent had no or minimal impairment. All six of the new patients had a full IQ between 90 and 142 and received standard schooling, though three had attention deficit hyperactivity disorder. Head shaking and squint were common.
+## X
+### Sum 1: isolated Dandy-Walker malformation, normal array, no other anomaly
+Quote a recurrence risk of about 1 to 5 per cent for a future pregnancy, and say plainly that this figure covers a wide range of unknown causes.
+### Sum 2: Dandy-Walker phenotype with a 3q deletion found on array
+The risk now depends on whether a parent carries it. Test both parents. If both are normal, the recurrence risk is low but not zero because of gonadal mosaicism.
+### Sum 3: TSEN54 confirmed in a child who has died
+Recessive: 1 in 4 for each pregnancy. Prenatal diagnosis and preimplantation genetic testing are both available once the variants are known.
+### Sum 4: CASK variant in a girl, parents untested
+Most are new. If the mother does not carry it, the recurrence risk is a few per cent for gonadal mosaicism. If she does, each daughter has a 1 in 2 risk and sons are usually more severely affected or lost.
+### Sum 5: unilateral cerebellar hypoplasia in a child born at 27 weeks
+This is almost certainly an old haemorrhage. Recurrence risk relates to prematurity, not to a gene. Consider COL4A1 only if there are other vascular features.
+### Sum 6: rhombencephalosynapsis on a fetal scan
+Sporadic. Recurrence risk is quoted as low. The counselling difficulty is prognosis, not recurrence.
+## D
+| Condition | How it differs |
+| <a href="#ref-joubert-syndrome">Joubert syndrome</a> | Molar tooth sign, breathing pattern, eye movements, kidneys |
+| Blake pouch cyst | Vermis present and rotated, usually resolves, good outcome |
+| Mega cisterna magna | Vermis and fourth ventricle normal; a normal variant |
+| Arachnoid cyst of the posterior fossa | Displaces structures rather than replacing them |
+| <a href="#ref-congenital-cytomegalovirus">Congenital cytomegalovirus</a> | Calcification, deafness, migration abnormality |
+| <a href="#ref-congenital-disorders-of-glycosylation">PMM2 glycosylation disorder</a> | Fat pads, inverted nipples, liver and clotting abnormalities |
+| Dystroglycanopathy | Very high creatine kinase, eye malformation, cobblestone cortex |
+| <a href="#ref-lissencephaly-and-migration-disorders">Lissencephaly syndromes</a> | Smooth cortex is the dominant finding |
+| Trisomy 13 and trisomy 18 | Multiple anomalies; array or karyotype finds them |
+## N
+Natural history splits by diagnosis. Isolated Dandy-Walker malformation and rhombencephalosynapsis are usually static: what you see is what persists, and many children do well. The pontocerebellar hypoplasias are progressive, with head growth falling away and movement disorders worsening. Unilateral injury often improves with growth. Hydrocephalus can develop at any time in the first years in Dandy-Walker malformation, so a rising head circumference or new vomiting is an emergency, not a review appointment.
+## M
+- Neurosurgical review for hydrocephalus, with shunt or endoscopic third ventriculostomy as needed.
+- Physiotherapy and occupational therapy for ataxia and tone.
+- Speech and language therapy, which matters in nearly all of these conditions.
+- Feeding and swallowing assessment, with a gastrostomy where safe feeding is not possible.
+- Seizure management and sleep breathing assessment where indicated.
+- Vision and hearing testing in every child.
+- Palliative care alongside active treatment in pontocerebellar hypoplasia.
+- Developmental review at intervals, since outcome is often better than parents fear.
+## G
+- Ask for the images, not the report. The distinction between Dandy-Walker malformation and vermian hypoplasia with a Blake pouch cyst changes everything you will say.
+- Say which malformation you mean. Families arrive having read about the most severe one on the internet.
+- Give the recurrence risk for the specific diagnosis, not for cerebellar malformations as a class.
+- Where no cause is found, say so explicitly and explain that this is common and does not mean the testing was inadequate.
+- Offer re-analysis of exome or genome data after a few years.
+- In rhombencephalosynapsis, lead with the data on normal intelligence; this is often the first encouraging thing the family has heard.
+## P
+- A vermis cannot be judged before about 22 to 24 weeks. Repeat the scan rather than counselling early.
+- Offer fetal MRI at around 28 to 32 weeks, which adds considerably to ultrasound.
+- Offer array and, where the picture fits a syndrome, prenatal exome or targeted testing.
+- Look carefully elsewhere: heart, kidneys, spine, digits, and growth.
+- The detailed anomaly scan plus fetal MRI plus a normal array is the basis of the better prognostic conversation.
+- Where a cause is known, offer prenatal diagnosis or preimplantation genetic testing in later pregnancies.
+## Q
+? What has been removed from the imaging definition of the Dandy-Walker malformation?
+= Posterior fossa size and the position of the torcula.
+? A fetal scan at 20 weeks shows an apparently absent inferior vermis. What do you do?
+= Rescan after 24 weeks, as vermian rotation is not complete before then.
+? Which gene causes pontocerebellar hypoplasia with chorea and a dragonfly cerebellum?
+= TSEN54.
+? What proportion of people with non-syndromic rhombencephalosynapsis had normal cognition in the pooled series?
+= About two thirds, with a further fifth borderline.
+? A baby has a small pons and cerebellum, weakness and absent reflexes. Which gene comes first?
+= EXOSC3.
+? Which single test should be sent in every child with a cerebellar malformation?
+= Chromosomal microarray.
+## W
+- Do not call every large posterior fossa a Dandy-Walker malformation.
+- Do not counsel on a fetal vermis before 24 weeks.
+- Do not forget the array when a gene panel is negative.
+- Do not give a single prognosis for a group of conditions whose outcomes differ completely.
+- Do not miss developing hydrocephalus in follow-up.
+## S
+Contact. Unique. Dandy-Walker Alliance. Ataxia UK. Together for Short Lives, for palliative support.
+## R
+- [Whitehead 2022: refining the Dandy-Walker imaging definition](https://doi.org/10.3174/ajnr.A7659)
+- [Bonnetain 2020: normal intellectual skills in rhombencephalosynapsis](https://doi.org/10.1016/j.ejpn.2020.09.007)
+- [Aldinger 2018: rhombencephalosynapsis review](https://doi.org/10.1002/ajmg.c.31666)
+- [Accogli 2021: diagnostic approach to cerebellar hypoplasia](https://doi.org/10.1007/s12311-020-01224-5)
+- [van Dijk and Baas: TSEN54 pontocerebellar hypoplasia, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK9673/)
+- [Baas and van Dijk: EXOSC3 pontocerebellar hypoplasia, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK236968/)
+@kcnq2-disorders
+## K
+- KCNQ2 and KCNQ3 together build the Kv7 channel that carries the M-current, the brake that stops a neurone firing repeatedly.
+- Losing one working copy gives self-limited familial neonatal epilepsy: seizures in the first week, then nothing.
+- A dominant-negative missense variant poisons the whole channel and gives a developmental and epileptic encephalopathy.
+- KCNQ2 is one of the commonest single-gene causes of seizures in the first days of life.
+- Sodium channel blockers, carbamazepine or phenytoin, work well, which is the opposite of what people expect in a neonate.
+- Seizures mostly settle; the disability does not. Treating the seizures is not the same as treating the condition.
+- Parental mosaicism is well described, so never quote a recurrence risk of zero to the parents of a child with a new variant.
+- Some gain-of-function variants cause jerks, delay or infantile spasms without any newborn seizures at all.
+## B
+Pathogenic KCNQ2 variants are among the most frequent genetic causes of neonatal seizures and of neonatal-onset developmental and epileptic encephalopathy. Two broad pictures exist. In the self-limited familial form, seizures begin on day two to eight, the baby is otherwise well, and the family history is of relatives who had fits as newborns and were then fine. In the encephalopathy, the baby has tonic seizures with apnoea from the first days, a burst suppression electroencephalogram, and significant disability that persists after the seizures have stopped.
+## T
+### The M-current
+The M-current is a slowly activating potassium current that is on at voltages near the firing threshold. It keeps a neurone from firing a train of action potentials in response to a single stimulus. Reduce it and the neurone becomes hyperexcitable. KCNQ2 and KCNQ3 subunits assemble as tetramers, so a missense subunit that still joins the complex but does not conduct will spoil the whole channel. That is why missense dominant-negative variants are far more damaging than a deletion of one allele.
+### Loss of half versus poisoning the channel
+| Variant type | Usual result |
+| Truncating, whole-gene deletion, or milder missense | Self-limited familial neonatal epilepsy |
+| Missense in the pore or voltage sensor | Developmental and epileptic encephalopathy |
+| Gain-of-function missense | Later onset, jerks, spasms, delay without neonatal seizures |
+### Why the drug choice is counterintuitive
+Phenobarbital and levetiracetam are the usual first drugs in a newborn. In KCNQ2 disease, sodium channel blockers work better, and carbamazepine, oxcarbazepine or phenytoin often stop the seizures quickly. This is one of the clearest everyday examples of precision treatment in epilepsy and is the reason rapid genetic testing in neonatal seizures earns its place.
+### Developmental or epileptic encephalopathy
+A natural history survey of 39 children with documented KCNQ2 variants, median age of seizure onset one day, found severe functional impairment for mobility in 62 per cent, hand grasp in 31 per cent, feeding in 59 per cent and communication in 77 per cent, with 72 per cent impaired in two or more domains. Associations between seizure recency and impairment were weak and inconsistent, and the position of the variant within the Kv7.2 protein was not associated with seizure control. The authors concluded that seizures are often well controlled yet the children remain severely impaired, which argues that much of the disability is developmental rather than caused by the seizures.
+## H
+- Day of the first seizure, and exactly what it looked like: stiffening, one-sided posturing, apnoea, eye deviation.
+- Number of seizures a day, and how long they lasted.
+- Pregnancy and delivery, cord gases and Apgar scores, to separate this from hypoxic injury.
+- Response to drugs already given, particularly any response to phenytoin or carbamazepine.
+- Feeding, tone, visual attention between seizures.
+- Family history asked directly: did anyone have fits as a newborn that then stopped? People forget to mention this because it resolved.
+- Ask about miscarriages and about other children with delay.
+## E
+| Look for | How, and what it means |
+| Alertness between seizures | Normal in the self-limited form; poor in the encephalopathy |
+| Tone | Axial hypotonia with limb stiffness suggests encephalopathy |
+| Visual fixation | Failure to fix and follow is an early and useful sign |
+| Head circumference | Usually normal at birth; follow the growth curve |
+| Dysmorphism | Absent; its presence suggests another diagnosis |
+| Movements during a seizure | Tonic posturing with apnoea and desaturation is typical |
+| Skin | Check with a Wood lamp to exclude tuberous sclerosis |
+## I
+- Glucose, calcium, magnesium, electrolytes, blood gas and infection screen first. Treatable causes come before genes.
+- Electroencephalogram: burst suppression supports the encephalopathy; a normal or near-normal background supports the self-limited form.
+- MRI of the brain, usually normal, to exclude stroke, bleed and malformation.
+- R14, the acutely unwell child panel, or the neonatal epilepsy pathway, with rapid turnaround.
+- A pyridoxine trial while awaiting the result, because vitamin B6-dependent epilepsy is treatable and must not be missed.
+- Metabolic screen including lactate, ammonia, amino acids and urine organic acids.
+- Once a variant is found, test both parents; mosaicism may need deep sequencing rather than Sanger.
+## V
+### The self-limited familial form
+Seizures start between day two and day eight, are frequent for a few days, and stop by six to twelve months at the latest. Development is normal. A proportion, usually quoted as 10 to 15 per cent, develop seizures again later in life. Penetrance is high but incomplete, around 80 to 90 per cent, so an obligate carrier may say they never had seizures.
+### The encephalopathy in childhood and adult life
+A study of 13 adults aged 18 to 45 with KCNQ2 encephalopathy found that seizure frequency declined with age and ten of the thirteen were seizure-free at last follow-up, four on a single medicine and two on none. Earlier periods of seizure freedom lasting at least two years, followed by recurrence, had occurred in 38 per cent. Intellectual disability was severe in the majority. Six remained unable to walk independently, six were non-verbal, ten had autistic features and sleep problems affected nearly half. The honest message for families has two sides: the seizures usually get better, the disability usually does not.
+## X
+### Sum 1: a baby with neonatal seizures and an affected father
+Autosomal dominant. Each of his children has a 1 in 2 chance of inheriting it, and penetrance is about 80 to 90 per cent. Expect a self-limited course and counsel that way.
+### Sum 2: a new missense variant in a severely affected baby, parents test negative
+Quote 1 to 2 per cent or a little more for a future pregnancy, because of parental gonadal mosaicism. Offer prenatal testing on that basis.
+### Sum 3: a mildly affected mother with a mosaic variant
+Her risk of passing it on in a fully constitutional form may approach 1 in 2 and her children may be more severely affected than she is. This needs careful explanation.
+### Sum 4: the affected adult asks about their own children
+A person with the self-limited form passes it on at 1 in 2. The expectation is the same mild course, but a severe outcome cannot be excluded, since the same variant can behave differently.
+## D
+| Condition | How it differs |
+| <a href="#ref-vitamin-b6-dependent-epilepsy">Vitamin B6-dependent epilepsy</a> | Responds to pyridoxine; ALDH7A1; always trial it |
+| Hypoxic ischaemic encephalopathy | Birth history, cord gases, MRI changes |
+| SCN2A disease | Also responds to sodium channel blockers; genes overlap clinically |
+| STXBP1 disease | Similar burst suppression; later movement disorder |
+| Hypoglycaemia and hypocalcaemia | Correct these before anything else |
+| Hyperekplexia from GLRA1 | Startle, not seizure; nose tap test positive |
+| Neonatal stroke or haemorrhage | MRI diagnoses it |
+| Inborn errors of metabolism | Acidosis, ammonia, abnormal smell, lactate |
+## N
+In the self-limited form the seizures disappear and the child develops normally, with a small later risk of epilepsy. In the encephalopathy, seizures are frequent in the first months, usually ease during childhood and are often gone by adult life, while motor, language and behavioural difficulties persist and dominate daily life. Spasticity, feeding difficulty, autism and sleep disturbance are common in adults. Premature death is described but most survive to adult life.
+## M
+- Early sodium channel blocker: carbamazepine, oxcarbazepine or phenytoin, under neonatal neurology supervision.
+- Pyridoxine trial until the genetic result is back.
+- Stop drugs that are not helping; polypharmacy is common and often unhelpful.
+- Developmental therapy, vision assessment and feeding support from the start.
+- Treat spasticity, constipation and sleep disturbance actively.
+- Discuss trials of channel-targeted treatments, since Kv7 openers are in development.
+- Plan transition to adult services early, as these are now adults with a named genetic diagnosis.
+## G
+- Rapid testing changes treatment here, so argue for it.
+- Separate the two conversations: will the seizures stop, and will my child be all right. The answers differ.
+- Test the parents of every child with an apparently new variant, and explain mosaicism.
+- Warn families in the self-limited form that seizures may return later in life, so that it is not a shock.
+- Offer testing to well relatives who are planning a family.
+## P
+- Prenatal testing is available once the familial variant is known.
+- In families with the self-limited form, warn the maternity team so that a newborn with seizures is not over-investigated or over-treated.
+- Watch an at-risk newborn for the first week or two.
+- Preimplantation genetic testing is an option where a severe variant has been identified.
+## Q
+? A baby has seizures on day three and the father had fits as a newborn. Which gene, and what do you expect?
+= KCNQ2; self-limited familial neonatal epilepsy with normal development.
+? Which drug class works best in KCNQ2 seizures?
+= Sodium channel blockers such as carbamazepine or phenytoin.
+? Why do missense variants cause more severe disease than deletions?
+= They are dominant-negative and spoil the whole tetrameric channel.
+? In the adult study, how many of the thirteen were seizure-free at last follow-up?
+= Ten.
+? The parents of a severely affected baby test negative. What recurrence risk do you quote?
+= A low but real figure of about 1 to 2 per cent, for gonadal mosaicism.
+## W
+- Do not assume phenobarbital is the right drug.
+- Do not stop the pyridoxine trial because a gene test has been sent.
+- Do not promise that seizure control will bring normal development.
+- Do not quote a zero recurrence risk for a new variant.
+- Do not label a well newborn from a known family as having an encephalopathy.
+## S
+KCNQ2 Cure Alliance. Epilepsy Action. Contact. Unique.
+## R
+- [Miceli 2022: KCNQ2-related disorders, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK32534/)
+- [Berg 2021: KCNQ2-DEE, developmental or epileptic](https://doi.org/10.1002/acn3.51316)
+- [Boets 2022: adult phenotype of KCNQ2 encephalopathy](https://doi.org/10.1136/jmedgenet-2020-107449)
+@cacna1a-disorders
+## K
+- One gene, four classic diseases: episodic ataxia type 2, familial hemiplegic migraine type 1, spinocerebellar ataxia 6 and early-onset epileptic encephalopathy.
+- CACNA1A makes the pore of the P/Q-type calcium channel that releases neurotransmitter at nerve endings, and it is densely expressed in the cerebellum.
+- Broadly, loss of function gives episodic ataxia, gain of function gives hemiplegic migraine and severe epilepsy, and a CAG repeat of 20 to 33 gives spinocerebellar ataxia 6.
+- The recurrent p.Val1392Met variant and variants in the S5 and S6 helices sit at the severe end.
+- Paroxysmal tonic upward gaze in a baby should make you think of CACNA1A, although it can also be benign.
+- Minor head injury can trigger prolonged coma, hemiplegia or cerebral oedema in hemiplegic migraine families. Warn them.
+- Acetazolamide helps episodic ataxia and is the one treatment worth trying early.
+- One family can contain migraine, ataxia and epilepsy, so take the whole family history, not the referral question.
+## B
+CACNA1A disease is one of the commonest causes of episodic ataxia and of familial hemiplegic migraine, and is increasingly found in children referred for developmental delay or epilepsy rather than for ataxia. As clinical sequencing widened, the phenotype widened with it. In a cohort of 47 individuals with 33 unique pathogenic or likely pathogenic variants, developmental delay or intellectual disability was present in 96 per cent, epilepsy in 55 per cent, paroxysmal tonic upward gaze in 36 per cent, hemiplegic migraine in 36 per cent, episodic ataxia type 2 in 32 per cent and autism spectrum disorder in 23 per cent.
+## T
+### What the channel does
+The Cav2.1 channel sits at the presynaptic terminal. Calcium entering through it triggers vesicle fusion and transmitter release. Purkinje cells depend on it, which is why cerebellar signs dominate. Reduce the current and transmission becomes unreliable, giving intermittent cerebellar failure. Increase it and cortical neurones become prone to the slow wave of cortical spreading depression that underlies migraine aura, and to seizures.
+### The mechanisms side by side
+| Mechanism | Typical picture |
+| Loss of function | Episodic ataxia type 2, nystagmus between attacks |
+| Gain of function | Hemiplegic migraine, severe infantile epilepsy |
+| CAG expansion of 20 to 33 | Spinocerebellar ataxia 6, slow and late |
+A machine learning prediction of loss or gain of function, combined with a severity score, showed that severity was significantly higher for predicted gain-of-function variants, for variants in the S5 and S6 helices and for the recurrent p.Val1392Met variant, and that seizures and status epilepticus correlated with gain of function.
+### Infantile presentation
+A multicentre review of 47 infants with infantile-onset disease found paroxysmal non-epileptic events in 68 per cent, with paroxysmal tonic upward gaze in 47 per cent, and congenital cerebellar ataxia in 51 per cent. Cognitive difficulties affected 70 per cent and were associated with the congenital ataxia. Epilepsy was more frequent after the age of two. Brain MRI was normal in infancy but cerebellar atrophy was seen in 64 per cent of scans done after age two, so an early normal scan does not exclude the diagnosis.
+## H
+- The attacks: how long do they last, what triggers them, is there vertigo, vomiting, headache, weakness on one side.
+- Episodic ataxia type 2 attacks last hours, which distinguishes them from the minutes of KCNA1 disease.
+- Triggers: stress, exercise, heat, caffeine, alcohol, and in hemiplegic migraine, minor head injury.
+- Any episode of coma or prolonged hemiplegia after a bump to the head.
+- Early development, eye movements in infancy, upward eye deviation episodes.
+- Seizures: type, age at onset, febrile convulsions.
+- Family history across three generations, asking separately about migraine, dizziness, unsteadiness and epilepsy.
+## E
+| Look for | How, and what it means |
+| Nystagmus | Look in primary gaze and on lateral gaze; downbeat nystagmus is characteristic |
+| Gaze-evoked nystagmus | Present between attacks in episodic ataxia type 2 |
+| Gait | Heel to toe walking; ataxia may be subtle between attacks |
+| Limb coordination | Finger to nose and heel to shin, both sides |
+| Eye alignment | Squint is common in infants |
+| Tone and posture | Dystonic posturing occurs in some |
+| Cognition | Ask about school; difficulties are common and under-recognised |
+## I
+- MRI of the brain, looking for cerebellar vermian atrophy, which may be absent in infancy.
+- R66 for attacks (paroxysmal disorders), R54 for ataxia starting in adult life, or R55 for ataxia starting in childhood.
+- Test the CAG repeat separately, since repeat expansions are not reliably called by sequencing or panels.
+- Electroencephalogram in children with paroxysmal events, to separate epileptic from non-epileptic attacks.
+- Consider GLUT1 deficiency testing where attacks relate to fasting or exercise, because that diagnosis is treatable.
+- Interictal electrophysiology may show abnormalities, but it does not replace genetic testing.
+## V
+### Episodic ataxia type 2
+Attacks begin in childhood or adolescence, last hours, and bring vertigo, nausea, unsteadiness and slurred speech. Between attacks there is usually nystagmus. Attacks tend to lessen with age while a slowly progressive cerebellar ataxia may appear.
+### Familial hemiplegic migraine type 1
+Aura includes weakness on one side, which is what defines it. Attacks may include confusion, fever and, rarely, coma. Head injury can precipitate a severe attack, which families must understand. Triptans are traditionally avoided and advice should come from a headache specialist.
+### Spinocerebellar ataxia 6
+Onset is typically around the fifth decade with slowly progressive gait ataxia, dysarthria and nystagmus, and life span is usually normal.
+### The severe infantile end
+Developmental delay, drug-resistant epilepsy and progressive cerebellar atrophy. These children are usually the ones with gain-of-function missense variants.
+## X
+### Sum 1: a parent with episodic ataxia type 2
+Autosomal dominant, 1 in 2 for each child, penetrance quoted at 80 to 90 per cent. The child may present differently from the parent.
+### Sum 2: a child with a new gain-of-function variant and epilepsy
+Most severe cases are new variants. Test both parents; if negative, quote a low recurrence risk for gonadal mosaicism.
+### Sum 3: a family with migraine in some members and ataxia in others
+Explain that one variant can do both, so a relative with only migraine may still pass on a variant that causes ataxia in their child.
+### Sum 4: a person with 21 CAG repeats
+This is in the pathogenic range for spinocerebellar ataxia 6. Each child has a 1 in 2 risk. Predictive testing follows the Huntington disease protocol because onset is in middle age.
+### Sum 5: predictive testing requested in a young adult with an affected parent
+Use the standard protocol with pre-test counselling, and discuss insurance, employment and family implications before testing.
+## D
+| Condition | How it differs |
+| KCNA1 episodic ataxia type 1 | Attacks of minutes, myokymia around the eyes and hands |
+| <a href="#ref-glut1-deficiency">GLUT1 deficiency</a> | Attacks with fasting or exercise, low spinal fluid glucose, treatable by diet |
+| SLC1A3 episodic ataxia type 6 | Rarer; seizures and hemiplegia also described |
+| ATP1A2 and SCN1A migraine | Hemiplegic migraine without cerebellar signs |
+| <a href="#ref-spinocerebellar-ataxias">Other spinocerebellar ataxias</a> | Repeat testing distinguishes them |
+| PDH deficiency | Ataxia with lactate elevation, often after carbohydrate |
+| Vestibular migraine | No nystagmus between attacks, no family pattern of ataxia |
+| Posterior fossa tumour | Progressive, with raised pressure signs; image first |
+## N
+Episodic ataxia type 2 usually starts in childhood, attacks become less frequent in adult life, and a mild progressive ataxia may develop. Hemiplegic migraine attacks often lessen after middle age. Spinocerebellar ataxia 6 progresses slowly over decades with normal life expectancy. The infantile epileptic form carries lasting disability. Cognitive difficulty is now recognised across the spectrum and should be asked about in children with attacks.
+## M
+- Acetazolamide is first-line for episodic ataxia type 2; 4-aminopyridine is an alternative where it is available.
+- Avoid known triggers, and treat intercurrent illness and fever promptly.
+- A written plan for head injury, including when to seek urgent care, in hemiplegic migraine families.
+- Specialist headache advice on acute and preventive migraine treatment.
+- Physiotherapy and balance work for persistent ataxia.
+- Standard epilepsy management, with recognition that some events are not epileptic.
+- Educational assessment, since cognitive difficulty is common.
+- Review acetazolamide before and during pregnancy with the obstetric team.
+## G
+- Draw the family tree asking separately about migraine, dizziness and unsteadiness; people do not volunteer them as one condition.
+- Explain that the same variant behaves differently in different relatives.
+- Give the head injury advice in writing.
+- Remember to test the repeat as well as sequencing the gene.
+- Where attacks relate to fasting or exercise, exclude GLUT1 deficiency, because that changes treatment completely.
+## P
+- Attacks may change in frequency during pregnancy, in either direction.
+- Review acetazolamide, since it is not first choice in pregnancy and the plan should be made in advance.
+- Prenatal diagnosis is possible once the family variant is known, and is more often requested for the severe infantile end than for episodic ataxia.
+- Preimplantation genetic testing is available for spinocerebellar ataxia 6 and for severe variants.
+## Q
+? How long do episodic ataxia type 2 attacks last, and how does that help?
+= Hours, which separates them from the minutes of KCNA1 disease.
+? Which eye sign is characteristic between attacks?
+= Downbeat or gaze-evoked nystagmus.
+? Which variant is specifically associated with seizures and status epilepticus?
+= The recurrent p.Val1392Met gain-of-function variant.
+? Why can a normal MRI in infancy be misleading?
+= Cerebellar atrophy appears later, in about two thirds of scans done after age two.
+? What advice must a hemiplegic migraine family be given?
+= That minor head injury can trigger a severe attack, with a plan for what to do.
+? Which treatable mimic must be excluded in exercise-triggered attacks?
+= GLUT1 deficiency.
+## W
+- Do not rely on a gene panel alone when spinocerebellar ataxia 6 is possible.
+- Do not assume an attack is epileptic without an electroencephalogram.
+- Do not forget to examine for nystagmus between attacks.
+- Do not counsel a family on one phenotype when the variant can cause several.
+- Do not overlook learning difficulty in a child whose referral was about attacks.
+## S
+Ataxia UK. The Migraine Trust. Epilepsy Action. Contact. Unique.
+## R
+- [Lipman 2022: clinical and genetic characterisation of CACNA1A disease](https://doi.org/10.1111/cge.14180)
+- [Gur-Hartman 2021: infantile onset CACNA1A disorder](https://doi.org/10.1016/j.ejpn.2020.10.004)
+- [Indelicato and Boesch 2023: CACNA1A channelopathies and treatment](https://doi.org/10.1007/164_2022_625)
+- [Hommersom 2022: the complexities of CACNA1A in clinical neurogenetics](https://doi.org/10.1007/s00415-021-10897-9)
+@infantile-epileptic-spasms-west-syndrome
+## K
+- Infantile epileptic spasms syndrome is the current name; West syndrome is the triad of spasms, hypsarrhythmia and developmental arrest.
+- Spasms come in runs, usually on waking, and are easily mistaken for colic, reflux or startle. Ask the parents to film them.
+- Treatment delay worsens the outcome, so this is an emergency referral, not a routine one.
+- NICE: offer high-dose oral prednisolone with vigabatrin first-line. Use vigabatrin alone in tuberous sclerosis, and consider it alone where the risk of steroid side effects is high.
+- NICE: contact a tertiary paediatric neurologist within 24 hours of suspecting spasms.
+- Review weekly and repeat a sleep electroencephalogram at two weeks after starting treatment.
+- Vigabatrin causes irreversible visual field loss, which must be discussed and documented.
+- Cause is found in roughly two thirds. Tuberous sclerosis, Down syndrome, brain malformations and injury account for much of it, and more than 70 single genes are now implicated.
+- A baby with spasms needs a Wood lamp examination before anything else, because tuberous sclerosis changes the drug choice.
+## B
+Infantile epileptic spasms syndrome affects roughly 1 in 2,000 to 4,000 infants and peaks between three and seven months. It is a developmental and epileptic encephalopathy: the electrical abnormality itself damages development, which is why speed matters. Aetiology is structural, metabolic or infectious in about 60 per cent, genetic in a further group, and unknown in the rest. Over 28 copy number variants and more than 70 single genes have been linked to it, including TSC1, TSC2, CDKL5, ARX, KCNQ2, STXBP1 and SCN2A, and trisomy 21 remains a common chromosomal cause.
+## T
+### What a spasm is
+A spasm is a brief, usually symmetrical contraction, flexing or extending the trunk and limbs, lasting one to two seconds, repeated every five to thirty seconds in runs of ten to fifty. The baby often cries afterwards. The clustering and the association with waking are the clues. Between runs the baby may appear to lose the social smile and eye contact, and that regression is often what alarms parents most.
+### Hypsarrhythmia
+The interictal electroencephalogram shows very high amplitude, chaotic slow waves with multifocal spikes and no normal background. It is most obvious in sleep, which is why a sleep recording matters. Hypsarrhythmia may be absent or modified, and its absence does not exclude the syndrome.
+### Why the cause drives everything
+| Cause | What follows |
+| Tuberous sclerosis | Vigabatrin first; skin, heart, kidney and eye review |
+| Structural injury or malformation | Consider epilepsy surgery assessment early |
+| Trisomy 21 | Often good response; watch for later regression |
+| Single gene, for example CDKL5 or STXBP1 | Guides prognosis and family risk |
+| No cause found | Best outcomes, particularly with fast treatment |
+### The evidence for treatment
+The ICISS trial randomised 377 infants, most of them in the UK. Spasms stopped in 72 per cent on hormonal treatment with vigabatrin and 57 per cent on hormonal treatment alone. At 18 months, though, development and epilepsy were the same in both groups. What did track with better development was early response and a short delay before treatment. The trial compared adding vigabatrin to hormones; it did not test vigabatrin alone. In studies with follow-up as long as 50 years, a favourable cognitive outcome is seen in about a quarter and complete seizure freedom in about a third. Modifiable prognostic factors are early recognition with prompt treatment, short duration of hypsarrhythmia, prompt treatment of relapses, and early treatment of adverse effects.
+## H
+- Ask the parents to show a video. This is the single most useful piece of history.
+- Timing: on waking, in runs, with a cry afterwards.
+- When the baby last smiled, reached, or tracked. Regression dates the onset better than the parents realise.
+- Pregnancy, birth, and any neonatal event.
+- Family history of seizures, skin marks, learning difficulty, or infant death.
+- Consanguinity.
+- Previous imaging or genetic testing in the family.
+## E
+| Look for | How, and what it means |
+| Skin under a Wood lamp | Ash leaf macules of tuberous sclerosis; do this in every baby |
+| Head circumference | Plot and follow; slow growth suggests a genetic cause |
+| Eyes | Retinal changes, optic atrophy, visual behaviour |
+| Face | Dysmorphism suggests a syndrome or chromosome abnormality |
+| Genitalia | Ambiguous genitalia with spasms suggests ARX in a boy |
+| Tone and movement | Asymmetry suggests a structural lesion |
+| Development | Formal assessment, repeated, to track regression |
+## I
+- Electroencephalogram, including sleep, the same or next day. Do not wait for a routine slot.
+- MRI of the brain, which should be done in every child.
+- R14 if acutely unwell, R27 for a broad paediatric gene panel, R28 where there are malformations or unusual features, and R228 where tuberous sclerosis is suspected.
+- Chromosomal microarray, since copy number changes are a recurring cause.
+- Glucose, lactate, ammonia, amino acids, urine organic acids and biotinidase.
+- A pyridoxine trial if no cause is found.
+- Ophthalmology review, needed in any case before and during vigabatrin.
+- Echocardiogram and renal ultrasound if tuberous sclerosis is confirmed.
+## V
+### Response and relapse
+Spasms stop in a majority with first-line treatment, but relapse occurs in a substantial minority and needs equally prompt treatment. A repeat sleep electroencephalogram at two weeks tells you whether the treatment has worked, since parents may not see every cluster.
+### Longer term
+Between 70 and 80 per cent have lasting learning difficulty, and many go on to other seizure types, including Lennox-Gastaut syndrome. Autism is relatively frequent. Premature mortality is raised throughout life. Those with no identified cause, normal development before onset, and treatment started quickly do best, and a minority have an entirely normal outcome.
+## X
+### Sum 1: no cause found after full investigation
+Quote a recurrence risk of about 1 to 5 per cent, explaining that it reflects the possibility of an undiagnosed genetic cause.
+### Sum 2: a new dominant variant, for example in STXBP1, parents negative
+About 1 per cent or a little more for a future pregnancy, for gonadal mosaicism.
+### Sum 3: CDKL5 in a girl
+Usually a new variant. Test the mother. If she is negative, the recurrence risk is low but not zero.
+### Sum 4: ARX in a boy with a carrier mother
+X-linked. Each son has a 1 in 2 risk of being affected, each daughter a 1 in 2 risk of carrying it. Offer testing to maternal female relatives.
+### Sum 5: tuberous sclerosis confirmed in the baby
+Test both parents for the variant and examine their skin and eyes. If both are clear, quote about 2 per cent for gonadal mosaicism; if a parent is affected, 1 in 2.
+### Sum 6: a structural cause from a neonatal stroke
+Recurrence risk relates to the cause of the stroke, not to a gene, unless a thrombophilia or COL4A1 is identified.
+## D
+| Condition | How it differs |
+| Benign myoclonus of infancy | Same movements, normal electroencephalogram, normal development |
+| Colic and reflux | Not clustered on waking, no regression |
+| Benign sleep myoclonus | Only in sleep, stops on waking the baby |
+| Startle, or hyperekplexia | Triggered by stimulus, nose tap positive in GLRA1 disease |
+| Other seizure types | Tonic and myoclonic seizures look different on video and electroencephalogram |
+| <a href="#ref-tuberous-sclerosis">Tuberous sclerosis</a> | A cause rather than a differential; look for it in every baby |
+| <a href="#ref-dravet-syndrome">Dravet syndrome</a> | Prolonged febrile seizures, later onset, different course |
+| Sandifer syndrome | Posturing with reflux, relieved by treating the reflux |
+## N
+Untreated, spasms persist for months and development stalls. Treated promptly, spasms often stop within days and the electroencephalogram improves. Most children who were developmentally normal before onset and who have no identified cause do considerably better than those with a structural or genetic cause. Later epilepsy is common, and many children need lifelong support. Families need both the urgency and the honest long-term picture, and they usually hear the urgency first.
+## M
+- High-dose oral prednisolone with vigabatrin first-line, unless the cause is tuberous sclerosis or the risk of steroid side effects is high.
+- Tuberous sclerosis: vigabatrin alone; NICE says add prednisolone if it has not worked after 1 week.
+- Before prednisolone, NICE asks for varicella zoster antibodies to be checked, and for parents to have a steroid card and written advice.
+- Weekly review in children under two during treatment, with a repeat sleep electroencephalogram at two weeks.
+- Monthly review once spasms have stopped, repeating the electroencephalogram if they recur.
+- Monitor blood pressure, glucose, infection risk and gastric protection on steroids.
+- Counsel on vigabatrin visual field loss and arrange ophthalmology review.
+- Assess for epilepsy surgery where there is a focal structural cause.
+- Consider the ketogenic diet and other treatments where spasms persist.
+- Early developmental support, and vision assessment in every child.
+## G
+- Treat this as an emergency referral; say so to whoever contacts you.
+- Ask for the video.
+- Make sure the array and the genome or panel both get sent, since copy number changes are a frequent cause.
+- Explain the vigabatrin visual field risk clearly and record the conversation.
+- In tuberous sclerosis families, arrange early electroencephalogram surveillance of affected babies. In the PREVeNT trial, vigabatrin started before seizures made spasms fewer and later, but did not improve cognition or drug-resistant epilepsy at 24 months.
+- Give the family written information and the follow-up plan before they leave.
+## P
+- Where the cause is known, offer prenatal diagnosis or preimplantation genetic testing in later pregnancies.
+- In tuberous sclerosis, fetal cardiac rhabdomyomas may be the first sign on a scan.
+- For at-risk babies in tuberous sclerosis families, plan electroencephalogram surveillance from the first weeks of life.
+- Where no cause has been found, say openly that prenatal testing is not available and explain the empiric risk.
+## Q
+? What is first-line treatment in a baby with spasms and no tuberous sclerosis?
+= Combination high-dose oral prednisolone with vigabatrin.
+? Which baby gets vigabatrin alone first?
+= A baby with tuberous sclerosis.
+? When should the sleep electroencephalogram be repeated after starting treatment?
+= At two weeks.
+? What harm must be discussed before vigabatrin?
+= Irreversible visual field loss.
+? Which single examination should be done in every baby with spasms?
+= Skin examination under a Wood lamp.
+? Roughly what proportion have lasting learning difficulty?
+= Around 70 to 80 per cent.
+## W
+- Do not wait for a routine electroencephalogram slot.
+- Do not accept a description without a video.
+- Do not forget the array when the panel is negative.
+- Do not start vigabatrin without discussing the visual fields.
+- Do not assume the absence of hypsarrhythmia excludes the diagnosis.
+## S
+UK Infantile Spasms Trust. Young Epilepsy. Epilepsy Action. Tuberous Sclerosis Association. Contact.
+## R
+- [NICE NG217: epilepsies in children, young people and adults](https://www.nice.org.uk/guidance/ng217)
+- [O’Callaghan 2017: ICISS trial, stopping spasms](https://doi.org/10.1016/S1474-4422%2816%2930294-0)
+- [O’Callaghan 2018: ICISS trial at 18 months](https://doi.org/10.1016/S2352-4642%2818%2930244-X)
+- [Bebin 2024: PREVeNT trial in tuberous sclerosis](https://doi.org/10.1002/ana.26778)
+- [Riikonen 2020: infantile spasms, outcome in clinical studies](https://doi.org/10.1016/j.pediatrneurol.2020.01.015)
+- [Snyder 2024: genetic advances in infantile epileptic spasms syndrome](https://doi.org/10.3390/genes15030266)
+- [Muir 2019: genetic heterogeneity in infantile spasms](https://doi.org/10.1016/j.eplepsyres.2019.106181)
+- [Pavone 2020: West syndrome, a comprehensive review](https://doi.org/10.1007/s10072-020-04600-5)
+@glut1-deficiency
+## K
+- Glucose is the brain fuel and GLUT1 is the door it comes through. Block the door and the brain starves while the blood sugar stays normal.
+- The diagnosis is made by lumbar puncture after a fast: low spinal fluid glucose with a low fluid to blood ratio and a normal or low lactate.
+- The ketogenic diet is the treatment, because ketones enter the brain by a different route.
+- It is treatable and under-diagnosed, which is the reason to think of it often.
+- Think of it in absences starting before four, in movements that come on before meals or after exercise, and in unexplained ataxia.
+- Abnormal eye and head movements in infancy are an early and characteristic sign.
+- Valproate, barbiturates, diazepam, caffeine and alcohol interfere with the diet or the transporter and should be avoided.
+- Most variants are new, but mild familial cases exist and parents should be tested, since a parent with absences may have gone undiagnosed for decades.
+## B
+Glut1 deficiency syndrome is caused by pathogenic variants in SLC2A1 and is estimated to affect somewhere between 1 in 24,000 and 1 in 90,000, with the true figure probably higher because mild cases are missed. The classic picture begins in infancy with seizures, slowing head growth and developmental delay. Milder forms present later with paroxysmal exercise-induced dyskinesia, early-onset absence epilepsy, or episodic ataxia, sometimes without any seizures at all.
+## T
+### The transporter and the barrier
+GLUT1 is the glucose transporter of the blood-brain barrier endothelium and of astrocytes and red cells. The brain cannot make or store glucose, so transport across the barrier sets the supply. Halve the transporter and the brain runs at the edge of its energy budget, which is why symptoms appear when demand rises, with exercise or fever, or when supply falls, before a meal or during a fast. Ketone bodies cross by monocarboxylate transporters, which are unaffected, and this is precisely why a ketogenic diet works.
+### Key clinical signals
+An international consensus group identified the key signals of onset as eye and head movement abnormalities, seizures, neurodevelopmental impairment, deceleration of head growth and movement disorders. Diagnosis rests on these signs together with hypoglycorrhachia documented by lumbar puncture, and genetic analysis showing a pathogenic SLC2A1 variant.
+### The phenotypes
+| Form | What you see |
+| Classic infantile | Seizures, slowing head growth, delay, mixed movement disorder |
+| Early-onset absence epilepsy | Absences before age four, often drug-resistant |
+| Paroxysmal exercise-induced dyskinesia | Dystonia of the legs after walking or running |
+| Episodic ataxia | Attacks with fasting or exertion, often misdiagnosed |
+### Why the diagnosis is often delayed
+Seizures are usually treated with antiseizure medicines before the cause is sought. The consensus group noted that initial drug treatment fails to treat the underlying metabolic disturbance during early brain development, contributing to the long-term disease burden, and that impaired development of the brain microvasculature is one complication of delayed treatment in the postnatal period.
+## H
+- Timing of symptoms in relation to food, exercise and fever. Ask directly whether anything happens before breakfast.
+- Infancy: abnormal eye movements, head nodding, feeding, head growth.
+- Seizure description, age at onset, and whether absences started before four.
+- Speech and language, which is often disproportionately affected.
+- Attacks of unsteadiness or leg stiffness after walking to school.
+- Family history of absences, migraine, unexplained dystonia, or exercise intolerance.
+- Current drugs: valproate, barbiturates and benzodiazepines matter.
+## E
+| Look for | How, and what it means |
+| Head circumference | Plot serially; deceleration is a key sign |
+| Eye movements | Look for irregular, random eye and head movements in infancy |
+| Gait | Walk the child up and down a corridor, then again after exertion |
+| Tone | Spasticity and dystonia may coexist with ataxia |
+| Coordination | Finger to nose, heel to shin, tandem walking |
+| Speech | Dysarthria and language delay are common |
+| After exercise | Re-examine; signs may appear only then |
+## I
+- Lumbar puncture after a four to six hour fast, with a paired blood glucose taken first. Spinal fluid glucose below about 2.7 mmol per litre, or a fluid to blood ratio below 0.5, with a normal or low lactate, supports the diagnosis.
+- SLC2A1 sequencing and deletion analysis, through R66 or R27 according to the presentation.
+- Electroencephalogram, which is more informative when done before a meal; abnormalities may improve after eating.
+- MRI of the brain, usually normal or showing non-specific changes.
+- Red cell glucose uptake studies in specialist centres where the genetic result is uncertain.
+- Test both parents once a variant is found.
+## V
+### Without treatment
+Head growth slows, learning disability develops, and a mixed movement disorder of ataxia, dystonia and spasticity emerges. Seizures tend to lessen after puberty while movement problems become more prominent.
+### With treatment
+Ketogenic dietary therapy controls seizures in most and improves the movement disorder, and the earlier it starts the better the developmental outcome. It is continued at least into the teenage years, often switching to a modified Atkins approach later. Not everyone responds, and the reasons are not understood. Adult outcomes and the use of the diet in pregnancy remain poorly described, and there is no reliable biomarker or outcome predictor yet.
+## X
+### Sum 1: a child with a new variant, both parents negative
+About 90 per cent of cases are new. Quote a low recurrence risk of around 1 per cent for gonadal mosaicism.
+### Sum 2: an affected parent
+Autosomal dominant, so 1 in 2 for each child. Severity varies within families, so do not promise a mild course.
+### Sum 3: a mildly affected mother found after her child is diagnosed
+Common and important. Her siblings and her parents may also be affected, and testing them may explain long-standing absences or exercise intolerance.
+### Sum 4: an apparently unaffected parent carrying the variant
+Penetrance is high but expression varies. Examine them properly and ask about exercise and fasting before calling them unaffected.
+### Sum 5: a rare recessive family
+A small number of families show recessive inheritance with milder heterozygotes. Here the risk is 1 in 4.
+## D
+| Condition | How it differs |
+| <a href="#ref-dravet-syndrome">Dravet syndrome</a> | Prolonged febrile seizures, SCN1A, no fasting pattern |
+| <a href="#ref-angelman-syndrome">Angelman syndrome</a> | Happy affect, ataxia, characteristic electroencephalogram |
+| PDH deficiency | Lactate rises, often after carbohydrate rather than fasting |
+| <a href="#ref-cacna1a-disorders">CACNA1A disease</a> | Attacks of ataxia with nystagmus between them |
+| PRRT2 disease | Brief attacks triggered by sudden movement, responds to carbamazepine |
+| ATP1A3 alternating hemiplegia | Alternating weakness from infancy |
+| Childhood absence epilepsy | Onset usually after four; responds to standard treatment |
+| Meningitis or encephalitis | Acute illness; spinal fluid shows infection |
+## N
+Untreated, this is a progressive disability. Treated early, many children attend mainstream school, though learning difficulty and speech problems often persist. The movement disorder becomes the dominant problem in adult life for some. Seizures usually become easier after puberty. The diet is demanding and needs lifelong dietetic support, and adherence is the commonest reason for loss of control.
+## M
+- Ketogenic dietary therapy, led by a specialist dietitian, continued at least into the teens, then often modified Atkins.
+- Supplement with carnitine, vitamins and minerals, and monitor growth, lipids, renal stones and bone health.
+- Avoid valproate, barbiturates, diazepam, caffeine and alcohol.
+- Give a plan for illness and fasting, including before anaesthesia.
+- Physiotherapy and speech and language therapy.
+- Educational support; many need a formal plan.
+- Review before and during pregnancy with a specialist team, as experience is limited.
+- For breakthrough symptoms, check ketone levels, illness and adherence before doubting the diagnosis.
+## G
+- Think of it in any child with absences before four, in exercise-induced dystonia, and in unexplained episodic ataxia. It is the treatable one in that list.
+- Do the lumbar puncture fasting, and take the blood glucose before the tap.
+- Test the parents. A mildly affected parent is sometimes diagnosed only after the child.
+- Explain that the blood sugar is normal, since families find the idea of brain starvation with normal blood sugar hard to grasp.
+- Make sure the local team knows about fasting before procedures.
+## P
+- Prenatal diagnosis and preimplantation genetic testing are available once the variant is known.
+- The diet in pregnancy needs a specialist metabolic and dietetic team; it is not simply continued unchanged.
+- Test an at-risk newborn early, since starting the diet early improves outcome.
+- Counsel that severity varies within a family, so prenatal testing tells you the variant is present but not how badly affected the child will be.
+## Q
+? What test confirms the diagnosis, and under what conditions?
+= Lumbar puncture after a fast, with paired blood glucose, showing low spinal fluid glucose and a low ratio.
+? Why does a ketogenic diet work?
+= Ketones enter the brain by a different transporter that is unaffected.
+? Which drugs should be avoided?
+= Valproate, barbiturates, diazepam, caffeine and alcohol.
+? Which epilepsy syndrome should prompt testing for it?
+= Absence epilepsy starting before the age of four.
+? What is the characteristic infantile sign?
+= Abnormal eye and head movements.
+? What proportion of cases are new variants?
+= About 90 per cent.
+## W
+- Do not take the lumbar puncture after a meal.
+- Do not forget to take the blood glucose first.
+- Do not dismiss a parent as unaffected without asking about exercise and fasting.
+- Do not start valproate in a child who may have this condition.
+- Do not stop the diet in adolescence without specialist advice.
+## S
+Matthew’s Friends. Glut1 Deficiency UK. Epilepsy Action. Contact. Unique.
+## R
+- [Klepper 2020: international Glut1DS study group consensus](https://doi.org/10.1002/epi4.12414)
+- [Klepper 2025: novel mechanisms, current concepts and challenges](https://doi.org/10.1002/jimd.70044)
+- [Sandu 2019: ketogenic diet in Glut1 deficiency](https://doi.org/10.26574/maedica.2019.14.2.93)
+@grin2a-disorders
+## K
+- GRIN2A makes the GluN2A subunit of the NMDA receptor, whose share of the receptors rises through childhood.
+- The phenotype runs from mild speech delay with easy epilepsy to severe developmental and epileptic encephalopathy, and it sits across the epilepsy-aphasia spectrum.
+- Landau-Kleffner syndrome is loss of language with spikes in slow-wave sleep. GRIN2A explains a minority of such cases.
+- Where the variant sits predicts severity: transmembrane and linker missense variants are the severe, gain-of-function end.
+- Null variants and missense variants in the amino terminal or ligand-binding domains cause loss of function and milder disease.
+- An overnight or sleep electroencephalogram is the test that is most often skipped and most often decisive.
+- Carbamazepine can worsen the sleep electroencephalogram and the language in this group.
+- The language problem can persist long after the seizures stop, so speech therapy is not an optional extra.
+## B
+GRIN2A variants are found in a meaningful proportion of children with the epilepsy-aphasia spectrum, which includes self-limited epilepsy with centrotemporal spikes at the mild end, atypical variants in the middle, and Landau-Kleffner syndrome and epileptic encephalopathy with spike-wave activation in sleep at the severe end. Variants are also reported in some generalised epilepsies. Reported yields in Landau-Kleffner and related syndromes are commonly quoted at around 10 to 20 per cent, so a negative test does not exclude the syndrome.
+## T
+### How the receptor works
+NMDA receptors need both glutamate and glycine, and their channel is blocked by magnesium until the cell depolarises. That makes them coincidence detectors and the basis of synaptic plasticity. GluN2A replaces GluN2B over childhood, giving faster kinetics as circuits mature. Variants that change the gate or the pore region alter current flow directly, while variants in the binding or amino terminal regions reduce receptor function more conventionally.
+### Genotype predicts phenotype
+A study of 92 previously unreported individuals, with published cases reassessed to give 248 in total, found that missense variants in transmembrane and linker domains were associated with severe developmental phenotypes, while missense variants in the amino terminal or ligand-binding domains and null variants gave less severe phenotypes, confirmed in both discovery and validation cohorts. Electrophysiology matched the clinical split: the transmembrane and linker group predominantly caused gain of function, the other group exclusively loss of function. This gives a usable rule for the clinic and a basis for choosing who might benefit from receptor-directed treatment.
+### The two ends in practice
+| Variant group | Usual picture |
+| Null, or missense in amino terminal or binding domain | Speech delay, apraxia, epilepsy; learning from normal to moderately affected |
+| Missense in transmembrane or linker domain | Severe encephalopathy, early seizures, major disability |
+## H
+- Language: when did words come, were they lost, and does the child understand speech as well as produce it.
+- Ask specifically about understanding, because verbal auditory agnosia can be mistaken for deafness or for not listening.
+- Night-time seizures involving the face, mouth and throat, drooling, or speech arrest.
+- School progress, reading, behaviour, attention.
+- Whether anyone has recorded an overnight electroencephalogram.
+- Family history of speech therapy, childhood epilepsy, reading difficulty or psychiatric illness.
+## E
+| Look for | How, and what it means |
+| Hearing | Formal audiometry; the first job is to exclude deafness |
+| Speech production | Listen for apraxia, with inconsistent errors and groping |
+| Oral movement | Ask the child to blow, lick the lips, move the tongue side to side |
+| Comprehension | Simple commands without gesture, to detect verbal agnosia |
+| Drooling | Suggests bulbar involvement in the active phase |
+| Coordination | Mild clumsiness is often present |
+| Behaviour | Hyperactivity and autistic features are common |
+## I
+- Overnight or sleep electroencephalogram, looking for spike-wave activation in slow-wave sleep. A routine awake recording can be normal.
+- Formal hearing assessment.
+- MRI of the brain, usually normal.
+- R27 for the paediatric epilepsy panel, which includes GRIN2A.
+- Chromosomal microarray, since 16p13 deletions involving GRIN2A occur.
+- Formal speech and language assessment, with repeat assessments to track change.
+- Consider CNKSR2 in boys with a similar picture.
+## V
+### The mild end
+Children have speech delay or apraxia, sometimes with rolandic seizures that respond easily to treatment or need none. Seizures usually stop in adolescence. Language difficulty and reading problems may persist into adult life and are the main functional issue.
+### The severe end
+Early seizures, major developmental impairment, and continued spike-wave activity in sleep. These children often have transmembrane or linker missense variants. Outcome is poorer and the disability persists.
+### Landau-Kleffner syndrome
+Language regression between three and seven years in a previously normal child, with the electroencephalogram abnormality often far more dramatic than the clinical seizures, which may be absent. The regression tends to fluctuate, mirroring the sleep electroencephalogram.
+## X
+### Sum 1: a child with a null variant and a mildly affected parent
+Autosomal dominant with 1 in 2 transmission, but variable expression and incomplete penetrance mean that a child may be more or less affected than the parent.
+### Sum 2: a new transmembrane missense variant in a severely affected child
+Usually new. Test both parents; if negative, quote a low recurrence risk of around 1 per cent for gonadal mosaicism.
+### Sum 3: a parent asks whether their next child will be affected and how badly
+Transmission risk is 1 in 2, but severity cannot be predicted within a family. The genotype rule separates groups of variants, not individuals in one family.
+### Sum 4: a 16p13 deletion found on array
+Check whether a parent carries it, as inherited deletions with mild phenotypes are described.
+## D
+| Condition | How it differs |
+| Acquired deafness | Audiometry settles it; always do it first |
+| Autistic regression | No sleep electroencephalogram abnormality |
+| FOXP2 speech disorder | Apraxia without epilepsy or sleep spikes |
+| 16p11.2 deletion | Speech delay with a characteristic array result |
+| Self-limited epilepsy with centrotemporal spikes | Normal language; spikes not continuous in sleep |
+| CNKSR2 disease | X-linked, boys, very similar picture |
+| <a href="#ref-angelman-syndrome">Angelman syndrome</a> | Absent speech from the start, ataxia, happy affect |
+| Autoimmune encephalitis | Subacute, with other neurological and psychiatric features |
+## N
+Seizures usually stop by the teenage years in most forms. Language and learning difficulties frequently persist, and adults may have residual reading and expressive problems even when the epilepsy is long gone. A minority have lifelong severe disability. Mental illness is now a recognised part of the null-variant picture. In 235 people in the global registry, null variants were linked to a broad range of mental disorders, including schizophrenia, starting in childhood or adolescence. Where a person had both epilepsy and mental disorder, the mental disorder began after the epilepsy had stopped in 68 per cent. Ask about mental health at every review, and do not discharge at seizure freedom.
+## M
+- Treat the sleep electroencephalogram abnormality, not just the visible seizures: corticosteroids, sulthiame and clobazam are the usual options.
+- Avoid carbamazepine where it worsens the electroencephalogram or the language.
+- Intensive speech and language therapy, with signing or other augmentative communication during the regression.
+- A written school plan, with attention to listening environment and reading support.
+- Repeat the sleep electroencephalogram to judge treatment, since clinical change lags behind.
+- Memantine and L-serine remain research treatments, chosen by the functional effect of the variant. L-serine helped all four people with null variants and mental disorder in one report, without a control group.
+- Review behaviour, attention and mood at each visit.
+## G
+- Ask for the overnight recording. Without it you cannot make this diagnosis.
+- Explain that the electroencephalogram abnormality can be far worse than the seizures, which is counterintuitive for families.
+- Use the variant position to frame prognosis in general terms while being clear that it does not predict an individual precisely.
+- Set expectations on language: improvement is possible but often incomplete.
+- Offer parental testing, since mildly affected parents are common.
+## P
+- Prenatal diagnosis is possible once a familial variant is known.
+- Counsel that severity cannot be predicted, which makes prenatal decisions difficult for families at the mild end.
+- Preimplantation genetic testing may be offered where the family variant is at the severe end.
+## Q
+? Which investigation is essential and most often omitted?
+= An overnight or sleep electroencephalogram.
+? Which variants cause the severe phenotype?
+= Missense variants in the transmembrane and linker domains, usually gain of function.
+? What do null variants and binding-domain missense variants do?
+= Cause loss of function and a milder phenotype.
+? Which drug may worsen the picture?
+= Carbamazepine.
+? What must be excluded in a child who seems not to understand speech?
+= Deafness, by formal audiometry.
+? Roughly what yield does GRIN2A have in Landau-Kleffner and related syndromes?
+= About 10 to 20 per cent.
+## W
+- Do not accept a normal awake electroencephalogram as sufficient.
+- Do not assume regression of language means autism.
+- Do not promise full language recovery.
+- Do not forget the array alongside the panel.
+- Do not stop speech therapy when the seizures stop.
+## S
+Afasic. Epilepsy Action. Young Epilepsy. Contact. Unique.
+## R
+- [Strehlow 2019: genotype and functional consequence predict phenotype](https://doi.org/10.1093/brain/awy304)
+- [Strehlow 2024: GRIN2A-related disorders, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK385627/)
+- [Lemke 2026: null variants and early mental illness](https://doi.org/10.1038/s41380-025-03279-4)
+- [Korinek 2024: GRIN1, GRIN2A and GRIN2B variants and receptor function](https://doi.org/10.33549/physiolres.935346)
+- [Liu 2021: GRIN2A variants in idiopathic generalised epilepsies](https://doi.org/10.3389/fnmol.2021.720984)
+@pcdh19-epilepsy
+## K
+- The inheritance looks impossible until you understand it: girls are affected, boys who carry it are usually well, and the variant comes down the father’s side.
+- The mechanism is cellular interference. A mixture of cells with and without protocadherin-19 disrupts networks; a uniform population, as in a hemizygous boy, does not.
+- Seizures come in clusters over a few days, often with fever, with long gaps of weeks or months between clusters.
+- A fearful or screaming quality to the seizures is characteristic and is often what the parents describe first.
+- Onset is usually in the first year, around ten months, and nearly always before three.
+- Learning disability affects the majority. Autism and difficulty with planning and self-control each affect about 60 per cent.
+- Carbamazepine is often ineffective or makes things worse. Levetiracetam started early has the most consistent evidence.
+- A mosaic male, from a postzygotic variant, can be affected, which is the exception that proves the mechanism.
+## B
+PCDH19 lies at Xq22 and encodes a non-clustered delta protocadherin, a calcium-dependent adhesion molecule used in neurodevelopment. PCDH19-related epilepsy is among the commoner single-gene epilepsies in girls, with an often-quoted frequency of around 1 in 20,000. It was originally described as epilepsy and mental retardation limited to females, a name now abandoned. Random X inactivation in a heterozygous girl creates brain mosaicism, which is thought to be the basis of the disorder.
+## T
+### Cellular interference
+In a heterozygous female, roughly half the neurones express protocadherin-19 and half do not. Cells that cannot recognise each other properly fail to sort into the right networks. A hemizygous male has a uniform population of cells lacking the protein and therefore no interference, which is why he is usually well. A male with a postzygotic variant has two populations and is affected, exactly as a heterozygous female is.
+### What the inheritance looks like in a pedigree
+| Who carries it | What happens |
+| A heterozygous mother | Half of daughters affected, half of sons are well carriers |
+| A hemizygous father | All daughters inherit and are affected, no sons inherit |
+| A mosaic male | Affected himself |
+| A new variant | About half of cases |
+### Allopregnanolone and ganaxolone
+Reduced allopregnanolone has been described in this condition, which provided a rationale for ganaxolone, a synthetic analogue, and this has been studied in trials. A systematic review of 27 studies found levetiracetam, especially when started early, showed the most consistent seizure reduction, followed by clobazam and potassium bromide, with topiramate and stiripentol showing potential in isolated reports; carbamazepine was often ineffective or worsened seizures, and results with corticosteroids and ganaxolone varied. The only placebo-controlled ganaxolone trial was tiny (21 girls): seizures fell by a median of 61.5 per cent against 24 per cent on placebo, which was not statistically significant. Vagus nerve stimulation, the ketogenic diet and temporal lobectomy reduced seizures in some cases but lacked standardised evidence.
+## H
+- The pattern of clusters: how many seizures in a day, over how many days, and how long between clusters.
+- Fever at the start of a cluster, and how quickly the temperature rises.
+- The quality of the seizures: fear, screaming, staring, a frightened look before the event.
+- Age at the first cluster, and development before and after.
+- Behaviour, attention, autistic features, obsessional traits.
+- Family history asked carefully: well men with affected daughters, and sisters or aunts with childhood epilepsy.
+- Current medicines and any that made things worse.
+## E
+| Look for | How, and what it means |
+| General examination | Usually entirely normal |
+| Development | Formal assessment; range from normal to severe disability |
+| Behaviour | Autistic features, rigidity, anxiety |
+| Growth and head size | Normal, which helps exclude other causes |
+| Neurological examination | Normal between clusters |
+| During a cluster | Focal seizures with affective features and impaired awareness |
+## I
+- R27 for the paediatric epilepsy panel including copy number analysis, since deletions of PCDH19 occur.
+- Electroencephalogram during or close to a cluster, as it is often normal between.
+- MRI of the brain, which is usually normal.
+- Consider testing the father if the mother is negative, because transmission comes through unaffected carrier men.
+- Where a boy is affected, consider mosaicism and request appropriate testing, which may need deep sequencing of more than one tissue.
+- Developmental and behavioural assessment as part of the diagnostic work.
+## V
+### The pattern over time
+Onset is typically around ten months. Clusters recur every few weeks or months through early childhood, then become less frequent, and seizures commonly ease during the teenage years. Learning disability, usually quoted in two thirds to three quarters, ranges from mild to severe. In a survey of 112 people, 94 per cent had seizures in clusters, about 60 per cent had autism, 21 per cent met criteria for obsessive-compulsive disorder, and seizures had stopped in 28 per cent, at an average age of 17.5 years. Eighteen per cent had delay before the first seizure. Psychiatric problems, including psychosis and marked behavioural disturbance, may emerge in adolescence and adult life and are a real concern for families who had been told the seizures would improve.
+### Status epilepticus
+Clusters can evolve into status epilepticus, and this is a recognised cause of hospital admission. Families need a rescue plan that they can start at home.
+## X
+### Sum 1: a girl with an affected sister and a well father
+The father is likely to be a hemizygous carrier. All of his daughters inherit it and are expected to be affected; none of his sons inherit it.
+### Sum 2: a heterozygous mother
+Each daughter has a 1 in 2 chance of inheriting and being affected; each son has a 1 in 2 chance of being a well carrier.
+### Sum 3: a girl with a new variant, both parents negative
+About half of cases are new. Quote a low recurrence risk for gonadal mosaicism, and offer prenatal testing on that basis.
+### Sum 4: an affected girl asks about her own future children
+Each child has a 1 in 2 chance of inheriting. Daughters who inherit are expected to be affected; sons who inherit are expected to be well.
+### Sum 5: a male fetus found to carry the variant
+This is the hardest conversation in this condition. The expectation is that he will be unaffected, and that he will pass it to all of his daughters.
+## D
+| Condition | How it differs |
+| <a href="#ref-dravet-syndrome">Dravet syndrome</a> | Longer seizures, more status, SCN1A, worse outcome |
+| Febrile seizures | Single seizures, not clusters, normal development |
+| CDKL5 disorder | Earlier onset, spasms, more severe from the start |
+| Encephalitis | Acute illness with fever, abnormal spinal fluid |
+| Autoimmune epilepsy | Subacute, antibodies, different course |
+| <a href="#ref-tuberous-sclerosis">Tuberous sclerosis</a> | Skin signs, tubers on MRI |
+| SCN1A febrile seizures plus | Family pattern of febrile seizures continuing beyond six |
+## N
+Seizures are the dominant problem in early childhood and become less so in adolescence. Development varies widely. The later years bring behavioural and psychiatric issues to the front, and support for these should be in place before they appear. Many adults have a mild to moderate learning disability with continuing support needs; a minority function independently.
+## M
+- A rescue plan with a buccal or rectal benzodiazepine for clusters, held at home and at school.
+- Treat fever early and vigorously at the start of a cluster.
+- Levetiracetam early, with clobazam or potassium bromide as alternatives. In two cohorts, 13 of 17 and 26 of 62 were seizure-free for over 12 months on levetiracetam.
+- Avoid carbamazepine where it has worsened seizures.
+- Consider corticosteroids for clusters in selected cases, and explain that ganaxolone is unproven here.
+- Early involvement of developmental paediatrics and, later, of mental health services.
+- Education plan with recognition that clusters cause repeated absence from school.
+## G
+- Draw the pedigree before you explain anything. The father’s side is where the answer usually lies.
+- Explain cellular interference in plain words: a mixture causes trouble, a uniform population does not.
+- Prepare families for the adolescent psychiatric risk at a calm moment, not during a crisis.
+- Offer testing to the father and to his daughters and sisters.
+- Make sure the rescue plan is written, shared, and reviewed.
+## P
+- Prenatal testing is available once the familial variant is known.
+- Counsel carefully before testing a male fetus: a male carrier is expected to be well, and families may not expect that answer.
+- Preimplantation genetic testing is an option and sex selection questions arise; discuss these early and with the regulatory position explained.
+- Severity in an affected female fetus cannot be predicted.
+## Q
+? Why are hemizygous males usually unaffected?
+= They have a uniform cell population, so there is no cellular interference.
+? What is the characteristic seizure pattern?
+= Clusters over days, often with fever, with long gaps between clusters.
+? Which drug has the most consistent evidence for seizure reduction?
+= Levetiracetam, especially when started early.
+? Which drug is often ineffective or makes seizures worse?
+= Carbamazepine.
+? A well man has two affected daughters and two well sons. What is his status?
+= A hemizygous carrier who transmits to all daughters and no sons.
+? Which male can be affected?
+= A male with a postzygotic mosaic variant.
+## W
+- Do not exclude the diagnosis because the mother is negative.
+- Do not treat a cluster as a single seizure.
+- Do not assume a male carrier will be affected.
+- Do not overlook the mental health needs in adolescence.
+- Do not forget copy number analysis alongside sequencing.
+## S
+PCDH19 Alliance. Epilepsy Action. Young Epilepsy. Contact. Unique.
+## R
+- [Samanta 2020: PCDH19-related epilepsy syndrome, a clinical review](https://doi.org/10.1016/j.pediatrneurol.2019.10.009)
+- [Tobiasz 2025: managing PCDH19-related epilepsy, systematic review](https://doi.org/10.1016/j.seizure.2025.08.030)
+- [Kolc 2020: 112 people assessed with standard tools](https://doi.org/10.1038/s41398-020-0803-0)
+- [Sadleir 2020: levetiracetam in two cohorts](https://doi.org/10.1016/j.ejpn.2019.12.020)
+- [Sullivan 2023: ganaxolone trial](https://doi.org/10.1016/j.eplepsyres.2023.107112)
+- [Trivisano and Specchio 2019: PCDH19 in refractory status epilepticus](https://doi.org/10.1016/j.yebeh.2019.106539)
+@other-choreas
+## K
+- A Huntington test that comes back normal is the beginning of the work, not the end of it.
+- About 1 per cent of people with a Huntington-like picture have no HTT expansion, and higher figures are quoted from some clinics. C9orf72 is the commonest genetic cause found in the UK, but it still explains only about 2 per cent of them.
+- Most Huntington-like illness with a negative HTT test never gets a genetic diagnosis. Say so before testing.
+- Before chasing rare genes, exclude the treatable and acquired causes: drugs, thyroid disease, lupus, high glucose, pregnancy, polycythaemia, and Wilson disease.
+- Ancestry matters. Huntington disease-like 2, caused by a JPH3 repeat, is essentially confined to people of African ancestry.
+- Absent reflexes with chorea and biting of the tongue or lips points to the neuroacanthocytoses: VPS13A or XK.
+- Chorea that begins in childhood with normal or near-normal thinking suggests ADCY5, PDE10A or NKX2-1.
+- NKX2-1 is the one to remember, because it links chorea with thyroid and lung disease, and levodopa may help.
+- McLeod syndrome from XK has transfusion implications, so flag it to haematology before any surgery.
+## B
+Chorea means brief, irregular, flowing movements that move from one body part to another and that the person may disguise as purposeful. The genetic causes are expanding steadily as sequencing widens, and the list now includes repeat expansions, recessive storage and transport disorders, and dominant channel and enzyme disorders. In children, acquired causes still dominate and Sydenham chorea remains important worldwide. In adults, Huntington disease accounts for the large majority, and the remainder are the subject of this chapter.
+## T
+### The anatomy
+Chorea arises from reduced output of the indirect basal ganglia pathway, releasing unwanted movement. Striatal medium spiny neurones are the usual casualty, whether through an expanded repeat, a membrane protein defect, or inflammation.
+### The main genetic causes beyond HTT
+| Gene and condition | Pointers |
+| C9orf72 expansion | Behavioural change, psychiatric features, motor neurone signs |
+| JPH3, Huntington disease-like 2 | African ancestry, striatal atrophy, very like Huntington disease |
+| TBP, spinocerebellar ataxia 17 | Ataxia with chorea, dementia, psychiatric features |
+| VPS13A, chorea-acanthocytosis | Tongue and lip biting, absent reflexes, high creatine kinase |
+| XK, McLeod syndrome | X-linked, men, cardiomyopathy, transfusion implications |
+| NKX2-1 | Childhood onset, hypothyroidism, lung disease |
+| ADCY5 | Childhood onset, worse in drowsiness, caffeine may help |
+| PDE10A | Childhood onset, often with normal cognition |
+| FTL, neuroferritinopathy | Adult onset, low ferritin, iron on MRI |
+### Why ancestry and the examination still beat the panel
+A panel will find what is on it. The examination tells you which panel to send and how to interpret a variant of uncertain significance. Reflexes, the tongue, the eye movements and the blood film do more work here than almost anywhere else in neurology.
+## H
+- Age at onset and the first thing noticed, which is often by someone else.
+- Drugs, including neuroleptics, antiemetics, levodopa, stimulants, oral contraceptives and recreational drugs.
+- Pregnancy now or in the past, since chorea gravidarum occurs.
+- Weight, thyroid symptoms, breathlessness, recurrent chest infections.
+- Biting of the tongue, lips or cheeks, and difficulty eating.
+- Psychiatric and behavioural change, and cognitive change.
+- Seizures, which occur in several of these conditions.
+- Ancestry, and a three-generation family history with ages and causes of death.
+## E
+| Look for | How, and what it means |
+| Feeding | Watch the person eat; tongue protrusion that pushes food out suggests VPS13A |
+| Mouth | Scars or ulcers from biting the tongue, lips or cheek |
+| Reflexes | Absent or reduced reflexes suggest a neuroacanthocytosis |
+| Muscle bulk | Wasting with high creatine kinase in VPS13A and XK disease |
+| Eye movements | Slow saccades in Huntington disease and spinocerebellar ataxia 17 |
+| Thyroid | Goitre or signs of hypothyroidism point to NKX2-1 |
+| Chest | Crackles or breathlessness in NKX2-1 lung disease |
+| Heart | Murmur or signs of cardiomyopathy in McLeod syndrome |
+| Cognition and mood | Formal assessment; frontal features in C9orf72 |
+## I
+- Reversible causes first: glucose, thyroid function, full blood count for polycythaemia, lupus and antiphospholipid antibodies, copper studies and caeruloplasmin, pregnancy test, and a careful drug review.
+- HTT testing through R68 before anything else, with the Huntington protocol followed if the person is at risk rather than symptomatic.
+- Then R56 (adult onset) or R57 (childhood onset). Check with the laboratory which repeat expansions are included, naming C9orf72, TBP and JPH3 on the form.
+- A fresh blood film for acanthocytes, looked at properly rather than as an afterthought, and creatine kinase.
+- Kell blood group phenotyping where McLeod syndrome is suspected.
+- MRI of the brain, looking for caudate atrophy and for iron deposition.
+- Echocardiogram in McLeod syndrome, and thyroid function and chest imaging in NKX2-1 disease.
+## V
+### Adult onset
+C9orf72 disease brings behavioural change, psychiatric symptoms and often a family history of dementia or motor neurone disease. Huntington disease-like 2 follows a course very like Huntington disease, with chorea, dystonia, psychiatric features and dementia over ten to twenty years. Neuroferritinopathy presents in adult life with a focal, often asymmetrical chorea and a characteristically low serum ferritin.
+### The neuroacanthocytoses
+Chorea-acanthocytosis from VPS13A typically begins in the twenties or thirties, with orofacial dyskinesia, tongue and lip biting, dysphagia, seizures, neuropathy and a raised creatine kinase, and death commonly in the fifth to seventh decade. McLeod syndrome from XK affects men, with chorea, neuropathy, raised creatine kinase, cardiomyopathy and a characteristic red cell phenotype.
+### Childhood onset
+ADCY5 disease causes bouts of chorea and dystonia, often worse on waking or falling asleep, with normal or near-normal cognition; in a retrospective study of 30 people, 87 per cent reported clear improvement with caffeine and three got worse. NKX2-1 disease, previously called benign hereditary chorea, causes a non-progressive chorea from infancy together with congenital hypothyroidism and interstitial lung disease in some, and levodopa may help.
+## X
+### Sum 1: HTT testing negative in a typical Huntington pedigree
+First confirm the diagnosis in the affected relative, as a wrong family diagnosis or a sample from an unaffected person is possible. Then set expectations: in a UK series of 285 people a genetic cause was found in 8, and in a later series of 514 the C9orf72 expansion was found in 10. Expansion testing for JPH3 and TBP will not be captured by a standard panel and needs to be requested.
+### Sum 2: a dominant adult-onset condition
+1 in 2 for each child, with the Huntington predictive testing protocol used because onset is in adult life.
+### Sum 3: VPS13A confirmed
+Autosomal recessive: 1 in 4 for siblings. Carrier testing for the partner, and prenatal diagnosis, are available.
+### Sum 4: McLeod syndrome in a man
+X-linked. His daughters are obligate carriers; his sons are unaffected. Carrier women may have acanthocytes and mild signs.
+### Sum 5: NKX2-1 in a child
+Dominant, 1 in 2, with variable expression. Check thyroid function and lungs in every relative who carries it, since the three features do not always travel together.
+### Sum 6: a young adult at risk asks for predictive testing
+Follow the Huntington predictive protocol, whatever the gene, when the condition is adult-onset and untreatable.
+## D
+| Condition | How it differs |
+| <a href="#ref-huntington-disease">Huntington disease</a> | HTT expansion; the diagnosis to exclude first |
+| <a href="#ref-wilson-disease">Wilson disease</a> | Treatable; copper, caeruloplasmin, slit lamp, liver |
+| Sydenham chorea | Recent streptococcal infection, children, usually resolves |
+| Drug-induced chorea | Neuroleptics, antiemetics, levodopa; review every medicine |
+| Lupus and antiphospholipid syndrome | Antibodies, other organ involvement |
+| Hyperglycaemia or hyperthyroidism | Metabolic, reversible, often hemichorea |
+| Vascular hemichorea | Sudden onset, one side, infarct on imaging |
+| Polycythaemia | Full blood count; chorea resolves with treatment |
+| <a href="#ref-spinocerebellar-ataxias">Spinocerebellar ataxia 17</a> | Ataxia prominent; TBP repeat |
+## N
+Course depends entirely on the diagnosis. NKX2-1 chorea is non-progressive and compatible with normal life and normal thinking. ADCY5 disease fluctuates but does not usually cause dementia. VPS13A and XK disease are progressive, with increasing dysphagia, weight loss, seizures and, in McLeod syndrome, cardiac disease. Huntington disease-like 2 and C9orf72 disease progress like Huntington disease. Establishing which of these you are dealing with is the single most useful thing you can do for the family.
+## M
+- Treat the cause where there is one: thyroid replacement, glucose control, stopping the offending drug, chelation in Wilson disease.
+- Tetrabenazine for disabling chorea, watching for depression; other dopamine-depleting agents are alternatives.
+- Caffeine is a reasonable first choice in ADCY5 disease, and levodopa may help in NKX2-1 disease.
+- Speech and swallowing assessment, with attention to weight and choking risk.
+- Dental and oral protection where tongue and lip biting occur.
+- Cardiac surveillance in McLeod syndrome, with haematology advice on autologous blood storage before planned surgery.
+- Thyroid and respiratory follow-up in NKX2-1 disease.
+- Psychiatric and cognitive support, and planning for care as needs change.
+## G
+- Do the simple blood tests and the drug review before the expensive sequencing.
+- Ask about ancestry and record it, since it changes which expansion to test.
+- Make sure repeat expansion testing is requested explicitly, since panels and exomes miss expansions.
+- Use the predictive testing protocol for every adult-onset untreatable cause, not only for Huntington disease.
+- Warn families that a negative Huntington test does not mean a negative risk to relatives until a cause is found.
+- Flag McLeod syndrome to haematology and to the surgical team in writing.
+## P
+- Prenatal testing and preimplantation genetic testing are available where the gene and variant are known.
+- Chorea gravidarum can occur, and a woman with a known cause should be reviewed before pregnancy.
+- For adult-onset conditions, discuss the implications of testing a fetus for a condition that will not appear for decades.
+- For recessive conditions, offer carrier testing to the partner before pregnancy.
+## Q
+? What proportion of Huntington-like cases have no HTT expansion, and which gene is commonest in the United Kingdom?
+= About 1 per cent; C9orf72, found in about 2 per cent of those tested.
+? Which clinical sign points strongly to a neuroacanthocytosis?
+= Tongue protrusion that pushes food out, with tongue or lip biting and absent reflexes.
+? Which chorea gene is linked to thyroid and lung disease?
+= NKX2-1.
+? Which condition should be flagged to haematology before surgery?
+= McLeod syndrome, because of the red cell phenotype.
+? Which treatable diagnosis must never be missed in a young person with chorea?
+= Wilson disease.
+? Why will a standard gene panel miss some of these?
+= Repeat expansions are not reliably detected and must be requested separately.
+## W
+- Do not stop after a negative Huntington test.
+- Do not forget the drug history.
+- Do not order the acanthocyte film on an old sample.
+- Do not use a panel alone when an expansion is possible.
+- Do not test an asymptomatic relative without the predictive protocol.
+## S
+Huntington’s Disease Association. Advocacy for Neuroacanthocytosis Patients. Ataxia UK. Contact. Unique.
+## R
+- [Hensman Moss 2014: C9orf72 in Huntington-like illness](https://doi.org/10.1212/WNL.0000000000000061)
+- [Wild 2008: 285 people with a negative HTT test](https://doi.org/10.1002/mds.21915)
+- [Méneret 2022: caffeine in ADCY5 disease](https://doi.org/10.1002/mds.29006)
+- [Burgunder 2022: chorea, an update on genetics](https://doi.org/10.1159/000526237)
+- [Cincotta and Walker 2023: diagnostic uncertainties in chorea](https://doi.org/10.1055/s-0043-1763506)
+- [Stimming and Bega 2022: chorea](https://doi.org/10.1212/CON.0000000000001169)
+- [Anderson 2025: Huntington disease-like 2, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1529/)
+- [Baizabal-Carvallo and Cardoso 2020: chorea in children](https://doi.org/10.1007/s00702-020-02238-3)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

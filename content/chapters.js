@@ -4394,12 +4394,12 @@ P Fetal MRI in the third trimester shows some. Heart review before pregnancy.
 S Epilepsy Action, Contact.
 
 @cerebellar-malformations
-B Patterns matter: Dandy-Walker (large cyst, raised vermis), vermis underdevelopment, one-sided cerebellum (usually bleed), pontocerebellar hypoplasia (TSEN54, RARS2, EXOSC3) and rhombencephalosynapsis.
+B Patterns matter: Dandy-Walker (inferior vermis small, wide tegmentovermian angle, displaced tela choroidea; posterior fossa size and torcular position are no longer criteria), vermis underdevelopment, one-sided cerebellum (usually bleed), pontocerebellar hypoplasia (TSEN54, RARS2, EXOSC3) and rhombencephalosynapsis.
 H Tone, breathing, seizures, swallowing, sight, prematurity, infection, drugs. • Related parents.
 E Head size, eye movements, tongue, digits, liver, kidneys, movements (chorea in TSEN54), muscle weakness (EXOSC3).
 I MRI with expert review. • Array. • R84. • Transferrin isoforms (PMM2). • CK. • Eye, kidney and liver tests.
 D Joubert syndrome, trisomy 13 and 18, PMM2-CDG, dystroglycan disease, CASK (girls with small head), OPHN1, CMV, and isolated large cisterna magna (harmless).
-N Dandy-Walker: about half or more have near normal learning if isolated; worse with other anomalies. Pontocerebellar hypoplasia: most die in childhood. One-sided: often good.
+N Dandy-Walker: about half or more have near normal learning if isolated; worse with other anomalies. Pontocerebellar hypoplasia: most die in childhood. One-sided: often good. Rhombencephalosynapsis: about two thirds have normal cognition and most have little or no motor impairment.
 M Shunt if hydrocephalus. • Movement, feeding, breathing and vision support.
 G Isolated Dandy-Walker: about 1 to 5%. TSEN54 and other recessive: 1 in 4. CASK: usually new. Bleed: COL4A1 or platelet antibodies.
 P Vermis cannot be judged before about 22 to 24 weeks. Offer MRI, array and sequencing.
@@ -4423,7 +4423,7 @@ H Seizures on days 2 to 8, stiffening on one side, pauses in breathing. • Fami
 E Between seizures: normal (mild) or floppy with poor visual contact (severe).
 I Glucose, calcium, infection tests. • EEG: burst suppression in severe disease. • MRI usually normal. • R14.
 D Vitamin B6-dependent epilepsy, hypoxic injury, SCN2A, STXBP1, metabolic disease, stroke, hyperekplexia (GLRA1).
-N Mild: seizures end by 6 to 12 months; 10 to 15% or more have later seizures; normal learning. Severe: seizures ease by about 3 to 4 but severe disability remains. Gain-of-function variants: jerks or later delay without newborn seizures.
+N Mild: seizures end by 6 to 12 months; 10 to 15% or more have later seizures; normal learning. Severe: seizures ease by about 3 to 4 and most adults are seizure-free, but severe disability, limited walking and limited speech remain. Gain-of-function variants: jerks or later delay without newborn seizures.
 M Carbamazepine or phenytoin early. • Pyridoxine trial until genetic result. • Development, vision and feeding support.
 G Familial: 1 in 2, about 80 to 90% penetrance. Severe: new, with parental mosaicism known, so quote 1 to 2% or more until tested.
 P Prenatal testing after an affected child with severe disease. Watch newborns for a week in familial disease.
@@ -4433,7 +4433,7 @@ S KCNQ2 Cure Alliance, Epilepsy Action.
 B CACNA1A makes a calcium channel at nerve endings. Loss causes episodic ataxia type 2; gain causes familial hemiplegic migraine type 1 or severe epilepsy; CAG expansion of 20 to 33 causes SCA6.
 H Attacks: length (hours), triggers (stress, exercise, heat), headache, weakness on one side, coma after minor injury. • Seizures, delay, squint.
 E Between attacks: nystagmus (often downbeat), gait, limb coordination, eye movements.
-I R66, R54 or R55 by picture; check SCA6 repeat separately. • MRI: vermis shrinkage. • EEG in children.
+I R66, R54 or R55 by picture; check SCA6 repeat separately. • MRI: vermis shrinkage, but normal in infancy (atrophy seen in about two thirds of scans after age two). • EEG in children.
 D KCNA1 (brief attacks, twitching), GLUT1 deficiency, ATP1A2 and SCN1A migraine, SLC1A3, PDH deficiency, mitochondrial disease, stroke and vestibular migraine.
 N Episodic ataxia: childhood onset, attacks fade but slow ataxia may develop. SCA6: onset about 50, slow, normal life span.
 M Acetazolamide or 4-aminopyridine. • Avoid triptans in hemiplegic migraine by advice. • Head injury plan. • Therapy and school support.
@@ -4448,7 +4448,7 @@ E Wood lamp, head size, eyes, tone, genitals (ARX), face, development.
 I EEG the same or next day, including sleep. • MRI. • R28, R14 or R27; R228. • Glucose, lactate, amino acids, biotinidase, B6 trial if no cause.
 D Colic, reflux, startle, benign sleep jerks, benign infant shudders, other seizures.
 N Delay over 1 to 2 months worsens learning. About 70 to 80% have lasting disability; those with no cause and fast treatment do best.
-M High-dose prednisolone with vigabatrin. • Vigabatrin alone first in tuberous sclerosis. • Repeat EEG at 14 days. • Infection, blood pressure and visual field risks explained. • Surgery if focal; ketogenic diet.
+M NICE: speak to tertiary neurology within 24 hours; high-dose oral prednisolone with vigabatrin first-line, unless the risk of steroid side effects is high (then vigabatrin alone). • Vigabatrin alone first in tuberous sclerosis. • Repeat EEG at 14 days. • Infection, blood pressure and visual field risks explained. • Surgery if focal; ketogenic diet.
 G Unexplained: about 1 to 5%. New dominant: about 1%. CDKL5: usually new. ARX: carrier mother, sons 1 in 2. Tuberous sclerosis: see chapter.
 P Test for the known cause. In at-risk tuberous sclerosis babies, start EEG checks in the first weeks.
 S UK Infantile Spasms Trust, Young Epilepsy.
@@ -4466,12 +4466,12 @@ P Diet in pregnancy needs a specialist team. Test at-risk newborns, as early die
 S Matthew’s Friends, Glut1 UK groups.
 
 @grin2a-disorders
-B GRIN2A makes the GluN2A part of the NMDA receptor. Variants are found in about 10 to 20% of Landau-Kleffner and related syndromes. Null variants usually give milder disease than some missense ones.
+B GRIN2A makes the GluN2A part of the NMDA receptor. Variants are found in about 10 to 20% of Landau-Kleffner and related syndromes. Null variants and missense in the amino terminal or binding domains cause loss of function and milder disease; missense in the transmembrane and linker domains cause gain of function and severe disease.
 H Speech clarity, loss of understanding of words at 3 to 7, night seizures of face and throat, school, behaviour. • Family epilepsy or speech therapy.
 E Mouth movement, hearing, language, coordination.
 I Overnight EEG: spikes in slow-wave sleep. • Hearing test. • MRI. • R27. • Array (16p13 deletion).
 D Hearing loss, autism regression, FOXP2 speech disorder, 16p11.2 deletion, self-limiting Rolandic epilepsy, CNKSR2 (boys).
-N Seizures usually end by the teens. Speech and learning problems last in many. A few have severe early disability. Raised mental illness risk is suggested.
+N Seizures usually end by the teens. Speech and learning problems last in many. A few have severe early disability. Null variants are linked to early mental illness, including schizophrenia, often after the seizures have stopped.
 M Treat sleep spikes: steroids, sulthiame, clobazam. • Avoid carbamazepine if it worsens the EEG. • Speech therapy and signs. • School plan. • Memantine and serine are used only in studies.
 G Autosomal dominant, 1 in 2, wide variation and incomplete penetrance. Missense in key domains: often new.
 P Severity cannot be predicted.
@@ -4484,16 +4484,16 @@ E Usually normal. Learning, autism features.
 I R27 with copy number. • EEG in clusters. • MRI normal.
 D Dravet syndrome (longer seizures), febrile seizures, encephalitis, autoimmune epilepsy, CDKL5 disorder.
 N Onset about 10 months. Learning disability in about two thirds to three quarters, from mild to severe. Seizures ease after 10 to 12. Psychosis and behaviour problems may appear in adolescence.
-M Rescue plan with benzodiazepine; early treatment of fever. • Clobazam, bromide or levetiracetam. • Steroids for clusters in some. • Mental health support.
+M Rescue plan with benzodiazepine; early treatment of fever. • Levetiracetam early has the most consistent evidence, then clobazam or bromide; carbamazepine is often ineffective or worsens seizures. • Steroids for clusters in some. • Mental health support.
 G X-linked with male sparing. Father carries: all daughters inherit it, no sons. Mother: 1 in 2 daughters affected, 1 in 2 sons well carriers. About half new. Penetrance in females about 90%.
 P Counsel carefully: a male fetus with the variant is expected to be well.
 S PCDH19 Alliance, Epilepsy Action.
 
 @other-choreas
-B About 3 to 7% of people with a Huntington-like picture test negative for HTT. C9orf72 is the commonest replacement diagnosis in the UK. Others: SCA17, HDL2 (JPH3, African ancestry), VPS13A, XK, NKX2-1, ADCY5, PDE10A and FTL.
+B About 1% of people with a Huntington-like picture test negative for HTT (higher figures are quoted from some clinics). C9orf72 is the commonest genetic cause then found in the UK, but in only about 2%; most never get a genetic answer. Others: SCA17, HDL2 (JPH3, African ancestry), VPS13A, XK, NKX2-1, ADCY5, PDE10A and FTL.
 H Childhood or adult onset, attacks, lungs, thyroid, seizures, biting, drugs, pregnancy, infection, ancestry.
 E Tongue protrusion with eating, reflexes (lost in acanthocytosis), dystonia, eye movements, cognition, muscle, heart.
-I Glucose, thyroid, lupus antibodies, copper, pregnancy test, drug review. • HTT (R68), then R56 or R57. • Fresh blood film for acanthocytes, CK. • MRI.
+I Glucose, thyroid, lupus antibodies, copper, pregnancy test, drug review. • HTT (R68), then R56 or R57; check with the laboratory that repeat expansions (C9orf72, TBP, JPH3) are included. • Fresh blood film for acanthocytes, CK. • MRI.
 D Drug effects, lupus, Sydenham chorea, high glucose, polycythaemia, vessel disease, Wilson disease.
 N NKX2-1 and ADCY5: start in childhood, normal or near normal thinking. VPS13A: death at 50 to 70 or earlier. Others are like Huntington disease.
 M Treat cause. • Tetrabenazine. • ADCY5: caffeine can help. • McLeod syndrome (XK): store own blood, heart checks. • NKX2-1: levodopa may help; check thyroid and lungs.

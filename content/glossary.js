@@ -708,6 +708,21 @@ deterministic effect = harm that only happens above a threshold dose, and then g
 stochastic effect = harm whose chance rises with dose but which has no threshold, such as cancer.
 milligray; mGy = the unit of absorbed radiation dose used for the fetus.
 aganglionosis = absence of the nerve cells that make the bowel move, as in Hirschsprung disease.
+vermis = the narrow middle strip of the cerebellum that joins its two halves.
+tegmentovermian angle = the angle between the brainstem and the front of the vermis, widened in Dandy-Walker malformation.
+fastigial recess = the small notch in the roof of the fourth chamber of the brain, which loses its sharp point in Dandy-Walker malformation.
+Blake pouch cyst = a pouch below the vermis that pushes it upwards, usually harmless and often mistaken for a worse malformation.
+hypsarrhythmia = the chaotic, very high voltage brain wave pattern seen between infantile spasms.
+burst suppression = a brain wave pattern of short bursts of activity separated by flat periods, seen in severe newborn epilepsy.
+M-current = a slow potassium current that acts as a brake and stops a nerve cell firing repeatedly.
+hypoglycorrhachia = a low glucose level in the fluid around the brain and spinal cord.
+paroxysmal tonic upward gaze = episodes in a baby where the eyes turn and hold upwards, often with a downward beat.
+cortical spreading depression = a slow wave of nerve cell silencing that travels across the brain surface and underlies migraine aura.
+verbal auditory agnosia = inability to make sense of speech sounds despite normal hearing.
+allopregnanolone = a brain steroid that calms nerve cells, reduced in some forms of epilepsy.
+acanthocyte = a red blood cell with spiky projections, seen in some inherited movement disorders.
+orofacial dyskinesia = involuntary movements of the mouth, tongue and face.
+myokymia = fine rippling muscle movement under the skin, seen around the eyes and hands.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
