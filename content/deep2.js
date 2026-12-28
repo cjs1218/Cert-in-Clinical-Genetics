@@ -15280,4 +15280,1198 @@ Headlines Craniofacial Support, Changing Faces, CLAPA, Contact.
 - [Kakadia 2025: a second X inversion](https://doi.org/10.1038/s41431-024-01761-1)
 - [Altunoglu 2025: eight families](https://doi.org/10.5152/TurkArchPediatr.2025.24336)
 - [Assing 2026: a girl who had no skull surgery](https://doi.org/10.1002/mgg3.70216)
+
+@spondylocostal-dysostosis
+## K
+- Many abnormal vertebrae plus abnormal ribs, with a short trunk and normal limbs.
+- Mostly recessive. DLL3 is the most common gene in the classic form.
+- Look at the X-ray first. The pattern of the bones points to the gene.
+- One or two abnormal vertebrae is a different problem: usually low risk, or TBX6.
+- Breathing decides the outlook in the newborn. Spine curves are often mild and stable.
+- Check boys for groin hernia.
+## B
+Rare: a few hundred families. A severe MESP2 form is more common in people from Puerto Rico. A single abnormal vertebra is far more common, at about 1 in 1,000 to 2,000 births.
+## T
+| Gene | Pattern on X-ray |
+| DLL3 | All vertebrae affected; smooth, round “pebbles” in a young child |
+| MESP2 | Chest spine most affected; severe loss gives crab-like ribs |
+| LFNG | Severe shortening of the whole spine |
+| HES7 | Severe, short and uneven vertebrae |
+| TBX6 | Half vertebrae in the lower chest or lumbar spine |
+| RIPPLY2 | Neck and upper chest |
+### Biology
+The embryo forms blocks called somites, one pair every few hours, from head to tail. A clock driven by Notch signals sets the beat. These genes make or read the clock. If it runs badly, the borders form in the wrong places, so vertebrae and ribs fuse or split.
+### TBX6 needs two hits
+One copy is lost, often through a <a href="#ref-16p11-2-deletion-and-duplication">16p11.2 deletion</a>. The other copy is a common weak version. Neither alone is enough.
+## H
+- Breathing help at birth, chest infections.
+- Hernia repair.
+- Back shape: when noticed, any change, pain, leg weakness.
+- Diabetes in the mother before pregnancy.
+- Related parents; same region of origin.
+- Kidney, heart, gut or anal problems in the child.
+- Relatives with a short neck or trunk.
+## E
+| Look at | Find |
+| Sitting height | Short against normal legs; arm span more than height |
+| Neck | Short, low hairline, turns poorly |
+| Chest | Small, stiff, may bulge |
+| Belly | Sticks out, as the trunk is short |
+| Spine | Mild curve; skin marks over the midline |
+| Groin | Hernia |
+| Rest | Thumbs, anus, heart, palate, ears. Findings here point to a syndrome |
+How to check chest movement: put your hands round the lower ribs, thumbs together at the back. Your thumbs should move apart by several centimetres on a deep breath. In severe disease they hardly move.
+## I
+- X-ray of the whole spine and ribs, from front and side.
+- CT with 3D view only if surgery is planned.
+- MRI of the spine for cord problems.
+- R28 microarray, looking at 16p11.2.
+- R104 when the picture fits. Ask that TBX6 is read with its common risk version.
+- Kidney scan and echocardiogram.
+- Lung function from about 5 to 6. Oxygen in sleep.
+- Newborn: blood gas, chest size.
+### Who should have the gene panel?
+A French study tested 73 people with vertebral defects (2018).
+| Group | Answer from the panel |
+| All | 14% |
+| Those who met the X-ray definition | 8 of 10 |
+So the X-ray decides the test. Outside the definition the yield is poor.
+## V
+### TBX6 in congenital scoliosis (2015)
+Of 161 people in China with sporadic disease, 17 (11%) had lost one copy. All 17 had the weak version on the other side. None of 166 controls had lost a copy.
+### Spondylothoracic dysostosis (MESP2)
+| Study | Finding |
+| 27 people, Puerto Rico (2004) | 8 of 18 followed from birth died in 6 months: 44% |
+| 11 adults with no surgery (2024) | Average lung capacity 22% of expected, yet good quality of life |
+The adult study questions the rule that all should have chest-expanding surgery. This form was once called always fatal. That is wrong, and matters for counselling.
+### Names
+“Jarcho-Levin syndrome” has been used for several conditions. Use the X-ray pattern and gene name.
+## X
+### Worked example: 16p11.2 deletion and the spine
+A child has a new 16p11.2 deletion. The weak TBX6 version is found on about 44% of chromosomes in Chinese people, and somewhat fewer in Europeans.
+- Say 1 in 3 people with the deletion have the weak version on the other copy.
+- Say half of these have a visible vertebral defect.
+- Chance = 1/3 × 1/2 = 17%.
+So most people with the deletion have a normal spine. An examination is worthwhile. These shares are examples.
+### Worked example: a sibling
+A child has two DLL3 variants. Both parents carry one.
+- Next child affected: 1 in 4.
+- Well brother or sister is a carrier: 2 in 3.
+- Partner from the general population with a carrier risk of about 1 in 500: child affected = 2/3 × 1/500 × 1/4 = 1 in 3,000.
+### Recurrence
+| Setting | Chance |
+| Proven recessive form | 1 in 4 |
+| Classic X-ray, no gene found | Quote up to 1 in 4 |
+| Single abnormal vertebra | 1 to 2% or less |
+| TBX6 with two hits | Work it out from the parents’ copies |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-vacterl-association">VACTERL</a> | Anus, gullet, kidneys, thumbs |
+| <a href="#ref-alagille-syndrome">Alagille</a> | Butterfly vertebrae, liver, heart |
+| <a href="#ref-klippel-feil-anomaly">Klippel-Feil</a> | Neck only |
+| Goldenhar | Ears and one side of the face |
+| Diabetes in pregnancy | History, missing sacrum |
+| Casamassima-Morton-Nance | Anal and kidney defects; severe |
+| Spondylocarpotarsal (FLNB) | Joined wrist bones, short stature |
+| Congenital muscular disease | Normal vertebrae |
+## N
+- Newborn: small chest can cause distress. Many improve over the first 2 years as the lungs grow.
+- Childhood: short trunk is clear. DLL3 curves are usually mild.
+- Puberty: watch for a faster curve.
+- Adults: back pain, short breath on effort. Severe forms risk high lung pressure and heart strain.
+- Learning is normal. LFNG and HES7 may bring nerve problems.
+## M
+| Need | Plan |
+| Newborn breathing | Oxygen, ventilation where needed |
+| Infections | Vaccines, early antibiotics |
+| Spine | Review every 6 to 12 months in growth |
+| Surgery | Growing rods or fusion for a clear reason; expert unit |
+| Lungs | Yearly tests; sleep study in severe disease |
+| Heart | Echo if lung capacity is low |
+| Hernia | Teach the signs; repair |
+| Anaesthetic | Stiff neck and small chest: plan ahead |
+| Sport | Active life. Take advice on contact sport with neck fusion |
+| Kidneys | Follow if abnormal; TBX6 is linked with kidney defects |
+## G
+- “The backbone is laid down block by block. The timing was off, so some blocks joined or split.”
+- Show the family a drawing of a normal and an affected spine.
+- Explain 1 in 4 when the picture is classic, even with no gene result.
+- For TBX6, avoid the words “dominant” and “recessive”. Say “two changes together”.
+- One three-generation family had a dominant TBX6 variant, so check parents.
+- Do not call the severe form fatal.
+## P
+- Expert scan can show it from about 13 weeks if you look for it.
+- Signs: uneven spine, close or joined ribs, short trunk, small chest.
+- Known variants: CVS, amniocentesis or PGT is more reliable than a scan.
+- First finding on a scan: array, look for other defects, HbA1c, R21 by criteria.
+- Affected mother: lung tests and anaesthetic review before pregnancy. A short trunk leaves little room.
+## Q
+? Which gene is most common in the classic form?
+= DLL3.
+? Which signalling pathway sets the clock?
+= Notch.
+? What two changes cause TBX6 scoliosis?
+= Loss of one copy, with a common weak version on the other.
+? Which form gives crab-like ribs?
+= Spondylothoracic dysostosis, from MESP2.
+? A child has one half vertebra and is well. What risk do you quote?
+= Low, 1 to 2% or less.
+## W
+- Baby with fast breathing or poor colour: neonatal unit.
+- New leg weakness, change in walking or bladder: urgent spinal MRI.
+- Hard, painful lump in the groin: surgery the same day.
+- Morning headache or sleepiness: check carbon dioxide and sleep.
+## S
+Scoliosis Support and Research, Contact, Unique.
+## R
+- [Wu 2015: TBX6 in congenital scoliosis](https://doi.org/10.1056/NEJMoa1406829)
+- [Lefebvre 2018: which test and when](https://doi.org/10.1136/jmedgenet-2017-104939)
+- [Ramirez 2024: adults with no surgery](https://doi.org/10.2106/JBJS.23.00800)
+- [Cornier 2004: survival in 27 people](https://doi.org/10.1002/ajmg.a.30011)
+- [GeneReviews: spondylocostal dysostosis](https://www.ncbi.nlm.nih.gov/books/NBK8828/)
+
+@apert-syndrome
+## K
+- Skull fusion, flat midface and mitten hands. The fused middle fingers with one nail make the diagnosis.
+- Two FGFR2 variants explain almost all: p.Ser252Trp and p.Pro253Arg.
+- Nearly always new, from the father. Risk rises with his age.
+- Recurrence is low for healthy parents, and 1 in 2 for an affected person.
+- Breathing and pressure in the skull harm learning. Look for both.
+- About half have IQ over 70 in an old UK study. Do not assume disability.
+## B
+About 1 in 65,000 to 100,000 births.
+## T
+| Variant | Share, about | More likely |
+| p.Ser252Trp | Two thirds | Cleft palate |
+| p.Pro253Arg | One third | More severe joining of fingers and toes |
+In 70 unrelated people (1996), these were 45 and 25. The link with cleft and hands was shown in the same study.
+### Biology
+The variants sit in the hinge between two parts of the receptor. They make it hold growth factor for longer, and respond to the wrong ones. Bone cells at the seams mature too soon. In the hand, the signal that removes tissue between fingers fails.
+### Selfish selection
+The variants help sperm-forming cells to multiply. Small clones grow in the testes of all men with age. So the variant is found in sperm far more often than chance would allow. The same applies to achondroplasia and Costello syndrome.
+## H
+- Father’s age.
+- Birth: airway help, feeding.
+- Snoring, pauses, sweating at night, restless sleep.
+- Headache, vomiting, change in vision or mood.
+- Hearing, speech.
+- Number of operations; how the hands work for dressing and writing.
+- Sweating, acne in the teens.
+- Schooling and friends.
+## E
+| Look at | Find |
+| Skull | Tall, short, flat at the back; wide soft spot down the middle at birth |
+| Eyes | Prominent, wide-set, down-slanting; squint |
+| Midface | Flat, small nose |
+| Mouth | Narrow high palate with swollen sides; cleft |
+| Hands | Fingers 2 to 4 joined with one nail |
+| Feet | Toes joined |
+| Joints | Shoulders and elbows stiffen with age |
+| Skin | Heavy sweating, bad acne, also on the forearms |
+### Grade the hand
+| Type | Hand |
+| 1 (spade) | Thumb and little finger free |
+| 2 (mitten) | Thumb free or partly joined; little finger joined |
+| 3 (rosebud) | All joined, with a tight mass |
+## I
+- R23. The result covers the two variants; ask for FGFR2 in full if negative and the picture is strong.
+- Skull CT with 3D view, in the craniofacial unit. MRI of the brain: large ventricles, thin corpus callosum.
+- Neck X-ray: C5 to C6 often fuse.
+- Sleep study early and again. Airway examination.
+- Eyes: optic nerve, cornea, squint.
+- Hearing test.
+- Echocardiogram, kidney scan.
+- X-rays of hands and feet.
+## V
+### Learning: 29 people in London (1988)
+| IQ | Share |
+| Over 70 | 48% |
+| 50 to 70 | 31% |
+| 35 to 49 | 14% |
+| Under 35 | 7% |
+Six of seven school leavers with IQ over 70 were in work or training. This was before modern surgery and sleep care, so results now may be better.
+### Life with Apert syndrome (2026)
+Parents of 42 children aged 5 to 16 answered surveys. Hand function was much lower than average, and pain was higher. Mood, anxiety and friendships were close to the average. Better hand function went with better friendships.
+### Airway
+A solid cartilage windpipe is found in some. In a US study of 86 children with syndromes of this kind, 22% had it. A 2026 study found it in 1 of 17 examined, but airway narrowing was common.
+## X
+### Worked example: older father
+A man of 50 asks about this syndrome. Say the birth rate is 1 in 80,000, and rises 5 times at his age.
+- His chance = 5 in 80,000 = 1 in 16,000.
+- Chance that it does not happen: over 99.99%.
+“Five times higher” sounds large, but the risk is still tiny. The figure of 5 is an example.
+### Recurrence
+| Setting | Chance |
+| Healthy parents, one affected child | Under 1% |
+| Affected parent | 1 in 2 |
+| Brothers and sisters who are well | No raised risk |
+### Feature frequencies
+| Feature | How often, about |
+| Coronal suture closed | Nearly all |
+| Cleft palate, any type | 25 to 40% or more |
+| Sleep apnoea | Over half |
+| Hearing loss, mostly glue ear | Over half |
+| Heart defect | About 10% |
+| Kidney or genital defect | About 10% |
+| True hydrocephalus | Under 10% |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-crouzon-syndrome">Crouzon</a> | Normal hands |
+| <a href="#ref-pfeiffer-syndrome">Pfeiffer</a> | Broad thumbs, fingers mostly separate |
+| <a href="#ref-saethre-chotzen-syndrome">Saethre-Chotzen</a> | Mild webbing, low hairline, ptosis |
+| Carpenter syndrome (RAB23) | Extra toes, obesity, recessive |
+| <a href="#ref-greig-cephalopolysyndactyly">Greig</a> | Extra digits, large head |
+| <a href="#ref-craniofrontonasal-syndrome">Craniofrontonasal</a> | Split nails |
+## N
+- Newborn: airway and feeding.
+- First year: skull expansion, first hand surgery.
+- Ages 1 to 5: hand surgery, glue ear, speech, sleep.
+- Ages 6 to 12: midface surgery in many.
+- Teens: jaw surgery, acne, independence.
+- Adults: stiff joints and neck, foot pain, lasting sleep apnoea. Many live and work with support or alone.
+- Life span is near normal with care. Early deaths come from the airway.
+## M
+| Need | Plan |
+| Team | Designated craniofacial unit from birth |
+| Airway | Nasal tube, oxygen, adenoids, tracheostomy in few |
+| Skull | Expansion in the first year; watch pressure for years |
+| Midface | Distraction in childhood or later |
+| Eyes | Drops and gel; tape or stitch lids if they do not close |
+| Hands | Separate border fingers first, from about 4 to 12 months; aim for thumb and pinch |
+| Feet | Shoes, surgery for pain |
+| Neck | X-ray before anaesthetic; care with contact sport |
+| Ears | Hearing tests at least yearly |
+| Teeth | Every 6 months |
+| Acne | Early treatment; isotretinoin with pregnancy prevention |
+| School | Aids for writing; do not judge ability by face |
+| Mind | Psychologist in the team |
+## G
+- “One letter changed in one gene, by chance, in the sperm. Nothing you did caused it.”
+- Tell parents that the chance next time is under 1%. Offer a prenatal test for peace of mind.
+- Teenagers: 1 in 2 for their own children. Explain PGT and prenatal tests at a good moment.
+- Show pictures of hands after surgery.
+- Avoid “deformed” and “abnormal”.
+## P
+- Mitten hands and a tall skull may show from about 20 weeks. Many are found late.
+- R306 is a cell-free DNA test on the mother’s blood. It works well, as the variants are few and not in the mother.
+- Amniocentesis or CVS for an affected parent. PGT is possible.
+- Birth in a unit with an airway team. Large head: discuss how to deliver.
+- Affected mother: sleep apnoea may worsen; anaesthetic review of airway and neck.
+## Q
+? Which two variants explain almost all cases?
+= FGFR2 p.Ser252Trp and p.Pro253Arg.
+? Which one gives more cleft palate?
+= p.Ser252Trp.
+? What hand sign makes the diagnosis?
+= Fingers 2 to 4 joined, with one nail.
+? What is selfish selection?
+= The variant helps sperm-forming cells to multiply, so it builds up with age.
+? What is the recurrence risk for well parents?
+= Under 1%.
+## W
+- Noisy breathing with pauses or blue spells: airway team now.
+- Headache, vomiting, sleepiness or worse sight: urgent pressure check.
+- Red or cloudy eye: same-day eye care. Eye pushed in front of the lids: emergency.
+- Neck pain, or new weak hands or legs: urgent neck imaging.
+## S
+Headlines Craniofacial Support, Changing Faces, Reach, CLAPA.
+## R
+- [Slaney 1996: two variants compared](https://pubmed.ncbi.nlm.nih.gov/8651276/)
+- [Patton 1988: learning in 29 people](https://doi.org/10.1136/jmg.25.3.164)
+- [Brown 2026: quality of life](https://doi.org/10.1016/j.jhsa.2026.02.015)
+- [Goriely 2012: father’s age and selfish selection](https://doi.org/10.1016/j.ajhg.2011.12.017)
+- [GeneReviews: Apert syndrome](https://www.ncbi.nlm.nih.gov/books/NBK541728/)
+
+@crouzon-syndrome
+## K
+- Skull fusion with shallow eye sockets and a small midface. Hands and feet look normal.
+- FGFR2 in most. The skin form, with dark thick patches, is FGFR3 p.Ala391Glu.
+- Fusion can come on after birth. A normal head at birth does not rule it out.
+- Raised skull pressure can be silent. Look at the optic nerves again and again.
+- Examine parents: a mild parent may only have prominent eyes.
+- Most people have normal learning.
+## B
+About 1 in 25,000 to 60,000 births. It is one of the more common forms of syndromic craniosynostosis.
+## T
+| Gene | Notes |
+| FGFR2 | Over 50 variants, mostly in exons 8 and 10. Many change a cysteine, such as p.Cys342Tyr |
+| FGFR3 p.Ala391Glu | Crouzon syndrome with acanthosis nigricans |
+### Biology
+A lost cysteine leaves its partner free. Two receptors then lock together and stay switched on with no signal. The same FGFR2 variant can give Crouzon syndrome in one family and Pfeiffer syndrome in another. So the gene result does not replace a look at the thumbs and toes.
+Skull base seams also close early. This explains the small midface, blocked veins and crowding of the brainstem.
+## H
+- Head shape: when did it change?
+- Headache on waking, vomiting, blurred sight, change in school work.
+- Snoring, mouth breathing, pauses.
+- Eyes: watering, pain, popping forward.
+- Hearing.
+- Dark skin patches, and when they came.
+- Neck pain, choking, weak limbs (Chiari).
+- Old photographs of parents and grandparents.
+## E
+| Look at | Find |
+| Skull | Short, tall or long. It may look normal |
+| Eyes | Prominent, squint, lids do not close |
+| Midface | Small, beaked nose, short upper lip |
+| Bite | Lower teeth in front |
+| Ears | Narrow canals |
+| Hands and feet | Normal to look at |
+| Skin folds | Dark, velvet, thick: neck, armpits, round the mouth |
+How to check prominent eyes: stand behind the seated person, tilt the head back and look down over the brow. Compare how far each cornea sticks out. Then ask them to close the eyes gently, and look for a white gap.
+## I
+- R99. R307 is for the skin form before birth.
+- Skull CT in the craniofacial unit, using low dose methods.
+- MRI: hydrocephalus, Chiari, veins.
+- Optic nerve photographs or OCT, at least yearly in childhood.
+- Pressure monitoring if signs are unclear.
+- Sleep study, hearing test.
+- Neck X-ray: C2 to C3 may fuse.
+- Skin form: look for blocked nose passages at birth.
+## V
+### Pressure is not only about space (2026 review)
+Skull volume is often near normal. Blocked veins, poor fluid flow, sleep apnoea and early closure of the skull base all add to pressure. Early base closure goes with repeat surgery. So a “big enough” skull can still have high pressure.
+### The skin form is severe: 19 people in three units (2021)
+| Procedure | Number across the group |
+| Skull expansion | 23 |
+| Midface or combined surgery | 16 |
+| Brainstem decompression | 11 |
+| Fluid drainage | 29 |
+Oxford was one of the units. Each child had operations, often with shunts. Plan close brain follow-up.
+### Papilloedema and the brain (2020)
+In 107 people with five syndromes, past papilloedema or hydrocephalus went with a thinner cortex. This supports early action, though it does not prove cause.
+### If the usual tests are normal
+| UK study | Answer |
+| Exome or genome in 40 chosen people (2017) | 37.5% |
+| 100,000 Genomes, 114 families (2021) | 30% in all; the standard pipeline found under half of these |
+So ask for a second look at old genome data.
+## X
+| Problem | How often, about |
+| Raised pressure at some time | Half or more if not treated |
+| Hydrocephalus or large ventricles | Up to a quarter |
+| Chiari | Over half on scan in some groups |
+| Conductive hearing loss | Half |
+| Sleep apnoea | A third to a half |
+| Learning disability | Few |
+### Worked example: is the father affected?
+A girl has an FGFR2 variant. About half of cases are new. Her father has slightly prominent eyes. Say this look is found in 80% of affected adults and 5% of others.
+- Half of cases are inherited, and half of those come from the father: 1/2 × 1/2 = 25%.
+- Affected with this look: 0.25 × 0.8 = 0.20.
+- Not affected with this look: 0.75 × 0.05 = 0.0375.
+- Chance = 0.20 ÷ 0.2375 = 84%.
+Test him. The shares are examples.
+### Recurrence
+| Setting | Chance |
+| Affected parent | 1 in 2 |
+| Parents tested and clear | Under 1% |
+| Parents not tested | Up to 1 in 2 until examined |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-pfeiffer-syndrome">Pfeiffer</a> | Broad, turned thumbs and big toes |
+| <a href="#ref-apert-syndrome">Apert</a> | Joined fingers |
+| <a href="#ref-muenke-syndrome">Muenke</a> | Hearing loss, mild midface |
+| <a href="#ref-saethre-chotzen-syndrome">Saethre-Chotzen</a> | Low hairline, ptosis |
+| ERF synostosis | Late onset, Chiari, behaviour; mild face |
+| Jackson-Weiss | Broad big toes, foot bone fusion |
+| <a href="#ref-achondroplasia">Achondroplasia</a> | Short limbs |
+| Thyroid eye disease | Later, thyroid tests |
+## N
+- Some look normal at birth. Signs grow in the first 2 to 3 years.
+- Pressure risk is highest up to about 6 to 8, but can come later.
+- Sight loss comes from pressure, dry cornea or squint.
+- Skin patches start in childhood, and deepen in the teens.
+- Midface growth lags, so bite and airway worsen in childhood.
+- Adults: dry eyes, jaw, hearing, sleep. Most work and have families.
+- Life span is normal.
+## M
+| Need | Plan |
+| Team | Craniofacial unit to adult life |
+| Skull | Back expansion is often first; front later |
+| Pressure | Eye check 3 to 6 monthly in early years, then yearly |
+| Hydrocephalus | Shunt or endoscopic surgery |
+| Midface | From about 6 to 10 for airway or eyes; later for bite |
+| Eyes | Lubricants; lid stitches in need; squint and glasses |
+| Airway | Adenoids, CPAP, midface surgery |
+| Hearing | Aids or bone conduction |
+| Teeth | Orthodontist |
+| Skin | Emollients; dermatology advice. Check glucose only if there is another reason |
+| Mind | Peer groups, psychologist |
+| Contact lenses, sport | Eye guards |
+## G
+- “The seams of the skull and face close too soon. We make room for the brain and watch the eyes.”
+- 1 in 2 for each child. Severity varies, even between brothers and sisters.
+- Offer testing to parents, brothers and sisters. A mild relative may have silent pressure.
+- In the skin form, say clearly that it is a separate genetic type.
+- Some affected parents choose no test before birth. Respect this.
+## P
+- Scan rarely shows it before the third trimester. A normal scan does not exclude it.
+- Father affected or neither affected: cell-free DNA tests may be possible. R307 covers the FGFR3 form.
+- CVS, amniocentesis and PGT if the variant is known.
+- Birth: check the airway, nose passages and eyes.
+- Affected mother: neck, jaw and airway review by the anaesthetist; ask about headaches.
+## Q
+? How do the hands help you?
+= They are normal in Crouzon syndrome.
+? Which variant causes the form with acanthosis nigricans?
+= FGFR3 p.Ala391Glu.
+? Why does losing a cysteine switch on the receptor?
+= The free partner links two receptors together.
+? A child had normal eye checks at 2. Is the risk over?
+= No. Pressure can rise later, so checks go on.
+? Give three causes of raised pressure other than a small skull.
+= Blocked veins, poor fluid flow and sleep apnoea.
+## W
+- Eye popped in front of the lids: keep it wet, cover it and go to A&E.
+- Morning headache, vomiting or falling sight: same-day team contact.
+- Shunt with sleepiness or fever: emergency.
+- Choking, weak voice or arm weakness: urgent MRI for Chiari.
+## S
+Headlines Craniofacial Support, Changing Faces, Contact.
+## R
+- [Liampou 2026: UK review](https://doi.org/10.1177/10556656261475439)
+- [Lim 2026: why pressure rises](https://doi.org/10.7181/acfs.2026.0080)
+- [de Planque 2021: the skin form](https://doi.org/10.3171/2021.2.PEDS20933)
+- [Wilson 2020: pressure and the cortex](https://doi.org/10.1111/dmcn.14487)
+- [Hyder 2021: 100,000 Genomes](https://doi.org/10.1038/s41436-021-01297-5)
+- [GeneReviews: FGFR craniosynostosis](https://www.ncbi.nlm.nih.gov/books/NBK1455/)
+
+@muenke-syndrome
+## K
+- One variant explains every case: FGFR3 p.Pro250Arg.
+- Test every child with one-sided or two-sided coronal synostosis, even with no other signs.
+- About 1 in 6 with the variant have no skull fusion. Some have no signs at all.
+- Hearing loss is common, often in low tones, and can be missed at the newborn screen.
+- Development and behaviour need as much care as the skull.
+- Test both parents before you quote a risk.
+## B
+About 1 in 30,000 births. It is the most common syndromic craniosynostosis.
+## T
+| Point | Detail |
+| Variant | c.749C>G, p.Pro250Arg |
+| Place | The same hinge that is changed in <a href="#ref-apert-syndrome">Apert syndrome</a>, but in FGFR3 |
+| Effect | Binds growth factor for longer |
+| New variants | Mostly on the father’s copy |
+### Biology
+FGFR3 is active in the coronal seam, the inner ear and growing bone ends. In the ear it guides the balance of supporting cells. This explains the hearing loss for low tones.
+The variant is much milder than the one for achondroplasia, and height is usually normal.
+## H
+- Head shape at birth. Surgery and repeat surgery.
+- Hearing: asks to repeat, television loud, late speech.
+- Fits, or odd spells in a baby.
+- Attention, friendships, mood.
+- Squint, patching.
+- Parents and grandparents: flat forehead, hearing aids, large head, short broad fingers.
+## E
+| Look at | Find |
+| Head | One side flat and pulled back, or short and broad. Bulge at the temples |
+| Large head only | Can be the sole sign |
+| Eyes | Mildly wide-set; ptosis or slight bulge; squint |
+| Midface | Near normal |
+| Palate | High |
+| Hands | Short, broad middle bones; curved little finger |
+| Feet | Broad big toe |
+How to tell synostosis from a flat head caused by lying position: look down from above. In coronal fusion, the ear on the flat side is pulled forward and up towards the seam, and the brow is flat with a raised eye socket. In position flattening, the back is flat, and the ear and forehead on that side are both pushed forward.
+## I
+- R99.
+- Hearing test at diagnosis, then yearly in childhood. Ask for low tones.
+- Skull imaging in the craniofacial unit.
+- Hand and foot X-rays help only if the diagnosis is unclear: thimble-shaped bones, cone ends, joined wrist or heel bones.
+- EEG and MRI with fits.
+- Development check at 2 and before school.
+- Eye test.
+## V
+### The largest study: 106 people from 71 families (2016)
+| Finding | How often |
+| Craniosynostosis | 85% |
+| Two-sided coronal | 47.5% |
+| One-sided coronal | 28% |
+| Hearing loss | 71% |
+| Developmental delay | 66% |
+| Intellectual disability | 36% |
+| ADHD | 24% |
+| Fits | 20% |
+| Cleft | 1% |
+| Inherited, where parents were tested | 65% |
+Families came through craniofacial clinics, so these figures may be high.
+### Boys and girls
+Older papers said that girls are more often and more severely affected. In this study two-sided fusion was similar: 50% of girls and 44% of boys. So do not reassure on sex alone.
+### Second operations
+Children with this variant need further skull surgery more often than those with coronal fusion alone. This is a further reason to test before surgery.
+## X
+### Worked example: risk to a child
+An affected mother asks about skull fusion in her next child.
+- Chance of the variant = 1/2.
+- Chance of synostosis with it = 85%.
+- Chance of synostosis = 0.5 × 0.85 = 43%.
+- Chance of hearing loss = 0.5 × 0.71 = 36%.
+Penetrance in relatives found by testing is likely to be lower, so these are upper figures.
+### Worked example: the parents look normal
+A boy has the variant. In 65% of families it was inherited. Say half of parents who carry it look normal.
+- Inherited with normal-looking parents: 0.65 × 0.5 = 0.325.
+- New: 0.35.
+- Chance that a parent carries it = 0.325 ÷ 0.675 = 48%.
+Looks do not settle it. Test both.
+### Recurrence
+| Setting | Chance |
+| Parent has the variant | 1 in 2 |
+| Both tested and clear | Under 1% |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-saethre-chotzen-syndrome">Saethre-Chotzen</a> | Low hairline, small ears, ptosis |
+| TCF12 | Coronal fusion with few other signs |
+| <a href="#ref-crouzon-syndrome">Crouzon</a> | Prominent eyes, small midface |
+| <a href="#ref-pfeiffer-syndrome">Pfeiffer</a> | Turned broad thumbs |
+| <a href="#ref-craniofrontonasal-syndrome">Craniofrontonasal</a> | Split nails and nose |
+| Isolated coronal fusion | No variant |
+| Position flattening | No fused seam |
+## N
+- Skull: main surgery in the first year. Bulges at the temples may return.
+- Hearing: mild to moderate, both sides, low and middle tones. It may progress.
+- Fits: often start early and settle.
+- School: attention, social skills and reading may need support, even with IQ in the normal range.
+- Adults: hearing aids, work and family life are usual.
+- Life span is normal.
+## M
+| Need | Plan |
+| Skull | Craniofacial unit. Open surgery at 6 to 12 months in most UK units, or a keyhole method in the first months |
+| Pressure | Eye checks to late childhood |
+| Hearing | Yearly test; aids; seat near the teacher |
+| Speech | Early therapy |
+| Learning | Assessment before school |
+| Behaviour | ADHD and autism assessment if there are signs |
+| Fits | Usual care |
+| Squint | Orthoptist; patch or surgery |
+| Eyes | Protect if they do not close |
+| Relatives | Test, then hearing check for those with the variant |
+## G
+- “A single letter change makes one skull seam close early. It can also affect hearing and attention.”
+- Each child of a person with the variant has a 1 in 2 chance. Some will have few signs.
+- A grandparent may learn why they have worn hearing aids since childhood.
+- Tell schools about hearing even if the last test was clear.
+- Finding it in a well parent can bring guilt. Say that no one could have known.
+- Offer testing to brothers and sisters, even with a normal head shape. The reason is hearing and learning, and not only the skull.
+- Explain that the same gene causes <a href="#ref-achondroplasia">achondroplasia</a>, but that this variant does not cause short stature.
+## P
+- Scan seldom finds coronal fusion.
+- Testing before birth is possible, but cannot say how mild it will be. Few ask for it.
+- PGT is possible.
+- Newborn of an affected parent: test cord blood, examine the head, do a full hearing test and repeat it.
+- The newborn hearing screen can pass a baby with low-tone loss.
+## Q
+? Which variant causes all cases?
+= FGFR3 p.Pro250Arg.
+? What share have no craniosynostosis?
+= About 15%.
+? Which hearing tones are lost?
+= Low and middle tones.
+? In one-sided coronal fusion, which way does the ear move?
+= Forward and up, towards the fused seam.
+? Parents look normal. Can you quote under 1%?
+= No. Test both first.
+## W
+- Fits or pauses in breathing in a baby: same-day review.
+- Morning headache, vomiting or blurred sight after surgery: urgent pressure check.
+- Speech not coming: repeat the hearing test now.
+- New bulge or gap in the skull after surgery: tell the unit.
+## S
+Headlines Craniofacial Support, National Deaf Children’s Society, Contact.
+## R
+- [Kruszka 2016: 106 people](https://doi.org/10.1002/ajmg.a.37528)
+- [Miller 2017: exome and genome testing](https://doi.org/10.1136/jmedgenet-2016-104215)
+- [GeneReviews: Muenke syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1415/)
+
+@pfeiffer-syndrome
+## K
+- Craniosynostosis with broad thumbs and big toes that turn away from the other digits.
+- Type 1 is mild and often runs in families. Types 2 and 3 are severe and nearly always new.
+- In severe types, the airway and the eyes come first, on day one.
+- The windpipe can be one solid tube of cartilage. Look for it, above all with FGFR2 p.Trp290Cys.
+- FGFR1 p.Pro252Arg gives a milder disease.
+- Modern care has cut deaths. Do not quote old survival figures.
+## B
+About 1 in 100,000 births.
+## T
+| Gene | Share, about | Picture |
+| FGFR2 | 95% | All types |
+| FGFR1 p.Pro252Arg | 5% | Mild skull, clear hands and feet |
+### Variants linked with severe disease
+p.Trp290Cys, p.Tyr340Cys, p.Cys342Arg and p.Ser351Cys. Some FGFR2 variants also cause Crouzon syndrome.
+### Types
+| Type | Skull and face | Outlook |
+| 1 | Coronal fusion, mild midface | Good |
+| 2 | Cloverleaf skull, severe eye bulge, fused elbows | Severe |
+| 3 | As type 2 with no cloverleaf | Severe |
+Types overlap. Describe the child, and not just the number.
+### Biology
+A new cysteine can link receptors together, so they stay on. The signal hits skull seams, skull base, windpipe, elbows and tail end of the spine.
+## H
+- Birth: breathing help, blocked nose, first feeds.
+- Father’s age.
+- Night breathing, oxygen use, tracheostomy.
+- Eyes that pop forward or stay open in sleep.
+- Shunts, number of operations.
+- Hearing, how the child communicates.
+- Relatives with wide thumbs or toes, or skull surgery.
+## E
+| Look at | Find |
+| Thumbs and big toes | Broad, turned outwards |
+| Skin between digits 2 and 3 | Partly joined |
+| Skull | Tall and short, or three lobes |
+| Eyes | Bulge; do lids meet? |
+| Midface | Very small |
+| Ear canals | Narrow or closed |
+| Elbows | Fixed |
+| Lower back | Small tail-like skin fold, dimple |
+| Neck | Stiff, short |
+How to look at the thumb: compare its width with the index finger at the nail. Then see whether the end bone points away from the hand. An X-ray shows a triangle-shaped bone.
+## I
+- R99. Ask for a fast result in a sick newborn, by phone.
+- Airway endoscopy in severe types, down the whole windpipe. Ask the surgeon to look for missing rings.
+- CT of skull, face and nose. MRI of brain, brainstem and spine.
+- Sleep study and blood gas.
+- Eye specialist on day one in severe types.
+- Hearing test by brainstem response.
+- X-rays of hands, feet, elbows and spine.
+- Belly scan: gut may be turned the wrong way.
+## V
+### Windpipe sleeve
+| Study | Finding |
+| Two US centres, 86 children with syndromes (2017) | Found in 19 (22%). All five with FGFR2 p.Trp290Cys had it |
+| One US centre (2026) | 1 of 17 examined; other airway narrowing in 5 |
+The first group was sicker. The gene result helps you to choose who needs a look first.
+### Outcome with active care: 28 people at one US unit (2009)
+| Finding | Result |
+| Type 1, 2, 3 | 17, 7 and 4 people |
+| Average number of operations | 9 |
+| Chiari that came on later | 84% |
+| Hydrocephalus needing treatment | 61% |
+| Closed ear canals | 59% |
+| Deaths | 7% (2 people) |
+Older reports gave deaths of 25 to 85% in the severe types. Early tracheostomy was advised for all with types 2 and 3 in this unit. These were children who reached a specialist centre, so the figures may look better than average.
+### Before birth (2018)
+Four fetuses were studied. Thumbs and toes were seen as abnormal in three. Skull fusion was seen in only two. All three examined after death had the windpipe sleeve.
+## X
+### Worked example: one figure from the study
+Two deaths in 28 = 7%. But both could have been in the severe group of 11.
+- If so, the rate in severe types = 2 ÷ 11 = 18%.
+- With such small numbers, the true rate could be from about 2 to over 50%.
+So give a range, and say that care has changed. The abstract does not say which type the two had.
+### Recurrence
+| Setting | Chance |
+| Type 1, affected parent | 1 in 2 |
+| Types 2 and 3, parents clear | Under 1% |
+| Mild parent not yet examined | Look at thumbs, toes and photographs |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-crouzon-syndrome">Crouzon</a> | Normal thumbs and toes |
+| <a href="#ref-apert-syndrome">Apert</a> | Fingers fully joined |
+| Jackson-Weiss | Broad big toes, normal thumbs |
+| Beare-Stevenson (FGFR2) | Deep skin folds, prominent navel |
+| <a href="#ref-rubinstein-taybi-syndrome">Rubinstein-Taybi</a> | Broad thumbs, no skull fusion, learning disability |
+| <a href="#ref-thanatophoric-dysplasia">Thanatophoric dysplasia type 2</a> | Cloverleaf skull, short limbs |
+| <a href="#ref-saethre-chotzen-syndrome">Saethre-Chotzen</a> | Low hairline, ptosis |
+## N
+- Type 1: normal life span. Learning is usually normal.
+- Types 2 and 3: first months are dangerous. Then come years of surgery.
+- Learning in severe types ranges from normal to severe disability. Pressure, low oxygen and deafness all matter, and can be treated.
+- Chiari can develop after birth.
+- Some have their tracheostomy removed after midface surgery.
+- Adults with type 1 may have foot pain, dry eyes and stiff joints.
+## M
+| Need | Plan |
+| Airway | Nose stents, tracheostomy early in severe types. Tell the team of a sleeve before any tube change |
+| Eyes | Gel every hour if exposed; stitch the lids early |
+| Skull | Back expansion in the first months |
+| Hydrocephalus and Chiari | MRI at set times; shunt or decompression |
+| Midface | Early if the airway or eyes are at risk |
+| Hearing | Bone conduction aid; signs from the start |
+| Feeding | Tube or gastrostomy |
+| Hands and feet | Surgery for function and shoes |
+| Elbows | Therapy; surgery seldom helps |
+| Teeth | Children’s hospital dentist |
+| Family | Home care nurses, breaks, psychology |
+| Emergency plan | Written sheet with tube size and airway details |
+## G
+- “One new change in a growth signal closed the skull seams early, and shaped the thumbs and toes.”
+- For new severe cases: under 1% for the next child. Offer a test for reassurance.
+- For type 1: 1 in 2. A child may be milder or more affected than the parent.
+- In a sick newborn, be honest that learning cannot be predicted from the face or the scan.
+- Support decisions about intensive care with the whole team, and give time.
+## P
+- Clues: cloverleaf or tall skull, bulging eyes, broad thumb, big toe set apart, tail-like fold, fused spine bones.
+- A normal skull on scan does not rule it out.
+- Fast FGFR2 testing by R21 or a targeted test. Ask the laboratory about cell-free DNA tests (R308 covers FGFR2 craniosynostosis).
+- Known variant: CVS, amniocentesis or PGT.
+- Severe signs: birth with an airway surgeon in the room; consider delivery with the baby still on the placenta.
+- Parents may want to hear from families and neonatal care before any decision.
+## Q
+? What do the thumbs look like?
+= Broad, and turned away from the fingers.
+? Which variant is most linked with a windpipe sleeve?
+= FGFR2 p.Trp290Cys.
+? Which gene gives a milder form?
+= FGFR1, p.Pro252Arg.
+? What marks type 2?
+= A cloverleaf skull.
+? A severe baby has a normal first brain scan. Why scan again?
+= Chiari and hydrocephalus can come on later.
+## W
+- Tracheostomy blocked or out: emergency plan, call 999.
+- Eye in front of the lids: wet cover, push back only if trained, A&E.
+- Cloudy cornea: same day.
+- Full soft spot, vomiting, slow pulse: neurosurgery now.
+- Pauses in breathing that start again: think of Chiari.
+## S
+Headlines Craniofacial Support, Changing Faces, WellChild, National Deaf Children’s Society.
+## R
+- [Fearon 2009: 28 people treated](https://doi.org/10.1097/PRS.0b013e3181a2057e)
+- [Wenger 2017: windpipe sleeve](https://doi.org/10.1038/gim.2016.60)
+- [Park 2026: windpipe sleeve, one centre](https://doi.org/10.1016/j.ijporl.2026.112745)
+- [Saliba 2018: signs before birth](https://doi.org/10.1002/pd.5231)
+- [GeneReviews: FGFR craniosynostosis](https://www.ncbi.nlm.nih.gov/books/NBK1455/)
+
+@saethre-chotzen-syndrome
+## K
+- TWIST1 at 7p21. Half the normal amount lets the coronal seam close.
+- Look for a low front hairline, ptosis, small round ears and slight webbing of fingers 2 and 3.
+- Signs vary widely in one family. Some people have no skull fusion.
+- Whole gene deletions are missed by sequencing alone. Learning disability suggests a larger deletion.
+- Pressure can return years after surgery, so follow up for long.
+- Breast screening: as for the general population.
+## B
+About 1 in 25,000 to 50,000 births.
+## T
+| Change | Notes |
+| Stop, frameshift, splice | Loss of one copy |
+| Missense in the DNA binding part | The protein cannot pair or bind |
+| Gene deletion | Skull signs only if small |
+| Large 7p21 deletion | Adds learning disability |
+| Rare: change at the end of the gene | Sweeney-Cox syndrome, a severe different picture |
+### Biology
+TWIST1 keeps seam cells young and holds back RUNX2, the bone master gene. With half the dose, RUNX2 acts too soon and bone crosses the seam. In <a href="#ref-cleidocranial-dysplasia">cleidocranial dysplasia</a> RUNX2 is low, and the seams stay open. The two are mirror images.
+TWIST1 works as a pair with TCF12. This is why TCF12 variants give a similar picture.
+### TCF12
+In the first study (2013), TCF12 variants were found in 32% of people with two-sided coronal fusion and 10% with one-sided fusion. Over half of the relatives who carry a variant are reported to have no skull fusion. So test parents, even if well.
+## H
+- Head shape, surgery, repeat surgery.
+- Eyelids: chin lifted to see?
+- Headache, sight, school marks falling.
+- Hearing, snoring.
+- Learning. Is it out of keeping with the family?
+- Relatives with ptosis, uneven faces, “family nose” or webbed toes.
+- Ask to see family photographs. The hairline is easy to spot.
+## E
+| Look at | Find |
+| Hairline | Low at the front |
+| Eyelids | Ptosis, one or both |
+| Face | Uneven; nose bent to one side |
+| Ears | Small, round, with a strong ridge across |
+| Fingers | Skin between 2 and 3; short; curved little finger |
+| Big toe | Broad, turned outwards or partly double |
+| Skull | One-sided or two-sided coronal; large holes at the back (parietal foramina) |
+| Neck | Fused bones, stiff |
+How to look at the ear: the ridge called the crus runs from the front edge into the hollow. In this syndrome it stands out and crosses the ear. Compare with the parents.
+How to test webbing: spread the fingers. Skin that reaches past the first third of the finger is more than usual.
+## I
+- R99, with copy number for TWIST1.
+- R28 microarray if there is delay or a large deletion.
+- Skull and vein imaging in the craniofacial unit.
+- Optic nerve checks.
+- Hearing, sleep.
+- Neck X-ray if stiff or before surgery.
+- No variant: TCF12, FGFR3 p.Pro250Arg, EFNB1 and ERF should have been read. Then genome testing.
+## V
+### Does pressure come back?
+| Study | Finding |
+| Rotterdam, 32 people, median 13 years (2021) | One operation was enough in 80%. 7 had papilloedema before surgery and 2 only after |
+| Liverpool, 35 people, 22 with first care there (2023) | 41% had a second operation; in 14% it was for pressure |
+Older papers gave up to 42% with later surgery for pressure. In the Dutch group, abnormal veins on one side were linked with papilloedema. In the UK group, 14% had no skull fusion.
+### Breast cancer: two studies that disagree
+| Study | Finding |
+| Sweden, 15 families (2007) | 15 of 29 women over 25 had breast cancer |
+| Australia, people with a proven TWIST1 variant (2009) | None, in a group of similar power |
+The Swedish families were diagnosed on signs. The cluster may be due to chance or to another shared cause. There is no evidence for extra breast screening. If the family has breast cancer, assess it in the usual way.
+## X
+### Worked example: is the child’s delay explained?
+A girl has a TWIST1 frameshift and moderate learning disability.
+- Gene variants alone rarely cause this.
+- So look for a second cause: array, R27, hearing, pressure, sleep.
+- If the array shows a 5 Mb deletion of 7p21, the delay is explained, and the parents need testing.
+### Worked example: a TCF12 family
+A well mother carries a TCF12 variant. Say 40% of carriers have skull fusion.
+- Chance for each child = 1/2 × 0.4 = 20%.
+- Her affected child does not change this.
+### Recurrence
+| Setting | Chance |
+| Parent with TWIST1 variant | 1 in 2; most show some sign |
+| Parents tested and clear | Under 1% |
+| Parents not examined | Up to 1 in 2 |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-muenke-syndrome">Muenke</a> | Hearing, hand X-ray, FGFR3 |
+| TCF12 | Few other signs |
+| <a href="#ref-crouzon-syndrome">Crouzon</a> | Eye bulge |
+| <a href="#ref-craniofrontonasal-syndrome">Craniofrontonasal</a> | Split nose and nails |
+| Baller-Gerold (RECQL4) | Short radius, absent thumb |
+| Blepharophimosis (FOXL2) | Eyelids, normal skull, ovary |
+| Isolated coronal fusion | Normal ears, hands and hairline |
+## N
+- First year: skull surgery.
+- Childhood: lids, squint, glue ear, second skull review.
+- Learning is normal in most with small variants.
+- Adults: mild uneven face, stiff neck, back pain, dry eyes. Many never knew their diagnosis.
+- Height can be a little short.
+- Life span is normal.
+## M
+| Need | Plan |
+| Skull | Craniofacial unit. Forward move of brow and forehead, usually before 1 |
+| Pressure | Head growth at each visit; eye check yearly or more often in childhood |
+| Falling head growth line | Look for pressure |
+| Lids | Early surgery if they cover the pupil; prevent lazy eye |
+| Hearing | Every 6 to 12 months in childhood |
+| Sleep | Ask each year |
+| Neck | Care with sport if fused and unstable |
+| Hands and feet | Rarely need surgery |
+| Teeth | Usual dental care; orthodontist |
+| Relatives | Examine and test |
+| Breast | Usual NHS programme |
+## G
+- “This gene keeps the skull seams open while the brain grows. With half the amount, one or two seams close early.”
+- 1 in 2 for each child. Most show some sign, but few need the same surgery.
+- Use the family’s own photographs to explain the pattern.
+- Do not raise breast cancer as a proven risk. If asked, explain both studies.
+- A well parent with TCF12 needs a clear talk on low penetrance.
+## P
+- Scan rarely shows it.
+- Testing is possible for a known variant. Requests are few.
+- New baby: examine skull, lids and hearing in the first weeks.
+- Affected mother: neck and jaw check before an anaesthetic.
+## Q
+? Which gene, and what is the mechanism?
+= TWIST1, loss of one copy.
+? How does it relate to cleidocranial dysplasia?
+= TWIST1 holds back RUNX2. Too much RUNX2 action closes seams; too little leaves them open.
+? Learning disability is present. What do you look for?
+= A larger 7p21 deletion, or a second cause.
+? What breast screening do you advise?
+= The usual NHS programme.
+? Which partner protein gives a similar picture?
+= TCF12.
+## W
+- Headache, vomiting, blurred sight or falling head growth line: urgent pressure check.
+- Pupil covered by a lid in a baby: eye clinic within days.
+- Baby with swelling of the forehead soft spot: same-day review.
+- Weak or tingling arms with a fused neck: urgent MRI.
+## S
+Headlines Craniofacial Support, Changing Faces, Contact.
+## R
+- [den Ottelander 2021: long-term results](https://doi.org/10.1111/dmcn.14670)
+- [Kurzbuch 2023: Liverpool results](https://doi.org/10.1097/SCS.0000000000009429)
+- [Sahlin 2007: breast cancer in Sweden](https://doi.org/10.1002/gcc.20449)
+- [James 2009: no rise in Australia](https://doi.org/10.1002/gcc.20661)
+- [Sharma 2013: TCF12](https://doi.org/10.1038/ng.2531)
+- [GeneReviews: Saethre-Chotzen syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1189/)
+
+@van-der-woude-syndrome
+## K
+- A cleft with lower lip pits. IRF6 in about 7 in 10.
+- It accounts for about 2% of clefts, and is the one that you must not miss.
+- Cleft lip and cleft palate alone can occur in the same family. In other families they do not mix.
+- Pits can be faint, or removed long ago. Look with a light, and ask.
+- The risk of a cleft is far higher than in isolated clefts: about 1 in 4 or more for each child.
+- Webs behind the knees mean popliteal pterygium syndrome: same gene, more severe.
+## B
+About 1 in 35,000 to 100,000 people.
+## T
+| Gene | Notes |
+| IRF6 | 72% of people with this picture; 97% with popliteal pterygium |
+| GRHL3 | About 1 in 20. Found in 8 of 45 families with no IRF6 variant. More cleft palate alone, few pits |
+| Not found | About 1 in 4 |
+### Variant type
+| Syndrome | Usual variant |
+| Van der Woude | Spread along the gene; many stop variants; loss of one copy |
+| Popliteal pterygium | Missense at sites that touch DNA, such as p.Arg84; dominant negative |
+There is overlap, and both pictures can occur in one family.
+### Biology
+IRF6 tells surface skin cells to stop dividing and mature. Without this, surfaces that should slide past each other stick. Palate shelves stick to the tongue, lids and jaws may be joined by strands, and skin webs form behind the knee. GRHL3 acts further along the same path.
+Common changes near IRF6 also add a little risk of isolated cleft lip.
+## H
+- Cleft type in each relative. Draw it on the family tree.
+- “Did anyone have small holes or lumps on the lower lip, or an operation there as a child?”
+- Fluid from the lip at meals.
+- Missing teeth; nasal speech.
+- Webs, club foot, joined toes, genital surgery.
+- Healing after surgery.
+- Medicines in pregnancy, smoking.
+## E
+| Look at | How |
+| Lower lip | Dry it, turn it out, use a side light. Pits lie each side of the middle. Look for small mounds |
+| Palate | Look and feel for a gap under the lining. Check for a split uvula |
+| Teeth | Count; second premolars are often missing |
+| Mouth | Strands between the jaws |
+| Eyes | Strands between lids |
+| Knees and groin | Webs from thigh to heel |
+| Big toenail | Pyramid of skin over it: almost proof of popliteal pterygium |
+| Parents | Do all of this in both |
+How to feel for a hidden cleft: with a gloved finger, run back along the middle of the hard palate. A notch at the back edge, in place of a small spike, suggests a cleft in the muscle.
+## I
+- IRF6 testing. It may be read within R27. Agree the route with your laboratory if the only signs are cleft and pits.
+- Copy number if sequencing is normal.
+- Then GRHL3.
+- Array if there are other defects or delay.
+- Jaw X-ray at about 7 to 9 for missing teeth.
+- Hearing test with a cleft palate.
+- Test parents.
+## V
+### Types of cleft differ by country
+| Study | Finding |
+| Finland, 151 people (2026) | Cleft palate alone 70%; cleft lip and palate 21.5%; pits in 93% |
+| Japan, 22 people (2026) | Cleft lip and palate 59%; pits in 86%; none had open cleft palate alone |
+This follows the pattern of isolated clefts in each country. Both groups came from cleft centres, so people with pits only are missing.
+### No family history
+In the Japanese group, 59% had no recorded family history of pits or clefts. This may be new variants, or signs that no one looked for.
+### Surgery results
+Older reports found more wound problems after palate repair. In 2026, bone grafts to the gum worked as well as in others (96% against 95%), though clefts were more severe.
+## X
+| Sign with an IRF6 variant | How often, about |
+| Any sign | 90% or more |
+| Lip pits | 80 to 90% |
+| Any cleft | Half or more |
+| Missing teeth | 10 to 20% or more |
+### Worked example: pits only
+A mother has lip pits and an IRF6 variant. She has no cleft.
+- Child has the variant: 1/2.
+- Cleft if so: about 50%.
+- Chance of a cleft = 1 in 4.
+Compare with isolated cleft lip and palate, with one parent affected: about 3 to 4%.
+### Worked example: is this isolated?
+A baby has a cleft palate. 2% of clefts are Van der Woude. You see no pits in the baby or parents. Pits show in 85%.
+- Van der Woude with no pits: 0.02 × 0.15 = 0.003.
+- Not Van der Woude: 0.98.
+- Chance = 0.3%.
+Two minutes with a light has cut the chance to 1 in 330.
+### Recurrence
+| Setting | Chance |
+| Parent has the variant | 1 in 2 for the variant |
+| Parents tested and clear | Under 1% |
+| Clear signs, no variant found | Still counsel as dominant |
+## D
+| Condition | Tells it apart |
+| Isolated cleft | No pits; one cleft type in the family |
+| Popliteal pterygium | Webs, toenail sign, genitals |
+| <a href="#ref-kabuki-syndrome">Kabuki</a> | Pits in a few; eyes, delay |
+| Branchio-oculo-facial (TFAP2A) | Skin marks behind the ears, eyes |
+| <a href="#ref-branchio-oto-renal-syndrome">Branchio-oto-renal</a> | Neck pits, ears, kidneys |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Heart, calcium |
+| <a href="#ref-eec-and-other-tp63-disorders">TP63 disorders</a> | Hands, hair |
+| Oral-facial-digital | Tongue lumps, extra digits |
+| Upper or corner lip pits | Usually harmless |
+## N
+- Learning, growth and life span are normal.
+- First year: lip repair at 3 to 6 months, palate at about 6 to 12 months.
+- Childhood: speech, hearing, teeth.
+- Pits may leak or get infected, but mostly are a matter of looks.
+- Teens: gum graft earlier, then braces, nose or jaw surgery.
+- People with pits alone have no health problems.
+## M
+| Need | Plan |
+| Team | Regional cleft service from birth |
+| Feeding | Specialist nurse, soft bottle |
+| Pits | Remove if they leak, swell or upset the person. Whole tract must come out |
+| Palate | Watch for a hole after repair |
+| Ears | Hearing tests to school age |
+| Speech | Check at 18 months, 3 and 5 |
+| Teeth | Children’s dentist; plan for gaps |
+| Webs | Plastic and orthopaedic care. The sciatic nerve may run in the free edge |
+| Mind | Psychologist in the cleft team |
+| Anaesthetic | Warn of strands that limit mouth opening |
+## G
+- “This gene helps the edges of the lip and palate to join. A change can cause a cleft, small lip pits, both or neither.”
+- 1 in 2 for the variant, about 1 in 4 for a cleft. The type may differ from the parent’s.
+- Look at every relative’s lips before you say that a cleft is a one-off.
+- Folic acid: standard advice. It will not remove the genetic risk.
+- Some parents have been told a risk of 3 to 4%. Correct this kindly.
+- One in four with clear signs have no variant found. The clinical diagnosis stands.
+## P
+- Cleft lip can be seen at the 20-week scan. Palate alone and pits are rarely seen.
+- Known variant: CVS, amniocentesis or PGT. It cannot tell you whether there will be a cleft.
+- Meet the cleft nurse before birth.
+- Lots of webbing, joined jaws or poor movement on scan: think of severe recessive forms (Bartsocas-Papas, RIPK4).
+- Newborn: check the palate with a light and a finger, and look for strands.
+## Q
+? Which gene, and in what share?
+= IRF6, in about 70%.
+? What family clue separates this from isolated clefts?
+= Cleft lip and cleft palate alone in the same family.
+? What is the chance of a cleft in a child of an affected parent?
+= About 1 in 4.
+? Which nail sign points to popliteal pterygium?
+= A pyramid of skin over the big toenail.
+? Which second gene do you ask for?
+= GRHL3.
+## W
+- Newborn who cannot open the mouth or eyes: urgent surgical review.
+- Choking or poor weight gain: cleft nurse the same day.
+- Hot, swollen lip pit: antibiotics, then removal.
+- Webbed knee: no cutting before nerve imaging.
+## S
+CLAPA, Changing Faces, Contact.
+## R
+- [Juuri 2026: 151 people in Finland](https://doi.org/10.2340/jphs.v61.46485)
+- [Thao 2026: 22 people in Japan](https://doi.org/10.1002/cga.70085)
+- [Best 2026: bone graft results](https://doi.org/10.1097/SCS.0000000000013531)
+- [Olujitan 2026: testing IRF6 variants](https://doi.org/10.3390/genes17101223)
+- [Peyrard-Janvid 2014: GRHL3](https://doi.org/10.1016/j.ajhg.2013.11.009)
+- [GeneReviews: IRF6 disorders](https://www.ncbi.nlm.nih.gov/books/NBK1407/)
+
+@cleidocranial-dysplasia
+## K
+- RUNX2 at 6p21. Bone that forms straight from membrane is slow: skull, collar bones, pelvis.
+- Clues: shoulders that meet in front, a soft spot that stays open, and too many teeth that do not come through.
+- Many are diagnosed by a dentist.
+- Teeth are the main lifelong burden. Plan early with one team.
+- Bone density can be low. Check it in the teens.
+- First international care advice came out in 2026.
+## B
+Often quoted as 1 in 1,000,000. This is too low, as mild cases are missed.
+## T
+| Finding | Share, about |
+| RUNX2 variant | 60 to 70% |
+| RUNX2 deletion | 10% or so |
+| Not found | 20 to 30%: deep intron changes, end of the gene, or another gene |
+### New reports in 2026
+A deep intron variant and a small deletion at the end of the gene each explained a family with normal tests. Two families with a similar picture had extra copies of a switch near MSX2 at 5q35. So array, and then genome testing, are worth asking for.
+### Biology
+RUNX2 turns early cells into bone cells. It also matures cartilage, and helps bone to dissolve so that teeth can move through. With half the dose, skull bones stay apart, collar bones are short, and adult teeth stay stuck. Extra teeth form as the tooth-forming tissue does not clear.
+This is the mirror image of <a href="#ref-saethre-chotzen-syndrome">Saethre-Chotzen syndrome</a>.
+## H
+- Soft spot: when did it close? Is it still open?
+- Baby teeth still there at 10. Number of teeth removed.
+- Ear and sinus infections, snoring, hearing.
+- Fractures, back pain.
+- Shoulders: party trick, pain, dislocation.
+- Births: caesarean in female relatives.
+- Relatives with false teeth when young, or “no collar bones”.
+## E
+| Look at | Find |
+| Skull | Wide, bulging brow with a groove in the middle; soft spot |
+| Face | Small midface, wide-set eyes |
+| Shoulders | Narrow, sloping |
+| Collar bones | Feel from the breastbone outwards. Is the outer end missing? |
+| Mouth | Baby and adult teeth together, narrow palate |
+| Hands | Short end bones, tapered fingers |
+| Height | Shorter than the family |
+| Spine and knees | Curve; knock knees, flat feet |
+How to test the shoulders: ask the person to bring both shoulders together under the chin. Do not push. Most people cannot come close.
+## I
+- X-ray of chest: short or missing collar bones, cone-shaped chest.
+- Skull X-ray: open seams, Wormian bones.
+- Pelvis: wide gap at the front.
+- Hand: long second metacarpal, cone ends.
+- Dental panoramic X-ray from about 5 to 7. Cone beam CT for surgery.
+- R104, with RUNX2 copy number.
+- Array for duplications near MSX2, or if there is delay.
+- Vitamin D, bone density from early teens, repeat every 5 to 10 years.
+- Hearing; sleep study if snoring.
+## V
+### International advice (2026)
+Thirteen experts agreed 37 statements: 9 on diagnosis, 24 on treatment and 4 on who should give care. A UK children’s dentist took part. A patient charity was closely involved, and some experts work with drug companies. It applies mainly from age 2. The abstract does not list the statements, so read the paper.
+### What goes with it? 90 affected people and 56 relatives (2001)
+More common in those affected: knock knees, scoliosis, flat feet, sinus and chest infections, ear infections, hearing loss, and caesarean at first birth.
+### Bones: 15 people in Turkey (2017)
+| Finding | Share |
+| Osteoporosis | 57% |
+| Low bone density | 21% |
+| Short stature | 29% |
+This is a small group from a hospital clinic. But it supports testing bone density.
+### Does the variant predict severity?
+In nine people in Thailand (2026), truncating variants went with a shorter skull base. The number of extra teeth did not follow variant type. It is not useful for predicting one person’s teeth.
+## X
+| Feature | How often, about |
+| Collar bone changes | Nearly all |
+| Late closing soft spot | Nearly all |
+| Tooth problems | Over 90% |
+| Hearing loss | A third or so |
+| Scoliosis | Up to a fifth |
+### Worked example: a normal test
+A man has short collar bones, an open soft spot and 12 extra teeth. You are 98% sure. Say full RUNX2 testing finds 80%.
+- Has it, normal test: 0.98 × 0.2 = 0.196.
+- Does not have it: 0.02.
+- Chance after the test = 0.196 ÷ 0.216 = 91%.
+The diagnosis stands. Counsel 1 in 2, and ask for genome testing.
+### Recurrence
+| Setting | Chance |
+| Affected parent | 1 in 2 |
+| Parents with normal examination and chest X-ray | Under 1% |
+| Mild parent | Often found by X-ray or dental records |
+About a third to a half are new.
+## D
+| Condition | Tells it apart |
+| Pyknodysostosis (CTSK) | Dense bones that break, small jaw |
+| Hypophosphatasia | Low alkaline phosphatase, early loss of baby teeth |
+| Parietal foramina (MSX2, ALX4) | Two holes at the back; normal teeth |
+| Yunis-Varon | No thumbs, severe |
+| CDAGS | Skull fusion with holes, skin, anus |
+| <a href="#ref-osteogenesis-imperfecta">Osteogenesis imperfecta</a> | Fractures, blue sclerae |
+| Congenital hypothyroidism | Large soft spot; blood test |
+| Gardner syndrome (APC) | Extra teeth, jaw lumps, bowel polyps |
+| Fracture of the collar bone at birth | Heals |
+## N
+- Baby: large soft spot, well otherwise. Head control is normal.
+- Walking may be a little late. Learning is normal.
+- Age 6 to 12: adult teeth fail to come through.
+- Teens: long orthodontic work; low bone density shows.
+- Adults: joint and shoulder pain, fractures, dentures or implants.
+- Soft spot may never close.
+- Life span is normal.
+## M
+| Need | Plan |
+| Teeth | One team: children’s dentist, orthodontist, surgeon. Take out baby and extra teeth in stages, expose and pull adult teeth |
+| Timing | First review by about 5; X-ray before 7. Late referral loses options |
+| Skull | Helmet for risky play if the gap is large. Forehead surgery is a choice |
+| Ears and sinuses | Prompt treatment, grommets if needed |
+| Airway | Sleep study with symptoms |
+| Bones | Vitamin D, exercise, bone density. Drugs by a bone clinic |
+| Shoulders | Usually need nothing. Surgery if nerves are pressed |
+| Spine and legs | Yearly look in growth |
+| Anaesthetic | Difficult airway and spine; neck X-ray if stiff |
+| Cost | Explain NHS hospital dental routes |
+## G
+- “The gene that starts bone building works at half strength. Bones that form late are most affected.”
+- 1 in 2 for each child. Severity varies within families.
+- Baby’s soft spot frightens families. The covering is tough, and normal handling is safe.
+- Look at grandparents’ dental stories.
+- Teeth and looks affect confidence. Offer psychology early.
+- Extra teeth alone in a family: think of RUNX2 as well as APC.
+## P
+- Scan may show short collar bones and poor skull mineral from about 14 to 20 weeks.
+- Think of hypophosphatasia and osteogenesis imperfecta if the skull looks thin.
+- Known variant: CVS, amniocentesis or PGT.
+- Affected mother: pelvis can be narrow. See an obstetrician and anaesthetist early. Caesarean is more common.
+- Forceps and scalp electrodes: care with an affected baby’s skull.
+## Q
+? What type of bone formation is most affected?
+= Membrane bone: skull and collar bones.
+? Name the gene and its effect.
+= RUNX2, loss of one copy.
+? Give two other causes of extra teeth or odd collar bones to think of.
+= APC-related polyposis, and pyknodysostosis.
+? Why do adult teeth stay stuck?
+= Bone does not dissolve in front of them, and extra teeth block the way.
+? Which test do you add in the teens?
+= Bone density.
+## W
+- Head injury over an open soft spot: A&E.
+- Fracture with little force: bone clinic.
+- Tingling or weak arm with shoulder movement: nerve pressed; refer soon.
+- Pauses in sleep: sleep study.
+- Swollen face with a stuck tooth: same-day dental care.
+## S
+Contact, Gene People, CCD Smiles, Changing Faces.
+## R
+- [Hoover-Fong 2026: international care advice](https://doi.org/10.1093/jbmr/zjag004)
+- [Cooper 2001: natural history](https://doi.org/10.1002/ajmg.10024)
+- [Dincsoy Bir 2017: bones and height](https://doi.org/10.1016/j.ejmg.2016.12.007)
+- [Yamada 2026: duplications near MSX2](https://doi.org/10.1155/humu/1258291)
+- [Stojanovic 2026: deep intron variant](https://doi.org/10.1111/cge.70158)
+- [GeneReviews: cleidocranial dysplasia](https://www.ncbi.nlm.nih.gov/books/NBK1513/)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

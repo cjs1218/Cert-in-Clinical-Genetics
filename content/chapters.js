@@ -2563,7 +2563,7 @@ H Breathing at birth, hernias, family short trunk, related parents. • Diabetes
 E Short neck and trunk with normal limbs, protruding belly, scoliosis, chest movement, groin hernias in boys, anus and digits.
 I Whole-spine X-ray: “pebble beach” vertebrae in DLL3 disease. • R104, and array for 16p11.2. • Lung function, kidney scan, echocardiogram and spinal MRI.
 D VACTERL association, Alagille syndrome, Klippel-Feil anomaly, spondylothoracic dysostosis (MESP2: crab-like ribs), Casamassima-Morton-Nance syndrome and diabetic embryopathy.
-N DLL3: scoliosis is often mild and stable, with normal learning. Spondylothoracic disease has up to about a third to a half infant mortality from lung restriction. Survivors have restricted lungs for life.
+N DLL3: scoliosis is often mild and stable, with normal learning. Spondylothoracic disease had 44% deaths by 6 months in one study, from lung restriction. Adults with no surgery can have a good quality of life. Survivors have restricted lungs for life.
 M Neonatal breathing support and chest infection prevention. • Spinal team review through growth, with growing rods in selected children. • Hernia repair. • Lung function yearly.
 G Mostly autosomal recessive, 1 in 4. TBX6: each child’s risk depends on both parents’ copies. HES7 and MESP2 recessive. Dominant TBX6 families exist. An isolated single vertebral defect has a low recurrence.
 P Disorganised spine and fused ribs may be seen from about 13 to 20 weeks. Prenatal testing by known variant.
@@ -2575,7 +2575,7 @@ H Paternal age, breathing, feeding, snoring, sleep, hearing, vision, development
 E Tall, short skull, flat midface, prominent eyes, high narrow palate, complete joining of fingers 2 to 4 with one nail, joined toes, stiff elbows and shoulders, later severe acne.
 I R23. • Skull, brain and neck imaging. • Sleep study. • Eye, hearing and heart checks. • Hand and foot X-rays.
 D Crouzon, Pfeiffer, Saethre-Chotzen and Carpenter (RAB23) syndromes, and TCF12 synostosis.
-N Learning ranges from normal to moderate disability; brain differences and raised pressure contribute. Sleep apnoea is common. About 5 to 10% have heart or kidney defects. Finger and neck bones fuse with age.
+N Learning ranges from normal to severe disability, and about half had an IQ over 70 in a 1988 UK study; brain differences and raised pressure contribute. Sleep apnoea is common. About 5 to 10% have heart or kidney defects. Finger and neck bones fuse with age.
 M One of the four English craniofacial units from birth. • Skull vault surgery in the first year, midface advancement later. • Hand surgery from the first year to separate digits. • Protect eyes, treat sleep apnoea and glue ear. • Acne treatment, including isotretinoin with contraception.
 G Autosomal dominant. Nearly all new, on the father’s chromosome: under 1% recurrence. An affected person: 1 in 2.
 P Skull shape and mitten hands may be seen from about 20 weeks. NIPD (R306) or amniocentesis. Plan the birth for airway needs.
@@ -2587,7 +2587,7 @@ H Head shape, headache, vision, snoring, hearing. • Parents’ photographs. �
 E Shallow orbits with prominent eyes, small midface, beaked nose, underbite, normal hands and feet. Neck, armpits and skin folds for thick dark patches.
 I R99. • Skull and brain imaging. • Papilloedema check, sleep study and hearing test. • Neck X-ray for fused vertebrae. • Heart scan is not routine.
 D Pfeiffer syndrome (broad thumbs), Apert and Muenke syndromes, isolated coronal synostosis, and ERF-related synostosis (later onset).
-N Synostosis can progress after birth, so an early normal head shape does not exclude it. Raised skull pressure affects about half or more if untreated. Hydrocephalus and Chiari malformation affect a quarter or more. Learning is normal in most.
+N Synostosis can progress after birth, so an early normal head shape does not exclude it. Raised skull pressure affects about half or more if untreated, and is not only due to a small skull. The FGFR3 form is severe and often needs shunts. Hydrocephalus and Chiari malformation affect a quarter or more. Learning is normal in most.
 M Craniofacial unit follow-up to adult life. • Skull expansion, then midface surgery. • Eye surface protection. • Hearing and airway care.
 G Autosomal dominant, 1 in 2, full penetrance but wide variation. About a third to a half are new, with a paternal age effect. Examine parents closely, as mild cases are missed.
 P Seldom seen on scan. NIPD (R307) for the FGFR3 form, or invasive testing by known variant. PGT is available.
@@ -2599,9 +2599,9 @@ H Head shape, hearing, seizures, behaviour, attention. • Parents’ head shape
 E One- or two-sided flat forehead, mild wide-set eyes, ptosis, broad big toes, short fingers. Some have only a large head or no signs.
 I R99 in every child with coronal synostosis. • Hearing test: low to mid-frequency loss. • Hand and foot X-ray: thimble-shaped middle bones, cone epiphyses, fused wrist or ankle bones. • MRI if seizures.
 D Saethre-Chotzen syndrome, TCF12 synostosis, isolated coronal synostosis, and positional flattening.
-N Hearing loss affects 30 to 70% depending on age. Learning difficulty affects about a third, usually mild. Seizures occur in about 20%. Males tend to be less severely affected in the skull. Second operations are more often needed than in isolated synostosis.
+N Hearing loss affects 30 to 70% depending on age. Learning disability affects about a third, usually mild. Seizures occur in about 20%. Older papers said that males were less affected, but the largest study found little difference. Second operations are more often needed than in isolated synostosis.
 M Craniofacial unit care. • Hearing test yearly in childhood, even if the newborn screen was clear. • Development and behaviour support. • Eye review for squint.
-G Autosomal dominant, 1 in 2. Penetrance for synostosis is about 85% in females and 75% or less in males. Test both parents, since a well parent may carry it. New variants arise on the father’s copy.
+G Autosomal dominant, 1 in 2. About 85% in the largest study had synostosis, and fewer among relatives found by testing. Test both parents, since a well parent may carry it. New variants arise on the father’s copy.
 P NIPD or invasive testing is possible, but severity cannot be predicted.
 S Headlines Craniofacial Support.
 
@@ -2611,7 +2611,7 @@ H Breathing, feeding, vision, hearing, development. • Family broad thumbs or t
 E Thumbs and big toes: broad and turned away from the other digits. Partial webbing, eye bulging, midface, elbows (fused in severe types), skull shape and tailbone.
 I R99. • Airway assessment, including the windpipe, which can be a solid cartilage sleeve. • Skull, brain and neck imaging. • Eye and hearing checks.
 D Crouzon, Apert, Muenke, Jackson-Weiss, Saethre-Chotzen and Rubinstein-Taybi syndromes.
-N Type 1: normal or near-normal learning and life span. Types 2 and 3: high infant mortality from airway and brain complications, though intensive care has improved survival, and learning varies widely.
+N Type 1: normal or near-normal learning and life span. Types 2 and 3: high infant mortality from airway and brain complications in older reports (25 to 85%). With active care one unit had 7% deaths across all types. Learning varies widely.
 M Neonatal airway plan and early tracheostomy if needed. • Shunt for hydrocephalus, skull expansion, midface surgery. • Urgent eye cover if lids do not close. • Hearing care and hand surgery.
 G Type 1: autosomal dominant, 1 in 2. Types 2 and 3: nearly always new, under 1% recurrence, linked to older fathers.
 P Cloverleaf skull and bulging eyes may be seen on scan. Plan birth where airway help is at hand. Prenatal testing by known variant.
@@ -2623,14 +2623,14 @@ H Head shape, eyelids, hearing, headache. • Parents’ faces, fingers and hair
 E Uneven face, low front hairline, ptosis, deviated nose, small ears with a prominent fold, webbing between fingers 2 and 3, broad big toe that may be split or bent outwards.
 I R99, including copy number. • Array if there is delay. • Hearing, eye and neck checks. • Skull imaging in the craniofacial unit.
 D Muenke syndrome, TCF12, isolated coronal synostosis, Robinow-Sorauf type, EFNB1 disease and Baller-Gerold syndrome.
-N Learning is normal unless there is a large deletion. Raised skull pressure can return after surgery in up to about 40%, so long follow-up matters. Some people have no synostosis.
+N Learning is normal unless there is a large deletion. Raised skull pressure can return after surgery (14 to 20% in recent studies, up to about 40% in older ones), so long follow-up matters. Some people have no synostosis.
 M Skull surgery in the first year. • Yearly pressure and eye checks in childhood. • Lid surgery if vision is blocked. • Hearing and dental care. • Breast screening as for the general population unless guidance changes.
 G Autosomal dominant, 1 in 2, near full penetrance for some sign. Often inherited from a parent with subtle signs, so test parents. TCF12: over half of carriers have no signs.
 P Prenatal testing is possible but rarely asked for.
 S Headlines Craniofacial Support.
 
 @van-der-woude-syndrome
-B IRF6 controls growth of the skin and mouth lining. Van der Woude syndrome accounts for about 2% of all clefts, making it the commonest single-gene cause. It affects about 1 in 35,000 to 100,000. GRHL3 causes a few families.
+B IRF6 controls growth of the skin and mouth lining. Van der Woude syndrome accounts for about 2% of all clefts, making it the commonest single-gene cause. It affects about 1 in 35,000 to 100,000. GRHL3 causes about 1 in 20.
 H Lip pits removed in childhood, clefts, missing teeth. • Webs behind the knees. • Relatives with clefts of any kind.
 E Paired lower lip pits or small mounds, which may be faint. Lip, palate and uvula. Knees, genitals, toenails (pyramid of skin on the big toe) and digits.
 I R27 or targeted IRF6 testing through the genetics laboratory. • Dental X-ray. • Hearing test with cleft palate.
@@ -2647,7 +2647,7 @@ H Late closure of the soft spot, retained baby teeth, many dental operations, si
 E Shoulders that meet in front, sloping narrow chest, broad forehead with a groove, wide-set eyes, short stature, soft spot and extra teeth.
 I X-ray of skull (Wormian bones), chest, pelvis (wide pubic gap) and hands. • Dental panoramic X-ray. • R104 with copy number. • Bone density in teenagers, and hearing test.
 D Pyknodysostosis (dense bones), hypophosphatasia, Crane-Heise syndrome, CDAGS syndrome, isolated parietal foramina (MSX2, ALX4) and Yunis-Varon syndrome.
-N Normal life span and learning. Average height is about 3 to 6 cm or more below family. Teeth are the main lifelong problem. Osteoporosis and scoliosis occur in some.
+N Normal life span and learning. Average height is about 3 to 6 cm or more below family. Teeth are the main lifelong problem. Osteoporosis and scoliosis occur in some, so check bone density from the teens. International care advice came out in 2026.
 M Dental team from about 5, with planned removal of baby and extra teeth and guided eruption. • Hearing and sinus care. • Helmet for high-risk play if the skull gap is large. • Calcium, vitamin D and bone treatment as needed. • Anaesthetic review of jaw and spine.
 G Autosomal dominant, 1 in 2, with full penetrance and variable signs. About a third to a half are new. X-ray parents’ chests if unsure.
 P Short collarbones may be seen on scan. Women may have a narrow pelvis, so caesarean birth is more common.

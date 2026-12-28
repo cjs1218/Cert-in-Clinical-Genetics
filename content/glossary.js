@@ -428,6 +428,19 @@ cellular interference = harm caused by a mix of two cell types that do not work 
 hippocampus = part of the inner temporal lobe that is needed for memory.
 polygraphy = a sleep recording of breathing, effort and oxygen, without brain waves.
 glossoptosis = a tongue that falls back and blocks the airway.
+somite; somites = blocks of tissue along the embryo that form the vertebrae, ribs and muscles.
+hemivertebra; hemivertebrae = a vertebra with only one half formed. It can tilt the spine.
+syndactyly = joined fingers or toes, by skin or by bone.
+midface = the cheeks, nose and upper jaw.
+acanthosis nigricans = dark, thick, velvety skin in the folds of the body.
+Chiari malformation = the lower part of the brain sits too low and crowds the top of the spinal cord.
+cloverleaf skull = a skull with three lobes, caused by many seams closing before birth.
+distraction osteogenesis = slow pulling apart of cut bone, so that new bone fills the gap.
+coronal suture; coronal synostosis = the seam that runs from ear to ear over the top of the skull.
+lip pits; lip pit = small holes in the lower lip, on each side of the middle. They suggest Van der Woude syndrome.
+fontanelle; fontanelles = the soft spots between the skull bones of a baby.
+supernumerary teeth = more teeth than normal. They can block the adult teeth.
+parietal foramina = two holes in the bones at the back of the skull.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
