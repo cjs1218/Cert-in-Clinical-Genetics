@@ -6937,7 +6937,7 @@ SCID screening (TREC test) can pick up A-T, as T cells are low. The baby looks w
 A sister is 3 and walks well. Prior risk 1/4. Suppose 90% of affected children are ataxic by 3.
 0.25 × 0.10 ÷ (0.25 × 0.10 + 0.75) = 3%. Still not zero.
 ### Worked example 2: her future children
-If she is unaffected, she is a carrier with chance 2/3. Partner 1 in 100. Risk: 2/3 × 1/100 × 1/4 = 1 in 600.
+If she is unaffected, she is a carrier with chance 2/3. Partner 1 in 200, the figure UKCGG uses [@UKCGG ATM]. Risk: 2/3 × 1/200 × 1/4 = 1 in 1,200.
 ## D
 | Condition | Tells it apart |
 | Cerebral palsy | Does not get worse |
@@ -6994,6 +6994,7 @@ Slow decline in walking, speech and swallowing. Thinking is often near normal, a
 ## S
 Action for A-T, A-T Society, Ataxia UK.
 ## R
+- [UKCGG ATM guideline, 2025](https://www.ukcgg.org/media/12728/ukcgg_atm_guideline_version-1_feb-2025.pdf)
 - [Rothblum-Oviatt 2016: review](https://doi.org/10.1186/s13023-016-0543-7)
 - [Martakis 2026: levacetylleucine trial](https://doi.org/10.1016/S1474-4422%2826%2900158-4)
 - [Russo 2026: NEAT trial](https://doi.org/10.1016/S2352-4642%2826%2900125-2)

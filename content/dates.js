@@ -516,7 +516,7 @@ const DATES = {
 'xeroderma-pigmentosum': ['3vqlda', '2026-12-28'],
 'cockayne-syndrome': ['w7qb04', '2026-12-28'],
 'trichothiodystrophy': ['wxas1z', '2026-12-28'],
-'ataxia-telangiectasia': ['eik29g', '2026-12-28'],
+'ataxia-telangiectasia': ['ybd7s', '2026-12-28'],
 'bloom-syndrome': ['17oayju', '2026-12-28'],
 'nijmegen-breakage-syndrome': ['1w9godd', '2026-12-28']
 };
