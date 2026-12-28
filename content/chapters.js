@@ -393,14 +393,14 @@ H Renal calculi, fatigue and bone pain (hypercalcaemia). • Ulcers and diarrhoe
 E Facial angiofibromas, collagenomas, lipomas, visual fields and signs of acromegaly or Cushing syndrome.
 I Clinical diagnosis: two of parathyroid, pituitary and pancreatic or duodenal tumours, or one with an affected first-degree relative. • R217. • Calcium with PTH, prolactin, IGF-1, fasting bowel hormones, and MRI.
 D MEN2A, MEN4, familial isolated hyperparathyroidism, CDC73 disease, familial hypocalciuric hypercalcaemia and AIP disease.
-N Hyperparathyroidism affects over 95% by 50 and usually starts in the 20s. Pancreatic or duodenal tumours affect 30 to 80%, pituitary 30 to 40%, and adrenal lesions 20 to 40%. Thymic carcinoids are rare but aggressive, mainly in male smokers. Metastatic neuroendocrine tumours are the leading cause of death.
+N Hyperparathyroidism affects over 95% by 50 and usually starts in the 20s. Pancreatic or duodenal tumours affect 30 to 80%, pituitary 30 to 40%, and adrenal lesions about 20%, or 40% in some series. Thymic carcinoids are rare but aggressive, mainly in male smokers. Metastatic neuroendocrine tumours are the leading cause of death.
 M GeNotes schedule: prolactin, IGF-1, fasting glucose and insulin yearly from 5, with pituitary MRI every 3 years. • Calcium and parathyroid hormone yearly from 8. • Pancreatic hormones and abdominal imaging yearly from under 10. • Chest imaging every 1 to 2 years from 15. • Gastrin yearly from 20. • Other guidelines start some scans later. • Subtotal or total parathyroidectomy when indicated. • Proton pump inhibitor for gastrinoma. • Do not smoke.
 G Autosomal dominant, 1 in 2, near complete penetrance by 50. About 10% are de novo. Offer predictive testing from about 5, because biochemical screening starts then.
 P Check calcium before and during pregnancy: high maternal calcium harms the fetus and can cause newborn hypocalcaemia. PGT is possible.
 S AMEND.
 
 @multiple-endocrine-neoplasia-type-2
-B Activating RET variants cause medullary thyroid cancer (MTC). MEN2A makes up about 95%, and now includes familial MTC. MEN2B is about 5%. MEN2A usually alters extracellular cysteines (codons 609, 611, 618, 620, 634). MEN2B is almost always p.Met918Thr. About 1 in 30,000 to 35,000 people are affected.
+B Activating RET variants cause medullary thyroid cancer (MTC). MEN2B makes up about 5%. The rest is MEN2A, which now includes familial MTC. MEN2A usually alters extracellular cysteines (codons 609, 611, 618, 620, 634). MEN2B is almost always p.Met918Thr. About 1 in 30,000 to 35,000 people are affected.
 H Neck mass, diarrhoea, flushing, attacks of headache, sweating and palpitations, sudden death or collapse under anaesthetic. • Infant constipation or Hirschsprung disease (codons 609 to 620). • MEN2B: alacrima, constipation and hypotonia in infancy.
 E Thyroid and neck nodes, blood pressure, pruritic patch between the scapulae (cutaneous lichen amyloid, codon 634). • MEN2B: thick lips, tongue and eyelid neuromas, marfanoid build.
 I R218 for any MTC, or phaeochromocytoma with other features. • Calcitonin and CEA. • Plasma metanephrines. • Calcium.
@@ -496,14 +496,14 @@ P Women can have healthy pregnancies after gastrectomy with nutrition support. P
 S No Stomach For Cancer, OG Cancer support groups.
 
 @retinoblastoma
-B RB1 was the model for the two-hit theory. Incidence is about 1 in 15,000 to 20,000 births, or 40 to 50 UK children each year. About 40% have a germline variant. Most of these are de novo.
+B RB1 was the model for the two-hit theory. Incidence is about 1 in 16,000 to 18,000 births, or 40 to 50 UK children each year. About 45% have a germline variant. Most of these are de novo.
 H White reflex in photographs, strabismus, red eye, and age at diagnosis. • Any relative with eye loss or childhood ocular tumour. • Delay suggests a 13q14 deletion.
 E Red reflex, then examination under anaesthetic. • Growth, face and development for 13q deletion: broad brow, thick earlobes and long philtrum.
 I Test tumour first in unilateral disease to find both changes, then look for them in blood. • Blood first in bilateral disease. • R219, with dosage and deep sequencing for mosaicism. • MRI of the brain for a pineal tumour in germline cases.
 D Coats disease, persistent fetal vasculature, toxocara, retinopathy of prematurity, cataract, and benign retinoma.
-N Bilateral tumours present at about 12 months and unilateral at about 24 months. Survival is over 98% in the UK. Germline carriers have a lifelong risk of sarcoma, melanoma and other cancers, much higher after radiotherapy. Low-penetrance variants exist.
+N Bilateral tumours present at about 12 months and unilateral at about 24 months. Survival is over 95% in high-income countries. Germline carriers have a lifelong risk of sarcoma, melanoma and other cancers, much higher after radiotherapy. Low-penetrance variants exist.
 M Treatment only at Birmingham or the Royal London. • At-risk babies: ophthalmic examination from birth, every few weeks at first, then less often as set by the national protocol. • Survivors: prompt investigation of bone pain or nodules, and sun care. • Avoid radiotherapy where possible.
-G A person with bilateral disease has a 1 in 2 risk to each child. For unilateral disease with no testing, the child’s risk is about 7%. Siblings of a child with bilateral disease and clear parents: about 2%, or 5% if untested. Test the known variant to spare siblings repeated anaesthetics.
+G A person with bilateral disease has a 1 in 2 risk to each child. For unilateral disease with no testing, the child’s risk is about 7.5%. Siblings of a child with bilateral disease: about 2.5% without testing. Test the known variant to spare siblings repeated anaesthetics.
 P Offer testing before birth to allow early delivery and treatment. NIPD (R423) and PGT are available. Newborns at risk need ophthalmic surveillance in the first days.
 S Childhood Eye Cancer Trust (CHECT).
 

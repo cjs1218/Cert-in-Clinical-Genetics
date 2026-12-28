@@ -2753,16 +2753,19 @@ There is no reliable link between genotype and phenotype. Some families have mai
 ## X
 | Feature | Approximate frequency |
 | Hyperparathyroidism | About 95% [@Thakker 2014]; nearly all by 50 [@GeneReviews] |
-| Any pancreatic or duodenal tumour | About 40% clinically [@Thakker 2014]; up to 80% with imaging and at autopsy [@?] |
+| Any pancreatic or duodenal tumour | About 40% clinically [@Thakker 2014]; 30 to 70% across studies [@Thakker 2014] |
 | Gastrinoma | About 40% [@GeneReviews] |
 | Non-functioning pancreatic tumour | About a third by 50; over half on endoscopic ultrasound [@GeneReviews] |
-| Insulinoma | About 10% [@?] |
+| Insulinoma | About 10% [@Thakker 2014] |
 | Pituitary adenoma | 15 to 55% [@GeneReviews]; about 30% [@Thakker 2014] |
-| Adrenal lesion | 20 to 40%, mostly benign [@?] |
+| Adrenal enlargement | 20% of 715 people, and a tumour over 1 cm in 10%. Adrenocortical carcinoma made up 14% of the tumours, against 1.3% of sporadic incidentalomas [@Gatta-Cherifi 2012] |
+| Angiofibromas, collagenomas, lipomas | About 85%, 70% and 30% [@Thakker 2014] |
 | Thymic, lung or stomach carcinoid | 3 to 10% [@GeneReviews] |
 | Female breast cancer | 2.83 times the usual risk, in 190 women with MEN1 [@Dreijerink 2014] |
 ### Worked example
 A man aged 50 has an affected mother. The family variant is not known. His calcium has always been normal. If 95% of carriers have hypercalcaemia by 50, his risk is (0.5 × 0.05) ÷ (0.5 × 0.05 + 0.5) = about 5%. This helps only when the test is not available. A variant test is far better.
+### What shortens life
+In 758 French and Belgian patients, thymic tumours carried the highest risk of death (HR 4.64, 95% CI 1.73 to 12.41), followed by glucagonoma, VIPoma or somatostatinoma (4.29), non-functioning pancreatic tumours (3.43) and gastrinoma (1.89) [@Goudet 2010].
 ## D
 - Sporadic primary hyperparathyroidism.
 - MEN4 (CDKN1B).
@@ -2776,6 +2779,7 @@ A man aged 50 has an affected mother. The family variant is not known. His calci
 Hypercalcaemia usually starts in the 20s, but has been found before 10. Pituitary tumours can occur in childhood and may be larger than sporadic ones. Small pancreatic tumours often stay stable for years. Those over 2 cm are more likely to metastasise. Thymic carcinoid is rare but aggressive, and mostly affects men who smoke. Life expectancy has improved but remains shortened.
 ## M
 ### Surveillance: schedules differ
+There is no UKCGG one-page guideline for MEN1.
 | Test | GeNotes and Endocrine Society 2012 | GeneReviews |
 | Calcium and parathyroid hormone | Yearly from 8 | Yearly from 5 |
 | Prolactin and IGF-1 | Yearly from 5 | Yearly from 5 |
@@ -2823,6 +2827,8 @@ Test MEN1 first. The result changes the operation.
 ## S
 AMEND.
 ## R
+- [Goudet 2010: causes of death in 758 people](https://doi.org/10.1007/s00268-009-0290-1)
+- [Gatta-Cherifi 2012: adrenal disease in 715 people](https://doi.org/10.1530/EJE-11-0679)
 - [Brandi 2025: MEN1 recommendations](https://doi.org/10.1016/S2213-8587%2825%2900119-6)
 - [Thakker 2012: Endocrine Society guideline](https://doi.org/10.1210/jc.2012-1230)
 - [AACR 2025: surveillance in children](https://doi.org/10.1158/1078-0432.ccr-24-3860)
@@ -2839,7 +2845,7 @@ AMEND.
 - Exclude phaeochromocytoma before any operation, anaesthetic or birth.
 - Loss of RET function causes Hirschsprung disease, the opposite mechanism.
 ## B
-About 1 in 30,000 people are affected [@Marini 2006]. MEN2A makes up about 95% and now includes familial MTC. MEN2B is about 5% and more severe [@Marini 2006]. Germline RET variants explain 20 to 30% of all MTC, and 6 to 7% of apparently sporadic MTC [@GeneReviews].
+About 1 in 30,000 people are affected [@Marini 2006]. MEN2B makes up about 5% and is more severe [@Marini 2006]. The rest is MEN2A, which now includes familial MTC. Germline RET variants explain 20 to 30% of all MTC, and 6 to 7% of apparently sporadic MTC [@GeneReviews].
 ## T
 ### Mechanism
 RET on 10q11.2 is a receptor tyrosine kinase active in cells from the neural crest. Its normal partners are the GDNF growth factors.
@@ -2884,7 +2890,7 @@ p.Val804Met is common in the population and has low penetrance. When it is found
 ## X
 | Feature | MEN2A | MEN2B |
 | MTC [@GeneReviews] | About 95% | Nearly 100% |
-| Phaeochromocytoma | About half with codon 634 [@GeneReviews]; 10 to 30% with others [@?] | About half [@GeneReviews] |
+| Phaeochromocytoma | About half with codon 634 [@GeneReviews]; 10 to 30% with others [@?] | Bilateral in half by 28 [@Castinetti 2019] |
 | Parathyroid disease [@GeneReviews][@Marini 2006] | 20 to 30%, mainly with codon 634 | Under 1% |
 | Neuromas and typical face | No | Nearly all |
 ### De novo variants
@@ -2896,11 +2902,12 @@ About 5% of MEN2A and 75% of MEN2B are de novo [@?]. New p.Met918Thr variants al
 - Neuromas: PTEN hamartoma tumour syndrome, neurofibromatosis type 1.
 - Long thin build: Marfan syndrome, homocystinuria.
 ## N
-C-cell overgrowth comes first, then MTC, then nodal metastasis. With codon 918, metastasis can occur before 1. With codon 634, MTC is common by 5 to 10. Phaeochromocytomas appear from the teens to the 40s, are often bilateral and rarely metastasise. MTC does not take up iodine. After surgery, a calcitonin that is undetectable is reassuring. A short doubling time predicts worse outcome.
+C-cell overgrowth comes first, then MTC, then nodal metastasis. With codon 918, metastasis can occur before 1. With codon 634, MTC is common by 5 to 10. Phaeochromocytomas appear from the teens to the 40s, are often bilateral and rarely metastasise. MTC does not take up iodine. After surgery, a calcitonin that is undetectable is reassuring. In 345 people with p.Met918Thr, thyroidectomy before 1 gave long-term remission in 15 of 18 (83%), against 15% when it was later [@Castinetti 2019]. A short doubling time predicts worse outcome.
 ## M
 ### Order matters
 1. Test for phaeochromocytoma. 2. If present, give alpha blockade and remove it first. 3. Then operate on the thyroid and parathyroids.
 ### Surveillance
+There is no UKCGG one-page guideline for RET. These ages follow the American Thyroid Association, 2015.
 | Target | Highest and high risk | Moderate risk |
 | MTC | Early surgery, then calcitonin and CEA yearly | Calcitonin yearly from about 5 |
 | Phaeochromocytoma | Metanephrines yearly from 11 (some start at 8) | From 16 |
@@ -2939,6 +2946,7 @@ RET inhibitors have changed treatment. In a trial of 291 people with advanced RE
 ## S
 AMEND, British Thyroid Foundation.
 ## R
+- [Castinetti 2019: 345 people with MEN2B](https://doi.org/10.1016/S2213-8587(18)30336-X)
 - [American Thyroid Association guideline, 2015](https://doi.org/10.1089/thy.2014.0335)
 - [Hadoux 2023: selpercatinib in RET-mutant MTC](https://doi.org/10.1056/NEJMoa2309719)
 - [AACR 2025: surveillance in children](https://doi.org/10.1158/1078-0432.ccr-24-3860)
@@ -4647,24 +4655,24 @@ The Lily Foundation.
 @retinoblastoma
 ## K
 - The model for the two-hit theory of cancer (Knudson 1971).
-- All bilateral disease is heritable. About 15% of unilateral disease is too.
+- All bilateral disease is heritable. So is about 15% of unilateral disease [@Nag 2024].
 - Test tumour first in unilateral disease, and blood first in bilateral disease.
-- Ophthalmic surveillance for at-risk babies start at birth.
+- Ophthalmic surveillance for at-risk babies starts at birth.
 - Germline carriers have a lifelong risk of other cancers, made worse by radiotherapy.
 ## B
-Incidence is about 1 in 15,000 to 20,000 births, or 40 to 50 UK children a year. It is the commonest eye cancer in children. Survival is over 95% in high-income countries [@Dimaras 2015]. About 45% have hereditary disease [@Kamihara 2025], and most of these are de novo. Treatment is centred in Birmingham and London.
+Incidence is about 1 in 16,000 to 18,000 births [@Dimaras 2015], or 40 to 50 UK children a year [@?]. It is the commonest eye cancer in children. Survival is over 95% in high-income countries [@Dimaras 2015]. About 45% have hereditary disease [@Kamihara 2025], and about 75% of germline variants are de novo [@Nag 2024]. Treatment is centred in Birmingham and London.
 ## T
 ### RB1
 RB1 on 13q14 encodes a protein that holds back the cell cycle at the step from G1 to S. It does this by binding E2F. When both copies are lost in a developing cone cell, the cell keeps dividing.
 | Form | First hit | Second hit |
 | Heritable | In every cell | In retinal cells, often several times |
 | Not heritable | In one retinal cell | In the same cell |
-The disease looks dominant in families, but both copies must be lost in the cell. In about 65 to 70% of tumours, the second hit is loss of the normal chromosome region [@Dimaras 2015].
+The disease looks dominant in families, but both copies must be lost in the cell. In about 70% of tumours, the second hit is loss of the normal chromosome region [@Dimaras 2015].
 ### Variants
-- Point variants 75 to 80%, large deletions 15 to 20%, and promoter or deep intronic changes in a few.
+- Most are point variants. Large deletions are common enough to need dosage analysis, and a few are promoter or deep intronic changes.
 - Low-penetrance variants include p.Arg661Trp, some splice changes and in-frame deletions.
-- Germline mosaicism is found in at least 5% of affected children and in some parents.
-- A few unilateral tumours in very young babies have MYCN amplification with normal RB1.
+- Germline mosaicism is estimated in about 6% of unilateral cases [@Kamihara 2017]. Some parents are mosaic too.
+- About 1.4% of unilateral tumours have MYCN amplification with normal RB1, usually in very young babies. They are not heritable [@Dimaras 2015][@Nag 2024].
 ## H
 - White reflex in a photograph, strabismus, red or painful eye, visual impairment.
 - Age at diagnosis and number of tumours.
@@ -4684,7 +4692,7 @@ Red reflex and strabismus. Then examination under anaesthetic by a specialist. L
 ## V
 | Variant | Average picture |
 | Truncating, new or inherited | Bilateral, several tumours, penetrance over 90% [@Kamihara 2017] |
-| Low-penetrance missense, splice or promoter | Unilateral or no tumour; penetrance 25 to 60% |
+| Low-penetrance missense, splice or promoter | Unilateral, retinoma or no tumour; penetrance well below 90% |
 | Deletion that includes MED4 | Often fewer tumours |
 | Mosaic | Unilateral or later; risk to children up to 1 in 2 |
 Some low-penetrance families show a parent-of-origin effect, with higher risk when the variant comes from the father.
@@ -4692,14 +4700,13 @@ Some low-penetrance families show a parent-of-origin effect, with higher risk wh
 ### Risks to relatives without genetic testing
 | Relative of | Bilateral case | Unilateral case |
 | Child | 50% | 7.5% |
-| Parent | 5% | Under 1% |
-| Sibling | 2.5 to 5% | About 1% |
-| Niece or nephew | 1.3% | 0.4% |
-The 7.5% for unilateral disease comes from a 15% chance of a germline variant, halved [@Kamihara 2017].
+| Unaffected parent | 5% | 0.75% |
+| Sibling | 2.5% | 0.38% [@Athavale 2018] |
+These are chances of carrying the variant. The 7.5% for unilateral disease comes from a 15% chance of a germline variant, halved [@Athavale 2018].
 ### Residual risk after a normal blood test
 Unilateral disease with a normal blood test, when both tumour changes are known: germline risk falls to under 1%, from possible low-level mosaicism. Without tumour testing, a normal blood test (sensitivity about 95%) leaves about (0.15 × 0.05) ÷ (0.15 × 0.05 + 0.85) = 0.9%.
 ### Later cancers in germline carriers
-In hereditary disease, a third had a second cancer by 50 years after treatment (33%, 95% CI 29 to 37%) in a long US follow-up, where most had been given radiotherapy [@Schonfeld 2021]. External beam treatment raised the risk about 2.8 times in a Dutch cohort [@Marees 2008]. After unilateral non-hereditary disease the risk was not raised [@Schonfeld 2021]. Bone and soft tissue sarcomas lead, then melanoma. Lung and bladder cancer appear in adults, more in smokers.
+In hereditary disease, a third had a second cancer by 50 years after treatment (33%, 95% CI 29 to 37%) in a long US follow-up, where most had been given radiotherapy [@Schonfeld 2021]. In 1,927 British patients, cancers after heritable disease were 13.7 times more common than expected (95% CI 11.3 to 16.5), against 1.5 times (0.9 to 2.3) in non-heritable disease [@MacCarthy 2013]. In a 2026 European study, heritable survivors had a melanoma risk of 3.3% by 50 and 5.5% by 60 [@Shojaie 2026]. External beam treatment raised the risk about 2.8 times in a Dutch cohort [@Marees 2008]. After unilateral non-hereditary disease the risk was not raised [@Schonfeld 2021]. Bone and soft tissue sarcomas lead, then melanoma. Lung and bladder cancer appear in adults, more in smokers.
 ## D
 - Coats disease: unilateral, boys, leaking vessels.
 - Persistent fetal vasculature: microphthalmic eye.
@@ -4709,18 +4716,21 @@ In hereditary disease, a third had a second cancer by 50 years after treatment (
 - Norrie disease and familial exudative vitreoretinopathy.
 - Retinoma: a benign lesion with both copies lost, which signals germline risk or rare later change.
 ## N
-In North America, bilateral disease presents at about 12 to 15 months, and unilateral at about 24 to 27 months [@Nag 2024]. Tumours can appear up to about 5, and rarely later. Pineal tumour (trilateral disease) affects under 5% of germline cases, usually before 5. Most children keep useful sight in at least one eye.
+In North America, bilateral disease presents at about 12 to 15 months, and unilateral at about 24 to 27 months [@Nag 2024]. Tumours can appear up to about 5, and rarely later. Pineal or suprasellar tumour (trilateral disease) affects about 5.3% of bilateral cases, or 4.1% of all hereditary cases. More than 95% are diagnosed by 5 [@Kamihara 2017]. Most children keep useful sight in at least one eye.
 ## M
 ### Treating the eye
 Laser, freezing, chemotherapy into a vein, the eye artery or the vitreous, plaque radiotherapy, or removal of the eye. External beam radiotherapy is a last resort.
 ### Surveillance for at-risk babies
-| Age | Ophthalmic examination (one published plan) |
-| Birth to 6 months | Every 3 to 4 weeks |
-| 6 months to 3 years | Every 2 months or so |
-| 3 to 7 years | Every 3 to 6 months |
-| 7 to 10 years | Yearly |
-| Over 10 | Every 2 years |
-UK centres set the plan by risk. A baby who tests negative for the family variant needs no examinations.
+| Age | Ophthalmic examination (AACR, for RB1 carriers) |
+| Birth to 8 weeks | Every 2 to 4 weeks, awake |
+| 8 weeks to 12 months | Monthly, under anaesthetic |
+| 12 to 24 months | Every 2 months |
+| 24 to 36 months | Every 3 months |
+| 36 to 48 months | Every 4 months |
+| 48 to 60 months | Every 6 months |
+| 5 to 7 years | Every 6 months, awake [@Kamihara 2017] |
+This is US advice. There is no UKCGG one-page guideline for RB1: the two UK centres set the plan by risk, so follow theirs.
+Brain MRI: once at diagnosis in most European practice; every 6 months to 5 years in the United States [@Kamihara 2017]. A baby who tests negative for the family variant needs no examinations.
 ### Survivors
 - Teach warning signs: bone pain, nodules, headache, new moles. Investigate quickly.
 - Skin checks and sun care. No smoking.
@@ -4753,6 +4763,9 @@ UK centres set the plan by risk. A baby who tests negative for the family varian
 ## S
 Childhood Eye Cancer Trust (CHECT).
 ## R
+- [Shojaie 2026: melanoma after childhood cancer](https://doi.org/10.1093/jnci/djag094)
+- [MacCarthy 2013: later cancers in Britain](https://doi.org/10.1038/bjc.2013.228)
+- [Athavale 2018: genetics and family risks](https://doi.org/10.4103/tjo.tjo_37_18)
 - [Nag 2024: review](https://doi.org/10.4103/ijo.ijo_2414_23)
 - [Kamihara 2017: Retinoblastoma and Neuroblastoma Predisposition and Surveill](https://doi.org/10.1158/1078-0432.ccr-17-0652)
 - [Marees 2008: later cancers, Netherlands](https://doi.org/10.1093/jnci/djn394)
@@ -4760,6 +4773,9 @@ Childhood Eye Cancer Trust (CHECT).
 - [Dimaras 2015: overview](https://doi.org/10.1038/nrdp.2015.21)
 - [Kamihara 2025: predisposition and surveillance](https://doi.org/10.1158/1078-0432.CCR-24-3271)
 - [GeneReviews: retinoblastoma](https://www.ncbi.nlm.nih.gov/books/NBK1452/)
+## F
+2026-12-28
+
 @hereditary-hearing-loss
 ## K
 - About 1 to 2 per 1,000 babies have permanent hearing loss. At least half have a genetic cause.
@@ -12241,6 +12257,8 @@ First melanoma occurs at about 40, some 15 years earlier than usual. Tumours fou
 - Cardiac MRI every 6 to 12 months only if a first or second-degree relative had cardiac angiosarcoma.
 - No routine checks for leukaemia. Consider brain MRI only with a strong family history of brain tumours.
 - Predictive testing from about 18.
+### Sources for CDKN2A
+There is no UKCGG one-page guideline for CDKN2A. NICE covers pancreatic surveillance, and skin plans are set by local specialist teams.
 ### Pancreas
 - NICE advises offering pancreatic surveillance to people with CDKN2A variants when a first-degree relative has had pancreatic cancer. For other carriers, discuss it with the surveillance programme, as many accept them.
 - Usually through EUROPAC, from about 40, with yearly MRI or endoscopic ultrasound.
