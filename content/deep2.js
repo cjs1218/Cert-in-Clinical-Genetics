@@ -3750,6 +3750,7 @@ In the study that named it, 161 Amsterdam I families were split by tumour testin
 | One parent over 60 | 1 in 12 |
 | One parent under 45 | 1 in 6 to 10 |
 | High group | 1 in 5 or more |
+Pooled studies give the relative risks: 2.25 times with one affected first-degree relative, 3.87 times if a relative was diagnosed under 45, and 4.25 times with more than one affected relative [@Johns 2001].
 These come from older data. They are guides.
 ### Worked example: is this Lynch syndrome?
 A man had colorectal cancer at 44. Prior chance of Lynch is about 10%. The tumour has normal MMR staining. Staining misses about 6% of Lynch tumours, and is normal in about 85% of others.
@@ -3808,6 +3809,7 @@ Use the family pattern. If Amsterdam criteria are met, R210 in the best availabl
 ## S
 Colorectal cancer UK, Lynch Syndrome UK, Polyposis Registry (St Mark’s).
 ## R
+- [Johns 2001: pooled familial risks](https://doi.org/10.1111/j.1572-0241.2001.04677.x)
 - [Monahan 2020: BSG, ACPGBI and UKCGG guideline](https://doi.org/10.1136/gutjnl-2019-319915)
 - [Lindor 2005: familial colorectal cancer type X](https://doi.org/10.1001/jama.293.16.1979)
 - [McVeigh 2024: unexplained mismatch repair deficiency](https://doi.org/10.1136/jmg-2024-109886)
@@ -5957,7 +5959,7 @@ Metabolic Support UK, Bliss, Sands, Child Bereavement UK.
 - Cancers are unusual: sarcoma, thyroid, melanoma of soles and nose, meningioma.
 - Care is about vessels, diabetes, ulcers and early cancer checks.
 ## B
-Fewer than 1 in 200,000 to 1 million worldwide. In Japan it is about 1 in 100,000, and in Sardinia it is also commoner, because of founder variants. In Japan, about 1 in 150 people carry c.3139-1G>C. Diagnosis often comes 10 years or more after the first signs.
+Fewer than 1 in 200,000 to 1 million worldwide. In Japan it is about 1 in 100,000, and in Sardinia it is also commoner, because of founder variants. In Japan, about 1 in 150 people carry c.3139-1G>C [@Miller 2022]. Diagnosis often comes 10 years or more after the first signs.
 ## T
 WRN belongs to the RecQ family of helicases, with BLM and RECQL4. It unwinds unusual DNA shapes, helps repair breaks and looks after telomeres (chromosome ends). Without it, connective tissue cells stop dividing early and lose chunks of DNA.
 Nearly all pathogenic variants cut off the protein before the signal that takes it into the nucleus.
@@ -6011,7 +6013,7 @@ No clear link between variant and severity. In people of Japanese descent, sarco
 | Diabetes | 60 to 70% |
 | Skin ulcers | 65 to 75% by the 40s |
 | Any cancer | 25 to 45% |
-| More than one cancer | About 1 in 5 of those with cancer |
+| More than one cancer | 42 of 189 with cancer (22%) [@Lauper 2013] |
 In the Japanese registry, 67% of 51 people with a mean age of 49 had ulcers [@Aono 2024]. Higher blood pressure went with ulcers.
 ### Worked example: carrier partner
 A man with Werner syndrome asks about children. His partner is Japanese (carrier chance about 1 in 150).
@@ -6071,6 +6073,7 @@ Cells are not strongly sensitive to X-rays, but watch for extra toxicity with so
 ## S
 Contact, Gene People, International Registry of Werner Syndrome.
 ## R
+- [Lauper 2013: cancer spectrum in 189 people](https://doi.org/10.1371/journal.pone.0059709)
 - [Shoji 2025: nicotinamide riboside trial](https://doi.org/10.1111/acel.70093)
 - [Aono 2024: ulcers in the Japanese registry](https://doi.org/10.18632/aging.206161)
 - [Miller 2022: long-read sequencing](https://doi.org/10.1136/jmedgenet-2022-108485)
@@ -6265,11 +6268,11 @@ Full blood count and film. A normal count does not exclude the variant.
 ## V
 | Gene | Lifetime risk of haematological malignancy | Usual age |
 | DDX41 | Up to about 45% (UKCGG) | Mean 68; nearly all after 40 |
-| CEBPA (first part of the gene) | Over 80% | Mean 25 |
-| RUNX1 | 35 to 45% | Mean 33 to 38 |
-| GATA2 | About 75 to 80% | Teens to 30s |
-| ANKRD26 | About 8 to 10% | Middle age |
-| ETV6 | About 30% | Childhood on |
+| CEBPA (first part of the gene) | About 90% | Median 25 [@Trottier 2024] |
+| RUNX1 | 30 to 50% | Median 29 to 33 [@Trottier 2024] |
+| GATA2 | About 75% | Median 20 [@Trottier 2024] |
+| ANKRD26 | About 8 to 10% | 30 to 70 [@Trottier 2024] |
+| ETV6 | About 30% | Very variable, from childhood [@Trottier 2024] |
 Most come from families chosen because several people were ill, so true risks may be lower. For DDX41, truncating variants carry more risk than missense, and men more than women.
 ## X
 ### Donor question
@@ -6336,6 +6339,7 @@ Joint meeting: haematology, genetics, laboratory, donor team. The donor is a pat
 ## S
 Haematological malignancy UK, Leukaemia Care, Anthony Nolan, RUNX1 Research Program.
 ## R
+- [Trottier 2024: inherited blood cancer risk](https://doi.org/10.1016/j.beha.2024.101537)
 - [UKCGG 2026: DDX41 guideline](https://www.ukcgg.org/media/12638/ddx41_management_2026.pdf)
 - [Speight 2026: UK consensus](https://doi.org/10.1111/bjh.70404)
 - [Speight 2023: first UK consensus](https://doi.org/10.1111/bjh.18675)
@@ -6394,7 +6398,7 @@ Urine HVA and VMA, scan, mIBG scan, marrow, biopsy with MYCN, ALK, 11q and ploid
 | Change | Picture |
 | Alanine repeat 20/24 to 20/25 | Breathing problem; tumour rare |
 | Repeat 20/28 to 20/33 | Severe breathing problem; tumour in about 4 to 5% |
-| Other changes (NPARM) | Hirschsprung in most; tumour in up to 40 to 50% |
+| Other changes (NPARM) | Hirschsprung in most; tumour in up to 40 to 50% [@Kamihara 2017] |
 ## V
 Children with p.Phe1174 or p.Phe1245 ALK change from de novo variants may have severe early feeding and respiratory complications and brainstem signs, with many tumours.
 Familial cases start younger (about 9 months) and more often have several tumours.
@@ -6469,6 +6473,7 @@ PHOX2B: lifelong night ventilation plan, cardiac rhythm checks, bowel review.
 ## S
 Neuroblastoma UK, Solving Kids’ Cancer UK, CCLG, CCHS Family Network.
 ## R
+- [Kamihara 2017: predisposition and surveillance](https://doi.org/10.1158/1078-0432.CCR-17-0652)
 - [Kamihara 2024: predisposition and surveillance](https://doi.org/10.1158/1078-0432.CCR-24-0237)
 - [GeneReviews: ALK-related neuroblastoma](https://www.ncbi.nlm.nih.gov/books/NBK24599/)
 - [GeneReviews: congenital central hypoventilation](https://www.ncbi.nlm.nih.gov/books/NBK1427/)
@@ -6530,8 +6535,8 @@ In 18 US patients, stop variants in exons 3 and 5 went with severe neuropathy. A
 In 69 Turkish patients, 55% had XP-C and 22% the variant type. None of the four with XP-D had neuropathy, yet three of eight with XP-E did.
 ## X
 | Risk without protection | Figure, about |
-| Non-melanoma skin cancer under 20 | 10,000 times others |
-| Melanoma under 20 | 2,000 times |
+| Non-melanoma skin cancer under 20 | 10,000 times others [@Lehmann 2011] |
+| Melanoma under 20 | 2,000 times [@Lehmann 2011] |
 | Median age at first skin cancer | 9 |
 | Internal cancers | Raised, up to 30 times or more |
 In 116 UK patients, 7 (6%) had cancer or pre-cancer change on the lip or in the mouth [@Nayee 2026]. The youngest was 9.
@@ -6906,7 +6911,7 @@ ATM is an enzyme that senses a double-strand DNA break. It then halts the cell c
 | Spine, feet | Curve, turned-in feet |
 | Chest | Weak cough, crackles |
 ## I
-- Alpha-fetoprotein: raised in over 95% after 2 years. Under 2, all babies are high.
+- Alpha-fetoprotein: raised in over 95% after 2 years [@Rothblum-Oviatt 2016]. Under 2, all babies are high.
 - R295 for ATM gene testing. R294 for DNA repair testing if unclear.
 - IgG, A, M, E, lymphocyte subsets, vaccine responses.
 - MRI: often normal at first; cerebellum shrinks later.
@@ -7248,7 +7253,7 @@ Immunodeficiency UK, Contact, Gene People.
 - MEN1 is the commonest cause. CDC73 carries a cancer risk.
 - The gene changes the operation, so test before surgery, not after.
 ## B
-Primary hyperparathyroidism affects about 1 in 1,000 adults, and more women over 50. In people under 30 to 45, about 1 in 10 or more have a gene finding.
+Primary hyperparathyroidism affects about 8 to 9 in 1,000 adults, and more women over 50 [@English 2024]. In people under 30 to 45, about 1 in 10 or more have a gene finding.
 ## T
 | Gene | Condition | Parathyroid picture |
 | MEN1 | MEN1 | All glands, uneven, often by 20 to 25 |
@@ -7290,8 +7295,8 @@ RET codon 634: highest rate of parathyroid disease in MEN2A.
 ## X
 | CDC73 feature | How often, about |
 | Any CDC73 disease by 50, in relatives who tested positive | 65% (48 to 82%) [@van der Tuin 2017] |
-| Hyperparathyroidism over life, from families with known disease | 80 to 95% [@?] |
-| Parathyroid cancer | 10 to 15%, or more |
+| Hyperparathyroidism over life, from families with known disease | up to 95% [@English 2024] |
+| Parathyroid cancer | About 15% [@Minisola 2022] |
 | Jaw fibroma | 25 to 50% |
 | Renal cysts or tumours | 15 to 20% |
 | Uterus tumours | Up to 75% of women |
@@ -7303,7 +7308,7 @@ A man of 50 has a mother with a CDC73 variant. His calcium is normal. Suppose 65
 0.5 × 0.35 ÷ (0.5 × 0.35 + 0.5) = 26%. So a normal calcium is not enough. Test the variant.
 ## D
 - Familial hypocalciuric hypercalcaemia.
-- Sporadic single adenoma: over 80% of all cases.
+- Sporadic single adenoma: about 80% of all cases [@English 2024].
 - Lithium, thiazide.
 - Tertiary disease from renal failure.
 - Vitamin D deficiency with high PTH and normal calcium.
@@ -7359,6 +7364,8 @@ Cinacalcet lowers calcium when surgery is not possible. Fluids and bisphosphonat
 ## S
 AMEND, Hyperparathyroid UK.
 ## R
+- [Minisola 2022: epidemiology and genetics](https://doi.org/10.1002/jbmr.4665)
+- [English 2024: genetics review](https://doi.org/10.1007/s42000-023-00508-9)
 - [van der Tuin 2017: CDC73 in the Netherlands](https://doi.org/10.1210/jc.2017-01249)
 - [Wasserman 2025: childhood surveillance](https://doi.org/10.1158/1078-0432.CCR-24-3860)
 - [Taylor 2026: limits of urine calcium](https://doi.org/10.1097/XCS.0000000000002166)
@@ -7376,9 +7383,9 @@ AMEND, Hyperparathyroid UK.
 Older figures were 1 in 10,000 to 80,000. In 2026, a gene-first study of about 490,000 UK Biobank volunteers found type 1 variants in 33 per 100,000. It is therefore likely that most people with it do not know.
 ## T
 | Type | Gene | Share, about |
-| 1 | CASR | 65% |
-| 2 | GNA11 | Under 5% |
-| 3 | AP2S1 (codon 15) | 5 to 10% |
+| 1 | CASR | 65% [@English 2024] |
+| 2 | GNA11 | Under 1% [@English 2024] |
+| 3 | AP2S1 (codon 15) | Under 10% [@English 2024] |
 | Unknown | None found | 20 to 30% |
 The receptor sits on parathyroid and renal cells. Hypercalcaemia switches it on, which lowers PTH and lets calcium into urine. With one weak copy, the body “thinks” calcium is normal when it is high.
 ### The mirror image
@@ -7397,7 +7404,7 @@ Usually normal. Look for a neck scar. In a baby: tone, chest shape, breathing, f
 ### Blood and urine
 | Test | This condition | Primary hyperparathyroidism |
 | Calcium | Mild rise | Mild to high |
-| PTH | Normal, or slightly high in 1 in 5 | High or high-normal |
+| PTH | Normal, or slightly high in 1 in 5 | High or high-normal [@Hannan 2016] |
 | Magnesium | High-normal | Low-normal |
 | Phosphate | Low-normal | Low |
 | Clearance ratio | Usually under 0.01 | Usually over 0.02 |
@@ -7478,6 +7485,8 @@ Prenatal testing is rarely asked for, except for the severe form.
 ## S
 Parathyroid UK, AMEND.
 ## R
+- [Hannan 2016: calcium-sensing receptor](https://doi.org/10.1530/jme-16-0124)
+- [English 2024: genetics review](https://doi.org/10.1007/s42000-023-00508-9)
 - [Charoenngam 2026: UK Biobank study](https://doi.org/10.1093/jbmr/zjag129)
 - [Taylor 2026: limits of urine tests](https://doi.org/10.1097/XCS.0000000000002166)
 
@@ -8289,11 +8298,11 @@ The white line alone (posterior embryotoxon) is found in about 10 to 15% of heal
 ## X
 ### 96 children in Thailand and the US (2026 reports)
 | Finding | Figure |
-| Glaucoma over about 8 years | 55 to 57% |
+| Glaucoma over about 8 years | 55 to 57% [@Seresirikachorn 2026] |
 | Of these, needed surgery | 70%, median age 6 months [@Seresirikachorn 2026: surgery results] |
 | Blind at first visit, eyes with glaucoma | 17% |
 | Blind at 5 years | 28% |
-| Blind at 10 years | 36% |
+| Blind at 10 years | 36% [@Seresirikachorn 2026] |
 | All with a FOXC1 variant | Had glaucoma |
 These were children at major eye centres, so milder families are under-counted. Diagnosis at birth and congenital heart defects went with higher glaucoma risk.
 ### Worked example: a baby of an affected parent
@@ -8551,10 +8560,10 @@ Stop variants give full disease. Missense variants give better sight on average.
 | Outcome | Figure, about |
 | Sight 6/60 or so | Most |
 | Nystagmus | 90% |
-| Cataract | 50 to 85% |
+| Cataract | Up to 90% [@Romano 2026] |
 | Glaucoma | About half, often from late childhood |
 | Cornea disease | Up to 80% with age |
-| Wilms tumour if WT1 is lost | 45 to 60% |
+| Wilms tumour if WT1 is lost | 45 to 60% [@Kalish 2024] |
 | Renal failure in WAGR | Up to half by adult life in older data |
 ### Worked example: how safe is one clear scan?
 A sporadic baby has not yet had a DNA result. Say the chance of WT1 loss is 25%, and Wilms risk with loss is 50%. Risk of Wilms: 0.25 × 0.5 = about 12%. One clear scan does not remove this, because the tumour can grow in weeks. DNA dosage is what frees the child from scans.
@@ -8611,6 +8620,7 @@ A London trial placed donor cells on a collagen sheet in nine adults with severe
 ## S
 Aniridia Network, International WAGR Syndrome Association, RNIB.
 ## R
+- [Kalish 2024: Wilms tumour surveillance](https://doi.org/10.1158/1078-0432.CCR-24-2100)
 - [Romano 2026: European guidelines](https://doi.org/10.1111/aos.17587)
 - [Kaye 2026: corneal cell transplant trial](https://doi.org/10.1001/jamaophthalmol.2026.2701)
 - [GeneReviews: PAX6 aniridia syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1360/)
@@ -8877,7 +8887,7 @@ Childhood Cataract Network, RNIB, Lowe Syndrome Trust, Galactosaemia Support Gro
 - Most people with juvenile glaucoma have no gene found.
 ## B
 | Type | Age | How common |
-| Congenital | Birth to 3 | 1 in 10,000 to 20,000; 1 in 2,500 in some related communities |
+| Congenital | Birth to 3 | About 1 in 10,000 in Western countries; 1 in 2,500 in the Middle East [@Ou 2018] |
 | Juvenile open-angle | 4 to 40 | About 1 in 50,000 |
 | Adult | Over 40 | 2 in 100 |
 ## T
@@ -8917,7 +8927,7 @@ Then look for: port-wine mark (Sturge-Weber), patches (NF1), odd pupils (Axenfel
 | Congenital, Middle East or Roma families | 50 to 90% |
 | Congenital, UK or northern Europe | 15 to 30% |
 | Juvenile, Spain (2025) | About 1 in 5, including congenital |
-| Juvenile, Nigeria (2025) | MYOC in up to 9% |
+| Juvenile, Nigeria (2025) | MYOC in up to 9% [@Olawoye 2025] |
 In the Spanish study of 28 people, exome testing gave three more answers after CYP1B1 and MYOC were clear. All three people had syndromic features.
 ## V
 | MYOC variant | Usual course |
@@ -8985,6 +8995,7 @@ Warn MYOC carriers to tell doctors before any steroid.
 ## S
 Glaucoma UK, RNIB, Sturge Weber UK.
 ## R
+- [Ou 2018: CYP1B1 variants](https://doi.org/10.1042/bsr20180056)
 - [Olawoye 2025: MYOC in Nigeria](https://doi.org/10.1016/j.ogla.2025.04.010)
 - [Laguna 2025: exome testing in Spain](https://pmc.ncbi.nlm.nih.gov/articles/PMC13002345/)
 
@@ -9285,7 +9296,7 @@ Children may be told that the eyes look normal, or that they are pretending. Tes
 - Glucose and ECG if mitochondrial.
 - Test parents or children to show that two ABCA4 variants are on opposite copies.
 ### One ABCA4 variant only
-Up to 1 in 20 to 50 healthy people have one. So one variant with the wrong picture is a chance finding. With the right picture, look for: intronic change, a second milder variant such as p.Asn1868Ile, or a deletion.
+Up to 1 in 20 healthy people have one [@Tanna 2017]. So one variant with the wrong picture is a chance finding. With the right picture, look for: intronic change, a second milder variant such as p.Asn1868Ile, or a deletion.
 ## V
 | Pair in ABCA4 | Usual result |
 | Two severe | Cone-rod disease, start under 10 |
@@ -53272,7 +53283,7 @@ The panel includes TP53, NF1, RB1, DICER1, RECQL4, WRN and TBXT. It does not inc
 | Study | Result |
 | 488 people sent for panel testing, 2026 | 26%, against 11% of controls [@Rodriguez-Hernandez 2026] |
 | 41 Norwegian children, 2024 | 17% |
-| 299 children with rhabdomyosarcoma | 11%; 30% of these were new |
+| 299 children with rhabdomyosarcoma | 11%; 30% of these were new [@Luckie 2027] |
 Controls also carry variants, so not every finding is the cause.
 ### Sum 2: a TP53 prior
 Practice numbers, not from a study. Osteosarcoma at 15: suppose 4% carry TP53. Suppose a mother with breast cancer at 32 is 10 times more likely if they do. Odds: 0.04/0.96 × 10 = 0.42. Chance: 29%. The family history has turned a small chance into a strong reason to test.
@@ -53408,12 +53419,12 @@ Paired tumour and blood genome is offered to children and young people with susp
 ## X
 ### Sum 1: yield in children
 | Study | Result |
-| 1,022 with medulloblastoma | 5 to 6% overall; 14 to 20% if SHH |
-| Children with SHH, after ELP1 was found | 40% |
-| 280 with glioma, California | 11%; 14% if glioblastoma |
+| 1,022 with medulloblastoma | 5 to 6% overall; 14 to 20% if SHH [@Waszak 2018] |
+| Children with SHH, after ELP1 was found | 40% [@Waszak 2020] |
+| 280 with glioma, California | 11%; 14% if glioblastoma [@Muskens 2020] |
 | 108 Korean children and young adults | 16% |
 ### Sum 2: adults with glioma
-In 2,187 people, 11% had a variant. NF1 and TP53 variants had lost the second copy in nearly all tumours, so they were causes. For Lynch genes this was only 10 of 19. So a variant is not always the reason.
+In 2,187 people, 11% had a variant [@Nandakumar 2025]. NF1 and TP53 variants had lost the second copy in nearly all tumours, so they were causes. For Lynch genes this was only 10 of 19 [@Nandakumar 2025]. So a variant is not always the reason.
 ### Sum 3: SUFU at birth
 A SUFU parent has a baby. Chance of the variant: 1 in 2. Chance of medulloblastoma if carried: about 7 to 9%, or higher in Gorlin families [@Hansford 2024]. Untested baby: about 4%. This is enough to offer testing at birth.
 ### Sum 4: family history is not enough
@@ -53463,6 +53474,7 @@ SHH medulloblastoma with TP53 has a poor outlook: about 1 in 4 children alive at
 ## S
 The Brain Tumour Charity. Brainstrust. Children’s Cancer and Leukaemia Group.
 ## R
+- [Muskens 2020: glioma in California](https://doi.org/10.1093/neuonc/noaa014)
 - [Waszak 2018: genes in medulloblastoma](https://doi.org/10.1016/S1470-2045%2818%2930242-0)
 - [Waszak 2020: ELP1](https://doi.org/10.1038/s41586-020-2164-5)
 - [Nandakumar 2025: 2,187 people with glioma](https://doi.org/10.1007/s00401-025-02935-x)
@@ -53534,12 +53546,12 @@ Low-level mosaicism in the child is possible. Tell the family what remains uncer
 ## X
 ### Sum 1: germline or not?
 | Age or pattern | Chance of a germline variant |
-| Any rhabdoid tumour | 25 to 35% |
+| Any rhabdoid tumour | 25 to 35% [@Kim 2025] |
 | Present at birth | 66 to 80% |
 | Median age, germline | 4 to 7 months |
 | Median age, sporadic | About 18 months |
 ### Sum 2: penetrance
-Figures over 90% by 5 years for SMARCB1 come from families found because of a sick child. True risk is probably lower. For SMARCA4, the risk is not known.
+Figures over 90% by 5 years for SMARCB1 come from families found because of a sick child [@Kim 2025]. True risk is probably lower. For SMARCA4, the risk is not known.
 ### Sum 3: a new baby
 Parents’ blood is clear, and the first child has a germline variant. Risk is not zero, because of mosaic eggs or sperm. Say “a few per cent”, and offer testing in each pregnancy.
 ### Sum 4: a carrier parent
@@ -53682,8 +53694,8 @@ MIPOGG is a free app that suggests whom to refer. In 658 children it found 91% o
 ## X
 ### Sum 1: how common?
 | Study | Result |
-| 1,120 US children, 2015 | 8.5% |
-| 961 children, 2018 | 7 to 8% |
+| 1,120 US children, 2015 | 8.5% [@Zhang 2015] |
+| 961 children, 2018 | 7 to 8% [@Gröbner 2018] |
 | 198 Danish children, all comers | 15%, of which 11% were childhood conditions [@Byrjalsen 2020] |
 | 23,429 people under 35, pooled 2026 | 9.8% [@Nielsen 2026] |
 TP53, RB1 and NF1 each explained about 1% of all childhood cancer.

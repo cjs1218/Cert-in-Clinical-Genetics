@@ -9,7 +9,7 @@ String.raw`
 - Dominant disorder of mismatch repair: MLH1, MSH2, MSH6, PMS2, or a 3′ EPCAM deletion that silences MSH2.
 - Counsel by gene, sex and age. A single “Lynch risk” is no longer acceptable.
 - Tumour testing comes first. The IHC pattern, BRAF and MLH1 methylation decide who needs a germline test.
-- Colonoscopy every 2 years from 25 (MLH1, MSH2) or 35 (MSH6, PMS2). Aspirin 75 mg daily, or 150 mg if BMI is 30 or more. Discuss risk-reducing gynaecological surgery by gene.
+- Colonoscopy every 2 years from 25 (MLH1, MSH2) or 35 (MSH6, PMS2). Aspirin 75 mg daily; consider 150 mg if BMI is 30 or more. Discuss risk-reducing gynaecological surgery by gene.
 - Two pathogenic variants in the same gene cause constitutional mismatch repair deficiency (CMMRD), a childhood cancer syndrome.
 ## B
 Lynch syndrome is one of the commonest cancer predisposition syndromes. About 1 in 280 people carry a variant in one widely used estimate [@GeneReviews], and 1 in 350 to 450 in a 2026 Lancet review [@Ryan 2026]. Most do not know. It accounts for about 3% of colorectal and 3% of endometrial cancers [@GeneReviews]. Estimated carrier frequency differs by gene: PMS2 about 1 in 714, MSH6 1 in 758, MLH1 1 in 1,946 and MSH2 1 in 2,841 [@GeneReviews]. MLH1 and MSH2 dominate clinic cohorts because their penetrance is higher.
@@ -51,11 +51,11 @@ BRAF V600E is common in sporadic MLH1-deficient colorectal cancer and very rare 
 ### Other deficient tumours (UK consensus 2026)
 | Tumour | Next step |
 | Stomach | MLH1 methylation first, as for bowel and uterus |
-| Urinary tract, small bowel, pancreas, adrenal cortex, glioma | Germline test straight away. About 10% or more have Lynch syndrome [@?] |
+| Urinary tract, small bowel, pancreas, adrenal cortex, glioma | Germline test straight away. About 10% or more have Lynch syndrome [@McVeigh 2026] |
 | Sebaceous carcinoma | Germline test, even without tumour testing |
 | Single sebaceous adenoma | Not routine. Consider with several, early onset, a site away from the eye or family history |
 | Any other type | Only if personal or family history qualifies |
-In 15,045 patients with more than 50 cancer types, Lynch syndrome was found in 16.3% of those with highly unstable tumours, against 0.3% with stable tumours [@Latham 2019]. By site, Lynch syndrome explained 38% of highly unstable urothelial cancers, 19% of bowel, 15% of stomach, 14% of pancreatic, 12% of small bowel and 11% of adrenocortical cancers [@?]. Use IHC for glioma, as MSI testing can miss it. The consensus is not the Test Directory, so check current R210 criteria.
+In 15,045 patients with more than 50 cancer types, Lynch syndrome was found in 16.3% of those with highly unstable tumours, against 0.3% with stable tumours [@Latham 2019]. By site, Lynch syndrome explained 38% of highly unstable urothelial cancers, 19% of bowel, 15% of stomach, 14% of pancreatic, 12% of small bowel and 11% of adrenocortical cancers [@McVeigh 2026]. Use IHC for glioma, as MSI testing can miss it. The consensus is not the Test Directory, so check current R210 criteria.
 ### Step 2: germline testing (R210)
 R210 covers the mismatch repair genes with dosage analysis. Routes include a mismatch repair deficient tumour that points to Lynch syndrome, a family that meets the modified Amsterdam criteria whatever the tumour result, and suspected CMMRD with a score of 3 or more.
 ### Step 3: no germline variant found
@@ -79,8 +79,10 @@ Cumulative risk by 75, as used in UKCGG guidance (version 5) [@UKCGG gene-specif
 | Stomach | 9 / 4% | 8 / 4% | Not clearly raised | Not clearly raised |
 | Small bowel | 8 / 5% | 7 / 4% | About 3% in men | Not clearly raised |
 | Brain | – | 7 / 2% | – | – |
+| Pancreas | – | 3 / 4% | 2% in women | Not clearly raised |
+| Bile duct or gall bladder | – | 5 / 2% | – | Not clearly raised |
 | Prostate | 16% | 24% | – | – |
-Compare with population risks of about 2 to 3% for colorectal and 1% for ovarian cancer [@?]. In UK Biobank, a population cohort, risk by 70 was much lower: 11.8% for colorectal cancer (1.7% in non-carriers) and 13.4% for endometrial cancer (1.0%) across all four genes [@Fummey 2024]. For PMS2, the largest family study gave 13% for men and 12% for women by 80, against 6.6% and 4.7% in the population [@Ten Broeke 2018]. Estimates differ between studies: an earlier Prospective Lynch Syndrome Database report (Møller 2018) gave 46%, 43% and 15% for colorectal cancer in MLH1, MSH2 and MSH6 [@Møller 2018]. State which source you are using.
+Population risks by 75 are 3% for colorectal cancer in men and 2% in women, 2% for endometrial, 1% for ovarian and 9% for prostate cancer [@UKCGG questions]. The database figures come from carriers having regular colonoscopy. For PMS2, the same database gave 33% for men, but with a range of 13 to 69% [@UKCGG PMS2]. In UK Biobank, a population cohort, risk by 70 was much lower: 11.8% for colorectal cancer (1.7% in non-carriers) and 13.4% for endometrial cancer (1.0%) across all four genes [@Fummey 2024]. For PMS2, the largest family study gave 13% for men and 12% for women by 80, against 6.6% and 4.7% in the population [@Ten Broeke 2018]. Estimates differ between studies: an earlier Prospective Lynch Syndrome Database report (Møller 2018) gave 46%, 43% and 15% for colorectal cancer in MLH1, MSH2 and MSH6 [@Møller 2018]. State which source you are using.
 ## D
 - Sporadic MLH1 methylation, usually in older patients.
 - Lynch-like cancer from two acquired variants.
@@ -99,13 +101,16 @@ Survival after colorectal, endometrial and ovarian cancer under surveillance is 
 | Hysterectomy and BSO | Discuss, not before 35 to 40 | Discuss, not before 35 to 40 | Hysterectomy after the menopause; not supported before |
 - Register carriers on the national Lynch portal so that colonoscopy recall is reliable.
 - Test for H. pylori at diagnosis or before aspirin, and treat it.
+- Check that blood pressure is normal before aspirin. Stop by 70. The effect lasts at least 10 years, so a planned break is reasonable [@UKCGG questions].
+- Advise 30 to 35 g of fibre a day, less red and processed meat, and a healthy weight [@UKCGG MSH2].
+- In a surveillance database, hysterectomy at 40 would prevent endometrial cancer by 50 in 13% (MLH1), 16% (MSH2), 11% (MSH6) and 0% (PMS2). Surgery to the ovaries at 40 would prevent ovarian cancer by 50 in 4%, 8%, 0% and 0% [@UKCGG questions].
 - After premenopausal oophorectomy, offer HRT to about 51 unless there is a contraindication.
 - Endometrial and ovarian screening are for research only. Investigate abnormal bleeding quickly.
 - PSA can be considered from 40 in MLH1 and MSH2 carriers.
 ### Aspirin dose and BMI
 | BMI | Daily dose |
 | Under 30 | 75 mg |
-| 30 or more | 150 mg can be taken if there is no reason against it |
+| 30 or more | 75 mg as standard; 150 mg can be considered if there is no reason against it |
 Aspirin may work less well at higher body weight, but the BMI at which the dose should change is uncertain. The UKCGG questions and answers (September 2025) say that people with a BMI over 30 should be offered low-dose aspirin as standard and may want to consider 150 mg. The National Lynch Syndrome Network (November 2025) and NHS primary care guidance (April 2026) give 150 mg for a BMI of 30 or more. Older leaflets listed 150 mg, or 300 mg for a BMI over 30, so ask what a patient takes now. It is reasonable to reduce an older, higher dose.
 - Recalculate BMI at review, as weight can change over years of treatment.
 - Check blood pressure, renal function, interacting medicines and bleeding risk at either dose.
@@ -139,7 +144,7 @@ Discuss family plans before surgery. PGT-M is licensed for Lynch syndrome genes.
 ? A carrier says that colonoscopy will prevent cancer. Is she right?
 = Not completely. It finds and removes adenomas and finds cancers early, which lowers deaths. Some cancers still appear between examinations, so symptoms need prompt review.
 ? An MLH1 carrier aged 32 has a BMI of 34. What aspirin dose do you discuss?
-= 150 mg daily, if there is no reason against it, after H. pylori testing. Explain that 75 mg is the dose for a BMI under 30, and that the evidence for changing dose by weight is limited.
+= 75 mg daily is standard. UKCGG says that 150 mg can be considered at a BMI over 30 if there is no reason against it, and other UK guidance gives 150 mg. Test for H. pylori and check blood pressure first. Explain that the evidence for changing dose by weight is limited.
 ? How would you explain CaPP3 to a carrier who takes no other medicines?
 = Low-dose aspirin looked similar to the high dose for cancer, with less bleeding. The trial had no placebo group, so the proof that aspirin works comes from CAPP2.
 ## W
@@ -149,6 +154,10 @@ Discuss family plans before surgery. PGT-M is licensed for Lynch syndrome genes.
 ## S
 Lynch Syndrome UK, Colorectal cancer UK, The Eve Appeal.
 ## R
+- [McVeigh 2026: mismatch repair deficiency outside bowel and uterus](https://doi.org/10.1136/jmg-2026-111623)
+- [UKCGG MSH2 guideline, version 5](https://www.ukcgg.org/media/12840/msh2-guidelines-v5_final.pdf)
+- [UKCGG MSH6 guideline, version 5](https://www.ukcgg.org/media/12841/msh6-guidelines-v5_final.pdf)
+- [UKCGG PMS2 guideline, version 5](https://www.ukcgg.org/media/12842/pms2-guidelines-v5_final.pdf)
 - [UKCGG gene-specific Lynch guidelines, version 5](https://www.ukcgg.org/media/12839/mlh1-guidelines-v5_final.pdf)
 - [Ryan 2026: Lynch syndrome, Lancet review](https://doi.org/10.1016/S0140-6736(26)01600-4)
 - [GeneReviews: Lynch syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1211/)
@@ -216,7 +225,14 @@ Variants in a central region near exon 11 (the ovarian cancer cluster region) ca
 | By 60 | 56% (51 to 61) | 20% (16 to 26) |
 | By 70 | 66% (61 to 72) | 41% (33 to 50) |
 | By 80 | 72% (65 to 79) [@UKCGG BRCA1][@Kuchenbaecker 2017] | 44% (36 to 53) [@UKCGG BRCA1][@Kuchenbaecker 2017] |
-Second primary cancer in the other breast: about 40% at 20 years after the first. Incidence rises steeply to 30 to 40, then stays level [@Kuchenbaecker 2017].
+### Cancer in the other breast, by time since the first
+| Years | Risk (95% CI) |
+| Up to 5 | 13% (10 to 16) |
+| Over 5 to 10 | 23% (20 to 27) |
+| Over 10 to 15 | 32% (28 to 36) |
+| Over 15 to 20 | 40% (35 to 45) |
+| Over 20 | 53% (44 to 62) [@UKCGG BRCA1] |
+Breast cancer incidence rises steeply to 30 to 40, then stays level [@Kuchenbaecker 2017]. The population risk by 80 is about 10% for breast and 1.5% for ovarian cancer [@UKCGG BRCA1].
 | Men and other sites | Risk |
 | Male breast cancer | 0.4% by 80 (95% CI 0.1 to 1.5) [@UKCGG BRCA1][@Li 2022]; 1 to 2% in GeneReviews [@GeneReviews] |
 | Prostate | Studies conflict: UKCGG quotes 17% by 85 in one and no clear increase in another [@UKCGG BRCA1][@Nyberg 2020][@Li 2022]. The 17% allows for extra PSA testing; without that it was 29% |
@@ -230,7 +246,7 @@ Triple negative cancers grow quickly and can appear between screens. High-grade 
 Ovarian cancers in carriers respond well to platinum and PARP inhibitors, and short-term survival is better than in non-carriers.
 ## M
 ### Breast
-- NHS very high risk programme: yearly MRI from 25 to 39, MRI with mammography from 40 to 50, then mammography with or without MRI to 70.
+- NHS very high risk programme: yearly MRI from 25 to 39, MRI with mammography from 40 to 50, then mammography with or without MRI to 70. After 71, screening is at the patient’s request. An untested woman at 1 in 2 risk can have screening from 25 to 30, up to 50, after a personal risk assessment [@UKCGG BRCA1].
 - Bilateral mastectomy was linked to 94% lower breast cancer incidence in a Manchester cohort of 1,205 BRCA1 and BRCA2 carriers (Gandhi 2026), but breast cancer deaths were few and similar with surveillance. Explain that surgery prevents cancer but has not been shown to improve survival over modern surveillance. Offer psychological support and discuss reconstruction.
 - MRI surveillance was linked to 80% lower breast cancer mortality in BRCA1 carriers (HR 0.20, 95% CI 0.10 to 0.43; Lubinski 2024). This is observational evidence.
 ### Ovary and tube
@@ -341,7 +357,13 @@ Variants in the central ovarian cancer cluster region, in exon 11, carry a highe
 | By 60 | 53% (46 to 59) | 7% (4 to 11) |
 | By 70 | 61% (55 to 68) | 15% (10 to 23) |
 | By 80 | 69% (61 to 77) [@UKCGG BRCA2][@Kuchenbaecker 2017] | 17% (11 to 25), possibly an underestimate after 70 [@UKCGG BRCA2][@Kuchenbaecker 2017] |
-Second primary cancer in the other breast: about 26% at 20 years [@Kuchenbaecker 2017].
+### Cancer in the other breast, by time since the first
+| Years | Risk (95% CI) |
+| Up to 5 | 8% (6 to 12) |
+| Over 5 to 10 | 16% (12 to 21) |
+| Over 10 to 15 | 21% (17 to 26) |
+| Over 15 to 20 | 26% (20 to 33) |
+| Over 20 | 65% (25 to 98), a very uncertain figure [@UKCGG BRCA2] |
 | Men and other sites | Risk |
 | Prostate | 27% by 80 (Li 2022), or 41% by 85 after allowing for extra PSA testing (Nyberg 2020), as quoted by UKCGG [@UKCGG BRCA2]. Without that adjustment, the second study gave 60% by 85 |
 | Male breast cancer | About 4% by 80 [@UKCGG BRCA2] (3.8%, 95% CI 1.9 to 7.7 [@Li 2022]) |
@@ -694,7 +716,7 @@ Tumours and many other lesions need a second hit. In neurofibromas, only the Sch
 ### Variants
 - Thousands of different variants are known. Most truncate the protein, and many affect splicing, some from deep within introns.
 - Combined DNA, dosage and RNA analysis finds a variant in over 95% of people who meet the criteria.
-- Whole-gene deletions cause 5 to 10% of cases. Type 1 (1.4 Mb) is the commonest and includes SUZ12. Type 2 deletions (1.2 Mb) are often mosaic.
+- Single-exon or whole-gene deletions cause 5 to 7% of cases [@Tamura 2021]. Type 1 (1.4 Mb) is the commonest and includes SUZ12. Type 2 deletions (1.2 Mb) are often mosaic.
 ## H
 - Age at first patches, and early photographs.
 - Pain, growth or hardness in a mass. New pain is the most common warning sign of malignancy.
@@ -746,7 +768,7 @@ For most families, genotype does not predict severity.
 | Café-au-lait macules | Over 99% | By 1 year |
 | Freckling | 85% | 3 to 5 |
 | Lisch nodules | Over 95% of adults, under half of children under 5 | Childhood |
-| Cutaneous neurofibromas | 99% | From puberty |
+| Cutaneous neurofibromas | Over 95% | From puberty [@Carton 2023] |
 | Plexiform neurofibroma | 30% on examination, 50% on MRI | Present at birth [@Perrino 2024] |
 | Optic pathway glioma | 15 to 20%; about 5% have symptoms | Under 7 |
 | Learning difficulties | 50 to 60% | Childhood |
@@ -755,7 +777,7 @@ For most families, genotype does not predict severity.
 | Long bone dysplasia | 2% | Infancy |
 | Seizures | 6 to 7% | Any |
 | Malignant nerve sheath tumour | 8 to 16% lifetime | 20 to 40 [@Perrino 2024] |
-| Phaeochromocytoma | 1 to 5% of adults | 40 to 50 |
+| Phaeochromocytoma | 1 to 5% of adults | 40 to 50 [@Perrino 2024] |
 Breast cancer risk is raised most from 30 to 50, with more HER2-positive tumours and worse survival. Other tumours include duodenal somatostatin-producing tumours, bowel stromal tumours without KIT variants, and juvenile myelomonocytic leukaemia (under 1%).
 ## D
 | Condition | How it differs |
@@ -811,6 +833,8 @@ A normal parent and one affected child fit a de novo variant. Two affected child
 ## S
 Nerve Tumours UK, Childhood Tumour Trust.
 ## R
+- [Carton 2023: European tumour surveillance](https://doi.org/10.1016/j.eclinm.2022.101818)
+- [Tamura 2021: review](https://doi.org/10.3390/ijms22115850)
 - [Perrino 2024: tumour checks for children with RASopathies](https://doi.org/10.1158/1078-0432.CCR-24-1611)
 - [Legius 2021: revised diagnostic criteria](https://pmc.ncbi.nlm.nih.gov/articles/PMC8354850)
 - [GeneReviews: neurofibromatosis 1](https://www.ncbi.nlm.nih.gov/books/NBK1109/)
@@ -1047,7 +1071,7 @@ Huntington’s Disease Association, Scottish Huntington’s Association, HDYO fo
 - Expansion to a full mutation happens only when a mother passes it on.
 - Repeat size and AGG interruptions set the risk for her children.
 ## B
-Fragile X syndrome is the commonest inherited cause of intellectual disability in boys, at about 1 in 4,000 to 7,000 males. About 1 in 150 to 300 women and 1 in 400 to 850 men carry a premutation.
+Fragile X syndrome is the commonest inherited cause of intellectual disability in boys, at about 1 in 5,000 males and 1 in 8,000 females [@Protic 2019]. About 1 in 150 to 300 women and 1 in 400 to 850 men carry a premutation.
 Three conditions come from one gene: fragile X syndrome, FXTAS (tremor-ataxia syndrome) and FXPOI (primary ovarian insufficiency).
 ## T
 ### Two opposite mechanisms
@@ -1105,7 +1129,7 @@ Definite disease needs one major imaging sign with one major clinical sign, or t
 AGG interruptions lower these figures, most of all at 70 to 80 repeats.
 ### Risks to carriers
 | | Men | Women |
-| FXTAS | About 40% over 50; from 17% in the 50s to 75% over 80 | About 16% |
+| FXTAS | About 40% over 50; from 17% in the 50s to 75% over 80 | About 16% [@Grigsby 2016] |
 | Ovarian insufficiency before 40 | – | About 20 to 25% |
 ### Worked example
 A woman carries 75 repeats. The chance that she passes on the expanded X is 1/2. The chance of full expansion is about 0.32. Risk of a full mutation in any pregnancy = 0.16. Risk of an affected son = 1/2 × 0.16 = 0.08. AGG results may change this.
@@ -1150,6 +1174,8 @@ Test the mother, then her parents and siblings. A maternal grandfather with a pr
 ## S
 Fragile X Society, The Daisy Network for early menopause.
 ## R
+- [Grigsby 2016: FMR1 and its phenotypes](https://doi.org/10.1080/13854046.2016.1184652)
+- [Protic 2019: targeted treatments](https://doi.org/10.2174/1573396315666190625110748)
 - [Nolin 2015: AGG interruptions and expansion risk](https://doi.org/10.1038/gim.2014.106)
 - [GeNotes: fragile X syndrome](https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/fragile-x-syndrome/)
 - [GeneReviews: FMR1 disorders](https://www.ncbi.nlm.nih.gov/books/NBK1384/)
@@ -1283,7 +1309,7 @@ Duchenne affects about 1 in 3,500 to 5,000 boys [@Erkut 2022]. DMD on Xp21 is on
 Dystrophin links actin inside the cell to a complex of proteins in the membrane. Without it, contraction tears the membrane, calcium enters, and muscle is replaced by fat and scar.
 ### Variants
 - Deletions of one or more exons: 60 to 70% [@Aldharee 2024]
-- Duplications: about 10%
+- Duplications: 5 to 10% [@Aldharee 2024]
 - Small variants: 25 to 35%
 - Rare: deep intronic variants, and X-autosome translocations in affected girls
 Deletions cluster at exons 45 to 55 and near the start of the gene.
@@ -1809,7 +1835,7 @@ Max Appeal, 22Crew.
 - Infantile spasms need vigabatrin at once.
 - Lifelong surveillance prevents renal bleeding, hydrocephalus and lung failure.
 ## B
-Birth incidence is about 1 in 6,000 to 10,000. The condition is fully penetrant but very variable. Some adults are found only after their child is diagnosed. TSC2 causes about 70% of cases with a known variant and is over-represented among new cases.
+Birth incidence is about 1 in 5,800 to 13,500 [@Schultz 2025]. The condition is fully penetrant but very variable. Some adults are found only after their child is diagnosed. TSC2 causes about 70% of cases with a known variant and is over-represented among new cases.
 ## T
 ### Mechanism
 Hamartin (TSC1, 9q34) and tuberin (TSC2, 16p13.3) form a complex with TBC1D7. The complex switches off RHEB, which would otherwise activate mTORC1. Without it, cells grow, make protein and divide when they should not. Growths such as angiomyolipoma show loss of the second copy. This explains why mTOR inhibitors shrink several lesions.
@@ -1875,7 +1901,7 @@ LAM with angiomyolipoma alone does not count as two major signs. Another sign is
 | Seizures | 80 to 90% | Often first year [@Sahin 2012] |
 | Intellectual disability | About half | Childhood |
 | Autism | 40 to 50% | Childhood |
-| SEGA | 5 to 15% | Mostly under 25 |
+| SEGA | 5 to 10% | Mostly under 25 [@Sahin 2012] |
 | Angiomyolipoma | 50 to 80% | Rises through childhood |
 | LAM on CT in women | Up to 80% by 40 | Adult |
 | Cardiac rhabdomyoma | About half of infants | Fetal life, then shrinks |
@@ -1937,6 +1963,7 @@ mTOR inhibitors cause oral ulcers, raised lipids and infection. Pause them aroun
 ## S
 Tuberous Sclerosis Association, LAM Action.
 ## R
+- [Schultz 2025: AACR children’s surveillance update](https://doi.org/10.1158/1078-0432.ccr-24-1947)
 - [Sahin 2012: review](https://doi.org/10.1016/j.conb.2012.04.008)
 - [Northrup 2021: international criteria and surveillance](https://doi.org/10.1016/j.pediatrneurol.2021.07.011)
 - [EXIST-3: everolimus for seizures (2016)](https://doi.org/10.1016/S0140-6736%2816%2931419-2)
@@ -1957,9 +1984,9 @@ The mother’s copy of this region is methylated at the imprinting centre near S
 Small deletions of SNORD116 alone cause most of the features, so this cluster is central. The main effect is on the hypothalamus.
 ### Causes
 | Cause | Share | How it arises |
-| Paternal deletion | 60 to 70% | New deletion between repeat blocks BP1 or BP2 and BP3 |
-| Maternal UPD 15 | 25 to 35% | Trisomy 15 rescue; linked with higher maternal age |
-| Imprinting defect | 1 to 3% | Wrong mark on the father’s copy; about 15% have an imprinting centre deletion |
+| Paternal deletion | About 60% | New deletion between repeat blocks BP1 or BP2 and BP3 [@Butler 2018] |
+| Maternal UPD 15 | About 35% | Trisomy 15 rescue; linked with higher maternal age [@Butler 2018] |
+| Imprinting defect | About 3% | Wrong mark on the father’s copy; about 15% have an imprinting centre deletion [@Butler 2018] |
 | Translocation | Under 1% | Rearranged paternal 15 |
 ## H
 - Pregnancy: less movement, excess fluid, breech.
@@ -2054,6 +2081,7 @@ Plan ahead. Risks include weak breathing, sleep apnoea, thick saliva, poor tempe
 ## S
 Prader-Willi Syndrome Association UK.
 ## R
+- [Butler 2018: US consortium](https://doi.org/10.1002/ajmg.a.38582)
 - [GeneReviews: Prader-Willi syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1330/)
 - [GeNotes: Prader-Willi syndrome](https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/prader-willi-syndrome/)
 
@@ -2188,7 +2216,7 @@ Prevalence is about 1 in 1,000 to 2,500 [@Roberts 2013]. It is one of the common
 Growth factors activate RAS, which signals through RAF, MEK and ERK. SHP2, made by PTPN11, helps to activate RAS. In Noonan syndrome, variants disturb SHP2’s self-inhibition or affect other steps. The result is a mild, constant rise in signal. Stronger changes in the same genes occur as acquired variants in cancer and would not usually be survivable from conception.
 ### Genes
 | Gene | Share | Pattern |
-| PTPN11 | About 50% | Pulmonary stenosis, short stature, bruising, leukaemia with some variants |
+| PTPN11 | About 50% | Pulmonary stenosis, short stature, bruising, leukaemia with some variants [@Roberts 2013] |
 | SOS1 | 10 to 13% | Skin and hair signs, near normal height and learning |
 | RAF1 | About 5% | Ventricular hypertrophy in about 80%, arrhythmia |
 | RIT1 | About 5% | Ventricular hypertrophy, fetal oedema, less short stature |
@@ -2235,9 +2263,9 @@ Definite disease needs a typical face with one other major or two minor signs, o
 | Ventricular hypertrophy | About 20% [@Roberts 2013] |
 | Short stature | 50 to 70% |
 | Bleeding tendency | 50 to 90% on tests; fewer have serious bleeds |
-| Undescended testes in boys | 60 to 80% |
+| Undescended testes in boys | 60 to 80% [@Roberts 2013] |
 | Learning support needed | 10 to 40% |
-| Lymphatic problems | About 20% |
+| Lymphatic problems | About 20% [@Roberts 2013] |
 | Hearing loss | 10 to 40% |
 Average adult height is about 162 cm in men and 153 cm in women without treatment. Overall childhood cancer risk is raised about 3 to 8 times from a very low starting point.
 ## D
@@ -2338,6 +2366,7 @@ There is no clear link between variant position and risk among truncating varian
 | Average for carriers | 53% by 80 [@Yang 2020] |
 | No affected relatives | 33% by 70 (95% CI 25 to 44) [@Antoniou 2014] |
 | Two or more first-degree relatives affected at 50 | 58% by 70 (95% CI 50 to 66) [@Antoniou 2014] |
+| Two affected first-degree relatives | 76% lifetime (95% CI 69 to 83) [@UKCGG PALB2] |
 Use CanRisk for a personal figure. Do not quote the average alone.
 ## X
 Yang and colleagues studied 524 families from 21 countries [@Yang 2020].
@@ -2345,8 +2374,9 @@ Yang and colleagues studied 524 families from 21 countries [@Yang 2020].
 | Female breast [@Yang 2020] | 7.18 (5.82 to 8.85) | 53% (44 to 63%) |
 | Ovarian | 2.91 (1.40 to 6.04) | 5% (2 to 10%) |
 | Pancreatic | 2.37 (1.24 to 4.50) | 2 to 3% |
-| Male breast | 7.34 (1.28 to 42.18) | 1% (0.2 to 5%) |
-There was no evidence of raised prostate or colorectal cancer risk. A later study cited by the UK consensus put ovarian risk lower, at 3.2% (1.8 to 5.7%), with under 1% before 50 [@Hanson 2023]. A woman whose mother and sister both had ovarian cancer at 50 has a higher risk, about 16% (8 to 28%) [@Hanson 2023]. Estimates from family clinics and population studies were similar after adjustment, which strengthens the breast figure.
+| Male breast | 7.34 (1.28 to 42.18) | 0.9% (0.2 to 4.9%) |
+These figures are for truncating variants only [@UKCGG PALB2]. UKCGG version 2 prints the ovarian relative risk as 2.19. The original paper gives 2.91, with the same interval [@Yang 2020].
+There was no evidence of raised prostate or colorectal cancer risk. A later study cited by the UK consensus put ovarian risk lower, at 3.2% (1.8 to 5.7%), with under 1% before 50 [@Hanson 2023]. With two affected first-degree relatives, lifetime ovarian risk rises to 16% (8 to 28%), with 2% by 50 [@UKCGG PALB2]. Estimates from family clinics and population studies were similar after adjustment, which strengthens the breast figure.
 ### Comparing the high-risk breast genes
 | Gene | Breast by 80 | Ovarian by 80 | Usual tumour |
 | BRCA1 [@Kuchenbaecker 2017] | 72% | 44% | Triple negative |
@@ -2355,7 +2385,7 @@ There was no evidence of raised prostate or colorectal cancer risk. A later stud
 ## D
 BRCA1, BRCA2, RAD51C and RAD51D (mainly ovarian), ATM and CHEK2 (moderate risk), TP53, PTEN, CDH1 and STK11, and familial risk from many common variants. For pancreatic cancer, think of BRCA2, ATM, CDKN2A, STK11 and Lynch syndrome.
 ## N
-Breast cancer can occur young, but incidence builds from the 40s. Some studies found worse survival after breast cancer in carriers than in non-carriers, though numbers were small. Second breast cancer risk is raised, mainly in women whose first cancer was oestrogen receptor negative. Treatment follows tumour type, with PARP inhibitors used in selected settings.
+Breast cancer can occur young, but incidence builds from the 40s. Some studies found worse survival after breast cancer in carriers than in non-carriers, though numbers were small. The risk of a second breast cancer has not been accurately measured, so UKCGG advises an individual decision about surgery to the other breast [@UKCGG PALB2]. Treatment follows tumour type, with PARP inhibitors used in selected settings.
 ## M
 ### Breast (UK)
 - NHS very high risk programme: yearly MRI from 25 to 39, MRI with mammography from 40 to 50, then mammography with or without MRI to 70. Carriers do not need a CanRisk threshold to join.
@@ -2363,8 +2393,8 @@ Breast cancer can occur young, but incidence builds from the 40s. Some studies f
 - Preventive drugs can be discussed under NICE familial breast cancer guidance for women at high risk. Evidence specific to PALB2 is lacking.
 ### Ovary
 - No screening.
-- UKCGG released a new PALB2 guideline in 2026. Check its ages before you advise.
-- Consider salpingo-oophorectomy at about 50 if lifetime ovarian risk is 5% or more [@Hanson 2023]. NICE NG241 uses 45 [@NICE NG241]. Many carriers sit near that line, so family history matters.
+- UKCGG version 2 (4 December 2026) advises yearly MRI from 25 and yearly mammography from 40. It does not advise ovarian screening, or pancreatic screening outside research. Consider EUROPAC if there is pancreatic cancer on the same side of the family [@UKCGG PALB2].
+- Consider salpingo-oophorectomy at 50 if lifetime ovarian risk is 5% or more. It can be earlier after a personal risk assessment that covers menopausal symptoms [@UKCGG PALB2]. NICE NG241 uses 45 [@NICE NG241]. Many carriers sit near that line, so family history matters.
 ### Pancreas
 Research surveillance through EUROPAC if there is a family history on the same side. Advise all carriers not to smoke.
 ### If cancer develops
@@ -2401,7 +2431,7 @@ Breast Cancer Now, Prevent Breast Cancer, Fanconi Hope.
 ## R
 - [Yang 2020: cancer risks in 524 families](https://doi.org/10.1200/JCO.19.01907)
 - [Breast Cancer Association Consortium 2021: risk genes in 113,000 women](https://doi.org/10.1056/NEJMoa1913948)
-- [UKCGG guidelines page, with the 2026 PALB2 guideline](https://www.ukcgg.org/information-education/ukcgg-leaflets-and-guidelines/)
+- [UKCGG PALB2 guideline, version 2, December 2026](https://www.ukcgg.org/media/12665/ukcgg_palb2_guideline_v2_31032023.pdf)
 - [Hanson 2023: UK consensus on RAD51C, RAD51D, BRIP1 and PALB2](https://doi.org/10.1136/jmg-2022-108898)
 - [Antoniou 2014: PALB2 risk by family history](https://doi.org/10.1056/NEJMoa1400382)
 - [Decker 2017: ATM, CHEK2 and PALB2 in East Anglia](https://doi.org/10.1136/jmedgenet-2017-104588)
@@ -4281,7 +4311,7 @@ The Hale proposal (2016) counts a CHD7 variant as a major sign. Two major signs 
 - A typical child with no CHD7 variant should have genome-wide testing.
 ## X
 | Feature | Frequency |
-| Semicircular canal defect | Over 90% |
+| Semicircular canal defect | Over 90% [@van Ravenswaaij-Arts 2017] |
 | External ear anomaly | Over 90% [@van Ravenswaaij-Arts 2017] |
 | Hearing loss | 60 to 90% |
 | Coloboma | 75 to 90% |
@@ -4608,7 +4638,7 @@ RB1 on 13q14 encodes a protein that holds back the cell cycle at the step from G
 | Form | First hit | Second hit |
 | Heritable | In every cell | In retinal cells, often several times |
 | Not heritable | In one retinal cell | In the same cell |
-The disease looks dominant in families, but both copies must be lost in the cell. In about 65 to 70% of tumours, the second hit is loss of the normal chromosome region.
+The disease looks dominant in families, but both copies must be lost in the cell. In about 65 to 70% of tumours, the second hit is loss of the normal chromosome region [@Dimaras 2015].
 ### Variants
 - Point variants 75 to 80%, large deletions 15 to 20%, and promoter or deep intronic changes in a few.
 - Low-penetrance variants include p.Arg661Trp, some splice changes and in-frame deletions.
@@ -4644,7 +4674,7 @@ Some low-penetrance families show a parent-of-origin effect, with higher risk wh
 | Parent | 5% | Under 1% |
 | Sibling | 2.5 to 5% | About 1% |
 | Niece or nephew | 1.3% | 0.4% |
-The 7.5% for unilateral disease comes from a 15% chance of a germline variant, halved.
+The 7.5% for unilateral disease comes from a 15% chance of a germline variant, halved [@Kamihara 2017].
 ### Residual risk after a normal blood test
 Unilateral disease with a normal blood test, when both tumour changes are known: germline risk falls to under 1%, from possible low-level mosaicism. Without tumour testing, a normal blood test (sensitivity about 95%) leaves about (0.15 × 0.05) ÷ (0.15 × 0.05 + 0.85) = 0.9%.
 ### Later cancers in germline carriers
@@ -4658,7 +4688,7 @@ In hereditary disease, a third had a second cancer by 50 years after treatment (
 - Norrie disease and familial exudative vitreoretinopathy.
 - Retinoma: a benign lesion with both copies lost, which signals germline risk or rare later change.
 ## N
-Bilateral disease presents at about 12 months, and unilateral at about 24 months. Tumours can appear up to about 5, and rarely later. Pineal tumour (trilateral disease) affects under 5% of germline cases, usually before 5. Most children keep useful sight in at least one eye.
+In North America, bilateral disease presents at about 12 to 15 months, and unilateral at about 24 to 27 months [@Nag 2024]. Tumours can appear up to about 5, and rarely later. Pineal tumour (trilateral disease) affects under 5% of germline cases, usually before 5. Most children keep useful sight in at least one eye.
 ## M
 ### Treating the eye
 Laser, freezing, chemotherapy into a vein, the eye artery or the vitreous, plaque radiotherapy, or removal of the eye. External beam radiotherapy is a last resort.
@@ -4702,6 +4732,7 @@ UK centres set the plan by risk. A baby who tests negative for the family varian
 ## S
 Childhood Eye Cancer Trust (CHECT).
 ## R
+- [Nag 2024: review](https://doi.org/10.4103/ijo.ijo_2414_23)
 - [Kamihara 2017: Retinoblastoma and Neuroblastoma Predisposition and Surveill](https://doi.org/10.1158/1078-0432.ccr-17-0652)
 - [Marees 2008: later cancers, Netherlands](https://doi.org/10.1093/jnci/djn394)
 - [Schonfeld 2021: later cancers](https://doi.org/10.1038/s41416-020-01248-y)
@@ -8550,8 +8581,8 @@ Incidence is about 1 in 32,000, from Japanese data, and is probably higher [@Che
 ### Opening chromatin
 KMT2D adds a mark (H3K4 methylation) that opens chromatin. KDM6A removes a closing mark (H3K27). Losing either leaves genes too tightly packed during development. This is why both cause a similar picture, and why drugs that open chromatin are being studied.
 | Gene | Share | Inheritance |
-| KMT2D | About 70 to 75% | Dominant, mostly de novo |
-| KDM6A | About 3 to 8% | X-linked; escapes X inactivation in females |
+| KMT2D | About 70 to 75% | Dominant, mostly de novo [@Boniel 2021] |
+| KDM6A | About 6 to 10% | X-linked; escapes X inactivation in females [@Barry 2022] |
 | Not found | About 20% | Mosaic, non-coding or another diagnosis |
 ### The methylation signature
 A 2026 study of 110 people with KMT2D variants built a new blood signature [@Wang 2026]. It found 97% of disease-causing variants, with no false positives in the test groups. Changes in exon 48 and the early zinc finger regions were usually harmful. Missense changes in exons 31 to 39 were usually not Kabuki syndrome. Variants in exons 38 and 39 cause a different condition (branchial arch defects, choanal atresia, hearing loss and thyroid disease).
@@ -8599,8 +8630,8 @@ Truncating KMT2D variants give a more typical face than missense variants.
 ## X
 | Problem | Frequency, about |
 | Intellectual disability, mostly mild to moderate | Over 90% [@Barry 2022] |
-| Congenital heart defect | 70%, mainly coarctation and septal defects |
-| Kidney or urinary anomaly | 25 to 40% |
+| Congenital heart defect | 28 to 80% by series, mainly coarctation and septal defects [@Barry 2022] |
+| Kidney or urinary anomaly | 30 to 40% [@Cheon 2015] |
 | Hearing loss | 40%, mostly from otitis media with effusion [@Barry 2022] |
 | Low immunoglobulins | 40 to 50% or more |
 | Cleft or high-arched palate | Over half |
@@ -8663,6 +8694,7 @@ Ketogenic diet and drugs that change chromatin helped mice. Human studies are sm
 ## S
 Kabuki UK, Kabuki Syndrome Network, Unique.
 ## R
+- [Boniel 2021: clinical review](https://doi.org/10.3390/genes12040468)
 - [Cheon 2015: review](https://doi.org/10.3345/kjp.2015.58.9.317)
 - [Barry 2022: review](https://doi.org/10.3390/genes13101761)
 - [Wang 2026: methylation signature](https://doi.org/10.1016/j.ajhg.2026.04.010)
@@ -9732,7 +9764,7 @@ There is no close link between a given variant and severity. Relatives with one 
 Tell families that a gene result confirms the cause, but cannot forecast school needs. Early progress in the first few years is a better guide.
 ## X
 | Problem | Frequency, about |
-| Intellectual disability, any | 97% |
+| Intellectual disability, any | 97% [@Uzman 2026] |
 | Behavioural difficulties, autism traits | Most |
 | Advanced bone age | 75 to 80% |
 | Scoliosis | 30% |
@@ -11742,10 +11774,10 @@ A blood variant with low allele fraction shows mosaicism.
 A UK genetic severity score (1 to 3) uses this to predict hearing loss and survival.
 ## X
 | Feature | Frequency, about |
-| Both hearing nerves affected by 30 | 90 to 95% |
-| Meningioma | 50 to 60% |
-| Spinal tumour | 65 to 90% |
-| Cataract | 60 to 80% |
+| Both hearing nerves affected by 30 | 90 to 95% [@Evans 2009] |
+| Intracranial meningioma | 45 to 58% [@Asthagiri 2009] |
+| Spinal tumour | 65 to 90% [@Asthagiri 2009] |
+| Cataract | 60 to 80% [@Evans 2009] |
 | Ependymoma | 30 to 50%, few need surgery |
 | No affected parent | At least 72%; almost half of these are mosaic [@Forde 2024] |
 ### Chance in children
@@ -11816,6 +11848,8 @@ Average first symptom is about 18 to 24, and diagnosis 5 to 7 years later. Heari
 ## S
 Nerve Tumours UK, NF2 BioSolutions UK, RNID.
 ## R
+- [Evans 2009: clinical and molecular review](https://doi.org/10.1186/1750-1172-4-16)
+- [Asthagiri 2009: review](https://doi.org/10.1016/s0140-6736%2809%2960259-2)
 - [Evans 2025: epidemiology](https://doi.org/10.1007/s10689-025-00504-5)
 - [Forde 2024: UK prevalence and new variants](https://doi.org/10.1136/jmg-2024-110065)
 - [Plotkin 2024: brigatinib trial](https://doi.org/10.1056/NEJMoa2400985)
@@ -11866,7 +11900,7 @@ Family history matters. With two first-degree relatives with ovarian cancer, ova
 | By 50 | About 1% [@Hanson 2023] |
 | By 60 | About 4% [@?] |
 | By 80 | About 11 to 13% [@Yang 2020] |
-Average lifetime ovarian risk is about 2% [@?].
+The population ovarian cancer risk is about 1.5% by 80 [@UKCGG BRCA1].
 ### Fanconi anaemia
 Two RAD51C or BRIP1 variants cause it. RAD51D has not been firmly linked.
 - Carrier with an unrelated partner: partner’s chance about 1 in 2,000 for RAD51C [@Breast Cancer]. Risk to a child is 1/2,000 × 1/4 = 1 in 8,000. For BRIP1 it is 1/680 × 1/4, about 1 in 2,700.
@@ -11928,6 +11962,7 @@ Trials have not shown that CA125 and ultrasound save lives in this group. NICE N
 ## S
 Ovacome, Target Ovarian Cancer, The Eve Appeal.
 ## R
+- [UKCGG BRCA1 guideline, 2025](https://www.ukcgg.org/media/12847/ukcgg_brca1_guideline_v2pt2-2025.pdf)
 - [Hanson 2023: UK consensus](https://doi.org/10.1136/jmg-2022-108898)
 - [Yang 2020: RAD51C and RAD51D risks](https://doi.org/10.1093/jnci/djaa030)
 - [Breast Cancer Association Consortium 2021: risk genes in 113,000 women](https://doi.org/10.1056/NEJMoa1913948)
@@ -11992,7 +12027,7 @@ Check the current R215 rules, as they may differ in detail.
 | Later broader studies [@UKCGG CDH1] | 42% | 33% |
 | 213 North American families, 2024 [@Ryan 2024] | 10% (95% CI 6 to 24) | 7% (4 to 15) |
 | Same study, three affected first-degree relatives [@Ryan 2024] | About 38% overall | (men and women together) |
-Breast cancer in women: 42 to 55% by 80 in UKCGG guidance [@UKCGG CDH1], and 37% (95% CI 26 to 63) in the 2024 study [@Ryan 2024]. The usual risk is about 11 to 14% [@?].
+Breast cancer in women: 42 to 55% by 80 in UKCGG guidance [@UKCGG CDH1], and 37% (95% CI 26 to 63) in the 2024 study [@Ryan 2024]. The population risk is about 10% by 80 [@UKCGG BRCA1].
 ### What gastrectomy finds
 A 2026 review pooled 967 carriers from 21 studies. Of removed stomachs, 79% had tiny foci limited to the lining (pT1a), and 1.1% had a deeper cancer [@Corso 2026].
 ### Endoscopy results
@@ -12055,6 +12090,7 @@ No routine extra screening.
 ## S
 No Stomach For Cancer, OG Cancer support groups, Breast Cancer Now.
 ## R
+- [UKCGG BRCA1 guideline, 2025](https://www.ukcgg.org/media/12847/ukcgg_brca1_guideline_v2pt2-2025.pdf)
 - [Corso 2026: gastrectomy over 25 years](https://doi.org/10.1136/jmg-2026-111804)
 - [Benusiglio 2026: endoscopic surveillance](https://doi.org/10.1136/jmg-2025-111222)
 - [Gallanis 2025: young adults and overtreatment](https://doi.org/10.1093/jnci/djaf002)
@@ -12467,7 +12503,7 @@ WT1 is a zinc finger protein that binds DNA. It guides early kidney and gonad ce
 | Denys-Drash (exon 8 or 9) | Over 70% | By 3 |
 | Frasier (intron 9) | Low | Teens to 30s |
 | Truncating | High, often both sides | Later, in some |
-| WAGR deletion | About 50% | 40% or more by 20s |
+| WAGR deletion | 45 to 60% (Kalish 2024) | 40% or more by 20s |
 ### Gonads in 46,XY children
 Denys-Drash: ambiguous genitals. Frasier: female body with streak gonads, and gonadoblastoma in about 60%. Truncating variants: mild differences. WAGR: undescended testes and hypospadias.
 Girls (46,XX) with these variants usually have normal genitals, so renal disease may be the only sign.
@@ -12478,8 +12514,8 @@ Girls (46,XX) with these variants usually have normal genitals, so renal disease
 | WAGR | 50% |
 | TRIM28 | 50% or more in reported families |
 | Beckwith-Wiedemann, IC1 gain | 20 to 25% |
-| Beckwith-Wiedemann, paternal UPD11 | 6 to 8% |
-| Beckwith-Wiedemann, IC2 loss | Under 1% |
+| Beckwith-Wiedemann, paternal UPD11 | 6 to 8% [@Brioude 2018] |
+| Beckwith-Wiedemann, IC2 loss | Under 1% [@Brioude 2018] |
 | Isolated aniridia with intact WT1 | Population risk |
 ### Family sums
 - WT1 variant, new: under 1% for siblings.
@@ -12537,6 +12573,7 @@ Chemotherapy, then surgery, sparing kidney when there is predisposition.
 ## S
 International WAGR Syndrome Association, Children’s Cancer and Leukaemia Group, Aniridia Network.
 ## R
+- [Brioude 2018: Beckwith-Wiedemann consensus](https://doi.org/10.1038/nrendo.2017.166)
 - [Hol 2021: European Wilms surveillance](https://doi.org/10.1016/j.ejca.2021.05.014)
 - [GeneReviews: Wilms tumour predisposition](https://www.ncbi.nlm.nih.gov/books/NBK1294/)
 - [GeneReviews: WT1 disorder](https://www.ncbi.nlm.nih.gov/books/NBK556455/)
