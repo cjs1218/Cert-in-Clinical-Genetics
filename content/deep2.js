@@ -36824,7 +36824,7 @@ The ICISS trial randomised 377 infants, most of them in the UK. Spasms stopped i
 ## I
 - Electroencephalogram, including sleep, the same or next day. Do not wait for a routine slot.
 - MRI of the brain, which should be done in every child.
-- R14 if acutely unwell, R27 for a broad paediatric gene panel, R28 where there are malformations or unusual features, and R228 where tuberous sclerosis is suspected.
+- R14 if a rapid result is needed (the directory includes unexplained epilepsy starting under 12 months), R27 for unexplained epilepsy starting under 2 years, R28 where there are malformations or unusual features, and R228 where tuberous sclerosis is suspected.
 - Chromosomal microarray, since copy number changes are a recurring cause.
 - Glucose, lactate, ammonia, amino acids, urine organic acids and biotinidase.
 - A pyridoxine trial if no cause is found.
@@ -37414,4 +37414,1057 @@ Huntington’s Disease Association. Advocacy for Neuroacanthocytosis Patients. A
 - [Stimming and Bega 2022: chorea](https://doi.org/10.1212/CON.0000000000001169)
 - [Anderson 2025: Huntington disease-like 2, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1529/)
 - [Baizabal-Carvallo and Cardoso 2020: chorea in children](https://doi.org/10.1007/s00702-020-02238-3)
+
+@approach-child-with-ataxia
+## K
+- First question: did it start over hours, over weeks, or years ago? Speed of onset sorts most of the differential.
+- Sudden ataxia is usually acquired. In 509 children seen in Italian emergency departments, a third had post-infectious cerebellitis and about 1 in 9 had a brain tumour.
+- Image before gene testing. A posterior fossa tumour is the diagnosis you cannot afford to miss.
+- Ataxia with dancing eyes and jerks: look for neuroblastoma.
+- Look for the treatable ones by name: vitamin E deficiency, GLUT1 deficiency, abetalipoproteinaemia, Refsum disease, cerebrotendinous xanthomatosis, coenzyme Q10 deficiency and biotinidase deficiency.
+- In ataxia-telangiectasia the eye vessels appear years after the wobble. Send alpha-fetoprotein early.
+- Friedreich ataxia is a repeat expansion. Make sure the test you send can see it.
+## B
+Ataxia means poor coordination that is not explained by weakness. It may come from the cerebellum, from loss of position sense, or from the balance organs. In children, never-learned balance (a child who has always been unsteady) points to a malformation or a congenital ataxia. Lost balance points to a tumour, inflammation or a progressive genetic disease. The distinction depends on the history, and parents’ videos often settle it.
+## T
+### Sort by course
+| Course | Main causes |
+| Hours to days, once | Infection or post-infection, drugs, stroke, injury, Guillain-Barré and Miller Fisher |
+| Weeks to months | Posterior fossa tumour, opsoclonus-myoclonus, coeliac or other immune disease |
+| Attacks, well between | Episodic ataxia, migraine, GLUT1 deficiency, PDH deficiency, maple syrup urine disease, urea cycle disorders |
+| Always unsteady, not worse | Cerebellar malformation, Joubert syndrome, CACNA1A, SPTBN2, ITPR1 |
+| Slowly worse | Friedreich, ataxia-telangiectasia, ARSACS, AOA1 and AOA2, vitamin E deficiency, leukodystrophy |
+### Mechanisms worth knowing
+- DNA repair: ATM, MRE11, APTX, SETX, PNKP. Think of eye movement problems, infections and raised alpha-fetoprotein.
+- Repeat expansion: FXN (GAA, recessive). ATXN7 (SCA7) and ATN1 (DRPLA) can start in childhood with a very large expansion, sometimes before the parent has symptoms.
+- Channels and synapse: CACNA1A, KCNA1, SLC1A3.
+- Energy: POLG, PDHA1, SLC2A1, COQ8A.
+- Transport and fat-soluble vitamins: TTPA, MTTP.
+## H
+- When did the child sit, walk and run? Has anything been lost?
+- Speed of onset, fever or chickenpox in the last few weeks, new medicines, access to alcohol, cannabis, or another person’s tablets.
+- Headache on waking, vomiting, double vision, head tilt.
+- Attacks: how long, and what sets them off (fasting, exercise, fever, protein, startle)?
+- Irritability, poor sleep and jerking (opsoclonus-myoclonus).
+- Chest infections, leukaemia or lymphoma in the child or family.
+- Falls in the dark (loss of position sense), scoliosis, foot shape, palpitations.
+- Diarrhoea and poor weight gain (abetalipoproteinaemia, coeliac disease).
+- Three-generation tree, relatedness, and parents or grandparents who walk unsteadily.
+## E
+| Look for | How | Suggests |
+| Truncal wobble | Ask the child to sit on a stool without support | Midline cerebellum |
+| Finger to nose | Watch for tremor that grows near the target | Cerebellar hemisphere |
+| Romberg | Feet together, eyes open, then closed; stand close | Worse with eyes closed: position sense |
+| Eye movements | Ask the child to look quickly from side to side; a head thrust means the eyes are not starting | Joubert, ataxia-telangiectasia, AOA |
+| Dancing eyes | Rapid, chaotic, all directions | Opsoclonus |
+| Whites of the eyes and ears | Fine red vessels that do not blanch or itch | Ataxia-telangiectasia |
+| Ankle jerks | Absent with upgoing toes | Friedreich, vitamin E deficiency |
+| Feet and spine | High arches, scoliosis | Friedreich, neuropathy |
+| Heart | Murmur, displaced apex | Friedreich |
+| Optic discs | Swelling | Raised pressure: scan today |
+Weakness, absent reflexes and unsteady eyes over days suggest Guillain-Barré or Miller Fisher syndrome. Measure breathing.
+## I
+### Today, if sudden
+MRI (or CT if MRI would delay care), glucose, sodium, toxicology, and lumbar puncture once raised pressure is excluded. In the Italian study, focal signs, neck stiffness, low reflexes, eye movement palsy and longer duration pointed to a serious cause.
+### Persisting or slowly worse
+- MRI of brain and spine.
+- Alpha-fetoprotein, albumin, cholesterol, immunoglobulins.
+- Vitamin E, lipids and blood film for acanthocytes.
+- Lactate, amino acids, ammonia, acylcarnitines, urine organic acids, biotinidase, transferrin isoforms, very long chain fatty acids, phytanic acid, cholestanol.
+- Fasting lumbar puncture with paired blood glucose if attacks or seizures.
+- Nerve conduction, ECG, echocardiogram, eye examination.
+- Dancing eyes: urine catecholamines and imaging from neck to pelvis.
+### Genetic tests
+- R55 covers childhood-onset ataxia, by genome sequencing. The criteria include cases where a repeat disorder is possible; confirm which repeats are reported.
+- R84 for malformation, cerebellar hypoplasia or childhood-onset atrophy.
+- R295 for ataxia-telangiectasia, with R294 (DNA repair testing) if needed.
+- R66 for attacks with normal function between.
+- R14 if acutely unwell.
+In one Canadian study of 28 unsolved families, exome sequencing found the answer in 13 (46%), more often where parents were related or siblings were affected.
+## V
+| Picture | Think of |
+| Toddler, wobbly, drools, chest infections, high alpha-fetoprotein | Ataxia-telangiectasia |
+| Teenager, falls, absent ankle jerks, scoliosis, thick heart | Friedreich ataxia |
+| Same as Friedreich but normal FXN | Vitamin E deficiency (TTPA) |
+| Attacks before breakfast or after exercise | GLUT1 deficiency |
+| Attacks for minutes with rippling muscles | KCNA1 |
+| Attacks for hours with nystagmus between | CACNA1A |
+| Low albumin, high cholesterol, neuropathy, eye apraxia | AOA1 |
+| Stiff and unsteady from early childhood, thick retinal nerve fibres | ARSACS |
+| Molar tooth sign, breathing pattern in infancy | Joubert syndrome |
+| Sight loss with ataxia, parent mildly affected | SCA7 |
+## X
+### Sum 1: Friedreich ataxia in a brother
+Recessive. The well sister has a 2 in 3 chance of being a carrier. With an unrelated partner of European ancestry (carrier risk about 1 in 90), the chance for each child is 2/3 × 1/90 × 1/4, or about 1 in 540.
+### Sum 2: ataxia-telangiectasia
+Each sibling has a 1 in 4 risk. The mother, and other female carriers, need breast cancer risk advice.
+### Sum 3: congenital ataxia, new ITPR1 variant, parents clear
+About 1% for another child, because a parent may carry it in some egg or sperm cells.
+### Sum 4: no cause found, unaffected unrelated parents
+Up to 1 in 4 if recessive, near zero if new dominant. Give the range and explain why.
+## D
+- Weakness mistaken for ataxia: Guillain-Barré, myopathy.
+- Vertigo and vestibular disease.
+- Chorea, which looks clumsy but flows.
+- Functional gait disorder: a positive diagnosis made on signs, not on normal tests.
+- Non-convulsive seizures in a drowsy, wobbly child.
+## N
+Post-infectious ataxia usually recovers over weeks. Congenital ataxias tend to improve slowly as the child learns to compensate. Friedreich ataxia and ataxia-telangiectasia progress, usually to wheelchair use in the teens or early adult life. Opsoclonus-myoclonus often relapses and leaves learning and behaviour problems.
+## M
+- Tumour, stroke, infection: same-day specialist care.
+- Vitamin E for TTPA, ketogenic diet for GLUT1, chenodeoxycholic acid for cerebrotendinous xanthomatosis, coenzyme Q10 where synthesis is impaired, acetazolamide for episodic ataxia type 2.
+- Friedreich: heart and diabetes surveillance, spine, and discussion of current medicines with a specialist centre.
+- Ataxia-telangiectasia: keep radiation low, treat infection, national clinic in Nottingham.
+- Physiotherapy, speech and swallowing review, school support.
+## G
+- Test the affected child first. Do not test a well sibling for an untreatable condition.
+- Tell the laboratory about repeats, relatedness and the MRI.
+- If alpha-fetoprotein is high, warn the family before the result that cancer and carrier risk will be discussed.
+- Store DNA if the child may die without a diagnosis.
+## P
+Prenatal testing and PGT are possible once the variant is known. A fetal scan can show a cerebellar malformation but will not find Friedreich ataxia, ataxia-telangiectasia or most other progressive ataxias.
+## Q
+? A 4-year-old has been wobbly for 3 days, 2 weeks after chickenpox, and is otherwise well. What is most likely?
+= Post-infectious cerebellar ataxia. Check for red flags and arrange review.
+? A 2-year-old has ataxia, jerks and chaotic eye movements. What do you look for?
+= Neuroblastoma.
+? A teenager has Friedreich-like signs but no FXN expansion. Which blood test?
+= Vitamin E.
+? A child of 3 has ataxia and head thrusts to look sideways. Which cheap test comes next?
+= Alpha-fetoprotein.
+? Why might an exome miss Friedreich ataxia?
+= The GAA repeat lies in an intron and is not reliably read.
+## W
+- Morning headache, vomiting or head tilt: scan today.
+- Absent reflexes developing over days: check breathing capacity.
+- Avoid X-rays and CT where you can if ataxia-telangiectasia is possible.
+- Do not wait for red eye vessels before testing ATM.
+## S
+Ataxia UK. A-T Society. Contact. The Brain Tumour Charity.
+## R
+- [Garone 2019: 509 children with acute ataxia](https://doi.org/10.1136/archdischild-2018-315487)
+- [Prasad 2013: the child with acute ataxia](https://doi.org/10.1136/archdischild-2013-304653)
+- [Alves 2018: clinical and MRI approach to childhood ataxia](https://doi.org/10.1097/RMR.0000000000000175)
+- [Sawyer 2014: exome sequencing in childhood ataxia](https://doi.org/10.1002/humu.22451)
+
+@approach-cerebral-palsy-and-its-mimics
+## K
+- Cerebral palsy describes what you see, not why. Always ask what caused it.
+- No known risk factor is itself a red flag. NICE advises referral to paediatric neurology.
+- Genome or exome testing finds a cause in about 1 in 3 children with no clear cause.
+- A risk factor does not rule out a gene: yields of 7% to 19% are reported even when one is present.
+- Leg stiffness that gets worse through the day and better after sleep: try levodopa.
+- Loss of skills is not cerebral palsy.
+- Normal MRI, related parents, an affected sibling or attacks should all reopen the diagnosis.
+## B
+Cerebral palsy is a group of permanent disorders of movement and posture caused by a non-progressive disturbance in the developing brain. Prematurity, infection and newborn encephalopathy explain many cases. Among children with cerebral palsy born after 35 weeks, NICE quotes about 20% with encephalopathy attributed to lack of oxygen around birth. That leaves most term-born children with another explanation, and genetics is a growing part of it.
+## T
+### What testing finds
+| Study | Children with no clear cause | With a known risk factor |
+| Pooled exome studies, 2,419 people | 35% | 7% |
+| One US laboratory, 9,579 people | 33.5% | 18.6% |
+| Array alone, 294 people | 5% overall | Not reported |
+The overall yield in another pooled analysis of 2,612 people was 31%, much the same as in other developmental disorders. Study groups differ widely, and laboratory cohorts include children already suspected of a genetic cause, so treat these as upper estimates for an ordinary clinic.
+### Scan pattern helps but does not decide
+In a population study of 331 Australian children, a genetic cause was found in 24%: 41% of those with a brain malformation, 39% with a normal scan, 19% with white matter injury and 10% with grey matter injury. Almost half of all the genetic diagnoses were in children whose scan looked like an injury.
+### Groups of genes
+- Spastic paraplegia: SPAST, ATL1, KIF1A, L1CAM, SPG11, and the AP-4 genes (AP4B1, AP4M1, AP4E1, AP4S1).
+- Dopamine pathway: GCH1, TH, SPR, PTS, QDPR, DDC.
+- Developmental genes: CTNNB1, GNAO1, TUBA1A, KCNQ2 and many others.
+- Vessel fragility: COL4A1 and COL4A2, which cause real strokes before or after birth.
+- Metabolic: ARG1 (arginase), HPRT1 (Lesch-Nyhan), GCDH, PDHA1, SLC2A1.
+## H
+- Gestation, birth weight, resuscitation, cord gas, cooling, scans, infection. Read the notes; do not rely on “he was starved of oxygen”.
+- When was the problem first noticed? Was development normal before that?
+- Is anything lost? Does it vary by time of day, meals, sleep, fever or exercise?
+- Eye-rolling spells, sweating, drooping lids (dopamine pathway).
+- Biting of lips or fingers in a boy (Lesch-Nyhan).
+- Tiredness or vomiting after protein (arginase deficiency).
+- Relatedness, other affected children, early strokes, porencephaly, cataract or kidney disease in the family (COL4A1).
+## E
+| Look for | How | Suggests |
+| Pattern | One side, both legs, all limbs, or mainly twisting movements | One side: stroke, COL4A1 |
+| Head size | Plot from birth | Falling away later: genetic cause |
+| Tone | Move the limb slowly, then fast; a catch on the fast stretch is spasticity | Rigid at any speed: dystonia |
+| Reflexes | Tap ankles | Absent: not cerebral palsy alone; think of neuropathy or leukodystrophy |
+| Eyes | Upward spells, cataract, small cornea, optic atrophy | Dopamine pathway, COL4A1, white matter disease |
+| Skin | Birthmarks, scaling | Neurocutaneous disease, Sjögren-Larsson |
+| Hands and face | Minor differences | Syndrome |
+| Fine movement | Watch at rest and with action | Chorea: ADCY5, NKX2-1, GNAO1 |
+## I
+### Scan
+NICE advises MRI if the cause is not clear from the history, development, examination and cranial ultrasound. Subtle change may not show until 2 years. MRI cannot time an oxygen injury accurately. Repeat it if the picture changes.
+### Quick treatable tests
+Amino acids (arginine), uric acid, lactate, creatine studies, biotinidase, copper, thyroid, very long chain fatty acids. Consider spinal fluid neurotransmitters and glucose, or a supervised levodopa trial.
+### Genetic
+- R27 where there is moderate or worse delay or other features suggesting one gene.
+- R61 for spastic paraplegia starting in childhood, R57 for dystonia or chorea, R109 for leukodystrophy, R87 for a malformation or porencephaly.
+- There is no Test Directory entry called cerebral palsy, so request by the main feature and describe what does not fit.
+- Array finds about 5%; order it if genome testing does not cover copy number.
+## V
+| Picture | Think of |
+| Both legs stiff, thin corpus callosum, small head, severe speech delay | AP-4 spastic paraplegia |
+| Worse in the evening, better after sleep | GCH1 dopa-responsive dystonia |
+| Dystonia, eye-rolling, low tone in infancy | TH, SPR, DDC |
+| Boy, dystonia, self-biting, orange crystals in nappies | Lesch-Nyhan syndrome |
+| Low trunk tone, stiff legs, small head, retinal vessel changes | CTNNB1 |
+| One-sided, porencephaly, family strokes or cataract | COL4A1 |
+| Stiff legs from 2 to 4 years, tiredness, dislikes meat | Arginase deficiency |
+| Stiff legs, no reflexes, losing skills | Metachromatic leukodystrophy |
+## X
+### Sum 1: no cause found after good testing
+A small but real recurrence risk of a few per cent is usually quoted, higher if there are related parents or a symmetrical spastic picture with a normal scan. Say that it is an estimate.
+### Sum 2: how a test changes the odds
+Take a 30% prior chance of a genetic cause. If genome testing finds 80% of them, the chance after a normal result is 0.30 × 0.20 ÷ (0.06 + 0.70), about 8%.
+### Sum 3: AP4M1 confirmed
+1 in 4 for each sibling.
+### Sum 4: new CTNNB1 variant
+About 1%.
+### Sum 5: COL4A1 in a well parent
+1 in 2 for each child, with a wide range from no signs to fetal stroke. It changes birth planning.
+## D
+- Progressive disease in its slow phase.
+- Spinal cord lesion: check the bladder, sensation, and arms compared with legs.
+- Muscle disease with toe walking: check CK.
+- Idiopathic toe walking.
+- Benign low tone.
+## N
+The brain disturbance does not progress, but its effects change: contractures, hip displacement, pain and tiredness increase with growth. A true decline in skill needs a new diagnosis. Finding a genetic cause may alter that outlook in either direction.
+## M
+- Child development team, physiotherapy, tone treatment, hip surveillance, feeding, communication, vision, hearing, sleep, pain and epilepsy care.
+- In a Greek series of 47 children, a molecular cause was found in 23, and it led to specific treatment in 14.
+- Levodopa, ketogenic diet, low-protein diet or neurotransmitter treatment where the diagnosis fits.
+- COL4A1: avoid head injury, contact sport and unnecessary anticoagulants; check eyes and kidneys.
+## G
+- Many parents, especially mothers, have carried blame for years. A genetic answer can lift it. Say so directly.
+- It can also end a legal claim or open a difficult question. Stick to the medical facts.
+- Do not remove the label if it gives access to services. A child can have both cerebral palsy and a genetic diagnosis.
+- Offer testing to adults too. They were often never investigated.
+## P
+Known variant: prenatal testing or PGT. In COL4A1 families, plan scans for fetal bleeding and discuss the mode of birth with a specialist team. Previous child with no cause found: explain that normal scans do not exclude recurrence.
+## Q
+? A term-born child has stiff legs, a normal MRI and no risk factors. What does NICE call this?
+= A red flag for another disorder: refer to paediatric neurology.
+? What share of children with no clear cause have a genetic finding on exome testing?
+= About a third.
+? A girl of 6 walks well in the morning and badly by evening. What do you try?
+= Levodopa.
+? The scan shows an old injury. Does that rule out a genetic cause?
+= No. Almost half of genetic diagnoses in one population study had an injury pattern.
+? Which gene links porencephaly, cataract and family strokes?
+= COL4A1 (or COL4A2).
+## W
+- Lost skills, absent reflexes or attacks: not simple cerebral palsy.
+- Do not accept birth asphyxia without evidence of encephalopathy.
+- Do not miss a treatable dopamine disorder.
+- Do not forget hips and pain.
+## S
+Scope. Contact. Unique. HSP Support Group. Lesch-Nyhan families can also find help through Metabolic Support UK.
+## R
+- [NICE NG62: cerebral palsy in under 25s](https://www.nice.org.uk/guidance/ng62)
+- [Srivastava 2022: exome and array yield, pooled](https://doi.org/10.1001/jamaneurol.2022.3549)
+- [Gonzalez-Mantilla 2023: exome yield, pooled](https://doi.org/10.1001/jamapediatrics.2023.0008)
+- [McGivern 2026: 9,579 people from one laboratory](https://doi.org/10.1016/j.gim.2026.102837)
+- [Berry 2025: genetic yield by MRI pattern](https://doi.org/10.1016/j.ebiom.2025.106013)
+- [Pearson 2019: genetic mimics of cerebral palsy](https://doi.org/10.1002/mds.27655)
+- [Zouvelou 2019: 47 children with mimics](https://doi.org/10.1016/j.ejpn.2019.02.001)
+
+@approach-newborn-encephalopathy-and-seizures
+## K
+- Correct glucose, calcium, sodium and magnesium, and treat for infection, before thinking about genes.
+- Lack of oxygen is the commonest cause, but it needs evidence: a sentinel event, poor cord gases, need for resuscitation and other organs affected.
+- A baby who was well and then deteriorates has a metabolic disorder or infection until proven otherwise. Send ammonia now.
+- ILAE advice: phenobarbital first for newborn seizures, whatever the cause, unless a channel disorder is likely. Then use phenytoin or carbamazepine.
+- Think of vitamin B6-dependent epilepsy when seizures resist treatment. It is treatable.
+- R14 gives a rapid genome result, but it misses SMA, myotonic dystrophy and Prader-Willi syndrome.
+## B
+Encephalopathy means altered alertness, tone, feeding, breathing or reflexes, often with seizures, in the first days. Hypoxic-ischaemic encephalopathy is the main cause at term. Genetic disease can mimic it, coexist with it, or cause the difficult birth in the first place: a weak or abnormal baby tolerates labour poorly.
+## T
+### When the story does not fit oxygen lack
+| Clue | Suggests |
+| Good cord gas and Apgar scores | Look for another cause |
+| Well for 12 hours or more, then drowsy | Small molecule metabolic disease |
+| Seizures on day 2 to 5 in an alert baby | KCNQ2, KCNQ3 or SCN2A; stroke; low calcium |
+| Seizures felt before birth, resistant to drugs | Vitamin B6 disorders, molybdenum cofactor deficiency |
+| Burst suppression with a normal early scan | KCNQ2, STXBP1, SCN2A, KCNT1, glycine encephalopathy |
+| MRI like severe oxygen injury, but good gases | Molybdenum cofactor or sulfite oxidase deficiency |
+| Contractures or poor fetal movement | Nerve, muscle or brain disease before birth |
+### What sequencing finds
+A 2026 systematic review found only seven studies, with yields between 23.5% and 53.1%. Genes included SCN2A, KCNQ2, CACNA1A, STXBP1, PTPN11, MMUT and GBE1. In a US unit, 193 babies had encephalopathy not due to oxygen lack. Genetic testing was done in 40%, and dysmorphic features did not predict who had a diagnosis.
+## H
+- Movements in pregnancy: reduced, or rhythmic jerks (seizures before birth), or hiccups.
+- Growth, fluid, infection, drugs, alcohol, maternal illness, HELLP or fatty liver of pregnancy.
+- Labour, sentinel event, cord gases, resuscitation, Apgar scores.
+- When exactly did the baby become unwell, and what was happening with feeds?
+- Previous neonatal deaths, especially boys on the mother’s side (OTC deficiency).
+- Relatedness.
+- “Did anyone in the family have fits as a baby that stopped?”
+- Maternal weakness or slow hand release.
+## E
+| Look for | How | Suggests |
+| Alertness | Does the baby open the eyes, fix, and settle? | Alert between seizures: channel disorder |
+| Seizure type | Film it: stiff on one side, cycling, jerks, breathing pauses | One-sided stiffening: KCNQ2 |
+| Startle | Tap the tip of the nose | Repeated startle that does not fade: hyperekplexia |
+| Tone and reflexes | Lift under arms; tap reflexes | Weak, no reflexes: SMA or neuropathy |
+| Smell, breathing rate | Fast, deep breathing | Acidosis; or high ammonia with alkalosis |
+| Head | Size, large soft spot, scalp swelling | Zellweger; bleed |
+| Skin | Blisters in lines | Incontinentia pigmenti; herpes |
+| Face, nipples, fat pads, genitals | Look systematically | Glycosylation disorder, Prader-Willi, peroxisomal disease |
+| Eyes | Cataract, retinal bleeding, lens | Galactosaemia, infection, sulfite oxidase disease (later) |
+| Mother’s hand | Shake it | Slow release: myotonic dystrophy |
+## I
+### Within the hour
+Glucose, gas, lactate, sodium, calcium, magnesium, ammonia, liver tests, blood count, cultures. Lumbar puncture when safe, including herpes PCR. EEG or cerebral function monitor: many newborn seizures cannot be seen.
+### Same day
+- Amino acids (blood and spinal fluid, for glycine), acylcarnitines, organic acids, urate (low in molybdenum cofactor deficiency), urine sulfite or S-sulfocysteine, ketones.
+- Vitamin B6 markers, then a pyridoxine trial with breathing support available, and pyridoxal phosphate if advised.
+- Paired spinal fluid and blood glucose.
+- MRI in the first week, with diffusion images.
+- CMV on urine or saliva within 21 days.
+### Genetic
+- R14 for an acutely unwell child with a likely single gene disorder. The directory also points to it for unexplained epilepsy starting under 12 months where a rapid result is needed.
+- Send R70 (or R472) for SMA, R72 for myotonic dystrophy and R48 for Prader-Willi separately if the baby is floppy.
+- R26 or R28 if a chromosome disorder looks likely.
+- Take DNA before transfusion if you can, and from both parents.
+## V
+| Picture | Think of |
+| Day 3, one-sided stiffening, father had newborn fits | Self-limited KCNQ2 epilepsy |
+| Day 1, burst suppression, does not fix and follow | KCNQ2 encephalopathy |
+| Hiccups, floppy, burst suppression, high spinal fluid glycine | Glycine encephalopathy |
+| Stiff, startles, normal EEG in attacks | GLRA1 hyperekplexia |
+| Resistant seizures, vomiting, irritability, better with B6 | ALDH7A1 |
+| Seizures, cysts in the brain, very low urate | Molybdenum cofactor deficiency |
+| Drowsy day 2, breathing fast, ammonia over 200 | Urea cycle or organic acid disorder |
+| Large fontanelle, high forehead, liver | Zellweger spectrum |
+## X
+### Sum 1: oxygen injury with a clear event
+Recurrence relates to the obstetric cause, and is usually low.
+### Sum 2: “HIE” with good gases in cousin parents
+Treat as recessive until shown otherwise: up to 1 in 4. Do not reassure.
+### Sum 3: ALDH7A1 confirmed
+1 in 4. Plan pyridoxine for the next baby from birth, and ask the specialist team about treating in pregnancy.
+### Sum 4: OTC deficiency in a boy
+If the mother carries it, 1 in 2 boys affected and 1 in 2 girls carriers, who may also become ill. Most mothers of affected boys are carriers, but test her.
+### Sum 5: new STXBP1 variant
+About 1%.
+## D
+- Stroke: focal seizures in an otherwise well baby.
+- Bleeding, including subdural and vitamin K deficiency.
+- Meningitis, herpes encephalitis.
+- Drug withdrawal or local anaesthetic given in error.
+- Benign sleep jerks: only in sleep, stop on waking.
+- Jitteriness: stops when you hold the limb.
+## N
+Outcome depends on cause. Seizures provoked by a passing illness usually stop, and ILAE advises stopping seizure medicine before discharge if there is no newborn-onset epilepsy. In the US cohort above, 1 in 10 babies died before discharge and about half of survivors went home with medical equipment.
+## M
+### Seizures (ILAE 2023)
+- First: phenobarbital. If family history or picture suggests a channel disorder: phenytoin or carbamazepine.
+- Second: phenytoin, levetiracetam, midazolam or lidocaine. Levetiracetam may suit babies with heart disease.
+- Trial of pyridoxine if features fit and second-line treatment has failed.
+- Cooling may reduce seizures in oxygen injury.
+### Metabolic emergency
+Stop feeds, give glucose, call the metabolic team, treat high ammonia. Do not wait for a diagnosis.
+### Specific treatments
+Fosdenopterin for molybdenum cofactor deficiency type A, biotin, carglumic acid, ketogenic diet for GLUT1. Each depends on a fast diagnosis.
+## G
+- See the family early, even before results. Explain what R14 can and cannot find, and that unexpected results are possible.
+- Avoid the phrase “birth injury” until the cause is known.
+- If a baby is dying: store DNA, take skin for fibroblasts if metabolic disease is possible, discuss post-mortem, and take photographs with consent.
+- Write a plan for the next pregnancy into the letter.
+## P
+Known variant: CVS, amniocentesis or PGT. Plan the place of birth, metabolic treatment from the first hour, and cord blood for testing. If movements are reduced or seizures are seen on scan, discuss R21 with fetal medicine and genetics.
+## Q
+? A baby is well for 36 hours, then drowsy with fast breathing. Which test must not wait?
+= Ammonia.
+? A newborn has seizures and her father had fits as a baby. Which drug group?
+= Sodium channel blockers: phenytoin or carbamazepine.
+? Cord gases are normal but the MRI looks like severe oxygen injury. Which metabolic disorder?
+= Molybdenum cofactor or sulfite oxidase deficiency. Check urate and S-sulfocysteine.
+? Which three conditions will R14 not detect?
+= SMA, myotonic dystrophy, and Prader-Willi syndrome due to imprinting defects.
+? Did dysmorphic features predict a genetic diagnosis in the US cohort?
+= No.
+## W
+- Do not label it oxygen injury without evidence.
+- Do not skip herpes cover in an ill baby with seizures.
+- Do not stop pyridoxine after one unclear dose.
+- Do not forget the mother’s hand.
+## S
+Bliss. Metabolic Support UK. Epilepsy Action. Child Bereavement UK. Together for Short Lives.
+## R
+- [Pressler 2023: ILAE newborn seizure treatment](https://doi.org/10.1111/epi.17745)
+- [Colacurci 2026: sequencing in newborn encephalopathy, review](https://doi.org/10.3390/genes17080862)
+- [Lenahan 2023: encephalopathy not due to oxygen lack](https://doi.org/10.1016/j.jpeds.2023.113533)
+- [Bruun 2018: exome study in newborn encephalopathy](https://doi.org/10.1038/gim.2017.129)
+
+@approach-seizures-with-developmental-delay
+## K
+- Ask which came first. Delay before seizures suggests a developmental disorder; slowing after seizures suggests the epilepsy is doing harm too.
+- In Scotland, a single-gene cause was found in 24% of children presenting with seizures before 3 on a 104-gene panel.
+- The four commonest genes there were PRRT2, SCN1A, KCNQ2 and SLC2A1. All four change treatment.
+- Test early: R27 covers unexplained epilepsy with onset under 2 years, or a picture suggesting a specific genetic epilepsy.
+- Some drugs harm in some genes. Sodium channel blockers can worsen SCN1A Dravet syndrome and help KCNQ2 and gain-of-function SCN2A and SCN8A.
+- Avoid valproate until POLG disease is excluded where liver disease or a mitochondrial picture is possible.
+- Spasms in a baby are an emergency: same-day advice.
+## B
+About 239 per 100,000 children in Scotland develop epilepsy before the age of 3. Two years later, 36% had drug-resistant epilepsy and 49% had global delay. A cause was found in 54%, and it was genetic in 31%. Genetic testing had the highest yield of any investigation. The term developmental and epileptic encephalopathy means that the gene harms development directly and the seizures add to it.
+## T
+### Yield by test (154 studies, pooled)
+| Test | Yield |
+| Genome | 48% |
+| Exome | 24% |
+| Gene panel | 19% |
+| Array | 9% |
+Yield was higher with an epileptic encephalopathy or with other developmental problems. Genome studies often tested children after other tests had failed or in selected groups, so the 48% should not be quoted to every family.
+### Groups to think through
+- Channels: SCN1A, SCN2A, SCN8A, KCNQ2, KCNT1, CACNA1A, HCN1.
+- Synapse: STXBP1, SYNGAP1, GRIN2A, GRIN2B, GABRB3, GABRA1.
+- Growth pathway: TSC1, TSC2, DEPDC5, MTOR.
+- X-linked: CDKL5, PCDH19, ARX, SLC35A2, MECP2.
+- Metabolic: SLC2A1, ALDH7A1, PNPO, GAMT, SLC6A8, CAD, PGAP and PIG genes.
+- Chromosome: 15q11 to 13 duplication, 1p36 deletion, 16p11.2, 15q13.3, ring 20 (mosaic, so easily missed), Angelman region.
+- Progressive: TPP1 (CLN2), POLG, NEU1.
+## H
+- Age at first seizure to the day, with video. Prolonged? One-sided? Clusters? With fever or in the bath?
+- Development before, at and after onset.
+- Relation to fasting, waking, sleep and illness.
+- Response to each drug, including any that made things worse.
+- Regression, sight, movement, sleep, behaviour.
+- Pregnancy, birth, infection, injury.
+- Family: febrile seizures, childhood epilepsy, migraine, movement attacks, miscarriage, learning disability, and well men with affected daughters (PCDH19).
+## E
+| Look for | How | Suggests |
+| Skin | Wood lamp in a dark room; face, trunk, nails | Tuberous sclerosis |
+| Skin in lines | Whorls or streaks | Mosaic disorder, incontinentia pigmenti, ring chromosome |
+| Birthmark on forehead or eyelid | Port wine colour | Sturge-Weber syndrome |
+| Head size | Plot serially | Slowing: CDKL5, GLUT1, Angelman |
+| Gait and hands | Walk; watch the hands | Ataxia with jerky hands: Angelman; crouch: Dravet |
+| Face and palate | Compare with parents | Chromosome disorder, PIGN, 1p36 |
+| Eyes | Fundus | Tubers, cherry-red spot, retinal loss (CLN2) |
+| Movement | At rest and with action | STXBP1, GNAO1, SCN8A |
+## I
+- EEG with sleep. MRI with an epilepsy protocol, reviewed by a specialist; repeat after 2 if done in infancy.
+- Glucose, calcium, lactate, ammonia, amino acids, biotinidase, urate, creatine studies, copper, transferrin isoforms.
+- Fasting lumbar puncture with paired glucose if GLUT1 is possible. Vitamin B6 markers and a trial if onset was early.
+- TPP1 enzyme in a child of 2 to 4 with new seizures and speech delay. Treatment works best early.
+### Genetic
+- R14 for rapid testing, including unexplained epilepsy starting under 12 months.
+- R27 for the broad genome test. Name the seizure type, EEG and MRI.
+- R28 if a recognisable chromosome disorder is likely. R47 for Angelman syndrome. R228 for tuberous sclerosis. R271 for CLN2. R315 for POLG. R66 for seizures with movement attacks.
+- Ring 20 needs a karyotype with enough cells counted.
+- After a normal result, ask for reanalysis (R387) in a few years or if the picture changes. Brain-only mosaic variants will not be in blood.
+## V
+| Picture | Think of | Treatment note |
+| Long febrile seizures from 5 to 8 months, one-sided | SCN1A Dravet | Avoid sodium channel blockers |
+| Clusters with fever, screaming, girl | PCDH19 | Rescue plan |
+| Absences before 4, attacks before food | SLC2A1 | Ketogenic diet |
+| Brief clusters at 4 to 8 months, well child, family history | PRRT2 | Low-dose carbamazepine |
+| Spasms, pale patches | TSC1, TSC2 | Vigabatrin first |
+| Spasms, girl, poor eye contact | CDKL5 | Ganaxolone may be considered |
+| Eyelid jerks, seizures on eating, delay | SYNGAP1 | Avoid triggers |
+| Speech delay, seizures at 3, unsteady | TPP1 | Cerliponase alfa |
+| Laughing, wide gait, no speech | 15q11 to 13 | Avoid carbamazepine in many |
+## X
+### Sum 1: new SCN1A variant, parents clear on standard testing
+Quote a few per cent rather than under 1%, because parental mosaicism is well described in Dravet syndrome. Offer sensitive testing.
+### Sum 2: cause unknown, one affected child
+Usually quoted at about 3 to 5%. It is an average of near zero and 1 in 4.
+### Sum 3: TPP1
+1 in 4 for siblings, and a well younger sibling may benefit from testing because treatment exists.
+### Sum 4: PCDH19 found in a well father
+All daughters inherit it, no sons do.
+### Sum 5: TSC2 in the child, parents clear
+About 2% for another child, because of mosaicism in a parent.
+## D
+- Fainting and long QT syndrome: get an ECG in every child with unexplained collapse.
+- Breath-holding, reflux posturing, stereotypies, sleep jerks.
+- Movement attacks: PRRT2, GLUT1.
+- Autoimmune encephalitis: rapid change in behaviour, movement and speech. Treatable.
+- Safeguarding: fabricated or induced illness, and head injury.
+## N
+Outcome follows cause more than seizure count. Early control helps in spasms. Many children have continuing learning, movement, sleep and behaviour needs, and some have a raised risk of sudden death in epilepsy (SUDEP). Discuss it kindly with every family, along with practical steps to lower it.
+## M
+- Specialist epilepsy care, rescue medicine, emergency plan, drug review.
+- Gene-directed choice where evidence exists, as in the table. Check national guidance, as options change.
+- Ketogenic diet and surgery assessment early in drug resistance, even with a known gene (for example TSC or DEPDC5).
+- Bone health, feeding, sleep, communication, school plan, hearing and vision.
+- Valproate: follow MHRA rules on age, sex and contraception.
+## G
+- A result can change treatment within days, so arrange how it will reach the neurologist.
+- Explain variants of uncertain significance before testing. Epilepsy panels find many.
+- Discuss what a result will not do: it rarely predicts exact ability.
+- Test parents, then offer targeted testing to relatives with seizures or movement attacks.
+## P
+- Known variant: CVS or PGT. Offer testing even when “new”, because of mosaicism.
+- Women with epilepsy: high-dose folic acid advice, drug review before conception, and no unplanned stopping.
+- Newborns at risk of treatable disease need a plan from day 1.
+## Q
+? Name the four commonest single-gene epilepsies in the Scottish study.
+= PRRT2, SCN1A, KCNQ2 and SLC2A1.
+? A child has prolonged febrile seizures from 6 months and gets worse on lamotrigine. Which gene?
+= SCN1A.
+? A child of 3 has new seizures, speech delay and unsteadiness. Which urgent enzyme test?
+= TPP1.
+? The genome is normal but the EEG suggests ring 20. What do you send?
+= A karyotype with extra cells counted.
+? Which factor raised diagnostic yield most consistently?
+= An epileptic encephalopathy or another developmental problem.
+## W
+- Spasms: act today.
+- Regression, large liver or cherry-red spot: metabolic review.
+- Valproate with possible POLG disease can cause fatal liver failure.
+- Every collapse deserves an ECG.
+## S
+Epilepsy Action. Young Epilepsy. SUDEP Action. Unique. Dravet Syndrome UK. Matthew’s Friends.
+## R
+- [Symonds 2019: single-gene epilepsies in Scotland](https://doi.org/10.1093/brain/awz195)
+- [Symonds 2021: epilepsy under 3 in Scotland](https://doi.org/10.1093/brain/awab162)
+- [Sheidley 2022: yield of genetic tests, pooled](https://doi.org/10.1111/epi.17141)
+- [Smith 2023: US genetic counselling guideline](https://doi.org/10.1002/jgc4.1646)
+- [NICE NG217: epilepsies](https://www.nice.org.uk/guidance/ng217)
+
+@approach-white-matter-disease-on-mri
+## K
+- Read the pattern first. Is the white matter poorly made (hypomyelination) or being destroyed?
+- Then ask where: front, back, around the ventricles, under the cortex, brainstem or spinal cord.
+- Two diagnoses cannot wait: adrenoleukodystrophy in a boy (he may have an adrenal crisis) and metachromatic leukodystrophy (gene therapy works only early).
+- Send very long chain fatty acids and white cell enzymes the same week as the scan.
+- One scan under the age of 2 cannot separate slow myelination from permanent hypomyelination. Repeat it at least 6 months later.
+- First-line genome sequencing beat standard testing in a small randomised trial.
+- The NHS has a national inherited white matter disorders service, which will review scans.
+## B
+A leukodystrophy is a genetic disease in which myelin or the cells that support it are the main target. Experts have agreed a list of about 30, and separate them from genetic leukoencephalopathies, in which the nerve cell or another organ is the main problem and white matter is hurt secondarily. White matter change also follows prematurity, infection, inflammation, treatment and vessel disease, so a bright T2 scan is a finding, not a diagnosis.
+## T
+### Step 1: T2 bright, but how is T1?
+| Pattern | T2 | T1 |
+| Hypomyelination | Mildly bright | Near normal or slightly dark |
+| Demyelination or destruction | Very bright | Clearly dark |
+### Step 2: where?
+| Site | Think of |
+| Back of the brain, edge takes up contrast | X-linked adrenoleukodystrophy; Krabbe disease |
+| Front of the brain, contrast, large head | Alexander disease (GFAP) |
+| Around the ventricles with stripes | Metachromatic leukodystrophy; Krabbe |
+| Under the cortex first | L-2-hydroxyglutaric aciduria; Canavan; galactosaemia; Kearns-Sayre |
+| Everywhere, turning to fluid | Vanishing white matter (EIF2B genes) |
+| Everywhere, swollen, cysts at the temporal tips | MLC1, GLIALCAM |
+| Tips of the temporal lobes, cysts, no progression | RNASET2; congenital CMV |
+| Brainstem and spinal cord tracts, high lactate | DARS2 |
+| Thin corticospinal tracts and posterior limb of internal capsule | Krabbe; adrenomyeloneuropathy |
+### Hypomyelination: helpful partners
+- Boy with nystagmus from birth: PLP1 (Pelizaeus-Merzbacher).
+- Few or odd teeth, delayed puberty, short sight: POLR3A, POLR3B, POLR1C.
+- Cataract: FAM126A.
+- Small basal ganglia and cerebellum: TUBB4A.
+- Small fingers webbed, thin nose, small teeth: GJA1 (oculodentodigital dysplasia).
+- Calcification: Aicardi-Goutières, Cockayne.
+## H
+- Age at onset and exactly what was lost, in order.
+- Sudden worsening after a minor head injury, fever or fright (vanishing white matter).
+- Tiredness, dark skin, salt craving, collapse with illness (adrenal failure).
+- School decline or new attention problems in a boy aged 4 to 10.
+- Irritability, stiffness and fevers without infection in an infant (Krabbe).
+- Prematurity, newborn screening, congenital infection, cancer treatment.
+- Women: early ovarian failure (EIF2B). Adults: psychiatric change, gait, bladder.
+- Relatedness, male relatives with “MS”, Addison disease or walking problems.
+## E
+| Look for | How | Suggests |
+| Head size | Plot, with parents | Large: Alexander, Canavan, MLC1, L-2-hydroxyglutaric |
+| Eye movement | Pendular nystagmus in infancy | PLP1 |
+| Reflexes | Absent with stiff legs | Metachromatic, Krabbe: nerves are affected too |
+| Skin | Dark creases and gums; dry scaling | ALD; Sjögren-Larsson |
+| Teeth and hands | Missing teeth, webbed fingers | POLR3; GJA1 |
+| Eyes | Cataract, optic atrophy, retinal crystals | Hypomyelination with cataract; Krabbe; Sjögren-Larsson |
+| Fingers and toes | Chilblains | Aicardi-Goutières |
+| Tendons | Lumps at the heel | Cerebrotendinous xanthomatosis |
+## I
+### Same week
+- Very long chain fatty acids. In any boy with ALD: morning cortisol and ACTH now.
+- White cell arylsulfatase A with urine sulfatides, and galactocerebrosidase.
+- Low arylsulfatase A alone can be harmless (pseudodeficiency), so confirm with sulfatides and genetics.
+### Next
+- Organic acids, amino acids, lactate, transferrin isoforms, cholestanol, homocysteine, B12.
+- Nerve conduction. Eye and hearing tests. CT if calcium is suspected.
+- Spinal fluid only where it answers a question (lactate, interferon markers, infection).
+- CMV on the stored newborn blood spot.
+### Genetic
+- R109 for childhood onset and R62 for adult onset, both after review by a neuroradiologist. Email the national white matter service for advice.
+- R280 for Krabbe, R276 for lysosomal disease, R300 with R299 if mitochondrial.
+- R98 when biochemistry points to a metabolic gene.
+### The evidence
+A randomised trial compared early genome sequencing with standard care for 4 months. Diagnoses were made by sequencing in 5 of 9 against 0 of 9 with standard care, and in the delayed group in 14 of 23 against 5 of 23. The trial was stopped as randomised because the difference was clear. It was small, and Illumina supplied the sequencing.
+## V
+| Picture | Think of |
+| Boy of 7, falling grades, squint, dark gums | Cerebral adrenoleukodystrophy |
+| Child of 18 months, stops walking, absent reflexes | Late infantile metachromatic leukodystrophy |
+| Infant of 4 months, screaming, stiff, no reflexes | Krabbe disease |
+| Child who fell, became drowsy, never recovered fully | Vanishing white matter |
+| Large head, mild delay, dramatic scan | MLC1 |
+| Small head, static delay, temporal cysts, deafness | Congenital CMV |
+| Boy with nystagmus, floppy then stiff | Pelizaeus-Merzbacher disease |
+| Man of 35 with stiff legs and bladder trouble | Adrenomyeloneuropathy |
+## X
+### Sum 1: ALD, mother a carrier
+Half of sons are affected and half of daughters are carriers. A son’s course cannot be predicted from the variant or from his brother’s course.
+### Sum 2: metachromatic leukodystrophy in a first child
+Each sibling 1 in 4. Test well siblings at once: this is one of the few times when testing a healthy child for a severe disease is urgent, because treatment depends on it.
+### Sum 3: GFAP (Alexander)
+Nearly always new in children. Quote under 1 to a few per cent for mosaicism.
+### Sum 4: no diagnosis after genome sequencing
+Recessive disease is common in this group. Use up to 1 in 4 with a clear explanation of uncertainty.
+## D
+- Prematurity: scalloped ventricles, loss of white matter, no progression.
+- Multiple sclerosis, ADEM and MOG antibody disease: patchy, may respond to steroids.
+- Infection: CMV, HIV, SSPE, progressive multifocal leukoencephalopathy.
+- Low B12, copper lack, toluene, methotrexate, radiotherapy.
+- Small vessel disease in adults: CADASIL, hypertension.
+- Normal slow myelination before 2.
+## N
+Hypomyelinating disorders tend to be slow, with long plateaus. Demyelinating disorders can move fast, especially before the age of 4. MLC1 and CMV look alarming on the scan but may change little for years. Give a prognosis for the diagnosis, not for the picture.
+## M
+- ALD: treat adrenal failure for life with a steroid emergency plan. Boys need regular brain MRI. Early brain disease can be treated by stem cell transplant.
+- Metachromatic: NICE recommends atidarsagene autotemcel (HST18) for children who meet strict criteria, before or very early in symptoms. It is given in Manchester.
+- Krabbe: early transplant has been used before symptoms, with mixed long-term results.
+- Vanishing white matter: avoid head injury, treat fever promptly.
+- Chenodeoxycholic acid for cerebrotendinous xanthomatosis.
+- For all: tone, seizures, feeding, breathing, pain, communication and palliative care.
+### Screening
+The UK National Screening Committee reviewed metachromatic leukodystrophy in November 2025 and did not recommend newborn screening. It named the disease as a candidate for a planned in-service evaluation.
+## G
+- Say “white matter disease” until the diagnosis is secure. Families will search the first name you give.
+- If a treatable disease is possible, ring the specialist the same day; do not write.
+- Draw the tree early. In ALD the next step is boys and men with undiagnosed adrenal failure.
+- Women who carry ALD can develop leg stiffness and bladder symptoms in mid-life. They are not “just carriers”.
+## P
+Enzyme or DNA testing in pregnancy is possible when the diagnosis is confirmed. Beware arylsulfatase A pseudodeficiency when interpreting fetal enzyme results: use the DNA variants. PGT is available for many.
+## Q
+? Which two tests belong in the same week as the scan?
+= Very long chain fatty acids and arylsulfatase A.
+? A boy has ALD on a family test and no symptoms. What must be checked today?
+= Cortisol and ACTH.
+? What does a stiff leg with an absent ankle jerk tell you?
+= Nerves are involved too: metachromatic or Krabbe disease.
+? A scan at 14 months suggests hypomyelination. Can you confirm it?
+= Not yet. Repeat at least 6 months later.
+? Low arylsulfatase A, normal urine sulfatides. What does this suggest?
+= Pseudodeficiency.
+## W
+- Collapse with vomiting in a boy with behaviour change: adrenal crisis.
+- A well sibling in a metachromatic family needs testing now.
+- Do not call it multiple sclerosis in a man with affected male relatives.
+- Do not sedate or operate without checking adrenal function in ALD.
+## S
+Alex, The Leukodystrophy Charity. ArchAngel MLD Trust. The MPS Society. Contact.
+## R
+- [Vanderver 2015: definition and list of leukodystrophies](https://doi.org/10.1016/j.ymgme.2015.01.006)
+- [van der Knaap 2017: classification](https://doi.org/10.1007/s00401-017-1739-1)
+- [Vanderver 2020: trial of first-line genome sequencing](https://doi.org/10.1002/ana.25757)
+- [NICE HST18: atidarsagene autotemcel](https://www.nice.org.uk/guidance/hst18)
+- [UK NSC: metachromatic leukodystrophy](https://view-health-screening-recommendations.service.gov.uk/metachromatic-leukodystrophy/)
+
+@approach-hydrocephalus-and-large-ventricles
+## K
+- Large ventricles are a sign. Decide whether fluid is under pressure, brain is missing, or brain never formed.
+- Fetal ventricle width: under 10 mm normal, 10 to 15 mm mild, over 15 mm severe.
+- Isolated mild enlargement: about 8% have developmental delay, close to the background rate, and in about 7% something is found only after birth.
+- Severe enlargement carries about four times the risk of a poor developmental outcome compared with mild.
+- In sporadic surgically treated hydrocephalus, large-effect rare variants explained about 22%.
+- A boy with aqueduct stenosis and adducted thumbs has L1CAM disease until shown otherwise.
+- Sun-setting eyes, vomiting, a bulging fontanelle or fast head growth: neurosurgery today.
+## B
+Hydrocephalus means build-up of cerebrospinal fluid with raised pressure or active enlargement. The commonest causes worldwide are infection and bleeding, especially after prematurity. The next are spina bifida, tumour and aqueduct stenosis. Genetic causes are important when there is no bleed or infection, when other anomalies are present, or when the family history is positive.
+## T
+### Four questions
+| Question | Examples |
+| Is flow blocked? | Aqueduct stenosis, tumour, bleed, Chiari malformation, Dandy-Walker malformation |
+| Is fluid poorly absorbed? | After infection or bleeding, high venous pressure, mucopolysaccharidosis, achondroplasia |
+| Is brain lost? | Injury, infection, metabolic disease (ventricles large, head not large) |
+| Did brain form differently? | Holoprosencephaly, absent corpus callosum, dystroglycanopathy |
+### Genes
+- L1CAM: X-linked; aqueduct stenosis, adducted thumbs, stiff legs, absent corpus callosum.
+- AP1S2: X-linked; delay, basal ganglia calcium.
+- MPDZ and CCDC88C: recessive.
+- Dystroglycan genes (POMT1, POMT2, POMGNT1, FKTN, CRPPA): eyes and muscle too.
+- TRIM71, SMARCC1, PTCH1, PIK3CA and others: often new changes, acting on early neural stem cells.
+- FANCB and other Fanconi genes: VACTERL with hydrocephalus.
+### A change in thinking
+Exome sequencing of 381 people with sporadic hydrocephalus needing surgery found damaging new variants in over 17%. The genes act mainly in early brain development. So in some people the large ventricles are a result of abnormal brain growth, not the cause of the disability, and a shunt cannot reverse it.
+## H
+- Prematurity, bleed, meningitis, congenital infection, head injury.
+- Fetal scans: when first seen, one or both sides, growth over time, fetal platelet problem.
+- Head growth: ask for the red book.
+- Vomiting, sleepiness, irritability, change in gait, vision or school work.
+- Boys on the mother’s side with hydrocephalus, delay or stiff legs; miscarriages or stillbirths of boys.
+- Relatedness; muscle disease; eye disease; early death.
+- Bleeding in the baby, or low platelets in a sibling.
+## E
+| Look for | How | Suggests |
+| Head | Measure round the widest part three times; plot; measure parents | Crossing centiles upward is the warning |
+| Fontanelle | Feel with the baby upright and calm | Bulging: raised pressure |
+| Eyes | White showing above the iris; failure to look up | Raised pressure |
+| Discs | Ophthalmoscope | Swelling |
+| Thumbs | Gently open the hand | Adducted and stiff: L1CAM |
+| Legs | Tone and reflexes | Stiff: L1CAM or pressure |
+| Spine | Look and feel to the natal cleft | Open or closed spinal defect |
+| Eyes: size, cornea, lens | Small, cloudy | Dystroglycan disease; infection |
+| Body | Short limbs, coarse face, radial anomalies | Achondroplasia; MPS; Fanconi |
+## I
+- Ultrasound through the fontanelle, then MRI with thin midline slices for the aqueduct.
+- Platelets and clotting in a newborn with bleeding. If there was a bleed before birth, test the parents for platelet antibodies.
+- CMV and toxoplasma tests. CK (dystroglycan). Eye examination.
+- Urine glycosaminoglycans if coarse or stiff.
+- COL4A1 when there are bleeds, porencephaly, cataract or kidney disease.
+### Genetic
+- R86 for unexplained hydrocephalus with a likely single gene cause, after infection and bleeding are considered unlikely.
+- R28 or R27 with other anomalies or delay. R87 for cortical malformation. R260 for possible Fanconi anaemia. R24 for achondroplasia.
+- In pregnancy: R22 (array) and R21 (rapid exome) after fetal medicine and genetics review.
+### Fetal exome yield after a normal array (severe, both sides)
+| Group | Yield |
+| All | 45% |
+| With anomalies outside the brain | 54% |
+| With other brain anomalies | 38% |
+| Isolated | 35% |
+These come from 117 fetuses in 13 small studies with wide margins of error.
+## V
+| Picture | Think of |
+| Boy, aqueduct stenosis, thumbs in palm, affected uncle | L1CAM |
+| Small eyes, high CK, cobblestone cortex | Dystroglycanopathy |
+| Absent thumbs, vertebral and kidney anomalies | Fanconi (VACTERL-H) |
+| Large head, short limbs, slow ventricle growth | Achondroplasia |
+| Porencephaly, cataract, family strokes | COL4A1 |
+| Lemon-shaped fetal head, banana-shaped cerebellum | Spina bifida |
+| Large head, red capillary birthmarks, big ventricles, polymicrogyria | PIK3CA and related mosaic overgrowth |
+| Stiff neck, headaches, coughing pain in an older child | Chiari malformation |
+## X
+### Sum 1: one boy with isolated aqueduct stenosis, L1CAM not found
+Usually quoted at a few per cent, a little higher for brothers.
+### Sum 2: L1CAM confirmed, mother a carrier
+Each son 1 in 2 affected, each daughter 1 in 2 carrier. Overall 1 in 4 pregnancies has an affected boy.
+### Sum 3: mild isolated fetal ventriculomegaly, normal array and infection tests
+About 92 in 100 children had no developmental delay in pooled studies.
+### Sum 4: platelet antibodies caused the bleed
+The next baby is at high risk and treatment in pregnancy works. This is the cause to exclude before calling it genetic.
+### Sum 5: sporadic, new variant found
+About 1%.
+## D
+- Benign enlargement of the subarachnoid space: large head, normal child, large-headed parent.
+- Large ventricles from brain loss: head small or normal.
+- Holoprosencephaly: single ventricle, fused thalami.
+- Hydranencephaly: almost no cortex left.
+- Colpocephaly: wide back horns with absent corpus callosum.
+- Choroid plexus papilloma: too much fluid.
+## N
+Outcome depends on the cause and on the brain beneath, more than on ventricle size after treatment. Shunts often need revision through life. Many people with aqueduct stenosis alone have normal learning; most with L1CAM or dystroglycan disease do not.
+## M
+- Neurosurgery: shunt, or an endoscopic opening in the floor of the third ventricle.
+- Teach the family the signs of shunt blockage or infection, and give a written plan.
+- Eyes, hearing, development, puberty (early puberty is common), epilepsy, continence and spine.
+- Avoid valproate in women who could become pregnant; plan folic acid if a neural tube defect is present.
+- Tell neurosurgery about COL4A1, Fanconi or bleeding disorders before any operation.
+## G
+- Say plainly whether the shunt treats the cause or only the pressure.
+- Large ventricles on a fetal scan cause great anxiety. Give the figure for the exact width, and state what has and has not been excluded.
+- Offer L1CAM testing to the mother and sisters when it is confirmed.
+- After a loss, a post-mortem with DNA storage is worth offering.
+## P
+- Measure at the atrium, repeat in 2 to 4 weeks, and offer fetal MRI.
+- Offer infection tests, array and, if severe, progressive or not isolated, exome sequencing.
+- Growth above 15 mm, or new anomalies, change the counselling.
+- Plan delivery where neurosurgery is available. A very large head may affect the mode of birth.
+## Q
+? Fetal ventricles measure 12 mm and everything else is normal. What figure do you give for delay?
+= About 8%, close to the general population.
+? What share of apparently isolated mild cases have something found after birth?
+= About 7%.
+? A boy has aqueduct stenosis and thumbs folded into the palm. Which gene, and what do you tell his mother?
+= L1CAM. She may be a carrier; sons would have a 1 in 2 risk.
+? A fetus has a brain bleed and large ventricles. Which parental blood test?
+= Platelet antibodies.
+? Large ventricles but a small head. What does that suggest?
+= Brain loss or poor growth, not pressure.
+## W
+- Sun-setting eyes or drowsiness: emergency.
+- Drowsy child with a shunt: blocked until proved otherwise.
+- Do not miss platelet antibodies.
+- Do not reassure on array alone when enlargement is severe.
+## S
+Shine (spina bifida and hydrocephalus). Harry’s Hydrocephalus Awareness Trust. ARC (Antenatal Results and Choices). Contact.
+## R
+- [Pagani 2014: isolated mild fetal enlargement](https://doi.org/10.1002/uog.13364)
+- [Ali 2024: mild against severe](https://doi.org/10.21037/tp-23-548)
+- [Mustafa 2023: exome yield in severe fetal enlargement](https://doi.org/10.1016/j.ajogmf.2023.101048)
+- [Jin 2020: genes in sporadic hydrocephalus](https://doi.org/10.1038/s41591-020-1090-2)
+
+@approach-calcium-in-the-brain
+## K
+- CT shows calcium best. MRI can miss it, or confuse it with blood.
+- In about half of children with brain calcium, it lies in damaged brain, a tumour or a malformation.
+- CMV is a common cause. But three genetic diseases copy it: Aicardi-Goutières syndrome, band-like calcification (OCLN) and RNASET2 disease.
+- A “TORCH baby” with negative infection tests needs a genetic diagnosis, because the risk to the next baby may be 1 in 4.
+- Check calcium, phosphate and parathyroid hormone in everyone. Low calcium is treatable.
+- Small spots in the pallidum are common in older adults and usually mean nothing.
+- Describe four things: where, what shape, how much, and what else is on the scan.
+## B
+Calcium settles where tissue has been injured, where vessels are abnormal, or where phosphate handling is disturbed. It is a marker, not a disease. In one series of 119 people with unexplained or suspected genetic calcification, a firm diagnosis was available in 59, and over half of those had Aicardi-Goutières syndrome. In 50 children with genetic-looking encephalopathy and calcium, a 59-gene panel gave a firm diagnosis in 14.
+## T
+### Pattern first
+| Site and shape | Think of |
+| Around the ventricles, spots | CMV, toxoplasma, tuberous sclerosis (nodules) |
+| Basal ganglia and white matter, spots or lines | Aicardi-Goutières; CMV |
+| Ribbon along the cortex, simplified folds | OCLN; Zika |
+| Junction of cortex and white matter with collapse | Zika |
+| Basal ganglia and dentate, dense, symmetrical | Low parathyroid hormone; primary familial brain calcification |
+| Cortex in tram lines | One side: Sturge-Weber syndrome. Both sides at the back: coeliac disease |
+| Deep grey, white matter with cysts | Coats plus (CTC1); SNORD118 disease |
+| Scattered with bleeds and porencephaly | COL4A1, COL4A2 |
+| Basal ganglia with lactate or stroke-like events | Mitochondrial disease |
+| Thalamus in an irritable infant | Krabbe disease |
+| Falx in a child | Gorlin syndrome |
+### Mechanisms
+- Interferon switched on by the body’s own nucleic acid: TREX1, RNASEH2A, RNASEH2B, RNASEH2C, SAMHD1, ADAR, IFIH1.
+- Phosphate transport in small vessels: SLC20A2, PDGFRB, PDGFB, XPR1 (dominant); MYORG, JAM2 (recessive).
+- Tight junctions: OCLN, JAM3.
+- Telomeres and small vessels: CTC1, STN1.
+- Hormone resistance: GNAS.
+## H
+- Maternal fever, rash, travel, cats, contact with toddlers in pregnancy.
+- Newborn hearing screen, birth weight, head size, platelets, liver.
+- An infant who was well, then had weeks of crying, fever without infection, and lost skills (Aicardi-Goutières).
+- Chilblains in winter.
+- Cramps, tingling, seizures, cataract (low calcium).
+- Movement, mood or thinking change in adults, and the same in a parent.
+- Relatedness, affected siblings, “cerebral palsy” or “congenital infection” in a relative.
+- Radiotherapy, chemotherapy, carbon monoxide, HIV.
+## E
+| Look for | How | Suggests |
+| Head size | Plot from birth | Small at birth: infection, OCLN; falls later: Aicardi-Goutières, Cockayne |
+| Fingers, toes, ears | Purple, sore, cold patches | Aicardi-Goutières |
+| Skin | Wood lamp; port wine mark; sun sensitivity | Tuberous sclerosis; Sturge-Weber; Cockayne |
+| Eyes | Scars at the macula, cataract, exudate | Toxoplasma; low calcium, COL4A1; Coats plus |
+| Knuckles | Make a fist: a dip at the 4th or 5th | GNAS |
+| Nerve irritability | Tap in front of the ear; inflate a cuff for 3 minutes | Low calcium |
+| Movement | Parkinsonism, dystonia, chorea | Familial brain calcification |
+| Liver and spleen | Palpate | Infection; Aicardi-Goutières in the newborn |
+## I
+### First
+- Calcium, phosphate, magnesium, parathyroid hormone, vitamin D, alkaline phosphatase, renal function.
+- CMV: urine or saliva within 21 days, otherwise the stored newborn blood spot. A negative blood spot does not exclude CMV.
+- Toxoplasma, rubella, syphilis, HIV and Zika as history suggests.
+- Lactate, blood film, platelets, liver tests, coeliac antibodies, thyroid.
+- Eye and hearing tests.
+### Next
+- Spinal fluid: cell count and interferon markers; raised early in Aicardi-Goutières, but may settle.
+- Interferon-stimulated gene expression in blood, through a specialist laboratory.
+- White cell enzymes if irritable with stiff limbs.
+- CT of both parents is not a routine test; consider it only if it will change the interpretation.
+### Genetic
+- R14 if acutely unwell. R109 if there is a leukodystrophy, R87 if a malformation or porencephaly, R88 if head size is beyond 3 SD small.
+- R27 where there is delay with other features. R56 for an adult with a movement disorder.
+- R293 for GNAS disorders and R153 for familial hypoparathyroidism.
+- R228 for tuberous sclerosis. R300 with R299 for mitochondrial DNA.
+- No single directory entry covers all brain calcification. Send the CT report and ask which panel includes the genes you suspect.
+## V
+| Picture | Think of |
+| Small baby, deaf, polymicrogyria, spots round the ventricles | CMV |
+| Newborn with small head, low platelets, large liver, negative infection tests | Aicardi-Goutières |
+| Well until 4 months, then irritable, stiff, chilblains | Aicardi-Goutières (often RNASEH2B) |
+| Small head, ribbon of cortical calcium, cousins | OCLN |
+| Static delay, temporal cysts, normal or small head, negative CMV | RNASET2 |
+| Seizures, cataract, cramps, short 4th finger bone | Pseudohypoparathyroidism |
+| Adult of 45, parkinsonism, dense symmetrical calcium, affected parent | Primary familial brain calcification |
+| Bone marrow failure, retinal exudate, brain cysts | Coats plus |
+| Sun sensitive, thin, deaf, small head | Cockayne syndrome |
+## X
+### Sum 1: presumed CMV, never proven, second affected child
+Two affected children make infection very unlikely. Treat as recessive: 1 in 4.
+### Sum 2: Aicardi-Goutières, RNASEH2B
+1 in 4. Severity can differ between siblings, and a few people are very mild.
+### Sum 3: Aicardi-Goutières, IFIH1, or a dominant TREX1 or ADAR variant
+May be new (about 1%) or inherited from a mildly affected or well parent (1 in 2). Always test both parents.
+### Sum 4: familial brain calcification, SLC20A2
+1 in 2 to inherit. Many carriers have calcium on CT but no symptoms.
+## D
+- Normal: pineal, choroid plexus, falx in adults, small pallidal spots with age.
+- Old bleeding on MRI, iron (NBIA), melanin.
+- Tumour, cavernoma, aneurysm.
+- Previous infection: tuberculosis, neurocysticercosis.
+## N
+Infection and OCLN disease are static, though epilepsy may appear later. Aicardi-Goutières syndrome usually has an active phase of months, then stabilises with severe disability in most. Familial brain calcification progresses slowly and variably. Calcium from low parathyroid hormone may stop increasing once calcium is controlled, but does not reliably disappear.
+## M
+- Treat low calcium with specialist advice; correcting too fast or too far harms kidneys.
+- Symptomatic CMV in a newborn: discuss valganciclovir within the first 4 weeks.
+- Aicardi-Goutières: specialist centre. JAK inhibitors are used in some patients; evidence comes from uncontrolled studies.
+- COL4A1: blood pressure control, avoid head injury and anticoagulants where possible.
+- Epilepsy, tone, feeding, hearing and vision care.
+- Do not give calcium-lowering or chelating treatment for the scan appearance.
+## G
+- Families told “it was an infection” may have been reassured about recurrence. Reopen that advice openly if the proof was never there.
+- Ask for old scans and the newborn blood spot before repeating tests.
+- Mothers often blame themselves for an infection. A genetic answer, or a clear infection answer, helps.
+- In adult-onset familial disease, follow predictive testing practice.
+## P
+- Fetal brain calcium: detailed scan, MRI, infection tests on mother and amniotic fluid, array and exome.
+- Known gene: CVS or PGT.
+- A normal scan does not exclude Aicardi-Goutières syndrome, which may begin after birth.
+## Q
+? A baby has a small head, brain calcium and low platelets, but CMV tests are negative. Which genetic disease?
+= Aicardi-Goutières syndrome.
+? Which skin sign supports it?
+= Chilblains.
+? A child has seizures, cataract and dense basal ganglia calcium. Which blood tests first?
+= Calcium, phosphate and parathyroid hormone.
+? Two siblings have “congenital infection”. What do you conclude?
+= A recessive disorder is far more likely.
+? Which gene causes a ribbon of cortical calcium with simplified folds?
+= OCLN.
+## W
+- Always check calcium.
+- Do not accept “TORCH, tests negative” as a diagnosis.
+- Do not call blood on MRI calcium without checking.
+- Tram-line calcium with a facial birthmark: check for glaucoma too.
+## S
+CMV Action. Contact. Unique. Metabolic Support UK. Parathyroid UK.
+## R
+- [Livingston 2014: brain calcium in childhood, review](https://doi.org/10.1111/dmcn.12359)
+- [Livingston 2013: recognisable patterns, 119 people](https://doi.org/10.1111/j.1469-8749.2012.04437.x)
+- [Tonduti 2018: 50 children, gene panel](https://doi.org/10.1186/s13023-018-0854-y)
+- [Livingston 2011: the COL4A1 pattern](https://doi.org/10.1055/s-0031-1295493)
+
+@approach-absent-corpus-callosum-and-brain-cysts
+## K
+- Ask whether it is truly isolated. Outcome depends on that more than on whether the callosum is partly or fully absent.
+- Isolated and confirmed: about two thirds have normal ability, about a quarter to a third have mild difficulty, and about 6% to 12% are severely affected.
+- Those figures include syndromes found only after birth, such as Mowat-Wilson syndrome.
+- Fetal exome after a normal array finds a cause in about 1 in 4 to 2 in 5, including some isolated cases.
+- DCC variants are the commonest single finding in one large series, and carry a good outlook.
+- Look at the pituitary and the optic nerves. Septo-optic dysplasia can present as low glucose.
+- Most arachnoid cysts are chance findings and need no genetics.
+## B
+The corpus callosum carries about 200 million fibres between the two halves of the brain. It forms between about 12 and 20 weeks, so it can be judged on scan from about 20 weeks. It may be absent, partly absent, short, thin or thick. It can be missing on its own, as part of a wider malformation, or as one sign of over 200 syndromes. The cavum septi pellucidi is its companion: when the cavum is not seen at 20 weeks, look for the callosum.
+## T
+### Causes
+| Group | Examples |
+| Chromosome | Trisomy 18, 13; 1p36, 1q43q44, 6q27, 8p inverted duplication with deletion |
+| New dominant | ARID1B, ZEB2 (Mowat-Wilson), TUBA1A, TUBB3, FOXG1, ANKRD11 |
+| Dominant, variable | DCC |
+| X-linked | L1CAM, ARX, OFD1, DCX, HCCS, Aicardi syndrome (girls, gene unknown) |
+| Recessive | SLC12A6 (Andermann), EPG5 (Vici), KIF7 (acrocallosal), CDK5RAP2 |
+| Metabolic | Glycine encephalopathy, PDH deficiency, fumarase, Zellweger, Smith-Lemli-Opitz |
+| Not genetic | Alcohol, congenital infection, vessel injury |
+### What DCC teaches
+In 352 fetuses with a callosal anomaly, exome sequencing found a cause in 23%, spread over 49 genes. It was highest (46%) when the callosum was malformed in an unusual way. DCC variants were the most frequent single cause of absence. All couples with a fetal DCC result continued the pregnancy. DCC can also cause mirror movements, where one hand copies the other.
+### Septo-optic dysplasia
+Two of three: small optic nerves, pituitary hormone lack, midline brain anomaly. Usually sporadic; HESX1, SOX2, OTX2 and others explain a small minority. Young maternal age is a known association.
+## H
+- Fetal scans and MRI: who reported them, and at what gestation?
+- Alcohol, medicines, infection, diabetes, bleeding.
+- Low glucose, jaundice, small penis or collapse in the newborn (pituitary).
+- Seizures, especially spasms in a girl (Aicardi syndrome).
+- Feeding, sleep, development, social understanding, reading and maths.
+- Mirror movements in the child or a parent: difficulty with buttons or typing.
+- Relatedness; boys on the mother’s side with hydrocephalus or stiff legs.
+## E
+| Look for | How | Suggests |
+| Head size | Plot | Large: acrocallosal, some isolated; small: syndrome |
+| Eye spacing, forehead | Compare with parents | Frontonasal dysplasia, 6q27 |
+| Mirror movements | Ask to open and close one hand; watch the other | DCC |
+| Eyes | Wandering or no fix; small discs; retinal holes | Septo-optic dysplasia; Aicardi |
+| Thumbs and big toes | Adducted; broad or extra | L1CAM; acrocallosal, KIF7 or GLI3 |
+| Skin and hair | Very fair for the family; linear marks | Vici syndrome; HCCS |
+| Mouth | Extra frenula, tongue lumps | OFD1 |
+| Genitals, growth | Small penis, short stature | Pituitary lack |
+| Ear lobes, constipation | Uplifted lobes, smile | Mowat-Wilson syndrome |
+## I
+- MRI, with attention to cortex folds, cerebellum, pituitary, optic nerves and cysts.
+- Newborn: glucose, sodium, cortisol, thyroid (free T4 as well as TSH), lactate, and an eye examination.
+- Metabolic: lactate, amino acids, organic acids, very long chain fatty acids, 7-dehydrocholesterol if other signs.
+- Heart and kidney ultrasound if not isolated.
+### Genetic
+- R28 for a chromosome pattern. R27 for a baby or child with delay or other anomalies.
+- R87 for a cerebral malformation that suggests a single gene. R86 with hydrocephalus. R159 for pituitary hormone lack.
+- In pregnancy: R22, then R21 after multidisciplinary review.
+### Fetal exome yield after a normal array
+| Group | Pooled yield (268 cases) |
+| Isolated | 32% |
+| With other brain anomalies | 43% |
+| With anomalies outside the brain | 55% |
+The large French series found a lower overall figure, 23%. Selection explains much of the gap, so quote a range.
+### Arachnoid and other cysts
+- Arachnoid cyst: same signal as spinal fluid, pushes brain aside. Ask about head size, headache, hormones (suprasellar cyst) and balance.
+- Porencephaly: a hole lined by white matter. Test for COL4A1 if there are bleeds or family strokes.
+- Schizencephaly: a cleft lined by grey matter. Often after infection or vessel injury.
+- Interhemispheric cyst with absent callosum: look for Aicardi syndrome in a girl.
+- Several cysts with large head or skin signs: glutaric aciduria type 1, MLC1.
+## V
+| Picture | Think of |
+| Girl, spasms, retinal holes, rib anomalies | Aicardi syndrome |
+| Normal child, mirror movements, parent the same | DCC |
+| Smile, uplifted ear lobes, constipation, delay | Mowat-Wilson syndrome |
+| Fair, cataract, infections, heart muscle disease | Vici syndrome |
+| Broad extra big toes, large head | KIF7 or GLI3 |
+| Boy, large ventricles, thumbs in palm | L1CAM |
+| Roving eyes, low glucose, small penis | Septo-optic dysplasia |
+| Newborn, floppy, hiccups, seizures | Glycine encephalopathy |
+| Neuropathy, delay, French Canadian family | SLC12A6 |
+## X
+### What the outcome studies show
+| Outcome | France, 34 children | Italy, 26 children |
+| Normal | 65% | 61.5% |
+| Borderline or mild difficulty | 29% | 26.9% |
+| Severe | 6% | 11.5% |
+### Sum 1: isolated, array and exome normal
+Recurrence is usually quoted at about 2 to 3%. The chance of severe disability is lower than in the tables, because syndromes have been looked for, but it is not zero.
+### Sum 2: DCC in a well father
+1 in 2 for each child to inherit. Many carriers have a normal callosum or only mirror movements.
+### Sum 3: new ZEB2 variant
+Around 1%, a little more in some series because of mosaicism.
+### Sum 4: EPG5
+1 in 4.
+## D
+- Holoprosencephaly: front of the callosum missing with fused lobes.
+- Large ventricles from another cause, stretching the callosum.
+- Loss after birth: injury, white matter disease (the callosum was once there).
+- Thin callosum with stiff legs: SPG11, AP-4 disorders.
+- Normal variation in thickness in infancy.
+## N
+Children with a normal IQ may still have slower processing, and trouble with complex reasoning, social cues and new tasks, which appear as school demands rise. Follow up to school age and beyond; early normal assessments do not close the case. Epilepsy is more common when other brain anomalies are present.
+## M
+- Hormone replacement when the pituitary is involved. Start hydrocortisone before thyroxine. Give an emergency steroid plan.
+- Vision support early.
+- Developmental follow-up with a school-age psychology assessment.
+- Epilepsy care. Hearing. Physiotherapy.
+- Arachnoid cyst: watch, or neurosurgery if there is pressure, hormone or visual effect.
+## G
+- Give parents the three outcome groups in numbers out of 100, in the same order each time.
+- Explain that a scan shows structure, not ability.
+- Say what remains possible after normal tests.
+- A DCC result is an example of a genetic diagnosis that can reassure.
+- Allow time: offer a second meeting before any decision about the pregnancy, and involve paediatric neurology.
+## P
+- Confirm with neurosonography and fetal MRI, ideally after 22 weeks, and look at the cortex again later.
+- Offer array and exome. Offer infection tests if suggested by the scan.
+- Continuing pregnancy: plan newborn glucose, hormone and eye checks.
+- Next pregnancy: detailed scan at 20 to 22 weeks, or CVS if a variant is known.
+## Q
+? How would you summarise outcome in confirmed isolated absence?
+= About two thirds normal, about a quarter to a third mild difficulty, and around 6 to 12% severe.
+? Which gene is linked to callosal absence with a good outlook and mirror movements?
+= DCC.
+? The cavum septi pellucidi is not seen at 20 weeks. What must you look for?
+= Absent corpus callosum, holoprosencephaly and septo-optic dysplasia.
+? A newborn has roving eyes and low glucose. What is the danger?
+= Pituitary failure. Give glucose and hydrocortisone, and check hormones.
+? A girl has spasms and an absent corpus callosum. Which examination next?
+= Eyes, for the retinal holes of Aicardi syndrome.
+## W
+- Low glucose with a midline brain anomaly: treat as adrenal failure.
+- Do not say “isolated” until MRI, array and a careful examination are done.
+- Do not promise a normal outcome.
+- Do not order genetics for a small, chance arachnoid cyst.
+## S
+Corpal (corpus callosum disorders). ARC. Contact. Unique. Child Growth Foundation, for pituitary problems.
+## R
+- [des Portes 2018: outcome to school age](https://doi.org/10.1016/j.ejpn.2017.08.003)
+- [Lanna 2022: long-term outcome](https://doi.org/10.1002/uog.24898)
+- [Mustafa 2024: pooled exome yield](https://doi.org/10.1002/uog.27440)
+- [Héron 2025: prenatal exome in 352 fetuses](https://doi.org/10.1093/brain/awaf311)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

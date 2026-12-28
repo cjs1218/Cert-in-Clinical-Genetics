@@ -723,6 +723,12 @@ allopregnanolone = a brain steroid that calms nerve cells, reduced in some forms
 acanthocyte = a red blood cell with spiky projections, seen in some inherited movement disorders.
 orofacial dyskinesia = involuntary movements of the mouth, tongue and face.
 myokymia = fine rippling muscle movement under the skin, seen around the eyes and hands.
+opsoclonus = rapid, chaotic eye movements in every direction, which can be a sign of neuroblastoma.
+hypomyelination = a lasting shortage of myelin, the fatty coat around nerve fibres, because it was never fully made.
+aqueduct stenosis = narrowing of the channel between the third and fourth chambers of the brain, which blocks fluid.
+porencephaly = a hole in the brain left by a stroke or bleed, usually before or around birth.
+arachnoid cyst = a pocket of fluid in the lining of the brain, usually found by chance and harmless.
+cavum septi pellucidi = a small fluid space in the middle of the fetal brain, used as a landmark on the 20-week scan.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

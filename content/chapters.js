@@ -5172,6 +5172,78 @@ M Doxecitine with doxribtimine for TK2 through specialist access. • MNGIE: enz
 G Autosomal recessive, 1 in 4. Not maternal, though the disease is mitochondrial: a classic exam point. RRM2B, TWNK, POLG also have dominant adult forms.
 P Prenatal and PGT testing with known variants is reliable, unlike for mitochondrial DNA variants.
 S The Lily Foundation.
+
+@approach-child-with-ataxia
+B Sudden ataxia is usually acquired: after infection in about a third of children seen in hospital, and a brain tumour in about 1 in 9. Slowly worsening ataxia is more often genetic.
+H Speed of onset. • Infection, medicines, head injury. • Headache and vomiting. • Attacks and triggers. • Relatedness and family gait.
+E Eye movements, reflexes, position sense, optic discs, eye vessels, feet, spine and heart.
+D Post-infectious ataxia, tumour, opsoclonus-myoclonus, Friedreich ataxia, ataxia-telangiectasia, vitamin E deficiency, GLUT1 deficiency, Joubert syndrome and CACNA1A.
+I MRI. • Alpha-fetoprotein, vitamin E, lipids, lactate, ammonia, amino acids. • R55, R84, R66 or R295.
+G Most progressive childhood ataxias are recessive: 1 in 4. New dominant variants: about 1%.
+W Raised pressure, absent reflexes over days, or dancing eyes need same-day action.
+
+@approach-cerebral-palsy-and-its-mimics
+B Cerebral palsy describes a permanent, non-progressive movement disorder. Exome testing finds a cause in about a third of children with no clear reason.
+H Gestation, encephalopathy, infection. • Lost skills. • Change through the day. • Relatedness.
+E Pattern, tone, reflexes, head growth, eye movement, skin and face.
+D Spastic paraplegia, dopa-responsive dystonia, leukodystrophy, arginase deficiency, Lesch-Nyhan syndrome, COL4A1 disease and spinal cord lesions.
+I MRI. • Amino acids, urate, lactate, very long chain fatty acids. • R27, R61, R57 or R109. • Array.
+G With no cause found, quote a few per cent and explain that it is an estimate.
+W No risk factor, normal MRI, lost skills or absent reflexes: reopen the diagnosis.
+
+@approach-newborn-encephalopathy-and-seizures
+B Oxygen lack is the commonest cause at term, but needs evidence. Genetic disease may copy it or occur with it.
+H Cord gas, Apgar scores, time of first symptoms, feeds. • Baby deaths, relatedness, newborn fits in relatives.
+E Alertness, tone, reflexes, breathing, startle, skin, eyes, genitals and the mother’s grip.
+D Infection, low glucose or calcium, stroke, KCNQ2, vitamin B6 disorders, glycine encephalopathy, urea cycle disorders and Zellweger spectrum.
+I Glucose, calcium, ammonia, lactate. • Lumbar puncture. • EEG and MRI. • R14; send R70, R72 and R48 separately if floppy.
+G Do not reassure about recurrence until genetic and metabolic causes are considered.
+W High ammonia, herpes and vitamin B6-dependent epilepsy are treatable.
+
+@approach-seizures-with-developmental-delay
+B A genetic cause is found in about 1 in 4 to 1 in 3 children whose epilepsy starts before 3. PRRT2, SCN1A, KCNQ2 and SLC2A1 are the commonest genes in Scotland.
+H Exact age, video, fever, fasting. • Development before onset. • Drug responses. • Family seizures and movement attacks.
+E Wood lamp, head growth, gait, hands, face, eyes.
+D Tuberous sclerosis, Dravet syndrome, GLUT1 deficiency, CDKL5, Angelman syndrome, PCDH19, CLN2 disease and long QT syndrome.
+I EEG with sleep, MRI, metabolic tests, ECG. • R27 if onset is under 2 years, R14 if under 12 months and a rapid result is needed.
+G Unknown cause: about 3 to 5%. New variants: about 1%, higher for SCN1A because of mosaicism.
+W Spasms, regression and possible POLG disease.
+
+@approach-white-matter-disease-on-mri
+B Decide whether myelin is poorly made or being destroyed, then use the site to narrow the list.
+H Order of lost skills, behaviour, adrenal symptoms, prematurity, infection. • Male relatives.
+E Head size, nystagmus, reflexes, skin, teeth, eyes and tendons.
+D Adrenoleukodystrophy, metachromatic leukodystrophy, Krabbe disease, Alexander disease, Pelizaeus-Merzbacher disease, congenital CMV and multiple sclerosis.
+I Very long chain fatty acids, arylsulfatase A with sulfatides, galactocerebrosidase. • Cortisol. • R109 or R62.
+G Mostly recessive (1 in 4); adrenoleukodystrophy is X-linked; Alexander disease is usually new.
+W Adrenal crisis. Test well siblings early in metachromatic families.
+
+@approach-hydrocephalus-and-large-ventricles
+B Fetal ventricles of 10 to 15 mm are mild and over 15 mm severe. Isolated mild enlargement carries about 8% risk of delay.
+H Prematurity, bleed, infection, head growth. • Boys on the mother’s side.
+E Head chart, fontanelle, eyes, thumbs, legs, spine and limbs.
+D Bleeding, infection, tumour, spina bifida, L1CAM hydrocephalus, dystroglycanopathy, Fanconi anaemia and achondroplasia.
+I MRI, platelets, CMV and toxoplasma tests, CK, eyes. • R86. • In pregnancy R22 and R21.
+G L1CAM: sons of a carrier 1 in 2. Unexplained: usually a few per cent.
+W Raised pressure, blocked shunt, and platelet antibodies after a fetal bleed.
+
+@approach-calcium-in-the-brain
+B About half of cases lie in damaged, malformed or tumour tissue. CMV is common, and Aicardi-Goutières syndrome copies it.
+H Pregnancy infection, irritability, fever, chilblains, cramps, seizures. • Affected siblings and relatedness.
+E Head size, skin, eyes, knuckles, liver and movement.
+D Congenital cytomegalovirus, toxoplasmosis, Aicardi-Goutières syndrome, tuberous sclerosis, Sturge-Weber syndrome, pseudohypoparathyroidism, COL4A1 and Cockayne syndrome.
+I Calcium, phosphate, parathyroid hormone. • CMV on the blood spot. • CT. • Gene test by pattern: R14, R109, R87 or R88.
+G “Infection” without proof may be recessive: 1 in 4.
+W Low calcium is treatable.
+
+@approach-absent-corpus-callosum-and-brain-cysts
+B Confirmed isolated absence: about two thirds have normal ability, and about 6 to 12% are severely affected.
+H Fetal scans, alcohol, low glucose, seizures, mirror movements, school progress.
+E Head size, eyes, hands, thumbs and toes, skin, genitals and growth.
+D Mowat-Wilson syndrome, Coffin-Siris syndrome, L1CAM, Aicardi syndrome, septo-optic dysplasia, glycine encephalopathy, pyruvate dehydrogenase deficiency and trisomy 18.
+I MRI, eye and hormone checks. • Array, then exome: R28, R27 or R87; R22 and R21 in pregnancy.
+G Isolated with normal tests: about 2 to 3%. DCC: 1 in 2 to inherit, usually mild.
+W Low glucose may mean pituitary failure.
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [id, ...rows] = x.trim().split('\n').filter(Boolean), b = BOOK.find(e => e.id === id.slice(1));
   if (!b) throw Error('No reference entry ' + id);
