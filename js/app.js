@@ -435,10 +435,19 @@ const partBody = x => { if (x[0] === '<') return x; const l = x.split(' \u2022 '
 const openSec = new Map(), ALWAYS = ['K', 'W', 'pic'];
 const longDate = d => new Date(d + 'T12:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 const fold = (k, h, body, open) => `<details class="sec${k === 'W' ? ' trap' : ''}" id="s-${k}" data-k="${k}"${open ? ' open' : ''}><summary><h2>${h}</h2></summary><div>${body}</div></details>`;
+// How many statements with a figure carry a source number. Sums, summaries, questions and references are left out.
+const FIGURE = /\d ?%|\b1 in [\d,]+|\d-fold|\d times|\d per [\d,]+/;
+function figureNote(b) {
+  let all = 0, got = 0;
+  for (const [k, h] of b.full) if (!'RQSKWG'.includes(k)) for (const x of h.split(/<\/(?:li|p|tr|h3)>/)) { const t = strip(x); if (!FIGURE.test(t) || / = |×|÷/.test(t)) continue; all++; if (/class="src"><a/.test(x)) got++; }
+  if (!all) return '';
+  return b.checked ? `Figures checked against the numbered sources on ${longDate(b.checked)} (AI-assisted). “source?” marks a figure not yet traced. UKCGG figures come from its one-page guidelines, as recorded in GeneRoute in December 2026; check the current version.`
+    : `${got} of ${all} statements with a figure have a numbered source so far (AI-assisted). Check the others against the key references before you quote them.`;
+}
 function refPage(id) {
   const b = BOOK.find(x => x.id === id); if (!b) return reference();
   const t = topic(b.topic), was = openSec.get(id) || new Set(ALWAYS), order = [...b.full].sort((x, y) => (y[0] === 'K') - (x[0] === 'K') || (y[0] === 'W') - (x[0] === 'W')), nCards = cardsFor(b).length, ps = papersFor('ref-' + b.id), cs = CONSENSUS.filter(x => x.links.includes('ref-' + b.id)), own = PICMAP['ref-' + b.id] || [], inh = inhPic(b), G = inh && !own.includes(inh) ? picture(inh, 'h3') : '';
-  page(`<article class="ref"><p class="crumb"><a href="#reference">Reference</a></p><h1>${b.name}</h1><p class="draft">Draft, waiting for clinician review. Updated ${longDate(DATES[b.id][1])}. ${b.checked ? `Figures traced to the numbered sources on ${longDate(b.checked)} (AI-assisted). “source?” marks a figure not yet traced. UKCGG figures come from its one-page guidelines, as recorded in GeneRoute in December 2026; check the current version.` : 'The figures here have not all been traced to a source yet.'}${b.compared ? ` Key figures compared with GeNotes on ${b.compared}.` : ''}</p>
+  page(`<article class="ref"><p class="crumb"><a href="#reference">Reference</a></p><h1>${b.name}</h1><p class="draft">Draft, waiting for clinician review. Updated ${longDate(DATES[b.id][1])}. ${figureNote(b)}${b.compared ? ` Key figures compared with GeNotes on ${b.compared}.` : ''}</p>
     ${mindMap(mapOf(b), b.name, b.kind === 'c' ? b.genes : 'Clinic problem')}
     <div class="row"><a class="btn pri" href="#cards-ref-${b.id}">Test yourself: ${plural(nCards, 'flashcard')}</a><button id="all" aria-pressed="false">Open every section</button></div>
     ${own.length ? fold('pic', own.length > 1 ? `Pictures (${own.length})` : 'Picture', own.map(p => picture(p, 'h3')).join(''), was.has('pic')) : ''}${order.map(p => fold(p[0], PARTS[p[0]], partBody(p[1]) + (p[0] === 'G' ? G : ''), was.has(p[0]))).join('')}

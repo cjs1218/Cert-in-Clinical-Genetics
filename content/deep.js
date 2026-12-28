@@ -1323,7 +1323,7 @@ Large deletions can also remove NR0B1 (adrenal failure), GK (glycerol kinase def
 | Autism | 15% |
 | Death from heart disease | About 20% in Duchenne, 50% in Becker |
 ### Recurrence when the mother tests negative
-In 318 families with a de novo variant, the risk to a later son who inherits the same X was 8.6% (95% CI 4.8 to 12.2). If haplotypes are not known, the study gave a risk of 4.3% (Helderman-van den Enden 2009). GeNotes quotes 20% for a son, and 5% for any pregnancy. State the source you use, and offer prenatal testing in every pregnancy.
+In 318 families with a de novo variant, the risk to a later son who inherits the same X was 8.6% (95% CI 4.8 to 12.2) [@Helderman-van den Enden 2009]. If haplotypes are not known, the study gave a risk of 4.3% (Helderman-van den Enden 2009). GeNotes quotes 20% for a son, and 5% for any pregnancy. State the source you use, and offer prenatal testing in every pregnancy.
 ### Worked example
 A woman has one affected son, no other family history and two healthy sons. Prior chance that she is a carrier is 2/3. The chance of two healthy sons is 1/4 if she is a carrier and 1 if not.
 Posterior = (2/3 × 1/4) ÷ (2/3 × 1/4 + 1/3) = 1/3. Her next son’s risk is 1/6, plus the small mosaicism risk. DNA testing is far better than this sum when the son’s variant is known.
@@ -1614,7 +1614,7 @@ If the partner is a known carrier, the risk to a child is 1/980 × 1/4, or about
 | Study | Babies | Outcome |
 | SPR1NT, two SMN2 copies | 14 treated by 6 weeks | All sat alone by 18 months; none needed permanent ventilation |
 | SPR1NT, three SMN2 copies | 15 treated by 6 weeks | All stood and 14 walked by 24 months |
-| RAINBOWFISH, risdiplam | 26 treated by 6 weeks | 81% sat and 42% walked at 12 months |
+| RAINBOWFISH, risdiplam | 26 treated by 6 weeks | 81% sat and 42% walked at 12 months [@RAINBOWFISH] |
 These were small, single-group studies compared with natural history.
 ## D
 | Condition | Clue |
@@ -3215,7 +3215,7 @@ Thickening usually develops from the teens to middle age, but can appear after 6
 ### New trial evidence
 - MAPLE-HCM (2025): aficamten alone improved exercise capacity, while metoprolol alone reduced it (difference 2.3 ml/kg/min, 175 adults, 24 weeks).
 - SCOUT-HCM (2026): in 44 adolescents, mavacamten lowered the outflow gradient by 48 mmHg more than placebo over 28 weeks.
-- ACACIA-HCM (2026): in non-obstructive disease, aficamten gave small gains in exercise and symptoms. Cardiac function fell reversibly below normal in 10.5%, against 0.8% on placebo.
+- ACACIA-HCM (2026): in non-obstructive disease, aficamten gave small gains in exercise and symptoms. Cardiac function fell reversibly below normal in 10.5%, against 0.8% on placebo [@Masri 2026].
 ### For everyone
 - Anticoagulate any atrial fibrillation, whatever the stroke score.
 - Exercise: in a study of 1,660 people treated in expert centres, vigorous exercise was not linked with more events. Give individual advice.
@@ -3318,7 +3318,7 @@ KCNQ1 missense changes in the pore or C-loop, and KCNH2 pore changes, carry more
 ### Who is at higher risk?
 QTc over 500 ms, previous syncope or arrest, events despite treatment, boys before puberty, women after puberty (type 2), and the 9 months after birth.
 ### Beta blockers compared
-In 1,530 people from the Rochester registry, risk of a first event fell most with nadolol (hazard ratio 0.51, 95% CI 0.35 to 0.74) and propranolol (0.65, 0.46 to 0.90). In type 2, only nadolol gave a clear reduction. This was not a randomised trial.
+In 1,530 people from the Rochester registry, risk of a first event fell most with nadolol (hazard ratio 0.51, 95% CI 0.35 to 0.74) and propranolol (0.65, 0.46 to 0.90) [@Abu-Zeitone 2014]. In type 2, only nadolol gave a clear reduction. This was not a randomised trial.
 ### Worked example: normal ECG in a relative
 A sister of a man with type 1 has a normal QTc. About 25% of carriers have a normal QTc. If nearly all non-carriers have a normal QTc, her risk is (0.5 × 0.25) ÷ (0.5 × 0.25 + 0.5) = 1 in 5. She needs the gene test.
 ## D
@@ -3342,7 +3342,7 @@ First events usually occur from 5 to 15 in type 1 and somewhat later in type 2. 
 - Treat vomiting and diarrhoea early, with potassium checks.
 - School and family should know basic life support and where a defibrillator is.
 ### Exercise
-A study of 1,413 people, mostly treated, found event rates of 2.6% with vigorous exercise and 2.7% without over 3 years. The confidence interval was too wide to prove equal safety. This supports individual decisions made with a specialist, and does not apply to untreated people.
+A study of 1,413 people, mostly treated, found event rates of 2.6% with vigorous exercise and 2.7% without over 3 years [@Lampert 2024]. The confidence interval was too wide to prove equal safety. This supports individual decisions made with a specialist, and does not apply to untreated people.
 ## G
 - Autosomal dominant, 1 in 2, with reduced penetrance.
 - Offer testing at any age, including newborns, because treatment starts early.
@@ -4183,7 +4183,7 @@ Onset averages 10 to 15 years. Most people need a wheelchair 10 to 15 years late
 - Treat spasticity, sleep apnoea, bladder symptoms, pain and mood.
 - Anaesthetic review with a cardiac plan.
 ### Omaveloxolone
-This drug activates Nrf2, which supports mitochondria. In the MOXIe trial, 103 people aged 16 to 40 were randomised. After 48 weeks, the disability score differed by 2.4 points out of 99 in favour of treatment. The trial was small, and a recent review judged the benefit to be small and uncertain. Transaminases rise in many people, and heart failure needs caution.
+This drug activates Nrf2, which supports mitochondria. In the MOXIe trial, 103 people aged 16 to 40 were randomised [@Lynch 2021]. After 48 weeks, the disability score differed by 2.4 points out of 99 in favour of treatment. The trial was small, and a recent review judged the benefit to be small and uncertain. Transaminases rise in many people, and heart failure needs caution.
 The UK regulator licensed it for people of 16 and over in April 2025. NICE stopped its appraisal because the company withdrew. Explain this clearly, as families will ask.
 ## G
 - Autosomal recessive.
@@ -5297,7 +5297,7 @@ Blood pressure, renal function, urine, HbA1c, lipids, liver function tests, weig
 ### Weight
 - Family-based support, food structure and activity suited to low vision. Avoid blame: hunger is driven by biology.
 - Setmelanotide activates MC4R below the block. NICE HST36 (November 2026) replaced HST31. It recommends the drug for obesity and excess hunger in genetically confirmed disease from age 6, and adults can now start it. The UK licence is from age 2, and the maker says NHS England funds ages 2 to 5 separately.
-- In a comparison of 29 trial participants with 58 matched people from a registry, 59% met the weight target at 1 year, against 7%. This was not a randomised comparison, and the maker funded it. Skin darkening and nausea are common.
+- In a comparison of 29 trial participants with 58 matched people from a registry, 59% met the weight target at 1 year, against 7% [@Argente 2026]. This was not a randomised comparison, and the maker funded it. Skin darkening and nausea are common.
 ### Sight and learning
 Teach mobility, touch typing and assistive technology before sight is lost. Give school a plan for low vision. Driving advice early.
 ### Other
@@ -5672,7 +5672,7 @@ The first revision of the European guidelines (2025) contains 87 statements. Che
 ### Medicines
 | Drug | How it works | Notes |
 | Sapropterin | Synthetic BH4 that stabilises PAH | Helps about 20 to 30%; NHS use follows NICE TA729 |
-| Sepiapterin | BH4 precursor that enters cells better | In a randomised trial, phenylalanine fell by 63% over 6 weeks in responders, against a 1% rise on placebo |
+| Sepiapterin | BH4 precursor that enters cells better | In a randomised trial, phenylalanine fell by 63% over 6 weeks in responders, against a 1% rise on placebo [@Muntau 2024] |
 | Pegvaliase | Injected plant enzyme that breaks phenylalanine down | For adults in some countries; severe allergic reactions occur |
 Check current NHS access for sepiapterin and pegvaliase.
 - Avoid aspartame in food, drinks and medicines.
@@ -5768,7 +5768,7 @@ Onset type usually runs true in siblings. This helps to decide on treatment for 
 In a 2025 report, 39 treated people were compared with 49 untreated, with a median follow-up of 6.8 years.
 | Group | Alive without severe motor loss |
 | Late infantile, untreated, at 6 years | 0% |
-| Late infantile, treated before symptoms, at 6 years | 100% |
+| Late infantile, treated before symptoms, at 6 years | 100% [@Fumagalli 2025] |
 | Early juvenile, untreated, at 10 years | 11% |
 | Early juvenile, treated before symptoms, at 10 years | 88% |
 | Early juvenile, treated with early symptoms, at 10 years | 80% |
@@ -6013,7 +6013,7 @@ These figures come from the EURAP international register. Developmental risk als
 ### Compared with other drugs
 Lamotrigine and levetiracetam have malformation rates close to the general rate. Topiramate raises cleft lip, low birthweight and probably autism and learning problems, and has its own UK pregnancy prevention programme. Carbamazepine, phenobarbital and phenytoin have intermediate risk.
 ### Fathers
-A regulator-requested study suggested about 5% of children had developmental disorders when fathers took valproate near conception, against 3% with lamotrigine or levetiracetam. A 2026 pooled analysis of studies from Denmark, Sweden, Norway and Taiwan found no clear increase (hazard ratio about 1.05, 95% interval 0.87 to 1.27). The UK precaution still stands while this is debated.
+A regulator-requested study suggested about 5% of children had developmental disorders when fathers took valproate near conception, against 3% with lamotrigine or levetiracetam. A 2026 pooled analysis of studies from Denmark, Sweden, Norway and Taiwan found no clear increase (hazard ratio about 1.05, 95% interval 0.87 to 1.27) [@Christensen 2026]. The UK precaution still stands while this is debated.
 ## D
 - Fetal alcohol spectrum disorder: microcephaly, short palpebral fissures, thin lip.
 - Exposure to topiramate, phenytoin or carbamazepine.
@@ -6551,7 +6551,7 @@ International guidelines (2017) advise a lifelong lactose-free, galactose-restri
 | Eyes | At diagnosis, then as needed |
 | Nervous system and mood | Yearly from 2 to 3 |
 ### New treatment
-Govorestat blocks aldose reductase, which makes galactitol. In a trial of 47 children over 18 months, galactitol fell and some behaviour and skill scores did better than placebo, but speech did not. The European application was withdrawn in December 2024 after regulators raised concerns. It is not standard care.
+Govorestat blocks aldose reductase, which makes galactitol. In a trial of 47 children over 18 months, galactitol fell and some behaviour and skill scores did better than placebo, but speech did not [@Bailey 2025]. The European application was withdrawn in December 2024 after regulators raised concerns. It is not standard care.
 ## G
 - Autosomal recessive.
 - Offer testing to siblings, whatever their age, if the variants are known.
@@ -6687,7 +6687,7 @@ Fractures peak in toddler and school years, fall after puberty, then rise after 
 - Hearing test every 3 to 5 years. Stapes surgery only in experienced hands.
 ### What recent trials show
 | Treatment | Result |
-| Teriparatide then zoledronic acid (TOPaZ, 2026) | 349 adults. Fractures in 37% against 36% with standard care, despite denser bone |
+| Teriparatide then zoledronic acid (TOPaZ, 2026) | 349 adults. Fractures in 37% against 36% with standard care, despite denser bone [@Hald 2026] |
 | Setrusumab (Orbit and Cosmic) | Company reports in December 2025: density rose, but the main fracture targets were missed |
 Bone quality matters as much as density. Do not promise fewer fractures from a better scan.
 ### Anaesthetics
@@ -6827,7 +6827,7 @@ Heart and liver iron by MRI (T2* for heart), echocardiogram, glucose, thyroid, c
 | Matched sibling transplant | Cure in about 90% of children |
 | Exa-cel gene editing | Final trial report 2026: 55 of 56 people needed no transfusions for 12 months or more; mean follow-up 4.9 years |
 | Exa-cel at 5 to 11 years | All 8 children followed long enough were transfusion-free. One of 15 died from liver complications of busulfan |
-| Mitapivat tablets | Trial of 258 adults: transfusions at least halved over 12 weeks in 30%, against 13% on placebo |
+| Mitapivat tablets | Trial of 258 adults: transfusions at least halved over 12 weeks in 30%, against 13% on placebo [@Cappellini 2026] |
 | Luspatercept injection | Lowers transfusion need in some adults |
 NICE TA1003 recommends exa-cel, within managed access, when a transplant would suit but there is no matched related donor. It was widened from 12 to 5 years and over in October 2026. Check current NICE advice on mitapivat and luspatercept.
 ## G
@@ -7951,7 +7951,7 @@ Care through a UK comprehensive care centre. Carry a bleeding card. Give vaccine
 | Etranacogene dezaparvovec gene therapy (NICE TA989) | Adults with moderately severe or severe B, within managed access |
 Positions change often. Check NICE and NHS England.
 ### Gene therapy facts
-Ten men treated for severe haemophilia B in an early UK and US study were followed for 13 years. Factor IX stayed at about 2 to 5%, bleeds fell from 14 to 1.5 a year, and no late harm was found. The common side effect is raised transaminases, which may need steroids. Antibodies to the virus prevent a second dose. For haemophilia A, factor VIII levels fall over the years after treatment. Gene therapy does not change the variant in sperm, so daughters are still carriers.
+Ten men treated for severe haemophilia B in an early UK and US study were followed for 13 years. Factor IX stayed at about 2 to 5%, bleeds fell from 14 to 1.5 a year, and no late harm was found [@Reiss 2025]. The common side effect is raised transaminases, which may need steroids. Antibodies to the virus prevent a second dose. For haemophilia A, factor VIII levels fall over the years after treatment. Gene therapy does not change the variant in sperm, so daughters are still carriers.
 ### Bleeds
 - Give treatment within 2 hours for a joint bleed. Rest, ice and physiotherapy.
 - Head, neck, abdomen or hip bleed: raise the level at once, then image.
@@ -8192,7 +8192,7 @@ Pathogenic or likely pathogenic variants can be used for relatives. Uncertain va
 | Around pregnancy | About 15% |
 | After chemotherapy or alcohol excess | About 8 to 14% |
 ### Risk in relatives who carry the variant
-A London study followed 130 well relatives with a disease-causing variant for a median of about 80 months. New disease appeared in about 12 per 100 people each year. Rates were higher in men (16 against 9) and with LMNA (18). Serious events were uncommon (3%). This is a specialist centre group, so general risk may be lower.
+A London study followed 130 well relatives with a disease-causing variant for a median of about 80 months. New disease appeared in about 12 per 100 people each year [@Cannie 2025]. Rates were higher in men (16 against 9) and with LMNA (18). Serious events were uncommon (3%). This is a specialist centre group, so general risk may be lower.
 ### Family sum
 Your patient’s father died of proven LMNA cardiomyopathy. She is 45, with a normal ECG and scan. Suppose 80% of carriers show signs by 45. Prior 1/2. Carrier and clear: 1/2 × 0.2 = 0.1. Not carrier: 1/2 × 1 = 0.5. Posterior = 0.1 ÷ 0.6 = 1 in 6. A gene test settles it. The 80% is for illustration.
 ## D
@@ -8527,7 +8527,7 @@ KMT2D adds a mark (H3K4 methylation) that opens chromatin. KDM6A removes a closi
 | KDM6A | About 3 to 8% | X-linked; escapes X inactivation in females |
 | Not found | About 20% | Mosaic, non-coding or another diagnosis |
 ### The methylation signature
-A 2026 study of 110 people with KMT2D variants built a new blood signature. It found 97% of disease-causing variants, with no false positives in the test groups. Changes in exon 48 and the early zinc finger regions were usually harmful. Missense changes in exons 31 to 39 were usually not Kabuki syndrome. Variants in exons 38 and 39 cause a different condition (branchial arch defects, choanal atresia, hearing loss and thyroid disease).
+A 2026 study of 110 people with KMT2D variants built a new blood signature [@Wang 2026]. It found 97% of disease-causing variants, with no false positives in the test groups. Changes in exon 48 and the early zinc finger regions were usually harmful. Missense changes in exons 31 to 39 were usually not Kabuki syndrome. Variants in exons 38 and 39 cause a different condition (branchial arch defects, choanal atresia, hearing loss and thyroid disease).
 ## H
 - Pregnancy: high fluid. Birth: poor suck, hypoglycaemia, hypotonia.
 - Enteral feeding tube, reflux, slow growth, later weight gain.
@@ -8844,7 +8844,7 @@ Points are given for ECG pattern, symptoms, family history and gene result. A ty
 | Spontaneous type 1, no symptoms | 0.5 to 1% |
 | Drug-induced only, no symptoms | 0.1 to 0.3% |
 ### Ablation trial (2025)
-An Italian centre randomised 40 people with a defibrillator and past arrest or shocks. After about 4 years, 96% (25 of 26) had no recurrence after treatment of the heart’s outer surface, against 50% (7 of 14) with a defibrillator alone. One person had pericardial effusion. A third had major defibrillator problems. It was small, stopped early and from one centre.
+An Italian centre randomised 40 people with a defibrillator and past arrest or shocks. After about 4 years, 96% (25 of 26) had no recurrence after treatment of the heart’s outer surface, against 50% (7 of 14) with a defibrillator alone [@Pappone 2025]. One person had pericardial effusion. A third had major defibrillator problems. It was small, stopped early and from one centre.
 ## D
 - Early repolarisation and athlete’s heart.
 - Right bundle branch block.
@@ -9222,7 +9222,7 @@ Onset is usually in the teens to 30s. Decline is slow, with long stable periods 
 - Cardiac surveillance only with symptoms. Pulmonary function by risk.
 ### Trials
 | Drug | Result |
-| Losmapimod | Phase 3 trial of 260 people: no benefit over 48 weeks (published 2026) |
+| Losmapimod | Phase 3 trial of 260 people: no benefit over 48 weeks (published 2026) [@Voermans 2026] |
 | Creatine, in children | Small trial: no clear benefit in motor function |
 | Delpacibart braxlosiran (del-brax) | Blocks DUX4. Early trials lowered a DUX4 blood marker and CK. Phase 3 results are expected in 2029 |
 | Steroids, salbutamol | No lasting benefit |
@@ -9321,7 +9321,7 @@ FKRP p.Leu276Ile on both copies: milder. One copy with a severe variant: earlier
 | Child, first cousin partner untested | About 1 in 8 at most |
 | Dominant type | 1 in 2 |
 ### Ribitol trial (FORTIFY, 2026)
-112 people with FKRP disease were randomised, two to ribitol for each one on placebo. At 12 months, in the 73 with full data, treated people walked 100 metres faster by 0.27 metres a second, and lung capacity was 4.9 points better. CK fell. Arm scores did not change. Diarrhoea was the main side effect. The trial continues to 36 months. It was run by the maker.
+112 people with FKRP disease were randomised, two to ribitol for each one on placebo [@Mathews 2026]. At 12 months, in the 73 with full data, treated people walked 100 metres faster by 0.27 metres a second, and lung capacity was 4.9 points better. CK fell. Arm scores did not change. Diarrhoea was the main side effect. The trial continues to 36 months. It was run by the maker.
 ## D
 - Becker muscular dystrophy and dystrophin carriers.
 - FSHD: uneven, face.
@@ -9429,8 +9429,8 @@ Full trisomy causes severe learning and physical disability in all long-term sur
 A 2025 study of all 503 babies born with trisomy 18 in Texas between 1999 and 2008 gave survival to age 10.
 | Group | Alive at 10 years |
 | All | 8.6% |
-| Full trisomy | 6.6% |
-| Mosaic or partial | 43.8% |
+| Full trisomy | 6.6% [@Ludorf 2025] |
+| Mosaic or partial | 43.8% [@Ludorf 2025] |
 ### General figures for liveborn babies
 | Point | Alive, about |
 | 1 week | 50 to 60% |
@@ -9821,7 +9821,7 @@ A normal-looking face does not exclude severe cerebral disease.
 In a study of all 295 babies born with trisomy 13 in Texas from 1999 to 2008:
 | Group | Alive at 10 years |
 | All | 8.5% |
-| Full trisomy | 4.9% |
+| Full trisomy | 4.9% [@Ludorf 2025] |
 | Mosaic or partial | 25.0% |
 ### Early figures
 Median survival is about 1 to 2 weeks with comfort-focused care. About 10% or more are alive at 1 year, and more where intensive care is offered. Figures reflect care choices as well as the condition.
@@ -10082,7 +10082,7 @@ Think of alcohol, obesity, inflammation, cancer and cell damage before genes.
 ### To age 80, UK Biobank (2024)
 | Outcome in men | C282Y on both copies | No variant |
 | Haemochromatosis diagnosed | 56% | n/a |
-| Liver disease | 20% | 8% |
+| Liver disease | 20% | 8% [@Lucas 2024] |
 | Joint replacement | 28% | 17% |
 | Death | 33% | 25% |
 In women, diagnosis reached 41%, and liver disease 9% against 7%. Volunteers were healthier than average, so true risk may be higher. Compound heterozygotes had no clear excess.
@@ -10416,7 +10416,7 @@ MODY causes about 1 to 3% of diabetes diagnosed under 30. About three quarters o
 | INS | Insulin itself | Neonatal diabetes |
 | CEL | Pancreas enzyme | Diabetes with poor fat digestion |
 ### Genes with weak evidence
-A 2025 Exeter study compared 2,571 people with MODY with 155,501 controls. Rare variants in PDX1 and NEUROD1 are low-penetrance causes. Variants in APPL1 and single variants in WFS1 showed no link, and should not be reported as MODY. BLK, KLF11 and PAX4 are also not accepted.
+A 2025 Exeter study compared 2,571 people with MODY with 155,501 controls [@Sriram 2025]. Rare variants in PDX1 and NEUROD1 are low-penetrance causes. Variants in APPL1 and single variants in WFS1 showed no link, and should not be reported as MODY. BLK, KLF11 and PAX4 are also not accepted.
 ## H
 - Age and weight at diagnosis; ketoacidosis; insulin dose.
 - Low insulin need (under 0.5 units/kg a day) after 3 years or more.
@@ -10461,7 +10461,7 @@ HNF1A carriers may develop liver adenomas.
 ### Penetrance depends on how you found it
 | Group | Diabetes, about |
 | HNF1A in clinic families | 60% by 25, over 90% by 50 |
-| MODY genes other than GCK, UK Biobank | 12% by 40, 32% by 60 |
+| MODY genes other than GCK, UK Biobank | 12% by 40, 32% by 60 [@Sharp 2026] |
 | GCK, UK Biobank | 95% have raised glucose |
 A parent with diabetes raised the risk about 2.5 times, and a high polygenic score for type 2 diabetes about 1.5 times. No excess deaths were seen.
 ### Family sums
@@ -12557,7 +12557,7 @@ In TAR syndrome the radius is missing but the thumb is present. In Fanconi anaem
 | FANCA with some protein | Later marrow failure |
 | FANCB, FANCI | More congenital anomalies |
 | BRCA1 | Microcephaly, delay, breast cancer; less marrow failure |
-A 2025 international study of 172 people with BRCA1, BRCA2 or PALB2 Fanconi anaemia linked variant severity to age at cancer. Severity also matched breast cancer risk in people with one BRCA1 or BRCA2 variant.
+A 2025 international study of 172 people with BRCA1, BRCA2 or PALB2 Fanconi anaemia linked variant severity to age at cancer [@Johnatty 2025]. Severity also matched breast cancer risk in people with one BRCA1 or BRCA2 variant.
 ## X
 | Outcome | Chance, about |
 | Congenital anomaly seen | 65 to 75% |
@@ -13318,7 +13318,7 @@ Buccal midazolam. Written hospital plan that lists drugs to avoid.
 - Avoid overheating; cool clothing and shade.
 - Night monitor or shared room. Explain SUDEP.
 ### Zorevunersen
-It is an antisense drug given into the cerebrospinal fluid, which raises NaV1.1 from the healthy copy. In early open-label studies of 81 children (NEJM, 2026), those on the highest dose had 59 to 91% fewer convulsive seizures over 20 months of follow-up. There was no comparison group. Raised CSF protein was common. The phase 3 trial is due to report in 2027. It is not licensed.
+It is an antisense drug given into the cerebrospinal fluid, which raises NaV1.1 from the healthy copy. In early open-label studies of 81 children (NEJM, 2026), those on the highest dose had 59 to 91% fewer convulsive seizures over 20 months of follow-up [@Laux 2026]. There was no comparison group. Raised CSF protein was common. The phase 3 trial is due to report in 2027. It is not licensed.
 ## G
 - Tell parents that nothing they did caused it, vaccine included.
 - Offer deep sequencing of parents before giving recurrence risk.
@@ -13679,7 +13679,7 @@ Carriers have normal health and life span. Each pregnancy may be normal, balance
 | Benefit | Fewer miscarriages and terminations per transfer | No IVF; similar chance of a baby over time |
 | Cost | Cycles, waiting, some have no embryo to transfer | More losses |
 | Limits | Cannot always tell balanced from normal; confirm by prenatal test | Prenatal testing carries a small risk |
-In a US clinic study of 255 carriers, live birth per transfer was 63%, against 66% in other IVF patients. This counts only people who had an embryo to transfer.
+In a US clinic study of 255 carriers, live birth per transfer was 63%, against 66% in other IVF patients [@Le 2025]. This counts only people who had an embryo to transfer.
 NHS funding varies by area. Check criteria and centre experience.
 ## G
 - Draw the pairing. This is a common exam station. State the assumed split.
