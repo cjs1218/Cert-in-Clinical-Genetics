@@ -632,6 +632,24 @@ haptoglobin = a blood protein that is used up when red cells break.
 chondrocalcinosis = calcium crystals in joint cartilage, which can cause attacks of pain.
 indometacin = a strong anti-inflammatory medicine. In salt-losing kidney disease it lowers urine output.
 optic atrophy = damage to the nerve from the eye to the brain, seen as a pale disc.
+diazoxide = a medicine that opens potassium channels in beta cells and so slows insulin release.
+octreotide; lanreotide = medicines that act like somatostatin and turn down insulin and other hormones.
+dasiglucagon = a long-lasting form of glucagon, under study, given by a small pump.
+beta cell; beta cells = the cells of the pancreas that make insulin.
+F-DOPA PET; 18F-DOPA PET = a scan that shows overactive insulin cells as bright spots.
+misoprostol = a medicine that makes the womb contract, used for abortion, miscarriage care and ulcers.
+Poland anomaly = a missing chest muscle on one side, often with a small hand on the same side.
+lissencephaly = a smooth brain with few or no folds, because nerve cells did not reach the surface.
+ventriculomegaly = wide fluid spaces in the brain, seen on a scan.
+corpus callosum = the thick band of nerve fibres that joins the two halves of the brain.
+delta wave = a slurred start to the heartbeat on an ECG. It shows an extra electrical path.
+megakaryocyte; megakaryocytes = large bone marrow cells that break up into platelets.
+anal atresia = the back passage has not opened before birth and needs surgery.
+duodenal atresia = a blocked first part of the small bowel, present from birth.
+double bubble = two fluid bubbles on a scan, a sign of a blocked duodenum.
+limb bud = the small swelling in the embryo that grows into an arm or leg.
+ectrodactyly = a split hand or foot, with one or more middle rays missing.
+tear duct; tear ducts = the small tubes that drain tears from the eye to the nose.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

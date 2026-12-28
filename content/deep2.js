@@ -30984,4 +30984,1142 @@ Wolfram Syndrome UK. Diabetes UK. RNIB. Deafblind UK. If mood is very low: GP, N
 - [de Muijnck 2024: against OPA1](https://doi.org/10.1038/s41598-024-74364-x)
 - [Marshall 2013: early signs](https://doi.org/10.1186/1750-1172-8-64)
 - [Rigoli 2020: Italy](https://doi.org/10.1038/s41390-019-0487-4)
+
+@congenital-hyperinsulinism
+## K
+- Too much insulin when blood sugar is low. The brain gets neither sugar nor ketones. Every hour counts.
+- Clues: a large baby, sugar need over 8 mg/kg/min, low ketones and low fatty acids during a low.
+- Main genes: ABCC8 and KCNJ11 (the potassium channel). They cause most cases that do not respond to diazoxide.
+- Diffuse disease: two variants, or one dominant variant.
+- Focal disease: one variant from the father plus a lost piece of the mother’s 11p in a small patch. Surgery cures it.
+- So parent samples decide who needs a special scan. Send all three at once.
+- Test: R144, urgent. ABCC8 and KCNJ11 come first, then the panel.
+- Look for a syndrome: Beckwith-Wiedemann, Kabuki, Sotos, Turner.
+- HNF4A: big baby now, diabetes later.
+## B
+About 1 in 28,000 to 50,000 births, and up to 1 in 2,500 where parents are often related. Many more babies have a short-lived form after a hard birth, poor growth or a diabetic mother.
+## T
+### How the beta cell decides
+Sugar enters. Glucokinase turns it into energy (ATP). ATP shuts the potassium channel. The cell then fires and lets insulin out. If the channel is always shut, insulin never stops.
+| Gene | What goes wrong |
+| ABCC8, KCNJ11 | Channel missing or shut |
+| GCK | Set point for sugar too low |
+| GLUD1 | Protein (leucine) sets off insulin; ammonia is raised |
+| HADH | Brake on GLUD1 lost; recessive |
+| SLC16A1 | Exercise sets off insulin |
+| HK1 | Wrong enzyme switched on in beta cells; variants lie in an intron |
+| HNF4A, HNF1A | Too much insulin as a baby, too little as an adult |
+| CACNA1D | Calcium channel too active |
+### Why focal disease happens
+The child inherits a recessive ABCC8 or KCNJ11 variant from the father. In one pancreas cell the mother’s copy of 11p15 is then lost, and the father’s copy doubles. Two things follow:
+- Both copies now carry the variant.
+- Growth genes that are switched by parent of origin tip the balance (more IGF2, less H19 and CDKN1C), so the patch grows.
+This is a two-hit rule, as in <a href="#ref-retinoblastoma">retinoblastoma</a>, with imprinting on top.
+### Opposite faults, same genes
+A channel stuck open gives newborn diabetes. A channel stuck shut gives this disease. Read variant reports with care.
+## H
+- Birthweight, week of birth, hard birth, mother’s diabetes.
+- Hour of the first low. Sugar rate needed.
+- Fits, floppiness, blue spells, poor feeding.
+- After milk or a protein meal (GLUD1)? After fasting? After sport (SLC16A1)?
+- Family: “fits as a baby”, large babies, diabetes at a young age, related parents.
+- Drugs in the house: a sulfonylurea tablet can copy the disease.
+## E
+| Look for | How, and meaning |
+| Size | Plot weight: often over the 91st centile |
+| Tongue, ear creases, belly wall | Beckwith-Wiedemann syndrome |
+| One side larger | Same |
+| Long eye openings, finger pads | Kabuki syndrome |
+| Neck, feet swelling | Turner syndrome |
+| Midline, small penis | Low pituitary hormones: a rival cause |
+| Liver | Large in glycogen disease |
+| Alertness, tone | Brain effects |
+## I
+### At a low (glucose under 3.0)
+| Test | Result in this disease |
+| Insulin, C-peptide | Can be measured at all: that is wrong |
+| Ketones, fatty acids | Low |
+| Glucagon given | Sugar jumps by over 1.5 mmol/L |
+| Ammonia | Raised in GLUD1 |
+| Hydroxybutyrylcarnitine | Raised in HADH |
+| Cortisol, growth hormone | To rule out pituitary disease |
+A normal insulin does not rule it out: levels swing. Low ketones carry more weight.
+### Genetics
+- R144 needs one of: sugar rate over 8 mg/kg/min in a low, insulin or C-peptide found under 3 mmol/L, or low fatty acids and ketones.
+- The channel genes are read first, as the result steers surgery.
+- The panel has 20 genes and adds syndromes: KMT2D, KDM6A, NSD1, GPC3, MAGEL2 and PMM2.
+- Beckwith-Wiedemann needs its own test (R49), as it is mostly a methylation change.
+- Send both parents’ blood with the first sample.
+### Scan
+18F-DOPA PET with CT finds a focal patch. Offer it when there is one variant from the father, or no clear answer, and diazoxide fails. Two variants or a dominant one mean diffuse disease: no scan.
+## V
+### Who has a gene?
+153 Finnish patients (2020):
+| Group | Variant found |
+| Long-lasting | 68% |
+| Short-lived | 0% |
+Channel genes made up 82% of positive results. No one who did well on diazoxide and stopped it within 4 months had a variant. So keep the test for those with a poor response or a long need.
+### Outcome in Rome (154 patients, 1985 to 2022)
+- Diazoxide worked in 67% of those who had it.
+- 16 of the 25 who had surgery had focal disease.
+- Delay or learning disability in 16% of those tested, mostly mild. Epilepsy in 14%.
+- Half were diagnosed within a day. Older studies with later diagnosis found brain injury in up to half.
+### New drugs
+| Drug | What trials show |
+| Dasiglucagon (pump under the skin) | 12 infants: sugar drip need fell from 9.5 to 4.3 mg/kg/min (2025). 32 older children: no clear fall in finger-prick lows, but fewer on a sensor (2024) |
+| Ersodetug (blocks insulin receptor) | Phase 3 trial of 63 people did not meet its main goal (reported 2026) |
+Dasiglucagon trials were paid for by the maker. The sensor result was found after the trial was planned. In December 2026 no health authority had approved it for this disease. The US regulator is due to decide in 2027.
+### UK consensus (2023)
+Gives one set of steps for all hospitals and links them to specialist centres. Use it for thresholds and safe discharge.
+## X
+### Sum 1: diffuse disease, two ABCC8 variants
+Next child 1 in 4.
+### Sum 2: focal disease, father carries the variant
+1 in 2 babies get his variant. A second hit in the pancreas is rare, about 1 in 270. So risk = 1/2 × 1/270 = 1 in 540. Under 1%.
+### Sum 3: father and mother both turn out to be carriers
+Then risk of diffuse disease is 1 in 4. This is why the mother is tested too.
+### Sum 4: HNF4A in the father, who has diabetes
+1 in 2. Of babies with the variant about 10 to 15 in 100 have low sugar, and most are large. Watch every one of his newborns.
+### Sum 5: sugar rate
+A 3.5 kg baby on 10% dextrose at 20 mL/h: 20 × 100 mg = 2,000 mg an hour. Divide by 60 and by 3.5 = 9.5 mg/kg/min. Over 8: think of this disease.
+## D
+| Condition | Difference |
+| Short-lived form after stress | Goes by 3 to 6 months |
+| Diabetic mother | Goes in days |
+| <a href="#ref-hypopituitarism">Hypopituitarism</a> | Low cortisol, jaundice, small penis |
+| <a href="#ref-mcadd">MCADD</a> | Low ketones but high fatty acids, and no insulin |
+| <a href="#ref-glycogen-storage-disease">Glycogen storage disease</a> | Big liver, high lactate |
+| <a href="#ref-congenital-disorders-of-glycosylation">PMM2 disorder</a> | Kidney cysts, squint, inverted nipples |
+| <a href="#ref-beckwith-wiedemann-syndrome">Beckwith-Wiedemann syndrome</a> | Tongue, belly wall |
+| <a href="#ref-kabuki-syndrome">Kabuki syndrome</a> | Face, finger pads |
+| Insulinoma, <a href="#ref-multiple-endocrine-neoplasia-type-1">MEN1</a> | Older child or adult |
+| Given insulin | High insulin, low C-peptide |
+## N
+- Focal: cured by surgery in nearly all.
+- Diffuse, drug-treated: lows ease over years. Many stop drugs in mid-childhood.
+- Near-total removal: lows may go on, and diabetes comes in most by the teens. Enzyme pills are needed.
+- Brain: linked to how long and how deep the early lows were.
+- HNF4A and HNF1A: diabetes in young adults.
+## M
+### Now
+- Sugar by drip, often strong solutions through a central line.
+- Glucagon by drip or shot.
+- Aim for 3.5 mmol/L or more.
+### Drugs
+| Drug | Watch for |
+| Diazoxide with chlorothiazide | Fluid, high lung pressure, low white cells, hair growth. Heart scan first |
+| Octreotide, lanreotide | Bowel damage in newborns, gallstones, thyroid |
+| Nifedipine | Seldom works |
+### Surgery
+Focal: take out the patch. Diffuse and not controlled: near-total removal, as a last step.
+### Home
+Meter or sensor, glucose gel, sick day letter, open access to the ward. Fasting test before discharge. Development checks to school age.
+### Specialist centres
+Great Ormond Street, and Manchester with Alder Hey, lead in England.
+## G
+- Recessive channel disease: 1 in 4.
+- Dominant channel, GCK and GLUD1 variants: 1 in 2. A parent may be affected without knowing: ask about odd spells and test.
+- Dominant ABCC8 variants may lead to diabetes in later life in some.
+- Focal: the child will not pass on focal disease easily, but can pass on the variant.
+- If R144 is negative and the need goes on, ask about HK1 non-coding variants and mosaic changes in pancreas tissue.
+## P
+- A large baby with much fluid may be the only sign.
+- Known risk: birth in a unit with neonatal care. Check glucose from 1 to 2 hours, before feeds.
+- Prenatal testing and PGT-M are possible.
+- Tell the obstetric team if a parent has HNF4A or GCK.
+## Q
+? A term baby of 4.6 kg needs 14 mg/kg/min of glucose. Diazoxide fails. One ABCC8 variant is found, and the father carries it. What next?
+= F-DOPA PET. Focal disease is likely, and surgery may cure it.
+? A child of 9 months has lows after yoghurt. Ammonia is 110. Which gene?
+= GLUD1.
+? A large newborn has low sugar for 2 weeks. His father had “type 1 diabetes” at 17 without antibodies. Which gene?
+= HNF4A. The father may do well on a sulfonylurea.
+? The same report lists KMT2D. Why is it on this panel?
+= Kabuki syndrome can start with this problem.
+## W
+- Do not wait for a “high” insulin level.
+- Do not send the child’s blood without the parents’.
+- Do not offer a scan if two variants on different copies are proven.
+- Do not start diazoxide without a heart scan.
+## S
+Children’s Hyperinsulinism Charity. Congenital Hyperinsulinism International.
+## R
+- [Shaikh 2023: UK consensus](https://doi.org/10.3389/fendo.2023.1231043)
+- [De Franco 2020: ABCC8 and KCNJ11 variants](https://doi.org/10.1002/humu.23995)
+- [Männistö 2020: 153 patients](https://doi.org/10.1210/clinem/dgz271)
+- [Tagliaferri 2025: Italian series](https://doi.org/10.1159/000538943)
+- [Thornton 2024: dasiglucagon](https://doi.org/10.1210/clinem/dgad648)
+- [De Leon 2025: dasiglucagon in infants](https://doi.org/10.1210/clinem/dgae818)
+@moebius-sequence
+## K
+- Two things must be there from birth: weak face, and eyes that cannot turn outwards.
+- It does not get worse.
+- Eyes still move up and down. If they do not, think again.
+- Often also: small tongue, small jaw, club foot, missing fingers, small chest muscle (Poland).
+- Nearly always a one-off. In the largest study none of 149 had an affected relative.
+- No gene explains it. PLXND1 and REV3L were not confirmed in that study (2025).
+- Misoprostol in early pregnancy raises the risk about 30 times, though the real risk stays small.
+- Weak face alone, or a family history, is another disease: HOXB1, TUBB3, MYMK, DMPK.
+- A child who cannot smile is not a child who does not feel.
+## B
+At birth about 1 in 50,000 to 170,000. The Italian national clinic found 0.06 per 10,000 births. Boys and girls are equal. It is named after Paul Möbius (1888).
+## T
+### Where the fault lies
+The nuclei of nerve 6 (turns the eye out) and nerve 7 (moves the face) sit side by side in the lower brainstem. They form in weeks 4 to 7.
+### Three ideas
+| Idea | For and against |
+| Blood supply fails | Fits with limb loss, Poland anomaly, misoprostol, cocaine, ergotamine, bleeding |
+| Nerve cells fail to move or grow | Fits with mouse models |
+| New gene change | Two genes put forward in 2015; not confirmed in 67 people sequenced since |
+A change after conception (mosaic) has not been ruled out.
+### Why the drug matters
+Misoprostol makes the womb contract. The early embryo may lose blood flow for a time. It is used for medical abortion, miscarriage care and ulcers.
+## H
+- Early pregnancy: bleeding, tablets, failed abortion, high fever, cocaine, CVS and its date. Ask in private, with no blame.
+- Feeding, choking, breathing at night.
+- Eyes that stay open in sleep.
+- Speech: P, B and M are hard sounds.
+- Development, friends, autism signs, sleep.
+- Family: anyone with a still face, droopy lids, muscle disease?
+## E
+| Look for | How, and meaning |
+| Face | Watch crying: no change. Often worse in the upper part; may be one-sided |
+| Eye turn | Hold the head and move a toy side to side: the eye does not pass the midline |
+| Up and down gaze | Should be full |
+| Lids | Droop suggests another disease |
+| Tongue | Small, grooved, does not stick out |
+| Jaw, palate | Small jaw, cleft |
+| Hands and feet | Short or missing fingers, webbing, club foot |
+| Chest | Feel the front fold of the armpit: missing chest muscle |
+| Tone, grip, reflexes | Shake the mother’s hand: slow to let go means myotonic dystrophy |
+## I
+- Eye exam, cornea check, hearing test.
+- MRI of the brainstem: may show a flat floor of the fourth ventricle, small brainstem or thin nerves. It may be normal.
+- Swallow test, sleep study.
+- Heart scan once.
+- Nerve and muscle tests if unsure. In true Moebius only nerve 7 is weak. In TUBB3 disease other nerves are slow too. In MYMK disease and myotonic dystrophy the muscle is at fault.
+### Genetics
+- Typical, one-off and well child: explain that a test is unlikely to help. An array (R28) is fair if there is delay or many anomalies.
+- R27 for delay, other anomalies or odd features. It covers HOXB1, MYMK, TUBB3 and PLXND1.
+- R46 if the eyes are fixed or lids droop: KIF21A, PHOX2A, TUBB3, COL25A1 and MYF5.
+- DMPK repeat test in any floppy baby. Panels do not read it.
+- REV3L was on no panel when checked in December 2026.
+## V
+### The largest study (US, 2025)
+149 people met strict rules. 67 had exome or genome tests, with 117 family members.
+| Finding | How many |
+| Small tongue | 82% |
+| Small jaw | 66% |
+| Club foot | 42% |
+| Major limb anomaly | 32% |
+| Learning disability | 31% |
+| Poland anomaly | 14% |
+| Affected relative | 0 |
+No gene came up again and again. No convincing variant was seen in PLXND1 or REV3L. So a PLXND1 variant on a report is not proof: treat it with doubt.
+### Misoprostol (Brazil, 1998)
+| Group | Mothers who took it |
+| 96 babies with Moebius syndrome | 47 |
+| 96 babies with spine defects | 3 |
+Odds ratio 29.7. Mothers may recall better after some diagnoses, but the gap is large.
+### Families with a weak face only
+These have hereditary facial palsy, not Moebius. HOXB1 is recessive, with deafness in most. A dominant form on chromosome 3 comes from changes in a switch region near GATA2. Panels that read only genes do not see it.
+## X
+### Sum 1: brother or sister of a typical child
+Not seen in 149 families. With 149 families and no case, the upper limit is about 3/149 = 2%. So say “under 2%, and probably far less”.
+### Sum 2: child of an affected adult with typical disease
+Low too, but few have been followed. Say “a few per cent at most”.
+### Sum 3: misoprostol
+Base risk about 1 in 170,000. Times 30 = 1 in 5,700. This is a rough figure. Limb defects add to it. Most babies exposed have no defect.
+### Sum 4: three generations with a weak face and full eye movement
+Dominant: 1 in 2.
+## D
+| Condition | Difference |
+| Birth injury | One side; bruise; gets better |
+| <a href="#ref-myotonic-dystrophy-type-1">Congenital myotonic dystrophy</a> | Floppy, needs a ventilator; mother has grip problem |
+| HOXB1 facial palsy | Eyes move; deaf |
+| <a href="#ref-charge-syndrome">CHARGE syndrome</a> | Ears, coloboma, balance |
+| TUBB3 p.Glu410Lys | Droopy lids, fixed eyes, weak hands later |
+| Carey-Fineman-Ziter syndrome (MYMK) | Small muscles, small jaw; recessive |
+| <a href="#ref-congenital-myasthenic-syndromes">Congenital myasthenia</a> | Changes through the day; treatable |
+| <a href="#ref-hemifacial-microsomia-goldenhar">Hemifacial microsomia</a> | Small ear and jaw on one side |
+| Duane syndrome | Eye turn only |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Crooked cry; heart |
+## N
+Not progressive. Life span is normal after infancy in most. A small group with a badly formed brainstem have breathing pauses and early death. About 7 in 10 have normal intelligence. Doctors who judge by the face will get this wrong.
+## M
+### Baby
+Special teat, upright feeding, tube if needed. Drops by day and ointment by night. Watch the airway.
+### Child
+- Speech therapy. Teach other ways to show feeling: voice, hands, words.
+- Dentist: dry mouth and food left in the cheek.
+- Squint surgery to straighten, not to add movement.
+- Limb and foot care.
+### Smile surgery
+A thigh muscle is moved to the face, from about age 5. It can give movement and helps lips to close. It is a choice, not a need.
+### Mind and school
+Tell teachers early. Offer autism assessment by someone who knows that a still face is not a sign of autism.
+## G
+- Typical: no test for relatives.
+- Do not say “genetic” when you mean “present at birth”.
+- If the family history is positive, take the diagnosis back and start again.
+- After misoprostol: relieve guilt. Give facts. Offer support.
+## P
+- Scans rarely show it. Club feet, small jaw or poor sucking may hint.
+- Woman who goes on with a pregnancy after misoprostol: explain the small risk, arrange a detailed scan, and ask the UK Teratology Information Service. Scans cannot rule out a weak face.
+- Affected women: discuss airway and anaesthetic early.
+## Q
+? A baby has a still face and cannot turn the eyes outwards. The mother’s sister has the same still face but normal eyes. Is it Moebius syndrome?
+= Doubtful. Think of dominant hereditary facial palsy with variable signs.
+? A report lists a PLXND1 missense variant from the mother. What do you say?
+= It does not explain the condition. She is well, and the gene link was not confirmed.
+? A floppy newborn has a tented mouth and needs a ventilator. The mother has a slow grip. Which test?
+= DMPK repeat test.
+? Which chest sign should you look for, and how?
+= Poland anomaly: feel for the front fold of the armpit.
+## W
+- Do not rule on intelligence from the face.
+- Do not forget night-time eye care.
+- Do not accept fixed eyes with droopy lids as Moebius.
+- Do not ask about abortion pills in front of others.
+## S
+Moebius UK. Changing Faces. UK Teratology Information Service (Bumps leaflets).
+## R
+- [Webb 2025: 149 people](https://doi.org/10.1016/j.gimo.2025.103437)
+- [Carta 2021: how common](https://doi.org/10.1186/s13023-021-01808-2)
+- [Tomas-Roca 2015: PLXND1 and REV3L](https://doi.org/10.1038/ncomms8199)
+- [Pastuszak 1998: misoprostol](https://doi.org/10.1056/NEJM199806253382604)
+- [Lehky 2021: nerve tests](https://doi.org/10.1002/mus.27159)
+@miller-dieker-syndrome
+## K
+- A deletion at the tip of 17p that takes out PAFAH1B1 and YWHAE.
+- PAFAH1B1 loss gives the smooth brain. Add YWHAE and CRK and you get the face and poor growth.
+- Brain: smooth, thick, worst at the back.
+- Face: tall forehead with furrows, narrow temples, short upturned nose.
+- Severe epilepsy, no speech, early death.
+- About 1 in 5 come from a parent’s hidden translocation. The next risk may be 1 in 4 or more.
+- So always check the parents’ chromosomes, and with a probe, as the swap is too small to see.
+- Test: R28 (array). R87 if the array is clear.
+- Before birth: slightly wide brain spaces may be the only sign.
+## B
+Under 1 in 100,000 births. First described by Miller (1963) and Dieker (1969). It was one of the first “contiguous gene” disorders: many genes, one deletion.
+## T
+### The genes
+| Gene | Role |
+| PAFAH1B1 (LIS1) | Works with a motor (dynein) that pulls nerve cells to the surface |
+| YWHAE | Protects the motor’s partner NDE1/NDEL1 |
+| CRK | Growth; loss makes the child short |
+| HIC1 | May explain a belly wall gap in a few |
+Loss of one copy is enough. The deletion ranges from about 1 Mb to 5 Mb or more.
+### How smooth?
+Nerve cells should climb in waves to build six layers. Here they stop half way. The result is four thick layers and few folds. Doctors grade it 1 (fully smooth) to 6 (a band under the surface). In this syndrome it is mostly grade 1 to 2.
+### Front or back?
+| Worse at | Gene |
+| Back | PAFAH1B1, TUBA1A |
+| Front | DCX, ACTB, ACTG1 |
+This is a favourite exam question.
+### The mirror: 17p13.3 duplication
+Extra YWHAE and CRK: autism, mild learning problems, subtle face. Extra PAFAH1B1: small head, thin corpus callosum. Extra BHLHA9: split hand in some, and many carriers are well.
+## H
+- Pregnancy: much fluid, few movements, slow growth.
+- Feeding, chest infections.
+- Spells: head drops or jerks in clusters (spasms), often from 3 to 6 months.
+- Family: miscarriages, stillbirths, a cousin with severe delay. Ask on both sides.
+- What do the parents know, and hope for?
+## E
+| Look for | How, and meaning |
+| Head | Measure: small, mostly after birth. Narrow at the temples |
+| Forehead | Tall, with upright furrows when crying |
+| Nose | Short, upturned |
+| Mouth | Thick upper lip, small jaw |
+| Tone | Floppy at first, later arched and stiff |
+| Hands | Single crease, bent little finger |
+| Belly wall, heart, genitals | Hernia, murmur, undescended testes |
+Isolated PAFAH1B1 loss gives a near-normal face.
+## I
+- MRI brain. Ask for the front-to-back gradient and cerebellum.
+- EEG: very high voltage fast waves.
+- Heart scan, kidney scan, swallow study.
+### Genetics
+- R28 microarray finds it. It gives the size and the genes lost.
+- If the array is clear: R87 (cerebral malformation), which reads PAFAH1B1, DCX, TUBA1A and others. PAFAH1B1 whole-exon loss needs copy number.
+- YWHAE is not on R87, but is on R27.
+- Parents: R465, with a request for a 17p probe. A normal G-band result is not enough.
+### What the array can tell you
+A 17p loss together with a gain at the end of another chromosome means an unbalanced translocation. A parent is then very likely to carry it.
+## V
+### Before birth
+| Study | Findings |
+| 10 fetuses, Guangzhou (2022) | 2 found by raised nuchal fold; 4 in mid-pregnancy; 4 late. Mildly wide ventricles were the commonest sign |
+| 4 fetuses, Guangdong (2021) | Wide ventricles in 3, much fluid in 2. In 1 of 3 tested, a parent had a balanced translocation |
+So offer an array and MRI for “isolated” mild ventriculomegaly.
+### After birth (Shanghai, 2025)
+38 children with 17p13.3 changes: 20 deletions, 7 duplications and 11 single-gene variants. Fits, smooth brain and short height went with deletions. Behaviour, hand and foot signs went with duplications.
+### Limits
+Small groups from single hospitals. Many pregnancies ended, so later course is known from older series.
+## X
+### Sum 1: new deletion, parents checked
+Under 1%, from hidden mosaicism.
+### Sum 2: a parent carries a balanced translocation
+Four main sperm or egg types: normal, balanced, loss of 17p, gain of 17p. In theory 1 in 4 each. In practice about 1 in 4 to 1 in 3 of recognised pregnancies are unbalanced or lost.
+### Sum 3: why check parents after one child?
+Say 1 in 5 has a carrier parent. Without a test, risk = 0.2 × 0.28 + 0.8 × 0.01 = 6%. With the test it is either about 28% or under 1%. The test changes everything.
+### Sum 4: mother’s sister, if the mother is a carrier
+1 in 2 to carry it (if their parent does). Then the same 1 in 4 to 1 in 3 per pregnancy.
+### Sum 5: isolated PAFAH1B1 variant
+Nearly always new. Under 1%, but a mosaic parent with mild signs has been seen.
+## D
+| Condition | Difference |
+| <a href="#ref-lissencephaly-and-migration-disorders">PAFAH1B1 alone</a> | Same brain, ordinary face |
+| DCX | Boys; worse in front; mother has a band |
+| TUBA1A | Small cerebellum, odd basal ganglia |
+| ARX | Boy, tiny genitals, no corpus callosum |
+| Baraitser-Winter syndrome (ACTB, ACTG1) | Droopy lids, coloboma |
+| Cobblestone brain (muscle-eye-brain disease) | High muscle enzyme, eyes |
+| <a href="#ref-congenital-cytomegalovirus">CMV</a> | Calcium, deafness |
+| <a href="#ref-zellweger-spectrum-disorder">Zellweger spectrum</a> | Liver, long-chain fats |
+| <a href="#ref-wolf-hirschhorn-syndrome">Wolf-Hirschhorn syndrome</a> | Wide nose bridge; folds present |
+## N
+Most die within two years, mostly from chest infection. A few reach 10 or more. None walk or talk. Children do know their carers and can enjoy touch and sound. Life with isolated PAFAH1B1 disease is longer.
+## M
+- Palliative care team from the day of diagnosis, next to active care.
+- Spasms: steroids and vigabatrin as national advice says. Then other drugs. Aim for fewer fits, not none.
+- Feeding tube, reflux care.
+- Chest: suction, physiotherapy, antibiotics plan.
+- Posture, hips, saliva.
+- Written emergency plan, agreed with parents.
+- Short breaks, financial help, sibling support.
+## G
+- Give the array report in plain words: “a small piece is missing from chromosome 17”.
+- Test parents before the next pregnancy, not during it.
+- Translocation found: draw the tree and offer R465 to brothers, sisters and their children of age. See <a href="#ref-balanced-translocation-carrier">balanced translocation</a>.
+- Relatives may be well and have had losses. Handle with care.
+## P
+- Carrier parent: CVS or amniocentesis with array or probe. PGT-SR is an option.
+- Smooth brain cannot be ruled out by scan before 23 to 28 weeks, as folds come late. Fetal MRI helps after that.
+- Wide ventricles: offer invasive testing with array.
+- NIPT is not designed to find this and a normal result does not clear it.
+## Q
+? A baby has a smooth brain, worse at the back, and an ordinary face. The array is normal. Next test?
+= R87. Look for PAFAH1B1 or TUBA1A.
+? The array shows 17p13.3 loss and 9q34 gain. What do you tell the parents?
+= One of you probably carries a balanced swap. We need your blood now, as it affects other pregnancies.
+? Parents’ G-banded chromosomes are “normal”. Are you content?
+= No. Ask for a 17p probe test.
+? A scan at 20 weeks shows ventricles of 11 mm and nothing else. What do you offer?
+= Array, and MRI later on.
+## W
+- Do not quote under 1% before parental chromosomes.
+- Do not reassure by a 20-week scan.
+- Do not call lissencephaly a full diagnosis.
+- Do not leave palliative care until the last illness.
+## S
+Unique. Contact. Together for Short Lives. Antenatal Results and Choices (ARC).
+## R
+- [Zhang 2022: 10 fetuses](https://doi.org/10.1016/j.ejogrb.2022.04.025)
+- [Shi 2021: array before birth](https://doi.org/10.1111/ahg.12407)
+- [Ji 2025: 38 children](https://doi.org/10.1186/s12920-025-02155-y)
+- [Curry 2013: the duplication](https://doi.org/10.1002/ajmg.a.35996)
+@ulnar-mammary-syndrome
+## K
+- Little finger side of the arm, breast, armpit sweat glands, teeth, genitals.
+- Gene: TBX3 on 12q24. Dominant. One working copy is not enough.
+- The key question: “Can you smell your own sweat?” Many cannot.
+- A stiff little finger in a parent may be the only sign.
+- Boys: late puberty and a small penis. The cause is often a small pituitary.
+- Next door is TBX5. A larger deletion adds Holt-Oram signs.
+- Test: R27. TBX3 is not on the puberty panel (R148).
+- Body scan list: heart, kidneys, pituitary.
+## B
+Under 200 people are in print. Mild cases are missed, so it is commoner than that. Named by Pallister (1976) and Schinzel (1987): the second name is Schinzel syndrome.
+## T
+### T-box genes and sides of the arm
+| Gene | Side, and syndrome |
+| TBX5 | Thumb side; Holt-Oram |
+| TBX3 | Little finger side; this syndrome |
+| TBX4 | Leg; small kneecap |
+| TBX1 | Heart outflow; 22q11.2 |
+TBX3 turns other genes off. It is needed early in breast buds, sweat glands of the armpit, the ulna, the tooth line, the pituitary stalk and the heart’s wiring. Most variants cut the protein short.
+### Why breast and armpit together?
+Both glands come from the same skin ridge, the milk line.
+### TBX3 and cancer
+TBX3 is often changed inside breast tumours. This is a change in the tumour. We found no evidence that people with the syndrome have more breast cancer. Offer usual NHS screening.
+## H
+- Body odour, need for deodorant, armpit hair.
+- Breast growth, breastfeeding: “no milk came”.
+- Puberty: when, in both parents and uncles.
+- Teeth: missing or misplaced canines.
+- Operations as a baby: anus, hernia, stomach outlet.
+- Hands: little finger that never bent.
+- Palpitations, blackouts.
+- Voice or breathing trouble as a baby (larynx).
+## E
+| Look for | How, and meaning |
+| Little fingers | Ask the person to make a fist: the finger does not bend. Look for a missing nail, a tiny or an extra finger |
+| Forearm | Compare lengths; feel for the ulna from elbow to wrist |
+| Armpit | Little or no hair |
+| Nipples, breasts | Small, inverted, wide or missing; may be one-sided |
+| Teeth | Missing or odd canines |
+| Penis, testes | Measure; undescended |
+| Weight, height | Overweight in boys, late growth |
+| Anus | Narrow or moved |
+Always look at both parents’ hands and chests, with consent and a chaperone.
+## I
+- X-ray of both hands and forearms.
+- Puberty hormones: LH, FSH, testosterone, inhibin B; other pituitary hormones.
+- MRI of the pituitary if puberty is late or growth is poor.
+- Heart scan and ECG (short PR or a delta wave).
+- Kidney scan. Dental X-ray.
+### Genetics
+- R27 with a clear note: “TBX3, ulnar-mammary syndrome”.
+- R104 also has TBX3 if bones lead. R21 before birth.
+- R148 (low puberty hormones) does not have it. A boy with late puberty and a stiff finger will be missed there.
+- Add an array if there are thumb-side signs or learning problems: 12q24 deletion.
+## V
+### Hormones (Milan, 2018)
+Two families were found because boys had late puberty. Both boys had low LH and FSH and a small pituitary. Looking at all published males:
+| Sign | How many |
+| Late puberty | 79% |
+| Other signs of low sex hormones | 37% |
+Parents had the finger and breast signs, unnoticed.
+### Review and care advice (2026)
+Some people with TBX3 variants have no limb or breast sign at all. A small pituitary with low sex and growth hormones is seen in both sexes, and may be the only finding. The authors advise hormone checks for all.
+### Genotype
+No firm link between where the variant lies and how bad it is. Relatives with one variant range from a stiff finger to a missing hand.
+### Limits
+Published cases are the striking ones. True rates of each sign are lower.
+## X
+### Sum 1: child of an affected person
+1 in 2 to inherit. Nearly all have some sign.
+### Sum 2: risk of a major arm defect
+Say 1 in 4 of those with the variant have one (example). 1/2 × 1/4 = 1 in 8.
+### Sum 3: healthy parents with normal examination
+Likely new in the child. Risk to the next about 1%.
+### Sum 4: boy with late puberty only
+Late puberty affects about 2 in 100 boys, mostly as a family trait. TBX3 disease is far rarer than 1 in 10,000. So late puberty alone hardly raises the odds. Add a stiff little finger (1 in 1,000 in the public, say, but 1 in 2 here): the odds go up 500 times.
+## D
+| Condition | Difference |
+| <a href="#ref-holt-oram-syndrome">Holt-Oram syndrome</a> | Thumb side; heart holes |
+| <a href="#ref-poland-sequence">Poland anomaly</a> | One side; chest muscle missing; one-off |
+| <a href="#ref-eec-and-other-tp63-disorders">Limb-mammary syndrome (TP63)</a> | Split hand, tear ducts, cleft |
+| <a href="#ref-townes-brocks-syndrome">Townes-Brocks syndrome</a> | Thumbs, ears, deaf |
+| Scalp-ear-nipple syndrome (KCTD1) | Bald patch at birth, small ears |
+| <a href="#ref-kallmann-syndrome">Kallmann syndrome</a> | No sense of smell; arms normal |
+| <a href="#ref-hypopituitarism">Hypopituitarism</a> | No finger signs |
+| <a href="#ref-hypohidrotic-ectodermal-dysplasia">Hypohidrotic ectodermal dysplasia</a> | No sweat at all; sparse hair |
+| <a href="#ref-turner-syndrome">Turner syndrome</a> | Girl, short, wide nipples |
+| Ulnar defects with leg signs (FFU) | One-sided, one-off |
+### Two kinds of “no sweat”
+Here heat control is normal: the skin still sweats water. Only the odour glands are lacking.
+## N
+Life span and learning are normal. Puberty comes late or needs help. Fertility is possible, at times with hormone treatment. Rare risks are a heart rhythm fault or a severe heart defect in babies.
+## M
+### Hands
+Hand surgeon and therapist. Many adapt well without surgery.
+### Hormones
+- See a paediatric endocrine clinic from about age 10.
+- Boys: testosterone to start puberty. Growth hormone if low.
+- Later fertility: gonadotrophin injections.
+### Breast
+Women may wish for reconstruction after growth ends. Offer talk, not pressure. Tell a new mother early that milk may not come. This spares guilt.
+### Other
+- ECG once and again if symptoms.
+- Dentist from age 6.
+- Anus and larynx surgery in babies.
+- Usual NHS breast screening.
+## G
+- Dominant, 1 in 2. Nearly full penetrance, very mixed severity.
+- Examine relatives before calling a variant new.
+- Tell people what a mild parent can have: a child with a missing ulna.
+- Deletions: ask which other genes are gone.
+## P
+- Scan of arms from 14 to 16 weeks. Count the forearm bones.
+- A normal scan does not rule it out.
+- Prenatal testing and PGT-M are possible with a known variant.
+- After birth: check anus, breathing, heart and glucose.
+## Q
+? A boy of 15 has no puberty. His mother could not breastfeed and has a stiff little finger. R148 is negative. What next?
+= R27 for TBX3. Pituitary MRI and hormone treatment.
+? A child has a missing thumb, a hole in the heart and a missing little finger. What single event could cause all?
+= A 12q24 deletion with TBX5 and TBX3.
+? A woman with this syndrome read that “TBX3 causes breast cancer”. What do you say?
+= The gene is changed inside some tumours. Being born with one missing copy is not known to raise risk.
+? She sweats in the heat. Does this rule it out?
+= No. Only the odour glands are affected.
+## W
+- Do not miss the parent’s hand.
+- Do not blame a mother for “not trying” to breastfeed.
+- Do not call late puberty “just family” without looking at fingers.
+- Do not rely on R148.
+## S
+Reach (upper limb). Contact.
+## R
+- [Halperin 2026: TBX3 disorder](https://doi.org/10.1002/ajmg.a.64260)
+- [Galazzi 2018: low puberty hormones](https://doi.org/10.1530/EC-18-0486)
+@tar-syndrome
+## K
+- Thrombocytopenia with absent radius: no radius on both sides, but the thumbs are there.
+- That one line splits it from Fanconi anaemia, where a missing radius goes with a missing thumb.
+- Gene: RBM8A at 1q21.1. Two different faults: one lost copy and one weak copy.
+- The lost copy is mostly a small deletion. The weak copy is a common change outside the coding part.
+- So parents are well, and often one carries the deletion.
+- The deletion alone does not cause the disease.
+- Platelets are lowest in the first two years, then climb.
+- Early danger: bleeding in the brain. Cow’s milk can set off lows.
+- Test: R28 for the deletion, then ask for the RBM8A non-coding variants.
+## B
+About 1 in 200,000 births. A striking case for exams: a “recessive” disorder that broke the rules until 2012, as one parent carried the deletion and the other looked normal.
+## T
+### Too little, but not none
+RBM8A makes Y14, a part of a clamp put on RNA after splicing. No Y14 at all is thought not to allow life. In this syndrome there is a little left.
+| Copy | What it is |
+| Null | 1q21.1 deletion (most), or a stop or splice variant in RBM8A |
+| Weak | c.-21G>A in the 5′ end, or a change in intron 1; other rare ones since |
+### How common are the weak copies?
+In Europeans the 5′ change is on about 3 in 100 copies of the gene, and the intron change on fewer than 1 in 100. So about 7 in 100 people carry one. Two weak copies do no harm.
+### Two neighbours at 1q21.1: do not mix them up
+| Region | Meaning |
+| Near the centromere (RBM8A) | TAR region; harmless alone |
+| Further out (GJA5, BP3 to BP4) | Delay, small head, heart defects, schizophrenia risk; variable |
+Read the coordinates and gene list, not only “1q21.1”.
+### Why platelets?
+Platelet mother cells (megakaryocytes) do not mature. They do not respond to their growth hormone (TPO). With age this eases; we do not know why.
+## H
+- Bruises, blood in stool, nose bleeds, brain bleed at birth.
+- Diarrhoea or low platelets after cow’s milk formula.
+- Hand use, reaching, walking, hip and knee pain.
+- Early arthritis in adults. Heavy periods.
+- Family: a relative with the deletion and good health.
+- Pregnancy: thalidomide, valproate (rivals).
+## E
+| Look for | How, and meaning |
+| Forearms | Short, bowed; hand turned in at the wrist. Both sides |
+| Thumbs | Present; often flat, held in the palm, weak |
+| Upper arm, shoulder | Short or missing humerus in some |
+| Legs | Half have signs: bowed, stiff knees, hip out, missing kneecap |
+| Skin | Small red spots, bruises; red birthmark on forehead |
+| Face | Small jaw, tall forehead in some |
+| Heart, kidneys | Murmur; scan both |
+## I
+- Platelets: mostly under 50 at birth. Repeat often in year one.
+- White cells: can shoot over 35 with infection and mimic leukaemia. Eosinophils up.
+- Haemoglobin: low from bleeding.
+- X-rays of arms, legs and hips.
+- Heart and kidney scans.
+- Brain scan if any doubt in a newborn.
+### Genetics
+- R28 microarray: finds the deletion of about 200 kb or more. Ask the lab to name RBM8A.
+- Then RBM8A sequence, with the 5′ end, intron 1 and 3′ end. Ask in writing, as coding-only reads miss them.
+- RBM8A is on R90 (bleeding and platelets), R104 (skeletal) and R27.
+- Thumbs missing or platelets falling with age: chromosome breakage test for Fanconi anaemia (R260).
+- Test both parents for both changes.
+## V
+### The discovery (UK-led, 2012)
+| Of 55 cases | Number |
+| One null and one weak copy | 53 |
+| Null = deletion | 51 |
+| Null = small variant | 2 |
+### Later cohort (France, 2020)
+26 patients. Only half had the deletion plus one of the two known weak changes. Four new non-coding changes explained the others. This group was picked for being unusual, so it does not give the true share. But it shows that “known two not found” does not end the search.
+### Portugal (2022)
+A person with no deletion: a splice variant plus the 5′ change. So a normal array does not rule out the syndrome.
+### Genotype
+No clear link with severity. Brothers and sisters can differ.
+### Limits
+Weak changes are common, so finding one by chance is easy. The null copy must also be there, on the other chromosome.
+## X
+### Sum 1: parents, one with the deletion and one with a weak copy
+1 in 4.
+### Sum 2: well woman has the TAR deletion found by chance. Partner not tested
+She passes it on: 1 in 2. The partner passes a weak copy: about 3.5 in 100 (his chance to carry is 7 in 100, times 1 in 2). Risk = 0.5 × 0.035 = 1.8%, or 1 in 57. Offer him a test.
+### Sum 3: fetus has the deletion, scan shows normal arms
+Before the scan: 3.5%. Normal forearms on a good scan bring it close to nil.
+### Sum 4: child of an affected person
+The child gets either the null or the weak copy. Null (1 in 2) × weak from the partner (3.5%) = 1.8%. Weak × null from the partner: tiny. Total under 2%.
+### Sum 5: deletion is new in the child
+Next child: under 1% (hidden mosaicism).
+## D
+| Condition | Difference |
+| <a href="#ref-fanconi-anaemia">Fanconi anaemia</a> | Thumb missing too; platelets fall later; breaks |
+| <a href="#ref-holt-oram-syndrome">Holt-Oram syndrome</a> | Thumb like a finger; heart; platelets fine |
+| SALL4 disorder | Eye turn (Duane), thumbs |
+| ESCO2 (Roberts syndrome) | All four limbs, cleft |
+| <a href="#ref-thalidomide-embryopathy">Thalidomide</a> | History; thumbs go first |
+| <a href="#ref-vacterl-association">VACTERL association</a> | Spine, anus, gullet; one side often |
+| <a href="#ref-edwards-syndrome">Trisomy 18</a> | Small, clenched fists |
+| MECOM disorder | Bent forearm bones, all blood cells fail |
+| HOXA11 disorder | Fused forearm bones; platelets do not improve |
+| Alloimmune low platelets | Normal arms |
+## N
+Older series: up to a quarter died, nearly all from bleeding in the first year or so. Care is far better now. Past age 2 most have few bleeds. Adults may have platelets near normal, though they can dip. Learning is normal unless there was a brain bleed. Leukaemia has been seen in a few; the risk is thought small.
+## M
+### First year
+- Haematology team. Platelets given for bleeding, surgery or under an agreed number.
+- Use matched single donors to delay antibodies.
+- Avoid injections into muscle and aspirin-like drugs. Pad the cot, soft helmet if advised.
+- If milk makes things worse: change formula with a dietitian.
+- Vaccines: under the skin with a fine needle and firm pressure.
+### Limbs
+- Hand therapy and splints from birth.
+- Major surgery after platelets rise.
+- Many hands work well: do not trade use for looks.
+- Hips and knees: orthopaedic plan.
+### Life
+Tools for dressing, school aids, driving changes. Meeting other families helps.
+### Adults
+Dentist and surgeon must know. Heavy periods: treat. Watch joints and kidneys.
+## G
+- Explain as “two different spelling faults, one from each parent, that only matter together”.
+- A parent with the deletion is well. Their brothers and sisters may carry it.
+- For relatives with the deletion, offer the partner a test for the weak changes.
+- Do not label the deletion “pathogenic for TAR” in a well person without this advice.
+## P
+- Scan at 12 to 16 weeks shows short forearms with thumbs present.
+- Invasive testing: array and the parents’ known changes. Discuss with a platelet expert, as fetal platelets are low.
+- Birth: avoid forceps and ventouse. Discuss caesarean. Platelets ready.
+- Affected women: platelets may fall in pregnancy. Joint clinic with haematology and anaesthetics.
+## Q
+? A newborn has no radius on either side, two thumbs, and platelets of 18. The array is normal. Is the diagnosis wrong?
+= No. Look for a small null variant in RBM8A and a weak non-coding change.
+? The same baby has no thumbs. What must you test?
+= Chromosome breakage for Fanconi anaemia (R260).
+? A well man has a 1q21.1 deletion that holds RBM8A but not GJA5. Is he at risk of schizophrenia from it?
+= No. That is the other 1q21.1 region.
+? White cells are 52 in a 2-month-old with this syndrome and a cough. Leukaemia?
+= Probably a reaction. Check the film with haematology.
+## W
+- Do not read “1q21.1 deletion” without the genes.
+- Do not stop at a coding-only RBM8A result.
+- Do not give a muscle injection before checking platelets.
+- Do not quote 1 in 4 to a carrier whose partner is untested.
+## S
+TAR Syndrome Association. Reach. Contact.
+## R
+- [Albers 2012: how it is inherited](https://doi.org/10.1038/ng.1083)
+- [Boussion 2020: 26 patients](https://doi.org/10.1002/humu.24021)
+- [Monteiro 2022: new null variant](https://doi.org/10.3390/ijms23179621)
+- [Strauss 2023: care and support](https://doi.org/10.1055/a-2088-1801)
+@townes-brocks-syndrome
+## K
+- Three areas: anus, ears, thumbs. All three are present in only a quarter to a half.
+- Gene: SALL1. Dominant. Half are new.
+- Kidneys can fail at any age, even with a normal scan. Check for life.
+- Deafness in about two in three.
+- The radius is present. If it is missing, think of another disease.
+- It looks like VACTERL. Ears and hearing give it away, and the risk jumps from low to 1 in 2.
+- Most variants make a short, harmful protein. Whole-gene loss is milder.
+- Test: R27. If kidneys lead, R257; if deafness leads, R67.
+- Look at both parents’ ears, thumbs and creatinine.
+## B
+About 1 in 240,000 by older estimates. In a US company’s kidney panel, 1 in 1,592 people tested had a SALL1 variant, so it is missed in kidney clinics. First described by Townes and Brocks in 1972.
+## T
+### A short protein that gets in the way
+SALL1 turns genes off in the nucleus. A shortened form drifts into the cell body. There it sticks to normal SALL proteins and to parts that control the cilium, the cell’s aerial. Cells then make too many cilia of the wrong length, and Hedgehog signals go wrong.
+| Change | Effect |
+| Stop or frameshift in exon 2 | Short protein; classic syndrome |
+| Whole-gene deletion | Half dose; milder |
+| c.826C>T (p.Arg276*) | The commonest single variant; often more severe |
+### Why these organs?
+Ears, thumbs, kidneys and the end of the gut all need Hedgehog signals. This is why it overlaps with cilia diseases and with Pallister-Hall syndrome.
+### DACT1
+Two or more families with a like picture have had DACT1 variants. The link is young. DACT1 was on no panel when checked in December 2026.
+## H
+- Operation on the anus? Constipation for life?
+- Hearing aids, age at start.
+- Extra thumb removed as a baby: look for the scar.
+- Urine infections, one kidney, dialysis in the family.
+- Heart surgery. Thyroid tablets.
+- Family: “funny ears”, bowel surgery, early deafness.
+- Mother’s diabetes (rival cause).
+## E
+| Look for | How, and meaning |
+| Ears | Top edge folded over, square or “satyr”; tags or pits in front |
+| Thumbs | Three bones (long, finger-like), split tip, extra, or small. Bend it and count the joints |
+| Forearm | Normal length |
+| Anus | Position, size, a skin ridge along the midline |
+| Feet | Flat, toes that overlap, short third toe |
+| Eyes | Coloboma, eye turn (Duane) |
+| Heart, genitals | Murmur; hypospadias; vaginal septum |
+| Blood pressure | Every visit |
+## I
+- Creatinine, urine protein, blood pressure: now and every year.
+- Kidney ultrasound.
+- Audiogram: mostly inner ear, high tones; can get worse.
+- Heart scan. Hand X-ray. Eye check.
+- Spine X-ray: normal helps to tell it from VACTERL.
+- Thyroid, and growth hormone if short.
+### Genetics
+- R27 for the full picture.
+- SALL1 is also on R67 (deafness), R104 (skeletal), R257 (kidney failure under 36) and R21 (fetal).
+- R199 for familial kidney anomalies is an array: it finds a deletion, not a stop variant.
+- It is not on R193 (cysts) or R195 (protein in urine), though both can be the first sign.
+- Exon 2 holds most variants. Ask for copy number too.
+## V
+### 49 new patients and 207 from papers (France-led, 2025)
+| Finding | New group, then papers |
+| All three signs | 25%, then 50% |
+| Deafness | 65% in both |
+| Kidney failure | 40%, then 29% |
+| Delay or learning disability | 9%, new group |
+Papers over-count the classic look. In the clinic only one in four will have all three signs.
+### Where the variant lies
+Variants beyond a glutamine-rich stretch went with more deafness, ear and thumb signs, and less kidney failure. But that group was younger, so the kidney result may be a matter of time. Do not use it to drop kidney checks.
+### Found through a kidney panel (US, 2024)
+22 people with SALL1 variants among 35,044. 91% had kidney disease. Their kidneys were small or missing in 32%, scarred (FSGS) in 18% and cystic in 14%. Only 3 of 22 had the known triad. The authors work for the testing company.
+### Limits
+All data look back at records. No drug works on the cause.
+## X
+### Sum 1: affected parent
+1 in 2.
+### Sum 2: chance of the full triad in that child
+1/2 × 1/4 to 1/2 = 1 in 8 to 1 in 4.
+### Sum 3: kidney failure over a lifetime
+1/2 × about 0.35 = roughly 1 in 6 for each child of an affected person. The figure for cases in papers is likely too high for mild families.
+### Sum 4: VACTERL or this?
+A baby has anal atresia, a kidney anomaly and an extra thumb. VACTERL is about 1 in 20,000, this syndrome 1 in 240,000: 12 to 1. Now add folded ears with deafness: 65% here against 3% there (example). Odds = 12 against 22: this syndrome is now ahead. Always look at the ears.
+### Sum 5: parents examined and well, variant new
+About 1%.
+## D
+| Condition | Difference |
+| <a href="#ref-vacterl-association">VACTERL association</a> | Spine, gullet; ears and hearing normal |
+| <a href="#ref-branchio-oto-renal-syndrome">Branchio-oto-renal syndrome</a> | Neck pits; thumbs and anus normal |
+| <a href="#ref-charge-syndrome">CHARGE syndrome</a> | Balance canals, choanae |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Palate, calcium, heart |
+| SALL4 disorder | Radius small or missing; Duane |
+| Cat eye syndrome | Coloboma, tags; extra piece of 22 |
+| <a href="#ref-hemifacial-microsomia-goldenhar">Hemifacial microsomia</a> | One side; eye cysts |
+| <a href="#ref-pallister-hall-syndrome">Pallister-Hall syndrome</a> | Extra middle fingers; pituitary |
+| <a href="#ref-fanconi-anaemia">Fanconi anaemia</a> | Small, blood counts |
+| <a href="#ref-diabetic-embryopathy">Diabetic mother</a> | Lower spine |
+## N
+Life span is set by kidneys and heart. Learning is normal in 9 of 10. Bowel control can be a long struggle. Hearing may fall over years. Two related adults were diagnosed only at kidney failure (2021 report).
+## M
+### Baby
+Surgery for the anus. Look for other gut and heart faults first. Hearing test early, as the newborn screen may miss a mild loss.
+### Child
+- Bowel clinic: laxatives, washouts, school toilet plan.
+- Hearing aids. Thumb surgery at about 1 to 2 years.
+- Avoid kidney-harming drugs such as ibuprofen; care with gentamicin.
+### For life
+Creatinine, urine protein and pressure each year. Kidney team when any is off. Transplant works; test the donor for the family variant.
+### Adults
+Fertility: ask about undescended testes, vaginal septum and womb shape.
+## G
+- Dominant, 1 in 2. Penetrance is nearly full, but signs may be only an odd ear.
+- About half are new. Look at parents with care first: ears, thumb X-ray, creatinine, audiogram.
+- Mosaic parents have been reported.
+- A child labelled VACTERL with deafness needs this gene read.
+## P
+- Scan may show: wide bowel, extra thumb, small or bright kidneys, low fluid.
+- Fetal ear shape is hard to judge.
+- Prenatal testing and PGT-M with a known variant.
+- Pregnant with the syndrome: check kidneys before and during. Anal surgery affects the choice of birth.
+## Q
+? A boy with “VACTERL” has hearing aids and his father has folded ears and creatinine of 190. What do you do?
+= Test SALL1. Refer the father to the kidney team.
+? The boy’s forearm lacks a radius. Does SALL1 still fit?
+= Not well. Think of SALL4, Fanconi anaemia or Holt-Oram syndrome.
+? A woman of 30 has kidney failure and one small ear. R193 is negative. What next?
+= R257, which includes SALL1.
+? A whole-gene deletion of SALL1 is found. Is it worse than a stop variant?
+= Mostly milder.
+## W
+- Do not demand all three signs.
+- Do not stop kidney checks because a scan was normal.
+- Do not call it VACTERL without a hearing test.
+- Do not use a brother as a donor untested.
+## S
+Contact. Kidney Care UK. National Deaf Children’s Society.
+## R
+- [Leduc 2025: 49 patients and review](https://doi.org/10.1038/s41431-025-01855-4)
+- [Stein 2024: found in kidney clinics](https://doi.org/10.1016/j.ekir.2024.03.030)
+- [Bozal-Basterra 2018: SALL1 and cilia](https://doi.org/10.1016/j.ajhg.2017.12.017)
+- [Beaudoux 2021: adults with kidney failure](https://doi.org/10.1002/ajmg.a.62050)
+@feingold-syndrome
+## K
+- Small head, short middle bones in fingers 2 and 5, joined toes, and a blocked gullet or duodenum in half.
+- The commonest cause of gut atresia that runs in a family with other signs.
+- Type 1: MYCN. Type 2: MIR17HG, without atresia.
+- Dominant. A parent with “odd toes” and a small head may have it.
+- Finger signs in 100%, toe signs in 97%, small head in 89%, atresia in 55%.
+- Hand X-ray is the best cheap test.
+- Too much MYCN does the reverse: a large head and extra digits.
+- MYCN is a cancer gene, but this is loss, not gain. No cancer screening.
+- Test: R27, plus R28 for deletions.
+## B
+About 1 in 100,000 is guessed; true figures are not known. Described by Murray Feingold in 1975. Old names: ODED, and MMT syndrome.
+## T
+### A growth switch turned half off
+MYCN tells early cells to divide. Half a dose means fewer cells in the brain, digits and gut tube.
+| Type | Cause |
+| 1 | MYCN stop, frameshift or missense in the DNA-binding part; or 2p24 deletion |
+| 2 | 13q31 deletion with MIR17HG, a gene that makes small RNAs; MYCN turns it on |
+MIR17HG makes no protein. It was the first small RNA gene shown to cause a malformation syndrome (2011). MYCN acts on it, so both types share the hands and small head.
+### The mirror disease
+A few MYCN variants near p.Thr58 make the protein last too long. The child has a very large brain and extra digits, and may have a tumour risk (neuroblastoma was seen in one). This is a different condition.
+### Exon 1
+A stop variant that hits only the short form (DeltaMYCN) had no effect in one family. Check which form the variant lies in.
+## H
+- Surgery in the first week? For gullet or duodenum?
+- Much fluid in pregnancy.
+- Learning: mild trouble with reading or sums.
+- Hearing, voice, noisy breathing.
+- Parents’ and grandparents’ toes, shoe problems, hat size.
+- Losses or newborn deaths in the family from “blocked bowel”.
+## E
+| Look for | How, and meaning |
+| Head | Measure child and both parents |
+| Fingers 2 and 5 | Short, little finger bent in. Lay the hand flat: the index is short of the ring finger |
+| Finger creases | One crease only on the little finger |
+| Thumbs | Small, or cannot bend the tip |
+| Toes | Webs between 2 and 3, and 4 and 5 |
+| Eyes | Short openings |
+| Nose, jaw | Upturned nose, small jaw |
+| Height | Often short |
+| Scars | Chest or belly |
+## I
+- X-ray of both hands: short middle bones in 2 and 5. Feet: missing middle bones in the toes.
+- X-ray the parent’s hand if in doubt.
+- Heart and kidney scans once. Spine X-ray.
+- Hearing test.
+- A French group (2025) also asks for a check of thumb bending, a look at the larynx if there is noisy breathing, and brain MRI. That advice rests on few patients.
+### Genetics
+- R27: holds MYCN and MIR17HG.
+- R28: finds 2p24 and 13q31 deletions. For type 2 this is the main test, as most cases are deletions.
+- MYCN is also on R88 (small head) and R104.
+- Larger deletions add signs: ask for the list of genes.
+## V
+### 77 patients (2008)
+| Sign | How many |
+| Short middle finger bones | 100% |
+| Joined toes | 97% |
+| Small head | 89% |
+| Gut atresia | 55% |
+The authors say that short middle bones, joined toes and a small head are enough to test the gene. You do not need atresia.
+### Variant type
+Stop variants, missense and full deletions give the same picture. So it is a dose effect.
+### Newer signs (2025)
+Three people with no atresia had a split larynx, deafness and a missing corpus callosum. Deafness is seen in about 7%. One also had fused forearm bones, which came from a second gene (SMAD6). Lesson: an odd sign may mean a second diagnosis.
+### Type 2
+Few families. Small head, short, same digits, no atresia so far. Size of deletion varies.
+### Limits
+Many series were found through atresia. So 55% is likely too high for families found by hands.
+## X
+### Sum 1: child of an affected parent
+1 in 2.
+### Sum 2: risk of atresia in that child
+1/2 × 55% = 27%, or about 1 in 4.
+### Sum 3: at-risk fetus with a normal late scan
+Say the scan shows signs in 60% of those with atresia (example). Before: 27%. After: 0.27 × 0.4/(0.27 × 0.4 + 0.73) = 13%. So still plan a check before the first feed.
+### Sum 4: one-off gullet atresia
+About 1 in 3,500 babies. Next child under 1 in 100. If the baby has this syndrome and a parent has it: 1 in 2 for the syndrome. This is why hands matter.
+### Sum 5: grown sister with normal hands and head
+Finger signs are seen in all carriers so far. A normal X-ray makes it very unlikely.
+## D
+| Condition | Difference |
+| <a href="#ref-vacterl-association">VACTERL association</a> | Normal head size; spine; one-off |
+| <a href="#ref-charge-syndrome">CHARGE syndrome</a> | Ears, eyes, balance |
+| <a href="#ref-oesophageal-atresia-with-fistula">Isolated gullet atresia</a> | Normal hands |
+| EFTUD2 disorder | Small jaw, ears, small head; gullet atresia |
+| <a href="#ref-fanconi-anaemia">Fanconi anaemia</a> | Thumb, skin, blood; duodenal atresia |
+| <a href="#ref-nijmegen-breakage-syndrome">Nijmegen breakage syndrome</a> | Infections, falling skills |
+| <a href="#ref-down-syndrome">Down syndrome</a> | Duodenal atresia; face |
+| SOX2 disorder | Small eyes, gullet |
+| Brachydactyly A4 or A3 | Hands only |
+| <a href="#ref-primary-microcephaly">Primary microcephaly</a> | Recessive; no digit signs |
+| <a href="#ref-fetal-alcohol-spectrum-disorder">Fetal alcohol</a> | Short eye openings; history |
+## N
+After surgery, life span is near normal. Learning is normal to mildly low. Gullet problems last: reflux, food sticking, cough. Many adults do not know they have it until a baby is born with atresia.
+## M
+### Baby
+Do not feed until atresia is ruled out: pass a tube to the stomach and take an X-ray. Surgery in a specialist unit. Heart scan before the operation.
+### Child
+- Gullet follow-up, chest care, growth.
+- Hearing aids if needed.
+- School support.
+- Hands and feet seldom need surgery.
+### Adult
+Offer the family talk before pregnancy. Adults who had gullet atresia need long-term gullet checks, as for others with it.
+### Not needed
+No cancer screening for loss of MYCN.
+## G
+- Dominant. About 6 in 10 are inherited.
+- Penetrance for digit signs is full, so examine first.
+- “Mild” parent, “severe” child is common: atresia is a chance event in carriers.
+- Newborn of a carrier: treat as at risk of atresia until shown clear.
+## P
+- Much fluid, a small or absent stomach bubble, or a “double bubble” from about 20 weeks.
+- Small head late in pregnancy.
+- Plan birth near neonatal surgery if signs or known variant.
+- Prenatal testing or PGT-M is a choice; views differ widely, as many are mildly affected.
+## Q
+? A baby has duodenal atresia. Her father has a small head and webbed toes. Which X-ray, and which gene?
+= Father’s hand X-ray. MYCN.
+? A family has the same hands and small heads, and no one has had bowel surgery. Array shows a 13q31 deletion. Which type?
+= Type 2 (MIR17HG).
+? The mother asks if MYCN means neuroblastoma. Answer?
+= That needs too much MYCN. Here there is too little. No scans are needed.
+? A child has a large head, extra toes and a MYCN variant at codon 58. Is it Feingold syndrome?
+= No. It is the mirror disease, and tumour risk needs thought.
+## W
+- Do not wait for atresia to think of it.
+- Do not miss the parents’ feet.
+- Do not call familial atresia “bad luck twice”.
+- Do not feed an at-risk newborn before checking the gullet.
+## S
+TOFS (gullet conditions). Contact. Unique, for deletions.
+## R
+- [Marcelis 2008: 77 patients](https://doi.org/10.1002/humu.20750)
+- [Ferroul 2025: rare signs](https://doi.org/10.1016/j.ejmg.2025.105049)
+- [de Pontual 2011: MIR17HG](https://doi.org/10.1038/ng.915)
+- [Nishio 2023: the mirror disease](https://doi.org/10.1016/j.xhgg.2023.100238)
+@eec-and-other-tp63-disorders
+## K
+- One gene, TP63, and at least six names: EEC, AEC, limb-mammary, ADULT, Rapp-Hodgkin and split hand type 4.
+- Think of it when skin, limb and face signs come together: split hand, cleft, sparse hair, blocked tear ducts.
+- Dominant. Very mixed, even in twins with the same genes.
+- EEC: variants in the DNA-binding part. AEC: variants near the end.
+- AEC newborns: fused lids and raw skin. A true emergency.
+- The late threat is sight: the cornea scars in 6 of 10.
+- Women may lose ovary function early.
+- Tests: R163 if skin, hair and teeth lead; R27 for the full picture.
+- It is not TP53. There is no known cancer syndrome.
+## B
+EEC is seen in about 1 in 90,000 births. The rest are rarer. EEC stands for ectrodactyly (split hand), ectodermal dysplasia and clefting. AEC is also called Hay-Wells syndrome.
+## T
+### What p63 does
+p63 is the master switch for skin and its stem cells. It builds the skin layers, the ridge at the tip of the limb bud, the lip and palate edges, breast buds and the rim of the cornea. Four copies work as a team.
+| Part of the gene | Disorder |
+| DNA-binding part (Arg204, 227, 279, 280, 304) | EEC |
+| Arg298 | ADULT syndrome |
+| SAM and end part | AEC and Rapp-Hodgkin (one spectrum) |
+| Early or late stop variants | Limb-mammary syndrome |
+| Spread out | Split hand alone |
+Faulty EEC protein joins the team and stops it. This is a dominant negative effect. AEC proteins clump. A whole loss of one copy is mild, and is linked with clefts in a few.
+### Mirror in the mouse
+Mice with no p63 have no skin and no limbs. This shows its place at the top of the chain.
+## H
+- Newborn: raw skin, lids stuck, feeding.
+- Sweating: hot in summer, fevers without cause.
+- Eyes: watering, grit, light hurts, sight getting worse.
+- Teeth: how many, shape, dentures.
+- Hearing, ear infections.
+- Urine: pain, slow stream, infections.
+- Breast growth, periods, age at menopause.
+- Family: clefts, odd toes, thin hair, early dentures.
+## E
+| Look for | How, and meaning |
+| Hands, feet | Deep split, missing middle ray, joined digits 3 and 4 |
+| Lip, palate | Scar, notch, split soft palate |
+| Lids | Strings of skin between the lids (AEC) |
+| Lower lid corner | Tiny or absent tear duct holes |
+| Cornea | Haze, vessels growing in |
+| Hair, brows | Sparse, wiry, fair |
+| Scalp | Raw, crusted patches (AEC) |
+| Nails | Thin, split; nail on the palm side in a few |
+| Teeth | Few, small, bad enamel |
+| Nipples, breasts | Small or absent |
+| Skin | Dry; freckles in ADULT |
+## I
+- Eye specialist now and every year: cornea and tear film.
+- Dental X-ray at about age 6.
+- Hearing test; middle ear.
+- Kidney and bladder scan: wide kidneys, bladder outlet.
+- In women with late or stopped periods: FSH and pelvic scan.
+- Low T-cell circles on newborn screening have been seen in some babies. Ask immunology.
+### Genetics
+- R163 (ectodermal dysplasia): needs signs in hair, teeth or skin.
+- R27 for limb plus face signs. R104 also has TP63. R21 before birth.
+- Split hand alone: array first (7q21, 10q24, 17p13.3), then TP63 through R27.
+- AEC in a newborn: R14 if very ill. R164 (fragile skin) does not include TP63.
+- Early menopause: R402 looks at chromosomes and FMR1 only. It will not find TP63.
+## V
+### 227 patients (2006)
+Five codons explain nearly 90% of EEC families. The link between gene part and syndrome holds. But within each syndrome people vary a great deal.
+### Eyes (UK, Ireland and Italy, 2012)
+23 people with EEC from 19 families:
+| Finding | How many |
+| Any eye sign | All |
+| Loss of cornea stem cells | 61% |
+It rose with age and led to scars and poor sight. It did not follow the severity of hands or cleft, or the variant. So a person with a mild hand can go blind.
+### Twins (2018)
+One-egg twins with the same variant differed in cleft and hand type, but both had blocked nose passages, odd nails and low T cells at screening.
+### Ovaries (2020)
+Two sisters with a late stop variant had no visible ovaries and little breast tissue. Their father carried it. Another family had menopause at about 30 (2007). Tell women, as time for children may be short.
+### Treatment
+No drug treats the cause. We found no licensed gene or cell treatment made for TP63 disease when checked in December 2026.
+## X
+### Sum 1: affected parent
+1 in 2.
+### Sum 2: chance of a split hand in the child of a parent with EEC
+1/2 × about 0.7 = 35%, or 1 in 3 (0.7 is an example).
+### Sum 3: healthy parents, new variant
+About 1 to 2%. More than one affected child of well parents has been reported.
+### Sum 4: split hand and foot, parents normal, array normal
+Share of TP63 in split hand alone is about 1 in 10. If a test finds nearly all of these and is negative, the chance falls to under 1%.
+### Sum 5: child with cleft and no other signs, aunt has EEC
+Clefts affect 1 in 700. The child’s parent is a well sister of the aunt. Penetrance is about 95%, so her chance to carry is 0.5 × 0.05/(0.5 × 0.05 + 0.5) = 5%. Child 2.4% before the cleft. If clefts are in 40% of carriers against 1 in 700: 0.024 × 0.4 against 0.976 × 0.0014 = 7 to 1 for TP63. Test. (Figures are examples.)
+## D
+| Condition | Difference |
+| <a href="#ref-hypohidrotic-ectodermal-dysplasia">Hypohidrotic ectodermal dysplasia</a> | No cleft or split hand; X-linked mostly |
+| <a href="#ref-van-der-woude-syndrome">Van der Woude, popliteal pterygium (IRF6)</a> | Lip pits; web behind the knee; lid strings too |
+| <a href="#ref-split-hand-and-foot-malformation">Split hand, other causes</a> | 7q21, 10q24, 17p13.3 |
+| NECTIN1 cleft with ectodermal dysplasia | Recessive; joined digits |
+| <a href="#ref-junctional-epidermolysis-bullosa">Epidermolysis bullosa</a> | Blisters where rubbed; no lid strings |
+| CHAND, RIPK4 disorder | Lid strings; recessive |
+| <a href="#ref-ulnar-mammary-syndrome">Ulnar-mammary syndrome</a> | Little finger side; no cleft |
+| <a href="#ref-hidrotic-ectodermal-dysplasia-clouston">Clouston syndrome</a> | Nails, thick palms; teeth normal |
+| Lacrimo-auriculo-dento-digital syndrome (FGF10, FGFR) | Dry mouth, deaf |
+| CDH3 disorder | Split hand with retina disease |
+## N
+Learning and life span are normal in most. AEC babies can die from infection and fluid loss in the first weeks. Skin gets better after infancy, but the scalp stays sore. Sight is the main adult worry.
+## M
+### AEC newborn
+- Treat as a burn: warm, moist cot, fluids, soft non-stick dressings, no tape.
+- Swabs, early antibiotics if unwell, pain relief.
+- Lids: most strings part by themselves or with a simple snip.
+- Dermatology on day one.
+### Eyes
+- Drops without preservative, lid care, sun and wind glasses.
+- Plug or open tear ducts with an expert: open ducts may drain needed tears.
+- Refer early to a cornea centre. Ordinary grafts tend to fail without stem cells.
+### Face, hands, teeth
+Cleft team. Hand surgery for use, not looks: split hands often work well. Early dentures, implants later.
+### Heat
+Cool clothes, water spray, shade, a school plan.
+### Women
+Talk about ovary reserve in the teens or twenties. Refer to fertility if they wish.
+### Bladder
+Treat infections; look for outlet block.
+## G
+- Dominant, 1 in 2. About a third to a half are new.
+- Look at parents: teeth, nails, toes, tear ducts, nipples.
+- Use the name “TP63 disorder” in letters. Labels shift within one family.
+- Make clear that p63 is not p53.
+## P
+- Split hands from 12 to 14 weeks; clefts from 18 to 20.
+- Large cystic kidneys with a poor outcome have been reported.
+- Known variant: CVS, amniocentesis or PGT-M.
+- If AEC is likely: birth with neonatal, skin and eye teams ready.
+## Q
+? A newborn has strings between the lids, a cleft palate and raw scalp and trunk. Which gene, and what is the first aim?
+= TP63 (AEC). Protect skin, fluids and warmth.
+? A woman of 34 with EEC says her eyes are “just dry”. What do you do?
+= Refer to a cornea clinic. Stem cell loss is common and gets worse.
+? A baby’s newborn screen shows low T-cell circles, and he has a cleft and odd nails. Is this chance?
+= Perhaps not. TP63 disorders can do this.
+? A mother reads that p63 is “like p53” and asks about cancer checks.
+= None are needed. No cancer syndrome is known.
+## W
+- Do not use sticky tape on an AEC baby.
+- Do not judge eye risk by the hands.
+- Do not rely on R164 or R402 to find TP63.
+- Do not promise a mild child to a mild parent.
+## S
+Ectodermal Dysplasia Society. CLAPA. Reach. RNIB.
+## R
+- [Rinne 2006: 227 patients](https://doi.org/10.1002/ajmg.a.31271)
+- [Di Iorio 2012: eyes in EEC](https://doi.org/10.1016/j.ophtha.2011.06.044)
+- [Wenger 2018: twins and families](https://doi.org/10.1002/ajmg.a.38516)
+- [Mathorne 2020: ovaries](https://doi.org/10.1111/cge.13725)
+- [Soğukpınar 2024: five families](https://doi.org/10.1016/j.ejmg.2024.104911)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

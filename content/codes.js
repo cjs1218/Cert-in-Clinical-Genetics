@@ -23,6 +23,7 @@ const CODE_NAMES = {
  "R42": "Leber hereditary optic neuropathy",
  "R43": "Blepharophimosis ptosis and epicanthus inversus",
  "R45": "Stickler syndrome",
+ "R46": "Congenital fibrosis of the extraocular muscles",
  "R47": "Angelman syndrome",
  "R48": "Prader-Willi syndrome",
  "R49": "Beckwith-Wiedemann syndrome",

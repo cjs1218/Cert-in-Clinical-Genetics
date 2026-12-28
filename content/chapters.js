@@ -3907,21 +3907,21 @@ H Birthweight, glucose need, seizures, symptoms after protein (GLUD1) or exercis
 E Size, liver, midline, genitals, signs of Beckwith-Wiedemann, Kabuki, Sotos or Turner syndrome.
 I At glucose under 3: insulin, C-peptide, ketones, fatty acids, cortisol, growth hormone, ammonia. • Need over 8 mg/kg/min glucose. • R144, urgent, with parents. • F-DOPA PET if focal is possible.
 D Infant of diabetic mother, stress at birth, pituitary or adrenal failure, fatty acid and glycogen disorders, congenital glycosylation disorder (PMM2, MPI), and insulinoma (MEN1) later.
-N Brain injury affects a quarter to a half, linked to delay in treatment. Focal disease is cured by surgery. Near-total removal leads to diabetes, often by the teens. Milder types ease with age.
+N Brain injury affects a quarter to a half in older series, and about 1 in 6 where most were diagnosed within two weeks. Focal disease is cured by surgery. Near-total removal leads to diabetes, often by the teens. Milder types ease with age.
 M High-strength glucose and glucagon as emergency. • Diazoxide with chlorothiazide; echocardiogram first. • Octreotide. • National centres: Great Ormond Street and Manchester with Liverpool. • Emergency glucose plan. • Development follow-up.
 G Two variants: 1 in 4. Focal: under 1%. Dominant ABCC8, GCK, GLUD1: 1 in 2 or new. HNF4A: 1 in 2, with diabetes later (MODY).
 P Large baby on scan. Test at-risk newborn’s glucose from birth. PGT or prenatal testing with known variants.
 S Children’s Hyperinsulinism Charity.
 
 @moebius-sequence
-B The sixth and seventh cranial nerve nuclei fail to form. It affects about 1 in 50,000 to 100,000. Most cases are thought to follow reduced blood flow in weeks 5 to 7. Misoprostol, cocaine and ergotamine are linked. New PLXND1 and REV3L variants are found in a few.
+B The sixth and seventh cranial nerve nuclei fail to form. It affects about 1 in 50,000 to 170,000. Most cases are thought to follow reduced blood flow in weeks 5 to 7. Misoprostol, cocaine and ergotamine are linked. PLXND1 and REV3L were put forward in 2015, but not confirmed in the largest study (149 people, 2025).
 H Drugs or bleeding in early pregnancy, feeding, eyes that do not close, speech, development, autism.
 E No smile, mask-like face, eyes that do not turn outwards but move up and down, tongue, jaw, limbs, chest muscle and palate.
 I MRI of brainstem. • DMPK test if floppy (examine the mother). • R27 if more widespread. • Eye, hearing and echocardiogram.
 D Congenital myotonic dystrophy, congenital myopathy, HOXB1 facial palsy (normal eye movement), CHARGE syndrome, TUBB3 and KIF21A eye muscle fibrosis, Carey-Fineman-Ziter syndrome (MYMK), and birth injury.
 N Not progressive. Intelligence is normal in most; about a third or fewer have delay or autism features. Limb defects in about half.
 M Feeding support, eye lubrication, dental care. • Speech therapy. • Smile surgery from about 5. • Social and psychological support.
-G Isolated typical disease: about 2% or less. Facial weakness alone running in a family suggests a dominant condition, up to 1 in 2.
+G Isolated typical disease: under 2%, and none among 149 families (2025). Facial weakness alone running in a family suggests a dominant condition, up to 1 in 2.
 P Rarely detected on scan.
 S Moebius UK, Changing Faces.
 
@@ -3941,7 +3941,7 @@ S Contact, Unique.
 B TBX3 patterns the ulnar side of the limb, breast, sweat glands, teeth and genitals. Under 200 people are reported, but mild cases are missed.
 H Breastfeeding failure, little body odour, delayed puberty in boys, dental problems, anal surgery. • Family little finger anomalies.
 E Little fingers (short, stiff, missing or extra), forearm, armpit hair, nipples and breast tissue, canine teeth, penis size, weight and larynx.
-I Hand and forearm X-ray. • R27. • Echocardiogram, pituitary hormones, kidney scan.
+I Hand and forearm X-ray. • R27 (TBX3 is not on the puberty panel, R148). • Echocardiogram, pituitary hormones, kidney scan.
 D Poland anomaly, scalp-ear-nipple syndrome (KCTD1), Townes-Brocks syndrome, split hand malformation, and TP63 limb-mammary syndrome.
 N Normal life span and learning. Growth and puberty catch up late. Heart defects or rhythm problems (pre-excitation) in a few.
 M Hand surgery. • Testosterone if puberty is delayed. • Breast reconstruction if wanted. • Dental care.
@@ -3965,9 +3965,9 @@ S TAR Syndrome Association, Reach.
 B Truncated SALL1 protein interferes with cilia. It affects about 1 in 250,000. DACT1 causes a similar condition.
 H Anal surgery, constipation, hearing, kidney problems, thumbs. • Relatives with kidney failure or ear shape.
 E Overfolded or satyr ears, tags, anus position, three-boned or extra thumbs (no absent radius), feet, eyes, genitals, heart.
-I R27. • Audiogram. • Kidney scan and function for life. • Echocardiogram. • Hand X-ray.
+I R27 (R257 or R67 if kidneys or hearing lead). • Audiogram. • Kidney scan and function for life. • Echocardiogram. • Hand X-ray.
 D VACTERL (no ear or hearing signs), branchio-oto-renal syndrome, CHARGE, Goldenhar spectrum, SALL4 disorder, 22q11.2 deletion and cat eye syndrome.
-N Learning is normal in most. Hearing loss affects about 65%. Kidney failure can occur even with normal-looking kidneys, at any age.
+N Learning is normal in most. Hearing loss affects about 65%. Kidney failure affects about 3 to 4 in 10 of those reported, at any age, even with normal-looking kidneys.
 M Anal and thumb surgery. • Yearly kidney function. • Hearing aids. • Heart care.
 G Autosomal dominant, 1 in 2. About half are new. Variable within families. Deletions of SALL1 give a milder picture.
 P Bowel, kidney and thumb signs may be seen. Test known variants.
@@ -3991,7 +3991,7 @@ H Skin erosions at birth, eye watering, sweating, hearing, breast development, e
 E Hands and feet, lip and palate, fused lids (AEC), lashes, hair, teeth, nails, nipples and scalp erosions.
 I R163 or R27. • Eye surface review. • Dental X-ray. • Kidney scan, hearing test.
 D Hypohidrotic ectodermal dysplasia, Van der Woude syndrome, 7q21 and 10q24 split hand, NECTIN1 cleft with ectodermal dysplasia (recessive), and epidermolysis bullosa.
-N Learning and life span are normal. Corneal scarring progresses and threatens sight in adults. AEC babies can die from skin infection and fluid loss.
+N Learning and life span are normal. Corneal stem cell loss (61% in one series) progresses and threatens sight in adults. Early loss of ovary function in some. AEC babies can die from skin infection and fluid loss.
 M Lubricants, avoid lid friction, corneal service. • Gentle non-stick skin care in AEC. • Cleft, hand, dental, hearing and bladder teams. • Cooling.
 G Autosomal dominant, 1 in 2, variable; EEC penetrance about 90 to 95%. 30 to 50% or more are new. Germline mosaicism is reported.
 P Cleft and split hands can be seen from 14 to 20 weeks.
