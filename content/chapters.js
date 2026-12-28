@@ -2657,7 +2657,7 @@ S Contact, Gene People.
 B Extra teeth occur in about 1 to 4% of people, mostly a single tooth at the front of the upper jaw. Several extra teeth without an obvious cause are uncommon and need a wider look.
 H Number and place, late eruption, previous removals. • Family bowel cancer, polyps, jaw lumps, collarbone or skull problems.
 E Mouth, collarbones, forehead, hair, nose shape, fingers and skin. Jaw or skull lumps (osteomas) and skin cysts suggest familial adenomatous polyposis.
-I Dental panoramic X-ray. • R104 if cleidocranial dysplasia is likely. • R414 or bowel examination if there are polyposis signs. • No gene test for a single extra tooth.
+I Dental panoramic X-ray. • R104 if cleidocranial dysplasia is likely. • R414 if there are several skull or jaw osteomas, or multiple dental abnormalities, in a child or young adult. • No gene test for a single extra tooth.
 D Cleidocranial dysplasia, familial adenomatous polyposis, trichorhinophalangeal syndrome (TRPS1), Nance-Horan syndrome in boys with cataract, oral-facial-digital syndrome, and IL11RA craniosynostosis.
 N Extra teeth can block or crowd others and form cysts. Outlook depends on any syndrome.
 M Watch or remove, by the dental team. • Treat the wider condition.
@@ -2669,7 +2669,7 @@ S British Dental Association patient information, Polyposis UK if relevant.
 B DSPP makes the main non-collagen proteins of dentine. It causes types II and III and dentine dysplasia type II. Type I is part of osteogenesis imperfecta. Isolated disease affects about 1 in 6,000 to 8,000.
 H Tooth colour since eruption, chipping, wear, abscesses. • Fractures, hearing loss, joint laxity, height. • Relatives with crowns or dentures when young.
 E Amber or blue-grey teeth, worn enamel. Sclerae, height, spine, joints and hearing.
-I Dental X-ray: bulb-shaped crowns, short roots and closed pulp chambers. • R102 if bone signs. • DSPP through R27 or R67, depending on the picture. • Hearing test.
+I Dental X-ray: bulb-shaped crowns, short roots and closed pulp chambers. • R102 if bone signs. • DSPP is on the R27 and R67 panels only, so ask the laboratory. Short-read tests can miss it; long reads may be needed. • Hearing test.
 D Osteogenesis imperfecta, amelogenesis imperfecta, tetracycline staining, porphyria, dentine dysplasia type I (SMOC2, VPS4B) and Ehlers-Danlos syndrome.
 N Baby teeth are usually worse than adult teeth. Without care, teeth can wear to the gum. Some DSPP variants add progressive high-frequency deafness. Life span is normal.
 M Full cover of back teeth soon after eruption, in baby and adult teeth. • Good hygiene, fluoride. • Implants after growth. • Avoid bleaching and heavy bite forces.
@@ -2690,7 +2690,7 @@ P Severe hypophosphatasia: under-mineralised bones on scan. Some babies with bow
 S Soft Bones UK.
 
 @klippel-feil-anomaly
-B Neck vertebrae fail to separate at weeks 3 to 8. It affects about 1 in 40,000, and more on scans done for other reasons. GDF6 and GDF3 (dominant) and MEOX1 and RIPPLY2 (recessive) explain a few families.
+B Neck vertebrae fail to separate at weeks 3 to 8. About 1 in 40,000 are known from signs, but about 1 in 320 neck MRI scans show it. GDF6 and GDF3 (dominant) and MEOX1 and RIPPLY2 (recessive) explain a few families.
 H Neck pain, tingling, weakness, headache, hearing, mirror movements. • Alcohol in pregnancy. • Urinary infections.
 E Neck length, hairline, movement (all three signs in under half), high shoulder blade (Sprengel), scoliosis, face, ears, palate, hands and reflexes.
 I Neck X-ray in flexion and extension. • MRI of cord and skull base. • Kidney scan, hearing test and echocardiogram. • R104 if several levels, familial or syndromic.
@@ -2705,7 +2705,7 @@ S Klippel-Feil Syndrome Alliance, Contact.
 B Bone-clearing cells (osteoclasts) are absent or cannot make acid. Severe recessive disease affects about 1 in 250,000 births, and TCIRG1 causes about half. Adult CLCN7 disease (Albers-Schönberg) affects about 1 in 20,000.
 H Infant: poor vision, fits (low calcium), stuffy nose, bruising, infections. • Adult: fractures, jaw infection, back pain, hearing. • Related parents.
 E Head size, eye movements, optic discs, liver and spleen, pallor, facial nerve, teeth and limb shape.
-I X-rays: dense bone, “bone within bone”, sandwich vertebrae. • Blood count, film, calcium, PTH, CK-BB. • R104. • Visual evoked potentials. • MRI of brain. • Blood gas for CA2.
+I X-rays: dense bone, “bone within bone”, sandwich vertebrae. • Blood count, film, calcium, PTH, CK-BB. • R104.4 (urgent panel) if transplant is possible, or R104. • Visual evoked potentials. • MRI of brain. • Blood gas for CA2.
 D Pyknodysostosis (CTSK), sclerosteosis, Camurati-Engelmann disease, osteopoikilosis, melorheostosis, vitamin D excess, fluoride and leukaemia.
 N Severe type: death by 10 without transplant, mostly from marrow failure. Blindness can occur in the first months. OSTM1 and some CLCN7 disease adds fatal brain degeneration. Adult type: 20 to 40% never have symptoms.
 M Severe: urgent referral for transplant, ideally before 3 months to save sight. • Not for OSTM1 or TNFSF11 disease. • Watch for high calcium after transplant. • Adult: expert fracture care, dental hygiene, no jaw surgery unless needed, hearing and vision checks.
@@ -2719,7 +2719,7 @@ H Scan dates and findings, excess fluid, paternal age. • Parents’ height is 
 E Very short limbs with skin folds, trident hands, narrow bell-shaped chest, large head, low nasal bridge and bulging eyes.
 I X-ray: curved “telephone receiver” femurs (type 1), straight femurs with cloverleaf skull (type 2), very flat vertebrae. • R25, or R21 or R309 before birth.
 D Homozygous achondroplasia, achondrogenesis, SADDAN, campomelic dysplasia, osteogenesis imperfecta type II, short rib dysplasias and severe hypophosphatasia.
-N Most die within hours or days from small lungs and brainstem compression. A few have survived for years with ventilation, with profound disability. SADDAN (p.Lys650Met) allows longer survival.
+N Most die within hours or days from small lungs and brainstem compression. Some have survived for years with ventilation, with profound disability. A Japanese survey found 20 people aged 1 to 27. SADDAN (p.Lys650Met) allows longer survival.
 M Shared birth plan centred on comfort. • Avoid caesarean for fetal reasons unless parents choose active care. • Head drainage may be needed for delivery in rare cases. • Bereavement support, photographs and post-mortem X-rays.
 G Autosomal dominant, always new. Recurrence under 1%. Germline mosaicism is theoretically possible, so offer testing in a later pregnancy for reassurance.
 P Femurs are short from 12 to 14 weeks, with small chest and temporal lobe folds. NIPD (R309) is reliable when the scan fits.
@@ -2731,7 +2731,7 @@ H Scan of bowed legs, NIPT or karyotype sex that differs from the genitals, brea
 E Bent shins and thighs with dimples, large head, flat face, small jaw, cleft palate, narrow chest, dislocated hips, talipes and genitals.
 I X-rays: small shoulder blades, 11 ribs, missing pedicles in the chest spine, narrow iliac wings. • Karyotype. • R104 or R21, with array. • R146 if sex differs. • Airway endoscopy.
 D Osteogenesis imperfecta, hypophosphatasia, Stüve-Wiedemann syndrome, Cumming syndrome, diastrophic dysplasia and thanatophoric dysplasia. About 10% have straight limbs.
-N Most die in the first year from soft airways and small lungs. Survivors have normal or mildly reduced learning, scoliosis that worsens, deafness and short stature. About three quarters of 46,XY babies have female or unclear genitals.
+N With bent limbs, about 3 in 10 of published cases lived past 1 year. With straight limbs it was about 9 in 10. Soft airways and small lungs are the main cause of death. Survivors have normal to moderately reduced learning, scoliosis that worsens, deafness and short stature. About three quarters of 46,XY babies have female or unclear genitals.
 M Airway support, often tracheostomy. • Neck spine check before anaesthesia. • Remove dysgenetic gonads in 46,XY, because of tumour risk. • Spine, hip, hearing and cleft care.
 G Autosomal dominant, usually new. Recurrence about 2 to 5%, allowing for mosaicism. Examine and X-ray parents if mild signs. Balanced translocations near SOX9 can be passed on.
 P Bowed femurs and tibias, small chest and sex mismatch at 18 to 20 weeks. Offer testing in later pregnancies.
@@ -2743,7 +2743,7 @@ H Scan findings, fractures, fever, choking, sweating. • Related parents, early
 E Which bones, symmetry, dimples, contractures, tongue without papillae, tears, blue sclerae, skull softness and chest size.
 I Full X-ray survey. • Alkaline phosphatase, calcium, phosphate, vitamin B6. • Parents’ alkaline phosphatase. • R104 or R102.
 D Campomelic and thanatophoric dysplasia, Antley-Bixler syndrome (POR), kyphomelic dysplasia, Schwartz-Jampel syndrome, rickets and pressure in the womb.
-N Stüve-Wiedemann: many die in infancy from fever and aspiration, but survivors improve after 2 with worsening bowing. Severe hypophosphatasia: lethal without enzyme treatment. Isolated mild bowing often straightens.
+N Stüve-Wiedemann: many die in infancy from fever and aspiration, but survivors improve after 2 with worsening bowing. Severe hypophosphatasia: mostly lethal without enzyme treatment (84% alive at 5 years with it, in one study). Isolated mild bowing often straightens.
 M Hypophosphatasia: asfotase alfa as an emergency. • Stüve-Wiedemann: temperature control, tube feeding, eye lubrication, and anaesthetic care for high temperature. • Orthopaedic care after 5.
 G LIFR and severe ALPL: autosomal recessive, 1 in 4. Dominant ALPL disease can cause bowing before birth with good outcome. Osteogenesis imperfecta: by gene.
 P Refer to fetal medicine with skeletal dysplasia expertise. Rapid sequencing (R21) helps, as outlook differs so much.

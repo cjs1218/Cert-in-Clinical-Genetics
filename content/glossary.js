@@ -441,6 +441,19 @@ lip pits; lip pit = small holes in the lower lip, on each side of the middle. Th
 fontanelle; fontanelles = the soft spots between the skull bones of a baby.
 supernumerary teeth = more teeth than normal. They can block the adult teeth.
 parietal foramina = two holes in the bones at the back of the skull.
+osteoma; osteomas = a harmless lump of dense bone, often on the jaw or skull. Several can point to polyposis.
+odontoma; odontomas = a harmless lump made of tooth tissue in the jaw.
+mesiodens = an extra tooth between the two upper front teeth.
+dentine = the hard layer under the enamel that gives a tooth its strength.
+cementum = the thin coat on a tooth root that anchors it to the bone.
+osteoclast; osteoclasts = cells that clear away old bone. They come from blood stem cells.
+sandwich vertebrae = vertebrae that look dense at the top and bottom on X-ray. A sign of osteopetrosis.
+mirror movements = one hand copies what the other hand does, without meaning to.
+Sprengel shoulder; Sprengel = a shoulder blade that sits too high from birth.
+camptodactyly = a finger that is fixed in a bent position.
+acampomelic = having campomelic dysplasia, but with straight limbs.
+pedicle; pedicles = the short bridges of bone at the back of a vertebra. They show as two dots on X-ray.
+trident hand; trident hands = a hand with short fingers that spread in three groups.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

@@ -16474,4 +16474,1110 @@ Contact, Gene People, CCD Smiles, Changing Faces.
 - [Yamada 2026: duplications near MSX2](https://doi.org/10.1155/humu/1258291)
 - [Stojanovic 2026: deep intron variant](https://doi.org/10.1111/cge.70158)
 - [GeneReviews: cleidocranial dysplasia](https://www.ncbi.nlm.nih.gov/books/NBK1513/)
+
+@extra-teeth
+## K
+- One extra tooth at the front of the upper jaw is common. It needs a dentist and not a geneticist.
+- Several extra teeth, or teeth that stay stuck, need a wider look.
+- Two diagnoses must not be missed: <a href="#ref-familial-adenomatous-polyposis">familial adenomatous polyposis</a> (APC) and <a href="#ref-cleidocranial-dysplasia">cleidocranial dysplasia</a> (RUNX2).
+- Dental signs can come years before bowel polyps.
+- Always feel the jaw and skull for bony lumps, and feel the collar bones.
+- R414 lists multiple dental abnormalities in a child or young adult as a reason to test APC.
+## B
+In 1,992 children seen at two Portuguese dental clinics, 1.66% had an extra tooth (2026). Reports elsewhere run from about 1 to 4%. Boys are affected about twice as often in many studies.
+## T
+| Word | Meaning |
+| Supernumerary tooth; hyperdontia | A tooth beyond the normal 20 baby or 32 adult teeth |
+| Mesiodens | Extra tooth between the two upper front teeth |
+| Odontoma | A harmless lump of tooth tissue in the jaw |
+| Impacted | Stuck in the bone |
+| Osteoma | A harmless lump of dense bone |
+### Causes
+| Condition | Gene | Teeth |
+| Isolated | Usually not known | Mostly one, at the front |
+| Cleidocranial dysplasia | RUNX2 | Many, and adult teeth stuck |
+| Familial adenomatous polyposis | APC | A few extra or stuck teeth, odontomas |
+| Trichorhinophalangeal syndrome | TRPS1 | Some have extra teeth |
+| Nance-Horan syndrome | NHS, X-linked | Extra front teeth, screwdriver-shaped teeth |
+| Craniosynostosis with dental anomalies | IL11RA, recessive | Extra teeth, late eruption |
+| Oral-facial-digital type 1 | OFD1, X-linked | Extra or missing teeth, notched tongue |
+### Biology
+Teeth form from a strip of tissue called the dental lamina. It should break up once the normal teeth have formed. If the Wnt growth signal stays on, the strip keeps budding. APC normally turns Wnt off. This is why loss of APC gives extra teeth in both people and mice. RUNX2 helps the strip to clear, and helps bone to dissolve in front of a tooth.
+## H
+- How many extra teeth, where, and who found them?
+- Were any removed? Did the dentist mention an odontoma or a cyst?
+- Baby teeth that never fell out.
+- Bowel cancer, polyps or bowel removal in the family. Ask about age.
+- Desmoid tumours, thyroid cancer, liver tumour in a child.
+- Broken bones, a soft spot that closed late, narrow shoulders.
+- Cataract in boys. Slow hair growth.
+- Did a parent or grandparent have extra teeth too?
+## E
+| Look at | Think of |
+| Jaw and skull: hard lumps | Osteomas of polyposis |
+| Skin: epidermoid cysts, especially on the face or limbs of a child | Polyposis |
+| Collar bones and forehead | Cleidocranial dysplasia |
+| Thin hair, pear-shaped nose, cone-shaped finger joints | Trichorhinophalangeal syndrome |
+| Head shape, both sides of the crown | IL11RA |
+| Tongue notches, extra tissue bands, finger differences | Oral-facial-digital syndrome |
+| Cataract in a boy, long face, prominent ears | Nance-Horan syndrome |
+How to feel for an osteoma: run a fingertip slowly along the lower edge of the jaw, round the angle and over the skull. An osteoma is a smooth, hard, painless bump that does not move.
+## I
+- Panoramic dental X-ray (one wide picture of both jaws). The dentist may add cone beam CT.
+- Ask the dental radiologist about jaw osteomas and dense patches, and not only the teeth.
+- R414: multiple osteomas of the skull and jaw, or multiple dental abnormalities, in a child or young adult. The Directory gives unerupted teeth, extra teeth with cysts, and odontomas as examples.
+- R104 if cleidocranial dysplasia or another bone condition is likely.
+- R100 if there is craniosynostosis.
+- An eye examination can show CHRPE (flat dark patches on the retina), which adds weight to polyposis.
+- No gene test for one extra tooth in a well child.
+## V
+### Isolated extra teeth
+| Study | People | Main result |
+| Portugal, 2026 | 1,992 X-rays | 1.66% had one or more. Of the front ones, 87% were stuck |
+| China, 2025 | 782 patients with 1,093 extra teeth | 64% had only one. 58% of teeth caused a problem. 2.3 boys to each girl |
+The China study included only people with extra teeth and no syndrome, so it cannot say how often a syndrome is the cause.
+### How common are dental signs in polyposis?
+| Study | Jaw bone lumps or dense areas | Dental anomalies |
+| Pooled data, 20 studies and 1,635 people (2016) | 65% | 30% |
+| 38 people and 76 controls (2022) | 75% of adults, 65% of children | 15% of children |
+| 22 children and 46 controls (2018) | More than controls | No clear difference from controls |
+So bone changes are the stronger clue. Dental anomalies on their own are weak evidence. Most of the studies had a moderate risk of bias.
+### Is there a cut-off for the number of teeth?
+A 2026 paper suggests using the number of extra teeth as a first sign of a syndrome. But it is based on a single patient, who had seven extra teeth, an odontoma and no syndrome. Many extra teeth raise suspicion, but do not prove a syndrome.
+## X
+### Worked example: how worried should I be?
+Example figures. APC polyposis affects 1 in 8,300 births.
+- One extra tooth: say 10% of people with polyposis and 1.7% of others have one. The tooth makes polyposis 6 times more likely.
+- New chance: about 6 in 8,300, or 1 in 1,400. No test is needed.
+- Several jaw osteomas: say 40% with polyposis and 0.1% of others. This is 400 times more likely.
+- New chance: 400 in 8,700, or about 1 in 22. Test APC.
+The same person, with a parent who had bowel cancer at 38, needs testing at once.
+### Family risks
+| Setting | Chance for a child |
+| APC polyposis or cleidocranial dysplasia | 1 in 2 |
+| Isolated extra tooth | Raised a little; often skips generations |
+| IL11RA | 1 in 4 for brothers and sisters |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-familial-adenomatous-polyposis">Familial adenomatous polyposis</a> | Osteomas, cysts, bowel history |
+| <a href="#ref-cleidocranial-dysplasia">Cleidocranial dysplasia</a> | Short collar bones, open soft spot |
+| <a href="#ref-tooth-eruption-root-and-early-loss-disorders">Eruption failure</a> | Normal number of teeth, but the back ones do not come through |
+| <a href="#ref-craniosynostosis-syndromes">Craniosynostosis syndromes</a> | Early seam fusion |
+| Pyknodysostosis (CTSK) | Dense bones that break; teeth crowded rather than extra |
+| Cleft of the gum | Extra teeth beside the cleft are common and local |
+## N
+- A single extra tooth can block an adult front tooth, push teeth apart, or form a cyst.
+- About half are found by chance on an X-ray.
+- In polyposis, the teeth are harmless. The bowel risk is not: untreated, nearly all develop bowel cancer.
+- In cleidocranial dysplasia, dental care goes on for years.
+## M
+- The dental team decides to watch or remove. Timing depends on root growth of the next tooth.
+- If polyposis is likely: test before colonoscopy in a child, then follow the polyposis pathway.
+- If RUNX2: plan dental and jaw care in one team from about age 5 to 7.
+- Write to the dentist. They see the family twice a year and may spot the next relative.
+## G
+- “Most extra teeth are a harmless extra. We look for a few conditions in which they are a clue.”
+- Explain why you ask about bowels in a dental referral. It can alarm people if you do not.
+- APC testing in a child is right when it changes care. Agree with parents who will tell the child, and when.
+- About a quarter to a third of people with APC polyposis have no family history. A clear family tree does not rule it out.
+## P
+- Isolated extra teeth have no effect in pregnancy.
+- For APC or RUNX2, talk about prenatal testing and PGT if the variant is known.
+## Q
+? Which two syndromes must you exclude in a person with several extra teeth?
+= APC polyposis and cleidocranial dysplasia.
+? Which sign in the jaw is the stronger clue to polyposis?
+= Osteomas or dense bone, more than the teeth.
+? Which R code covers a child with several odontomas and unerupted teeth?
+= R414.
+? Which signal pathway links APC to extra teeth?
+= Wnt. APC normally turns it off.
+? Does one extra front tooth need a gene test?
+= No.
+## W
+- Extra teeth with jaw or skull lumps: refer to genetics now.
+- Rectal bleeding, anaemia or change in bowel habit: urgent bowel referral.
+- Cataract in a baby boy with odd-shaped front teeth in his mother: think of NHS.
+- Facial swelling or fever: same-day dental care.
+## S
+Polyposis UK, CCD Smiles, Oral Health Foundation.
+## R
+- [Oliveira 2026: extra teeth in 1,992 children](https://doi.org/10.3390/jcm15218488)
+- [Xue 2025: 1,093 extra teeth](https://doi.org/10.1016/j.identj.2025.103951)
+- [Almeida 2016: mouth signs in polyposis](https://doi.org/10.1111/jgh.13149)
+- [Pacheco-Pereira 2022: X-rays in polyposis and controls](https://doi.org/10.1016/j.oooo.2021.09.012)
+- [Septer 2018: children with polyposis](https://doi.org/10.1007/s10689-017-0035-5)
+- [Wang 2011: biology of extra teeth](https://doi.org/10.1002/dvg.20715)
+
+@dentinogenesis-imperfecta
+## K
+- Dentine is the layer under the enamel. If it is weak, the enamel chips off and the tooth wears down.
+- Teeth look amber, brown or blue-grey, and you can almost see through them.
+- First question: is this <a href="#ref-osteogenesis-imperfecta">osteogenesis imperfecta</a> (COL1A1, COL1A2), or teeth only (DSPP)?
+- Ask about fractures, hearing and height every time.
+- DSPP is hard to sequence. A normal short-read test does not rule it out.
+- Early crowns protect the teeth. Refer to children’s dentistry as soon as the first teeth appear.
+## B
+Teeth-only disease affects about 1 in 6,000 to 8,000. Dentine changes also occur in up to about half of people with osteogenesis imperfecta, mostly in the more severe types.
+## T
+| Name | Gene | Picture |
+| Type I | COL1A1, COL1A2 | Part of osteogenesis imperfecta. Baby teeth worse than adult teeth |
+| Type II | DSPP | Teeth only. Both sets affected. Bulb-shaped crowns, pulp fills in |
+| Type III | DSPP | Severe. Large pulp, thin “shell teeth”, early nerve exposure |
+| Dentine dysplasia type II | DSPP | Mild. Baby teeth amber; adult teeth look normal |
+| Dentine dysplasia type I | SMOC2, VPS4B and others | Normal crowns, very short roots, early loss |
+Types II, III and dentine dysplasia type II are now seen as one range of DSPP disease.
+### Biology
+Cells called odontoblasts make dentine. They lay down collagen and then harden it. DSPP is cut into two main proteins. One guides mineral into the collagen. Many disease variants do not just lose function. The altered protein is sticky, gets trapped in the cell and harms it. This is why one changed copy is enough.
+### Why is the test difficult?
+The end of the gene (exon 5) has over 200 repeats of a 9-letter pattern. Short reads cannot be placed in it. Many disease variants are small frameshifts within these repeats. Long-read sequencing can read through them.
+## H
+- What colour were the teeth when they first came through?
+- Chipping, wear, abscesses, crowns or false teeth at a young age.
+- Fractures: how many, and how hard was the fall?
+- Hearing loss, joint laxity, easy bruising, hernias, spinal curve.
+- How tall are the parents?
+- Ask to see family photographs. Look at the teeth of both parents.
+- Medicines: tetracycline before age 8 stains teeth.
+## E
+| Look at | Find |
+| Teeth | Amber or blue-grey, worn flat, enamel chipped at the edges |
+| Light test | Shine a small torch from behind a front tooth. An affected tooth glows |
+| Whites of the eyes | Blue or grey suggests osteogenesis imperfecta |
+| Height and limbs | Short, bowed |
+| Joints and skin | Lax joints, bruises |
+| Spine | Curve |
+| Ears | Ask for a hearing test |
+Check both parents’ mouths. People with crowns may not know that they have the condition.
+## I
+- Dental X-ray: round crowns, a tight neck, short roots, and a pulp space that has filled in.
+- Shell teeth or large pulps suggest the severe end.
+- R102 if there are fractures, blue sclerae, short stature or hearing loss. It is requested after review by a geneticist or the osteogenesis imperfecta service.
+- DSPP is on the panels for R27 and R67. It is not on the R102 or R104 panel. So teeth alone do not fit a test neatly. Discuss with your laboratory.
+- If short-read tests are normal and the family is typical, ask about long-read sequencing of DSPP.
+- Hearing test for everyone. Bone density if osteogenesis imperfecta is likely.
+## V
+### Long reads find what short reads miss
+| Measure | France, 2026 |
+| People studied | 112 (42 first cases and 70 relatives) |
+| Families solved | 41 with a DSPP variant |
+| Where | Mostly frameshifts in exon 5 |
+| New variants | 14 of 22 |
+Long-read sequencing found variants that the standard panel missed. People with the same variant differed, so other factors matter. These were people already seen by dental experts, so the high yield does not apply to every clinic.
+### Does the site in the gene predict severity? (Review, 2026)
+Forty-eight reports with 70 variants were combined.
+| Site | Usual picture |
+| Exon 5 frameshifts (61% of variants) | Milder: dentine dysplasia type II |
+| Early exons: signal section and splice sites | More severe: shell teeth, fast wear |
+| Type II | No clear site |
+Published cases tend to be unusual, and the labels were given by many different teams. Use it as a guide, not as a forecast.
+## X
+### Worked example: could this still be osteogenesis imperfecta?
+Example figures. A girl of 6 has typical teeth, no fractures, white sclerae and normal height.
+- DSPP disease: 1 in 7,000, or about 14 in 100,000.
+- Osteogenesis imperfecta: 1 in 15,000, or about 6.7 in 100,000. Say 40% have the teeth, and 1 in 20 of those have no other sign: 6.7 × 0.4 × 0.05 = 0.13 in 100,000.
+- Chance of DSPP = 14 ÷ (14 + 0.13) = 99%.
+But if she has had three fractures, the balance swings to osteogenesis imperfecta. The history does most of the work.
+### Family risk
+| Setting | Chance |
+| Affected parent, DSPP | 1 in 2 |
+| Affected parent, type I collagen | 1 in 2 |
+| Parents truly unaffected, DSPP | Low; a new variant or mosaicism |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-osteogenesis-imperfecta">Osteogenesis imperfecta</a> | Fractures, blue sclerae, deafness |
+| <a href="#ref-amelogenesis-imperfecta">Amelogenesis imperfecta</a> | Enamel is thin, pitted or soft; the pulp looks normal |
+| Tetracycline staining | Bands that glow under ultraviolet light; no wear |
+| Congenital porphyria | Red-brown teeth, skin blisters |
+| Severe jaundice as a newborn | Green teeth |
+| Hypophosphatasia | Baby teeth fall out early with the root |
+| Rickets linked to phosphate | Abscesses in teeth that look sound |
+A 2026 report links a DSPP splice variant to both dentine and enamel changes. So the line between the two is not always clear.
+## N
+- Without care, teeth can wear down to the gum in childhood.
+- Pulps fill in, so root treatment is hard. Abscesses are common.
+- Adult teeth do better than baby teeth in type I.
+- Some DSPP variants also cause progressive high-pitched hearing loss.
+- Life span is normal in teeth-only disease.
+## M
+| Age | Dental plan |
+| Under 6 | Steel crowns on back baby teeth, white cover on front teeth |
+| 6 to 16 | Cover adult back teeth as they come through; watch the bite height |
+| Adult | Crowns, overdentures; implants after growth stops |
+- Fluoride, low sugar, six-monthly visits.
+- Avoid bleaching and very hard foods.
+- In osteogenesis imperfecta, tell the dentist about bisphosphonates before any extraction.
+## G
+- “The outer shell of the tooth is normal. The layer that holds it up is soft.”
+- Tell parents that it is not caused by sweets or poor brushing. Many have been blamed.
+- Tooth colour affects confidence and bullying. Ask the child directly.
+- Give a letter that supports NHS specialist dental care.
+- Tell adults that each child has a 1 in 2 chance, and that a dentist can look at the first tooth at about 6 months.
+## P
+- Isolated disease has no effect on pregnancy or the baby’s bones.
+- If collagen variants are the cause, plan as for osteogenesis imperfecta.
+- Dental care and local anaesthetic are safe in pregnancy.
+## Q
+? Name the gene for teeth-only dentinogenesis imperfecta.
+= DSPP.
+? Why can a gene panel miss it?
+= The end of the gene is a long repeat that short reads cannot place.
+? Name three questions that point to osteogenesis imperfecta.
+= Fractures, hearing loss, blue sclerae or short stature.
+? What does the X-ray show in type II?
+= Bulb-shaped crowns, short roots and pulps that have filled in.
+? How is it inherited?
+= Autosomal dominant, 1 in 2.
+## W
+- Fractures with little force in a child with these teeth: refer to the osteogenesis imperfecta service.
+- Facial swelling: same-day dental care.
+- Hearing change: test now.
+- Do not start a safeguarding process on fractures alone without looking at the teeth, sclerae and family. But do not skip safeguarding either.
+## S
+Brittle Bone Society, Oral Health Foundation.
+## R
+- [Caravello 2026: long reads in 112 people](https://doi.org/10.1136/jmg-2025-111345)
+- [Boonyakanog 2026: DSPP variants and severity](https://doi.org/10.1016/j.jdsr.2026.01.001)
+- [Zhang 2026: dentine and enamel changes together](https://doi.org/10.1186/s12903-026-07872-z)
+- [GeneReviews: COL1A1 and COL1A2 osteogenesis imperfecta](https://www.ncbi.nlm.nih.gov/books/NBK1295/)
+
+@tooth-eruption-root-and-early-loss-disorders
+## K
+- Ask one question: did the tooth never come through, or did it come and fall out early?
+- Back teeth that stop part way: PTH1R. Braces make it worse.
+- Baby tooth lost before 5 with its whole root: check alkaline phosphatase. Think of hypophosphatasia (ALPL).
+- Gum disease with thick palms and soles: Papillon-Lefèvre syndrome (CTSC).
+- Gum disease with bruised shins: periodontal Ehlers-Danlos syndrome (C1R, C1S).
+- A low alkaline phosphatase is often not flagged by the laboratory. Look for it.
+## B
+| Condition | How common, about |
+| Primary failure of eruption | Up to 6 in 10,000 |
+| Severe hypophosphatasia | 1 in 100,000 to 300,000 births |
+| Mild hypophosphatasia | Much more common, perhaps 1 in several thousand |
+| Papillon-Lefèvre syndrome | 1 to 4 in a million |
+| Periodontal Ehlers-Danlos syndrome | 148 people reported by 2021 |
+## T
+| Gene | Inheritance | How it works |
+| PTH1R | Dominant, loss of function | The receptor that lets bone clear a path for the tooth |
+| ALPL | Recessive or dominant | The enzyme that lets mineral form; the root coat (cementum) is poor |
+| CTSC | Recessive | Switches on enzymes in white cells |
+| C1R, C1S | Dominant, gain of function | Complement is always on and digests collagen |
+| IFIH1, RIGI | Dominant, gain of function | Singleton-Merten syndrome: short roots, aortic calcium, glaucoma |
+### Other PTH1R conditions
+The same receptor causes other bone disease. Strong gain of function causes Jansen dysplasia. Loss of both copies causes Blomstrand dysplasia (lethal) or Eiken syndrome. Dominant changes in one part of the receptor cause short fingers (reported 2026). So take height and look at the hands.
+## H
+- Which tooth went first, at what age, and was the root still there? Ask to see the tooth. Many parents keep them.
+- Failed braces, or an open bite at the back.
+- Foot pain, slow-healing foot fractures, muscle pain, weakness.
+- Seizures as a baby, poor weight gain, head shape.
+- Skin of palms and soles, infections, abscesses.
+- Easy bruising, hoarse voice, patches on the shins.
+- Relatives who lost teeth young, had “rickets”, or had thigh bone cracks.
+## E
+| Look at | Think of |
+| Gap between back teeth when biting | PTH1R |
+| Loose teeth without inflamed gums | Hypophosphatasia |
+| Red, swollen gums with deep pockets | Papillon-Lefèvre, neutropenia |
+| Thin gum with no firm band next to the teeth | Periodontal Ehlers-Danlos |
+| Red, scaly palms and soles | Papillon-Lefèvre |
+| Brown plaques on the shins | Periodontal Ehlers-Danlos |
+| Bowed legs, waddling walk, odd head shape | Hypophosphatasia |
+How to check the gum: normal gum has a firm pink band around each tooth. In periodontal Ehlers-Danlos syndrome this band is missing, and the loose red lining runs right up to the tooth.
+## I
+| Suspect | Test |
+| PTH1R | Dental X-ray; R104 panel includes PTH1R |
+| ALPL | Alkaline phosphatase against age and sex range, on two samples; vitamin B6; calcium, phosphate; R104 |
+| CTSC | R166 |
+| C1R, C1S | R101 |
+| Low neutrophils | Repeated blood counts; immunology |
+Vitamin B6 supplements raise the level. Stop them for at least a week before the test. Low alkaline phosphatase also happens with bone drugs, poor nutrition, low zinc, hypothyroidism and severe illness.
+## V
+### Diagnosing hypophosphatasia in children (expert group, 2024)
+The group reviewed 93 papers. The best supported signs were an ALPL variant, a raised natural substrate (such as vitamin B6) and early loss of baby teeth. Diagnosis needs two major signs, or one major and two minor. Many of the authors have links to the drug maker.
+### Asfotase alfa in severe early disease (2016)
+| Outcome | Treated (37) | Past patients (48) |
+| Alive at 1 year | 95% | 42% |
+| Alive at 5 years | 84% | 27% |
+| Alive after ventilation | 76% | 5% |
+This was not a randomised trial. The comparison group was treated in earlier years. The maker funded it. But the gap is very large.
+### NICE: HST23 (March 2023)
+| Onset | Who can have asfotase alfa |
+| Before birth to 6 months | Recommended |
+| 6 months to 17 years | Only with set levels of mobility loss, fractures or pain, which differ by age |
+Tooth loss alone does not qualify. A newer drug, efzimfotase alfa, is given every two weeks. When checked in December 2026 it was under review in the US, with a decision expected in the first half of 2027. We found no UK approval.
+### PTH1R
+A 2026 review found about 50 variants. In most, the receptor does not work.
+### Papillon-Lefèvre
+One woman of 20 with severe skin disease was clear for 6 years on ustekinumab (2026). This is a single case, and it says little about teeth.
+## X
+### Worked example: risk for a cousin
+Severe hypophosphatasia affects, say, 1 in 300,000. A couple have lost a baby. The mother’s sister asks about her own risk.
+- Population carriers: 2 × √(1/300,000) = 1 in 274.
+- The sister is a carrier: 1 in 2.
+- Her partner: 1 in 274.
+- Risk = 1/2 × 1/274 × 1/4 = 1 in 2,192.
+Offer her carrier testing, as a known variant gives a clear answer. Add one warning: carriers of some ALPL variants have mild disease themselves, so check her alkaline phosphatase too.
+### Recurrence
+| Condition | Chance |
+| PTH1R | 1 in 2; severity varies |
+| Severe ALPL or CTSC | 1 in 4 |
+| Dominant ALPL | 1 in 2 to inherit; many stay well |
+| C1R, C1S | 1 in 2 |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-cleidocranial-dysplasia">Cleidocranial dysplasia</a> | Extra teeth, collar bones |
+| <a href="#ref-osteopetrosis">Osteopetrosis</a> | Dense bone, anaemia |
+| <a href="#ref-severe-congenital-and-cyclic-neutropenia">Neutropenia</a> | Mouth ulcers, fevers |
+| Langerhans cell disease | Punched-out bone holes, rash |
+| Rickets | Alkaline phosphatase is high, not low |
+| Single stuck molar (ankylosis) | One tooth only, often after injury |
+| Leukocyte adhesion deficiency | Late cord loss, very high white count |
+## N
+- PTH1R: the first affected tooth is usually the first molar. Teeth behind it also fail.
+- Mild hypophosphatasia can bring pain, poor-healing fractures and early arthritis in adults.
+- Papillon-Lefèvre: without care, baby teeth go by 5 and adult teeth by the mid teens. Liver abscess can occur.
+- Periodontal Ehlers-Danlos: gum loss starts in the teens. White matter changes are common on scan. Vessel rupture is rare but reported.
+## M
+- PTH1R: tell the orthodontist before treatment. Pulling on one tooth sinks its neighbours. Use build-ups, or implants after growth.
+- ALPL: avoid bisphosphonates and denosumab. Avoid excess vitamin D. See a bone clinic.
+- CTSC: periodontist, antibiotics, planned removal of hopeless baby teeth, retinoids for skin.
+- C1R, C1S: cleaning by a periodontist every 3 to 6 months from childhood.
+## G
+- “This is not due to poor brushing.” Say it early and put it in the letter.
+- In ALPL families, one child can be severe and a parent nearly well.
+- An affected parent who has bone pain may be offered bisphosphonates by mistake. Write to the GP.
+- Test relatives before braces in PTH1R families.
+## P
+- Severe hypophosphatasia: poor bone mineral on scan. Bowed limbs with a normal chest can mean the milder prenatal form.
+- See <a href="#ref-other-bent-bone-disorders">other bent bone disorders</a> before you give an outlook.
+- Periodontal Ehlers-Danlos: tell the obstetric team about fragile tissue.
+## Q
+? A child of 3 loses a front tooth with a full root. Which blood test comes first?
+= Alkaline phosphatase, read against the range for age.
+? Why avoid braces in PTH1R disease?
+= The affected teeth lock to the bone, and their neighbours sink.
+? Which drugs can harm people with hypophosphatasia?
+= Bisphosphonates and denosumab.
+? Gum loss, bruised shins and no firm gum band: which genes?
+= C1R and C1S.
+? Is vitamin B6 high or low in hypophosphatasia?
+= High.
+## W
+- Baby with soft skull, seizures or breathing trouble and low alkaline phosphatase: same-day specialist call. Treat with vitamin B6 as advised.
+- Thigh pain in an adult with low alkaline phosphatase: X-ray the whole femur.
+- Fever with gum abscess and low neutrophils: hospital now.
+## S
+Soft Bones UK, Ehlers-Danlos Support UK, Oral Health Foundation.
+## R
+- [Rush 2024: diagnosis of hypophosphatasia in children](https://doi.org/10.1007/s00198-023-06843-2)
+- [Whyte 2016: asfotase alfa and survival](https://doi.org/10.1210/jc.2015-3462)
+- [NICE HST23: asfotase alfa](https://www.nice.org.uk/guidance/hst23)
+- [Niccolini 2026: PTH1R variants](https://doi.org/10.3390/genes17030279)
+- [Kapferer-Seebacher 2026: periodontal Ehlers-Danlos syndrome](https://doi.org/10.1002/ajmg.c.70043)
+- [Monahan 2026: PTH1R and short fingers](https://doi.org/10.1093/jbmr/zjaf134)
+- [Sengkioun 2026: ustekinumab in one person](https://doi.org/10.1111/pde.70351)
+
+@klippel-feil-anomaly
+## K
+- Two or more neck bones are joined from before birth.
+- It is a sign and not a diagnosis. Look for what goes with it.
+- Many people have one joined level and no symptoms. It is found on a scan done for something else.
+- Danger comes from fusion near the skull, from an unstable gap, and from anaesthesia.
+- Test hearing and scan the kidneys in every new case.
+- Single-gene causes explain few cases. Test when it runs in families, affects many levels or comes with other signs.
+## B
+The old figure is 1 in 40,000. In 40,450 neck MRI scans in Turkey (2024), 125 people (0.31%) had it. That is about 1 in 320.
+## T
+### Samartzis types
+| Type | Meaning | Share of 718 people in China (2022) |
+| I | One joined level | 86.5% |
+| II | Several joined levels with normal ones between | 6.7% |
+| III | Several joined levels in a row | 6.8% |
+C2-C3 is the most common level.
+### Genes
+| Gene | Inheritance | Clue |
+| GDF6 | Dominant, often skips | Mirror movements, joined wrist or ankle bones |
+| GDF3 | Dominant, often skips | Eye signs in some |
+| MEOX1 | Recessive | Whole neck joined, high shoulder blades |
+| RIPPLY2 | Recessive | Neck instability and cord pressure |
+| MYO18B | Recessive | Muscle weakness, unusual face, short stature |
+| PAX1 | Recessive | Ears, thymus and immune problems |
+| PUF60 | New, dominant | Short stature, heart, eyes, usually delay |
+### Biology
+Blocks of tissue (somites) form in pairs along the embryo in weeks 3 to 8. Each block splits, and halves join to make a vertebra. If the split fails in the neck, bones stay joined. <a href="#ref-spondylocostal-dysostosis">Spondylocostal dysostosis</a> is a related failure further down the spine.
+## H
+- Neck pain, stiffness, headache.
+- Tingling, weak hands, clumsy walk, bladder change. Ask about falls.
+- Hearing, speech, swallowing, snoring.
+- Mirror movements: does one hand copy the other when writing?
+- Kidney infections. Heart murmur.
+- Alcohol and diabetes in the pregnancy.
+- Any difficult anaesthetic.
+- Periods and fertility in women (see MURCS below).
+## E
+| Look at | Find |
+| Classic three signs | Short neck, low hairline, stiff neck. Fewer than half have all three |
+| Shoulders | High, small shoulder blade (Sprengel) |
+| Spine | Scoliosis |
+| Face and ears | Uneven face, ear tags |
+| Eyes | Does one eye fail to turn out and pull in? (Duane) |
+| Hands | Thumbs, joined bones |
+| Nerves | Brisk reflexes, weak grip |
+How to test for mirror movements: ask the person to touch each finger to the thumb with one hand. Watch the other hand. It copies without being asked.
+Neck movement: ask for ear to shoulder, then chin to shoulder. Side bend is lost first. Do not push the neck.
+## I
+- Neck X-rays, with bending views only when a spinal surgeon agrees that it is safe.
+- MRI of the neck and skull base. Whole spine if there is scoliosis, a high fusion or several levels.
+- Kidney scan, hearing test, echocardiogram.
+- R104 if familial, several levels, or other bone signs. The panel includes GDF6, MEOX1, RIPPLY2, MYO18B and PUF60. It does not include GDF3 or PAX1.
+- R27 if there are several birth differences or delay.
+- Array for 22q11.2 deletion or other copy changes.
+## V
+### What else is found?
+| Study | Result |
+| 40,450 scans, Turkey (2024) | 85% had one joined level; 27% had neck scoliosis. Extra anomalies went with scoliosis, high fusion and fused segments in a row |
+| 95 children at an ear, nose and throat clinic, US (2018) | 52% conductive hearing loss, 40% nerve hearing loss, 39% swallowing problems |
+| 23 young men, Turkey (2006) | 9 had hearing loss, 5 a heart problem, 1 a missing kidney |
+| 93 adults, US (2025) | 29% scoliosis; 26% had spine surgery |
+| 718 people at a spine unit, China (2022) | 18.5% had surgery. Instability doubled the odds |
+The figures differ because the clinics differ. An ear clinic sees deaf children. A spine unit sees people in pain. A person found by chance has a lower risk than any of these.
+### Genes in the high-risk type
+Twenty-one people had the skull joined to C1 and also C2 joined to C3 (“sandwich fusion”). This leaves all movement at C1-C2, which can slip. Exome testing found two new FGFR2 variants and four in PAX1 or MYO18B (2024). These are candidates and not proven causes. Do not report them to families as an answer.
+### Airway
+In the US series, 5 of 12 children with a graded view had a difficult view of the voice box.
+## X
+### Worked example: why the numbers differ
+Signs suggest 1 in 40,000. Scans suggest 1 in 320.
+- 40,000 ÷ 320 = 125.
+- So for each person known by signs, over 100 have a silent joined level.
+- If serious nerve injury affects 5% of people known by signs, the figure for all people with a joined level is far lower.
+Tell this to someone whose fusion was found by chance.
+### Recurrence
+| Setting | Chance |
+| Isolated, parents’ neck normal | About 1% or less |
+| GDF6 or GDF3 variant | 1 in 2 to inherit; fewer have signs |
+| Recessive gene | 1 in 4 |
+| Part of a syndrome | Follow the syndrome |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-hemifacial-microsomia-goldenhar">Goldenhar spectrum</a> | Small ear, uneven face, eye cyst |
+| Wildervanck syndrome | Deafness and Duane eye movement, mostly girls |
+| <a href="#ref-mrkh-and-murcs-association">MURCS association</a> | Absent womb, kidney differences |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Heart, palate, low calcium |
+| <a href="#ref-noonan-syndrome">Noonan syndrome</a> | Webbed neck with normal bones |
+| <a href="#ref-turner-syndrome">Turner syndrome</a> | Webbed neck, short girl |
+| Fibrodysplasia ossificans progressiva | Short, bent big toes. No biopsy or injections |
+| <a href="#ref-multiple-synostoses-and-nog-disorders">NOG disorders</a> | Stiff finger joints, deafness |
+| <a href="#ref-fetal-alcohol-spectrum-disorder">Fetal alcohol spectrum disorder</a> | Growth, face, behaviour |
+| Juvenile arthritis | Neck bones join later in childhood |
+## N
+- One low joined level: usually a normal life.
+- Discs next to a joined block wear out early. Pain often starts in the 30s to 50s.
+- Highest risk: skull to C1 fusion, two blocks with one free joint between, or an unstable C1-C2.
+- Scoliosis can worsen in growth.
+## M
+| Need | Action |
+| Sport | Decide by the scan. High or unstable fusion: no contact sport, diving, trampolining or gymnastics |
+| Anaesthetic | Alert card; plan video or fibre-optic intubation |
+| Hearing | Test at diagnosis, then through childhood |
+| Kidneys | One scan; follow up if not normal |
+| Spine | Yearly in growth; surgeon if symptoms or instability |
+| Neck treatment | No manipulation of the neck |
+## G
+- “The bones did not separate in the first weeks. Nothing you did caused it.” Check for alcohol first, and gently.
+- Do not over-medicalise a chance finding.
+- Offer parents a neck examination, and X-ray only if it will change advice.
+- If a variant of uncertain meaning is found in GDF6, remember that well relatives may carry it.
+## P
+- Affected women: anaesthetic review by mid-pregnancy. Both airway and spinal routes can be hard.
+- Prenatal scans rarely show it, unless there are other signs.
+## Q
+? Name the three classic signs.
+= Short neck, low hairline and a stiff neck.
+? Which two organs do you test in every new case?
+= Ears and kidneys. Many add the heart.
+? What makes a “sandwich fusion” risky?
+= All movement falls on C1-C2, which can slip.
+? Which gene goes with mirror movements?
+= GDF6.
+? What must you check in the feet of a child with a stiff neck?
+= The big toes, for fibrodysplasia ossificans progressiva.
+## W
+- New weakness, unsteady walk, electric shocks down the spine, or bladder change: emergency MRI.
+- Any neck injury: treat as unstable until scanned.
+- Short big toes with a stiff neck: no biopsy and no injections into muscle.
+- Surgery planned: call the anaesthetist early.
+## S
+Klippel-Feil Syndrome Alliance, Contact, Scoliosis Support and Research.
+## R
+- [Ekin 2024: 40,450 neck scans](https://doi.org/10.1007/s00586-024-08281-y)
+- [Kenna 2018: ears, nose and throat in 95 children](https://doi.org/10.1001/jamaoto.2017.2917)
+- [Ding 2022: surgery in 718 people](https://doi.org/10.3389/fsurg.2022.885989)
+- [Santangelo 2025: 93 adults](https://doi.org/10.1007/s43390-025-01072-5)
+- [Xu 2024: sandwich fusion genes](https://doi.org/10.1186/s13023-024-03134-9)
+- [Tassabehji 2008: GDF6](https://doi.org/10.1002/humu.20741)
+- [Bach 2024: PUF60](https://doi.org/10.1002/ajmg.a.63550)
+
+@osteopetrosis
+## K
+- Bone is not cleared away, so it becomes dense, brittle and crowds out the marrow and nerves.
+- Severe infant form: recessive, an emergency. Sight can go in weeks to months.
+- Adult form (CLCN7): dominant, with fractures and jaw infection.
+- Low calcium with fits in a newborn can be the first sign.
+- Use R104.4 for a baby. It is the urgent small panel, and the Directory names stem cell transplant as the reason.
+- Know which genes a transplant does not fix: OSTM1 and TNFSF11, and brain disease from some CLCN7 variants.
+## B
+| Form | How common, about |
+| Recessive, severe | 1 in 250,000 births |
+| Dominant (CLCN7) | 1 in 20,000 |
+## T
+| Gene | Inheritance | What to know |
+| TCIRG1 | Recessive | About half of severe disease. Transplant works |
+| CLCN7 | Recessive or dominant | Severe, middle and adult forms. Brain disease in some severe cases |
+| OSTM1 | Recessive | Always with fatal brain disease |
+| SNX10 | Recessive | Severe or middle form; transplant works |
+| TNFRSF11A (RANK) | Recessive | Few osteoclasts, low antibodies; transplant works |
+| TNFSF11 (RANKL) | Recessive | The fault is not in blood cells; transplant does not work |
+| CA2 | Recessive | Kidney tubular acidosis, brain calcium, milder bones |
+| FERMT3 | Recessive | Bleeding and infections |
+| IKBKG | X-linked | Skin, immune problems, swelling of limbs |
+| TRAF6 | Recessive | New in 2026: infections, skin signs, dense bones |
+### Biology
+Osteoclasts are large cells that come from blood stem cells. They seal onto bone, pump acid and dissolve it. TCIRG1 is part of the acid pump. CLCN7 and OSTM1 let chloride follow. RANKL, made by bone and immune cells, tells osteoclasts to form. This explains the transplant rule. New blood cells replace faulty osteoclasts, but not a missing RANKL signal.
+## H
+- Baby: poor eye contact, wobbling eyes, blocked nose, fits, pallor, bruising, infections, poor growth.
+- Are the parents related? Have any babies died?
+- Child or adult: number of fractures, slow healing, hip or back pain.
+- Tooth abscess or jaw infection that does not heal.
+- Vision, hearing and facial weakness.
+- Adults with “dense bones” found by chance.
+## E
+| Look at | Find |
+| Eyes | Does the baby fix and follow? Nystagmus, pale optic discs |
+| Head | Large, bulging; soft spot |
+| Belly | Large liver and spleen (blood is made there instead) |
+| Skin | Pale, bruised |
+| Mouth | Late or damaged teeth, gum pus |
+| Face | One-sided weakness |
+| Limbs | Fractures, bowing |
+## I
+- X-ray first. It makes the diagnosis: evenly dense bone, “bone within bone”, sandwich vertebrae (dense top and bottom), flask-shaped femurs.
+- Blood count and film, calcium, phosphate, PTH, vitamin D, liver enzymes. CK-BB is often raised.
+- Vision: electrical tests (VEP and ERG) at once in a baby.
+- MRI of the brain. EEG if fits or poor contact.
+- Blood gas and urine pH for CA2.
+- R104.4 (18 genes) if transplant is possible. Phone the laboratory.
+- R104 for older children and adults.
+- TRAF6 is not yet on any Directory panel that we checked (December 2026). If tests are normal and there are bad infections, ask the laboratory and an immunologist about research testing.
+## V
+### Care advice for the non-infant form (2017)
+| Topic | Expert view |
+| Diagnosis | X-ray is enough; gene test adds information on risks |
+| High-dose calcitriol | Do not use |
+| Follow-up | Minerals, blood count, nerves of the head, teeth |
+| Drug treatment | None works; treat problems as they come |
+### Dominant CLCN7 disease (2007)
+Eleven families were studied. Of 94 people with the variant, 62 (66%) had X-ray or blood signs, and 32 (34%) did not.
+| Problem | Affected people | Relatives without the variant |
+| Fracture | 84% | 36% |
+| Bone infection | 16% | 0.9% |
+| Sight loss | 19% | Not given |
+| Marrow failure | 3% | Not given |
+Carriers with normal X-rays had no extra problems. The families came through a specialist centre, so mild families may be missing.
+### Transplant
+- Pakistan, 2026: 10 children with a full match, average age 16 months. Eight survived.
+- Turkey, 2026: 17 children at one centre. Rickets was present in 13 (76%). Of 11 of these who had a transplant, 4 died early. High calcium followed in about a third.
+These are small groups from single centres. UK transplant units have their own results, so ask them.
+### New in 2026
+- TRAF6: three families. A transplant corrected bone and immune disease.
+- Trial measures for the dominant form were agreed by experts. The paper states that no treatment is approved for it. This prepares for trials and does not mean that a drug works.
+## X
+### Worked example: a normal X-ray
+A man of 25 has a mother with dominant CLCN7 disease. His X-rays are normal. Penetrance is 66%.
+- Has the variant, no signs: 1/2 × 0.34 = 0.17.
+- Does not have it: 1/2 = 0.5.
+- Chance that he carries it = 0.17 ÷ 0.67 = 25%.
+- Chance that his child is affected = 0.25 × 1/2 × 0.66 = 8%.
+A gene test settles it.
+### Recurrence
+| Form | Chance |
+| Severe recessive | 1 in 4 |
+| Dominant CLCN7 | 1 in 2 to inherit; about a third to have signs |
+| Middle form, CLCN7 | Recessive in about 40%, dominant in about 60%. Test before you counsel |
+## D
+| Condition | Tells it apart |
+| Pyknodysostosis (CTSK) | Short, open soft spot, short fingertips that dissolve |
+| Newborn normal bones | Can look dense for some weeks |
+| Camurati-Engelmann disease (TGFB1) | Thick shafts only, leg pain, waddle |
+| Sclerosteosis (SOST) | Tall, large jaw, joined fingers |
+| High bone mass (LRP5) | Dense bones that do not break |
+| Melorheostosis | One limb, “dripping candle wax” |
+| Too much vitamin D, fluoride, or lead | History and blood test |
+| Leukaemia | Blood film |
+| <a href="#ref-severe-combined-immunodeficiency">Severe immune deficiency</a> | Infections without dense bones |
+## N
+- Severe form without transplant: most die in the first years, and few pass 10.
+- Lost sight rarely returns after transplant.
+- Dominant form: life span is usually normal. Problems build with age.
+- Fractures heal slowly. Hip replacement is technically hard.
+## M
+| Form | Plan |
+| Severe | Call a transplant centre the same day. Earlier is better for sight; GeneReviews advises transplant before 10 months for TCIRG1. Correct calcium. Treat infection |
+| Bridge | Interferon gamma has been used, mainly in the US |
+| After transplant | Watch calcium for months: new osteoclasts release it |
+| Dominant | Expert fracture surgeon; dental check every 6 months; eye, hearing and blood count each year |
+- Vitamin D and calcium need care. Rickets can exist beside dense bone.
+- Avoid jaw surgery unless there is no choice.
+- Avoid bisphosphonates and denosumab.
+## G
+- “Bone is always being cleared and rebuilt. Here the clearing crew is missing.”
+- Speed matters. Offer the test before the full clinic visit.
+- Test brothers and sisters as possible donors, and check that they are not affected.
+- In dominant families, a relative with no signs can still have a child with signs.
+- Do not assume that an infant with dense bones has the recessive form. The dominant form can show early.
+## P
+- Known variants: CVS, amniocentesis or PGT. This also lets the transplant team prepare.
+- Scans and X-rays do not exclude it.
+- Affected mother: check pelvis, blood count and spine; caesarean and spinal block can be difficult.
+## Q
+? Why does a transplant treat TCIRG1 disease?
+= Osteoclasts come from blood stem cells.
+? Which two genes should make you pause before transplant?
+= OSTM1 and TNFSF11.
+? What is the urgent R code test?
+= R104.4.
+? Name the X-ray sign in the spine.
+= Sandwich vertebrae.
+? What blood risk follows a transplant?
+= High calcium.
+## W
+- Newborn with low calcium that comes back, or fits, and dense bones: same-day call.
+- Baby who does not fix and follow: urgent eye review.
+- Jaw pain or pus: hospital dental team, not a simple extraction.
+- Fracture in a known case: tell the surgeon before theatre.
+## S
+Osteopetrosis Support Trust, Anthony Nolan, Contact.
+## R
+- [Wu 2017: expert care advice](https://doi.org/10.1210/jc.2017-01127)
+- [Waguespack 2007: 94 people with CLCN7 variants](https://doi.org/10.1210/jc.2006-1986)
+- [Gök 2026: rickets and calcium in 17 children](https://doi.org/10.3389/fendo.2026.1854949)
+- [Khan 2026: transplant in 10 children](https://doi.org/10.1016/j.jtct.2026.04.046)
+- [Hao 2026: TRAF6](https://doi.org/10.1038/s41588-026-02833-2)
+- [Polgreen 2026: trial measures](https://doi.org/10.1093/jbmr/zjag162)
+- [GeneReviews: CLCN7 osteopetrosis](https://www.ncbi.nlm.nih.gov/books/NBK1127/)
+
+@thanatophoric-dysplasia
+## K
+- FGFR3 at 4p16, switched on very strongly. The severe end of the <a href="#ref-achondroplasia">achondroplasia</a> family.
+- Very short limbs, narrow chest, large head. Most die in hours to days from small lungs.
+- Type 1: curved femurs. Type 2: straight femurs and cloverleaf skull.
+- Almost always a new variant. Recurrence is under 1%.
+- R309 can confirm it from the mother’s blood.
+- It is no longer right to say “always fatal”. With ventilation some live for years, with severe disability. Tell parents both facts.
+## B
+About 1 in 20,000 to 50,000 births. It is one of the most common lethal bone conditions found on scan.
+## T
+| Feature | Type 1 | Type 2 |
+| Femurs | Curved, like an old telephone receiver | Straighter and a little longer |
+| Skull | Cloverleaf in a few | Cloverleaf in nearly all |
+| Variant | Several: p.Arg248Cys is most common, then p.Tyr373Cys, and loss of the stop signal | p.Lys650Glu only |
+### Same gene, same letter, different result
+| Change at Lys650 | Condition |
+| Glu | Thanatophoric type 2 |
+| Met | SADDAN: severe achondroplasia with delay and dark thick skin |
+| Asn or Gln | <a href="#ref-hypochondroplasia">Hypochondroplasia</a> |
+This is a favourite exam point.
+### Biology
+FGFR3 is a brake on bone growth. Several type 1 variants add an extra cysteine. Two receptors then lock together without a signal, and the brake stays on. The same variants are found in the skin in harmless moles and seborrhoeic keratoses. In sperm-forming cells they help the cell to multiply, so the risk rises with the father’s age (see <a href="#ref-apert-syndrome">Apert syndrome</a>).
+## H
+- When did the femurs become short? Before 20 weeks points to a severe type.
+- Fluid around the baby, and the mother’s size.
+- Heights of both parents. Two parents with achondroplasia raise the question of two copies.
+- Father’s age.
+- Is there an earlier baby with a similar picture? If so, think of a recessive condition.
+- What do the parents already know, and what do they hope for?
+## E
+| Look at | Find |
+| Limbs | Very short, with rings of loose skin |
+| Hands | Short fingers spread like a trident |
+| Chest | Narrow and bell-shaped; belly looks large |
+| Head | Large, bulging brow, low nose bridge, prominent eyes |
+| Skull | Three lobes in type 2 |
+| Tone | Low |
+If the baby has died, take photographs, full X-rays and a DNA sample. Ask for consent with care.
+## I
+- X-ray: very flat vertebrae with an H or U shape on the front view, short ribs, square small pelvis, curved femurs.
+- Scan: long bones below the 3rd centile from early in pregnancy, small chest, and folds in the lower temporal lobe.
+### R309 before birth
+The Directory asks for all three:
+- all long bones below the 3rd centile from early pregnancy
+- a small chest with short ribs
+- one or more of: bowed femurs, bulging brow, cloverleaf skull or short fingers.
+Testing can be done after 8 weeks, once dates are confirmed by scan.
+| Code | Use |
+| R309 | Mother’s blood; fits the scan pattern |
+| R25 | FGFR3 gene, with clear features |
+| R21 | Pattern does not fit, or R309 is normal |
+| R104 | After birth, if not typical |
+## V
+### Long-term survival: Japan (2022)
+Doctors in 147 children’s departments were asked. Twenty people over 1 year old took part.
+| Measure | Result |
+| Age range | 1.2 to 27.8 years |
+| Ventilation | All |
+| Development | At most like a child of 2 |
+| Living at home | 9 of 20 |
+| Fed only by mouth | 4 of 20 |
+| Skin | Dark thick folds and keratoses were common |
+This counts only survivors, in a country where active care is offered more often. It does not tell us how many babies would survive.
+### Is “lethal” the right word? (US, 2020)
+One boy was alive at 9. His parents valued his life. The authors suggest that teams should avoid the label. This is one family, and two authors have links to drug makers in this field.
+### Vosoritide in one child (Austria, 2025)
+| Measure over 28 months | Change |
+| Growth | 1.6 cm a year at first; 2.0 cm a year faster by the end |
+| Lung capacity | 65% higher |
+| Narrow skull opening | Still severe, no worse |
+She was 9 and already a long-term survivor. One case has no comparison, and lungs grow with age. It is not an approved use.
+### Testing the mother’s blood
+In a 2018 study, a sequencing test found all six affected pregnancies and gave no false alarm in 15 others.
+## X
+### Worked example: how sure is “100%”?
+Six out of six is 100%. But with six cases, the true figure could be as low as 54% (95% range 54 to 100%). Specificity from 15 controls ranges from 78 to 100%. Small studies cannot prove a perfect test. UK laboratories hold far more data.
+### Worked example: a normal R309
+The scan makes you 70% sure. Say the test finds 98%.
+- Has it, normal test: 0.7 × 0.02 = 0.014.
+- Another cause: 0.3.
+- Chance after the test = 0.014 ÷ 0.314 = 4.5%.
+So a normal result means that you should look for another cause, which may be recessive.
+### Recurrence
+| Setting | Chance |
+| New FGFR3 variant | Under 1% |
+| Two parents with achondroplasia | 1 in 4 for two copies, which looks similar |
+| It was a recessive lookalike | 1 in 4 |
+## D
+| Condition | Tells it apart |
+| Two copies of the <a href="#ref-achondroplasia">achondroplasia</a> variant | Both parents affected |
+| Achondrogenesis | Poor mineral in spine, very short |
+| <a href="#ref-campomelic-dysplasia">Campomelic dysplasia</a> | Bent shins, small shoulder blades, sex differs |
+| <a href="#ref-osteogenesis-imperfecta">Osteogenesis imperfecta type II</a> | Fractures, beaded ribs, soft skull |
+| Severe hypophosphatasia | Bones hardly seen |
+| Short rib dysplasias | Extra fingers, normal vertebrae |
+| Cartilage-hair hypoplasia (RMRP) | Has looked like recurrent thanatophoric dysplasia before birth; recessive |
+| <a href="#ref-pfeiffer-syndrome">Pfeiffer syndrome</a> | Cloverleaf skull with broad thumbs |
+## N
+- Without breathing support, nearly all die soon after birth.
+- With tracheostomy and ventilation, survival for years is possible.
+- Survivors have very short stature, severe delay, fits, narrow skull base and hearing loss.
+## M
+- Offer a joint meeting: fetal medicine, neonatology, genetics and palliative care.
+- Set out all choices: ending the pregnancy, comfort care, or a trial of active care. Do not press.
+- Comfort care: warm, held, pain free, with family.
+- If active care is chosen: breathing support, brain and skull base scan, fits, hearing, and a plan for review.
+- After death: bereavement midwife, X-rays, DNA stored, follow-up visit.
+## G
+- “This is a chance change in one egg or sperm. Neither of you carries it.”
+- Give the recurrence figure early. It is often the first question.
+- A small chance of mosaicism remains. Offer an early scan and R309 or CVS next time.
+- Use the baby’s name.
+- Avoid “incompatible with life”. Say what you expect, and what you do not know.
+## P
+- Extra fluid can bring early labour. The large head and stiff neck can block birth.
+- Avoid caesarean for the baby’s sake, unless parents choose active care.
+- Next pregnancy: scan at 12 to 14 and 16 to 18 weeks.
+## Q
+? Which variant causes all type 2 disease?
+= p.Lys650Glu.
+? What do Lys650Met and Lys650Asn cause?
+= SADDAN and hypochondroplasia.
+? What is the recurrence risk?
+= Under 1%.
+? Why does the father’s age matter?
+= The variant helps sperm-forming cells to multiply.
+? A second affected pregnancy is found. What should you ask?
+= Was the first diagnosis proven? Think of mosaicism or a recessive lookalike.
+## W
+- Fluid build-up with breathlessness in the mother: same-day fetal medicine review.
+- Second affected pregnancy with no FGFR3 result: exome testing.
+- Survivor with new weakness or pauses in breathing: urgent scan of the skull base.
+## S
+Antenatal Results and Choices, Child Bereavement UK, Sands, Together for Short Lives.
+## R
+- [Ushioda 2022: survivors in Japan](https://doi.org/10.1111/ped.15007)
+- [Carroll 2020: is it always lethal?](https://doi.org/10.1089/pmr.2020.0016)
+- [Montero-Lopez 2025: vosoritide in one child](https://doi.org/10.1159/000548836)
+- [Ren 2018: test on the mother’s blood](https://doi.org/10.1002/pd.5334)
+- [Hall 2021: a recessive lookalike](https://doi.org/10.1016/j.ejmg.2021.104162)
+- [GeneReviews: thanatophoric dysplasia, updated 2026](https://www.ncbi.nlm.nih.gov/books/NBK1366/)
+
+@campomelic-dysplasia
+## K
+- SOX9 at 17q24. One copy is lost or altered.
+- “Campomelic” means bent limb. Bent shins and thighs with skin dimples.
+- SOX9 builds cartilage and testes. So look at the airway and the genitals.
+- A 46,XY baby can look like a girl. Always check chromosomes.
+- Straight limbs do not exclude it (acampomelic form).
+- The outlook depends on the type of variant. New data show much better survival in some groups.
+## B
+About 1 in 40,000 to 80,000 births, and perhaps rarer. Good counts are lacking.
+## T
+| Change | Usual picture |
+| Truncating variant or deletion of SOX9 | Severe |
+| Missense in the DNA-binding part | Range; more with straight limbs |
+| Break or deletion upstream, under about 1 Mb | Milder, often straight limbs |
+| Far upstream (over 1 Mb) | Isolated <a href="#ref-robin-sequence">Robin sequence</a> |
+| Deletion of a testis switch (about 600 kb upstream) | 46,XY sex difference with normal bones |
+| Extra copy of the testis switch | 46,XX with testes |
+This gene is the best example of how distant switches cause disease.
+### Biology
+SOX9 turns on collagen II and other cartilage genes. Soft cartilage in the windpipe collapses. Long bones bend early, before they harden. In the testis, SRY turns on SOX9, and SOX9 does the rest. With half the dose, testes often do not form.
+### A variant outside the coding part
+One patient had a change just before the gene starts (c.-185G>A). It made a false start signal, so less SOX9 was made. The picture was mild. An exome report may not mention this region.
+## H
+- Scan: which bones are bent, which way, and was the chest small?
+- Does the sex on NIPT or chromosomes match the scan?
+- Breathing at birth, noisy breathing, feeding.
+- Parents: short stature, bent legs, cleft palate, hip dislocation, scoliosis.
+- Miscarriages, which could suggest a translocation.
+## E
+| Look at | Find |
+| Shins and thighs | Bent forward, with a dimple over the shin |
+| Face | Flat, small jaw, low-set ears, long groove above the lip |
+| Mouth | Cleft palate |
+| Chest | Narrow, bell-shaped; noisy or hard breathing |
+| Hips and feet | Dislocated hips, club feet |
+| Genitals | Female or unclear in 46,XY |
+| Head | Large |
+How to look for shin dimples: bend the knee and look along the front of the shin from the side. The dimple sits at the top of the curve.
+## I
+- Full X-ray survey. Key signs: small shoulder blades, 11 pairs of ribs, pale pedicles in the chest spine, narrow upright iliac wings, bent femurs and tibias.
+- Chromosomes in every case. This finds sex and translocations.
+- Array for deletions, including those upstream. Tell the laboratory to look near SOX9.
+- R21 before birth. R104 after birth. R146 if the genitals do not fit the chromosomes.
+- If coding tests are normal, ask for genome testing with the region before SOX9.
+- Airway examination, neck spine X-ray, hearing, kidney and heart scans.
+## V
+### Survival by type of change (review, 2026)
+| Group, with a genetic diagnosis | Alive past 1 year, about |
+| Straight limbs (acampomelic) | 9 in 10 |
+| Bent limbs, all | 3 in 10 |
+| Bent limbs: truncating, splice or deletion | 2 in 10 or fewer |
+| Bent limbs: missense | 4 in 10 |
+| Bent limbs: chromosome 17 rearrangement | 8 in 10 |
+This is a review of published cases. Survivors and unusual cases are more likely to be published, and some babies were given comfort care only. So real figures may be lower. But the difference between groups is useful.
+### Airway care (US, 2024)
+Six people had a tracheostomy or ventilator. Average age was 19 at last review. Four had airway surgery and no longer need the tracheostomy. One still needs a ventilator, because of severe scoliosis. The others are off the ventilator. They are a chosen group from one expert centre.
+### Survivors (2002)
+This is the best known account of people who lived. PubMed has no summary of it, so read the full paper. The usual problems in survivors are scoliosis that worsens, chest infections, short stature, dislocated hips and hearing loss. Learning ranges from normal to moderate difficulty.
+### A mild family with a translocation (2005)
+Five generations carried a balanced 13;17 translocation. The break lay about 930 kb before SOX9. They had Robin sequence, small shoulder blades and missing ribs. So a “mild” parent can carry the cause.
+## X
+### Worked example: a baby who looks like a girl
+Example figures. Half of affected babies are 46,XY. Say two thirds of these look female.
+- 46,XY and looks female: 0.5 × 0.67 = 0.33.
+- 46,XX and looks female: 0.5.
+- Chance that this baby is 46,XY = 0.33 ÷ 0.83 = 40%.
+So looks are not enough. Check chromosomes in every baby.
+### Recurrence
+| Setting | Chance |
+| New variant, parents well | About 2 to 5%, because mosaicism is reported |
+| Affected parent | 1 in 2 |
+| Parent with a translocation near SOX9 | Up to 1 in 2 for an unbalanced or affected result; get expert advice |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-other-bent-bone-disorders">Stüve-Wiedemann syndrome</a> | Bent fingers, fevers, normal shoulder blades |
+| <a href="#ref-osteogenesis-imperfecta">Osteogenesis imperfecta</a> | Fractures, soft skull |
+| Hypophosphatasia | Poor mineral, low alkaline phosphatase |
+| <a href="#ref-thanatophoric-dysplasia">Thanatophoric dysplasia</a> | Very short limbs, flat vertebrae |
+| Diastrophic dysplasia | Hitchhiker thumb, ear swelling |
+| <a href="#ref-robin-sequence">Isolated Robin sequence</a> | Normal X-rays |
+| <a href="#ref-gonadal-dysgenesis">46,XY gonadal dysgenesis</a> | Normal bones |
+## N
+- Main cause of early death: soft windpipe and small lungs.
+- Survivors: scoliosis that worsens, unstable neck, hearing loss, short stature, dental crowding.
+- Tumour risk in poorly formed gonads with a Y chromosome. A person with tumours in both gonads was reported in 2025.
+- Puberty may not start. One 46,XY survivor also lacked the brain hormone signal (2025).
+## M
+| Problem | Action |
+| Breathing | Airway team at birth; tracheostomy may be needed for years |
+| Neck | X-ray or MRI before any anaesthetic |
+| Gonads in 46,XY | Discuss early removal with the specialist team. GeneReviews advises removal |
+| Spine | Check each year or more in growth |
+| Hips, feet, palate | Usual pathways, but plan anaesthetics together |
+| Hearing | At birth and through childhood |
+| Puberty | Endocrine team from about 10 |
+## G
+- “SOX9 is needed for cartilage, and also to form testes.” Explain sex development with care and with specialist help.
+- Do not name the baby’s sex from looks alone. Say that a test is needed.
+- Use the survival table to discuss choices. Say what it cannot tell.
+- Examine both parents. X-ray if there are any mild signs.
+- Look at both parents’ chromosomes if the child has a rearrangement.
+## P
+- Clues at 18 to 20 weeks: bent femurs and tibias, small chest, small jaw, club feet.
+- Mismatch between NIPT sex and scan sex is a strong clue.
+- Offer R21 with array.
+- Next pregnancy: CVS if the variant is known, plus early scan.
+## Q
+? Name the two main roles of SOX9.
+= Cartilage formation and testis formation.
+? Which X-ray sign in the shoulder is key?
+= Small shoulder blades.
+? Which type of SOX9 change has the best survival?
+= Rearrangements outside the gene, and disease with straight limbs.
+? Why test chromosomes in a baby who looks like a girl?
+= About three quarters of 46,XY babies have female or unclear genitals.
+? What does a break over 1 Mb upstream cause?
+= Isolated Robin sequence.
+## W
+- Noisy breathing or blue spells: airway team now.
+- Any anaesthetic: neck imaging first.
+- New limb weakness: emergency MRI of the neck.
+- 46,XY with female genitals: refer to the sex development team.
+## S
+Contact, dsdfamilies, CLAPA, Antenatal Results and Choices.
+## R
+- [Towers 2026: survival by variant](https://doi.org/10.3389/fgene.2026.1755075)
+- [Li 2024: airway results in six people](https://doi.org/10.1177/00034894241290098)
+- [Mansour 2002: survivors](https://doi.org/10.1136/jmg.39.8.597)
+- [Hill-Harfe 2005: a mild family with a translocation](https://doi.org/10.1086/429254)
+- [von Bohlen 2017: a variant before the gene](https://doi.org/10.1002/mgg3.282)
+- [Waszyn 2025: gonad tumours](https://doi.org/10.1177/10935266251341510)
+- [Harrison 2025: puberty in a survivor](https://doi.org/10.1136/bcr-2025-265280)
+- [GeneReviews: campomelic dysplasia](https://www.ncbi.nlm.nih.gov/books/NBK1760/)
+
+@other-bent-bone-disorders
+## K
+- Bent bones on a scan are a sign with over 40 causes. Outlook runs from death at birth to a normal child.
+- Do not give a poor outlook until you have looked at mineral, chest, hands and parents.
+- Test both parents’ alkaline phosphatase. It is cheap and can change everything.
+- Look at the fingers. Fixed bent fingers point to Stüve-Wiedemann syndrome.
+- Hypophosphatasia is treatable. It must not be missed at birth.
+- “Always fatal” is out of date for several of these.
+## B
+Taken together, bent long bones are seen in about 1 in 10,000 pregnancies or fewer. Osteogenesis imperfecta, thanatophoric dysplasia and campomelic dysplasia make up most.
+## T
+| Condition | Gene | Inheritance |
+| Stüve-Wiedemann syndrome | LIFR; rarely IL6ST | Recessive |
+| Hypophosphatasia | ALPL | Recessive or dominant |
+| FGFR2 bent bone dysplasia | FGFR2 | New, dominant |
+| Antley-Bixler syndrome | POR | Recessive |
+| Kyphomelic dysplasia | KIF5B and others | Varies |
+| Schwartz-Jampel syndrome | HSPG2 | Recessive |
+| Osteogenesis imperfecta | COL1A1, COL1A2 and others | Mostly dominant |
+### Biology
+A long bone bends before birth for four main reasons: the cartilage model is wrong (SOX9), bone is weak (collagen), mineral is poor (ALPL), or the baby cannot move. LIFR carries a signal that bone cells and the automatic nerves need. This explains why Stüve-Wiedemann syndrome affects both bones and body temperature.
+## H
+- When was bending first seen? Has it improved?
+- Which bones? Is it the same on both sides?
+- Are the parents related? Where is the family from? LIFR is seen more in Gulf Arab and Turkish families.
+- Parents: early tooth loss, foot fractures, joint pain, short stature.
+- Pregnancy: little fluid, twins, a womb with an unusual shape. These can bend normal bones.
+- After birth: fevers without infection, choking, sweating, no tears.
+## E
+| Look at | Think of |
+| Fixed bent fingers | Stüve-Wiedemann |
+| Smooth tongue, dry eyes, spells of high temperature | Stüve-Wiedemann |
+| Soft skull, loose seams | Hypophosphatasia, osteogenesis imperfecta |
+| Skin dimple over a bent bone | Several causes; not specific |
+| Blue sclerae, crunching ribs | Osteogenesis imperfecta |
+| Joined elbow, odd skull, unclear genitals | Antley-Bixler (POR) |
+| Broad face, early skull fusion | FGFR2 |
+| Stiff muscles, small mouth | Schwartz-Jampel |
+## I
+### Before birth
+- Expert scan: bone mineral, chest size, hands, face, sex.
+- Both parents’ alkaline phosphatase. Pregnancy raises the mother’s level from the placenta, so a normal result in her is less helpful.
+- R21, trio if possible. Its panel includes LIFR, IL6ST, ALPL, FGFR2 and POR. The R104 panel does not include IL6ST.
+### After birth
+- Alkaline phosphatase, calcium, phosphate and vitamin B6 on day 1. Do not wait for genetics.
+- Full X-ray survey.
+- R104. R102 if fractures dominate. R100 if the skull is fused.
+- Steroid profile if POR is possible.
+## V
+### Bent bones in the womb with a good outcome (2011)
+A US centre found 17 children with hypophosphatasia who had bent bones before birth but did well. This was among 178 children in its care. With 24 from the literature, there were 41.
+| Finding | Result |
+| Chest size before birth | Normal where measured |
+| Bending after birth | Improved further in 13 of 17 |
+| Inheritance, all 41 | 63% recessive, the rest dominant |
+| Dominant cases | 11 of 13 came from the mother |
+| Warning | Recessive disease or poor early mineral does not prove a fatal outcome |
+### Enzyme treatment for severe hypophosphatasia
+With asfotase alfa, 95% were alive at 1 year, against 42% of past patients. At 5 years it was 84% against 27% (2016, maker funded, not randomised). NICE recommends it for onset before 6 months (HST23, 2023).
+### Stüve-Wiedemann syndrome is changing
+| Study | People | Main points |
+| Turkey, 2026 | 11 | All had breathing trouble and high temperature spells. Eight had p.Arg692Ter |
+| International, 2026 | 22 not reported before | Many lived past infancy. Some missense variants keep part of the signal. New risks: delay, allergy, severe inflammation |
+| Scan review, 2025 | 3 new and 11 published | Shin bent more than thigh, fibula and arms spared, fingers bent. Chest looked normal |
+The chest looks normal, yet the baby may die from failure of automatic control. So a good chest does not mean a good outlook here.
+### FGFR2 bent bone dysplasia (2026)
+Only 14 people had been reported, and most died early. One boy of 4 can now walk. He uses a night ventilator and a feeding tube.
+## X
+### Worked example: bent fingers on the scan
+Example figures. Bent tibias are seen, with no family history. You put Stüve-Wiedemann syndrome at 5%. Say bent fingers are seen in 90% with it and 5% with other causes.
+- Has it: 0.05 × 0.9 = 0.045.
+- Does not: 0.95 × 0.05 = 0.0475.
+- Chance = 0.045 ÷ 0.0925 = 49%.
+One look at the hands moves 5% to about 50%.
+### Recurrence
+| Setting | Chance |
+| LIFR, POR, severe ALPL | 1 in 4 |
+| Dominant ALPL in a parent | 1 in 2 to inherit; often mild |
+| New FGFR2 or collagen variant | Low; allow for mosaicism |
+| No cause found | Often quoted as a few percent up to 1 in 4. Say that you do not know |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-campomelic-dysplasia">Campomelic dysplasia</a> | Small shoulder blades, sex mismatch |
+| <a href="#ref-thanatophoric-dysplasia">Thanatophoric dysplasia</a> | Very short limbs, narrow chest |
+| <a href="#ref-osteogenesis-imperfecta">Osteogenesis imperfecta</a> | Fractures |
+| Pressure in the womb | One side; normal length; gets better |
+| Tibia bent backwards and inwards | Usually harmless and improves |
+| Tibia bent forwards and outwards | Think of <a href="#ref-neurofibromatosis-type-1">neurofibromatosis type 1</a> |
+| Rickets of the newborn | Mother with very low vitamin D |
+## N
+- Stüve-Wiedemann: highest risk in the first 2 years. Survivors have worsening bowing, spine curve and eye damage from dryness. Temperature spells often ease.
+- Mild prenatal hypophosphatasia: bones straighten. Tooth loss and later symptoms can follow.
+- Position-related bending: gone within months to a few years.
+## M
+| Condition | Plan |
+| Severe hypophosphatasia | Call a metabolic bone centre the same day. Asfotase alfa; vitamin B6 for fits |
+| Stüve-Wiedemann | Cooling plan, safe swallow, eye drops and lid care, lung pressure scan |
+| Anaesthetic in Stüve-Wiedemann | Watch temperature closely; warn the team |
+| Bent legs | Watch; surgery is often followed by further bending |
+| POR | Steroid cover in illness; endocrine team |
+## G
+- “Bent bones are a clue and not an answer. We need a few more facts before we talk about the future.”
+- Give a range, and a date when you will know more.
+- If a parent has low alkaline phosphatase, explain that this can be good news for the baby.
+- Offer relatives testing in recessive families, more so where cousins marry.
+## P
+- Serial scans: bending that improves in the third trimester supports a mild cause.
+- Plan birth where a baby bone team and enzyme treatment are available.
+- Known variants: CVS or PGT.
+## Q
+? Which cheap parental blood test should you do when bent bones are seen?
+= Alkaline phosphatase.
+? Which hand sign suggests Stüve-Wiedemann syndrome?
+= Fixed bent fingers (camptodactyly).
+? Why can a baby with a normal chest still die in Stüve-Wiedemann syndrome?
+= Failure of automatic control: temperature, swallowing and breathing.
+? A tibia bent forwards and outwards suggests what?
+= Neurofibromatosis type 1.
+? Name the gene for Stüve-Wiedemann syndrome.
+= LIFR.
+## W
+- Newborn with poor bone mineral and low alkaline phosphatase: same-day call. Treatment saves lives.
+- Fits in this baby: give vitamin B6 on specialist advice.
+- Temperature over 40°C with no infection: think of LIFR, and cool.
+- Red or cloudy eye without pain: same-day eye review. The surface may be numb.
+## S
+Soft Bones UK, Brittle Bone Society, Contact, Antenatal Results and Choices.
+## R
+- [Wenkert 2011: mild prenatal hypophosphatasia](https://doi.org/10.1002/jbmr.454)
+- [Whyte 2016: asfotase alfa and survival](https://doi.org/10.1210/jc.2015-3462)
+- [Schmidt 2026: LIFR survivors](https://doi.org/10.3389/fimmu.2026.1927542)
+- [Ürel Demir 2026: 11 children](https://doi.org/10.24953/turkjpediatr.2026.8259)
+- [Begam 2025: scan signs](https://doi.org/10.4103/jmu.jmu_177_23)
+- [Bates 2026: FGFR2 bent bone dysplasia](https://doi.org/10.1002/ajmg.a.64295)
+- [NICE HST23: asfotase alfa](https://www.nice.org.uk/guidance/hst23)
+- [GeneReviews: hypophosphatasia](https://www.ncbi.nlm.nih.gov/books/NBK1150/)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
