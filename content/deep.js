@@ -747,14 +747,14 @@ For most families, genotype does not predict severity.
 | Freckling | 85% | 3 to 5 |
 | Lisch nodules | Over 95% of adults, under half of children under 5 | Childhood |
 | Cutaneous neurofibromas | 99% | From puberty |
-| Plexiform neurofibroma | 30% on examination, 50% on MRI | Present at birth |
+| Plexiform neurofibroma | 30% on examination, 50% on MRI | Present at birth [@Perrino 2024] |
 | Optic pathway glioma | 15 to 20%; about 5% have symptoms | Under 7 |
 | Learning difficulties | 50 to 60% | Childhood |
 | Intellectual disability | 4 to 8% | Childhood |
 | Scoliosis | 10%, half dystrophic | 6 to adolescence |
 | Long bone dysplasia | 2% | Infancy |
 | Seizures | 6 to 7% | Any |
-| Malignant nerve sheath tumour | 8 to 16% lifetime | 20 to 40 |
+| Malignant nerve sheath tumour | 8 to 16% lifetime | 20 to 40 [@Perrino 2024] |
 | Phaeochromocytoma | 1 to 5% of adults | 40 to 50 |
 Breast cancer risk is raised most from 30 to 50, with more HER2-positive tumours and worse survival. Other tumours include duodenal somatostatin-producing tumours, bowel stromal tumours without KIT variants, and juvenile myelomonocytic leukaemia (under 1%).
 ## D
@@ -811,6 +811,7 @@ A normal parent and one affected child fit a de novo variant. Two affected child
 ## S
 Nerve Tumours UK, Childhood Tumour Trust.
 ## R
+- [Perrino 2024: tumour checks for children with RASopathies](https://doi.org/10.1158/1078-0432.CCR-24-1611)
 - [Legius 2021: revised diagnostic criteria](https://pmc.ncbi.nlm.nih.gov/articles/PMC8354850)
 - [GeneReviews: neurofibromatosis 1](https://www.ncbi.nlm.nih.gov/books/NBK1109/)
 - [Chen 2025: KOMET trial in adults](https://doi.org/10.1016/S0140-6736(25)00986-9)
@@ -1161,7 +1162,7 @@ Fragile X Society, The Daisy Network for early menopause.
 - Sudden cardiac death can occur with mild myopathy. A yearly ECG is essential.
 - Anaesthesia is high risk, even in people with few symptoms.
 ## B
-Prevalence is usually quoted as 1 in 8,000. Consensus papers give 1 in 3,000 to 8,000, and newborn genetic testing in New York suggested about 1 in 2,100. Many carriers have small expansions and are never diagnosed. It is the commonest muscular dystrophy of adult life.
+Prevalence is usually quoted as 1 in 8,000 [@Suominen 2011]. Consensus papers give 1 in 3,000 to 8,000, and newborn genetic testing in New York suggested about 1 in 2,100. Many carriers have small expansions and are never diagnosed. It is the commonest muscular dystrophy of adult life.
 ## T
 ### Mechanism
 The gene product is not the main problem. RNA with long CUG repeats folds into hairpins and stays in the nucleus. It traps MBNL proteins and raises CELF1 activity. Many genes are then spliced in their fetal form.
@@ -1257,6 +1258,7 @@ An antibody carrying small interfering RNA to muscle lowered DMPK RNA by about 4
 ## S
 Cure DM, Muscular Dystrophy UK.
 ## R
+- [Suominen 2011: Population frequency of myotonic dystrophy: higher than expe](https://doi.org/10.1038/ejhg.2011.23)
 - [Ashizawa 2018: consensus care for adults](https://doi.org/10.1212/CPJ.0000000000000531)
 - [Groh 2008: ECG and sudden death](https://doi.org/10.1056/NEJMoa062800)
 - [Boentert 2020: breathing care](https://doi.org/10.1159/000505634)
@@ -1271,7 +1273,7 @@ Cure DM, Muscular Dystrophy UK.
 - Heart disease affects nearly all adults with Duchenne and may lead in Becker.
 - Givinostat gained NICE approval in May 2026. Vamorolone is an option from 4 years.
 ## B
-Duchenne affects about 1 in 3,500 to 5,000 boys. DMD on Xp21 is one of the largest human genes, with 79 exons over 2.2 million bases. Its size and structure explain the high de novo variant rate. The spectrum runs from raised creatine kinase alone, through cramps and isolated heart disease, to Duchenne.
+Duchenne affects about 1 in 3,500 to 5,000 boys [@Erkut 2022]. DMD on Xp21 is one of the largest human genes, with 79 exons over 2.2 million bases. Its size and structure explain the high de novo variant rate. The spectrum runs from raised creatine kinase alone, through cramps and isolated heart disease, to Duchenne.
 | | Duchenne | Becker |
 | Dystrophin | Under 5% of normal | Reduced or shortened |
 | Loses walking | Before 13 | After 16 |
@@ -1280,7 +1282,7 @@ Duchenne affects about 1 in 3,500 to 5,000 boys. DMD on Xp21 is one of the large
 ### Mechanism
 Dystrophin links actin inside the cell to a complex of proteins in the membrane. Without it, contraction tears the membrane, calcium enters, and muscle is replaced by fat and scar.
 ### Variants
-- Deletions of one or more exons: 60 to 70%
+- Deletions of one or more exons: 60 to 70% [@Aldharee 2024]
 - Duplications: about 10%
 - Small variants: 25 to 35%
 - Rare: deep intronic variants, and X-autosome translocations in affected girls
@@ -1377,6 +1379,8 @@ About 1 in 5 have some weakness, cramps or cardiac involvement. Offer creatine k
 ## S
 Duchenne UK, Muscular Dystrophy UK, Action Duchenne.
 ## R
+- [Erkut 2022: review](https://doi.org/10.3390/ijms23031832)
+- [Aldharee 2024: review](https://doi.org/10.3389/fneur.2024.1392274)
 - [Helderman-van den Enden 2009: mosaicism and recurrence](https://doi.org/10.1111/j.1399-0004.2009.01173.x)
 - [Mercuri 2024: givinostat (EPIDYS)](https://doi.org/10.1016/S1474-4422(24)00036-X)
 - [Mendell 2025: gene therapy (EMBARK)](https://doi.org/10.1038/s41591-024-03304-z)
@@ -1868,7 +1872,7 @@ LAM with angiomyolipoma alone does not count as two major signs. Another sign is
 | Hypopigmented macules | About 90% | From birth |
 | Facial angiofibromas | About 75% | From 2 to 5 |
 | Nail fibromas | 20 to 80% | Teens onwards |
-| Seizures | 80 to 90% | Often first year |
+| Seizures | 80 to 90% | Often first year [@Sahin 2012] |
 | Intellectual disability | About half | Childhood |
 | Autism | 40 to 50% | Childhood |
 | SEGA | 5 to 15% | Mostly under 25 |
@@ -1933,6 +1937,7 @@ mTOR inhibitors cause oral ulcers, raised lipids and infection. Pause them aroun
 ## S
 Tuberous Sclerosis Association, LAM Action.
 ## R
+- [Sahin 2012: review](https://doi.org/10.1016/j.conb.2012.04.008)
 - [Northrup 2021: international criteria and surveillance](https://doi.org/10.1016/j.pediatrneurol.2021.07.011)
 - [EXIST-3: everolimus for seizures (2016)](https://doi.org/10.1016/S0140-6736%2816%2931419-2)
 - [GeneReviews: tuberous sclerosis complex](https://www.ncbi.nlm.nih.gov/books/NBK1220/)
@@ -2067,7 +2072,7 @@ UBE3A tags proteins for breakdown at synapses. In most tissues both copies work.
 This gives a treatment idea. Blocking UBE3A-ATS can turn the father’s copy back on.
 ### Causes
 | Cause | Share | Methylation test |
-| Maternal deletion of 15q11-q13 | About 70% | Abnormal |
+| Maternal deletion of 15q11-q13 | About 70% | Abnormal [@Copping 2021] |
 | UBE3A variant on the mother’s copy | About 10% | Normal |
 | Imprinting defect | 3 to 5% | Abnormal |
 | Paternal UPD 15 | 2 to 5% | Abnormal |
@@ -2164,6 +2169,7 @@ Rugonersen, an antisense drug given into the cerebrospinal fluid, blocks UBE3A-A
 ## S
 AngelmanUK, ASSERT.
 ## R
+- [Copping 2021: review](https://doi.org/10.1007/s13311-021-01082-x)
 - [Hipp 2025: rugonersen phase 1 trial](https://doi.org/10.1038/s41591-025-03784-7)
 - [GeneReviews: Angelman syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1144/)
 - [GeNotes: Angelman syndrome](https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/angelman-syndrome/)
@@ -2176,7 +2182,7 @@ AngelmanUK, ASSERT.
 - Bleeding can be serious even if routine coagulation screen are normal.
 - Consider it in raised nuchal translucency with normal chromosomes.
 ## B
-Prevalence is about 1 in 1,000 to 2,500. It is one of the commonest causes of congenital heart disease after trisomy 21. Many adults are found only after their child is diagnosed. It overlaps with cardiofaciocutaneous syndrome, Costello syndrome, Noonan syndrome with multiple lentigines, and neurofibromatosis type 1.
+Prevalence is about 1 in 1,000 to 2,500 [@Roberts 2013]. It is one of the commonest causes of congenital heart disease after trisomy 21. Many adults are found only after their child is diagnosed. It overlaps with cardiofaciocutaneous syndrome, Costello syndrome, Noonan syndrome with multiple lentigines, and neurofibromatosis type 1.
 ## T
 ### The pathway
 Growth factors activate RAS, which signals through RAF, MEK and ERK. SHP2, made by PTPN11, helps to activate RAS. In Noonan syndrome, variants disturb SHP2’s self-inhibition or affect other steps. The result is a mild, constant rise in signal. Stronger changes in the same genes occur as acquired variants in cancer and would not usually be survivable from conception.
@@ -2225,8 +2231,8 @@ Definite disease needs a typical face with one other major or two minor signs, o
 ## X
 | Feature | Frequency |
 | Any heart disease | 50 to 80% |
-| Pulmonary stenosis | 50 to 60% |
-| Ventricular hypertrophy | About 20% |
+| Pulmonary stenosis | 50 to 60% [@Roberts 2013] |
+| Ventricular hypertrophy | About 20% [@Roberts 2013] |
 | Short stature | 50 to 70% |
 | Bleeding tendency | 50 to 90% on tests; fewer have serious bleeds |
 | Undescended testes in boys | 60 to 80% |
@@ -2288,6 +2294,7 @@ Growth hormone can raise adult height. Check the heart first and during treatmen
 ## S
 Noonan Syndrome Association.
 ## R
+- [Roberts 2013: review](https://doi.org/10.1016/s0140-6736%2812%2961023-x)
 - [Andelfinger 2019: MEK inhibition in two infants](https://doi.org/10.1016/j.jacc.2019.01.066)
 - [Mussa 2021: limits of MEK inhibition with RAF1](https://doi.org/10.3390/genes13010006)
 - [Al Hadithi 2026: trametinib in two older children](https://doi.org/10.1017/S1047951126123889)
@@ -3994,7 +4001,7 @@ HHT UK, Telangiectasia Self Help Group.
 - Blood pressure control is the most useful early treatment.
 - Tolvaptan slows disease in people with rapid progression.
 ## B
-Autosomal dominant polycystic kidney disease (ADPKD) affects 1 in 1,000 to 2,500 people. It is the commonest inherited cause of renal failure, and accounts for up to 1 in 10 people on dialysis. An international KDIGO guideline was published in 2025.
+Autosomal dominant polycystic kidney disease (ADPKD) affects 1 in 1,000 to 2,500 people. It is the commonest inherited cause of renal failure, and accounts for up to 1 in 10 people on dialysis [@Chebib 2025]. An international KDIGO guideline was published in 2025.
 ## T
 ### Polycystins
 Polycystin-1 (PKD1, 16p13.3) and polycystin-2 (PKD2, 4q22) sit together on the primary cilium. They affect calcium entry. When their level falls below a threshold, cyclic AMP rises, cells divide, and fluid collects. Vasopressin drives cyclic AMP, which is why blocking its V2 receptor helps.
@@ -4101,6 +4108,7 @@ Discuss transplant early. Relatives who want to donate need gene testing or MRI 
 ## S
 PKD Charity.
 ## R
+- [Chebib 2025: review](https://doi.org/10.1001/jama.2025.0310)
 - [KDOQI commentary on the KDIGO 2025 guideline](https://doi.org/10.1053/j.ajkd.2025.11.006)
 - [NICE TA358: tolvaptan](https://www.nice.org.uk/guidance/ta358)
 - [GeneReviews: polycystic kidney disease, dominant](https://www.ncbi.nlm.nih.gov/books/NBK1246/)
@@ -4113,7 +4121,7 @@ PKD Charity.
 - Cardiomyopathy is the main cause of death.
 - Omaveloxolone is licensed in the UK from 16 but was not routinely available on the NHS when checked in December 2026.
 ## B
-It affects about 1 in 30,000 to 50,000 people of European, Middle Eastern, South Asian and North African ancestry. The carrier rate is about 1 in 85 to 100. It is very rare in people of East Asian and sub-Saharan African ancestry. This reflects a founder event on one background.
+It affects about 1 in 30,000 to 50,000 people of European, Middle Eastern, South Asian and North African ancestry [@Rojas 2021]. The carrier rate is about 1 in 85 to 100. It is very rare in people of East Asian and sub-Saharan African ancestry. This reflects a founder event on one background.
 ## T
 ### Mechanism
 FXN makes frataxin, a mitochondrial protein needed to build iron-sulphur clusters. Large GAA repeats form unusual DNA structures and attract silencing marks, so less message is made. The protein is normal but scarce, at about 5 to 30% of usual. Cells then fail in energy production and accumulate iron and oxidative damage. Sensory neurones, the dentate nucleus and heart are most affected.
@@ -4215,6 +4223,7 @@ The UK regulator licensed it for people of 16 and over in April 2025. NICE stopp
 ## S
 Ataxia UK.
 ## R
+- [Rojas 2021: review](https://doi.org/10.3390/jpm11080708)
 - [Lynch 2021: MOXIe trial of omaveloxolone](https://doi.org/10.1002/ana.25934)
 - [House of Commons Library 2026: access to medicines](https://commonslibrary.parliament.uk/research-briefings/cbp-12416/)
 - [GeneReviews: Friedreich ataxia](https://www.ncbi.nlm.nih.gov/books/NBK1281/)
@@ -4273,7 +4282,7 @@ The Hale proposal (2016) counts a CHD7 variant as a major sign. Two major signs 
 ## X
 | Feature | Frequency |
 | Semicircular canal defect | Over 90% |
-| External ear anomaly | Over 90% |
+| External ear anomaly | Over 90% [@van Ravenswaaij-Arts 2017] |
 | Hearing loss | 60 to 90% |
 | Coloboma | 75 to 90% |
 | Congenital heart defect | About 75% |
@@ -4342,6 +4351,7 @@ Manage as for 22q11.2 deletion until T cells are known: irradiated blood and no 
 ## S
 CHARGE Family Support Group, Sense.
 ## R
+- [van Ravenswaaij-Arts 2017: review](https://doi.org/10.1002/ajmg.c.31592)
 - [Hale 2016: broader diagnostic criteria](https://doi.org/10.1002/ajmg.a.37435)
 - [GeneReviews: CHD7 disorder](https://www.ncbi.nlm.nih.gov/books/NBK1117/)
 
@@ -4353,7 +4363,7 @@ CHARGE Family Support Group, Sense.
 - It is the commonest cause of ambiguous genitalia in a 46,XX baby.
 - Gene testing is difficult because of a nearby pseudogene.
 ## B
-Classic disease affects about 1 in 15,000 to 18,000 births. Non-classic disease affects about 1 in 200 to 1,000, and more in some populations. The UK does not include it in routine newborn screening, though many countries do. That makes early recognition important here.
+Classic disease affects about 1 in 15,000 to 18,000 births. Non-classic disease affects about 1 in 200 to 1,000, and more in some populations [@Kocova 2021]. The UK does not include it in routine newborn screening, though many countries do. That makes early recognition important here.
 ## T
 ### Steroid pathway
 21-hydroxylase converts progesterone to the aldosterone pathway, and 17-hydroxyprogesterone (17-OHP) to the cortisol pathway. When it fails, precursors build up and are diverted to androgens. Low cortisol raises ACTH, which enlarges the gland and adds to the excess.
@@ -4462,6 +4472,7 @@ Long-term effects on growth, bone and heart are not yet known. Check UK licence 
 ## S
 Living with CAH.
 ## R
+- [Kocova 2021: review](https://doi.org/10.3389/fendo.2021.788812)
 - [Auchus 2024: crinecerfont in adults](https://doi.org/10.1056/NEJMoa2404656)
 - [Sarafoglou 2024: crinecerfont in children](https://doi.org/10.1056/NEJMoa2404655)
 - [GeneReviews: 21-hydroxylase deficiency](https://www.ncbi.nlm.nih.gov/books/NBK1171/)
@@ -4621,7 +4632,7 @@ Red reflex and strabismus. Then examination under anaesthetic by a specialist. L
 - MRI of brain and orbits for leptomeningeal metastasis and pineal tumour. Avoid CT.
 ## V
 | Variant | Average picture |
-| Truncating, new or inherited | Bilateral, several tumours, penetrance over 90% |
+| Truncating, new or inherited | Bilateral, several tumours, penetrance over 90% [@Kamihara 2017] |
 | Low-penetrance missense, splice or promoter | Unilateral or no tumour; penetrance 25 to 60% |
 | Deletion that includes MED4 | Often fewer tumours |
 | Mosaic | Unilateral or later; risk to children up to 1 in 2 |
@@ -4691,6 +4702,7 @@ UK centres set the plan by risk. A baby who tests negative for the family varian
 ## S
 Childhood Eye Cancer Trust (CHECT).
 ## R
+- [Kamihara 2017: Retinoblastoma and Neuroblastoma Predisposition and Surveill](https://doi.org/10.1158/1078-0432.ccr-17-0652)
 - [Marees 2008: later cancers, Netherlands](https://doi.org/10.1093/jnci/djn394)
 - [Schonfeld 2021: later cancers](https://doi.org/10.1038/s41416-020-01248-y)
 - [Dimaras 2015: overview](https://doi.org/10.1038/nrdp.2015.21)
@@ -4885,7 +4897,7 @@ A sickle solubility test is not enough. It cannot tell carriers from affected pe
 | HbAS and alpha thalassaemia carrier | None for sickle cell disease |
 ### Complications
 | Problem | Figure |
-| Stroke by 20 in HbSS without prevention | About 11% |
+| Stroke by 20 in HbSS without prevention | About 11% [@Piel 2023] |
 | Stroke reduction with transfusion for abnormal Doppler | About 90% |
 | Avascular necrosis in adults | 10 to 30% |
 | Priapism in men and boys | Up to about 40% |
@@ -4945,6 +4957,7 @@ Voxelotor was withdrawn worldwide in 2024. Check current NICE advice on other dr
 ## S
 Sickle Cell Society, UK Thalassaemia Society.
 ## R
+- [Piel 2023: review](https://doi.org/10.1016/s2352-3026%2823%2900096-0)
 - [NICE TA1044: exa-cel](https://www.nice.org.uk/guidance/ta1044)
 - [Frangoul 2024: exa-cel in severe sickle cell disease](https://doi.org/10.1056/NEJMoa2309676)
 - [GeneReviews: sickle cell disease](https://www.ncbi.nlm.nih.gov/books/NBK1377/)
@@ -4960,7 +4973,7 @@ Sickle Cell Society, UK Thalassaemia Society.
 Prevalence is about 1 in 15,000 to 25,000, but it is under-diagnosed. Infants are placid and sleep a lot, so early signs are missed. Many children are first labelled with autism, attention disorder or Down syndrome. Array testing has made earlier diagnosis common.
 ## T
 ### The region
-Low copy repeats on 17p11.2 misalign and delete about 3.7 Mb in around 70% of deletion cases. Larger and smaller deletions make up the rest. The reciprocal duplication causes Potocki-Lupski syndrome.
+Low copy repeats on 17p11.2 misalign and delete about 3.7 Mb in around 70% of deletion cases [@Rinaldi 2022]. Larger and smaller deletions make up the rest. The reciprocal duplication causes Potocki-Lupski syndrome.
 Deletions that extend towards 17p12 can include PMP22, giving pressure palsies (HNPP). Deletions that include FLCN remove one copy of the Birt-Hogg-Dube gene, so renal tumour surveillance may be needed in adulthood.
 ### RAI1
 RAI1 is a chromatin reader that sets the level of many genes, including the clock gene CLOCK and BDNF, which affects appetite. One copy is not enough. This explains the sleep pattern, overeating and learning difficulty. Most RAI1 variants are truncating and new.
@@ -5072,6 +5085,7 @@ Respite care, night support, benefits and education plans. Parents have high rat
 ## S
 Smith-Magenis Syndrome Foundation UK, Unique.
 ## R
+- [Rinaldi 2022: review](https://doi.org/10.3390/genes13020335)
 - [Wiater 2026: sleep recommendations](https://doi.org/10.1007/s11325-026-03640-z)
 - [GeneReviews: Smith-Magenis syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1310/)
 
@@ -5145,8 +5159,8 @@ Siblings with the same variants can have different organs involved. Do not stop 
 | Feature | Frequency |
 | Abnormal eye movements | 70 to 80% |
 | Early breathing disturbance | 40 to 50% |
-| Retinal dystrophy | About 30% |
-| Renal disease | 25 to 30% |
+| Retinal dystrophy | About 30% [@Bachmann-Gagescu 2020] |
+| Renal disease | 25 to 30% [@Gana 2022] |
 | Liver fibrosis | 15 to 20% |
 | Coloboma | About 15 to 20% |
 | Polydactyly | 15 to 20% |
@@ -5204,6 +5218,8 @@ Physiotherapy, speech therapy and communication aids, vision support and educati
 ## S
 Joubert Syndrome UK, Ciliopathy Alliance.
 ## R
+- [Bachmann-Gagescu 2020: guideline](https://doi.org/10.1002/ajmg.a.61399)
+- [Gana 2022: review](https://doi.org/10.1002/ajmg.c.31963)
 - [GeneReviews: Joubert syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1325/)
 
 @bardet-biedl-syndrome
@@ -5214,7 +5230,7 @@ Joubert Syndrome UK, Ciliopathy Alliance.
 - NHS England funds national clinics in London and Birmingham.
 - Setmelanotide acts on the hunger pathway, within NICE criteria.
 ## B
-Prevalence is about 1 in 100,000 to 160,000 in Europe and North America. It reaches about 1 in 18,000 in Newfoundland and 1 in 13,500 in some Bedouin groups. Diagnosis is often delayed to about 9, when sight fails, although polydactyly and weight gain were present long before.
+Prevalence is about 1 in 100,000 to 160,000 in Europe and North America. It reaches about 1 in 18,000 in Newfoundland and 1 in 13,500 in some Bedouin groups [@Forsythe 2018]. Diagnosis is often delayed to about 9, when sight fails, although polydactyly and weight gain were present long before.
 ## T
 ### Cilia and the BBSome
 Eight BBS proteins form the BBSome, a carrier that moves receptors in and out of cilia. A second group, the chaperonin-like proteins (BBS6, BBS10, BBS12), helps to build it.
@@ -5272,9 +5288,9 @@ Four primary signs, or three primary with two secondary, make the diagnosis. A c
 - Siblings can differ, for example one with and one without polydactyly.
 ## X
 | Feature | Frequency |
-| Rod-cone dystrophy | Over 90% |
+| Rod-cone dystrophy | Over 90% [@Priya 2016] |
 | Obesity | 70 to 90% |
-| Polydactyly | 60 to 80% |
+| Polydactyly | 60 to 80% [@Dollfus 2024] |
 | Learning difficulty | 50 to 60% |
 | Low male sex hormones | Most men |
 | Structural or functional renal disease | About half |
@@ -5334,6 +5350,9 @@ Testosterone or oestrogen when needed, dental care, transplant planning, and avo
 ## S
 BBS UK.
 ## R
+- [Forsythe 2018: review](https://doi.org/10.3389/fped.2018.00023)
+- [Priya 2016: review](https://doi.org/10.4103/0301-4738.194328)
+- [Dollfus 2024: guideline](https://doi.org/10.1038/s41431-024-01634-7)
 - [Argente 2026: setmelanotide against a matched registry](https://doi.org/10.1002/oby.70125)
 - [NICE HST36: setmelanotide](https://www.nice.org.uk/guidance/hst36)
 - [GeneReviews: Bardet-Biedl syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1363/)
@@ -5474,7 +5493,7 @@ MPS Society (Fabry support), Fabry International Network.
 - Stop protein, give glucose, start scavengers and call a metabolic centre at once.
 - Plan every illness, operation, birth and postnatal period.
 ## B
-Together they affect about 1 in 35,000 births. OTC deficiency makes up about half. UK newborn screening does not include them. Partial forms can appear for the first time in adults, after a high protein diet, steroids, chemotherapy, valproate, surgery or childbirth.
+Together they affect about 1 in 35,000 births [@Waisbren 2019]. OTC deficiency makes up about half. UK newborn screening does not include them. Partial forms can appear for the first time in adults, after a high protein diet, steroids, chemotherapy, valproate, surgery or childbirth.
 ## T
 ### The cycle
 | Step | Enzyme (gene) | Disorder |
@@ -5592,6 +5611,7 @@ In 2025, a baby with severe CPS1 deficiency received a base editor made for his 
 ## S
 Metabolic Support UK.
 ## R
+- [Waisbren 2019: review](https://doi.org/10.1002/jimd.12146)
 - [Musunuru 2025: patient-specific gene editing](https://doi.org/10.1056/NEJMoa2504747)
 - [GeneReviews: urea cycle disorders overview](https://www.ncbi.nlm.nih.gov/books/NBK1217/)
 
@@ -6880,7 +6900,7 @@ UK Thalassaemia Society.
 - Refer to the national Stickler service in Cambridge.
 - Preventive retinal treatment can save sight.
 ## B
-It affects about 1 in 7,500 to 9,000 births, and is often missed. A parent may have been called “just short-sighted”. About a third of babies with Robin sequence have a syndrome, and Stickler syndrome is the commonest. Finding one person usually finds several relatives at risk of blindness.
+It affects about 1 in 7,500 to 9,000 births, and is often missed [@Wang 2020]. A parent may have been called “just short-sighted”. About a third of babies with Robin sequence have a syndrome, and Stickler syndrome is the commonest. Finding one person usually finds several relatives at risk of blindness.
 ## T
 ### Collagens
 | Type | Gene | Share | Vitreous |
@@ -6986,6 +7006,7 @@ Myopia is present at birth and usually stable, unlike school-age myopia, which p
 ## S
 Stickler Syndrome UK, CLAPA, RNIB.
 ## R
+- [Wang 2020: review](https://doi.org/10.1186/s12881-020-0963-z)
 - [Camp 2025: laser prevention, pooled study](https://doi.org/10.1111/aos.17509)
 - [GeneReviews: Stickler syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1302/)
 
@@ -8524,7 +8545,7 @@ Ataxia UK.
 - Look for heart, kidney, immune, hearing and glucose problems.
 - A methylation signature can settle uncertain variants.
 ## B
-Incidence is about 1 in 32,000, from Japanese data, and is probably higher. It is found in all populations. The name comes from the likeness of the eyes to the make-up of Kabuki theatre. Some families dislike this, so explain it only if asked.
+Incidence is about 1 in 32,000, from Japanese data, and is probably higher [@Cheon 2015]. It is found in all populations. The name comes from the likeness of the eyes to the make-up of Kabuki theatre. Some families dislike this, so explain it only if asked.
 ## T
 ### Opening chromatin
 KMT2D adds a mark (H3K4 methylation) that opens chromatin. KDM6A removes a closing mark (H3K27). Losing either leaves genes too tightly packed during development. This is why both cause a similar picture, and why drugs that open chromatin are being studied.
@@ -8577,10 +8598,10 @@ Probable and possible levels use fewer or supportive signs.
 Truncating KMT2D variants give a more typical face than missense variants.
 ## X
 | Problem | Frequency, about |
-| Intellectual disability, mostly mild to moderate | Over 90% |
+| Intellectual disability, mostly mild to moderate | Over 90% [@Barry 2022] |
 | Congenital heart defect | 70%, mainly coarctation and septal defects |
 | Kidney or urinary anomaly | 25 to 40% |
-| Hearing loss | 40%, mostly from otitis media with effusion |
+| Hearing loss | 40%, mostly from otitis media with effusion [@Barry 2022] |
 | Low immunoglobulins | 40 to 50% or more |
 | Cleft or high-arched palate | Over half |
 | Seizures | 10 to 40% |
@@ -8642,6 +8663,8 @@ Ketogenic diet and drugs that change chromatin helped mice. Human studies are sm
 ## S
 Kabuki UK, Kabuki Syndrome Network, Unique.
 ## R
+- [Cheon 2015: review](https://doi.org/10.3345/kjp.2015.58.9.317)
+- [Barry 2022: review](https://doi.org/10.3390/genes13101761)
 - [Wang 2026: methylation signature](https://doi.org/10.1016/j.ajhg.2026.04.010)
 - [Adam 2019: international diagnostic criteria](https://doi.org/10.1136/jmedgenet-2018-105625)
 - [GeneReviews: Kabuki syndrome](https://www.ncbi.nlm.nih.gov/books/NBK62111/)
@@ -8861,7 +8884,7 @@ An Italian centre randomised 40 people with a defibrillator and past arrest or s
 - Pattern caused only by a drug or fever that disappears after treatment.
 - Epilepsy, for night-time events.
 ## N
-Mean age at first serious event is about 40, but it ranges from infancy to old age. In children, fever is the main trigger. After arrest, recurrence is common without treatment. Many people live their whole lives with no event. Atrial fibrillation occurs in 10 to 20%, and a defibrillator may wrongly shock for it.
+Mean age at first serious event is about 40, but it ranges from infancy to old age. In children, fever is the main trigger. After arrest, recurrence is common without treatment. Many people live their whole lives with no event. Atrial fibrillation occurs in 10 to 20%, and a defibrillator may wrongly shock for it [@Iqbal 2025].
 ## M
 ### Everyone
 - Treat fever at once with paracetamol or ibuprofen. Get an ECG if temperature stays high or if unwell.
@@ -8903,6 +8926,7 @@ Mean age at first serious event is about 40, but it ranges from infancy to old a
 ## S
 Arrhythmia Alliance, Cardiac Risk in the Young, SADS UK.
 ## R
+- [Iqbal 2025: review](https://doi.org/10.31083/rcm43820)
 - [Pappone 2025: ablation trial](https://doi.org/10.1093/europace/euaf097)
 - [Ishikawa 2024: shared common variants](https://doi.org/10.1093/eurheartj/ehae251)
 - [GeneReviews: Brugada syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1517/)
@@ -8915,7 +8939,7 @@ Arrhythmia Alliance, Cardiac Risk in the Young, SADS UK.
 - Beta blocker for life: nadolol where possible. Missed doses are dangerous.
 - Treat carriers, even if they are well.
 ## B
-Prevalence is about 1 in 10,000. It is among the most lethal inherited rhythm disorders in the young. Diagnosis is delayed by about 2 years on average, often under a label of epilepsy or simple syncope. It accounts for about 10 to 15% of unexplained sudden deaths in the young in some series.
+Prevalence is about 1 in 10,000 [@Henriquez 2023]. It is among the most lethal inherited rhythm disorders in the young. Diagnosis is delayed by about 2 years on average, often under a label of epilepsy or simple syncope. It accounts for about 10 to 15% of unexplained sudden deaths in the young in some series.
 ## T
 ### Calcium leak
 RYR2 is the channel that releases calcium from stores inside heart cells. Under adrenaline, a defective channel leaks. The extra calcium triggers late electrical beats, which can start ventricular tachycardia.
@@ -9021,6 +9045,7 @@ Drugs that block CaMKII (such as CRD-4730) are in phase 2 trials. Gene therapy i
 ## S
 SADS UK, Arrhythmia Alliance, Cardiac Risk in the Young.
 ## R
+- [Henriquez 2023: review](https://doi.org/10.7759/cureus.47974)
 - [Wangüemert-Pérez 2026: long-term exercise testing on treatment](https://doi.org/10.1111/jce.70429)
 - [GeneReviews: CPVT](https://www.ncbi.nlm.nih.gov/books/NBK1289/)
 
@@ -10041,7 +10066,7 @@ Rubinstein-Taybi Syndrome Support Group UK, Unique.
 - Removing blood prevents organ damage.
 - Offer testing to adult siblings.
 ## B
-About 1 in 150 people in the UK have two p.Cys282Tyr copies, and about 1 in 8 to 10 carry one. The rate is highest in Ireland (about 1 in 83). It is rare outside people of European ancestry.
+About 1 in 150 people in the UK have two p.Cys282Tyr copies, and about 1 in 8 to 10 carry one. The rate is highest in Ireland (about 1 in 83) [@Anderson 2021]. It is rare outside people of European ancestry.
 ## T
 ### Low hepcidin
 HFE helps the liver sense iron and make hepcidin. Hepcidin shuts ferroportin, the only iron exit from enterocytes. With low hepcidin, iron floods in for decades. The body cannot remove it except by bleeding.
@@ -10147,6 +10172,7 @@ Rusfertide copies hepcidin. It cut the need for venesection in a small early tri
 ## S
 Haemochromatosis UK.
 ## R
+- [Anderson 2021: review](https://doi.org/10.21037/atm-20-5512)
 - [Lucas 2026: modifiers of outcome](https://doi.org/10.1016/j.jhepr.2026.101781)
 - [Lucas 2024: outcomes to age 80](https://doi.org/10.1136/bmjopen-2023-081926)
 - [GeneReviews: HFE haemochromatosis](https://www.ncbi.nlm.nih.gov/books/NBK1440/)
@@ -10286,7 +10312,7 @@ About 1 in 250 to 300 people have a heterozygous pathogenic variant. About 1 in 
 ### Clearing LDL
 LDL receptors on hepatocytes hook LDL by its APOB protein and pull it in. PCSK9 marks receptors for destruction.
 | Gene | Share of proven cases | Effect |
-| LDLR | Over 90% | Fewer or weak receptors |
+| LDLR | Over 90% | Fewer or weak receptors [@Bouhairie 2015] |
 | APOB | About 5% | Hook does not fit |
 | PCSK9 (gain) | 1 to 2% | Too many receptors destroyed |
 | APOE p.Leu167del | Rare | Similar picture |
@@ -10398,6 +10424,7 @@ No smoking, active life, less saturated fat, blood pressure care.
 ## S
 HEART UK, British Heart Foundation.
 ## R
+- [Bouhairie 2015: review](https://doi.org/10.1016/j.ccl.2015.01.001)
 - [Wiegman 2026: children and adolescents, European consensus](https://doi.org/10.1093/eurheartj/ehag382)
 - [NICE CG71](https://www.nice.org.uk/guidance/cg71)
 - [GeneReviews: familial hypercholesterolaemia](https://www.ncbi.nlm.nih.gov/books/NBK174884/)
@@ -10670,7 +10697,7 @@ PCD Support UK.
 - Test every sibling at once.
 - Acute liver failure with haemolysis: phone a transplant centre now.
 ## B
-About 1 in 30,000 people are diagnosed. Studies of gene frequency suggest up to about 1 in 7,000, so there may be missed cases, low penetrance, or both. About 1 in 90 people carry a variant on the older figures.
+About 1 in 30,000 people are diagnosed [@Ovchinnikova 2024]. Studies of gene frequency suggest up to about 1 in 7,000, so there may be missed cases, low penetrance, or both [@Bandmann 2015]. About 1 in 90 people carry a variant on the older figures.
 ## T
 ### The copper pump
 Copper is absorbed from food. In hepatocytes, ATP7B has two jobs: load copper onto caeruloplasmin, and push the excess into bile. When it fails, copper damages hepatocytes, spills into blood, and settles in the brain, eyes, kidneys and joints.
@@ -10776,6 +10803,8 @@ Gene therapy with viral vectors has reached early human trials. Many patients ha
 ## S
 Wilson’s Disease Support Group UK, British Liver Trust.
 ## R
+- [Ovchinnikova 2024: review](https://doi.org/10.3390/ijms25042402)
+- [Bandmann 2015: review](https://doi.org/10.1016/s1474-4422%2814%2970190-5)
 - [Poujois 2026: change from zinc to trientine](https://doi.org/10.1186/s13023-026-04311-8)
 - [GeneReviews: Wilson disease](https://www.ncbi.nlm.nih.gov/books/NBK1512/)
 @constitutional-mismatch-repair-deficiency
@@ -12318,7 +12347,7 @@ An earlier US study gave about 5% by 10 and 19% by 50.
 ### Thyroid
 About a third of women and an eighth of men have goitre or thyroid surgery by 20. By 40 it is three quarters of women and one in six men. Thyroid cancer is less common, usually well behaved.
 ### Yield of testing
-In the same French centre, 16% of 584 people tested because of suspicious tumours had an inherited variant. Another 5% had changes in the tumour only.
+In the same French centre, 16% of 584 people tested because of suspicious tumours had an inherited variant. Another 5% had changes in the tumour only [@Golmard 2026].
 ### PPB types
 | Type | Age | Outlook |
 | I: cysts only | Birth to 2 | 91% alive at 5 years [@Messinger 2015] |
@@ -12938,8 +12967,8 @@ TRECs are small DNA circles left when a T cell builds its receptor. New T cells 
 ## X
 ### Outcome
 | Situation | Survival, about |
-| Transplant before 3.5 months | 94% |
-| Older, no infection | 90% |
+| Transplant before 3.5 months | 94% [@Yoo 2025] |
+| Older, no infection | 90% [@Yoo 2025] |
 | Older, active infection | 50 to 80% |
 | No treatment | Death by 1 to 2 years |
 In the Spanish programme, diagnosis was at a median of 9 days and definitive treatment at 3 months. Survival was 88%.
@@ -13001,6 +13030,7 @@ TREC screening began in parts of England in September 2021. In 2025 the UK Natio
 ## S
 Immunodeficiency UK, Bubble Foundation, Anthony Nolan.
 ## R
+- [Yoo 2025: review](https://doi.org/10.3389/fimmu.2025.1549768)
 - [Argudo-Ramírez 2026: seven years of screening](https://doi.org/10.3389/fimmu.2026.1803232)
 - [Westwood 2026: UK screening evidence review](https://doi.org/10.3310/GJMW5701)
 - [GeneReviews: X-linked SCID](https://www.ncbi.nlm.nih.gov/books/NBK1410/)

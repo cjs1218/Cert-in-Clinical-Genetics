@@ -497,7 +497,7 @@ Coffin-Siris Syndrome Foundation, Unique.
 - Refer quickly to a craniofacial unit. Surgery works best before 12 to 18 months.
 - Raised intracranial pressure can be silent. Check the optic discs.
 ## B
-Craniosynostosis affects about 1 in 2,000 to 2,500 babies. The sagittal seam is involved in about half, metopic in a quarter, coronal in a fifth, and lambdoid rarely. England has four highly specialist units: Birmingham, Liverpool, London and Oxford.
+Craniosynostosis affects about 1 in 2,000 to 2,500 babies [@Lattanzi 2017]. The sagittal seam is involved in about half, metopic in a quarter, coronal in a fifth, and lambdoid rarely. England has four highly specialist units: Birmingham, Liverpool, London and Oxford.
 ## T
 ### Growth at the seam
 Seams stay open while cells keep dividing at the edges. FGFR signals push cells to become bone. TWIST1 and ERF hold them back. Gain in the first, or loss in the second, closes the seam.
@@ -621,6 +621,7 @@ Untreated fusion leads to a fixed skull shape, and pressure in some. Crouzon syn
 ## S
 Headlines Craniofacial Support, Changing Faces.
 ## R
+- [Lattanzi 2017: review](https://doi.org/10.1002/ajmg.a.38159)
 - [Fonteles 2026: genetics review](https://doi.org/10.1016/j.spen.2026.101330)
 - [GeneReviews: FGFR craniosynostosis](https://www.ncbi.nlm.nih.gov/books/NBK1455/)
 
@@ -2573,7 +2574,7 @@ Gauchers Association, Parkinson’s UK.
 - Recessive, 1 in 4. Test well siblings.
 - c.-32-13T>G on one copy means later onset, not the infant form.
 ## B
-About 1 in 40,000 by older estimates. Newborn screening finds more, at 1 in 10,000 to 25,000, mostly later-onset types. The infant form is about 1 in 100,000 or less in Europe. The UK does not screen newborns.
+About 1 in 40,000 by older estimates [@MENA Pompe group 2015]. Newborn screening finds more, at 1 in 10,000 to 25,000, mostly later-onset types. The infant form is about 1 in 100,000 or less in Europe. The UK does not screen newborns.
 ## T
 GAA breaks down glycogen inside lysosomes. When it fails, swollen lysosomes burst and damage muscle. Recycling inside the cell (autophagy) also jams. This limits how well enzyme treatment works in damaged muscle.
 | Variant | Meaning |
@@ -2692,6 +2693,7 @@ NICE recommends avalglucosidase (TA821) and cipaglucosidase with miglustat (TA91
 ## S
 Pompe Support Network, Association for Glycogen Storage Disease UK, Muscular Dystrophy UK.
 ## R
+- [MENA Pompe group 2015: late-onset Pompe guideline](https://doi.org/10.1186/s12883-015-0412-3)
 - [Corbett 2026: NIHR review of enzyme treatment](https://doi.org/10.3310/GJRH0730)
 - [NICE TA821: avalglucosidase alfa](https://www.nice.org.uk/guidance/ta821)
 - [NICE TA912: cipaglucosidase alfa](https://www.nice.org.uk/guidance/ta912)
@@ -9243,7 +9245,7 @@ Sense, Usher Kids UK, Deafblind UK, National Deaf Children’s Society, Retina U
 - Avoid high-dose vitamin A in ABCA4 disease.
 - Drugs that slow the damage have shown an effect in trials. None is approved in the UK.
 ## B
-Stargardt disease: about 1 in 8,000 to 10,000, and higher in some gene database studies. Best disease: about 1 in 10,000 to 20,000.
+Stargardt disease: about 1 in 8,000 to 10,000, and higher in some gene database studies [@Tanna 2017]. Best disease: about 1 in 10,000 to 20,000.
 ## T
 | Gene | Condition | Inheritance |
 | ABCA4 | Stargardt, cone-rod disease | Recessive |
@@ -9351,6 +9353,7 @@ Stargardt: most reach 6/60 in central sight. Speed depends on age at onset. Peop
 ## S
 Macular Society, Retina UK, Stargardt’s Connected.
 ## R
+- [Tanna 2017: review](https://doi.org/10.1136/bjophthalmol-2016-308823)
 - [Kay 2026: gildeuretinol trial](https://doi.org/10.1001/jamaophthalmol.2026.3662)
 - [GeneReviews: Best vitelliform macular dystrophy](https://www.ncbi.nlm.nih.gov/books/NBK1167/)
 
@@ -9363,7 +9366,7 @@ Macular Society, Retina UK, Stargardt’s Connected.
 - Risks in childhood: bleeding and detachment.
 - An early gene therapy trial in 12 boys gave hope in 2026. It is not yet a treatment.
 ## B
-About 1 in 5,000 to 25,000 males. It is commoner in Finland. It is the leading cause of juvenile macular disease in boys.
+About 1 in 5,000 to 25,000 males [@Ku 2023]. It is commoner in Finland. It is the leading cause of juvenile macular disease in boys.
 ## T
 Light cells release retinoschisin, which forms double rings of eight. These help to hold retinal layers and to balance salt and water. Without it, layers split, first at the macula. Signals between the light cells and the next cells fail, which explains the small b-wave.
 ## H
@@ -9463,6 +9466,7 @@ Sight falls in the first 5 to 10 years, then is fairly steady until the 50s, whe
 ## S
 Retina UK, Macular Society, RNIB.
 ## R
+- [Ku 2023: review](https://doi.org/10.1101/cshperspect.a041288)
 - [Liang 2026: gene therapy trial](https://doi.org/10.1056/NEJMoa2515953)
 - [Hensman 2026: acetazolamide trial](https://doi.org/10.1111/ceo.70146)
 - [GeneReviews: X-linked retinoschisis](https://www.ncbi.nlm.nih.gov/books/NBK1222/)
@@ -10956,7 +10960,7 @@ Phelan-McDermid Syndrome Foundation UK, Unique, NF2 BioSolutions UK (ring 22), C
 - Cancer risk is raised, but looks limited to children under 3 (2025). The total number is small.
 - Check immunity if infections recur.
 ## B
-Estimated at 1 in 800,000 in Japan. The true figure is likely to be higher. Several hundred people are reported.
+Estimated at 1 in 800,000 in Japan [@Perrino 2024]. The true figure is likely to be higher. Several hundred people are reported.
 ## T
 | Gene | Share, about | Notes |
 | BRAF | 75% | More fits; heart disease |
@@ -11013,8 +11017,8 @@ Trametinib has been used off label in severe infant heart disease in RASopathies
 ## X
 | Feature | How often, about |
 | Cardiac involvement | 75 to 80% |
-| Pulmonary stenosis | 45% |
-| Hypertrophic cardiomyopathy | 40% |
+| Pulmonary stenosis | 45% [@Scorrano 2023] |
+| Hypertrophic cardiomyopathy | 40% [@Scorrano 2023] |
 | Intellectual disability | Nearly all; moderate to severe in most |
 | Epilepsy | 50% |
 | Eye findings | Most |
@@ -11093,6 +11097,7 @@ The 2024 international update advises following the Noonan plan.
 ## S
 CFC International, Noonan Syndrome Association, RASopathies Network, Epilepsy Action, Contact.
 ## R
+- [Scorrano 2023: review](https://doi.org/10.3390/genes14122111)
 - [Bess 2025: cancer risk, pooled cases](https://doi.org/10.1016/j.gim.2025.101423)
 - [Kenney-Jung 2024: epilepsy survey](https://doi.org/10.1002/ajmg.a.63428)
 - [Di Majo 2025: immunity](https://doi.org/10.3389/fimmu.2025.1598896)
@@ -17063,8 +17068,8 @@ Klippel-Feil Syndrome Alliance, Contact, Scoliosis Support and Research.
 - Know which genes a transplant does not fix: OSTM1 and TNFSF11, and cerebral disease from some CLCN7 variants.
 ## B
 | Form | How common, about |
-| Recessive, severe | 1 in 250,000 births |
-| Dominant (CLCN7) | 1 in 20,000 |
+| Recessive, severe | 1 in 250,000 births [@Stark 2009] |
+| Dominant (CLCN7) | 1 in 20,000 [@Polgreen 2023] |
 ## T
 | Gene | Inheritance | What to know |
 | TCIRG1 | Recessive | About half of severe disease. Transplant works |
@@ -17193,6 +17198,8 @@ A gene test settles it.
 ## S
 Osteopetrosis Support Trust, Anthony Nolan, Contact.
 ## R
+- [Stark 2009: review](https://doi.org/10.1186/1750-1172-4-5)
+- [Polgreen 2023: review](https://doi.org/10.1016/j.bone.2023.116723)
 - [Wu 2017: expert care advice](https://doi.org/10.1210/jc.2017-01127)
 - [Waguespack 2007: 94 people with CLCN7 variants](https://doi.org/10.1210/jc.2006-1986)
 - [Gök 2026: rickets and calcium in 17 children](https://doi.org/10.3389/fendo.2026.1854949)
@@ -20540,7 +20547,7 @@ DEBRA UK, Muscular Dystrophy UK, Cardiomyopathy UK.
 Births are much more common than living people, because most babies with the severe type die. Births of the severe type have fallen over 19 years. The authors think genetic advice explains part of this.
 ## T
 | Gene | Protein | Picture |
-| LAMB3 (about 80%), LAMA3, LAMC2 | Laminin-332 | Two null copies: severe. Others: intermediate |
+| LAMB3 (about 80%), LAMA3, LAMC2 | Laminin-332 | Two null copies: severe. Others: intermediate [@Mariath 2020] |
 | COL17A1 | Collagen XVII | Intermediate; enamel; alopecia |
 | ITGB4, ITGA6 | Integrin | With pyloric atresia |
 | ITGA3 | Integrin | Lung and renal disease |
@@ -20654,6 +20661,7 @@ The baby may have two copies of one parent’s chromosome 1 (isodisomy), as LAMB
 ## S
 DEBRA UK, Child Bereavement UK, Together for Short Lives.
 ## R
+- [Mariath 2020: review](https://doi.org/10.1016/j.abd.2020.05.001)
 - [Petrof 2022: England and Wales](https://doi.org/10.1111/bjd.20958)
 - [Yuen 2011: 22 babies in the Netherlands](https://doi.org/10.1111/j.1365-2133.2011.10553.x)
 - [Hammersen 2019: gentamicin](https://doi.org/10.1159/000499906)
@@ -20720,7 +20728,7 @@ Look at both parents’ toenails with shoes off. A missing big toenail may be th
 These data come from 1986 to 2002, and care has improved. A 2024 review of 157 cases found a median age of 30 at diagnosis, and as young as 6. Survival after the first cancer was often 2 to 4 years. Newer immune drugs may add time, but groups were tiny.
 ### Other causes of death
 | Organ | Risk in the severe recessive type |
-| Renal failure | 12% died of it by 35 |
+| Renal failure | 12% died of it by 35 [@Fine 2010] |
 | Cardiomyopathy | 4.5% from age 20; 19% by 35 if renal failure is counted |
 ### New wound treatments
 | Treatment | Trial | UK status, December 2026 |
@@ -20795,6 +20803,7 @@ Severe recessive disease affects, say, 1 in 300,000 births. Carriers are then 1 
 ## S
 DEBRA UK, Changing Faces.
 ## R
+- [Fine 2010: review](https://doi.org/10.1186/1750-1172-5-12)
 - [Petrof 2022: England and Wales](https://doi.org/10.1111/bjd.20958)
 - [Fine 2009: cancer risk](https://doi.org/10.1016/j.jaad.2008.09.035)
 - [Fine 2008: heart disease](https://doi.org/10.1111/j.1365-2133.2008.08697.x)
@@ -28335,7 +28344,7 @@ Thrombosis UK. NHS page on thromboses. Contact for purpura fulminans.
 - Desmopressin helps type 1. Avoid it in type 2B.
 - Gene test: R121, mainly for types 2 and 3.
 ## B
-Up to 1 in 100 people have low levels, but few bleed. About 1 in 10,000 are under a clinic. In rich countries 60 per million are registered, against 1 per million in poor ones (2023), so most of the world’s cases are missed. Type 3: about 1 to 3 per million. More women than men are found, because of periods and childbirth.
+Up to 1 in 100 people have low levels, but few bleed. About 1 in 10,000 are under a clinic [@Castaman 2026]. In rich countries 60 per million are registered, against 1 per million in poor ones (2023), so most of the world’s cases are missed. Type 3: about 1 to 3 per million. More women than men are found, because of periods and childbirth.
 ## T
 ### One protein, two jobs
 Von Willebrand factor (VWF) is a long, sticky chain made in vessel walls and platelets. It ties platelets to a cut. It also carries factor VIII and protects it. The longest chains work best. An enzyme, ADAMTS13, trims them.
@@ -28376,11 +28385,11 @@ A level of 30 to 50% with bleeding. Often no VWF variant is found. Blood group a
 | Under 0.7 | Type 2A, 2B or 2M |
 | Factor VIII much lower than VWF | 2N or haemophilia A |
 | All almost nil | Type 3 |
-Chain test (multimers) splits 2A from 2M. World advice (2021): under 30% is the disease, with or without bleeding. At 30 to 50%, bleeding must be present too.
+Chain test (multimers) splits 2A from 2M. World advice (2021): under 30% is the disease, with or without bleeding. At 30 to 50%, bleeding must be present too [@Fogarty 2020].
 ### Genetics
 - R121 is VWF alone. R90 holds it with other bleeding and platelet genes.
 - World advice prefers the gene test for type 2B, and a gene or binding test for type 2N.
-- Type 1 with a level over 30%: a gene test seldom helps.
+- Type 1 with a level over 30%: a gene test seldom helps [@Fogarty 2020].
 - Type 3: needed for carrier, prenatal and antibody risk advice.
 ## V
 ### What large studies show
@@ -28452,6 +28461,8 @@ Tranexamic acid, hormone coil, pill. Check ferritin yearly. Do not call it “no
 ## S
 The Haemophilia Society, with its women’s group. Local haemophilia centre.
 ## R
+- [Castaman 2026: review](https://doi.org/10.3324/haematol.2024.286058)
+- [Fogarty 2020: review](https://doi.org/10.1111/bjh.16681)
 - [James 2021: world advice on diagnosis](https://doi.org/10.1182/bloodadvances.2020003265)
 - [Connell 2021: world advice on care](https://doi.org/10.1182/bloodadvances.2020003264)
 - [Borràs 2017: Spanish cohort](https://doi.org/10.3324/haematol.2017.168765)
@@ -51901,7 +51912,7 @@ Cystic Fibrosis Trust. CMV Action. Antenatal Results and Choices.
 - Large echogenic kidneys with a normal bladder are named in the R21 criteria.
 - Polydactyly or a brain defect: Meckel or Bardet-Biedl.
 ## B
-Echogenic kidneys result from many tiny cysts, poor formation, or salt and protein in the tubules. The sign varies from a passing normal finding to lethal disease. A UK series followed 316 fetuses. Nearly all had both sides affected, and 15% had an abnormal karyotype. Other anomalies decided the outcome more than brightness did.
+Echogenic kidneys result from many tiny cysts, poor formation, or salt and protein in the tubules. The sign varies from a passing normal finding to lethal disease. A UK series followed 316 fetuses. Nearly all had both sides affected, and 15% had an abnormal karyotype [@Yulia 2021]. Other anomalies decided the outcome more than brightness did.
 ## T
 ### Causes by size
 | Kidneys | Think of |
