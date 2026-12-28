@@ -3331,8 +3331,8 @@ H Yellow eyes with fasting, stress or illness. • Drug plans (irinotecan, ataza
 E Normal apart from mild jaundice. No large spleen.
 I Unconjugated bilirubin, usually under 80 µmol/l, with normal liver enzymes, blood count and reticulocytes. • Genotype (R176) only if it changes care.
 D Haemolysis, Crigler-Najjar type 2, hepatitis, heart failure, Rotor and Dubin-Johnson syndromes (conjugated).
-N Harmless, and linked to lower heart disease risk. Gallstones are slightly more common. With spherocytosis or thalassaemia, jaundice is worse.
-M Reassure in writing. • No diet, no follow-up. • Record it for prescribers: lower irinotecan starting dose in people with two copies.
+N Harmless, and linked to lower death rates, though this is not proof of cause. Gallstones are slightly more common. With spherocytosis or thalassaemia, jaundice is worse.
+M Reassure in writing. • No diet, no follow-up. • Record it for prescribers: start irinotecan at 70% of the dose with two low-function copies (UK guideline, 2026).
 G Autosomal recessive trait. Relatives do not need testing.
 P May lengthen newborn jaundice. Otherwise no effect.
 S British Liver Trust.
@@ -3343,8 +3343,8 @@ H Itch, sleep loss, jaundice, growth, diarrhoea, deafness (type 1). • Mother�
 E Scratch marks, short stature, liver and spleen, rickets, bruising and clubbing.
 I Bile acids very high. • GGT low or normal in types 1 and 2, high in type 3. • R171. • Vitamins, clotting, alpha-fetoprotein, ultrasound. • Biopsy with BSEP stain.
 D Biliary atresia, Alagille syndrome, bile acid synthesis defects (no itch), cystic fibrosis, ARC syndrome (VPS33B), and benign recurrent cholestasis.
-N Type 2 progresses fastest, with about 5 to 15% liver cancer risk in childhood. Many need transplant by the teens. Milder variants cause episodes only.
-M Vitamins and nutrition. • IBAT inhibitor (odevixibat is a NICE option), rifampicin. • Bile diversion. • Transplant: cures liver disease, but type 1 diarrhoea can worsen. • AFP and ultrasound every 6 months in type 2.
+N Type 2 progresses fastest, with a liver cancer risk by 15 of 4% to 34%, highest with two stop variants. Many need transplant by the teens. Milder variants cause episodes only.
+M Vitamins and nutrition. • IBAT inhibitor (odevixibat: NICE HST17, from 6 months), rifampicin. • Bile diversion. • Transplant: cures liver disease, but type 1 diarrhoea can worsen. • AFP and ultrasound every 6 months in type 2.
 G Autosomal recessive, 1 in 4. Carriers may have pregnancy cholestasis, gallstones or drug-induced jaundice, notably with ABCB4. Avoid the combined pill in carriers with symptoms.
 P Monitor bile acids in carrier mothers. Prenatal testing by known variants.
 S Children’s Liver Disease Foundation, PFIC Network.
@@ -3356,7 +3356,7 @@ E Liver and spleen, rickets. CTX: Achilles lumps, cataract, spasticity, ataxia, 
 I Low or normal GGT and normal routine bile acids. • Urine bile acids by mass spectrometry. • Cholestanol for CTX. • R171, or neurology panels. • MRI: dentate nuclei change.
 D PFIC, biliary atresia, vitamin E lack, familial hypercholesterolaemia, spinocerebellar ataxia, and sitosterolaemia (ABCG5, ABCG8).
 N Without treatment: liver failure or progressive neurological disease. Early treatment reverses liver disease and prevents most CTX disability.
-M Cholic acid (synthesis defects) or chenodeoxycholic acid (CTX) for life. • Vitamins. • Statin added in some with CTX. • Cataract surgery, bone and heart care.
+M Cholic acid (synthesis defects) or chenodeoxycholic acid (CTX) for life. NHS England funds both. • Vitamins. • Statin added in some with CTX. • Cataract surgery, bone and heart care.
 G Autosomal recessive, 1 in 4. Test siblings at once, as treatment is preventive.
 P Discuss continued bile acid treatment with the specialist team. Test newborn siblings early.
 S Metabolic Support UK, CTX Alliance.
@@ -3365,7 +3365,7 @@ S Metabolic Support UK, CTX Alliance.
 B Nerve cells fail to reach the end of the bowel by week 12. It affects about 1 in 5,000 births, four boys to one girl. RET variants are found in about half of familial and 15 to 35% of isolated cases. A common RET enhancer variant adds risk.
 H First stool after 48 hours, green vomit, constipation from birth, fever with bloating. • Family bowel surgery, thyroid cancer. • Length of affected bowel.
 E Swollen belly, tight rectum, pigment and hearing (Waardenburg), face (Mowat-Wilson, Down), breathing in sleep, growth.
-I Suction rectal biopsy. • R218 for RET in long segment, familial or cysteine codon concern. • Array or R27 if syndromic.
+I Suction rectal biopsy. • R438 (holds RET) in long segment, familial or syndromic disease. • R218 only with features of MEN2. • Array or R27 if syndromic.
 D Cystic fibrosis (meconium ileus), hypothyroidism, small left colon, visceral myopathy (ACTG2), MEN2B, and simple constipation.
 N Most have good function after surgery, though soiling or constipation lasts in many. Enterocolitis affects about a third and can be fatal.
 M Washouts then pull-through surgery. • Urgent care for fever and swelling. • RET codon 609, 611, 618 or 620 variants cause both this and MEN2A: manage thyroid risk. • Long-term bowel support.
@@ -3377,7 +3377,7 @@ S Children’s bowel charity ERIC, Contact.
 B The bowel turns and fixes in weeks 5 to 12. Incomplete rotation affects up to 1 in 500 at autopsy, but causes illness in about 1 in 6,000 births.
 H Green vomit, sudden pain, collapse, slow growth. • Heart disease, breathing problems, bowel wall defects.
 E Belly, circulation, heart, organ position, other anomalies.
-I Upper GI contrast study at once. • Ultrasound of vessels. • Echocardiogram and spleen scan if organs are misplaced. • R139 for laterality. • Array or R27 with other anomalies.
+I Upper GI contrast study at once, or ultrasound of the vessels first in some UK centres. • Echocardiogram and spleen scan if organs are misplaced. • R139 for laterality. • Array or R27 with other anomalies.
 D Duodenal atresia, pyloric stenosis (milk vomit, not green), sepsis, Hirschsprung disease, and FLNA, CCBE1, FOXF1 and Cornelia de Lange disorders.
 N Twisting can destroy the bowel within hours, mostly in the first month, but risk remains for life. Outcome is excellent if caught early.
 M Emergency surgery (Ladd procedure). • Short bowel care if bowel is lost. • Planned surgery debated for chance findings with heterotaxy. • Vaccines and antibiotics if no spleen.
@@ -3393,7 +3393,7 @@ I Ultrasound of the pylorus. • Blood gas: low chloride, high bicarbonate, low 
 D Reflux, overfeeding, cow’s milk allergy, malrotation (green), raised skull pressure, adrenal crisis (high potassium), and metabolic disease.
 N Cured by surgery with no lasting effect.
 M Correct fluids and salts first. • Pyloromyotomy. • Feed within hours.
-G Multifactorial with a sex threshold. Affected father: sons 5%, daughters 2 to 3%. Affected mother: sons 15 to 20%, daughters 7%. Brothers of an affected boy: about 4%; of an affected girl: about 9%. The less often affected sex carries more risk genes.
+G Multifactorial with a sex threshold. Affected father: sons 5%, daughters 2 to 3%. Affected mother: sons 15 to 20%, daughters 7%. Brothers of an affected boy: about 4%; of an affected girl: about 9%. A large Danish study (2010) found about 3% for siblings, with no difference by sex. The less often affected sex carries more risk genes.
 P Not detectable before birth. Tell parents the signs to watch for.
 S Contact.
 

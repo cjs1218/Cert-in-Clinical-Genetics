@@ -537,6 +537,20 @@ conjugated bilirubin; unconjugated bilirubin = bilirubin is conjugated when the 
 Kasai operation = an operation that joins a loop of bowel to the liver to let bile drain in biliary atresia.
 kernicterus = brain damage from very high unconjugated bilirubin.
 phototherapy = blue light treatment that changes bilirubin in the skin so that the body can remove it.
+cholestasis = bile that cannot flow out of the liver, so that bile acids build up in the blood.
+bile acid; bile acids = substances made by the liver from cholesterol that help the body to absorb fat.
+GGT = a liver enzyme in the blood. In children with cholestasis, a low or normal level is a key clue.
+cholestanol = a substance close to cholesterol. A high blood level points to cerebrotendinous xanthomatosis.
+irinotecan = a cancer drug that is cleared by the UGT1A1 enzyme. Slow clearance causes severe side effects.
+ganglion cells = nerve cells in the bowel wall that let it relax and move stool along.
+enterocolitis = serious inflammation of the bowel, with fever, swelling and foul loose stools.
+heterotaxy = organs in the chest and belly that are placed in an unusual left to right pattern.
+macrolide; macrolides = a group of antibiotics that includes erythromycin, azithromycin and clarithromycin.
+Carter effect = the higher risk in relatives of a person of the less often affected sex.
+lactase = the gut enzyme that digests lactose, the sugar in milk.
+lactase persistence = keeping the lactase enzyme into adult life, due to a dominant switch variant.
+convergent evolution = the same trait arising separately in different groups.
+sacrosidase = an enzyme medicine taken with food that digests table sugar.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

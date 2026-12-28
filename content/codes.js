@@ -276,6 +276,7 @@ const CODE_NAMES = {
  "R423": "NIPD for Retinoblastoma - haplotype testing",
  "R430": "Inherited prostate cancer",
  "R431": "Genome-wide DNA Methylation Profiling to Aid Variant Interpretation",
+ "R438": "Paediatric pseudo-obstruction syndrome",
  "R441": "Unexplained death in infancy and sudden unexplained death in childhood",
  "R442": "Variant re-interpretation",
  "R444": "NICE approved PARP inhibitor treatment",

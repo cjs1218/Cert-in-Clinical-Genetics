@@ -24246,4 +24246,1094 @@ Children’s Liver Disease Foundation. British Liver Trust for adults.
 - [Strauss 2006: twenty patients](https://doi.org/10.1007/s00431-005-0055-2)
 - [Schröder 2021: transplant and scarring](https://doi.org/10.1111/ctr.14219)
 - [Maruo 2016: type 2 and Gilbert](https://doi.org/10.1111/jgh.13071)
+
+@gilbert-syndrome
+## K
+- A harmless variation that raises bilirubin a little. About 1 in 10 to 1 in 20 people have the gene pattern. Most never know.
+- Clue: yellow eyes when fasting, ill, tired or after hard exercise. All else is normal.
+- Gene: UGT1A1. Two copies of the *28 variant is the usual cause in Europeans.
+- It is not liver disease. No diet, scan or follow-up is needed.
+- It matters for one main reason: some drugs, above all irinotecan.
+- The person should carry the label in the GP record, so that prescribers can see it.
+- R176 exists, but only if the result will change care.
+## B
+Two copies of *28 are found in about 1 in 10 people of European or African descent, and more in some groups. In UK GP records only about 180 in 100,000 have the diagnosis. It is found more often in men, at around 35. Men make more bilirubin, and so go over the line more often.
+## T
+### The gene
+UGT1A1 joins bilirubin to a sugar, so that it can leave in bile. The start switch of the gene has a repeat of TA. The usual number is six. *28 has seven. The switch works less well, and the enzyme falls to about 30%.
+### Common variants
+| Name | Change | Where common |
+| *28 | Seven TA repeats | Europe, Africa, South Asia |
+| *6 | p.Gly71Arg | East Asia |
+| *37 | Eight TA repeats | Africa |
+| *36 | Five TA repeats | Africa; raises enzyme |
+### Same gene, worse disease
+Loss of nearly all enzyme gives <a href="#ref-crigler-najjar-syndrome">Crigler-Najjar syndrome</a>. The three levels blend into each other.
+### Why does fasting matter?
+Fasting releases fat and slows the enzyme. Bilirubin can double in two days.
+## H
+- When do the eyes go yellow? Fasting, viral illness, periods, lack of sleep, exercise.
+- Dark urine, pale stools, itch, weight loss: if yes, it is something else.
+- Gallstones, anaemia, spleen removed in the family (<a href="#ref-hereditary-spherocytosis">spherocytosis</a>).
+- New drugs. HIV treatment. Cancer treatment planned?
+- Tiredness and tummy pain. Many people report these.
+- Newborn jaundice in the person or their children.
+## E
+| Look at | Find |
+| Whites of the eyes | Faint yellow, in daylight |
+| Skin | Normal |
+| Liver and spleen | Not felt. If felt, look for another cause |
+| Signs of liver disease | None: no red palms, no spider spots |
+| Anaemia | None |
+## I
+- Bilirubin raised, mostly unconjugated. Usually under 70 to 80 micromol/l.
+- ALT, ALP, GGT and albumin normal.
+- Full blood count, film and reticulocytes normal.
+- Repeat when well and fed. A second normal liver panel is enough to make the diagnosis.
+- No fasting test and no scan are needed.
+### Genetics
+R176 is a targeted test. The wording is: raised unconjugated bilirubin, no red cell breakdown, and a result that will help management. It is not for curiosity. UGT1A1 is also on R171 and R98 for severe disease.
+### Think again if
+Bilirubin is over 80, the conjugated part is over 20%, liver tests are abnormal, or the person is anaemic.
+## V
+### Is it good for you?
+| UK study | Finding |
+| 2013: 4,266 with the label, 21,968 without | Death rate was about half |
+| 2011: 504,206 adults | Higher normal bilirubin went with less lung cancer and lung disease |
+| 2012: 130,052 people starting a statin | Very low bilirubin went with more heart events |
+Bilirubin is an antioxidant. But these are not trials. People with the label tend to be healthier, see doctors, and smoke less. Smoking itself lowers bilirubin. Gene studies give a mixed answer. So say “linked with”, not “protects”.
+### Does it cause symptoms? (2025)
+9,240 people with the label were compared with 150,846 others in UK GP data. Tummy pain and tiredness were more common up to 5 years before the diagnosis. This may be because such people have more blood tests. Listen, but look for other causes.
+### Irinotecan
+This cancer drug is cleared by UGT1A1. With two low-function copies the active form builds up. White cells fall, and diarrhoea can be severe.
+| Type | First dose, UK advice of 2026 |
+| Two low-function copies | 70% of standard, then adjust |
+| One low-function copy | Standard |
+| None | Standard |
+The Dutch guideline (2023) says the same, and calls the test essential.
+## X
+### Sum 1: how common is it?
+If *28 makes up 32% of gene copies, two copies are found in 0.32 × 0.32 = 10%. One copy: 2 × 0.32 × 0.68 = 44%.
+### Sum 2: child of an affected parent
+Partner not tested. The child gets one *28 for certain. The chance of a second is 32%. So about 1 in 3.
+### Sum 3: who is at risk from irinotecan?
+In 1,000 patients about 100 have two copies. If serious low white cells occur in 30% of them and 15% of the rest (example), then 30 + 135 = 165 events. Lowering the first dose helps the 100, but most events are in people without the pattern. So blood counts still matter for all.
+## D
+| Condition | Difference |
+| Red cell breakdown | High reticulocytes; low haptoglobin |
+| <a href="#ref-crigler-najjar-syndrome">Crigler-Najjar type 2</a> | Bilirubin over 100; jaundice from birth |
+| <a href="#ref-g6pd-deficiency">G6PD deficiency</a> | Dark urine after broad beans, drugs or illness |
+| Dubin-Johnson and Rotor | Conjugated bilirubin; dark urine |
+| Hepatitis, blocked duct | Abnormal enzymes |
+| Heart failure | Breathless; big liver |
+| Drugs: rifampicin, atazanavir | Timing |
+Gilbert syndrome is common, so it often sits beside another condition and makes it look worse.
+## N
+Normal life. Slightly more gallstones, above all with red cell disease. No cirrhosis and no liver cancer. It needs no follow-up.
+## M
+### The talk
+- “Your liver is healthy. It clears one yellow pigment slowly.”
+- Eat regularly, and drink during illness.
+- Alcohol: normal advice.
+- Paracetamol at normal doses is safe.
+### Drugs to flag
+| Drug | What to do |
+| Irinotecan | Lower first dose if two copies |
+| Sacituzumab govitecan | More low white cells reported; watch closely |
+| Atazanavir | Yellow eyes; harmless, but may lead people to stop |
+| Nilotinib, pazopanib and others | Bilirubin rise may be mistaken for liver harm |
+### In cancer clinic
+Ask for UGT1A1 testing before irinotecan, where it is on offer. The UK expert guideline (July 2026) supports it. In November 2026 NHS funding was said to be near. Check the current rule.
+## G
+- Behaves as recessive, with mild effect in some people with one copy.
+- No family testing is needed.
+- It is a good first lesson in how a common gene variant can matter only when a certain drug is given.
+- If found by chance on a genome test, tell the person and the GP in one line.
+## P
+- No effect on pregnancy.
+- Newborn: jaundice may be deeper or last longer, more so if breast fed or with G6PD deficiency or spherocytosis. Follow the usual bilirubin charts.
+## Q
+? A student of 20 has yellow eyes after a fast. ALT is normal and he is not anaemic. What test?
+= Repeat bilirubin with a split and reticulocytes. If only unconjugated is raised, no more tests.
+? She has bowel cancer and Gilbert syndrome, and will start irinotecan. What do you say?
+= Tell oncology. With two low-function copies the first dose should be 70%.
+? Bilirubin is 110 since birth and phenobarbital halves it. Is this Gilbert syndrome?
+= No. It is Crigler-Najjar type 2.
+? He asks if he will live longer.
+= Studies show a link with lower death rates. They do not prove that bilirubin is the reason.
+## W
+- Do not use the label if ALT is raised.
+- Do not blame severe tiredness on it without other checks.
+- Do not forget to tell oncology.
+## S
+British Liver Trust. Guts UK.
+## R
+- [UK guideline 2026: UGT1A1 and irinotecan](https://doi.org/10.1002/bcp.70659)
+- [Hulshof 2023: Dutch guideline](https://doi.org/10.1038/s41431-022-01243-2)
+- [Horsfall 2013: death rates](https://doi.org/10.1111/jgh.12279)
+- [Veeravalli 2025: symptoms in UK records](https://doi.org/10.2147/CLEP.S520589)
+
+@progressive-familial-intrahepatic-cholestasis
+## K
+- Bile cannot leave the liver cells, so bile acids build up. The child itches badly and the liver scars.
+- PFIC is a family of recessive diseases. Name the gene: ATP8B1, ABCB11, ABCB4, TJP2 and others.
+- GGT is the key blood test. Low or normal in most types, high in ABCB4 disease.
+- ABCB11 disease with two stop variants carries a liver cancer risk of about 1 in 3 by age 15.
+- Odevixibat blocks the return of bile acids from the gut. NICE recommends it from 6 months.
+- Itch ruins sleep, growth and family life. Treat it as an emergency of comfort.
+- Carriers may itch in pregnancy or have gallstones.
+## B
+About 1 in 50,000 to 100,000 births, for all types. About 10 to 15% of children with cholestasis have it.
+## T
+### How bile is made
+| Gene | Protein | Job |
+| ABCB11 | BSEP | Pumps bile acids out |
+| ATP8B1 | FIC1 | Keeps the cell wall in order |
+| ABCB4 | MDR3 | Adds fat that shields the duct from bile acids |
+| TJP2 | Tight junction | Seals the gaps between cells |
+| NR1H4 | FXR | Senses bile acids, controls the pumps |
+| MYO5B | Myosin 5B | Carries pumps to the surface |
+| USP53, KIF12 and others | Various | Rarer; some with hearing loss |
+### Why is GGT low?
+GGT sits on the bile side of the cell. Bile acids wash it into the blood when they reach the duct. If they never get out, GGT stays low. In ABCB4 disease bile acids do get out and harm the duct, so GGT is high.
+### Mild forms
+The same genes cause attacks that come and go (benign recurrent cholestasis), itch in pregnancy, gallstones in the young, and jaundice after a drug.
+## H
+- Age at first itch. Babies cannot scratch: they are cross, rub, and do not sleep.
+- Jaundice that comes and goes.
+- Bleeding or bruising (vitamin K).
+- Watery diarrhoea, short height, hearing loss, pancreatitis (ATP8B1).
+- Very bad diarrhoea in infancy (MYO5B).
+- Related parents.
+- Mother: itch in pregnancy, the pill, gallstones.
+- Drugs: amoxicillin with clavulanate, hormones.
+## E
+| Sign | How to check |
+| Scratch marks | Arms, legs, ears, back. Look at blood on the sheets |
+| Shiny nails | Polished by scratching |
+| Thick, dry skin | Backs of hands and feet |
+| Jaundice | Eyes; may be absent |
+| Growth | Height falls before weight |
+| Bones | Wide wrists; bowed legs (vitamin D) |
+| Reflexes and gait | Lost reflexes (vitamin E) |
+| Liver and spleen | Firm liver; spleen later |
+| Hearing | Test all |
+## I
+- Bile acids: very high, often over 200 micromol/l.
+- GGT, split bilirubin, ALT, clotting.
+- Vitamins A, D, E and K.
+- Alpha-fetoprotein and ultrasound.
+- Stool elastase if diarrhoea.
+- Liver biopsy with BSEP and MDR3 stains, if genes are unclear.
+### Genetics
+- R171: cholestasis in the newborn once common causes are out; before 18 with no cause; or lasting over 3 months. It also covers cholestasis of pregnancy that starts in the second trimester, or with bile acids over 42 in the third.
+- It holds ATP8B1, ABCB11, ABCB4, TJP2, NR1H4, MYO5B, USP53, KIF12, VPS33B, VIPAS39 and ZFYVE19.
+- SLC51A was not on R171 when checked.
+- Test the parents to prove that the two variants are on different copies.
+## V
+### ABCB11: the variant predicts the future (2020)
+264 children in many countries.
+| Variant group | Half kept their own liver to | Liver cancer by 15 |
+| 1: at least one mild (p.Asp482Gly or p.Glu297Gly) | 20 years | 4% |
+| 2: other missense | 7 years | 7% |
+| 3: both stop the protein | 3.5 years | 34% |
+Surgery to divert bile helped groups 1 and 2.
+### ATP8B1: the variant does not (2021)
+130 children. 44% had their own liver at 18. Stop variants were no worse than others.
+### Drugs that block bile acid return
+| Result | Drug | Dummy |
+| Odevixibat (62 children, types 1 and 2): better itch scores | 55% | 30% |
+| Odevixibat: good fall in bile acids | 33% | 0% |
+| Maralixibat (93 children, many types; result in ABCB11 group): itch score | Down 1.7 | Down 0.6 |
+| Maralixibat: bile acids, micromol/l | Down 176 | Up 11 |
+Diarrhoea was the main side effect. Both trials lasted about 6 months and were funded by the makers. Children with two stop variants in ABCB11 do not respond, as there is no pump to help.
+## X
+### Sum 1: next child
+1 in 4. Healthy siblings are carriers with chance 2/3.
+### Sum 2: a carrier brother marries
+Carriers of a harmful ABCB11 variant: say 1 in 150 (example). Risk = 2/3 × 1/150 × 1/4 = 1 in 900.
+### Sum 3: liver cancer
+Group 3 child, now 2, own liver kept. About 1 in 3 by 15. In group 1 it is 1 in 25. So the plan for scans and transplant differs by genotype.
+## D
+| Condition | Difference |
+| <a href="#ref-biliary-atresia">Biliary atresia</a> | High GGT; pale stools; first weeks |
+| <a href="#ref-alagille-syndrome">Alagille syndrome</a> | High GGT; heart; spine; face |
+| <a href="#ref-bile-acid-synthesis-disorders">Bile acid synthesis defects</a> | Low GGT but no itch; bile acids low |
+| ARC syndrome (VPS33B, VIPAS39) | Bent joints; kidney loss |
+| <a href="#ref-alpha-1-antitrypsin-deficiency">Alpha-1 antitrypsin deficiency</a> | Low level |
+| <a href="#ref-cystic-fibrosis">Cystic fibrosis</a> | Sweat test |
+| Smith-Lemli-Opitz and others | Signs outside the liver |
+| Drug jaundice | Timing |
+## N
+- ABCB11: fastest. Many need a transplant in childhood.
+- ATP8B1: slower. Diarrhoea and short height stay.
+- ABCB4: later childhood to adult life. Gallstones, scarring and duct cancer.
+- TJP2: severe, with early liver cancer.
+- After transplant, ABCB11 disease can seem to come back, as the body makes antibodies to the new pump.
+## M
+### Itch and bile acids
+- Odevixibat (NICE HST17, 2022): PFIC, age 6 months and over.
+- We found no NICE guidance for maralixibat in PFIC when checked.
+- Ursodeoxycholic acid: best in ABCB4 disease.
+- Rifampicin; naltrexone or others by the specialist.
+- Short nails, cool room, soft cotton, creams.
+### Surgery
+Diverting bile to the skin or gut lowers bile acids in types 1 and 2. Used less now that drugs exist.
+### Food
+Medium-chain fats, extra calories, vitamins A, D, E and K. Check clotting before any procedure.
+### Transplant
+Cures the liver in ABCB11 disease. In ATP8B1 disease diarrhoea and fatty liver may get worse after it.
+### Cancer checks
+Alpha-fetoprotein and ultrasound every 6 months in ABCB11 and TJP2 disease, from the first year.
+## G
+- Autosomal recessive.
+- Carriers: ask women about itch in pregnancy. One ABCB4 or ABCB11 variant can give pregnancy cholestasis, gallstones or drug jaundice.
+- Carriers with such a history should avoid the combined pill and tell doctors before new drugs.
+- Parents as living donors: test and examine them first.
+## P
+- CVS or PGT-M with known variants.
+- Pregnancy cholestasis: check bile acids. Over 100 micromol/l the risk of stillbirth rises, so timing of birth changes (RCOG).
+- Bile acid blockers: little pregnancy data.
+## Q
+? A baby of 5 months does not sleep, rubs constantly and has GGT of 20 with bile acids of 300. What group of diseases?
+= Low-GGT cholestasis. Send R171, give vitamin K and refer to a liver centre.
+? Two ABCB11 stop variants are found. What must the plan include?
+= Liver cancer checks from now, and early transplant talks. Odevixibat is unlikely to work.
+? The mother itched in pregnancy. Is it linked?
+= Yes, she carries one variant. Tell her to avoid the combined pill and to have bile acids checked next time.
+? The child has diarrhoea and hearing loss. Which gene?
+= ATP8B1.
+## W
+- Do not treat scratching as eczema when creams fail. Check bile acids.
+- Do not be reassured by a normal GGT.
+- Do not forget liver cancer checks in small children.
+## S
+Children’s Liver Disease Foundation. PFIC Network. ICP Support for pregnancy itch.
+## R
+- [van Wessel 2020: ABCB11 types](https://doi.org/10.1016/j.jhep.2020.02.007)
+- [van Wessel 2021: ATP8B1](https://doi.org/10.1002/hep.31787)
+- [Thompson 2022: odevixibat](https://doi.org/10.1016/S2468-1253%2822%2900093-0)
+- [Miethke 2024: maralixibat](https://doi.org/10.1016/S2468-1253%2824%2900080-3)
+- [NICE HST17](https://www.nice.org.uk/guidance/hst17)
+
+@bile-acid-synthesis-disorders
+## K
+- The liver cannot turn cholesterol into normal bile acids. Toxic half-made products build up.
+- They are rare, but treatable with a capsule. Missing them costs a liver or a brain.
+- Babies: jaundice with low GGT, low routine bile acids and no itch.
+- Cerebrotendinous xanthomatosis (CTX, gene CYP27A1): childhood diarrhoea, cataracts before 20, tendon lumps, then unsteadiness and memory loss.
+- Ask for cholestanol in the blood, and bile acids in urine by mass spectrometry.
+- NHS England funds cholic acid and chenodeoxycholic acid (CDCA).
+- Start before age 24 in CTX, and nerve damage can be prevented.
+## B
+HSD3B7 disease is the commonest in babies. CTX was thought to be very rare. Gene data suggest 1 in 135,000 to 460,000 Europeans and up to 1 in 36,000 South Asians. So most people with it are not diagnosed.
+## T
+### Two jobs of bile acids
+They carry fat and vitamins into the body, and they switch off their own production. With no end product, the first enzyme (CYP7A1) runs without a brake. This makes even more toxic waste. Giving a normal bile acid puts the brake back on.
+### Genes
+| Gene | Picture |
+| HSD3B7 | Baby jaundice; kidney cysts or stones; cirrhosis later |
+| AKR1D1 | Early liver failure; can look like iron overload |
+| CYP7B1 | Baby liver failure, or spastic legs in adults (SPG5) |
+| CYP27A1 | CTX |
+| AMACR | Adult nerve disease, seizures, eye signs |
+| BAAT, SLC27A5 | Poor fat absorption; vitamin lack |
+| PEX genes | <a href="#ref-zellweger-spectrum-disorder">Zellweger spectrum</a> |
+### Why the brain in CTX?
+Cholestanol builds up in tendons, eye lens and brain.
+## H
+### Baby
+Jaundice past 2 weeks, pale stools, bleeding, poor growth. No itch.
+### Child or adult
+- Diarrhoea since infancy with no cause.
+- Cataract operation as a child or teenager.
+- Learning problems, ADHD, autism, seizures.
+- Broken bones.
+- Trips and falls, slurred speech, change in mood or behaviour.
+- Lumps on the heels.
+- Heart disease at a young age with normal cholesterol.
+- Related parents; a sibling who had “neonatal hepatitis”.
+## E
+| Sign | How to check |
+| Tendon lumps | Pinch the Achilles between finger and thumb. It is thick and firm. Feel elbows, knees and hands |
+| Cataract | Dull red reflex with an ophthalmoscope |
+| Stiff legs | Fast knee jerks; toes go up |
+| Unsteady | Heel to toe walk |
+| Neuropathy | Loss of vibration at the toes; high arches |
+| Memory | Short bedside test |
+| Baby | Jaundice, big liver, bruises, soft bones |
+## I
+### Blood and urine
+- GGT normal or low. Routine bile acids low or normal, as the test cannot see the odd ones.
+- Clotting, vitamins A, D, E and K.
+- Urine bile acids by mass spectrometry, before any bile acid treatment. Ursodeoxycholic acid can hide the result: stop it first if safe.
+- CTX: plasma cholestanol; urine bile alcohols. Cholesterol is often normal.
+### Scans
+MRI in CTX: bright dentate nuclei in the cerebellum. Spectroscopy may show a lipid peak. Bone density.
+### Genetics
+- R171 for babies. It holds HSD3B7, AKR1D1, CYP7B1, CYP27A1, AMACR and BAAT.
+- R98 if a metabolic disease is likely.
+- Adults: R60 (stiff legs), R54 (ataxia), R56 (dystonia and related) or R78 (neuropathy) all hold CYP27A1.
+- R31 for childhood cataract holds CYP27A1 too.
+- SLC27A5 and CYP7A1 were not on R171 when checked.
+## V
+### HSD3B7: 39 patients in China (2021)
+| Finding | Number |
+| Jaundice as a baby | 32 |
+| Came after age 1, some with cirrhosis | 7 |
+| Kidney cysts, stones or calcium | 10 of 35 |
+| Treated with CDCA | 33 |
+| Liver tests became normal | 24 |
+| Died or had a transplant | 7 |
+Kidney changes went away with treatment in some. The variants did not predict outcome.
+### CTX: age at treatment decides (Netherlands, 2019)
+56 patients, middle follow-up 8 years.
+| Started treatment | Result |
+| Before 24 | Nerve signs went away, and no new ones came |
+| After 24 | 61% got worse |
+### Stopping treatment (RESTORE, 2025)
+A randomised study in adults. When CDCA was swapped for a dummy pill for 4 weeks, cholestanol rose nearly 3 times, and 61% needed rescue. Nerve outcomes were not tested, as the study was short. The drug makers paid.
+### Cataracts as a clue (USA, 2019)
+170 people with unexplained cataract in both eyes from age 2 to 21. Three (1.8%) had CTX. This is hundreds of times the usual rate.
+### Newborn screening
+Blood spot methods work. The UK does not screen for it.
+## X
+### Sum 1: siblings
+1 in 4 each. In CTX test all of them, well or not, as treatment prevents disease.
+### Sum 2: is it worth testing?
+A girl of 14 has cataracts in both eyes with no cause: 1.8%. She also has lifelong diarrhoea. Say this is seen in 50% of CTX and 5% of others (example). Odds 0.018 × 10 = 0.18. New chance about 15%. A blood test settles it.
+### Sum 3: child of a woman with CTX
+If carriers are 1 in 250, risk = 1 × 1/250 × 1/2 = 1 in 500.
+## D
+| Condition | Difference |
+| <a href="#ref-progressive-familial-intrahepatic-cholestasis">PFIC</a> | Itch; very high bile acids |
+| <a href="#ref-biliary-atresia">Biliary atresia</a> | High GGT |
+| <a href="#ref-familial-hypercholesterolaemia">Familial hypercholesterolaemia</a> | Tendon lumps, high LDL, no nerve signs |
+| Sitosterolaemia (ABCG5, ABCG8) | High plant sterols; low platelets |
+| <a href="#ref-hereditary-spastic-paraplegia">Spastic paraplegia</a> | No cataract or lumps |
+| Vitamin E lack | Low vitamin E; ataxia |
+| Multiple sclerosis | Attacks; MRI pattern |
+| Niemann-Pick C | Eyes cannot look down; big spleen |
+## N
+Untreated babies get cirrhosis or die. With early treatment most do well. Untreated CTX leads to dementia, a wheelchair and early death. Late treatment slows disease, but parkinsonism does not respond.
+## M
+### Bile acids
+| Disease | Drug |
+| HSD3B7, AKR1D1, others | Cholic acid; CDCA in some countries |
+| CTX | CDCA. Cholic acid if it harms the liver |
+- NHS England policy (2019) covers both drugs for these diseases.
+- Do not use ursodeoxycholic acid alone: it does not put the brake on.
+- Watch liver tests, growth, urine bile acids or cholestanol.
+- For life. Missed doses matter.
+### Also in CTX
+Cataract surgery, bone care, heart risk, epilepsy, mood, physiotherapy. A statin may be added.
+### National care
+Metabolic and liver centres. For adults, a lysosomal or metabolic unit.
+## G
+- Autosomal recessive.
+- CYP27A1 p.Pro384Leu is found in over 1% of genes in some groups. Alone, or in two copies, it may not cause the classic disease. Prove it with cholestanol.
+- CYP7B1: the same variants may cause baby liver failure in one person and stiff legs in another.
+- A stored newborn blood spot can sometimes be tested after a death.
+## P
+- Labels advise against CDCA in pregnancy, from animal studies. In 19 pregnancies, 11 stayed on it with no problems seen. One woman who stopped got worse. Plan with the metabolic team.
+- Test the newborn in the first days if the risk is 1 in 4.
+- CVS or PGT-M with known variants.
+## Q
+? A jaundiced baby has a normal GGT, low bile acids and no itch. What test comes before treatment?
+= Urine bile acids by mass spectrometry. Then R171.
+? A man of 30 has unsteady walking, cataracts at 15 and thick heel tendons with normal cholesterol. What blood test?
+= Plasma cholestanol, for CTX.
+? His sister is 17 and well. What do you do?
+= Test her now. Treatment before nerve signs can prevent them.
+? Why does giving a bile acid help, when the gene is still faulty?
+= It switches off the first enzyme, so less toxic waste is made.
+## W
+- Do not start ursodeoxycholic acid before taking the urine, unless you must.
+- Do not call tendon lumps cholesterol disease if LDL is normal.
+- Do not stop CDCA for convenience.
+## S
+Metabolic Support UK. CTX Alliance. Alex, The Leukodystrophy Charity.
+## R
+- [Zhao 2021: HSD3B7](https://doi.org/10.1186/s13023-021-02041-7)
+- [Stelten 2019: age at treatment in CTX](https://doi.org/10.1212/WNL.0000000000006731)
+- [Kisanuki 2025: RESTORE](https://doi.org/10.1016/j.gim.2025.101449)
+- [Freedman 2019: cataracts and CTX](https://doi.org/10.1001/jamaophthalmol.2019.3639)
+- [Appadurai 2015: how common](https://doi.org/10.1016/j.ymgme.2015.10.010)
+- [Zaccai 2024: pregnancy](https://doi.org/10.1016/j.gim.2024.101086)
+
+@hirschsprung-disease
+## K
+- Nerve cells are missing from the end of the bowel, so it cannot relax. Stool builds up behind it.
+- Clue: no first stool by 48 hours, a swollen belly and green vomit in a term baby.
+- RET is the main gene. Common and rare variants add up: over 80% heritable.
+- Family risk depends on the length of bowel and the sex of the affected child.
+- About 3 in 10 have other signs or a chromosome change. Look at the whole baby.
+- Four RET codons (609, 611, 618, 620) cause both this and MEN2A thyroid cancer.
+- The gene test is R438, not R218. R438 says it is to be used for Hirschsprung disease.
+- Fever, swelling and foul loose stools mean enterocolitis. It can kill in hours.
+## B
+1 in 5,000 births. Four boys to one girl for the short form, close to equal for the long form.
+## T
+### The journey
+Neural crest cells enter the gut near the mouth at week 5 and reach the end by week 7. RET on their surface tells them to grow and move. If they stop early, the rest of the bowel has no nerve cells.
+### Length
+| Type | Share | Pattern |
+| Short: rectum and sigmoid | About 80% | Multifactorial |
+| Long: beyond the sigmoid | About 15% | Often one main gene |
+| Whole colon | About 5% | Often one main gene |
+### Three layers of risk
+| Layer | Example | Effect |
+| Common switch variants | RET enhancer, near the gene | Small each; five or more are found in 1 in 6 people |
+| Rare variants in genes | RET, EDNRB, EDN3, SOX10, ZEB2, others | About 10 times |
+| Chromosome changes | Trisomy 21; missing or extra pieces | About 60 times |
+### Syndromes
+| Syndrome | Gene | Clue |
+| <a href="#ref-down-syndrome">Down syndrome</a> | Trisomy 21 | About 10% of all cases |
+| <a href="#ref-waardenburg-syndrome">Waardenburg type 4</a> | SOX10, EDNRB, EDN3 | Deaf; white forelock; pale eyes |
+| <a href="#ref-mowat-wilson-syndrome">Mowat-Wilson</a> | ZEB2 | Uplifted ear lobes; seizures |
+| Central hypoventilation | PHOX2B | Stops breathing in sleep |
+| Goldberg-Shprintzen | KIF1BP | Small head; learning disability |
+| L1 syndrome | L1CAM | Large ventricles; bent thumbs |
+| <a href="#ref-multiple-endocrine-neoplasia-type-2">MEN2A</a> | RET | Thyroid cancer in the family |
+## H
+- Hours to first stool. Weeks of pregnancy.
+- Vomit colour, belly swelling, feeding.
+- Older child: constipation since birth, never clean without help, thin.
+- Fever with loose foul stools.
+- Hearing, breathing in sleep, fits, development.
+- Family: bowel surgery, stomas, thyroid cancer, adrenal tumours, deafness.
+- Ask how much bowel was affected. Get the pathology report.
+## E
+| Sign | How to check |
+| Belly | Round, tight, drum-like |
+| Rectum | Tight; a gush of gas and stool after the finger is withdrawn |
+| Hair and eyes | White lock; very pale or different eyes |
+| Skin | Pale patches |
+| Ears | Lobe turns up like a small bowl |
+| Hands | Thumbs held in |
+| Tone and face | Down syndrome |
+| Heart | Murmur |
+| Lips and tongue | Small lumps: MEN2B, which gives constipation too |
+## I
+### Diagnosis
+Suction rectal biopsy: no ganglion cells and thick nerve fibres. A contrast enema shows the narrow and the wide part. It can look normal in babies.
+### Who needs genetics?
+- Everyone: examine, hearing, heart murmur, family tree.
+- Test: long segment or whole colon, family history, any other sign, or a female with severe disease. Many centres now test all.
+### Which test?
+- R438 (paediatric pseudo-obstruction). It holds RET, EDNRB, EDN3, SOX10, PHOX2B, ZEB2, L1CAM, ERBB3 and ACTG2.
+- Array for any extra sign.
+- R27 if there is learning disability or an unknown syndrome. KIF1BP is here, not on R438.
+- R333 if breathing stops in sleep: the PHOX2B repeat needs its own test.
+- R218 only if medullary thyroid cancer or other MEN2 features are present.
+- GDNF, ECE1, NRG1 and SEMA3C were on no panel when checked.
+## V
+### How much can genes explain? (2019)
+190 patients in the USA.
+| Finding | Patients | Others |
+| Five or more risk variants in RET switches | 48% | 17% |
+| Rare variant in one of 24 genes | 35% | 5% |
+| Large chromosome change | 11% | 0.2% |
+A genetic risk was found in 72%. Risk to a person ranged from 1 in 18,800 to 1 in 120. This is a research result, not an NHS test.
+### Life after surgery (London, 2021)
+186 people, middle age 28. Bowel control was worse than in others, but got better with age. Leaking urine was common in young women. 42% of children had a clear drop in quality of life. So follow-up should not stop at surgery.
+### RET: too little and too much
+Loss of RET function causes missing nerve cells. Gain of function causes MEN2. Codons 609 to 620 do both: RET is always on, but too little reaches the cell surface.
+## X
+### Sum 1: family risk by length and sex
+| Affected child | Brother | Sister |
+| Boy, short | 5% | 1% |
+| Girl, short | 5% | 3% |
+| Boy, long | 17% | 13% |
+| Girl, long | 33% | 9% |
+Overall about 4%. These are old figures, from before gene tests.
+### Sum 2: a RET loss variant in the father
+Child has 1 in 2 for the variant. Published penetrance is about 72% in males and 51% in females.
+- Son: 0.5 × 0.72 = 36%.
+- Daughter: 0.5 × 0.51 = 26%.
+### Sum 3: why the rarer sex gives more risk
+Girls are affected less, so an affected girl carries more risk variants. Her relatives share them. This is the Carter effect.
+## D
+| Condition | Difference |
+| <a href="#ref-cystic-fibrosis">Meconium ileus</a> | Thick stool; CFTR |
+| <a href="#ref-congenital-hypothyroidism">Hypothyroidism</a> | TSH and free T4 |
+| Meconium plug, small left colon | Mother with diabetes; clears |
+| <a href="#ref-intestinal-malrotation">Malrotation</a> | Green vomit; may collapse |
+| Visceral myopathy (ACTG2) | Big bladder; nerve cells present |
+| Bowel atresia | X-ray |
+| Simple constipation | Began after 1 month; normal growth |
+## N
+- Most children gain control, though many have some soiling or constipation.
+- Enterocolitis affects about a third, before or after surgery.
+- Whole colon disease: feeding through a drip for months or years in some.
+- Adults: work, sex life and birth may be affected. Ask.
+## M
+### At diagnosis
+Drip, stomach tube, rectal washouts. Then remove the part with no nerve cells and bring healthy bowel down.
+### Enterocolitis
+Fever, swelling, foul loose stools, sleepiness. Hospital at once: washouts, antibiotics, fluids. Give parents a written plan. Children with Down syndrome are at higher risk.
+### RET result
+- Codon 609, 611, 618 or 620: refer for MEN2 care. Offer family testing. Thyroid surgery timing depends on codon and calcitonin.
+- Loss-of-function variant: no thyroid plan needed, but ask the lab to state this clearly.
+### Later
+Diet, laxatives or loperamide, bowel nurse, psychology, and a move to adult care.
+## G
+- Use the gene result if there is one. If not, use the table.
+- Examine parents: hearing, skin, constipation, thyroid.
+- Down syndrome: use the chromosome risk for the family.
+- PHOX2B: dominant, but a parent may have a mild or mosaic form.
+- Polygenic scores are for research.
+## P
+- Scans rarely show it.
+- For the next baby: no discharge until stool is passed, and early review for swelling.
+- CVS or PGT-M for clear single-gene causes.
+- Women after surgery: many can have a vaginal birth, but plan it with the surgeon.
+## Q
+? A term baby has passed no stool by 60 hours and vomits green. Biopsy shows no ganglion cells to the splenic flexure. Which code?
+= R438. Add an array if there are other signs.
+? RET p.Cys620Arg is found. What else must you do?
+= Treat as MEN2A: refer, check calcitonin and metanephrines, and test relatives.
+? A couple have a girl with whole colon disease and no gene found. Risk for a son?
+= About 1 in 3 from the old tables.
+? A baby has this disease and needs help to breathe in sleep.
+= PHOX2B. Send R333.
+## W
+- Do not send R218 for simple Hirschsprung disease.
+- Do not quote 4% for everyone.
+- Do not wait for a stool sample in a sick child with swelling and fever.
+## S
+ERIC, The Children’s Bowel and Bladder Charity. Contact.
+## R
+- [Tilghman 2019: genes and risk](https://doi.org/10.1056/NEJMoa1706594)
+- [Kyrklund 2020: European guideline](https://doi.org/10.1186/s13023-020-01362-3)
+- [Davidson 2021: adult outcomes](https://doi.org/10.1016/j.jpedsurg.2021.01.043)
+- [Montalva 2023: overview](https://doi.org/10.1038/s41572-023-00465-y)
+
+@intestinal-malrotation
+## K
+- The bowel did not turn and fix in place before birth. It hangs on a narrow stalk and can twist.
+- Green vomit in a baby is an emergency until proved otherwise. Twisting can kill the bowel in hours.
+- Most cases are isolated, and family risk is low.
+- About a third or more have other findings: heart, bowel wall, diaphragm or organs on the wrong side.
+- Think of laterality genes (R139) when the heart, spleen or liver is misplaced.
+- Do an array if there are other defects or developmental delay.
+- Genetics never comes before the surgeon.
+## B
+Some lack of turning is found in up to 1 in 100 to 1 in 500 people. It causes illness in about 1 in 6,000 births. Half to three quarters of these come in the first month.
+## T
+### Normal turning
+Between weeks 5 and 10 the gut grows out into the cord. It turns 270 degrees and goes back. The start is then fixed on the left and the end on the right, with a wide base.
+### When it goes wrong
+The two ends lie close together. The base is narrow. Bands of tissue may cross and block the gut.
+### Left and right
+Genes such as ZIC3, PKD1L1 and MMP21, and the hair-like cilia of the early embryo, set left from right. The gut follows. So malrotation is part of nearly every laterality disorder.
+### Genes and syndromes
+| Cause | Clue |
+| Laterality genes: ZIC3, PKD1L1, NODAL pathway | Heart, spleen, liver |
+| FOXF1 | Lung vessel disease; ureters |
+| <a href="#ref-cornelia-de-lange-syndrome">Cornelia de Lange</a> | Brows meet; small hands; reflux |
+| CCBE1, FAT4 | Swelling from lymph; learning disability |
+| FLNA | Boys; bowel does not move; brain nodes |
+| L1CAM, KMT2D, DHCR7 and others | See each syndrome |
+| Trisomy 13, 18, 21 | Other signs |
+## H
+- Colour of vomit. Show a colour card. Green like spinach or peas counts. Parents and doctors often say “yellow” for bile.
+- Sudden crying, then quiet. Blood in the stool is late.
+- Older child: tummy pain that comes and goes, vomiting, poor weight gain, “cyclical vomiting”.
+- Heart defect, chest infections, wet cough, ear disease.
+- Scans in pregnancy.
+- Family: heart defects, swapped organs, bowel surgery as a baby.
+## E
+| Sign | How to check |
+| Belly | May be soft and flat early. This does not rule it out |
+| Shock | Cool hands, slow capillary refill, fast heart |
+| Tender, swollen, bloody stool | Late and grave |
+| Heart position | Listen on both sides |
+| Liver edge | Feel on the left as well |
+| Navel | Hernia or defect |
+| Face, hands | Syndrome signs |
+| Swelling of the limbs | CCBE1 |
+## I
+### Now
+- Call the surgeon first.
+- Contrast X-ray of the upper gut: the start of the bowel does not cross to the left, or looks like a corkscrew.
+- Ultrasound: the vessels are swapped or swirl like a whirlpool. Some UK children’s centres now start with this.
+- A normal plain X-ray does not rule it out.
+- If the baby is collapsed: theatre, no scan.
+### Later
+- Echocardiogram and spleen scan if anything is misplaced.
+- Nasal nitric oxide if wet cough and swapped organs (<a href="#ref-primary-ciliary-dyskinesia">ciliary disease</a>).
+### Genetics
+- R139: classic heterotaxy in more than one body system; a single defect of the heterotaxy type; or a mix such as oesophageal atresia with malrotation.
+- Array (R28) for other defects or delay.
+- R27 for a likely syndrome. R21 before birth.
+- R330 for FOXF1 with severe newborn lung pressure.
+- R331 for short bowel or bowel that does not work.
+- Isolated malrotation, well child: no gene test.
+## V
+### Green vomit in UK newborns (2017)
+165 term babies in the first week, sent to surgical centres over 3 months.
+| Outcome | Share |
+| Surgical cause | 22% |
+| Delay could have cost bowel | 7% |
+Two babies with a surgical problem had a normal X-ray. An earlier London series found 46%. So most are not surgical, but none can be left.
+### Arrays (Sweden, 2019)
+47 people with symptoms. Five had a rare change: extra 7q11.23, extra 16p13.11, missing 18q, HDAC8 or FOXF1. All five had other signs as well.
+### Planned surgery in heterotaxy? (USA, 2023)
+4,797 newborns with malrotation, 16% with heterotaxy. After the operation, those with heterotaxy had more infections, sepsis and clots. Twisting later was not seen in either group. So many teams now watch well babies with heart disease. This was a database study, and it cannot settle the point.
+## X
+### Sum 1: next baby, isolated
+There is no good study. Usual advice is about 1 to 2% or less, with a clear plan for green vomit.
+### Sum 2: heterotaxy, no gene found
+About 5 to 10% for a brother or sister to have a heart or laterality defect. Offer fetal heart scans.
+### Sum 3: ZIC3 in a boy
+X-linked. Mother carrier: 1 in 2 for each son.
+### Sum 4: PKD1L1 or MMP21, two variants
+1 in 4.
+### Sum 5: how sure is a normal test?
+Say 10% of babies with green vomit have malrotation (example). Contrast study finds 95% and is wrong in 5% of others.
+- Missed: 0.10 × 0.05 = 0.005. True normal: 0.90 × 0.95 = 0.855.
+- Chance after a normal test: 0.005 / 0.86 = 0.6%.
+Small, but not nil. If the story goes on, look again.
+## D
+| Condition | Difference |
+| Duodenal atresia | “Double bubble” on X-ray; Down syndrome |
+| <a href="#ref-pyloric-stenosis">Pyloric stenosis</a> | Milk vomit, not green; 2 to 8 weeks |
+| <a href="#ref-hirschsprung-disease">Hirschsprung disease</a> | No stool; swollen |
+| Meconium ileus | <a href="#ref-cystic-fibrosis">Cystic fibrosis</a> |
+| Sepsis | Ill; can vomit green |
+| Inguinal hernia | Look in the groin |
+| Cyclical vomiting | Only after malrotation is ruled out |
+## N
+With quick surgery nearly all do well. If the bowel dies, the child may need feeding through a drip for life, or bowel transplant. Twisting again after surgery is rare. Later blockage from scar tissue affects some.
+## M
+### The operation
+Ladd procedure: untwist, cut the bands, widen the base, and place the small bowel on the right and the large on the left. The appendix is often removed, as it would sit in the wrong place.
+### Tell the family
+Keep a letter that says where the bowel and appendix are. Any green vomit or bad pain needs hospital, for life.
+### If the spleen is missing or does not work
+Extra vaccines, daily antibiotics, and a fever plan.
+### Chance finding in a well adult or child
+Discuss with a surgeon. Many advise surgery in the young, and less often in older adults.
+## G
+- Isolated: low risk. No test of relatives.
+- A few families show dominant inheritance. Ask about baby bowel surgery on both sides.
+- Heterotaxy: examine parents, offer an echocardiogram if history suggests it, and test R139.
+- Array finding: test the parents before giving a risk.
+## P
+- Rarely seen by itself. A scan may show the stomach on the wrong side, a missing gallbladder or a vein difference.
+- With diaphragm hernia or a wall defect, malrotation is expected.
+- For the next baby after heterotaxy: fetal heart scan, and look at stomach, liver and spleen.
+## Q
+? A baby of 5 days vomits once. It is green. She looks well with a soft belly. Can she stay at home?
+= No. She needs same-day surgical review and imaging.
+? A boy has malrotation, several spleens and a heart defect. Which test?
+= R139. Check the spleen and give vaccines.
+? The parents of a child with isolated malrotation want a gene test.
+= None is useful. Give the plan for green vomit in any later baby.
+? The array shows a deletion near FOXF1. What else worries you?
+= Lung vessel disease and other defects. Check the heart and lungs.
+## W
+- Do not trust a soft belly.
+- Do not accept “yellow vomit” without seeing the colour.
+- Do not let genetics or scans delay theatre in a sick baby.
+## S
+Contact. Short bowel groups if bowel is lost. Heart charities for heterotaxy.
+## R
+- [Ojha 2017: UK audit of green vomit](https://doi.org/10.1136/archdischild-2016-312208)
+- [Salehi Karlslätt 2019: arrays](https://doi.org/10.1002/mgg3.549)
+- [Huerta 2023: heterotaxy and surgery](https://doi.org/10.1016/j.jpedsurg.2023.02.013)
+- [McCurdie 2024: ultrasound first](https://doi.org/10.1007/s00247-024-06067-4)
+
+@pyloric-stenosis
+## K
+- The muscle at the outlet of the stomach thickens after birth and blocks it.
+- Clue: forceful milk vomits, not green, at 2 to 8 weeks, in a hungry baby.
+- Boys are affected about 4 to 5 times as often as girls.
+- It is the classic exam example of multifactorial inheritance with a sex difference.
+- The old rule: relatives of affected girls have higher risks. A very large Danish study did not confirm this.
+- Erythromycin or azithromycin in the first 2 weeks of life raises the risk about 30 times.
+- No gene test is used. Surgery cures it.
+## B
+About 1 to 3 per 1,000 babies. Rates have fallen in several countries. It is commoner in first-born, preterm, bottle-fed and white babies.
+## T
+### Threshold model
+Many genes and exposures add up to a hidden total called liability. Disease appears above a line. For girls the line is higher. So a girl who is affected has more risk factors, and passes on more.
+### What is known
+| Gene near the signal | Note |
+| BARX1 | Helps to build the stomach |
+| EML4 | Raises the odds about 2.3 times |
+| APOA1 | Blood fats; raises the odds about 1.6 times |
+| MBNL1, NKX2-5 | Muscle and heart development |
+Common variants explain about 30% of risk. Low cholesterol at birth may play a part.
+### Syndromes with pyloric stenosis
+<a href="#ref-smith-lemli-opitz-syndrome">Smith-Lemli-Opitz syndrome</a>, <a href="#ref-cornelia-de-lange-syndrome">Cornelia de Lange syndrome</a>, some chromosome changes, and FLNA disease. Look for them if there are other signs.
+## H
+- Age at start, force and colour of vomit. Is he hungry straight after?
+- Wet nappies, weight.
+- Antibiotics for the baby, or the mother if breast feeding. Which day?
+- Bottle or breast. Born early?
+- Was a parent, brother or sister operated on for it? Which parent?
+- Development and other defects.
+## E
+| Sign | How to check |
+| Dehydration | Sunken soft spot, dry mouth, few wet nappies |
+| Waves | Shine a light across the belly during a feed. Waves pass from left to right |
+| “Olive” lump | Feel gently, right of the midline above the navel, while feeding |
+| Weight | Plot. It may be below birthweight |
+| Jaundice | In a few, from low liver enzyme function |
+| Genitals and toes | Hypospadias and joined second and third toes: Smith-Lemli-Opitz syndrome |
+## I
+- Ultrasound: muscle 3 mm or thicker, channel 15 mm or longer.
+- Blood gas: chloride low, bicarbonate high. Potassium low.
+- High potassium with low sodium points to <a href="#ref-congenital-adrenal-hyperplasia">adrenal crisis</a>.
+- No genetic test. Use an array or R27 only for other signs; 7-dehydrocholesterol if Smith-Lemli-Opitz syndrome is possible.
+## V
+### Family study (Denmark, 2010)
+Two million children. 3,362 had surgery.
+| Relative affected | How many times the usual risk |
+| Identical twin | 182 |
+| Non-identical twin | 29 |
+| Brother or sister | 18.5 |
+| Half-sibling | 5 |
+| Cousin | 3 |
+Heritability was 87%. Risk did not differ by sex of the child, sex of the relative, or mother’s or father’s side.
+### So is the Carter effect wrong?
+Cedric Carter’s UK families from the 1960s showed a clear effect. They were collected through hospitals, and rates were higher then. The Danish data cover everyone, but few affected women have had children yet. In the exam, give the classic teaching and then say that newer data did not confirm it. In clinic, use 3 to 5% for a sibling, and give a higher range for children of affected mothers.
+### Macrolide antibiotics (Denmark, 2014)
+Nearly a million babies.
+| Who took it, and when | Risk |
+| Baby, first 2 weeks | 30 times: about 24 extra cases per 1,000 |
+| Baby, day 14 to 120 | 3 times |
+| Mother, in the 2 weeks after birth | 3.5 times |
+A review of studies (2016) also found a clear rise, about 13 times the odds, for erythromycin in the first 2 weeks. Some babies still need these drugs, for example for whooping cough. Then watch closely.
+## X
+### Sum 1: brother or sister
+Usual risk 1.8 per 1,000. Times 18.5 = 33 per 1,000, about 3%.
+### Sum 2: identical twin
+0.0018 × 182 = 0.33. About 1 in 3. If genes alone decided it, it would be 100%.
+### Sum 3: the classic table (Carter)
+| Affected parent | Son | Daughter |
+| Father | 5% | 2 to 3% |
+| Mother | 15 to 20% | 7% |
+### Sum 4: use of a sibling rule
+For a multifactorial trait, sibling risk is close to the square root of the population risk. Square root of 0.002 = 0.045, or 4.5%. This fits well.
+## D
+| Condition | Difference |
+| Reflux, overfeeding | Effortless; growing well |
+| <a href="#ref-intestinal-malrotation">Malrotation</a> | Green vomit |
+| Cow’s milk allergy | Eczema, blood in stool, loose stool |
+| Raised pressure in the head | Tense soft spot; head growth |
+| Adrenal crisis | High potassium |
+| Metabolic disease | Acid blood, sleepy |
+| Urine infection | Urine test |
+## N
+Cure is complete. The muscle returns to normal in months. It does not come back. Adults may have a small scar and no other effect.
+## M
+### Before surgery
+It is a medical emergency, but not a surgical one. Correct fluid, chloride and potassium first, over a day or two. Bicarbonate should be under about 28 to 30.
+### Surgery
+The muscle is split down to the lining (pyloromyotomy), by keyhole or a small cut. Feeds start within hours. Some vomiting for a day or two is normal.
+### Atropine
+Used in Japan and in babies who cannot have surgery. It takes longer and works less often.
+## G
+- Give a figure and a plan, not a test.
+- Sibling: about 3 to 5%. Child of an affected father: about 1 in 20 for a son. Child of an affected mother: up to 1 in 5 or 6 for a son in older data.
+- Ask people to tell the midwife and health visitor.
+- Avoid needless macrolides in the first weeks for at-risk babies.
+- If two or more close relatives are affected, quote a higher figure and look for a syndrome.
+## P
+- It is not there before birth, so scans cannot find it.
+- No reason to change the birth plan.
+- Breast feeding may lower the risk.
+- Mother with a chest infection near the birth: choose another antibiotic if one will do.
+## Q
+? A boy of 5 weeks vomits milk across the room and is hungry. Which salts will be low?
+= Chloride and potassium, with high bicarbonate.
+? His mother had surgery for this as a baby. What is the classic risk to her sons?
+= 15 to 20%. Say that newer Danish data did not find a difference by parent.
+? Why would relatives of affected girls have higher risk?
+= Girls need more risk factors to be affected, so the family shares more of them.
+? A baby of 6 days needs treatment for whooping cough contact. What do you warn about?
+= Macrolides may be needed, but raise the risk of pyloric stenosis. Return if there is forceful vomiting.
+## W
+- Do not rush to theatre with abnormal salts.
+- Green vomit is not pyloric stenosis.
+- Do not send genes in a well baby with no other signs.
+## S
+Contact.
+## R
+- [Krogh 2010: families in Denmark](https://doi.org/10.1001/jama.2010.784)
+- [Lund 2014: macrolides](https://doi.org/10.1136/bmj.g1908)
+- [Fadista 2019: six gene regions](https://doi.org/10.1093/hmg/ddy347)
+- [Feenstra 2013: blood fats](https://doi.org/10.1001/jama.2013.242978)
+- [Murchison 2016: erythromycin review](https://doi.org/10.1007/s00383-016-3971-5)
+
+@lactose-intolerance
+## K
+- Most adults in the world make little lactase. This is the original human state, not a disease.
+- Keeping lactase into adult life (persistence) is a dominant trait. It comes from a switch variant near the gene.
+- Malabsorption means the sugar is not digested. Intolerance means it causes symptoms. Many people have the first and not the second.
+- Most can still take a glass of milk a day.
+- A newborn with watery diarrhoea from the first feeds may have congenital lactase deficiency (LCT). This is rare, recessive and serious.
+- There is no NHS gene test for the common type. None is needed.
+- It is not cow’s milk allergy.
+## B
+Low lactase in adults is found in about 5 to 15% of people in Britain and Scandinavia, 50% or more around the Mediterranean, and most people in East Asia, West Africa and native America. A much quoted world estimate of 68% (2017) comes from a paper that was retracted in January 2025. Do not use it.
+## T
+### The switch
+LCT makes lactase. Its on-off switch lies inside the gene next door, MCM6. After weaning the switch is turned down in most mammals. A single letter change keeps it on.
+| Variant | Where |
+| −13910 C>T | Europe, North India, some of Central Asia |
+| −14010 G>C | East Africa |
+| −13915 T>G | Arabia |
+| −13907 C>G | Ethiopia, Sudan |
+### Evolution in action
+The same trait arose more than once, in different peoples who kept animals. This is called convergent evolution. It is one of the strongest signs of natural selection in human genes.
+### Four different things
+| Name | Cause |
+| Adult type | Normal switch-off |
+| Secondary | Damage to the gut lining: infection, coeliac disease |
+| Developmental | Very preterm babies |
+| Congenital | Two harmful LCT variants |
+## H
+- What food, how much, and how soon after? Bloating, wind, cramps, loose stool within 30 minutes to 2 hours.
+- Age at start. A new start in an adult follows gut infection or another disease.
+- Weight loss, blood, waking at night, anaemia: not lactose.
+- Does yoghurt or hard cheese cause trouble? These have little lactose.
+- Medicines contain tiny amounts, which rarely matter.
+- Baby: day the diarrhoea began, and any relation to feeds. Related parents, Finnish family.
+- Rash, wheeze, swelling: allergy.
+## E
+| Look at | Find |
+| Adult type | Normal |
+| Weight and height | Falling: look for coeliac or bowel disease |
+| Skin | Eczema or hives: allergy. Blisters: coeliac disease |
+| Baby with congenital type | Dry, thin, sore bottom, round belly |
+| Stool in the nappy | Water, sour smell |
+## I
+- Two weeks with no lactose, then bring it back. This is the best test. Do both parts.
+- Hydrogen breath test if unclear. Antibiotics and slow gut upset it.
+- Coeliac blood test in anyone with lasting symptoms.
+- Congenital type: acid stool with sugar. Quick stop when lactose is removed. Then LCT.
+### Genetics
+- Adult type: no code, and no need. A gene result does not tell you who has symptoms.
+- Congenital type: LCT is on R331. It is for severe diarrhoea in the first 28 days with critical care or drip feeding, and lasting 14 days or more. LCT is also on R98 and R27.
+## V
+### Did milk drive the change? (2022)
+7,000 traces of fat on old pots from 550 sites over 9,000 years.
+- Europeans used milk for thousands of years before the variant was common.
+- The amount of milk used did not explain the rise.
+- Famine and infection fitted better. A hungry or sick person with diarrhoea from milk may have died.
+- In half a million people in UK Biobank, the genotype had little effect on how much milk they drank, or on health.
+So today’s effect is small, though the past effect was strong.
+### How much milk is safe?
+Blinded studies show that most people with low lactase can take about 12 g at once, the amount in a glass of milk (250 ml). More is possible if spread through the day or taken with food.
+### Mendelian randomisation
+This variant has been used to ask if milk causes or prevents disease. Take care: it differs greatly between regions of Europe, so ancestry can mislead.
+## X
+### Sum 1: how common are people with persistence?
+If T is 75% of copies in Britain, those with none are 0.25 × 0.25 = 6%. So 94% have at least one, and keep lactase.
+### Sum 2: two parents who drink milk have a child who cannot
+Each parent may carry one T. In Britain, a milk-drinking adult carries just one with chance (2 × 0.75 × 0.25) / 0.94 = 40%. Both: 16%. Child with none: 16% × 1/4 = 4%. So it is common, and says nothing about who the father is.
+### Sum 3: both parents intolerant
+All their children will be too, as adults. Babies and toddlers will still digest milk.
+### Sum 4: congenital disease in Finland
+1 in 60,000 births. Gene frequency 1/245, carriers 1 in 122. Sister of an affected child: 2/3 × 1/122 × 1/4 = 1 in 730 for her child.
+## D
+| Condition | Difference |
+| Irritable bowel syndrome | Other foods too; often both |
+| Coeliac disease | Antibodies; anaemia |
+| Cow’s milk protein allergy | Baby; eczema, blood, vomiting; tiny amounts matter |
+| Crohn’s disease | Pain, weight loss, raised calprotectin |
+| Giardia | Travel; stool test |
+| <a href="#ref-sugar-malabsorption">Glucose-galactose malabsorption</a> | Newborn; does not stop with lactose-free milk that has glucose |
+| <a href="#ref-sugar-malabsorption">Sucrase-isomaltase deficiency</a> | Starts with fruit or weaning |
+| <a href="#ref-galactosaemia">Galactosaemia</a> | Ill, jaundiced; a different disease |
+## N
+Adult type: lifelong, but harmless. The gut bacteria can adapt if small amounts are taken often. Secondary type: goes in weeks. Congenital type: normal life if found early. Some have high calcium and kidney calcium as babies.
+## M
+### Adult type
+- Find your own limit. Few need to avoid it completely.
+- Hard cheese, yoghurt and lactose-free milk are fine.
+- Lactase tablets or drops help some.
+- Calcium and vitamin D from other foods.
+### Baby after gastroenteritis
+Go on with breast milk. Change formula only if diarrhoea lasts over 2 weeks.
+### Congenital type
+Stop breast milk and normal formula. Use lactose-free formula (glucose based). Lactose-free diet for life, with small amounts later in some.
+### Avoid harm
+Do not put a child on a milk-free diet for a long time without a dietitian.
+## G
+- Persistence is dominant. People with one copy have about half the enzyme, and are fine.
+- Say clearly: tolerance or not is no test of family ties.
+- Congenital type: autosomal recessive, 1 in 4. Test the newborn, or start lactose-free formula at birth until the result is back.
+- Home gene kits report this trait. They may be right about the gene, but cannot say who will have symptoms.
+## P
+- No effect on pregnancy. Many women tolerate more milk late in pregnancy.
+- Check calcium intake.
+- Congenital type: CVS is possible but rarely asked for, as treatment works.
+## Q
+? A baby has had watery diarrhoea from day 2 on breast milk and stops when given clear fluids. Which two sugar diseases?
+= Congenital lactase deficiency and glucose-galactose malabsorption. Send R331.
+? A man of West African descent has bloating after a pint of milk. Does he need tests?
+= No, if he is otherwise well. A trial without lactose is enough.
+? Both parents drink milk but the teenager cannot. Is this possible?
+= Yes. Persistence is dominant, so two carriers can have a child with none.
+? Why is lactase persistence a good lesson in regulatory variants?
+= The change lies in the next gene, MCM6, and alters when LCT is on, not the protein.
+## W
+- Do not call it an allergy.
+- Do not blame lactose for weight loss or anaemia.
+- Do not quote the retracted 68% figure.
+## S
+Guts UK. Allergy UK explains the difference from milk allergy.
+## R
+- [Evershed 2022: milk, disease and evolution](https://doi.org/10.1038/s41586-022-05010-7)
+- [Ségurel 2017: evolution of persistence](https://doi.org/10.1146/annurev-genom-091416-035340)
+- [Anguita-Ruiz 2020: world maps of variants](https://doi.org/10.3390/nu12092689)
+- [Ranciaro 2014: African variants](https://doi.org/10.1016/j.ajhg.2014.02.009)
+
+@sugar-malabsorption
+## K
+- Some babies cannot absorb certain sugars. Water follows the sugar, and pours out as diarrhoea.
+- Timing is the clue. From the first feeds: SLC5A1 (or LCT). At weaning or with fruit and medicine syrup: SI.
+- Test at the bedside: stop feeds. Sugar diarrhoea stops within a day. Other inherited diarrhoeas go on.
+- SLC5A1 disease (glucose-galactose malabsorption) kills without treatment. Fructose-based formula cures the diarrhoea.
+- Standard rehydration drink makes it worse, as it holds glucose.
+- SI disease (sucrase-isomaltase deficiency) is often called toddler diarrhoea or irritable bowel.
+- Both are autosomal recessive, 1 in 4.
+## B
+SLC5A1 disease: a few hundred people reported. More where parents are related, and in Old Order Amish. SI disease: about 1 in 500 to 5,000 by older estimates in Europeans, but 3 to 10% in Inuit in Greenland, Canada and Alaska.
+## T
+### How sugar is taken in
+| Sugar | Enzyme | Then carried by |
+| Lactose (milk) | Lactase (LCT) | SGLT1 |
+| Sucrose (table sugar) | Sucrase-isomaltase (SI) | SGLT1 and GLUT5 |
+| Starch | Amylase, then SI and maltase | SGLT1 |
+| Glucose, galactose | None needed | SGLT1 (SLC5A1) |
+| Fructose | None needed | GLUT5 (SLC2A5) |
+| Trehalose (mushrooms) | Trehalase (TREH) | SGLT1 |
+SGLT1 moves one glucose with two sodium ions, and water follows. This is why rehydration drinks work in cholera, and why they fail here.
+### In the kidney
+SGLT1 also takes back a little glucose from urine. So urine may hold some glucose while blood glucose is normal.
+## H
+- Day the diarrhoea began. Is it mistaken for urine in the nappy? It often is.
+- What is in the feed? Breast milk holds lactose, which is glucose and galactose.
+- Does it stop when feeds stop?
+- SI: worse after fruit, juice, sweets, medicine syrups, pasta. Child avoids sweet food.
+- Kidney stones.
+- Related parents. Babies who died of dehydration.
+- Adults: “irritable bowel” with wind and loose stool since childhood.
+## E
+| Look at | Find |
+| Hydration | Dry, sunken eyes. Skin may feel doughy if sodium is high |
+| Belly | Round, noisy |
+| Nappy area | Red and raw from acid |
+| Stool | Water; put a urine bag or cotton wool to tell it from urine |
+| Growth | Falls below birthweight |
+| Rest | Normal. Odd hair, face or skin suggests another gut disease |
+## I
+### In the baby
+- Sodium (often high), kidney tests, glucose, blood gas, calcium.
+- Stool: acid (pH under 5.5) and sugar present.
+- Fasting test for 12 to 24 hours with drip fluids. Stool stops.
+- Change to fructose-based formula. Stool becomes normal within days. This makes the diagnosis.
+- Glucose in urine with normal blood glucose.
+- Kidney scan for calcium.
+### In the older child or adult
+- Trial with no sucrose for 2 to 4 weeks, then bring it back.
+- Breath test after sucrose. Enzyme level in a small bowel biopsy is the old standard.
+### Genetics
+- R331: severe diarrhoea starting in the first 28 days that needs critical care or drip feeding, and lasts 14 days or more. It holds SLC5A1, SI and LCT.
+- An SI child who starts at weaning does not meet this. SI is also on R98 and R27. Speak to the lab.
+- SLC2A5 and TREH were on no panel when checked.
+## V
+### SLC5A1: 107 reported cases (2020)
+| Finding | Share |
+| Diagnosis took over 1 month | About half |
+| High calcium or kidney stones | 19% |
+| Got better on fructose formula | 97% |
+| Died | 2% |
+Reports come from people who were found. Others die with no diagnosis.
+### What do they eat later? (2021)
+Six people aged 0.7 to 26. The diet was high in fat and protein and low in carbohydrate. They ate more glucose with age, but still far less than others.
+### SI in Inuit (Canada, 2015)
+One variant, c.273_274delAG, made up 17% of gene copies. So about 3% have two.
+### Good for adults? (Greenland, 2022)
+In over 6,500 adults, those with two copies weighed 5 kg less and had lower blood fats. The sugar reaches gut bacteria, which turn it into acetate. The effect in children is still harmful.
+### SI and irritable bowel (2018)
+A common variant (p.Val15Phe) raised the odds of irritable bowel about 1.4 times. This is a small effect. The work was partly paid for by a company. It does not support gene testing for everyone with irritable bowel.
+### Enzyme drops (Leeds, 2015)
+Six children with SI disease did badly on diet alone. All got much better with sacrosidase. There was no comparison group.
+## X
+### Sum 1: next baby after SLC5A1 disease
+1 in 4. Give fructose-based formula from birth until the result is back.
+### Sum 2: SI in Inuit
+Gene frequency 0.17. Two copies: 0.17 × 0.17 = 2.9%. Carriers: 2 × 0.17 × 0.83 = 28%.
+### Sum 3: carrier parent and SI in Greenland
+An affected man and an untested partner. She is a carrier with chance 28% and has the disease with chance 3%. Child affected: 0.28 × 1/2 + 0.03 × 1 = 17%. This is a recessive disease that looks dominant (pseudodominance).
+### Sum 4: does stopping feeds help the odds?
+Baby with inherited diarrhoea. Before the test, half are sugar type and half salt type (example). Diarrhoea stops with fasting in 95% and 5%. After it stops: 0.475 / (0.475 + 0.025) = 95% sugar type.
+## D
+| Condition | Difference |
+| <a href="#ref-lactose-intolerance">Congenital lactase deficiency</a> | Glucose formula works |
+| <a href="#ref-inherited-diarrhoeas-of-infancy">Microvillus inclusion and others</a> | Goes on when feeds stop |
+| Congenital chloride diarrhoea | Swollen womb in pregnancy; high stool chloride |
+| Cow’s milk allergy | Blood, eczema |
+| Infection | Contacts; stool test |
+| <a href="#ref-cystic-fibrosis">Cystic fibrosis</a> | Greasy stool |
+| <a href="#ref-hirschsprung-disease">Hirschsprung enterocolitis</a> | Swollen, fever |
+| Diabetes insipidus | High sodium, but it is urine |
+| Coeliac disease | After gluten; antibodies |
+## N
+- SLC5A1: normal growth and life with diet. Tolerance improves with age. Kidney stones in some.
+- SI: symptoms ease as the gut grows and learns, but often last into adult life. Growth catches up.
+## M
+### SLC5A1
+- Stop milk. Drip fluids that correct high sodium slowly.
+- Fructose-based formula made up with a dietitian.
+- Later: meat, fish, eggs, oils, low-starch vegetables, and fruit that is high in fructose.
+- No standard rehydration drink. No glucose tablets or syrups. Tell the pharmacist.
+- Stomach bugs need early hospital care.
+- Alert card for theatre and emergencies.
+### SI
+- Low sucrose first. Then low starch, if needed. Bring starch back with age.
+- Sacrosidase drops with meals. In the UK it is imported, so funding must be agreed locally.
+- Yeast allergy: do not use it.
+- Sugar-free medicines.
+### SGLT drugs
+Diabetes drugs such as sotagliflozin block SGLT1 on purpose. Their side effect, diarrhoea, is a mild copy of this disease.
+## G
+- Autosomal recessive.
+- Prove that each parent carries one variant, as deletions occur.
+- One SI variant may give mild symptoms. Do not call it the full disease.
+- In communities with a founder variant, test it first.
+## P
+- No signs on scan. Womb fluid is normal, unlike chloride diarrhoea.
+- CVS is possible; few ask, as diet works.
+- Birth plan: right formula on the ward, no routine glucose gel, and stools and sodium checked.
+- Carrier mothers can breast feed unaffected babies.
+## Q
+? A baby of 6 days has sodium of 168 and a “very wet” nappy. The fluid is stool. What is the first bedside test?
+= Stop feeds and see if it stops. Then try fructose-based formula.
+? Why did the rehydration drink make him worse?
+= It holds glucose. He cannot absorb it, so water stays in the gut.
+? A child of 2 has loose stools since he began fruit. Growth is fine. Does he meet R331?
+= No. Try a low-sucrose diet first and speak to the lab about SI.
+? Glucose is found in the urine. Blood glucose is normal. Does this fit?
+= Yes. SGLT1 also works in the kidney.
+## W
+- Do not assume a wet nappy is urine.
+- Do not give glucose drinks or gel.
+- Do not label a child with irritable bowel before trying a sucrose-free diet.
+## S
+Contact. Metabolic Support UK.
+## R
+- [Wang 2020: 107 cases of SLC5A1 disease](https://doi.org/10.1111/jpc.14702)
+- [Chan 2021: diet over time](https://doi.org/10.1007/s10620-020-06792-4)
+- [Marcadier 2015: SI in Inuit](https://doi.org/10.1503/cmaj.140657)
+- [Andersen 2022: SI and adult health](https://doi.org/10.1053/j.gastro.2021.12.236)
+- [Puntis 2015: enzyme treatment in Leeds](https://doi.org/10.1136/archdischild-2015-308388)
+- [Henström 2018: SI and irritable bowel](https://doi.org/10.1136/gutjnl-2016-312456)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
