@@ -34,9 +34,15 @@ Open `index.html` in a browser. There is nothing to install or build.
 | `content/oral2.js` | More oral stations, and `CIRCUITS`: mock exams of six stations |
 | `js/figs.js` | Draws those figures |
 | `content/curriculum.js` | Curriculum checklist. The tests check that every item is covered |
+| `content/pics.js` | Teaching pictures: title, caption, the pages that show each one, and how it is drawn |
+| `js/pics.js` | Drawing tools for the pictures, and the inheritance picture shown under Genetic advice |
 | `js/risk.js` | Pedigree risk questions, with new numbers each time |
 | `js/app.js` | Pages, timers and progress |
 | `tests/risk.test.js` | Checks risk answers by simulation, and the format of the content |
+
+## Problem reports
+
+Every page has a Report a problem button. Reports are kept in the reader’s browser, and the reader sends them by copying, email, the phone’s share menu or a GitHub issue. Nothing is sent by itself. To fill in the address on the email, set `REPORT_EMAIL` in `js/app.js` (it will be public).
 
 ## House style
 
