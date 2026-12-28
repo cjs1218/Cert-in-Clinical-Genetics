@@ -13,7 +13,7 @@ String.raw`
 - Two pathogenic variants in the same gene cause constitutional mismatch repair deficiency (CMMRD), a childhood cancer syndrome.
 ## B
 Lynch syndrome is one of the commonest cancer predisposition syndromes. About 1 in 280 people carry a variant in one widely used estimate, and 1 in 350 to 450 in a 2026 Lancet review. Most do not know. It accounts for about 3% of colorectal and 3% of endometrial cancers. Estimated carrier frequency differs by gene: PMS2 about 1 in 714, MSH6 1 in 758, MLH1 1 in 1,946 and MSH2 1 in 2,841. MLH1 and MSH2 dominate clinic cohorts because their penetrance is higher.
-The older term HNPCC should be avoided. Families that meet the Amsterdam criteria but have mismatch repair proficient tumours have familial colorectal cancer type X, not Lynch syndrome.
+The older term HNPCC should be avoided. Families that meet the Amsterdam criteria but have mismatch repair proficient tumours have familial colorectal cancer type X, not Lynch syndrome. Their relatives had 2.3 times the population rate of bowel cancer in the study that named the group, against 6.1 times in Lynch families, with no clear excess of other cancers, so they follow the family history pathway and not Lynch surveillance.
 ## T
 ### Mechanism
 Mismatch repair proteins work in pairs. MSH2 with MSH6 (MutSα) recognises single base mismatches and small loops. MSH2 with MSH3 (MutSβ) recognises larger loops. MLH1 with PMS2 (MutLα) then directs excision and resynthesis. MSH2 and MLH1 are the obligate partners: without them, MSH6 and PMS2 are unstable and are degraded. This explains the IHC patterns.

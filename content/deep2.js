@@ -3667,7 +3667,8 @@ Breast Cancer Now, Prevent Breast Cancer, BRCA Umbrella, NHS Jewish BRCA Testing
 - Lynch syndrome is the commonest gene cause, at about 3% of bowel cancers.
 - Ask about polyps: how many, what type and at what age.
 - Ask about womb, ovary, stomach, ureter, skin and brain cancer too.
-- No gene and moderate risk: one colonoscopy at 55. High risk: every 5 years from 40 to 75.
+- No gene and moderate risk: one colonoscopy at 55. High risk: every 5 years from 40 to 75. The person in front of you must be a first-degree relative of someone affected.
+- Where the tumour lost mismatch repair and no cause was found, the plan is different: consider Lynch-type colonoscopy from 25, not the family history pathway.
 - Symptoms go to the urgent pathway, whatever the risk group.
 ## B
 About 1 in 15 men and 1 in 18 women in the UK get bowel cancer. About 1 in 4 people with bowel cancer has an affected relative, but only about 5% have a high-risk gene.
@@ -3705,6 +3706,12 @@ APC p.Ile1307Lys is a weak risk variant found mainly in Ashkenazi Jewish people.
 - Old tissue blocks can still be tested.
 ### Germline
 - R210 for Lynch syndrome: MMR-deficient tumour, or family meeting the modified Amsterdam criteria.
+### The Amsterdam criteria, precisely
+| Version | What it counts | What it needs |
+| Amsterdam I, 1990 | Bowel cancer only | 3 relatives, one a first-degree relative of the other two, over 2 successive generations, one under 50, polyposis excluded, tumours confirmed |
+| Amsterdam II, 1999 | Adds womb, small bowel, ureter and renal pelvis | The same rules otherwise |
+| Modified Amsterdam, UK Test Directory | Lynch-related cancers | 3 or more cases over 2 or more generations with 1 under 50 |
+The Test Directory wording is the looser of the three, and as printed it does not spell out the first-degree link. Say which version you mean in letters, since laboratories and clinics do not always use the same one.
 - R211 for polyposis: 5 or more adenomas with bowel cancer, 5 or more under 40, 10 or more under 60, or 20 or more from 60. It also covers early onset bowel cancer by criteria.
 - Test an affected person first.
 ## V
@@ -3713,14 +3720,25 @@ APC p.Ile1307Lys is a weak risk variant found mainly in Ashkenazi Jewish people.
 | Hundreds of polyps by 20 | FAP |
 | 10 to 100 polyps, parents clear | MUTYH, attenuated APC |
 | One young case, normal tumour MMR | Often no gene |
-| Several older cases, normal MMR | “Familial type X”; no known gene |
+| Several older cases, normal MMR | “Familial type X”; no known gene; lower risk than Lynch |
 ## X
 ### Risk without a gene (BSG, ACPGBI and UKCGG)
+The person being assessed must themselves be a first-degree relative of at least one affected person. This is the step most often missed when a referral letter lists cousins and great-aunts.
 | Family | Group | Plan |
-| 3 or more affected, first-degree to each other, across generations | High | Colonoscopy every 5 years, 40 to 75 |
-| 1 first-degree under 50, or 2 first-degree at any age | Moderate | One colonoscopy at 55 |
-| All others | Average | National screening |
+| 3 or more first-degree relatives with bowel cancer, in a first-degree kinship, over 2 or more generations | High | Colonoscopy every 5 years, 40 to 75 |
+| 1 first-degree relative under 50, or 2 first-degree relatives at any age | Moderate | One colonoscopy at 55 |
+| Anything less than these | Average | National screening |
 After the colonoscopy at 55, follow polyp rules, then national screening.
+### When no cause is found, which pathway?
+The tumour result decides this, not the pedigree alone. Chase a sample before you set a plan.
+| Tumour result | What it means | Screening |
+| Mismatch repair proficient, Amsterdam met | Familial type X | Family history pathway: high risk, 5 yearly, 40 to 75 |
+| Deficient, two acquired variants found | Explained, not inherited | Family history pathway |
+| Deficient, still unexplained after germline testing | Unexplained dMMR | Consider Lynch-type: 2 yearly from 25 |
+| No tumour can be tested, Amsterdam met | Cannot be classified | Lynch-type surveillance, and further testing of the family |
+UKCGG (2024) adds that Lynch-type colonoscopy is not mandatory, for the patient or for their first-degree relatives, when the chance of an inherited cause is low. Judge that from age, family history, tumour type, which proteins were lost and how much testing has already been done, and record the reasoning.
+### How different are these groups?
+In the study that named it, 161 Amsterdam I families were split by tumour testing. Relatives in the type X families had 2.3 times the population rate of bowel cancer, against 6.1 times in the mismatch repair deficient families, and no clear excess of other cancers. That gap is why type X families are not counselled as Lynch families. A German registry later placed unexplained dMMR between the two, and a Danish registry reported some extra-colonic cancers in type X, so review the family rather than discharging it.
 ### Lifetime risk, about
 | Family | Risk |
 | None | 1 in 15 to 18 |
@@ -3773,14 +3791,21 @@ Use the family pattern. If Amsterdam criteria are met, R210 in the best availabl
 = R211.
 ? Three relatives over two generations, MMR normal. What plan?
 = High familial risk: colonoscopy every 5 years from 40 to 75.
+? The same family, but no tumour can be tested anywhere. What changes?
+= It cannot be classified, so BSG allows Lynch-type colonoscopy from 25 and further testing of the family.
+? Her father’s tumour lost MSH2, germline testing is clear and no acquired variants are found. What is this called, and what screening?
+= Unexplained dMMR. Consider Lynch-type colonoscopy, weighed against how likely an inherited cause is.
 ## W
 - Bleeding, weight loss, anaemia or change of habit: FIT and urgent referral, not routine genetics.
 - A “negative FIT” does not replace planned colonoscopy in high-risk groups.
-- Do not use Amsterdam criteria alone. They miss many Lynch families.
+- Do not use Amsterdam criteria alone. They miss many Lynch families, and about 40% of families that meet them do not have Lynch syndrome.
+- Do not put a family in the high risk group when the person in front of you is not a first-degree relative of anyone affected.
 ## S
 Bowel Cancer UK, Lynch Syndrome UK, Polyposis Registry (St Mark’s).
 ## R
 - [Monahan 2020: BSG, ACPGBI and UKCGG guideline](https://doi.org/10.1136/gutjnl-2019-319915)
+- [Lindor 2005: familial colorectal cancer type X](https://doi.org/10.1001/jama.293.16.1979)
+- [McVeigh 2024: unexplained mismatch repair deficiency](https://doi.org/10.1136/jmg-2024-109886)
 - [UKCGG guidelines](https://www.ukcgg.org/)
 
 @approach-possible-marfan-syndrome
@@ -34387,4 +34412,1007 @@ Epilepsy Action. Young Epilepsy. Epilepsy Society. UK Epilepsy and Pregnancy Reg
 - [Hernandez-Diaz 2024: topiramate and autism](https://doi.org/10.1056/NEJMoa2309359)
 - [Madley-Dowd 2024: UK and Swedish data](https://doi.org/10.1038/s41467-024-53813-1)
 - [Ng 2026: two drugs together](https://doi.org/10.1212/WNL.0000000000214984)
+
+@warfarin-embryopathy
+## K
+- Warfarin and its relatives block the recycling of vitamin K, which bone proteins need as well as clotting factors.
+- The picture is a flat nose with a deep groove, short end finger bones, and dots of calcium in the growing bone on X-ray.
+- The window is narrow: roughly weeks 6 to 9 after conception, which is weeks 8 to 11 from the last period.
+- The risk is dose related. At 5 mg a day or less it is much lower.
+- Prospective data put the full picture at under 1 in 100 exposures, far lower than the old textbook 5 to 10%.
+- Miscarriage and preterm birth are the commoner harms, not the face.
+- Later exposure brings bleeding into the brain and eye, not bone changes.
+- A woman with a mechanical heart valve has the hardest choice in obstetric medicine: heparin is safer for the baby and more dangerous for her.
+- Think of the genetic copies: ARSL and EBP chondrodysplasia punctata, and vitamin K lack from gut disease.
+## B
+Warfarin crosses the placenta; heparins do not. The syndrome was described in the 1960s and was once thought to affect a tenth of exposed babies. Prospective services now report far less. The same picture follows phenprocoumon, acenocoumarol and fluindione, which are used across Europe, so ask which drug and in which country.
+## T
+### Why bone and not clotting
+Vitamin K is needed to finish several proteins by adding a carboxyl group. Two of these, matrix Gla protein and osteocalcin, control where calcium is laid down. Blocked, calcium is deposited in the wrong place: in the cartilage of the nasal septum and at the ends of the long bones. A rat model showed exactly this, with a short nasal septum and calcium bridges in the growth plates, and the authors argued the human face comes from the same cause.
+### Two different injuries
+| Timing | What happens |
+| Weeks 6 to 9 after conception | Bone and cartilage: nose, stippling, short end bones |
+| Second and third trimesters | Bleeding: brain, eye, around the spine, with scarring |
+The second is not embryopathy. It follows from the baby being anticoagulated, since the fetal liver makes little clotting factor.
+### What a post-mortem shows
+In 13 fetuses examined after death, the flat nose was present in 11, but X-ray stippling in only 3. Bleeding in the brain was a major finding in 8. So the classic X-ray sign is less reliable than the face, and bleeding matters more than the textbooks suggest.
+## H
+- Which drug, what dose, what INR target, and in which weeks.
+- Why she is anticoagulated: a mechanical valve is different from one past clot.
+- Did anyone discuss switching before conception?
+- Vitamin K lack has the same effect: ask about severe sickness, coeliac disease, bowel surgery, liver disease.
+- Family history of short end bones, flat noses, cataracts or skin patches, which point to a genetic cause.
+## E
+| Look for | How, and meaning |
+| Nose | Flat bridge, deep groove between nose and lip, narrow nostrils |
+| Breathing | A small nose blocks the newborn airway; watch feeding |
+| Fingers and toes | Short end bones, small nails; compare with the parents |
+| Neck | Short, with stiffness: look for spine changes |
+| Eyes | Cataract, optic disc, vision tracking |
+| Head | Size, shape, soft spot, tone |
+| Skin | Patchy thickening or hair loss points to a genetic cause, not the drug |
+| Hearing | Formal test, as the ear bones may be involved |
+## I
+- X-ray of the whole skeleton in the first months, while stippling is still visible. It fades after infancy, so a later X-ray cannot rule it out.
+- Imaging of the neck and upper spine before any anaesthetic.
+- Brain scan if the head is small, there are fits, or tone is abnormal.
+- Eye and hearing review.
+### Genetics
+- Exposure proven and the picture typical: no test is needed. Say so.
+- Exposure unclear, or the child is a girl with skin changes: EBP for Conradi-Hunermann.
+- Boy, no clear exposure: ARSL, through the skeletal dysplasia panel R104.
+- Short limbs with cataracts and poor growth: think rhizomelic chondrodysplasia punctata and send metabolic tests.
+- R104 is the usual route. R27 if there are other anomalies or delay.
+## V
+### The best prospective data
+A European teratology network followed 666 exposed pregnancies against 1,094 controls. Major birth defects were raised, with an odds ratio of 3.9, but only two babies, 0.6%, had the recognisable embryopathy, both after phenprocoumon. Miscarriage reached 42% against 14%. Preterm birth was 16% against 8%, and term babies were about 250 g lighter. The authors concluded that ending a wanted pregnancy after accidental exposure is not justified, and that a detailed scan is the right response.
+### Mother against baby
+A systematic review of pregnancies with mechanical heart valves compared three strategies.
+| Strategy | Mother dies | Clot in valve or vessel | Live birth |
+| Vitamin K antagonist throughout | 0.9% | 2.7% | 64.5% |
+| Heparin in the first trimester, then the antagonist | 2.0% | 5.8% | 79.9% |
+| Low molecular weight heparin throughout | 2.9% | 8.7% | 92.0% |
+Anticoagulant-related harm to the baby was 2.0%, 1.4% and 0% across the three. This is the table to show a woman. There is no option that is best for both.
+### Dose matters
+In the same review, first trimester warfarin at 5 mg a day or less gave live births in 83.6% against 43.9%, and fetal anomalies in 2.3% against 12.4%, compared with higher doses. A separate meta-analysis of 494 pregnancies kept throughout on 5 mg or less found embryopathy in 0.9% and no maternal deaths, and lower fetal loss when the INR target was 1.5 to 2.5 rather than 2.5 to 3.5. Those lower targets are not standard UK practice: quote them as evidence, not as advice.
+### Direct oral anticoagulants
+A 2026 European network study of 343 first trimester exposures against 698 on heparin found major defects in 2.9% against 4.3%, with no pattern suggesting a teratogen. These drugs are still avoided in pregnancy, but a woman exposed before she knew can be reassured.
+## X
+### Sum 1: exposed at 7 weeks after conception, on 4 mg
+Quote under 1% for the full picture, and a raised background risk of other defects. Offer a detailed scan at 18 to 20 weeks.
+### Sum 2: exposed after 12 weeks only
+No embryopathy risk. The concern is bleeding. Arrange brain imaging of the fetus or newborn.
+### Sum 3: next pregnancy
+Not inherited. Risk follows the drug. Plan the switch before conception, not after a positive test.
+### Sum 4: the mother asks whether to end the pregnancy
+The prospective figures say no, if the only reason is the exposure. Offer the scan and a second appointment.
+### Sum 5: a genetic cause is found instead
+Then counsel by that gene. EBP is X-linked dominant, so 1 in 2 of daughters. ARSL is X-linked recessive, affecting boys.
+## D
+| Condition | Difference |
+| <a href="#ref-chondrodysplasia-punctata-brachytelephalangic">ARSL chondrodysplasia punctata</a> | Boys; no exposure; same nose and short end bones |
+| <a href="#ref-conradi-hunermann-syndrome">Conradi-Hunermann syndrome</a> | Girls; skin and hair follow lines; cataract |
+| <a href="#ref-rhizomelic-chondrodysplasia-punctata">Rhizomelic chondrodysplasia punctata</a> | Short upper limbs, cataracts, severe delay |
+| Vitamin K lack in the mother | Same mechanism, no drug |
+| Keutel syndrome (MGP) | Calcified cartilage, flat nose, deafness |
+| Maternal lupus | Autoantibodies; different pattern |
+| <a href="#ref-zellweger-spectrum-disorder">Zellweger spectrum</a> | Liver, large fontanelle, seizures |
+| Binder profile alone | Flat midface, no stippling, often one-off |
+## N
+The bones improve with growth and the nose can be rebuilt in the teens. Breathing in the newborn may need support while the airway is small. The lasting problems come from the spine at the top of the neck and from any bleeding that happened later in pregnancy, which can leave visual loss or learning difficulty.
+## M
+- Newborn: airway support, vitamin K, imaging before any neck handling.
+- Ear, nose and throat and craniofacial review.
+- Eye and hearing follow-up.
+- Developmental review to school age where there was later exposure.
+- For the mother in the next pregnancy: a joint plan with cardiology and haematology, agreed before conception.
+## G
+- Give the figure as under 1%, not the old 5 to 10%.
+- Separate the two risks: bone early, bleeding late.
+- Never advise a woman to stop anticoagulation. That decision belongs to the team that knows her valve.
+- Put the mother’s own risk in writing beside the baby’s.
+## P
+- Switch to low molecular weight heparin before conception where the clinical team agrees, since it does not cross the placenta.
+- Detailed scan at 18 to 20 weeks, looking at the face, limbs and brain.
+- Direct oral anticoagulants are avoided, but inadvertent exposure is reassuring on current data.
+- Plan delivery where both mother and baby can be looked after.
+## Q
+? A woman with a mechanical mitral valve took 3 mg of warfarin until 9 weeks of pregnancy. What is the chance of the full embryopathy?
+= Under 1%, and lower at this dose. Offer a detailed scan.
+? Which three outcomes differ most between warfarin and heparin for her?
+= Her own survival and clot risk are better on warfarin; live birth is better on heparin.
+? A boy has a flat nose and stippled bones and there was no drug. What test?
+= ARSL, usually through the skeletal dysplasia panel R104.
+? Why does the X-ray need to be done early?
+= Stippling fades during infancy.
+## W
+- Do not quote the old high figures.
+- Do not forget to ask about severe vomiting or bowel disease.
+- Do not assume the drug was warfarin: in Europe it is often phenprocoumon or acenocoumarol.
+- Do not order a skeletal survey at 5 years and expect to see stippling.
+## S
+Thrombosis UK. UK Teratology Information Service. Somerville Heart Foundation.
+## R
+- [Schaefer 2006: 666 exposed pregnancies](https://doi.org/10.1160/TH06-02-0108)
+- [D’Souza 2017: anticoagulation with a mechanical valve](https://doi.org/10.1093/eurheartj/ehx032)
+- [Hassouna 2014: limited dose warfarin](https://doi.org/10.1093/icvts/ivu009)
+- [Wainwright 2010: findings after death](https://doi.org/10.1007/s00428-010-0982-9)
+- [Dao 2026: direct oral anticoagulants](https://doi.org/10.1016/j.jtha.2026.08.037)
+@ace-inhibitor-fetopathy
+## K
+- After the first trimester the fetal kidney needs angiotensin II to make urine. Block it and the urine stops.
+- No urine means no fluid, and no fluid means lungs that cannot grow and a baby that is squashed.
+- The skull bones stay thin and widely spaced: hypocalvaria. This is close to specific.
+- Sartans are worse than ACE inhibitors, probably because they block the receptor completely.
+- First trimester exposure alone is far less worrying: the apparent risk is largely the mother’s high blood pressure, not the drug.
+- Stopping the drug can reverse the picture if the fluid comes back.
+- The genetic copy is renal tubular dysgenesis, from faults in the same pathway, and it is recessive.
+- Every woman of childbearing age on one of these drugs should know this before she conceives, including women taking it for Marfan, Alport or kidney disease.
+- Switch to labetalol, nifedipine or methyldopa.
+## B
+These drugs are among the commonest teratogens still in use, because they are prescribed to young women for blood pressure, diabetes, kidney disease and heart failure. The term proposed for the whole picture is fetal renin-angiotensin system blockade syndrome, which covers ACE inhibitors and sartans together.
+## T
+### What angiotensin II does for the fetus
+It keeps the pressure in the glomerulus high enough to filter, and it drives the growth of the tubules. Blocked from about 14 to 16 weeks, the kidney makes little or no urine. The tubules stay short and primitive, which is what the pathologist sees.
+### The chain of harm
+| Step | Result |
+| No urine | Anhydramnios |
+| No fluid | Lungs cannot expand: small lungs |
+| Pressure on the baby | Squashed face, joint contractures, club feet |
+| Skull not ossified | Hypocalvaria: soft, widely spaced bones |
+| After birth | Low blood pressure, no urine, kidney failure |
+### Why the skull is affected
+This is not simply pressure. The same under-ossified skull is seen in babies with inherited faults of the pathway and with little oligohydramnios, so the signal itself seems to matter for bone.
+## H
+- The drug name, dose and the exact weeks. Ask by brand, as many women do not know the class.
+- Non-steroidal drugs, which do the same thing through a different route.
+- When did the fluid fall, and was there a leak?
+- Why is she on it: hypertension, diabetes, a kidney condition, a connective tissue disorder?
+- Family history of kidney failure, and whether the parents are related, which raises the genetic copy.
+## E
+### Before birth
+| Look for | How, and meaning |
+| Fluid | Deepest pool; measure over time |
+| Bladder | Does it fill over 40 minutes? |
+| Kidneys | Present but bright or large in the genetic form |
+| Skull | Poor ossification, easily deformed by the probe |
+| Growth | Restriction is common |
+### The newborn
+Flat face, low ears, contractures, club feet, a small chest, a skull that feels like a membrane, no urine passed, and blood pressure that does not respond to filling or to the usual drugs.
+## I
+- Serial scans of fluid and growth; stopping the drug and watching for recovery is both treatment and test.
+- Newborn: kidney function, blood pressure, kidney scan.
+- Renin level, which is high in the drug picture and in some of the genetic forms.
+- Kidney biopsy or post-mortem histology where the cause is unclear: tubular dysgenesis has a specific appearance.
+### Genetics
+- No exposure, or related parents: test ACE, AGT, REN and AGTR1 through R21 before birth or R412 afterwards; R257 is the route for young end-stage kidney disease.
+- Array if there are other anomalies.
+- Store DNA whatever is decided, as this is a recessive condition with a 1 in 4 risk.
+## V
+### First trimester: mostly confounding
+| Study | Finding |
+| 465,754 mother-infant pairs (2011) | Heart defects after first trimester exposure, odds ratio 1.54 against healthy controls, but 1.14 against women with untreated hypertension |
+| 1,333,624 pregnancies, 4,107 exposed (2017) | Crude relative risk for cardiac defects 2.95, falling to 0.95 once the comparison was limited to women with chronic hypertension |
+| German advisory service, 329 exposed (2018) | Major defects 5.5% against 3.4%, but no difference against women taking methyldopa |
+The lesson is general: when a drug treats a condition that is itself a risk factor, the comparison group decides the answer.
+### Second and third trimester: a real and severe effect
+A systematic review of published cases found that 52% of newborns exposed to ACE inhibitors had no complications, against only 13% of those exposed to sartans. Long-term outcome was described as good in only half.
+Of 83 fetuses exposed to sartans in the second or third trimester, 58 developed low fluid. Where the fluid came back after the drug was stopped, outcomes were far better: death in 13% of those without persistent low fluid against 56% of those with it.
+In a French series of 21 exposed pregnancies, only one baby had normal kidney function afterwards, and every fetus with persistent low fluid or a raised fetal beta-2-microglobulin did badly.
+These are published cases, so the worst are over-represented. The direction, though, is not in doubt.
+### The genetic copy
+Renal tubular dysgenesis follows loss of function in AGT, REN, ACE or AGTR1. A Taiwanese series of six babies from six families all had low fluid before birth, no urine after it, small lungs and profound low blood pressure; all but one died. They shared one founder deletion in AGT, carried by about 1 in 80 of the local population. One baby survived after high-dose hydrocortisone.
+## X
+### Sum 1: exposed in the first trimester only, stopped at 6 weeks
+Reassure. The risk is close to that of her hypertension itself. Offer the usual detailed scan.
+### Sum 2: exposed from 20 weeks, fluid now absent
+Serious. Stop the drug, scan weekly, and warn that lung development may already be affected.
+### Sum 3: fluid returns after stopping
+Much better outlook, but kidney function still needs checking after birth.
+### Sum 4: no exposure, same picture, parents are cousins
+Think renal tubular dysgenesis: 1 in 4 for each pregnancy, and testing is possible.
+### Sum 5: how much does the drug add in the first trimester?
+If 3 in 100 babies have a major defect and hypertension alone raises it to 4 in 100, the drug adds little on current data. Say the number, not just the reassurance.
+## D
+| Condition | Difference |
+| Renal tubular dysgenesis | Same picture, no drug; recessive |
+| <a href="#ref-potter-sequence">Bilateral renal agenesis</a> | No kidneys at all on Doppler |
+| <a href="#ref-polycystic-kidney-disease-recessive">Recessive polycystic kidney disease</a> | Large bright kidneys |
+| Posterior urethral valves | Boy, thick bladder, keyhole sign |
+| Membranes ruptured early | A leak; kidneys normal |
+| Non-steroidal drugs | Same low fluid; also closes the arterial duct |
+| <a href="#ref-hnf1b-disease">HNF1B disease</a> | Cysts, diabetes in a parent |
+| Severe growth restriction | Fluid low but present; abnormal Dopplers |
+## N
+Where the drug is stopped early and the fluid returns, many babies do well, though kidney function should be followed for years. Where the fluid stays absent, death from small lungs or kidney failure is common, and survivors may need dialysis. Contractures improve with physiotherapy. The skull ossifies over months.
+## M
+- Stop the drug the moment pregnancy is known, and say which drug to use instead.
+- Fetal medicine referral and serial scans.
+- Plan delivery where neonatal kidney support exists.
+- Newborn: careful fluid balance, blood pressure support, dialysis in some. Hydrocortisone has helped in the genetic form.
+- Long-term kidney follow-up for every survivor.
+## G
+- The genetics clinic sees these families twice: once for the drug, where there is no recurrence risk, and once for the genetic copy, where it is 1 in 4.
+- Say plainly which of the two you are counselling about, and what would change your mind.
+- Tell every woman of childbearing age on these drugs, at every review, not only when she asks.
+## P
+- Change the drug before conception. Labetalol, nifedipine and methyldopa are the usual alternatives.
+- Early scan and then growth and fluid scans.
+- Where a gene is known, testing from 11 weeks is possible.
+- Fetal beta-2-microglobulin and persistent low fluid predict a poor kidney outcome, where that test is available.
+## Q
+? A woman on ramipril for diabetic kidney disease is 7 weeks pregnant. What do you tell her?
+= Stop it today and switch; first trimester exposure alone carries little extra risk.
+? At 26 weeks another woman has no fluid and a soft skull on scan. Which drug do you ask about?
+= An ACE inhibitor or a sartan.
+? Which is worse for the baby, and why does that matter in clinic?
+= Sartans. It changes how urgently you act and what you say.
+? Parents are first cousins, no drugs, same picture. Risk next time?
+= 1 in 4 if renal tubular dysgenesis is confirmed.
+## W
+- Do not reassure about late exposure because the first trimester was safe.
+- Do not blame the drug without asking about related parents.
+- Do not forget non-steroidal drugs.
+- Do not let a woman leave the clinic still on the drug.
+## S
+UK Teratology Information Service. Kidney Care UK. infoKID. Antenatal Results and Choices.
+## R
+- [Li 2011: first trimester exposure](https://doi.org/10.1136/bmj.d5931)
+- [Bateman 2017: confounding by hypertension](https://doi.org/10.1097/AOG.0000000000001775)
+- [Bullo 2012: the blockade syndrome](https://doi.org/10.1161/HYPERTENSIONAHA.112.196352)
+- [Shimada 2015: 83 fetuses exposed to sartans](https://doi.org/10.1038/hr.2015.12)
+- [Tseng 2020: a founder AGT variant](https://doi.org/10.1016/j.ekir.2020.08.011)
+@lithium-in-pregnancy
+## K
+- The old teaching, that lithium multiplies Ebstein anomaly many times over, came from a register of reported cases and was overstated.
+- Modern data: heart defects in about 2 in 100 against 1 in 100, and the rise is almost all at doses above 900 mg a day.
+- The right-sided outflow defects, which include Ebstein anomaly, are raised but remain rare: about 6 in 1,000 against 2 in 1,000.
+- Stopping lithium is not the safe option. Relapse after birth in untreated high-risk women is common, and postpartum psychosis is a psychiatric emergency.
+- Levels fall through pregnancy and are lowest in the second trimester, so the dose often has to rise.
+- Newborn effects are floppiness, poor feeding, thyroid swelling and sometimes arrhythmia; they settle in a week or two.
+- Babies tend to be larger, and preterm birth is commoner.
+- The mother’s bipolar disorder carries its own risk to the child, around 1 in 10, whatever drug she takes.
+- UK guidance says not to offer lithium in pregnancy unless an antipsychotic has not worked, and to monitor levels closely.
+## B
+Lithium is the most effective drug for preventing relapse in bipolar disorder, in pregnancy and after it. Use varies enormously: an international study of 21.6 million pregnancies found rates from 0.07 per 1,000 in Hong Kong to 1.56 per 1,000 among publicly insured women in the United States, with most women stopping during pregnancy and restarting afterwards.
+## T
+### How it might harm
+Lithium is a small ion that crosses the placenta freely and reaches fetal levels close to the mother’s. It affects several signalling systems, including inositol handling and the GSK-3 pathway, both important in early heart and brain formation. No single mechanism is proven in humans.
+### What the heart defect is
+Ebstein anomaly is a downward displacement of the tricuspid valve into the right ventricle, which leaks and gives a large right atrium. It occurs in about 1 in 20,000 births in the general population. It is the signature lesion, but septal defects are commoner in absolute terms.
+### Why the dose changes
+| Stage | Level, against before pregnancy |
+| First trimester | Down about a quarter |
+| Second trimester | Down about a third: the lowest point |
+| Third trimester | Down about a fifth |
+| After birth | Slightly above |
+Blood volume and kidney clearance rise, then fall sharply at delivery, which is when toxicity happens if the dose has been pushed up and not reduced.
+## H
+- Diagnosis, how severe, how many relapses, and what happened the last time she stopped.
+- Previous postpartum psychosis, which carries a very high recurrence risk.
+- Dose, level, kidney and thyroid function.
+- Who else is treating her, and is there a perinatal mental health team?
+- Support at home, sleep, and who will watch for early signs.
+- What she has already been told, which is often the old Ebstein figure.
+## E
+| Look for | How, and meaning |
+| Mother’s thyroid | Lithium causes goitre and low thyroid function |
+| Mother’s hydration | Sickness or dehydration raises the level fast |
+| Newborn tone and feeding | Floppy, slow to feed: usually transient |
+| Newborn thyroid | Swelling at the front of the neck |
+| Newborn heart | Murmur, oxygen saturation, pulses |
+| Newborn size | Larger than expected for dates |
+| Urine output | Lithium affects the newborn kidney’s water handling |
+## I
+- Fetal heart scan at 18 to 20 weeks, done by someone who can see the tricuspid valve.
+- Lithium level every 4 weeks, then weekly from 36 weeks, with creatinine.
+- Mother’s thyroid function each trimester.
+- Newborn: thyroid function, electrocardiogram if there is any arrhythmia, and glucose.
+### Genetics
+- No gene test for the exposure.
+- Array (R28) if the baby has several anomalies: do not assume the drug.
+- R27 where there is a syndrome pattern. Ebstein anomaly is also seen in chromosome conditions and with NKX2-5 variants.
+## V
+### The size of the heart risk
+| Study | Finding |
+| 1,325,563 US pregnancies, 663 exposed (2017) | Cardiac malformations 2.41% against 1.15%; adjusted risk ratio 1.65. Right-sided outflow defects 0.60% against 0.18% |
+| Same study, by dose | 600 mg or less: 1.11. 601 to 900 mg: 1.60. Above 900 mg: 3.22 |
+| Six international cohorts, 727 exposed (2018) | Any major malformation 7.4% against 4.3%, odds ratio 1.71; major cardiac 2.1% against 1.6%, which did not reach significance |
+| 854,017 Swedish pregnancies, 434 exposed (2021) | Cardiac malformations 2.1% against 0.8%; spontaneous preterm birth 8.7% against 3.0%; large for dates 9.0% against 3.5% |
+| Meta-analysis of 29 studies (2020) | Any anomaly odds ratio 1.81, one extra case for every 33 exposed; cardiac 1.86, one extra for every 71 |
+So the honest sentence is: about one extra baby in 30 to 70 has a malformation, concentrated at higher doses, and the famous valve lesion stays rare.
+### Other effects
+Exposed babies are bigger: one Dutch study found larger head and abdominal measurements at 18 to 22 weeks and 142 g more at birth, with pregnancy about 1.4 weeks shorter. Readmission of the newborn in the first month was commoner in the international cohort, 27.5% against 14.3%.
+### The other side of the ledger
+In the same meta-analysis, lithium beat no lithium for preventing relapse after birth. For a woman with previous postpartum psychosis the risk of recurrence without treatment is high, and that illness carries a risk of suicide and of harm to the baby. The comparison is never lithium against nothing; it is lithium against relapse.
+## X
+### Sum 1: 800 mg a day, wants to continue
+Quote a heart defect risk of roughly 2 in 100 against a background near 1 in 100, and offer a fetal heart scan. Discuss lowering the dose if her illness allows.
+### Sum 2: she stopped suddenly at 5 weeks
+Explain that organ formation is already under way, so stopping now does not remove the risk, and that abrupt withdrawal raises relapse. Refer the same week.
+### Sum 3: previous postpartum psychosis
+This changes the balance. Many specialists would continue or restart lithium, with a plan for the days around birth.
+### Sum 4: the child’s risk of bipolar disorder
+About 1 in 10 with one affected parent, higher if both. This is separate from the drug.
+### Sum 5: Ebstein anomaly in absolute terms
+If the background is about 1 in 20,000 and the risk rises severalfold, the chance is still well under 1 in 1,000. Give both figures.
+## D
+| Condition | Difference |
+| Isolated heart defect | No exposure; array and echo |
+| <a href="#ref-fetal-valproate-syndrome">Fetal valproate syndrome</a> | Much higher risk; face, spine, learning |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Outflow defects, palate, calcium |
+| <a href="#ref-noonan-syndrome">Noonan syndrome</a> | Pulmonary stenosis, neck, height |
+| Congenital hypothyroidism | Newborn screening; thyroid swelling |
+| Antipsychotic exposure | Different newborn picture |
+| Maternal diabetes | Larger baby, different defects |
+| <a href="#ref-bipolar-disorder-and-depression">Inherited bipolar disorder</a> | The illness itself, not the drug |
+## N
+Newborn effects settle within one to two weeks. Follow-up studies have not shown a clear effect on later development, though the data are thin and the studies small. Most children of mothers who took lithium are healthy, and the strongest influence on their childhood is whether their mother stayed well.
+## M
+### Before pregnancy
+- Plan it. Decide with the perinatal team whether to continue, change or stop.
+- If stopping is chosen, taper slowly, not abruptly.
+- Folic acid, and a written relapse plan.
+### In pregnancy
+- Levels every 4 weeks to 36 weeks, then weekly.
+- Avoid dehydration and non-steroidal drugs, both of which raise the level.
+- Fetal heart scan at 18 to 20 weeks.
+- Birth in hospital, with monitoring of levels and fluid balance in labour.
+### Around birth
+Many units pause lithium at the start of labour and restart soon after, at a pre-pregnancy dose. Watch for toxicity as the blood volume falls.
+### Feeding
+Lithium passes into breast milk. UK practice is usually to advise against breastfeeding, and to make sure she can still sleep.
+## G
+- Correct the old figure gently; many women have been frightened by it.
+- Put the dose in the conversation, since it changes the number.
+- Never advise stopping a mood stabiliser yourself. Refer the same week.
+- Record both risks in the letter: the drug’s, and relapse.
+## P
+- Fetal heart scan is the test that matters.
+- Invasive testing is not needed for exposure alone.
+- Where a defect is found, offer an array and a cardiology opinion before any decision.
+## Q
+? A woman on 1,200 mg of lithium is 8 weeks pregnant. What is the heart defect risk, and what would lower it?
+= Around 3 to 4 in 100 at this dose; a lower dose, if her illness allows.
+? She asks about Ebstein anomaly. What is the absolute risk?
+= Still well under 1 in 1,000.
+? Her level falls at 22 weeks and she feels low. Why?
+= Clearance rises in pregnancy; levels are lowest in the second trimester. Check and adjust.
+? What is the single strongest reason to continue lithium?
+= Previous postpartum psychosis.
+## W
+- Do not quote the twentyfold Ebstein figure.
+- Do not tell a woman to stop today and sort it out later.
+- Do not forget to lower the dose after delivery.
+- Do not ignore her thyroid.
+## S
+Bipolar UK. Action on Postpartum Psychosis. UK Teratology Information Service. Mind.
+## R
+- [Patorno 2017: cardiac malformations by dose](https://doi.org/10.1056/NEJMoa1612222)
+- [Munk-Olsen 2018: six cohorts](https://doi.org/10.1016/S2215-0366%2818%2930180-9)
+- [Hastie 2021: Swedish population data](https://doi.org/10.1186/s12916-021-02170-7)
+- [Fornaro 2020: safety and efficacy together](https://doi.org/10.1176/appi.ajp.2019.19030228)
+- [Wesseloo 2017: how levels change](https://doi.org/10.1192/bjp.bp.116.192799)
+@fluconazole-in-pregnancy
+## K
+- A single 150 mg tablet for thrush is not a teratogen in any meaningful sense. Say so first: most referrals are for exactly this.
+- High doses, 400 to 800 mg a day for months, are a different drug altogether and cause a recognisable pattern.
+- That pattern is craniosynostosis, fused forearm bones, fused finger joints, bowed thighs, cleft palate and heart defects.
+- It looks like Antley-Bixler syndrome, which follows POR deficiency, and for the same reason: both block the same step in making sterols.
+- Large cohorts find at most a small rise in musculoskeletal defects, around 1 extra per 1,000 exposed.
+- The signal for heart defects, above all tetralogy of Fallot, recurs across studies but the numbers are tiny.
+- Miscarriage is reported more often after any dose in some studies and not in others.
+- UK advice is clotrimazole cream or pessary for thrush in pregnancy.
+- Always check a steroid profile and POR before blaming the drug for a severe skeletal picture.
+## B
+Fluconazole is one of the most prescribed drugs in women of childbearing age. In a US cohort of nearly 2 million pregnancies, 1.9% had a first trimester prescription. Severe fungal infection in pregnancy, such as cryptococcal meningitis or coccidioidomycosis, needs treatment, and that is where the high doses come in.
+## T
+### One enzyme, two species
+Fluconazole works by blocking the fungal enzyme that removes a methyl group from lanosterol, a step in making the fungal membrane. The human equivalent does the same job in making cholesterol, and needs the electron donor POR. At high concentration the drug inhibits the human enzyme too. Children with two damaged copies of POR have Antley-Bixler syndrome, with the same fused bones and the same face, which is why the two pictures look alike.
+### What high-dose exposure causes
+| Part | Defect |
+| Skull | Fused sutures, a tall forehead, shallow orbits |
+| Face | Flat midface, low ears, cleft palate |
+| Forearm | Radius fused to ulna |
+| Fingers | Fused joints, so they will not bend |
+| Thigh | Bowed or fractured femur |
+| Heart | Septal and outflow defects |
+### Dose and duration
+The reported cases nearly all had 400 to 800 mg a day for three months or more. A single 150 mg dose delivers a tiny fraction of that, and the drug is cleared in a few days.
+## H
+- The exact dose, how many days, and in which weeks. This is the whole consultation.
+- What it was for: thrush, or something serious.
+- Other drugs, since women on high-dose fluconazole are often on several.
+- Family history of fused bones, early puberty problems or ambiguous genitalia, which point to POR.
+- Steroid problems in the mother during pregnancy, which can occur in POR deficiency of the fetus.
+## E
+| Look for | How, and meaning |
+| Head shape | Ridged sutures, long narrow or tall skull |
+| Face | Midface, eye spacing, ears, palate |
+| Elbow | Can the child turn the palm up? Fusion stops it |
+| Fingers | Stiff joints with no creases |
+| Legs | Bowing, length, fractures |
+| Heart | Murmur, saturations |
+| Genitals | Ambiguous genitalia points to POR, not the drug |
+| Growth | Plot it |
+## I
+- Skull and limb X-rays, which show the fusions.
+- Heart scan.
+- Head scan and ophthalmology if sutures are fused.
+### Genetics
+- Severe skeletal picture: POR sequencing and a urine steroid profile, whatever the drug history. R104 is the usual panel route, with R100 for syndromic craniosynostosis.
+- FGFR2 if the picture fits Pfeiffer or Antley-Bixler without the steroid changes.
+- Array where there are other anomalies.
+- A single low dose needs no genetic test at all.
+## V
+### Low dose: the large studies
+| Study | Finding |
+| 7,352 exposed Danish pregnancies (2013) | Birth defects overall 2.86% against 2.60%: no rise. Fourteen of 15 specific defects not raised. Tetralogy of Fallot raised, odds ratio 3.2, on 7 cases |
+| 1.97 million US pregnancies (2020) | Musculoskeletal defects 52.1 against 37.3 per 10,000 compared with topical azoles, relative risk 1.30. No rise in cleft lip or outflow defects. At cumulative doses above 450 mg the musculoskeletal risk ratio was 1.98 |
+| Meta-analysis of six studies (2019) | Overall malformations 1.09, not significant; heart malformations 1.31; tetralogy of Fallot 3.39; miscarriage 1.99 |
+| Meta-analysis of nine studies (2021) | Heart defects raised for low dose, 1.95, and for any dose, 1.79. No rise in miscarriage or stillbirth |
+Note that these two meta-analyses disagree about miscarriage while using overlapping data. That is a useful teaching point about how such reviews are built.
+### Miscarriage
+A Canadian study of 441,949 pregnancies found miscarriage odds of 2.23 after 150 mg or less and 3.20 after higher doses, and cardiac septal defects after high first trimester doses, odds ratio 1.81 on 13 cases. Against this, women prescribed fluconazole differ from those not prescribed it, and early pregnancy thrush is itself commoner in women who go on to miscarry.
+### What UK patient information says
+The national teratology service tells women that some studies have suggested miscarriage may be commoner after use in early pregnancy, and that exposed babies might have a slightly higher chance of rare heart defects; it adds that no extra monitoring beyond the routine 20-week scan is needed.
+## X
+### Sum 1: one 150 mg tablet at 6 weeks
+Background risk only, or very close to it. No extra tests. This is the commonest question you will be asked.
+### Sum 2: 400 mg daily for 4 months from conception
+Now the picture is different. Refer to fetal medicine, arrange detailed scanning including the skull and limbs, and warn that the pattern may not be visible until late.
+### Sum 3: musculoskeletal defects in absolute terms
+If the background is 37 per 10,000 and exposure raises it to 52 per 10,000, that is about 1 extra baby in 700. Quote the absolute number.
+### Sum 4: tetralogy of Fallot
+Background about 3 in 10,000. Even a threefold rise leaves roughly 1 in 1,000. Say both.
+### Sum 5: the next pregnancy
+No inherited risk. If POR deficiency is found instead, it is 1 in 4.
+## D
+| Condition | Difference |
+| POR deficiency, Antley-Bixler type | Steroid changes, ambiguous genitalia; recessive |
+| <a href="#ref-pfeiffer-syndrome">Pfeiffer syndrome</a> | Broad thumbs and toes; FGFR2 |
+| <a href="#ref-campomelic-dysplasia">Campomelic dysplasia</a> | Bowed shins, small chest, SOX9 |
+| Multiple synostosis syndrome | NOG; progressive joint fusion, deafness |
+| <a href="#ref-craniosynostosis-syndromes">Other craniosynostosis syndromes</a> | Hands, feet, family history |
+| Amniotic bands | Rings and asymmetry |
+| Maternal diabetes | Different pattern; ask HbA1c |
+| <a href="#ref-hemifacial-microsomia-goldenhar">Hemifacial microsomia</a> | One side, ear tags |
+## N
+After a single low dose, the outlook is that of any pregnancy. After true high-dose embryopathy, children need craniofacial, orthopaedic and cardiac surgery, and intelligence is usually normal unless the skull problem goes untreated. Fused forearms limit turning the palm but not much else.
+## M
+- Thrush in pregnancy: topical clotrimazole, not a tablet.
+- Serious fungal infection: discuss with microbiology; amphotericin is preferred in the first trimester.
+- Exposed pregnancy: detailed scan, including the skull and limbs, and fetal heart scan.
+- Affected child: craniofacial unit, orthopaedics, cardiology, hearing.
+- Report the exposure to the national teratology service.
+## G
+- Most of this work is reassurance. Do it clearly and early, before the woman has read the internet.
+- Ask the dose before you say anything else.
+- Keep looking for a genetic cause in a severe case: the drug may be a coincidence.
+## P
+- No invasive testing for a low-dose exposure.
+- For a high-dose exposure, scan the skull, forearms and femurs specifically, and repeat in the third trimester.
+- A normal 20-week scan does not exclude suture fusion, which often appears later.
+## Q
+? A woman took one 150 mg capsule for thrush at 7 weeks. What do you advise?
+= Reassure: the risk is at or close to background. No extra tests.
+? Which enzyme does fluconazole block, and which human condition does the high-dose picture copy?
+= The sterol 14-alpha-demethylase step; POR deficiency, the Antley-Bixler picture.
+? A baby has fused radius and ulna, stiff fingers and a fused coronal suture after high-dose exposure. What must still be tested?
+= POR, with a urine steroid profile.
+? Give the absolute figure for musculoskeletal defects after low-dose exposure.
+= About 52 per 10,000 against 37 per 10,000: roughly 1 extra in 700.
+## W
+- Do not treat the single tablet and the four-month course as the same exposure.
+- Do not quote odds ratios without the background rate.
+- Do not skip the steroid profile.
+- Do not recommend oral fluconazole for thrush in pregnancy.
+## S
+UK Teratology Information Service (Bumps leaflets). Contact. Headlines Craniofacial Support.
+## R
+- [Molgaard-Nielsen 2013: Danish register](https://doi.org/10.1056/NEJMoa1301066)
+- [Zhu 2020: nearly 2 million pregnancies](https://doi.org/10.1136/bmj.m1494)
+- [Berard 2019: dose and miscarriage](https://doi.org/10.1503/cmaj.180963)
+- [Zhang 2019: systematic review](https://doi.org/10.1111/1471-0528.15913)
+- [Lopez-Rangel 2005: the high-dose phenotype](https://doi.org/10.1002/bdra.20189)
+@thalidomide-embryopathy
+## K
+- Thalidomide makes the protein cereblon destroy SALL4, a transcription factor the limb, ear, eye, heart and kidney all need.
+- That is why the picture copies Duane-radial ray syndrome, which is caused by faults in SALL4 itself.
+- The window is about 20 to 36 days after conception. One tablet inside it can be enough.
+- Limbs are affected symmetrically, with the arms worse than the legs and the thumb side worse than the little finger side.
+- Ears, eye movements and facial nerve are often involved; so are the heart, kidneys and bowel.
+- About 10,000 babies were affected worldwide between 1957 and 1962. New cases still occur where the drug is used for leprosy.
+- Survivors are now in their sixties and have early arthritis, nerve compression, pain and anomalous blood vessels.
+- An affected person who has an affected child does not have thalidomide embryopathy: look for SALL4 or another gene.
+- The drug is licensed again, for myeloma and for leprosy reactions, with a strict prevention programme that includes men.
+## B
+Thalidomide was sold from 1957 as a safe sedative and for morning sickness, and withdrawn in late 1961. Animal testing in rodents missed the effect entirely. The disaster led to modern drug regulation. It is now used for multiple myeloma and for erythema nodosum leprosum, and its relatives lenalidomide and pomalidomide are widely prescribed.
+## T
+### The molecular answer, found in 2018
+Thalidomide binds cereblon, part of a complex that tags proteins for destruction. The drug changes which proteins the complex recognises, and one of the new targets is SALL4. Two groups showed this in the same year. One found that mice carrying human cereblon still did not develop limb defects, so binding cereblon alone is not enough; the other showed that SALL4 is degraded in humans, primates and rabbits but not in rodents or fish, which explains why the animal tests failed.
+### Why the phenotypes match
+| Gene or drug | Picture |
+| SALL4 loss of function | Duane-radial ray (Okihiro), IVIC and acro-renal-ocular syndromes: radial defects, eye movement problems, deafness, kidney and heart anomalies |
+| Thalidomide | The same features, plus more severe limb loss and facial nerve palsy |
+ESCO2 and TBX5 have also been studied as modifiers of susceptibility; no clear answer has emerged, and why one exposed baby is affected and another is not remains unknown.
+### Timing
+| Days after conception | Effect |
+| About 20 to 24 | Ears, eye movement, facial nerve |
+| About 24 to 31 | Arms, from thumb loss to absent limb |
+| About 27 to 33 | Legs |
+| Throughout the window | Heart, kidney, bowel |
+## H
+- Year and country of birth. Ask directly about Brazil, where the drug is still used for leprosy.
+- The drug the mother took, if known, and whether a prescription record exists.
+- Whether the person is claiming through a trust, since the diagnosis then has consequences.
+- Current problems: pain, numbness, grip, shoulders, hearing, teeth, heart.
+- Family history of limb difference, which points away from the drug.
+## E
+| Look for | How, and meaning |
+| Arms | Symmetrical shortening; absent or three-boned thumbs; phocomelia |
+| Legs | Less often, and usually less severe |
+| Ears | Small, absent, or absent canals; test hearing |
+| Eye movement | Can the eye turn out? Duane pattern; squint |
+| Face | Facial nerve weakness, often one-sided |
+| Heart | Murmur, scars from past surgery |
+| Abdomen | Kidney anomalies, bowel surgery scars |
+| Spine and shoulders | Overuse damage in adults |
+| Teeth | Loss is reported early |
+Examine both parents’ arms. A parent with a small thumb changes the diagnosis.
+## I
+- No test confirms thalidomide embryopathy. It is a clinical diagnosis with an exposure history.
+- A diagnostic algorithm published from St George’s in 2019 scores the likelihood from the pattern of defects and offers a differential, and it is used where the history is uncertain.
+- Kidney scan, heart scan and hearing tests in anyone not yet assessed.
+- In adults, vascular imaging before any procedure, since arteries may run in unexpected places.
+### Genetics
+- Exposure proven and typical picture: no genetic testing.
+- Exposure uncertain: SALL4, TBX5 and ESCO2, through R27 or the limb route R104; chromosome breakage testing (R260) to exclude Fanconi anaemia.
+- An affected adult with an affected child: test SALL4 first.
+## V
+### Ageing with it
+A scoping review of 25 studies found that the two commonest groups of problems in ageing survivors are musculoskeletal and mental health, and that almost nothing has been written about the social effect of new damage layered on a lifelong impairment.
+A Brazilian follow-up of 28 people born between 1959 and 2010 found progressive deafness and early dental loss, and, compared with the general population, more early cardiovascular disease and more psychological disorders.
+A Japanese survey of 51 adults found that 82% had physical pain and that 41% screened positive for possible psychiatric disorder, yet quality of life scores were within the normal range. How people coped with pain, in particular catastrophising, predicted mental health better than the severity of their limb difference did.
+### Vessels and the heart
+A 2025 review of the cardiovascular features notes that the arteries of an affected limb may be absent or run abnormally, which matters for blood pressure measurement, vascular access and surgery, and that this is often not known to the teams now seeing these patients in their sixties.
+### What this means in clinic
+These are not historical patients. They are adults with complex needs whose childhood records are often lost and who may be seeing a new team for the first time in decades.
+## X
+### Sum 1: a survivor asks about her children
+Not inherited. Risk is that of the general population, unless she herself has a genetic cause.
+### Sum 2: an affected man’s child has a radial defect
+Now test SALL4. A dominant gene gives 1 in 2.
+### Sum 3: a woman on lenalidomide for myeloma
+Strict prevention programme, pregnancy testing, and effective contraception. Men must use condoms, as the drug is present in semen.
+### Sum 4: an exposed pregnancy
+Refer urgently. The window is early, so the dates decide everything.
+## D
+| Condition | Difference |
+| SALL4 disorders (Duane-radial ray) | Inherited; same pattern; test SALL4 |
+| <a href="#ref-holt-oram-syndrome">Holt-Oram syndrome</a> | Thumb and heart; TBX5; dominant |
+| <a href="#ref-tar-syndrome">TAR syndrome</a> | Thumbs present, radius absent, low platelets |
+| <a href="#ref-fanconi-anaemia">Fanconi anaemia</a> | Small size, skin marks, blood failure |
+| Roberts syndrome (ESCO2) | Symmetrical limb loss with cleft lip |
+| <a href="#ref-vacterl-association">VACTERL association</a> | Spine, anus, kidney, no ear or eye signs |
+| <a href="#ref-moebius-sequence">Moebius sequence</a> | Face and eye movement, limbs less affected |
+| <a href="#ref-limb-reduction-defects">Amniotic bands</a> | Asymmetrical, with ring marks |
+## N
+Life expectancy is near normal. The problems of later life are pain, nerve compression at the wrist and neck, early arthritis of the shoulders and spine from decades of overuse, hearing loss, and the practical difficulty of healthcare designed for bodies shaped differently. Mental health needs asking about directly.
+## M
+- Rehabilitation, pain management and occupational therapy, aimed at protecting the joints that are doing extra work.
+- Hearing aids or implants.
+- Care with blood pressure cuffs, cannulation and anaesthesia: record where the vessels are.
+- Dental review.
+- Psychological support, offered rather than waited for.
+- Signpost to the Thalidomide Trust, which funds health grants in the UK.
+## G
+- Be careful before confirming or refusing the diagnosis in an adult: compensation may depend on it. Use the published algorithm and say what it shows.
+- Where the history is uncertain, test for the genetic copies before concluding.
+- Record the pattern of anomalies fully, because the next clinician will not be able to re-create it.
+## P
+- Prevention, not prenatal testing, is the issue: pregnancy testing before and during treatment, two forms of contraception, and condoms for men.
+- An exposed pregnancy needs urgent fetal medicine review with detailed limb, ear, heart and kidney imaging.
+## Q
+? Which protein does thalidomide cause to be destroyed, and which inherited syndrome does that explain?
+= SALL4; Duane-radial ray and related syndromes.
+? Why did animal testing miss the effect?
+= Rodents and fish do not degrade SALL4 in response to the drug.
+? A 63-year-old survivor needs a hip replacement. What must the team know before surgery?
+= Vessels may run abnormally, and the shoulders and spine are already overused.
+? An affected woman’s son has an absent thumb. What is the next step?
+= Test SALL4 in the family.
+## W
+- Do not assume an affected adult’s child was affected by the drug.
+- Do not use a blood pressure cuff on a short arm without checking the vessels.
+- Do not forget the prevention programme applies to men.
+- Do not treat survivors as a historical curiosity.
+## S
+Thalidomide Trust. Thalidomide Society. Reach. Limbless Association.
+## R
+- [Donovan 2018: thalidomide degrades SALL4](https://doi.org/10.7554/eLife.38430)
+- [Matyskiela 2018: SALL4 as the substrate](https://doi.org/10.1038/s41589-018-0129-x)
+- [Mansour 2019: the diagnostic algorithm](https://doi.org/10.1177/1753193418800631)
+- [Newbronner 2018: ageing survivors](https://doi.org/10.1016/j.dhjo.2017.09.004)
+- [Kowalski 2015: Brazilian follow-up](https://doi.org/10.1002/bdra.23376)
+@maternal-phenylketonuria
+## K
+- This is the condition where the mother is affected and the baby is not: the damage comes from her phenylalanine, not from the baby’s genes.
+- Phenylalanine is carried across the placenta against the gradient, so the fetal level is about 1.5 times the mother’s.
+- The picture is a small head, growth restriction, heart defects and a face that resembles fetal alcohol exposure.
+- The heart forms in the first eight weeks, so control must be in place before conception, not after the test is positive.
+- Target in pregnancy is 120 to 360 micromol per litre, with blood spots twice a week.
+- Untreated, over 9 in 10 children have learning disability. Controlled before conception, outcomes are near normal.
+- The risk of heart disease rises steeply once the mother’s untreated level is above 900, and steeply again above 1,800.
+- Every child of a woman with PKU is at least a carrier. If her partner is a carrier too, the child has a 1 in 2 chance of PKU itself.
+- Newborn screening finds the baby’s own PKU. It does not prevent this.
+## B
+PKU affects about 1 in 10,000 births in the UK and is detected by newborn screening. Those babies are now adults having children of their own. Carrier frequency in the UK is roughly 1 in 50. Women who grew up without screening, including many who have moved here from countries without a programme, may be undiagnosed until their child is affected.
+## T
+### Why the baby is harmed
+Phenylalanine crosses the placenta through an active transporter. At high maternal levels, the fetal brain, heart and growth plate are exposed to concentrations that interfere with amino acid transport into the brain, with protein synthesis, and with the formation of the outflow of the heart. The baby’s own genotype makes almost no difference: a baby who is only a carrier is harmed just as much.
+### Dose and timing
+| Maternal untreated level | What the studies show |
+| Under 360 micromol/L | Little or no excess risk |
+| 360 to 900 | Rising risk of small head and growth restriction |
+| 900 and above | Congenital heart disease in about 1 in 7 where control was not achieved by 8 weeks |
+| Above 1,800 | Significantly higher again |
+### Which heart defects
+Coarctation of the aorta and hypoplastic left heart are over-represented compared with the general pattern of congenital heart disease, which is a useful clue when a baby presents without a known maternal diagnosis.
+## H
+- When was she diagnosed, and did she ever come off diet?
+- Current levels, who monitors them, and when she last attended.
+- Was this pregnancy planned?
+- Her own schooling and whether she has learning difficulty, which affects how to support the diet.
+- Sickness in pregnancy, which wrecks control.
+- Partner’s background and whether he has been tested.
+- Country of origin and whether she had newborn screening at all.
+## E
+### The mother
+Her own health, weight, whether she is eating the protein substitute, and any signs of nutritional lack: check B12, folate and ferritin.
+### The baby
+| Look for | How, and meaning |
+| Head size | Plot it; microcephaly is the commonest sign |
+| Growth | Small for dates |
+| Face | Long philtrum, thin upper lip, upturned nose, small eye openings |
+| Heart | Murmur, femoral pulses, saturations: coarctation can present late |
+| Development | At every visit, to school age |
+| Behaviour | Attention and learning problems are common |
+## I
+- Mother’s phenylalanine twice weekly in pregnancy, weekly before conception, with clinic review each trimester.
+- Tyrosine, B12, folate, homocysteine, ferritin and a full blood count before and during pregnancy.
+- Detailed scan at 18 to 22 weeks, and a fetal heart scan where control has been poor.
+- For any baby with an unexplained small head and a heart defect, measure the mother’s phenylalanine. This is the test that is forgotten.
+### Genetics
+- R283 for PKU, in the mother if her diagnosis is not molecularly confirmed and in the partner if screening is wanted.
+- Newborn screening will pick up the baby’s own PKU as usual.
+- Array in a baby with several anomalies, as the picture overlaps other causes.
+## V
+### What the international study showed
+The Maternal PKU Collaborative Study followed pregnancies for 15 years. Microcephaly occurred in 27% of offspring and serious congenital heart disease in 7%. These outcomes clustered in women with lower measured IQ, lower socioeconomic status and unplanned pregnancies: the problem is as much social as biochemical.
+In the heart analysis of 416 offspring, 34 of 235 babies (14%) whose mothers had untreated levels of 900 or more and were not in control by 8 weeks had congenital heart disease, against 1% of controls. No mother whose baby had a heart defect had been in control during the first 8 weeks.
+### What good care achieves
+A German study of 85 first completed pregnancies found that 74% of women started treatment before conception and 64% reached the target before conception. Planned pregnancy meant the target was reached 18 weeks before conception rather than 11 weeks into gestation, and first trimester levels of 247 against 467 micromol per litre. Ninety-three per cent of the children had a normal IQ, mean 103, and IQ fell as pregnancy phenylalanine rose.
+A 2025 systematic review covering 1,068 women and 2,094 pregnancies found the lowest rates of miscarriage and of adverse outcomes where diet began before conception and levels were in target, and the highest rates of heart disease, small head and intellectual disability where they were not.
+### What the guidelines say
+European guidance, revised in 2025, keeps the pregnancy target at 120 to 360 micromol per litre, and states that dietary treatment, or sapropterin where the woman responds, is essential before conception and throughout pregnancy.
+## X
+### Sum 1: the baby’s own risk of PKU
+She passes one changed copy to every child. If the partner is an untested white British man, his carrier chance is about 1 in 50, so the child’s risk is about 1 in 100. Offer partner testing, which removes most of the uncertainty.
+### Sum 2: the partner is a carrier
+1 in 2 of the children will have PKU. They will still be found by newborn screening.
+### Sum 3: unplanned pregnancy, level 900 at 7 weeks
+Urgent dietitian review today. Explain honestly that the heart has largely formed, but that getting control now still protects brain growth.
+### Sum 4: her sister also has PKU and wants to conceive
+Same advice, before conception. Contraception until control is stable.
+### Sum 5: mild hyperphenylalaninaemia, levels under 360 untreated
+Risk is low. She still needs monitoring, as levels can rise.
+## D
+| Condition | Difference |
+| <a href="#ref-fetal-alcohol-spectrum-disorder">Fetal alcohol spectrum disorder</a> | Very similar face; ask about alcohol and check maternal phenylalanine |
+| <a href="#ref-congenital-cytomegalovirus">Congenital cytomegalovirus</a> | Calcification, deafness, retinitis |
+| <a href="#ref-primary-microcephaly">Primary microcephaly</a> | Inherited; mother unaffected |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Palate, calcium, thymus |
+| <a href="#ref-diabetic-embryopathy">Diabetic embryopathy</a> | Larger baby, sacral and spine anomalies |
+| <a href="#ref-phenylketonuria">PKU in the child itself</a> | Found by screening; normal at birth |
+| Maternal vitamin B12 deficiency | Feeding and movement problems |
+## N
+With preconception control, outcomes are close to normal. Without it, learning disability is the dominant problem, together with the consequences of the heart defect and of a small head. These children need developmental follow-up whatever the scan showed, because learning difficulty occurs even without visible malformation.
+## M
+- Contraception until control is achieved: this is the single most useful intervention.
+- Dietitian-led low-phenylalanine diet with protein substitute, tyrosine, vitamins and minerals.
+- Blood spots two or three times a week, posted or photographed, with rapid feedback.
+- Admission for intravenous support if sickness prevents the diet.
+- Sapropterin for women who respond.
+- Fetal heart scan and growth scans.
+- After birth: breastfeeding is encouraged, with her own diet continued.
+- The child: hearing, development, school support.
+## G
+- Every girl with PKU should hear about this before puberty, and again at every adult clinic visit.
+- Offer partner testing early; it answers the question most couples actually ask.
+- Do not let a woman be lost to follow-up in her twenties, which is when this goes wrong.
+- Write the target levels in the letter, in the units the local lab uses.
+## P
+- Plan: control first, conception second.
+- Detailed scan and fetal heart scan.
+- Prenatal testing for the baby’s own PKU is possible when both parents are carriers, though most choose newborn screening instead.
+## Q
+? A baby has a small head, a coarctation and a thin upper lip. The mother is well. Which blood test do you send on her?
+= Her phenylalanine level.
+? What is the target range in pregnancy?
+= 120 to 360 micromol per litre.
+? Why does the baby’s own genotype not matter?
+= The damage comes from the mother’s phenylalanine crossing the placenta.
+? Her partner tests negative for the common variants. What do you say about the child’s risk of PKU?
+= Much lower than 1 in 100, though not zero, depending on the test’s coverage.
+## W
+- Do not wait for the pregnancy test to start the diet.
+- Do not assume a well mother cannot be the cause.
+- Do not forget B12 and tyrosine.
+- Do not reassure on a single level: control over time is what matters.
+## S
+NSPKU (National Society for Phenylketonuria). Metabolic Support UK. The regional metabolic dietetic team.
+## R
+- [Koch 2000: the international study](https://doi.org/10.1006/mgme.2000.3038)
+- [Levy 2001: heart disease and maternal level](https://doi.org/10.1203/00006450-200105000-00005)
+- [Grohmann-Held 2022: planning and outcome](https://doi.org/10.1002/jimd.12544)
+- [Leone 2025: systematic review](https://doi.org/10.3390/nu17040678)
+- [van Wegberg 2025: European guidelines, first revision](https://doi.org/10.1016/j.ymgme.2025.109125)
+@diabetic-embryopathy
+## K
+- The harm is done by glucose in the first eight weeks, before most women book. Gestational diabetes, which starts later, does not cause these malformations.
+- The risk rises continuously with the HbA1c around conception. There is no safe threshold, only lower and higher.
+- Even at an HbA1c under 48, major heart defects are about twice as common as in the general population.
+- At 9.1% and above, roughly 1 in 10 babies has a major cardiac defect.
+- The signature lesion is caudal regression: absent sacrum and lower spine, with fused or thin legs. It is rare but it is the one to recognise.
+- Commoner in absolute terms are heart defects, neural tube defects and kidney anomalies.
+- Folic acid 5 mg, HbA1c under 48 if achievable, and strong advice to avoid pregnancy above 86.
+- A big baby with low glucose and a thick heart muscle after birth is a different problem, from late pregnancy, and it settles.
+- Always look for a genetic cause too: poorly controlled diabetes is the commonest teratogen in birth defect series, and it still explains only a few per cent.
+## B
+Pre-existing diabetes complicates a small but rising share of UK pregnancies, as type 2 diabetes becomes commoner in younger women. In a population study of 5,504 babies with birth defects, a definite cause was assigned in 20%, and teratogens accounted for 4% of those, mostly poorly controlled pre-existing diabetes.
+## T
+### What glucose does to the embryo
+The embryo takes up glucose through GLUT2, which does not depend on insulin, so maternal hyperglycaemia floods it. The result is oxidative stress, reduced expression of genes such as PAX3 that the neural tube needs, and programmed cell death at exactly the wrong moment. There is also evidence that the same transporter carries glucosamine needed for growth, so the embryo may suffer both too much glucose and too little of something else.
+### Which structures, and when
+| Structure | Critical window |
+| Neural tube | Days 18 to 28 |
+| Heart outflow | Weeks 3 to 7 |
+| Caudal spine and limb buds | Weeks 3 to 5 |
+| Kidneys | Weeks 4 to 8 |
+By the time a woman knows she is pregnant, most of this is over. That single fact drives everything in management.
+### Caudal regression
+Absent or hypoplastic sacrum and lumbar spine, with small fixed legs, sometimes fused (sirenomelia at the extreme). It is strongly associated with maternal diabetes, though most cases of caudal regression still occur without it. Intelligence is normal; the disability is in the legs, bladder and bowel.
+## H
+- Type of diabetes, how long, and the HbA1c at or near conception. Get the actual numbers.
+- Folic acid: dose and when started.
+- Drugs: statins, ACE inhibitors, sartans, and newer agents.
+- Was the pregnancy planned, and was she offered preconception care?
+- Weight, blood pressure, retinopathy and kidney function.
+- Family history of diabetes in young people across generations, which suggests a monogenic cause.
+## E
+| Look for | How, and meaning |
+| Spine and sacrum | Feel for the sacrum; a flat buttock crease is a clue |
+| Legs | Size, movement, fixed position, fused |
+| Anus and bladder | Position, patency, continence later |
+| Heart | Murmur, saturations, pulses |
+| Head and spine | Neural tube defect, including a dimple or tuft |
+| Kidneys | Scan; often silent |
+| Ears and face | Hemifacial microsomia is reported |
+| Size | Large for dates; a small baby suggests vascular disease instead |
+| Abdomen wall | Lumbar hernia has been described as part of the pattern |
+## I
+- Detailed scan at 18 to 21 weeks with a fetal heart scan, which is standard in UK practice for pre-existing diabetes.
+- Spine and leg X-rays after birth where caudal regression is suspected; MRI for the cord.
+- Kidney scan. Echo.
+- Newborn glucose monitoring; echo if the heart is thick or the baby is symptomatic.
+### Genetics
+- Array (R28) in any baby with several anomalies: do not stop at the diabetes.
+- R27 if a syndrome is suspected.
+- R141 or R142 in the mother where the pattern suggests monogenic diabetes: young onset across three generations, or mild stable fasting hyperglycaemia.
+- Where the mother has a GCK variant, the fetal genotype determines whether treating her is right, since a fetus who has inherited it grows normally on her higher glucose.
+## V
+### The dose-response, clearly shown
+A Swedish national study compared 2,458 babies of mothers with type 1 diabetes against 1.16 million others, using the HbA1c measured within three months of conception.
+| Periconception HbA1c | Major cardiac defects per 1,000 | Adjusted risk ratio |
+| Under 6.5% | 33 | 2.17 |
+| 6.5 to under 7.8% | 49 | 3.17 |
+| 7.8 to under 9.1% | 44 | 2.79 |
+| 9.1% or above | 101 | 6.23 |
+| No diabetes | 15 | reference |
+Two things stand out. The risk is already doubled at target control, which is worth saying honestly. And non-cardiac defects were not significantly raised at any level in this study, which is a reminder that the heart dominates.
+### The wider pattern
+A large case-control study found that pre-existing diabetes was associated with isolated defects, odds ratio 3.2, and with multiple defects, odds ratio 8.6, across a wide range of systems. Gestational diabetes was associated with far fewer defects, and mainly in women who were already overweight, which fits the idea that those women had undiagnosed diabetes before pregnancy.
+### Can it be identified after the event?
+A 2019 study found a methylation signature of 237 differentially methylated sites that separated babies with diabetic embryopathy from controls, including sites near genes whose mutations cause overlapping syndromes. This is research, not a test you can order, but it is the kind of question trainees are asked about future diagnostics.
+## X
+### Sum 1: HbA1c 52 at conception
+Quote roughly 3 to 5 major cardiac defects in 100 against 1.5 in 100 background. Offer a fetal heart scan.
+### Sum 2: HbA1c 95
+Very high: about 1 in 10 for cardiac defects alone. UK advice is to avoid pregnancy until it falls. Say this kindly and offer practical help, not blame.
+### Sum 3: recurrence
+Not inherited. Risk falls with control, so the next pregnancy can be very different. That is a hopeful message and it is true.
+### Sum 4: a GCK variant in the mother
+1 in 2 of the children inherit it. Those who do are not harmed by her glucose level. Those who do not grow large. Fetal growth scans guide treatment.
+### Sum 5: the child’s own risk of diabetes
+With type 1 diabetes in the mother, roughly 2 to 3 in 100; higher if the father has it. Type 2 risk depends on family history and lifestyle.
+## D
+| Condition | Difference |
+| <a href="#ref-vacterl-association">VACTERL association</a> | Three or more of the letters; no maternal diabetes needed |
+| <a href="#ref-currarino-syndrome">Currarino syndrome</a> | Sickle sacrum, anorectal and presacral mass; MNX1 |
+| <a href="#ref-hemifacial-microsomia-goldenhar">Hemifacial microsomia</a> | One side of the face; also linked to diabetes |
+| Femoral facial syndrome | Short femurs with a typical face; also linked to diabetes |
+| <a href="#ref-holoprosencephaly">Holoprosencephaly</a> | Midline brain and face; genes to test |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Outflow defect, palate, calcium |
+| <a href="#ref-monogenic-diabetes-mody">Monogenic diabetes</a> | Changes who should be treated and how |
+| Spinal dysraphism | Open or closed; MRI |
+## N
+Caudal regression leaves normal intelligence with lower limb, bladder and bowel disability. Heart defects run their own course. Neural tube defects follow the level of the lesion. The newborn problems of large size, low glucose and thickened heart muscle resolve within days to weeks. The long-term risk for the child is a modestly raised chance of obesity and diabetes later.
+## M
+### Before pregnancy
+- Preconception clinic, with HbA1c reviewed monthly.
+- Folic acid 5 mg daily.
+- Stop statins, ACE inhibitors and sartans; review all other drugs.
+- Retinal and kidney assessment.
+- Contraception until control is reached.
+### In pregnancy
+- Joint diabetes and obstetric care, with continuous glucose monitoring where available.
+- Detailed scan with fetal heart scan.
+- Growth scans in the third trimester.
+### After birth
+- Newborn glucose and feeding plan.
+- Surgery, orthopaedics, urology and spinal services for caudal regression.
+- Developmental follow-up where the brain was involved.
+## G
+- The genetics clinic is usually asked to exclude a syndrome. Do that properly: an array and a careful examination, not a shrug at the HbA1c.
+- Give absolute numbers, not odds ratios, and acknowledge that even good control carries some excess.
+- Separate the three conversations: malformation risk, the child’s future diabetes risk, and monogenic diabetes in the family.
+- Never imply that a woman caused her baby’s defect. The counselling that follows is better when she is not defending herself.
+## P
+- The most effective prenatal intervention happens before conception.
+- Fetal heart scan and detailed spine views.
+- Where the mother may have monogenic diabetes, testing her can change the management of this pregnancy, not just the next.
+## Q
+? A woman with type 1 diabetes has a periconception HbA1c of 9.5%. What is the approximate chance of a major cardiac defect?
+= About 1 in 10.
+? Her sister is planning a pregnancy with an HbA1c of 45. Is she safe?
+= Lower risk, but still about twice background. Say that honestly.
+? A newborn has an absent sacrum and small fixed legs. What is the diagnosis and what else do you check?
+= Caudal regression; check the heart, kidneys, anus and cord, and send an array.
+? Which maternal gene makes the fetal genotype decide treatment?
+= GCK.
+## W
+- Do not blame gestational diabetes for malformations.
+- Do not stop looking for a genetic cause.
+- Do not forget folic acid at the higher dose.
+- Do not describe risks only as ratios.
+## S
+Diabetes UK. Shine (spina bifida and hydrocephalus). Contact. The local joint diabetes antenatal service.
+## R
+- [Ludvigsson 2018: HbA1c and birth defects](https://doi.org/10.1136/bmj.k2638)
+- [Correa 2008: diabetes and 39 birth defects](https://doi.org/10.1016/j.ajog.2008.06.028)
+- [Feldkamp 2017: causes of birth defects](https://doi.org/10.1136/bmj.j2249)
+- [Loeken 2020: mechanisms](https://doi.org/10.1007/s11892-020-01338-4)
+- [Schulze 2019: a methylation signature](https://doi.org/10.1038/s41436-019-0516-z)
+@congenital-rubella
+## K
+- Timing is everything. Before 11 weeks, nearly every infected baby is damaged. After 16 weeks, damage is rare, though deafness alone has been reported up to 20 weeks.
+- The classic triad is deafness, heart defect and cataract, with a small head and growth restriction.
+- Deafness may be the only sign, and it can appear or worsen after infancy, so hearing must be re-tested.
+- Diabetes, thyroid disease and eye problems appear years later. These children need lifelong follow-up.
+- The baby sheds virus for up to a year: isolate from pregnant staff and visitors.
+- The UK was verified free of endemic rubella in 2016, and antenatal susceptibility screening ended in April 2016.
+- Most UK cases now follow infection acquired abroad, so ask about travel and about vaccination history.
+- Vaccination is the only prevention. The vaccine has never been shown to cause the syndrome, and accidental vaccination in pregnancy is not a reason to end it.
+- Rubella is notifiable on suspicion, without waiting for the laboratory.
+## B
+Rubella is the leading cause of vaccine-preventable birth defects worldwide. The UK programme began in 1970 for pre-pubertal girls and non-immune women, and became universal with the combined vaccine in October 1988. Cases fell from about 50 a year in the early 1970s to 40 cases in England and Wales across 1991 to 2002, then 5 cases between 2003 and 2016.
+Globally, between 2012 and 2024 the number of countries using a rubella-containing vaccine rose from 132 to 179 of 194, coverage with the first dose rose from 39% to 73%, reported cases fell from 94,277 to 31,593, and modelled cases of the syndrome fell by about 70%. By 2024, 117 countries had verified elimination, but 21 million infants still lived in the 15 countries with no rubella vaccine.
+## T
+### How the virus damages
+Rubella crosses the placenta during maternal viraemia. It does not kill cells so much as slow them: infected cells divide more slowly, and the organs they were building end up small. It also damages small blood vessels. Because it persists, the damage continues after birth, which explains late-onset deafness and the endocrine disease of adult life.
+### Risk by gestation
+| Weeks of pregnancy | Chance of fetal infection | Chance of damage |
+| Under 11 | Over 80% | Nearly all infected babies |
+| 11 to 16 | High | About 10 to 20%, usually deafness alone |
+| 17 to 20 | Falling | Rare; deafness only |
+| Over 20 | Rises again near term | Damage not seen |
+These figures come from a prospective British study of over 1,000 women with confirmed infection, which remains the basis of counselling.
+## H
+- Vaccination history: two documented doses, and when.
+- Country of birth and schooling, since many countries introduced the vaccine recently.
+- Travel, and contact with a rash illness, with dates.
+- The rash itself: when, where it spread, fever, swollen glands behind the ears, joint pain.
+- Exactly how many weeks pregnant she was at the contact. Count carefully.
+- Previous serology, if any exists from before 2016.
+## E
+| Look for | How, and meaning |
+| Growth | Small for dates at birth |
+| Eyes | Cataract, small eyes, glaucoma, salt and pepper retina |
+| Hearing | Formal testing, repeated: deafness may be progressive |
+| Heart | Murmur; patent arterial duct and pulmonary artery stenosis are typical |
+| Head | Size and shape |
+| Skin | Purple spots from low platelets: the blueberry muffin appearance |
+| Liver and spleen | Enlarged, with jaundice |
+| Bones | X-ray shows lines in the long bone ends |
+| Development | Follow to school age |
+## I
+- Mother: IgM, IgG and IgG avidity. Low avidity suggests recent infection. Discuss any positive IgM with the health protection team.
+- Fetus: PCR on amniotic fluid where the diagnosis is confirmed and the woman wants to know.
+- Baby: rubella PCR on urine, throat swab and oral fluid, plus IgM; IgG that persists past 6 months also indicates infection.
+- Echocardiogram, eye examination, hearing test, brain imaging, platelets, liver function.
+- Repeat hearing tests through childhood.
+### Genetics
+- No genetic test for the infection. Genetics is asked to exclude other causes.
+- Array and R27 if the picture is atypical or the tests are negative.
+- Remember that the differential includes treatable and inherited conditions, so do not stop at a positive maternal history.
+## V
+### Why this still matters in a country that has eliminated it
+Elimination means no sustained local transmission, not no risk. Importations continue, vaccine coverage in parts of the UK is below the 95% needed, and women who grew up elsewhere may never have been offered the vaccine. Cases in high-income countries now typically arise in recently arrived families, as a Canadian case series of two infants described.
+### What happens without vaccine programmes
+A modelling study of the 19 countries that had not introduced rubella vaccine by 2023 estimated 24,000 cases of the syndrome in those countries in 2019, which was three quarters of the estimated 32,000 worldwide. Without introduction, 1.03 million cases are projected between 2025 and 2055; with introduction and catch-up campaigns, fewer than 60,000. On the strength of such estimates, the World Health Organization recommended in September 2024 that every country introduce the vaccine.
+### The breadth of disability
+A review of children in Vietnam born after the 2011 outbreak documented hearing, visual, developmental, behavioural, cardiac and endocrine impairment in varying combinations, with some problems appearing or worsening later in childhood. The practical lesson is that one normal examination at birth settles nothing.
+## X
+### Sum 1: confirmed infection at 8 weeks
+Nearly all infected babies will be affected. Refer urgently; discuss all options honestly.
+### Sum 2: confirmed infection at 15 weeks
+Infection is likely, damage perhaps 10 to 20%, and deafness is the usual consequence. This conversation is much harder than the first, because the answer is a probability.
+### Sum 3: contact at 24 weeks
+Reassure: damage at this stage has not been shown.
+### Sum 4: she was vaccinated last month and is now pregnant
+No case of the syndrome has been attributed to the vaccine. This is not a reason to end a pregnancy. Report the exposure to the national surveillance scheme.
+### Sum 5: the next pregnancy
+Infection gives immunity, so there is no recurrence risk. Check her partner’s and other children’s vaccination.
+## D
+| Condition | Difference |
+| <a href="#ref-congenital-cytomegalovirus">Congenital cytomegalovirus</a> | Commonest congenital infection; periventricular calcification |
+| <a href="#ref-congenital-toxoplasmosis">Congenital toxoplasmosis</a> | Scattered calcification, retinal scars |
+| Congenital syphilis | Bone changes, rash, snuffles; test |
+| <a href="#ref-interferonopathies-aicardi-goutieres">Aicardi-Goutieres syndrome</a> | Mimics infection; calcification, inherited |
+| <a href="#ref-galactosaemia">Galactosaemia</a> | Cataract with liver failure and sepsis |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Heart, palate, calcium, thymus |
+| <a href="#ref-charge-syndrome">CHARGE syndrome</a> | Coloboma, choanae, ears, CHD7 |
+| Zika virus infection | Severe small head, travel history |
+## N
+Survival is usually good. Deafness is the commonest lasting problem and may need implants. Heart lesions are repaired. Eye problems need early surgery to prevent lifelong visual loss. In later life, type 1 diabetes, thyroid disease and glaucoma occur far more often than expected, and a rare progressive brain disease has been described in the teens. Children with both hearing and visual loss need deafblind services, which are often not offered early enough.
+## M
+- Isolate the baby: virus is shed in urine and secretions for up to a year, and staff and visitors who could be pregnant must be protected.
+- Cardiac surgery, cataract surgery, hearing aids or cochlear implants.
+- Repeated hearing assessment through childhood.
+- Endocrine surveillance into adult life.
+- Early education support, and deafblind services where both senses are affected.
+- Notify the health protection team on suspicion.
+## G
+- Your job in the acute situation is dates, dates and dates. Everything follows from gestation at infection.
+- Say plainly that nothing can be done to treat the infection, and that the choice is about information.
+- Check the vaccination status of the rest of the family.
+- Advise that pregnancy be avoided for one month after vaccination, while making clear that accidental vaccination is not a reason to end a pregnancy.
+## P
+- Scan findings are late and non-specific: growth restriction, heart defect, cataract, brain changes.
+- Amniotic fluid PCR can confirm fetal infection but cannot predict damage.
+- There is no treatment. Immunoglobulin is not routine, though it may be considered case by case.
+- Susceptible women should be vaccinated after delivery, which protects the next pregnancy.
+## Q
+? A woman has a confirmed rubella rash at 9 weeks. What do you tell her?
+= Infection is very likely to have reached the baby and nearly all such babies are damaged.
+? At 15 weeks, what is the main risk?
+= Deafness, in roughly 10 to 20%.
+? A baby with a congenital cataract and a murmur is admitted to the neonatal unit. What is the first infection control step?
+= Isolate: the virus is shed for months.
+? Her hearing test at birth was normal. What do you say?
+= It must be repeated, because deafness can appear later.
+## W
+- Do not rely on a single hearing test.
+- Do not forget that the baby is infectious.
+- Do not advise termination after vaccination in pregnancy.
+- Do not assume a UK-born woman is immune: check the two documented doses.
+## S
+Sense. National Deaf Children’s Society. Antenatal Results and Choices. UKHSA health protection team.
+## R
+- [Miller 1982: risk by gestation](https://doi.org/10.1016/s0140-6736%2882%2992677-0)
+- [Dahlke 2026: worldwide progress to 2024](https://doi.org/10.15585/mmwr.mm7528a1)
+- [Lebo 2025: what happens without the vaccine](https://doi.org/10.15585/mmwr.mm7418a3)
+- [Toizumi 2019: the range of disability](https://doi.org/10.1016/j.vaccine.2018.11.046)
+- [Medu 2024: cases after elimination](https://doi.org/10.14745/ccdr.v50i78a05)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

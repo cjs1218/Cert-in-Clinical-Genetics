@@ -1555,7 +1555,7 @@ H Ages, site, number and type of polyps, tumour MMR result. • Womb, ovary, sto
 E Mouth and lips for pigment, skin cysts, osteomas, sebaceous tumours and head size.
 D Few adenomas with womb cancer: Lynch syndrome. • Ten or more adenomas young: APC or MUTYH. • Hamartomas: STK11, SMAD4, BMPR1A, PTEN. • Many serrated polyps: serrated polyposis (often no gene), RNF43. • Early cancer without MMR loss: POLE, POLD1.
 I Tumour MMR or MSI testing on any available sample. • R210 with MMR loss or strong criteria. • R211 for polyposis or early onset bowel cancer. • Confirm histology of relatives.
-G No gene, BSG guidance. High risk (three or more affected first-degree relatives in a kinship across generations, MMR normal): colonoscopy every 5 years from 40 to 75. Moderate risk (one first-degree relative under 50, or two at any age): one colonoscopy at 55. Others: national screening.
+G No gene, BSG guidance. The person assessed must themselves be a first-degree relative of at least one affected person. High risk (three or more first-degree relatives in a first-degree kinship, across two or more generations): colonoscopy every 5 years from 40 to 75. Moderate risk (one first-degree relative under 50, or two at any age): one colonoscopy at 55, then post-polypectomy rules. Others: national screening. Different rule if the tumour was mismatch repair deficient with no cause found, or an Amsterdam family’s tumours cannot be tested: consider Lynch-type colonoscopy, 2-yearly from 25, judged by how likely an inherited cause is (UKCGG 2024).
 W Anyone with symptoms needs urgent referral, not genetic screening. Amsterdam criteria miss many families, so test the tumour.
 
 @approach-possible-marfan-syndrome
@@ -4111,7 +4111,7 @@ H Excess fluid, choking, bubbles. • Mother’s diabetes or carbimazole. • Fa
 E Failure to pass a feeding tube, anus, thumbs, spine, eyes, ears, head size, heart.
 I X-ray with tube. • Echocardiogram before surgery. • Kidney and spine scan. • R28; R27 if syndromic; R260 with radial defects.
 D VACTERL, CHARGE, Feingold (MYCN), SOX2, Fanconi anaemia, EFTUD2, Opitz G/BBB (MID1), trisomies 18 and 21, and laryngeal cleft.
-N Over 90 to 95% survive without major heart disease or very low birthweight. Later: reflux, narrowing, floppy windpipe, chest infections, and and Barrett’s oesophagus in 5 to 13% of adults, with rare cancers in the fourth decade.
+N Over 90 to 95% survive without major heart disease or very low birthweight. Later: reflux, narrowing, floppy windpipe, chest infections, and Barrett’s oesophagus in 5 to 13% of adults, with rare cancers in the fourth decade.
 M Upright, suction tube, surgery in the first days. • Reflux drugs. • Swallowing support. • Endoscopy follow-up into adult life.
 G Isolated: about 1%. Risk to children: about 2 to 4% or less. Syndromic: by gene.
 P Small or absent stomach with excess fluid suggests it, but under half are found. Deliver near a surgical unit.
@@ -4202,7 +4202,7 @@ P Plan before conception with epilepsy team. Topiramate has a Pregnancy Preventi
 S Epilepsy Action, Young Epilepsy.
 
 @warfarin-embryopathy
-B Warfarin blocks vitamin K recycling, which cartilage proteins (matrix Gla) and clotting need. Risk after exposure at 6 to 12 weeks is about 5 to 6%, lower at 5 mg a day or less.
+B Warfarin blocks vitamin K recycling, which cartilage proteins (matrix Gla) and clotting need. Prospective data put the full embryopathy at under 1% (0.6% in 666 exposed pregnancies, 2006); miscarriage (42%) and preterm birth are commoner harms. Risk is lower at 5 mg a day or less.
 H Reason, dose, weeks. • Vitamin K lack from severe vomiting, coeliac disease or bowel surgery gives the same picture.
 E Flat nose with deep grooves, narrow nostrils, short fingers, breathing, eyes, tone.
 I X-ray in the first months for stippling. • Neck imaging. • Eye and hearing tests. • ARSL testing (R104) in boys if exposure is unclear.
@@ -4219,14 +4219,14 @@ H Drug and weeks of exposure, reason, fluid level.
 E Skull with wide gaps, contractures, small lungs, low blood pressure, no urine.
 I Fluid and growth scans. • Kidney function, blood pressure, renin. • If no exposure: ACE, AGT, AGTR1, REN genes (R21).
 D Renal tubular dysgenesis, ARPKD, kidney agenesis, membrane rupture, NSAID use.
-N Low fluid can recover if the drug stops early. Severe cases die from lung or kidney failure; survivors may have chronic kidney disease.
+N Low fluid can recover if the drug stops early. Severe cases die from lung or kidney failure; survivors may have chronic kidney disease. Sartans are worse than ACE inhibitors: 13% of sartan-exposed newborns had no complications against 52% after ACE inhibitors.
 M Stop the drug at once. • Newborn blood pressure support, dialysis in some.
 G Drug: no recurrence if avoided. Renal tubular dysgenesis: 1 in 4.
 P Change to labetalol, nifedipine or methyldopa before or as soon as pregnant. Tell all women on these drugs, including those with Marfan, Alport or kidney disease.
 S UKTIS, Kidney Care UK.
 
 @lithium-in-pregnancy
-B Early reports overstated the link with Ebstein anomaly. Modern data suggest major heart defects in about 1 to 2.5%, against about 1%, rising with dose over 900 mg a day.
+B Early reports overstated the link with Ebstein anomaly. Modern data suggest cardiac malformations in about 2.4% against 1.2% (risk ratio 1.65, 2017), with the rise concentrated above 900 mg a day (3.2 times); right-sided outflow defects 0.6% against 0.2%.
 H Dose, levels, previous relapses, sleep support, other drugs.
 E Newborn tone, feeding, heart, goitre.
 I Fetal echocardiogram. • Lithium level every 4 weeks to 36, then weekly. • Thyroid and kidney function. • Newborn thyroid test and ECG.
@@ -4238,7 +4238,7 @@ P Never stop suddenly: relapse after birth is about 40 to 70% without treatment 
 S Bipolar UK, Action on Postpartum Psychosis, UKTIS.
 
 @fluconazole-in-pregnancy
-B High doses (400 to 800 mg daily) block fetal sterol synthesis (CYP51), like POR deficiency. Single 150 mg doses show at most a small rise in miscarriage or heart defects.
+B High doses (400 to 800 mg daily) block fetal sterol synthesis (CYP51), like POR deficiency. Single 150 mg doses show at most a small rise: musculoskeletal defects 52 against 37 per 10,000 (2020), about one extra baby in 700, with a disputed signal for heart defects and miscarriage.
 H Dose, length, weeks, reason.
 E Skull shape, midface, ears, bowed femurs, joined radius and ulna, joints, heart, cleft.
 I Scan. • X-rays. • POR testing and steroid profile if exposure does not fit.
@@ -4255,7 +4255,7 @@ H Year and place of birth, drug (including Brazil for leprosy), other lenalidomi
 E Symmetrical arm or leg loss, thumbs, ears, facial and eye nerve palsies, small eyes, spine, forehead birthmark.
 I None if exposure is proven. • R27 and breakage test if not. • Heart, kidney, bowel imaging.
 D SALL4 (Duane-radial ray), Holt-Oram, TAR, Fanconi, Roberts syndrome and VACTERL.
-N Life span near normal in survivors. Now in their 60s, many have pain, nerve compression and overuse injury. Blood vessels may lie in unusual places.
+N Life span near normal in survivors. Now in their 60s, many have pain (82% in one survey), nerve compression and overuse injury, with early cardiovascular disease and mental health problems reported. Blood vessels may lie in unusual places.
 M Rehabilitation, pain and joint care. • Care with blood pressure and vessel access.
 G Not inherited. An affected child of an affected adult suggests SALL4 or another genetic cause.
 P Strict prevention programme for all related drugs, including condoms for men.
@@ -4267,14 +4267,14 @@ H Diet, last clinic visit, unplanned pregnancy, learning difficulty, migrants ne
 E Baby: small head, small size, face like fetal alcohol exposure, heart murmur.
 I Mother’s phenylalanine for any unexplained microcephaly with heart disease. • R283. • Growth scans and fetal echocardiogram. • Newborn screening as usual.
 D Fetal alcohol spectrum disorder, infection, primary microcephaly, 22q11.2 deletion.
-N Untreated over 1,200: learning disability over 90%, small head 73%, heart defects 12%. Control before conception gives near normal outcome; control by 8 to 10 weeks helps.
+N Untreated over 1,200: learning disability over 90%, small head 73%, heart defects 12%. Heart disease rises sharply once the untreated level is 900 or more and control is not reached by 8 weeks (14% in that group). Control before conception gives near normal outcome; control by 8 to 10 weeks helps.
 M Levels 120 to 360 (many aim 120 to 250). • Blood spots two or three times a week. • Tyrosine, folate, B12. • Sapropterin for responders.
 G All children are at least carriers. If partner is untested: about 1 in 100 for PKU. Offer partner testing.
 P Contraception until control is stable. Urgent dietitian review if already pregnant. Severe sickness needs admission.
 S NSPKU.
 
 @diabetic-embryopathy
-B High glucose early in pregnancy disturbs neural tube, heart and tail end growth. Risk of major anomalies is about 2 to 4 times background: about 3% with HbA1c under 48 and about 10 to 25% when very high. Gestational diabetes starting late does not cause them.
+B High glucose early in pregnancy disturbs neural tube, heart and tail end growth. Risk rises continuously with the HbA1c around conception: major cardiac defects were 33 per 1,000 below 6.5%, rising to 101 per 1,000 at 9.1% or above, against 15 per 1,000 without diabetes (Sweden, 2018). Gestational diabetes starting late does not cause them.
 H Type of diabetes, HbA1c at conception, folic acid, drugs, weight. • Family pattern of young diabetes.
 E Spine, sacrum, legs, heart, ears, kidneys, anus; large size.
 I Detailed scan and fetal echocardiogram. • X-ray of spine and legs. • Array. • R141 for mothers with features of MODY.
@@ -4286,7 +4286,7 @@ P Aim for HbA1c below 48 mmol/mol, if safe. Folic acid 5 mg. Avoid statins and A
 S Diabetes UK.
 
 @congenital-rubella
-B The virus crosses the placenta and slows cell growth. Risk to the fetus is up to 90% before 10 to 11 weeks, about 10 to 20% by 16, and rare after 20. UK cases are now very few, mostly acquired abroad.
+B The virus crosses the placenta and slows cell growth. Risk to the fetus is up to 90% before 10 to 11 weeks, about 10 to 20% by 16, and rare after 20. UK cases are now very few, mostly acquired abroad: 5 cases and 3 terminations between 2003 and 2016, and the UK was verified free of endemic rubella in 2016.
 H Vaccines, travel, rash, contact, weeks. 
 E Growth, cataract, small eyes, retina (salt and pepper), murmur, purple spots, liver, spleen, head size.
 I Maternal IgM, IgG and avidity. • Fetal PCR. • Baby: PCR and IgM. • Echocardiogram, eyes, hearing (repeat).
