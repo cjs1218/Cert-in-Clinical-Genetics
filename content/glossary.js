@@ -293,7 +293,7 @@ ribosome; ribosomes = the machines in a cell that build proteins.
 suture; sutures = the flexible seams between the skull bones in a baby.
 papilloedema = swelling of the optic nerve head from raised pressure in the brain.
 plagiocephaly = a head that is flat or slanted on one side.
-anti-müllerian hormone = a hormone from testes that stops a womb from forming.
+anti-müllerian hormone; AMH = a hormone from testes that stops a womb from forming. In women it comes from small egg follicles and is a guide to egg numbers.
 microtubule; microtubules = tiny tubes that give a cell its shape and carry things along.
 homoplasmy; homoplasmic = all copies of mitochondrial DNA in the sample carry the same variant.
 mitochondrial bottleneck; bottleneck = the narrowing in egg formation that lets only a small sample of a mother’s mitochondrial DNA through, so children can have very different levels.
@@ -864,6 +864,12 @@ meconium = the first stool of a newborn baby.
 meconium ileus = blockage of a newborn's bowel by thick meconium, most often from cystic fibrosis.
 duct-dependent = relying on the ductus arteriosus staying open after birth for blood flow.
 soft marker; soft markers = a minor scan finding that is usually harmless but slightly changes the chance of a condition.
+chorionicity = the number of placentas in a twin pregnancy, which sets the level of risk.
+zygosity = whether twins came from one egg (identical) or two eggs.
+lambda sign = a wedge of placenta between twin sacs on a scan, showing two placentas.
+T sign = a thin membrane meeting the placenta at a right angle, showing one shared placenta.
+intervillositis = immune cells filling the space around placental villi, which can cause repeated loss.
+aplastic crisis = a sudden stop in red cell production, often from parvovirus in people with sickle cell disease.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

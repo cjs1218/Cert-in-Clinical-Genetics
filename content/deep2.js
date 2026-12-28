@@ -52149,4 +52149,901 @@ Kidney Care UK. ERIC. Antenatal Results and Choices.
 - [Taghavi 2017: systematic review](https://doi.org/10.1016/j.jpurol.2016.09.003)
 - [Morris 2013: PLUTO trial](https://doi.org/10.1016/S0140-6736%2813%2960992-7)
 - [Mustafa 2024: expert consensus](https://doi.org/10.1002/uog.27684)
+
+@approach-twin-pregnancy
+## K
+- Two questions first: how many placentas, and are the twins identical?
+- One placenta always means identical, with very rare exceptions. Two placentas can be either.
+- Risk depends on the placenta, not on whether twins are identical.
+- Identical twins can differ: in structure, chromosomes, X silencing, imprinting and mitochondrial DNA.
+- Birth defects are 1.7 times more common in twins, and most common with one placenta.
+- Scan every 2 weeks from 16 weeks if the placenta is shared.
+- Prenatal tests must sample the right baby. Map the sacs before the needle goes in.
+## B
+About 1 in 60 to 70 pregnancies in England is a twin or triplet pregnancy. Identical twins occur at a steady 3 to 4 per 1,000 everywhere. Non-identical twins vary with age, ancestry, family history on the mother’s side, and fertility treatment. About one in three natural twin pairs is identical, and two thirds of these share a placenta.
+## T
+### When the embryo splits
+| Days | Result |
+| 1 to 3 | Two placentas, two sacs |
+| 4 to 8 | One placenta, two sacs |
+| 8 to 12 | One placenta, one sac |
+| After 13 | Joined twins |
+### Why identical twins may differ
+- New variants after the split, or in one twin before it settles.
+- Chromosome loss in one twin, such as 45,X with 46,XY.
+- Imprinting change: Beckwith-Wiedemann in one twin, mostly girls.
+- X silencing: one girl with Duchenne and one without.
+- Uneven share of mitochondrial DNA.
+- Unequal share of placenta and blood.
+### Blood is misleading
+Twins who shared a placenta may carry each other’s blood cells. Use skin or cheek cells to compare them.
+## H
+- Natural or fertility treatment? One embryo or two placed?
+- Twins on the mother’s side.
+- Early scan report and picture of the membrane.
+- Screening results for each baby.
+- Bleeding, sudden growth of the belly, breathlessness (transfusion).
+- Loss of one twin, and at what stage.
+- Which twin has the problem? Use fixed names, such as left and right.
+## E
+### On the scan
+| Look for | Meaning |
+| Lambda sign | Two placentas |
+| T sign | One placenta |
+| Different sex | Nearly always non-identical |
+| One full and one empty sac | Transfusion |
+| Size gap of 20% or more | Closer checks |
+| Fast brain artery flow in one | Anaemia (TAPS) |
+| Both hearts | Defects more common with one placenta |
+### After birth
+Same or different? Looks can mislead. DNA settles it.
+## I
+| Question | Test |
+| Trisomy chance | Combined test, then NIPT if higher chance (R470) |
+| Previous trisomy | R445 |
+| Diagnosis, two placentas | Sample each baby |
+| Diagnosis, one placenta | Often one sample; two if they look different |
+| Are they identical? | DNA comparison; not a routine NHS test |
+| One affected twin | Test both, on skin or cheek cells |
+### NIPT rules
+R470 and R445 accept twins but not triplets. Both exclude a vanished twin. The result is for the pregnancy, not for each baby.
+### Heart scan
+Offer a specialist heart scan to pairs who share a placenta, by local policy.
+## V
+| Picture | Think of |
+| 18 weeks, one large and one stuck twin | Transfusion |
+| One twin with 45,X and one normal boy, one placenta | Chromosome loss after the split |
+| One twin with no heart, fed by the other | Reversed perfusion (TRAP) |
+| Identical girls, one large tongue | Beckwith-Wiedemann in one |
+| NIPT high for 21, one sac empty | Vanished twin |
+| Identical boys, both with autism | Shared variant |
+| Different sex, one placenta | Rare: blood exchange or half-identical |
+## X
+### Sum 1: are they identical?
+Two placentas, same sex. Among natural pairs, 1/3 are identical and 2/3 are not. Of identical pairs, 1/3 have two placentas: 1/9 of all. Of non-identical pairs, half are same sex: 1/3 of all. Chance identical = 1/9 ÷ (1/9 + 1/3) = 1/4.
+### Sum 2: trisomy 21
+Woman with a chance of 1 in 100 per baby. Non-identical: at least one affected in about 1 in 50; both in 1 in 10,000. Identical: both affected in 1 in 100.
+### Sum 3: birth defects
+In northern England, 4.1% of twins and 2.4% of singletons had a defect. By placenta: 6.3% if shared, and 3.4% if not. In most pairs, only one twin is affected.
+### Sum 4: one twin dies after 14 weeks
+| Outcome for the other | Shared placenta | Two placentas |
+| Death | 15% | 3% |
+| Developmental problem | 26% | 2% |
+### Sum 5: recessive disease
+Parents both carriers. Identical: both affected 1 in 4. Non-identical: both 1 in 16, exactly one 6 in 16, none 9 in 16.
+## D
+- Two placentas lying side by side, looking like one.
+- Growth difference from genes, infection or placenta.
+- Singleton with a collection of blood.
+- Same-sex pairs assumed to be identical.
+## N
+Twins are born early: half before 37 weeks. Transfusion affects about 10% of pairs with a shared placenta, and is often fatal without treatment. Laser treatment saves at least one twin in most cases. Later health of twins is close to that of others born at the same stage.
+## M
+- NICE: planned birth at 37 weeks with two placentas, at 36 weeks with one placenta, and at 32+0 to 33+6 weeks with one sac.
+- Refer to a specialist centre if the size gap is 25% or more with a small baby, or if fluid differs greatly.
+- Transfusion: laser, usually at 16 to 26 weeks.
+- One affected twin: options include care for both, or ending one, using methods that suit the placenta.
+- Death of one twin with a shared placenta: do not rush delivery. Scan for anaemia, and MRI the brain some weeks later.
+- Support feeding, sleep and mental health.
+## G
+- Say “one placenta” or “two placentas”, and draw it.
+- Avoid “identical means the same in every way”.
+- A trisomy in one twin brings hard choices. Offer time and a counsellor.
+- Identical twins count as one person in risk sums. If one has a dominant variant, so does the other, nearly always.
+- Tell them that a cancer gene result in one is a result for both. Seek consent from each.
+## P
+- Recurrence of non-identical twins: about double. Identical: not raised.
+- CVS or amniocentesis loss in twins: about 1%.
+- Embryo testing with single transfer avoids most twins.
+## Q
+? Do two placentas prove that twins are non-identical?
+= No. About a quarter of same-sex pairs with two placentas are identical.
+? Which twin tissue should not be compared after a shared placenta?
+= Blood, because cells can mix.
+? Can R470 be used in twins?
+= Yes, but not in triplets or with a vanished twin.
+? What is the danger to the survivor if one twin dies with a shared placenta?
+= Death in 15% and developmental problems in 26%.
+? Why might only one identical girl have Duchenne?
+= Different X silencing.
+## W
+- Fast belly growth or breathlessness with a shared placenta: same-day scan.
+- Never report a sample as “twin 1” without a map of the sacs.
+- NIPT after a lost twin: do not use.
+## S
+Twins Trust. Antenatal Results and Choices. Sands.
+## R
+- [NICE NG137: twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137)
+- [Glinianaia 2008: birth defects in twins](https://doi.org/10.1093/humrep/den104)
+- [Hillman 2011: when one twin dies](https://doi.org/10.1097/AOG.0b013e31822f129d)
+- [Gabbett 2019: half-identical twins](https://doi.org/10.1056/NEJMoa1701313)
+
+
+@approach-stillbirth
+## K
+- UK definition: a baby born with no signs of life at or after 24 weeks.
+- Offer every family post-mortem, placental examination and genetic testing.
+- With full tests, a possible or probable cause is found in up to three quarters.
+- Chromosome changes explain 6 to 13%, and far more when there are malformations.
+- An array works better than a karyotype, as cells need not be alive.
+- Exome adds about 6% overall. It adds more when there are anomalies.
+- Kind, clear care in the first hours stays with families for life.
+## B
+The rate in England and Wales was 3.9 per 1,000 births in 2025, or about 1 in 256. Placental disease is the largest group. Genetic causes include aneuploidy, copy number change, heart rhythm genes, metabolic disease, hydrops and skeletal dysplasia. A genetic cause may be missed if the baby looks normal, so testing should not depend on appearance alone.
+## T
+### Causes
+| Group | Examples |
+| Placenta | Growth restriction, abruption, massive fibrin deposit |
+| Mother | Pre-eclampsia, diabetes, lupus, cholestasis |
+| Infection | Parvovirus, CMV, syphilis, group B strep, listeria |
+| Blood | Bleed into mother, antibodies, haemoglobin Barts |
+| Cord, labour | Prolapse, lack of oxygen |
+| Chromosome | Trisomies 21, 18, 13; 45,X; triploidy |
+| Single gene | Long QT genes, RASopathy, storage and metabolic disease, akinesia, dysplasia |
+### Repeating causes to remember
+Chronic histiocytic intervillositis, massive perivillous fibrin deposit and maternal antiphospholipid syndrome can recur, sometimes often. They look like “bad luck” unless the placenta is examined.
+## H
+- Movements: when did they change?
+- Pain, bleeding, fever, rash, itching, travel, injury.
+- Scan results and growth.
+- Medicines, smoking, drugs. Ask gently.
+- Blood pressure, diabetes, clots, lupus.
+- Previous losses, baby deaths, relatedness.
+- Family: sudden death, fainting, drowning, epilepsy (long QT).
+- What name have the parents given? Use it.
+## E
+### The baby
+| Look for | Suggests |
+| Weight, length, head | Growth restriction, dysplasia |
+| Skin peeling | Time since death |
+| Face, ears, neck, hands | Trisomy, 45,X |
+| Joints | Akinesia |
+| Fluid | Hydrops |
+| Pale | Bleed, parvovirus |
+| Genitals, anus, spine | Malformation |
+### Record
+Photographs with consent, whole-body X-ray, and placenta and cord description. Do this even if a full post-mortem is declined.
+## I
+| Step | Test |
+| Mother | Blood count, clotting, group, antibodies, HbA1c, liver and bile acids, Kleihauer |
+| Mother | Infection tests; antiphospholipid tests, repeated at 12 weeks |
+| Baby | R22 array, on placenta, cord or skin |
+| Anomalies | R27, or R412 if DNA is too little |
+| Baby and placenta | Post-mortem and histology |
+| Family sudden death | Heart gene testing; parents’ ECG |
+### NHS rules
+- R22 covers loss from 24 weeks when no other likely cause is found. Before 24 weeks, it needs features that suggest a chromosome change.
+- R27 covers a baby who has died if there are several major anomalies and a single-gene cause is highly likely.
+- R412 is for the same group, only when R27 is not possible.
+- R21 is not for use after a death.
+### Which sample?
+Placenta near the cord grows or gives DNA best. Skin often fails after some days. Store DNA in every case.
+## V
+| Picture | Think of |
+| 30 weeks, small, small placenta, high pressure | Placental failure |
+| Pale baby, mother felt well | Bleed into the mother |
+| Normal baby, uncle drowned at 20 | Long QT |
+| 26 weeks, stiff joints, small lungs | Akinesia |
+| Second stillbirth, normal baby, odd placenta | Intervillositis or fibrin deposit |
+| Fluid, third loss, related parents | Storage disease |
+| Itching, high bile acids | Cholestasis |
+| Short bones, narrow chest | Dysplasia |
+## X
+### Sum 1: karyotype or array?
+In 532 stillbirths, the array gave a result in 87% and the karyotype in 71%. A genetic problem was found in 8.3% against 5.8%. With malformations: 30% against 19%.
+### Sum 2: adding exome
+In 246 stillbirths, exome found a cause in 6.1%. In another series of 39, it was 26%, but nearly all had anomalies. So expect a low yield in a normal-looking baby.
+### Sum 3: next pregnancy
+| Situation | Chance of another |
+| Background | About 0.4% |
+| After one, unexplained | About 1 to 2% |
+| Placental disease | Higher; plan closely |
+| New dominant variant | Under 1% |
+| Recessive disease | 25% |
+### Sum 4: growth and copy change
+In 393 stillbirths, 16% had an abnormal or uncertain copy number result. Among those, 30% of babies were small for dates, against 17% of babies with a normal array. The odds were about twice as high.
+## D
+- Death in labour: different causes and duties.
+- Late miscarriage: before 24 weeks.
+- Baby who showed signs of life: neonatal death, and a coroner’s role.
+- Planned ending of a pregnancy for anomaly.
+## N
+Grief is long and uneven. Anxiety and low mood are common in both parents, and may return in the next pregnancy. Most later pregnancies end well. Partners and grandparents are often forgotten. Brothers and sisters need simple, true words.
+## M
+- One trained person to explain post-mortem and genetic consent.
+- Offer time with the baby, a cold cot, hand and foot prints, a lock of hair, and faith support.
+- Birth: safe induction, good pain relief, and a quiet room.
+- Milk: advice on drying up, or donation.
+- Hospital review and national reporting (MBRRACE-UK; Perinatal Mortality Review Tool). Invite the parents’ questions.
+- Follow-up at 6 to 12 weeks with all results. Book longer if genetics is pending, and say so.
+- Contact the GP and cancel routine appointments.
+## G
+- “I am so sorry. Your baby has died.” Use plain words.
+- Do not say “at least”.
+- Explain what each test can answer. “We may not find a reason, but we will look properly.”
+- Limited post-mortem, or scan-based, is a real choice.
+- A finding may affect relatives. Ask who else should know.
+- Give letters written for parents, with the baby’s name.
+## P
+- Next pregnancy: early booking, aspirin if placental, growth scans, named team.
+- Genetic cause: CVS, amniocentesis or embryo testing for the known variant (R448).
+- Timing of birth: agree early. Many are offered birth around the time of the loss or by 39 weeks.
+## Q
+? From what stage does R22 apply without other features?
+= From 24 weeks, if no other likely cause is found.
+? Why is an array better than a karyotype here?
+= It does not need living cells, so it fails less often.
+? Which NHS test follows when there are several major anomalies?
+= R27, or R412 if there is not enough DNA.
+? What family history suggests long QT?
+= Sudden death, drowning, faints or seizures.
+? Why must the placenta always be examined?
+= It gives the cause most often, and some findings recur.
+## W
+- Fever, bleeding or clotting trouble in the mother: emergency care.
+- RhD-negative mother: anti-D, dose guided by the Kleihauer test.
+- Do not let the placenta be thrown away.
+## S
+Sands. Tommy’s. Child Bereavement UK. Petals.
+## R
+- [RCOG 2024: Green-top Guideline 55](https://doi.org/10.1111/1471-0528.17844)
+- [Reddy 2012: array after stillbirth](https://doi.org/10.1056/NEJMoa1201569)
+- [Stanley 2020: exome in stillbirth](https://doi.org/10.1056/NEJMoa1908753)
+- [Workalemahu 2026: genetics review](https://doi.org/10.1016/j.clp.2025.10.003)
+
+
+@approach-older-parents
+## K
+- Mother’s age: more trisomies, more miscarriage, lower fertility.
+- Father’s age: more new single-letter variants.
+- Each extra year of the father’s age adds about 1.5 new variants. Each year of the mother’s adds about 0.4.
+- Most new variants do nothing. The added risk for any one child is small.
+- A few conditions rise steeply with father’s age, such as achondroplasia and Apert syndrome.
+- No genetic test is offered for father’s age alone.
+- Give the absolute figure, not only “twice the risk”.
+## B
+Eggs are formed before birth and wait for decades. The proteins that hold chromosomes together weaken, so pairs separate badly. Sperm stem cells keep dividing through life, and each division can bring a copying error. This gives two different age effects.
+## T
+### Two clocks
+| Point | Mother | Father |
+| Main error | Chromosome number | Single-letter change |
+| Timing | Rises fast after 35 | Steady rise |
+| Example | Trisomy 21 | Achondroplasia |
+| Test | Screening, NIPT | No screening test |
+### Selfish selection
+Some new variants help the sperm stem cell itself to grow. Its copies then fill more of the testis with age. The genes lie in one growth pathway: FGFR2, FGFR3, HRAS, PTPN11, RET. This is why these conditions show such a strong link with father’s age.
+### Conditions with a strong link
+| Condition | Gene |
+| Achondroplasia, thanatophoric dysplasia | FGFR3 |
+| Apert, Crouzon, Pfeiffer | FGFR2 |
+| Noonan (new cases) | PTPN11 |
+| Costello | HRAS |
+| MEN2B | RET |
+## H
+- Ages of both parents at conception.
+- Whose eggs and sperm? Donor age counts, not the age of the woman who is pregnant.
+- Frozen eggs or embryos: age at freezing.
+- Previous trisomy, miscarriages.
+- Family history of recessive or dominant disease. This often matters more than age.
+- Father’s chemotherapy before conception.
+- What worries the couple most?
+## E
+| Look for | How | Suggests |
+| Family tree | Three generations | Other risks |
+| Mother | Blood pressure, weight, diabetes | Pregnancy risk |
+| Fetal scan | Nuchal, heart, long bones | Trisomy; late short limbs |
+| Child with new condition | Match to list above | Father-age group |
+Achondroplasia often looks normal at 20 weeks, and shows after 24.
+## I
+- Screening for trisomies 21, 18 and 13 is offered to all, whatever their age.
+- R401: for a higher screening result or scan signs. Age alone is not a listed reason.
+- R470: NIPT after a higher chance result, 1 in 2 to 1 in 150.
+- R445: NIPT after an earlier full trisomy.
+- Father’s age alone: detailed 20-week scan as for everyone. No extra NHS test.
+- Exome or genome testing of a healthy fetus is not offered for age.
+- Private panels for new variants exist. Benefits are not proven, and results may be uncertain.
+## V
+| Picture | Think of |
+| Woman of 43, own eggs | Trisomy 21 chance about 1 in 50 at term |
+| Woman of 46, donor eggs from a woman of 25 | Chance for age 25 |
+| Man of 55, short limbs seen at 28 weeks | Achondroplasia |
+| Couple of 40 and 60, normal NIPT | Low trisomy chance; small new variant risk |
+| Father had chemotherapy last year | Seek fertility advice; wait as told |
+| Child with Apert, parents well | New variant from the father |
+## X
+### Sum 1: trisomy 21 at term, by mother’s age
+| Age | Chance, about |
+| 20 | 1 in 1,500 |
+| 30 | 1 in 900 |
+| 35 | 1 in 350 |
+| 40 | 1 in 100 |
+| 45 | 1 in 30 |
+Chances at 12 weeks are higher, as some are lost.
+### Sum 2: counting new variants
+A father of 25 passes on about 40. At 45: 40 + (20 × 1.5) = 70. A mother adds about 10 to 20. About 1 to 2 in the whole set fall in coding DNA.
+### Sum 3: putting it in words
+Severe conditions from new variants affect about 1 in 300 births. If a father of 50 has 1.5 times the average, that is 1 in 200. So 199 in 200 are not affected this way.
+### Sum 4: achondroplasia
+About 1 in 25,000 births overall. If the risk is ten times higher in a father over 50, it is 1 in 2,500: 0.04%.
+### Sum 5: older mother, younger risk
+A woman of 40 with a combined test chance of 1 in 1,000 is a lower-chance result. Age has already been counted in it. Do not add it again.
+## D
+- Recessive disease: not linked to age.
+- Inherited dominant disease with a mild parent.
+- Hidden mosaicism in a young parent.
+- Social and health factors that go with later parenting.
+## N
+Children of older parents are mostly healthy, and often do well at school. Links with autism and schizophrenia are modest. They come partly from new variants, and partly from traits that make some people become parents later. Pregnancy risks rise with mother’s age: pre-eclampsia, diabetes, caesarean and stillbirth.
+## M
+- Before pregnancy: folic acid, blood pressure, diabetes, weight, smoking, medicines.
+- Over 40: aspirin if other moderate risks are present, and offer growth scans by local policy.
+- Discuss fertility early. Egg quality falls faster after 37.
+- After chemotherapy: men are usually told to wait at least 6 to 12 months. Follow the oncologist.
+- Use the same calm tone for older fathers and older mothers.
+## G
+- “Most babies of parents your age are healthy.” Then give the figure.
+- Show 1,000 dots, with the affected ones coloured.
+- Avoid blame, and avoid the word “geriatric”.
+- Explain that NIPT covers three trisomies, not new single-gene variants.
+- If a child has a father-age condition, tell parents that nothing they did caused it.
+## P
+- After a child with a new variant: under 1% on average, for hidden mosaicism. It can be refined by testing blood or sperm in research settings.
+- After trisomy 21: about 0.75% above the age risk, or the age risk if higher.
+- Embryo testing for aneuploidy (PGT-A): the UK regulator rates it red for the chance of a baby, and green only for fewer miscarriages. Evidence in older women is not enough to judge.
+- A couple may choose donor eggs. Discuss it as one option, without pressure, and explain that screening then uses the donor’s age.
+## Q
+? Which parent’s age drives trisomy 21?
+= The mother’s, through errors in the egg.
+? How many new variants does each year of a father’s age add?
+= About 1.5.
+? Why do FGFR3 variants rise so steeply with age?
+= They help the sperm stem cell to multiply. This is selfish selection.
+? Whose age matters with a donor egg?
+= The donor’s age when the egg was collected.
+? Does father’s age justify an invasive test?
+= No, not on its own.
+## W
+- Do not add age to a screening result that already includes it.
+- Short limbs after 24 weeks: refer, even if the 20-week scan was normal.
+- Recent chemotherapy in either parent: specialist advice before conception.
+## S
+Antenatal Results and Choices. Fertility Network UK.
+## R
+- [Jónsson 2017: 1,548 trios](https://doi.org/10.1038/nature24018)
+- [Wood 2022: father’s age and disease](https://doi.org/10.1016/j.fertnstert.2022.10.017)
+- [Kaplanis 2022: very high variant counts](https://doi.org/10.1038/s41586-022-04712-2)
+- [Maher 2014: selfish selection](https://doi.org/10.1111/j.2047-2927.2013.00175.x)
+
+
+@approach-assisted-conception
+## K
+- Most babies born after IVF are healthy.
+- Birth defects are about 1.3 times more common. If the usual rate is 3%, this means about 4%.
+- Part of the risk comes from the infertility, not the treatment.
+- Imprinting conditions are linked: Beckwith-Wiedemann and Silver-Russell most of all. The actual risk stays very low.
+- Before treatment, ask why. A chromosome change, Y deletion or CFTR variant may be passed on.
+- Screening sums need the age of the egg, not the age of the mother.
+- Tell the laboratory about IVF, donors and embryo testing.
+## B
+About 1 in 30 UK births follows IVF. It includes egg stimulation, mixing or injection of sperm (ICSI), days in culture, and fresh or frozen transfer. The embryo rebuilds its methylation in the very days that it spends in the laboratory. This is why imprinting has been studied so closely.
+## T
+### What to check before treatment
+| Finding | Test or concern |
+| Very low sperm count | Karyotype (R466), Y deletion |
+| No vas deferens | CFTR in both partners |
+| Early ovarian loss | Karyotype and FMR1 (R402) |
+| Repeated miscarriage | R318 or R464 |
+| Known family disease | Offer PGT |
+| Donor | R467, health and family history |
+### Embryo tests
+| Name | Purpose |
+| PGT-M | A known single-gene disorder |
+| PGT-SR | A parent’s rearrangement |
+| PGT-A | Chromosome number; HFEA red for having a baby |
+| PGT-P | Polygenic scores; not lawful for selection in the UK |
+### Imprinting conditions
+Beckwith-Wiedemann (loss of methylation at IC2), Silver-Russell, Angelman and Prader-Willi. Most cases after IVF come from methylation faults, not from deletions.
+## H
+- Reason for treatment, for each partner.
+- Method: IVF, ICSI, donor egg, donor sperm, surrogate.
+- Fresh or frozen, and date of freezing.
+- Age of the egg provider at collection.
+- Embryo testing: which clinic, which type, and what was reported? Mosaic embryo placed?
+- Number of embryos placed. A lost twin?
+- Family tree for both genetic parents.
+- Has the child been told, if a donor was used?
+## E
+| Look for | How | Suggests |
+| Man | Testis size, vas, build | Klinefelter, absent vas |
+| Woman | Height, neck, periods | Turner mosaic, ovarian loss |
+| Fetus | Belly wall, tongue, placenta | Beckwith-Wiedemann |
+| Fetus | Growth | Small with fresh, large with frozen transfer |
+| Newborn | Size, sides, glucose, tongue | Imprinting condition |
+| Child | Feeding, growth, head to body | Silver-Russell |
+## I
+- R466: karyotype in unexplained infertility before treatment.
+- R411: Y deletion test when sperm retrieval is planned.
+- CFTR in both partners if the vas is absent. Rare variants need a wider test.
+- R470 accepts IVF and donor egg pregnancies.
+- R445 does not accept a donor egg, unless the same donor gave the egg for the earlier affected pregnancy.
+- Both NIPT codes exclude a vanished twin.
+- After PGT-M: offer CVS or amniocentesis to confirm. Embryo tests can be wrong.
+- After transfer of a mosaic embryo: offer amniocentesis.
+- Signs of an imprinting condition: R49, R452, R47 or R48.
+- No routine genetic test is needed in a well child.
+## V
+| Picture | Think of |
+| IVF baby, exomphalos, big tongue | Beckwith-Wiedemann |
+| IVF baby, small, large head, one side small | Silver-Russell |
+| Man with no sperm, bronchitis | CFTR |
+| Man, ICSI, small testes, tall | Klinefelter |
+| Son of a father treated with ICSI for a Y deletion | Same Y deletion |
+| NIPT requested, two embryos placed, one lost | Not suitable for NHS NIPT |
+| Child with recessive disease, donor sperm | Tell the clinic at once |
+## X
+### Sum 1: relative or actual?
+A pooled study of 57 cohorts found a relative risk of 1.33 for birth defects. Starting at 3 in 100, this gives 4 in 100. So one extra baby in 100 is affected.
+### Sum 2: Beckwith-Wiedemann
+Natural rate about 1 in 10,000. If IVF raises it four times, it is 1 in 2,500, or 0.04%. A Swedish study of 2 million births found a smaller rise of about 1.8 times. It was clearest with ICSI and frozen embryos together.
+### Sum 3: Y deletion through ICSI
+AZFc deletion in the father: all sons inherit it, and no daughters. Sons are likely to have low sperm counts.
+### Sum 4: donor carrier risk
+Sperm donor is not tested for a condition with a carrier rate of 1 in 50. Mother is a known carrier. Risk: 1 × 1/50 × 1/4 = 1 in 200. If the donor tests negative with a 90% test, his chance is about 1 in 490, and the risk is 1 in 1,960.
+### Sum 5: screening age
+Woman of 42 with an egg frozen at 32: use 32. The chance falls from about 1 in 60 to about 1 in 700.
+## D
+- Risk from parents’ age or genes, not from treatment.
+- Twins: early birth explains much of the harm in older studies.
+- Imprinting disease from other causes, such as UPD or deletion.
+- Birth defects found more often because babies are watched more closely.
+## N
+Most children do well in growth, learning and general health. Singletons after fresh transfer are a little smaller, and after frozen transfer a little larger. Pre-eclampsia is more common after frozen transfer and donor eggs. Small changes in blood pressure have been seen. Evidence on adults is still growing.
+## M
+- One embryo at a time is the safest single step.
+- Donor egg or frozen transfer: aspirin if risk factors apply, and check blood pressure.
+- Offer a detailed 20-week scan. Heart scan by local policy.
+- Carrier tests before treatment when family history or ancestry suggests it.
+- Treat the cause too: Klinefelter needs hormone and bone care.
+- Donor-related disease: report to the clinic and the HFEA, as other families may be at risk.
+## G
+- Give the actual chance, not only “more common”.
+- Praise nothing and blame nothing: treatment was a reasonable choice.
+- A clear embryo test is not a promise of a healthy baby.
+- Records: note the genetic parents and the birth parent separately on the family tree.
+- Donor-conceived adults may have no family history. DNA kits can reveal donors unasked.
+## P
+- Imprinting disease from a chance methylation fault: under 1% recurrence.
+- Known variant: PGT-M or prenatal testing, if the condition is on the HFEA list.
+- NHS funding for PGT has its own rules on age, weight, children and relationship.
+## Q
+? How much do birth defects rise after IVF?
+= By about a third: from about 3% to 4%.
+? Which imprinting conditions are most linked?
+= Beckwith-Wiedemann and Silver-Russell syndromes.
+? What will the sons of a man with an AZFc deletion inherit?
+= The same deletion.
+? Which age is used for screening with frozen eggs?
+= Age when the eggs were collected.
+? Why offer CVS after PGT-M?
+= A small error rate remains.
+## W
+- Sudden belly swelling, pain or breathlessness after stimulation: ovarian overstimulation. Hospital.
+- IVF baby with exomphalos or a big tongue: check glucose at once.
+- Donor linked to a serious genetic disease: urgent clinic contact.
+## S
+Fertility Network UK. HFEA. Donor Conception Network.
+## R
+- [Qin 2015: birth defects](https://doi.org/10.1007/s00404-015-3707-0)
+- [Ye 2024: imprinting in Sweden](https://doi.org/10.1016/j.fertnstert.2024.05.168)
+- [Hattori 2019: imprinting in Japan](https://doi.org/10.1186/s13148-019-0623-3)
+- [Berntsen 2019: treatment or infertility?](https://doi.org/10.1093/humupd/dmz001)
+
+@approach-early-ovarian-insufficiency
+## K
+- Loss of normal ovarian function before 40. It affects about 1 in 100 women, and 1 in 1,000 before 30.
+- European guidance (2024): four months of absent or irregular periods with FSH over 25. Repeat if in doubt.
+- Test the karyotype and FMR1 premutation. Panels and exomes do not find the FMR1 premutation.
+- NHS test R402 is stricter: onset before 30, and FSH over 30 twice, at least six weeks apart.
+- Large UK data: single-copy changes in most “ovarian genes” do not cause this. Be cautious with reports.
+- Hormone treatment until the usual age of menopause protects bone, heart and wellbeing.
+- It is not always complete. Natural pregnancy still occurs in about 1 in 20.
+## B
+A girl is born with one to two million eggs, and about 400 are released in her life. The rest fade away. Ovarian insufficiency happens when she starts with too few, loses them too fast, or cannot use them. Most cases have no known cause. Surgery, chemotherapy and radiotherapy explain a growing share.
+## T
+### Causes
+| Group | Examples |
+| X chromosome | Turner, mosaic 45,X, Xq loss, X;autosome translocation, 47,XXX |
+| FMR1 premutation | 55 to 200 repeats |
+| Autoimmune | Adrenal, thyroid, type 1 diabetes, APS1 (AIRE) |
+| Treatment | Chemotherapy, radiotherapy, surgery |
+| Metabolic | Galactosaemia (GALT) |
+| Syndromes | BPES (FOXL2), Perrault, ovarian leukodystrophy (EIF2B), PMM2 |
+| DNA repair | Fanconi genes, BRCA2 with two copies, ATM, MCM8, MCM9 |
+| Meiosis | STAG3, HFM1, MSH5 (two copies) |
+| Other | Mumps (rare), FSHR, NR5A1, BMP15 |
+### FMR1: the premutation curve
+Risk is highest at about 70 to 100 repeats, not at the longest lengths. About 1 in 5 women with a premutation is affected. Full mutation carriers do not have this risk.
+### What the UK Biobank showed
+Of 13,708 truncating variants found in reported genes, 99.9% were in women with normal reproductive history. So a single copy in most of these genes is not the answer.
+## H
+- Periods: first, last, pattern. Puberty complete?
+- Hot flushes, sleep, mood, dryness, joint pain.
+- Hormonal contraception, which can hide the problem.
+- Cancer treatment, ovarian surgery.
+- Thyroid, tiredness, dizziness, salt craving (adrenal).
+- Mother’s and sisters’ age at menopause.
+- Learning disability or autism in boys; tremor or unsteady gait in older men (FMR1).
+- Hearing loss (Perrault). Droopy lids (BPES).
+- Plans for children. Ask early, and gently.
+## E
+| Look for | How | Suggests |
+| Height | Chart | Turner |
+| Neck, chest, elbows | Look | Turner |
+| Breast stage | Tanner stage | Never started, or stopped later |
+| Eyelids | Small opening, droop | BPES |
+| Skin, gums | Dark | Adrenal failure |
+| White patches, nails | Look | Autoimmune, APS1 |
+| Hearing | Test | Perrault, Turner |
+| Gait | Heel to toe | Leukodystrophy, ataxia |
+| Blood pressure, heart | Check | Turner |
+## I
+- Pregnancy test. Then FSH and oestradiol.
+- AMH can support an unclear result. It should not be the main test.
+- Karyotype for all with no treatment cause.
+- FMR1 repeat test for all with no treatment cause.
+- Adrenal (21-hydroxylase) antibodies and TSH. Do not test for “anti-ovarian” antibodies.
+- Bone density scan at diagnosis.
+- Wider sequencing: European guidance says it can be offered after counselling, where available.
+### NHS or European rule?
+| Point | NHS R402 | ESHRE 2024 |
+| Age | Onset under 30 | Any age under 40 |
+| FSH | Over 30, twice, 6 weeks apart | Over 25, repeat if unsure |
+| Tests | Karyotype and FMR1 | Same, plus wider testing if available |
+A woman of 34 meets European advice but not R402 as written. Discuss with the laboratory. A family history of fragile X or a suspected X change can open other routes.
+## V
+| Picture | Think of |
+| Age 16, no periods, short | Turner |
+| Age 28, brother with learning disability | FMR1 premutation |
+| Age 31, tired, dark skin creases, low pressure | Adrenal autoimmunity |
+| Age 22, deaf since birth | Perrault |
+| Age 25, droopy lids, mother stopped at 32 | BPES type 1 |
+| Age 35, unsteady, white matter change | EIF2B, or AARS2 |
+| Age 27, normal height, periods lost, sister too | Xq change |
+| Teenager, cataract and galactose-free diet | Galactosaemia |
+## X
+### Sum 1: how often is each test positive?
+| Test | Chance family | Affected relative too |
+| Karyotype | About 10 to 12% | Similar |
+| FMR1 | 2 to 5% | 10 to 15% |
+### Sum 2: exome
+In 1,030 Chinese women, 18.7% had a likely cause in a known gene. Rates were higher if periods never started. UK data suggest that many single-copy findings are not causes. Read each result by inheritance: two copies in a recessive gene count, one copy often does not.
+### Sum 3: FMR1 and the next generation
+A woman with 80 repeats: half of her children inherit the changed X. If it is passed on, the chance of growth to a full mutation is about 74% at 80 to 89 repeats. So the risk of a child with a full mutation is about 0.5 × 0.74 = 37%. AGG interruptions can lower it.
+### Sum 4: a sister
+General chance 1%. With an affected sister and no gene found, it rises several times, to perhaps 5 to 10%. Offer advice about timing of family.
+## D
+- Pregnancy, and hormonal contraception.
+- Polycystic ovaries: FSH normal.
+- Low weight, stress, heavy exercise: FSH low or normal.
+- Raised prolactin, pituitary disease.
+- Womb scar, or absent womb (MRKH): normal hormones.
+- Complete androgen insensitivity: 46,XY.
+- Resistant ovary (FSHR).
+## N
+Without treatment: bone loss, more heart disease and shorter life. With hormone treatment, much of this is avoided. Ovaries may work again for a time, most often in the first year. Mood and identity are often hit hard. FMR1 carriers have their own later risk of tremor and ataxia, lower in women than men.
+## M
+- Hormone replacement until about 50 or 51. This does not carry the same breast concern as starting after 50, as it replaces what is missing.
+- After breast cancer, hormone treatment is usually avoided. Seek specialist advice.
+- Calcium, vitamin D, exercise, no smoking.
+- Bone scan: repeat by risk.
+- Thyroid test every 5 years, or with symptoms.
+- Contraception if she does not want pregnancy.
+- Egg donation has good results. No treatment reliably restores ovarian function.
+- Turner syndrome: heart checks before any pregnancy.
+- Counselling, and a peer group.
+## G
+- Deliver the news in person, with time. It may be the first time she hears of infertility.
+- Explain that FMR1 testing may show a risk for sons, brothers and older male relatives.
+- Sister as egg donor: test first, as she may share the cause.
+- Daughters and sisters: discuss fertility timing without alarm.
+- A normal result is common, and does not make symptoms less real.
+## P
+- FMR1 premutation and pregnant: offer CVS or amniocentesis.
+- Eggs may be frozen in relatives at risk, though age limits and funding vary.
+- X rearrangement: see the page on X-autosome translocations.
+- Embryo testing for FMR1 is possible, but fewer eggs make it harder.
+## Q
+? Which two genetic tests come first?
+= Karyotype and FMR1 repeat testing.
+? Will an exome find an FMR1 premutation?
+= No. It needs a specific repeat test.
+? What are the R402 limits?
+= Onset under 30, with FSH over 30 on two tests at least 6 weeks apart.
+? What did UK Biobank teach us?
+= Single-copy variants in most reported genes do not cause early ovarian failure.
+? Until what age is hormone treatment advised?
+= The usual age of menopause, about 50 or 51.
+## W
+- Vomiting, collapse or low pressure: adrenal crisis. Give hydrocortisone.
+- Chest or back pain in Turner syndrome: aortic dissection.
+- Y material on karyotype: urgent specialist review.
+## S
+The Daisy Network. Turner Syndrome Support Society UK. Fragile X Society.
+## R
+- [ESHRE 2024: guideline](https://doi.org/10.1093/hropen/hoae065)
+- [Shekari 2023: UK Biobank](https://doi.org/10.1038/s41591-023-02405-5)
+- [Ke 2023: exome in 1,030 women](https://doi.org/10.1038/s41591-022-02194-3)
+- [Touraine 2024: review](https://doi.org/10.1038/s41572-024-00547-5)
+
+
+@approach-chickenpox-in-pregnancy
+## K
+- Contact is common. Most women in the UK are immune: about 90% of those raised here by age 15.
+- Clear history of chickenpox or shingles, or two vaccine doses: assume protection.
+- If unsure, test antibodies the same day. Under 100 mIU/ml means susceptible.
+- Susceptible after contact: aciclovir 800 mg four times a day for 7 days, from day 7 to day 14.
+- Rash in the mother: urgent assessment, and treat. Lung infection is the danger.
+- Fetal varicella syndrome: about 1 to 2% after infection before 20 weeks, if untreated.
+- Rash from 7 days before to 7 days after birth: the newborn needs urgent treatment.
+## B
+Chickenpox is caused by the varicella zoster virus. It spreads by air and contact. The virus then rests in nerves and may return as shingles. In the fetus, the same return may explain skin scars and limb loss along one nerve area. From January 2026, UK children are offered a combined MMRV vaccine at 12 and 18 months, so contact should become less common.
+## T
+### Timing and effect
+| Mother’s rash | Effect on baby |
+| Before 20 weeks | Fetal varicella syndrome in 1 to 2% |
+| 20 to 28 weeks | Rare damage, single cases |
+| 28 weeks to 1 week before birth | Shingles in infancy; no defects |
+| 7 days before to 7 days after birth | Severe newborn infection |
+### What counts as contact?
+- Living in the same home.
+- Face-to-face talk.
+- Same small room for 15 minutes or more.
+- From 24 hours before the rash until 5 days after it appears.
+- Shingles counts if the rash is on exposed skin or widespread.
+### Vaccine
+Live, so not given in pregnancy. Avoid pregnancy for one month after it. Accidental doses are reassuring: 164 susceptible women in a US register had no affected baby.
+## H
+- Date of first contact, how long, how close.
+- Is the contact’s rash certain?
+- Past chickenpox, shingles or vaccine. Where did she grow up? Adults from the tropics are more often susceptible.
+- Weeks of pregnancy.
+- Lung disease, smoking, steroids, weak immunity.
+- Kidney disease, or trouble absorbing medicines.
+- If she has a rash: day it began, breathlessness, headache, bleeding.
+## E
+### Mother
+| Look for | Why |
+| Oxygen level, breathing rate | Lung infection |
+| Confusion, headache | Brain infection |
+| Bleeding or bruising | Severe disease |
+| New spots after 6 days | Slow recovery |
+| Hot, red, very painful skin | Group A strep |
+### Fetal scan, 5 weeks or more after infection
+Limb shortening, small head, calcium in liver or brain, bright bowel, excess fluid, small size.
+### Child
+Zigzag scars along one nerve area, thin limb, small eye, cataract, small head.
+## I
+| Situation | Test |
+| Contact, unsure of history | VZV IgG today; result in 24 to 48 hours |
+| Had vaccine | Two recorded doses are enough; antibody tests are not reliable after vaccine |
+| Rash unclear | Swab a blister for PCR |
+| Infection before 28 weeks | Detailed scan at 16 to 20 weeks, or 5 weeks after the rash |
+| Parents want certainty | Amniotic PCR after the skin has healed |
+### Reading amniotic PCR
+A positive result means virus has reached the baby. It does not prove damage. A negative result with normal scans is very reassuring.
+### Genetics
+No genetic test proves or excludes this condition. If the story does not fit, offer R22, or R27 after birth.
+## V
+| Picture | Think of |
+| Contact yesterday, sure of past chickenpox | Reassure |
+| Contact 9 days ago, IgG negative | Start aciclovir now |
+| Rash at 30 weeks, breathless | Hospital, vein treatment |
+| Baby, scar and thin arm on one side | Fetal varicella syndrome |
+| Baby, limb ends missing, cleft, no scars | Amniotic bands |
+| Short fingers, scalp defect | Adams-Oliver |
+| Newborn, mother’s rash two days before birth | Urgent treatment |
+## X
+### Sum 1: risk to the baby after infection
+100 women infected before 20 weeks and untreated: 1 to 2 babies affected. Treatment may lower this. With a normal scan 5 weeks later, the chance is much lower.
+### Sum 2: from contact to harm
+Unsure woman raised in the UK: 10% susceptible. Home contact: 71% of susceptible people catch it. Before 20 weeks: 1.5% of babies affected. 0.1 × 0.71 × 0.015 = 0.001, or 1 in 1,000, before any test or treatment.
+### Sum 3: does prevention work?
+In a UK study, chickenpox followed in 8 of 26 women given aciclovir (31%) and 53 of 145 given antibody injections (37%). So treatment does not always prevent it. The aim is milder disease.
+### Sum 4: newborn risk
+Without treatment, severe infection around birth may be fatal in about 20%.
+## D
+- Hand, foot and mouth disease.
+- Herpes simplex, widespread.
+- Insect bites, scabies.
+- Pemphigoid of pregnancy.
+- Drug rash.
+- Mpox: ask about contact and travel.
+## N
+Most mothers recover fully. Lung infection is the main cause of severe illness in the mother, and risk rises later in pregnancy, with smoking and with lung disease. Babies with the full syndrome may have severe disability, and some die early. Those with skin scars alone can do well. Shingles in the mother does not harm the baby.
+## M
+### After contact, not immune
+Aciclovir 800 mg four times daily, or valaciclovir 1,000 mg three times daily, day 7 to day 14. If she comes later than day 7, give a 7-day course up to day 14. Any stage of pregnancy.
+### Rash in the mother
+Aciclovir 800 mg five times daily, or valaciclovir 1,000 mg three times daily, for 7 days. Admit if she is breathless, very unwell, bleeding or immune-suppressed, and give it by vein.
+### Newborn, mother’s rash within 7 days of birth either way
+Antibody treatment (varicella immunoglobulin or IVIG) with aciclovir by vein. Call the neonatal and virology teams at once.
+### Also
+- Check the BNF and current UKHSA guidance for kidney disease and doses.
+- Keep her away from other pregnant women and babies until all spots are dry.
+- Delay planned birth if safe, to let antibodies cross.
+- Second contact: test again, and treat again if needed.
+## G
+- “The chance of harm to your baby is low: 1 or 2 in 100 at most, and less with a normal scan.”
+- Aciclovir is not licensed in pregnancy, but long experience is reassuring.
+- This is not a reason, on its own, to end a pregnancy.
+- Avoid “congenital chickenpox”. Say what might happen and what will be checked.
+- Record the plan and give her a number to call if a rash appears.
+## P
+- Before pregnancy: vaccinate susceptible women, two doses, then wait one month.
+- After birth: offer the vaccine if she was not immune.
+- Next pregnancy: no added risk. She is now immune.
+## Q
+? What antibody level means she needs treatment after contact?
+= Under 100 mIU/ml.
+? When does preventive aciclovir start?
+= Day 7 after contact, up to day 14.
+? What is the risk of fetal varicella syndrome before 20 weeks?
+= About 1 to 2% if untreated.
+? When is the newborn at greatest risk?
+= When the mother’s rash starts within 7 days before or after birth.
+? Does shingles in the mother harm the fetus?
+= No.
+## W
+- Breathless, confused or bleeding with chickenpox in pregnancy: emergency.
+- Mother’s rash near birth: phone the neonatal team before delivery.
+- Very painful, spreading red skin: strep infection.
+## S
+NHS 111. Antenatal Results and Choices. UKTIS bumps.
+## R
+- [Sile 2022: aciclovir or antibodies?](https://doi.org/10.1016/j.jinf.2022.05.037)
+- [UKHSA: treatment after contact](https://www.gov.uk/government/publications/post-exposure-prophylaxis-for-chickenpox-and-shingles)
+- [UKHSA Green Book: varicella](https://www.gov.uk/government/publications/varicella-the-green-book-chapter-34)
+- [Ion 2025: management review](https://doi.org/10.3390/pathogens14020151)
+- [Longbottom 2024: newborn chickenpox](https://doi.org/10.1136/archdischild-2022-324820)
+
+
+@approach-parvovirus-in-pregnancy
+## K
+- Parvovirus B19 causes slapped cheek disease. In pregnancy it can stop the fetus making red cells.
+- About half to 70% of pregnant women are already immune.
+- The risk is in the first 20 weeks: about 7 to 9% extra fetal loss, and hydrops in about 3 to 11%.
+- After 20 weeks, serious harm is rare (under 1%).
+- Trouble usually appears 3 to 5 weeks after infection, sometimes later.
+- Watch brain artery flow on scan. Fast flow means anaemia.
+- A blood transfusion in the womb raises survival in severe hydrops from about 5% to 55%.
+- It does not cause a pattern of birth defects.
+## B
+The virus enters early red cells through the P antigen. It destroys them for a week or two. An adult hardly notices. A fetus has red cells that live a short time and a blood volume that grows fast, so anaemia comes quickly. The heart then fails, and fluid collects. Outbreaks come every 3 to 4 years. Europe saw a very large one in 2024.
+## T
+### Risk by stage
+| Mother infected at | Passes to fetus | Main effect |
+| Under 4 weeks | 0% | None known |
+| 5 to 16 weeks | 15% | Miscarriage |
+| Over 16 weeks | 25 to 70% | Anaemia, hydrops |
+| Over 20 weeks | Common | Harm under 1% |
+### Infectious period
+From 10 days before the rash until the day it appears. Once the rash is seen, the person is no longer infectious. Incubation is 4 to 21 days.
+### People at special risk
+Sickle cell disease, spherocytosis, thalassaemia and weak immunity. In them it can stop red cell production suddenly.
+## H
+- Date and type of contact: same room for 15 minutes or more, or face to face.
+- Work or home with children aged 4 to 11.
+- Rash, sore joints, fever. A third or more have no symptoms.
+- Weeks of pregnancy at contact.
+- Blood disease in her or the family.
+- Fetal movements, swelling, breathlessness.
+- Booking blood sample stored?
+## E
+### Mother
+Lacy rash on arms and legs, red cheeks, stiff small joints. Many adults have only joint pain. Check blood pressure and swelling, for mirror syndrome.
+### Fetal scan
+| Look for | Meaning |
+| Fast brain artery flow (over 1.5 times the median) | Anaemia |
+| Belly fluid | Early hydrops |
+| Large heart, leaking valve | Heart strain |
+| Thick placenta | Hydrops |
+| Bright bowel | Possible infection |
+| Skin swelling | Late sign |
+## I
+| Step | Test |
+| Contact, no symptoms | IgG and IgM at once |
+| IgG positive, IgM negative | Past infection: reassure |
+| Both negative | Repeat one month after last contact |
+| IgM positive | Confirm with virus DNA, or compare IgG with booking blood |
+| Hydrops, no rash | IgM, virus DNA, booking sample |
+| Fetus | DNA in amniotic or fetal blood |
+### Timing trap
+A negative IgM only excludes infection in the last 4 weeks. By the time hydrops is seen, IgM may have gone. If IgG is not detectable, parvovirus is not the cause.
+### When to test the genes
+Hydrops with a clear parvovirus result needs no exome. If results do not fit, offer R22, then R21 if criteria are met.
+## V
+| Picture | Think of |
+| Teacher, 14 weeks, class outbreak | Test now, repeat in a month |
+| 22 weeks, belly fluid, fast artery flow | Parvovirus anaemia |
+| Hydrops, both parents with small red cells | Haemoglobin Barts |
+| Hydrops, rhesus antibodies | Immune anaemia |
+| Fetal anaemia, small thumbs | Fanconi or Diamond-Blackfan |
+| Child with sickle cell, very pale, no new red cells | Aplastic crisis |
+| Newborn, long-lasting anaemia | Parvovirus, or Diamond-Blackfan |
+## X
+### Sum 1: from contact to loss
+100 pregnant women, 40 susceptible. Home contact: about 50% infected, so 20. Before 20 weeks: about 9% extra loss: 1.8. So 98 of 100 have no loss from this contact.
+### Sum 2: after proved infection before 20 weeks
+Take 100 women. About 9 lose the pregnancy because of it. About 3 to 11 babies develop hydrops, and some of these are the same babies.
+### Sum 3: does transfusion help?
+Severe hydrops: survival about 5% without and 55% with transfusion. So 2 women treated for each extra survivor. Some babies with mild anaemia recover without treatment.
+### Sum 4: later development
+In pooled data, brain scan changes or developmental problems were found in about 10% of babies who had hydrops, and in none without it. Numbers were small.
+## D
+- Rubella: test for it too, as rashes look alike.
+- Measles, streptococcal rash, other viruses.
+- Drug rash.
+- Causes of hydrops: heart, chromosome, RASopathy, storage disease.
+- Bleed from fetus to mother.
+## N
+Most women infected in pregnancy have a healthy baby. If the fetus gets through the first 8 to 12 weeks after infection, the outlook is good. After transfusion, hydrops can take weeks to clear, up to 12. Most survivors develop normally. Severe anaemia with hydrops carries some risk to the brain.
+## M
+- Report to the maternity team the same day if tests show recent infection.
+- Fetal medicine: scans with brain artery flow, often weekly to fortnightly, for about 12 weeks after infection. UK guidance does not set a fixed interval.
+- Severe anaemia: transfusion into the cord in a specialist centre. Platelets may be low too, so have them ready.
+- Selected babies who are improving may be watched closely in place of transfusion. This is new and needs expert judgement.
+- Paracetamol for joint pain. Avoid anti-inflammatories.
+- No vaccine or preventive medicine exists.
+- Brain MRI later in pregnancy after severe hydrops, by local policy.
+- Newborn: blood count at birth, and again if the baby is pale or feeds poorly.
+## G
+- “Most babies are fine. We will watch for anaemia, as it can be treated.”
+- Work: UK guidance does not ask susceptible women to stay away from work as a routine. Review risk during a proved outbreak.
+- It is not a reason to end a pregnancy.
+- After a loss: this was an infection, not a genetic fault. It is very unlikely to happen again. Offer the same support and follow-up as after any loss.
+## P
+- Immunity is usually lifelong. The next pregnancy is not at raised risk.
+- Families with sickle cell disease or spherocytosis: warn about sudden pallor in children.
+## Q
+? When is the fetus at greatest risk?
+= When the mother is infected in the first 20 weeks.
+? How soon does hydrops appear?
+= Usually 3 to 5 weeks after infection, sometimes later.
+? What does a negative IgM exclude?
+= Infection in the last 4 weeks only.
+? Which scan measure finds anaemia?
+= Speed of flow in the middle cerebral artery.
+? Does it cause a malformation syndrome?
+= No clear pattern has been shown.
+## W
+- Hydrops or fast brain artery flow: same-day fetal medicine referral. Do not wait for blood results from the mother.
+- Pregnant woman swollen and breathless with a hydropic baby: mirror syndrome.
+- Pale child with a red cell disease: urgent blood count.
+## S
+Antenatal Results and Choices. Tommy’s. Sands.
+## R
+- [UKHSA 2024: viral rash in pregnancy](https://www.gov.uk/government/publications/viral-rash-in-pregnancy)
+- [Kagan 2024: review](https://doi.org/10.1007/s00404-024-07644-6)
+- [Creswell 2025: careful watching](https://doi.org/10.1111/aogs.70055)
+- [Boissiere 2024: management](https://doi.org/10.1097/OGX.0000000000001263)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

@@ -5748,6 +5748,69 @@ D Posterior valves, urethral atresia, trisomy 18, cloaca, prune belly, ACTG2 dis
 I Repeat scan. • R401 and R22 before any treatment. • R21 if several anomalies.
 G About a third have a wider condition. Mild early cases with normal chromosomes often clear.
 W Shunts may help lungs, but often not kidneys. A newborn boy with a poor stream needs urgent urology.
+
+@approach-twin-pregnancy
+B One placenta means identical, with rare exceptions. Two can be either. Risk follows the placenta.
+H Fertility treatment, twins on the mother’s side, early scan picture, screening results, loss of a twin.
+E Lambda or T sign, fluid in each sac, growth gap, brain artery flow, both hearts.
+D Transfusion, unequal placenta share, trisomy, chromosome loss in one twin, vanished twin.
+I R470 accepts twins, not triplets or a vanished twin. • Map the sacs before sampling. • Scan every 2 weeks if the placenta is shared.
+G Birth defects are 1.7 times as common. Among same-sex pairs with two placentas, about 1 in 4 is identical.
+W Do not compare twins by blood after a shared placenta. Sudden belly growth needs a same-day scan.
+
+@approach-stillbirth
+B Birth with no signs of life from 24 weeks. Full tests find a possible cause in up to three quarters.
+H Movements, bleeding, fever, itching, scans, diabetes, clots, relatedness, sudden death in the family.
+E Weight, skin, face, joints, fluid, pallor, genitals, placenta and cord. Photographs and X-ray.
+D Placental disease, infection, bleed into the mother, trisomy, long QT, storage disease, akinesia.
+I R22 array for all without another likely cause. • R27, or R412 if DNA is short, with several anomalies. • Post-mortem and placenta. • Kleihauer.
+G Chromosome cause in 6 to 13%. Exome adds about 6%. Store DNA for later.
+W Give anti-D if needed. Do not let the placenta be thrown away.
+
+@approach-older-parents
+B Mother’s age raises trisomies. Father’s age raises new single-letter variants.
+H Ages at egg and sperm collection, donor, previous trisomy, family disease, recent chemotherapy.
+E Standard fetal scans. Achondroplasia may show only after 24 weeks.
+D FGFR3, FGFR2, PTPN11, HRAS and RET conditions rise with the father’s age.
+I Usual screening for all. • R470 or R401 by result. • No NHS test for father’s age alone.
+G Each year adds about 1.5 new variants from fathers and 0.4 from mothers. Most do nothing.
+W Do not add age again to a screening result.
+
+@approach-assisted-conception
+B Most babies are healthy. Birth defects rise from about 3% to 4%, partly because of infertility itself.
+H Cause of infertility, IVF or ICSI, donor, frozen or fresh, age of the egg, embryo testing.
+E Imprinting signs, growth, exomphalos, tongue, body sides. Examine both parents.
+D Klinefelter, Y deletion, CFTR, fragile X premutation, Beckwith-Wiedemann, Silver-Russell.
+I R466 karyotype. • R411 Y deletion. • CFTR if no vas. • Confirm PGT-M by CVS. • R49 or R452 by signs.
+G All sons of a man with an AZFc deletion inherit it. Imprinting disease stays rare in actual numbers.
+W Use the egg age for screening. Report donor disease to the clinic at once.
+
+@approach-early-ovarian-insufficiency
+B Loss of ovarian function before 40, in about 1 in 100 women.
+H Periods, puberty, cancer treatment, family menopause age, learning disability, tremor, thyroid or adrenal symptoms.
+E Height, neck, breast stage, eyelids, skin colour, hearing, gait, blood pressure.
+D Turner mosaic, Xq change, FMR1 premutation, autoimmune, BPES, Perrault, galactosaemia, leukodystrophy.
+I FSH twice. • Karyotype and FMR1. • Adrenal antibodies and TSH. • Bone scan. • R402: onset under 30 with FSH over 30 twice.
+G About 1 in 5 FMR1 premutation women are affected. Most single-copy variants in reported genes are not the cause.
+W Exome misses FMR1. Collapse with vomiting may be adrenal failure.
+
+@approach-chickenpox-in-pregnancy
+B Most UK women are immune. Lung infection in the mother and newborn disease are the main dangers.
+H Contact date, closeness, past illness or vaccine, weeks, smoking, lung disease, weak immunity.
+E Oxygen level, breathing, bleeding. Fetal limbs, head, liver, bowel and growth.
+D Herpes simplex, enterovirus, amniotic bands, Adams-Oliver, drug rash.
+I VZV IgG if unsure; under 100 mIU/ml is susceptible. • Aciclovir from day 7 to 14 after contact. • Scan 5 weeks after a rash.
+G Fetal varicella syndrome in 1 to 2% if infected before 20 weeks and untreated.
+W Breathlessness is an emergency. A rash within 7 days of birth needs neonatal treatment.
+
+@approach-parvovirus-in-pregnancy
+B The virus stops red cell production. The fetus may become anaemic and develop hydrops.
+H Contact with a child with red cheeks, rash, joint pain, weeks, family blood disease.
+E Brain artery flow, belly fluid, heart size, placenta. Swelling in the mother.
+D Haemoglobin Barts, rhesus antibodies, bleed into the mother, trisomy, RASopathy, Diamond-Blackfan.
+I IgG and IgM. • Repeat at one month if both are negative. • Compare with booking blood. • Serial scans for 12 weeks.
+G Infected before 20 weeks: about 7 to 9% extra loss. No rise in the next pregnancy.
+W Hydrops needs same-day referral. Transfusion raises survival from about 5% to 55%.
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [id, ...rows] = x.trim().split('\n').filter(Boolean), b = BOOK.find(e => e.id === id.slice(1));
   if (!b) throw Error('No reference entry ' + id);
