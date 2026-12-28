@@ -3737,7 +3737,7 @@ S NHS Blood and Transplant, Contact.
 B These anomalies affect about 1 in 200 to 500 births and cause about half of childhood kidney failure. A gene or copy number change is found in about 10 to 20%, led by HNF1B and PAX2.
 H Fluid level on scan, infections, diabetes in the mother, ACE inhibitor use. • Family missing kidney, uterine anomaly, deafness, early diabetes.
 E Ears, eyes, neck, digits, spine, genitals, blood pressure, growth and belly muscles.
-I Ultrasound, kidney function, urine protein. • R199 for familial cases, R27 if syndromic. • Eye examination, hearing test. • Glucose, magnesium and urate. • Scan first-degree relatives.
+I Ultrasound, kidney function, urine protein. • R199 for familial cases (a microarray, so it does not read genes). • R27 for genes or other features. • Eye examination, hearing test. • Glucose, magnesium and urate. • Scan first-degree relatives.
 D Branchio-oto-renal, renal coloboma, HNF1B, Fraser, VACTERL, Townes-Brocks, Kallmann, 22q11.2 and prune belly syndromes, and Turner syndrome.
 N One healthy kidney: near normal life with a small rise in high blood pressure and protein loss. No kidneys: lung underdevelopment, usually fatal at birth. Dysplastic cystic kidney often shrinks away.
 M Yearly blood pressure and urine for single kidney. • Treat blockage and infection. • Plan dialysis or transplant if needed. • Girls with a missing kidney: check uterus after puberty.
@@ -3746,7 +3746,7 @@ P Low fluid from 16 weeks. Offer array and MRI. Amnioinfusion is research only.
 S Kidney Care UK, Potters support groups.
 
 @branchio-oto-renal-syndrome
-B EYA1 (about 40%) and SIX1 (a few per cent) guide ears, neck arches and kidneys. Prevalence is about 1 in 40,000, and it causes about 2% of childhood deafness.
+B EYA1 (about 40 to 70%, by how strict the criteria are) and SIX1 (a few to 18%) guide ears, neck arches and kidneys. Prevalence is about 1 in 40,000, and it causes about 2% of childhood deafness.
 H Hearing (type and change), neck discharge, ear surgery, kidney scan, tears.
 E Pits in front of the ear, cupped ears, tags, neck sinuses along the front of the muscle, palate and face.
 I R67, with copy number, as deletions are common. • Audiogram. • CT: small cochlea, wide aqueduct. • Kidney ultrasound and function.
@@ -3763,7 +3763,7 @@ H Fetal kidney scan, diabetes at 10 to 40, gout, cramps, liver tests, uterine an
 E Kidneys, growth, genitals, development, slim build.
 I R193, R141 or R202, with copy number, or array. • Magnesium, urate, liver enzymes, HbA1c, elastase. • Ultrasound of kidneys, pancreas and uterus.
 D Polycystic kidney disease, nephronophthisis, other MODY, Gitelman syndrome, ADTKD (UMOD) and MRKH syndrome.
-N Kidney function ranges from normal to failure before birth; average loss is slow. Diabetes in about half, usually needing insulin. Deletion: more neurodevelopmental problems but slower kidney decline than point variants. Chromophobe kidney cancer is reported rarely.
+N Kidney function ranges from normal to failure before birth; average loss is slow. Diabetes in about half, usually needing insulin. Deletion: more neurodevelopmental problems but much slower kidney decline than point variants (521 people, 2024). Chromophobe kidney cancer is reported rarely.
 M Yearly kidney function, glucose, magnesium, urate and liver tests. • Insulin early if needed. • Magnesium supplements. • Transplant with low-steroid plan. • Development support.
 G Autosomal dominant, 1 in 2, about half new. Severity cannot be predicted. Scan and test parents.
 P Bright kidneys with normal fluid usually do well; low fluid is a poor sign. Offer array. Check mothers for diabetes.
@@ -3777,17 +3777,17 @@ I Ultrasound: large bright kidneys with small cysts; liver texture. • Scan bot
 D HNF1B disease, early dominant disease (including two PKD1 variants), Meckel and Bardet-Biedl syndromes, nephronophthisis, tuberous sclerosis with PKD1 deletion, and glomerulocystic disease.
 N About 20 to 30% die soon after birth from small lungs. Of survivors, about 85 to 90% are alive at 5 and about half need kidney replacement by 10 to 20. Portal hypertension increases with age.
 M Ventilation, nutrition and strict blood pressure control. • Consider removing a kidney to help feeding. • Yearly spleen, platelets and varices check. • Vaccines; treat cholangitis fast. • Kidney, liver or joint transplant.
-G Autosomal recessive, 1 in 4. Severity differs between siblings in about a fifth. Carriers may have mild liver cysts or bright kidneys.
+G Autosomal recessive, 1 in 4. Siblings who survive the newborn period are mostly alike (17 of 20 families, 2022), but not always. Carriers may have mild liver cysts or bright kidneys.
 P Scans may be normal until 20 weeks or later, so offer DNA testing. PGT is available.
 S PKD Charity.
 
 @nephronophthisis
-B Over 25 genes at the cilium base are involved. NPHP1 deletion causes about 20 to 25%. It is the commonest genetic cause of kidney failure in the first three decades, and adult onset is now recognised.
+B Over 25 genes at the cilium base are involved. NPHP1 is found in up to half of solved families, mostly as a whole-gene deletion. It is the commonest genetic cause of kidney failure in the first three decades, and adult onset is now recognised.
 H Drinking at night, bed-wetting after being dry, tiredness, growth, sight, balance, infections, liver. • Related parents.
 E Growth, pallor, normal blood pressure, eyes, gait, digits, chest shape, liver.
 I Creatinine, low urine concentration, little protein or blood. • Ultrasound: normal or small bright kidneys, few cysts at the junction. • R193 or R202, with copy number. • Eye and liver review. • MRI if neurological signs.
 D ADTKD, HNF1B disease, recessive polycystic disease, reflux, cystinosis, oxalosis, Alport syndrome and sarcoidosis.
-N Infantile (INVS, NPHP3): failure by 3. Juvenile: about 13. Adolescent and adult: 15 to 30 or later. About 15 to 20% have disease outside the kidney.
+N Infantile (INVS, NPHP3): failure by 3. Juvenile: about 13. Adolescent and adult: 15 to 30 or later. Disease outside the kidney: most of the infant form and up to half of later forms in the largest series (2023).
 M Salt and water access; do not restrict. • Anaemia, bone and growth hormone care. • Pre-emptive transplant. • Eye and liver review yearly.
 G Autosomal recessive, 1 in 4. Test siblings’ creatinine and variants. Exclude disease before a sibling donates.
 P Prenatal testing with known variants; severe infantile types show large bright kidneys and low fluid.
@@ -3797,7 +3797,7 @@ S Kidney Care UK, Ciliopathy Alliance.
 B Misfolded uromodulin (UMOD) or mucin-1 frameshift protein (MUC1) builds up in tubule cells. It causes about 1 to 2% or more of kidney failure. REN and HNF1B are rarer, and SEC61A1 very rare.
 H Gout in teens or young women, anaemia in childhood (REN), kidney failure in relatives “of unknown cause”.
 E Usually normal. Joints for gout, blood pressure.
-I Creatinine up with bland urine. • Urate with low fractional excretion. • Ultrasound normal or small. • R202. • MUC1: special assay, as standard sequencing misses the repeat insertion. • HNF1B copy number.
+I Creatinine up with bland urine. • Urate with low fractional excretion. • Ultrasound normal or small. • R202 (names MUC1, but ask how it was tested: standard sequencing misses the repeat insertion). • HNF1B copy number.
 D Nephronophthisis, high blood pressure, drug or toxin damage, reflux, Alport syndrome, and autosomal dominant polycystic disease.
 N Kidney failure between 17 and 75, on average about 45 to 55, varying even within a family. REN: low blood pressure, high potassium and childhood anaemia.
 M Usual kidney care. • Allopurinol for gout. • Avoid NSAIDs. • REN: normal or higher salt intake, fludrocortisone, erythropoietin. • Transplant is curative.

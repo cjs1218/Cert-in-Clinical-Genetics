@@ -597,6 +597,22 @@ multimers = the chains, long and short, that von Willebrand factor forms in bloo
 platelet aggregation = a lab test that shows if platelets clump when given different triggers.
 flow cytometry = a lab method that counts cells and measures the markers on their surface, one cell at a time.
 purpura fulminans = black, dying patches of skin from tiny clots. In a newborn it suggests a lack of protein C or S.
+secretor; secretors = a person who puts blood group sugars into saliva and gut mucus. Set by the FUT2 gene.
+codominant; codominance = both versions of a gene show their effect at the same time, like blood group AB.
+alloimmunisation = making antibodies against cells from another person, after a transfusion or pregnancy.
+anti-D = an antibody against the RhD antigen. A small dose given by injection stops the mother from making her own.
+Doppler = an ultrasound method that measures how fast blood flows.
+transfusion in the womb = blood given to a fetus through a needle into the cord, guided by ultrasound.
+vesicoureteric reflux; vesicoureteral reflux = urine flowing back from the bladder towards the kidneys.
+dysplastic; dysplastic kidney = a kidney that formed badly before birth, with abnormal tissue and sometimes cysts.
+multicystic dysplastic kidney = a kidney made only of cysts, with no working tissue. It often shrinks away.
+neck sinus; neck sinuses = a small hole or tunnel in the side of the neck, left over from before birth.
+cochlea; cochlear = the snail-shaped part of the inner ear that turns sound into nerve signals.
+stool elastase; faecal elastase = an enzyme from the pancreas, measured in stool. A low level means that the pancreas is weak.
+Caroli disease = widened bile ducts inside the liver, prone to infection.
+urate = a waste chemical in blood. A high level can cause gout.
+tophi = hard white lumps of urate crystals under the skin in long-standing gout.
+uromodulin = the commonest protein in normal urine, made by the kidney tubes.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

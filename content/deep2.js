@@ -28685,4 +28685,1084 @@ The Haemophilia Society. Platelet Society (UK). Max Appeal for 22q11.2.
 - [Savoia 2014: world consortium](https://doi.org/10.1002/humu.22607)
 - [Peitsidis 2010: pregnancy](https://doi.org/10.1111/j.1365-2516.2009.02137.x)
 - [Demirci 2023: a planned birth](https://doi.org/10.1177/1753495X211067119)
+
+@abo-blood-group
+## K
+- One gene, ABO, on 9q34. Three main forms: A, B and O.
+- A and B are codominant. O is recessive.
+- People make antibodies against the A or B they lack, without ever having a transfusion.
+- UK: O 48%, A 38%, B 10%, AB 3%.
+- Exam classics: codominance, Hardy-Weinberg, linkage and parentage traps.
+- Group O slightly lowers clot risk; non-O slightly raises pancreatic cancer risk.
+- Never tell a family about non-paternity on blood groups alone.
+- There is no Test Directory code for ABO. Labs type it on red cells.
+## B
+Found by Landsteiner in 1900. The mix differs over the world: B is common in Asia, and O is almost universal in some native groups of Central and South America. The spread is thought to reflect old infections, such as malaria and cholera.
+## T
+### A sugar on a stalk
+FUT1 builds the H antigen on red cells. The ABO enzyme then adds one more sugar.
+| Form | What the enzyme does |
+| A | Adds N-acetylgalactosamine |
+| B | Adds galactose |
+| O | Does nothing: H stays bare |
+| Cis-AB | One enzyme does both jobs; rare; Korea and Japan |
+A and B enzymes differ by four amino acids. The commonest O form has one base missing (c.261delG). This shifts the frame and stops the protein early.
+### A1 and A2
+About 1 in 5 group A people in Europe are A2. They have a weaker enzyme and fewer A sugars. Subtypes matter in transplant and in odd lab results.
+### Secretors
+FUT2 puts the same sugars into saliva and gut mucus. About 1 in 5 white Europeans are non-secretors. They resist some norovirus strains.
+### Bombay type
+No working FUT1 or FUT2: no H, so no A or B can be built. The person types as O whatever ABO says, and can only have Bombay blood. About 1 in 10,000 in parts of India.
+## H
+- Why is the question asked: transfusion, transplant, a jaundiced baby, or a family puzzle?
+- Where did the result come from? A donor card, a lab, or memory?
+- Bone marrow transplant: the group changes to that of the donor.
+- Blood cancer: antigens can fade.
+- Twins: blood can mix before birth (chimerism).
+- Who knows what in the family? Ask before you answer.
+## E
+There are no signs. In a newborn with a group O mother look for:
+| Look for | How |
+| Jaundice | Press the skin on the nose and chest in daylight; check the eyes. Measure it |
+| Pallor | Gums and palms |
+| Spleen | Usually small, unlike severe rhesus disease |
+## I
+### Two-way typing
+- Forward: patient’s cells with anti-A and anti-B.
+- Reverse: patient’s plasma with group A and group B red cells. The two must agree.
+| Type | Antigens on cells, then antibodies in plasma |
+| A | A; anti-B |
+| B | B; anti-A |
+| AB | A and B; none |
+| O | None; anti-A and anti-B |
+Babies do not make their own antibodies until 3 to 6 months, so only forward typing works.
+### Genetics
+- DNA typing is for puzzles, weak subtypes and research. Ask the blood service reference laboratory, not the genomic hub.
+- Never answer a parentage question from old results. If it matters, use a proper DNA identity test with consent from all.
+## V
+### Which diseases? (Sweden, 2021)
+Records of 5.1 million people and 1,217 diseases: 49 were linked with ABO and only one with RhD. New: fewer kidney stones in group B. More high blood pressure in pregnancy in A and AB.
+### Why clots?
+Group O lowers von Willebrand factor by about a quarter, as bare H changes how fast it is cleared. Less factor VIII follows. Non-O people have about 1.5 to 2 times the risk of a vein clot.
+### Pancreatic cancer (12 studies, 2010)
+| Group | Risk against group O |
+| A | 1.38 |
+| AB | 1.47 |
+| B | 1.53 |
+In plain numbers: 29 cases per 100,000 a year in group O and 40 in group A. This is far too small to screen anyone. It is a good example of a true but weak link.
+### A lesson in genome-wide studies
+ABO appears in many genome-wide results: clots, cholesterol, stomach ulcers, COVID-19. One gene that adds sugar to many proteins touches many traits. This is called pleiotropy.
+## X
+### Sum 1: Hardy-Weinberg with three alleles
+O 48%: r = √0.48 = 0.69. B plus O = 0.58: q + r = √0.58 = 0.76, so q (B) = 0.07. p (A) = 1 − 0.69 − 0.07 = 0.24. Check AB: 2pq = 2 × 0.24 × 0.07 = 3.4%. The real figure is 3%. Good fit.
+### Sum 2: is a group A person AO or AA?
+AA = 0.24² = 0.058. AO = 2 × 0.24 × 0.69 = 0.33. AO share = 0.33/0.39 = 85%.
+### Sum 3: group A parent and group O parent
+Chance the next child is O = 0.85 × 1/2 = 43%. After two group A children: AO 0.85 × 1/4 = 0.21; AA 0.15 × 1. Chance of AO = 0.21/0.36 = 58%. Next child O = 29%.
+### Sum 4: linkage, the old way
+ABO and LMX1B (nail-patella syndrome) are close on 9q34, with about 10% recombination. A father has nail-patella syndrome and group A1. He got both from his mother; he got O from his father. The mother is O. A child of group A has a 90% chance of the syndrome; a child of group O has 10%. This was one of the first human linkages (1955). Today we test the gene.
+### Sum 5: O × AB
+Children are A or B only. If a child seems to be O or AB, think first of an error, then cis-AB or Bombay type, before anything else.
+## D
+| Puzzle | Think of |
+| Group does not match parents | Swapped sample, wrong record, weak A, cis-AB, Bombay |
+| Two groups in one person | Transfusion, marrow transplant, twin chimerism |
+| Antigen getting weaker | Leukaemia |
+| New “B” in a group A adult | Bowel infection or cancer (acquired B) |
+| Jaundiced baby, mother O | <a href="#ref-rhesus-and-other-red-cell-groups">Rhesus or Kell disease</a>, <a href="#ref-g6pd-deficiency">G6PD deficiency</a>, <a href="#ref-hereditary-spherocytosis">spherocytosis</a> |
+| Bleeding, group O, low VWF | <a href="#ref-von-willebrand-disease">Von Willebrand disease</a> or just group O |
+## N
+A lifelong trait. The effects on health are small. Group O people bleed a little more and get worse cholera. Non-O people have more vein clots. Do not advise a “blood group diet”: there is no good evidence for it.
+## M
+### Transfusion
+| Patient | Red cells they can have |
+| O | O |
+| A | A, O |
+| B | B, O |
+| AB | Any |
+Plasma goes the other way: AB plasma suits all. Emergency red cells: O negative, or O positive for men and older women where local rules allow. The wrong blood can kill within minutes: always check the wristband.
+### Transplant
+Kidneys follow the same rules, though antibodies can now be removed first. Stem cell transplant can cross groups; the group then changes.
+### Baby with ABO disease
+About 1 in 5 pregnancies are mismatched, but few babies need care. Measure bilirubin, light treatment, sometimes antibodies by drip. Exchange transfusion is rare. Late anaemia is mild.
+## G
+- Codominant with a recessive third allele.
+- O parents have O children, with rare exceptions.
+- It can happen in a first pregnancy, unlike RhD disease, as anti-A and anti-B are already there.
+- Recurrence in later babies: common if the group is the same, but severity is no worse.
+- Unexpected parentage: discuss with a senior, check samples, talk to the mother alone first, and follow Joint Committee guidance.
+## P
+- Group at booking and 28 weeks with an antibody screen.
+- ABO mismatch gives some protection from RhD antibodies: the baby’s cells are cleared before the mother reacts.
+- No prenatal test is needed.
+## Q
+? A group O mother and an AB father have a group O baby. What do you do first?
+= Repeat the samples and check labels. Then ask about transfusion or transplant. Then look for cis-AB or Bombay type. Say nothing about parentage yet.
+? A baby is yellow at 18 hours. Mother O positive, baby A positive, first pregnancy. What is likely, and why now?
+= ABO disease. Anti-A was already in the mother and some of it crosses.
+? A man’s blood group has changed from A to O. How?
+= Bone marrow transplant from a group O donor.
+? What does ABO teach about genome-wide studies?
+= One gene can affect many traits, and a very strong signal can still mean a tiny risk.
+## W
+- Do not trust a remembered blood group.
+- Do not use blood groups to decide parentage.
+- Do not alarm people about cancer risk.
+## S
+NHS Blood and Transplant. Give Blood pages.
+## R
+- [Dahlén 2021: blood groups and 1,217 diseases](https://doi.org/10.7554/eLife.65658)
+- [Wolpin 2010: pancreatic cancer](https://doi.org/10.1158/0008-5472.CAN-09-2993)
+@rhesus-and-other-red-cell-groups
+## K
+- A mother can make antibodies to a red cell antigen that her baby has and she lacks.
+- The big three are anti-D, anti-c and anti-K.
+- Anti-D injections prevent RhD disease. Nothing prevents anti-c or anti-K.
+- Fetal blood type can be read from the mother’s blood.
+- Father’s genotype sets the risk: 1 in 2 or every baby.
+- Watch the fetus with brain artery Doppler. Treat with transfusion in the womb.
+- Anti-K stops red cell making: the antibody level misleads.
+- Weak D types 1, 2 and 3 count as D positive.
+## B
+About 15% of white, 5% of Black and under 1% of East Asian people are D negative. Before anti-D (1969) about 1 in 2,000 UK babies died of it each year. Now: RhD disease in about 5 in 10,000 pregnancies and Kell disease in about 0.6 in 10,000 (review, 2023).
+## T
+### The RH locus
+Two near-twin genes sit side by side on 1p36: RHD and RHCE. They swap parts by gene conversion.
+| Gene | Antigens |
+| RHD | D |
+| RHCE | C or c, and E or e |
+| KEL | K or k (p.Thr193Met) |
+| ACKR1 | Fya, Fyb |
+### Why are people D negative?
+| Group | Usual cause |
+| White | Whole RHD gene deleted |
+| Black African | Deletion, a non-working RHD copy (pseudogene), or a hybrid gene |
+| East Asian | Deletion, or DEL: tiny amounts of D |
+A test that only looks for “any RHD” can call these last types positive.
+### Weak and partial D
+Weak D: normal shape, less of it. Types 1, 2 and 3 make up most in Europe and do not make anti-D. Partial D: pieces missing. The person can make anti-D against the missing part, so treat as negative.
+### How anti-K differs
+K is on the earliest red cells. The antibody kills them before they hold much haemoglobin. So the fetus is anaemic, but with less jaundice, and the mother’s antibody level does not match the harm.
+## H
+- Past babies: jaundice, exchange, transfusions in the womb, hydrops, stillbirth. At what week?
+- Same father? Ask alone and with care.
+- Transfusions: when, why.
+- Bleeds, falls, amniocentesis or loss without anti-D.
+- Origins of both parents.
+- Has the father’s blood been typed?
+## E
+| When | Look for |
+| Fetus | Fluid in the belly, skin or chest; large heart; thick placenta |
+| Fetal brain artery | Fast flow means thin blood |
+| Newborn | Pale, yellow in the first day, large liver and spleen, purple skin spots |
+| Later | Pale at 2 to 8 weeks: late anaemia |
+| Older child | Hearing loss or movement disorder from bilirubin |
+## I
+### Mother
+Group and antibody screen at booking and 28 weeks.
+| Antibody | UK level that prompts referral |
+| Anti-D | 4 IU/mL; severe risk over 15 |
+| Anti-c | 7.5 IU/mL; severe risk over 20 |
+| Anti-K | Any level |
+With anti-D, anti-c or anti-K: test every 4 weeks to 28 weeks, then every 2 weeks.
+### Father
+RHD copy number. D positive says one or two copies, no more. K typing: nearly all K positive men have one copy.
+### Fetus from mother’s blood
+- RHD screening for D negative women: NICE recommends it (DG25), from just after 11 weeks.
+- For women with antibodies: D, C, c, E and K. K is more reliable a little later in pregnancy, as only one base differs.
+- UK figures: fewer than 1 in 2,000 D positive babies were missed.
+- These tests are run by the blood service reference laboratory. There is no Test Directory code.
+### Doppler
+Over 1.5 times the middle value for the week: likely moderate or severe anaemia. Weekly from 16 to 18 weeks if risk is high.
+## V
+### How safe is transfusion in the womb? (Review, 2023)
+| Finding | Figure |
+| First transfusion | 25 to 27 weeks on average |
+| Hydrops with RhD | 15% |
+| Hydrops with Kell | 39% |
+| Birth | 34 to 36 weeks |
+Survival is over 90% in expert centres if there is no hydrops. It is much lower with hydrops or before 20 weeks.
+### Fetal typing across laboratories (2019)
+28 laboratories were sent blind samples. No false positives and no false negatives. A few were unclear.
+### New: blocking the ferry (2024)
+Antibodies cross the placenta on a carrier called FcRn. Nipocalimab blocks it. In 13 pregnancies with very severe past disease, 7 (54%) reached 32 weeks with no transfusion in the womb. None had hydrops. There was one loss. The trial had no control group and the maker paid for it. A large random trial (AZALEA) is going on. The drug is not licensed for this use.
+## X
+### Sum 1: is a D positive man DD or Dd?
+D negative 15%: q = √0.15 = 0.39. Dd = 2 × 0.61 × 0.39 = 0.47. DD = 0.38. Share with one copy = 0.47/0.85 = 56%. So the risk for a baby before testing him = 0.44 + 0.56/2 = 72%.
+### Sum 2: he already has two D positive children
+Dd: 0.56 × 1/4 = 0.14. DD: 0.44. Dd now = 0.14/0.58 = 24%. A copy number test answers this at once.
+### Sum 3: Kell
+9% of people carry K. The K allele frequency is about 4.6%. KK people = 0.2%. So 98% of K positive men have one copy: 1 in 2 babies.
+### Sum 4: how much anti-D is wasted?
+Of babies of D negative women, about 40% are D negative. In 100,000 D negative pregnancies, 40,000 women can skip a blood product.
+### Sum 5: missed baby
+If 1 in 2,000 D positive babies are missed and 1 in 100 of those mothers then become sensitised, that is 1 in 200,000. Cord blood is still checked in some units for this reason.
+## D
+| Condition | Difference |
+| <a href="#ref-abo-blood-group">ABO disease</a> | First baby; mild |
+| <a href="#ref-alpha-thalassaemia">Alpha thalassaemia (Hb Bart’s)</a> | Hydrops; parents have small cells |
+| Parvovirus | Hydrops; gets better |
+| Bleed from baby to mother | Kleihauer test; sudden |
+| <a href="#ref-g6pd-deficiency">G6PD deficiency</a>, <a href="#ref-hereditary-spherocytosis">spherocytosis</a> | Antiglobulin test negative |
+| <a href="#ref-diamond-blackfan-anaemia">Diamond-Blackfan anaemia</a> | Few reticulocytes; no antibody |
+| Hydrops from heart, chromosomes or metabolic disease | No antibody |
+## N
+RhD disease often starts earlier and is worse in each D positive baby. Anti-c acts in the same way. After transfusion in the womb, 95% of children in the main long-term study had normal development. Hydrops was the main risk factor for harm.
+## M
+### Prevent
+- Anti-D at 28 weeks (one dose) or 28 and 34, if the baby is D positive or unknown.
+- Within 72 hours of birth, bleeding, falls, or invasive tests.
+- K negative and matched blood for girls and women who may have babies.
+### Treat the fetus
+Transfusion into the cord vein, every 2 to 4 weeks. Birth at about 37 weeks. Antibody drips (IVIG) for the mother may delay the first one in severe past disease.
+### Treat the baby
+Light at once. Exchange transfusion when bilirubin climbs. Weekly count until 8 to 12 weeks. Folic acid. Hearing test.
+### Genetics clinic
+Work out the father’s copy number. Explain fetal typing. Discuss choices for the next pregnancy.
+## G
+- D is dominant over “no D”.
+- Father Dd or Kk: 1 in 2. Father DD: all.
+- Test the mother’s sisters if she has a rare type: they may be matching donors.
+- Never assume the father. A wrong guess can kill the baby.
+## P
+- Fetal typing first. If negative: usual care.
+- After a loss or hydrops: PGT for the antigen, donor sperm, or trial entry.
+- Avoid routine CVS when antibodies are present: bleeding can boost them.
+- Weak D type 1, 2 or 3: no anti-D needed.
+## Q
+? A D negative woman has anti-D of 20 IU/mL. The father is D positive. What are your next two tests?
+= Fetal RHD typing from her blood, and the father’s RHD copy number. Then Doppler if the baby is positive.
+? A Ghanaian woman types as D negative. The fetal test comes back “unclear: maternal RHD found”. Why?
+= She has a non-working RHD copy or a hybrid gene. The lab needs other targets. Treat the baby as positive until known.
+? Anti-K is at a low level. Can you relax?
+= No. Level does not predict harm. Type the fetus for K and use Doppler.
+? A woman is “weak D type 2”. Does she need anti-D?
+= No. She counts as D positive.
+## W
+- Do not give anti-D to a woman who already has her own anti-D. It does nothing.
+- Do not mistake injected anti-D for real antibodies: ask the date.
+- Do not forget late anaemia after the baby goes home.
+## S
+NHS Blood and Transplant. Contact. Antenatal Results and Choices.
+## R
+- [Regan 2025: UK guideline on antibodies in pregnancy](https://doi.org/10.1111/tme.13098)
+- [Moise 2024: nipocalimab](https://doi.org/10.1056/NEJMoa2314466)
+- [de Winter 2023: outcomes review](https://doi.org/10.1186/s12884-022-05329-z)
+- [Clausen 2019: quality of fetal typing](https://doi.org/10.1111/vox.12768)
+@kidney-agenesis-and-urinary-tract-anomalies
+## K
+- A wide group: missing, small, cystic, joined or blocked kidneys, and reflux.
+- It causes almost half of kidney failure before 30.
+- A single-gene cause is found in about 12 to 20%, and a copy number change in 4 to 11%. Mild isolated types: far fewer.
+- HNF1B, PAX2, EYA1 and SALL1 are the genes to know.
+- Look outside the kidney: ears, eyes, fingers, uterus, glucose.
+- R199 is a microarray, not a gene panel. For genes use R27, or R21 in a fetus.
+- One healthy large kidney: normal life, with a yearly check.
+- No kidneys: lungs do not grow. Offer array and genetic tests.
+## B
+| Finding | How common |
+| Any anomaly | About 1 in 200 to 500 births |
+| One kidney missing | About 1 in 1,000 to 2,000 |
+| Both missing | About 1 in 3,000 to 5,000 pregnancies |
+| Multicystic dysplastic kidney | About 1 in 4,000 |
+| Horseshoe kidney | About 1 in 500 |
+Doctors call the group CAKUT. Some argue that the word is too broad to be useful, as reflux and missing kidneys are not one disease.
+## T
+### Two tissues must talk
+At 5 weeks a bud grows from the Wolffian duct. It meets a clump of cells called the mesenchyme. GDNF from the clump calls the bud through its receptor, RET. The bud branches and becomes the drains. The clump becomes the filters.
+| Failure | Result |
+| No bud | No kidney |
+| Bud in the wrong place | Reflux or a double kidney |
+| Poor talk | Small or dysplastic kidney |
+| No climb from the pelvis | Pelvic or horseshoe kidney |
+| Gene | Clue |
+| HNF1B | Cysts, diabetes, low magnesium, double uterus |
+| PAX2 | Optic nerve pits |
+| EYA1, SIX1 | Ear pits, deafness, neck sinus |
+| SALL1 | Thumbs, anus |
+| GREB1L | No kidneys; uterus and inner ear; dominant, often silent |
+| GATA3 | Low calcium, deafness |
+| RET | Hirschsprung disease |
+| ACE, AGT, REN, AGTR1 | Low fluid, skull gaps; recessive |
+| ITGA8, FGF20 | No kidneys; recessive |
+## H
+- Pregnancy: fluid level, diabetes, ACE inhibitor or other drugs.
+- Family: “born with one kidney”, dialysis, dead newborns, deafness, uterine problems, early diabetes, no sense of smell.
+- Child: infections, weak stream, wetting, growth.
+- Hearing, sight, learning.
+- Related parents.
+## E
+| Look for | How | Think of |
+| Ear pits | In front of the ear, at the top | EYA1 |
+| Neck openings | Along the front edge of the neck muscle | EYA1 |
+| Thumbs | Three bones, small, extra | SALL1 |
+| Anus | Place and size | VACTERL, SALL1 |
+| Belly | Loose, wrinkled wall; testes missing | Prune belly |
+| Eyelids, fingers | Lids fused, webbed fingers | Fraser |
+| Eyes | Eye clinic: optic nerve | PAX2 |
+| Blood pressure | Right cuff size | All |
+## I
+- Ultrasound after birth. Is the other kidney large? If so, the missing one has been so since birth.
+- Urine protein. Creatinine if anything else is wrong.
+- Other scans only if the team suspects blockage or reflux.
+- Glucose, HbA1c, magnesium, urate, liver tests.
+- Pelvic scan in girls near puberty.
+- Scan of parents’ and siblings’ kidneys.
+### Which test?
+| Setting | Code |
+| Familial, kidney only | R199 (microarray) |
+| Other features or delay | R27, or R28 (microarray) |
+| Fetus | R21, R22; R412 if not urgent |
+| Cysts or diabetes | R193 or R141 |
+| Kidney failure before 36, no cause | R257 |
+R199 needs an affected first-degree relative. The directory says reflux, double kidneys or valves alone are unlikely to benefit.
+## V
+### How often do we find a cause?
+| Study | Yield |
+| Exome, 232 families, 2018 | 14% |
+| China, 925 children, 2022 | 10%: genes 8%, copy number 2% |
+| Exome, about 2,000 people, 2025 | 14%, including likely ones |
+| Copy number, 2,824 people, 2019 | Six places gave 65% of the known syndromes |
+Those six: 1q21, 4p16, 16p11.2, 16p13.11, 17q12 and 22q11.2. Missing or small kidneys have the most. Reflux has the least.
+### What it means outside the kidney (2025)
+18% of people with a clear gene result had learning or heart problems too. So a kidney finding can be the first sign of a wider condition.
+### What predicts kidney failure? (China)
+Both kidneys small, valves in the urethra, one kidney, early birth and some gene variants. Middle age at failure in those who failed: 13.
+### One kidney: Italian advice (2022)
+No routine blood or gene test if the kidney is large and alone is the only finding. Look for genital tract anomalies in girls. Sport is fine. Check for life.
+## X
+### Sum 1: couple with a baby with no kidneys, parents’ scans normal
+Recurrence about 3 to 4% (observed).
+### Sum 2: the father has one kidney
+Now dominant with low penetrance is likely. If he carries a variant and half of carriers show any sign, risk of any anomaly = 1/2 × 1/2 = 1 in 4. For no kidneys at all, perhaps 1 in 10 to 20.
+### Sum 3: is he a carrier, or is it chance?
+One kidney occurs in 1 in 1,000 people. Say 5% of such babies have a parent who carries a variant that shows as one kidney in a quarter of carriers. Carrier with this sign: 0.05 × 0.25 = 0.0125. By chance: 0.95 × 0.001 = 0.00095. Carrier = 93%.
+### Sum 4: yield in plain words
+Of 100 children tested by exome, about 14 get an answer. 86 do not. A normal result does not rule out a genetic cause.
+## D
+| Condition | Clue |
+| <a href="#ref-hnf1b-disease">HNF1B disease</a> | Bright kidneys, diabetes |
+| <a href="#ref-branchio-oto-renal-syndrome">Branchio-oto-renal syndrome</a> | Ears, neck |
+| <a href="#ref-renal-coloboma-syndrome">Renal coloboma syndrome</a> | Optic nerve |
+| <a href="#ref-townes-brocks-syndrome">Townes-Brocks syndrome</a> | Thumbs, anus |
+| <a href="#ref-vacterl-association">VACTERL</a> | Three or more parts |
+| <a href="#ref-kallmann-syndrome">Kallmann syndrome (ANOS1)</a> | No smell; one kidney |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Heart, calcium |
+| <a href="#ref-charge-syndrome">CHARGE syndrome</a> | Ears, eyes, nose |
+| <a href="#ref-polycystic-kidney-disease-recessive">Recessive polycystic disease</a> | Both large and bright |
+| Mother’s diabetes | Any type; lower spine |
+## N
+One healthy kidney: over 9 in 10 keep good function to adult life. A minority get high blood pressure or protein in the urine. Two small kidneys: slow loss, often failure in the teens. Multicystic kidneys shrink; removal is rarely needed. No kidneys: death at birth or soon after. A few babies have lived after fluid was put into the womb, with severe illness.
+## M
+### All
+Kidney team for both-sided, blocked or failing kidneys. Blood pressure and urine every year. Treat infections early. Avoid ibuprofen when dry or ill.
+### One kidney
+Drink to thirst, low salt, normal protein, all usual sport. Do not donate a kidney.
+### Blocked bladder in boys
+Urgent urology.
+### Genetics clinic
+Hands, ears, eyes, uterus, glucose. Array first, then genes when both kidneys are small, there are other signs, or a relative is affected.
+## G
+- Most families: one person, low risk (a few per cent).
+- Two affected: treat as dominant until shown otherwise.
+- Recessive if parents are related or low fluid recurs with skull gaps.
+- Offer first-degree relatives a kidney scan, above all if they plan pregnancy or donation. About 1 in 10 has a silent finding.
+## P
+- 11 to 14 weeks: large bladder. 16 to 20 weeks: low fluid.
+- Offer array, then R21. MRI helps when fluid is low.
+- After loss: post-mortem, DNA storage, parents’ scans.
+- Next pregnancy: scan at 16 and 20 weeks; fluid before 16 weeks does not depend on the kidneys.
+- Control the mother’s sugar before conception. Stop ACE inhibitors.
+## Q
+? A baby has died with no kidneys. The mother was born with one kidney and half a uterus. Which gene?
+= GREB1L is a strong candidate. HNF1B is another. Keep DNA and use R27 or R21.
+? You send R199 and it is normal. The family asks if genes are clear. What do you say?
+= No. It is a microarray. It does not read genes.
+? A girl of 13 with one kidney has worse and worse monthly pain and a lump. Why?
+= A blocked half of a double uterus on the side of the missing kidney. Urgent gynaecology.
+? A healthy boy has one large kidney. Do you need a gene test?
+= No. Check urine and blood pressure yearly, and examine his ears, hands and family.
+## W
+- Do not promise that normal fluid at 14 weeks means normal kidneys.
+- Do not skip the parents’ scans.
+- Do not order R199 for a single mild case.
+## S
+Kidney Care UK. National Kidney Federation. Potter’s syndrome groups through Contact.
+## R
+- [Kolvenbach 2023: genes and causes](https://doi.org/10.1038/s41581-023-00742-9)
+- [Verbitsky 2019: copy number changes](https://doi.org/10.1038/s41588-018-0281-y)
+- [Milo Rasouly 2025: exome study](https://doi.org/10.1038/s41467-025-62319-3)
+- [La Scola 2022: single kidney care](https://doi.org/10.1007/s00467-022-05528-y)
+@branchio-oto-renal-syndrome
+## K
+- Ear pits, neck sinuses, deafness and kidney anomalies.
+- Genes: EYA1 (most) and SIX1. Dominant.
+- Signs vary widely within one family.
+- Deafness is the most constant sign: over 9 in 10.
+- A mildly affected parent can have a baby with no kidneys. Offer a scan in every pregnancy.
+- Test with R67, which reads EYA1 and SIX1 and copy number.
+- A CT scan can point to the gene.
+- Without kidney signs it is called branchio-oto syndrome. The genes are the same.
+## B
+About 1 in 40,000. It explains about 2% of severe childhood deafness. Simple ear pits are common: about 1 in 100 people. Most have no syndrome.
+## T
+### A pair that works together
+SIX1 sits on DNA. EYA1 cannot bind DNA by itself. It joins SIX1 and switches genes on. They shape the ear, the neck arches and the kidney bud. Losing half of EYA1 is enough to cause disease.
+| Gene | Points |
+| EYA1 (8q13) | Two in three families with a result; loss of function; 1 in 5 are deletions or rearrangements |
+| SIX1 (14q23) | Missense, in the part that holds EYA1 or DNA |
+| SIX5 | Doubtful. Do not use it to explain a family |
+Large 8q13 deletions can add movement problems (Duane eye, trapezius) and delay.
+## H
+- Hearing: when lost, one or both sides, steady or getting worse?
+- Holes or lumps on the neck; do they leak or get infected?
+- Ear pits: were they removed as a child?
+- Tears that run (blocked tear ducts).
+- Kidney scans, infections, dialysis.
+- Relatives: hearing aids, ear pits, neck surgery, dead babies.
+- Learning: usually normal. If not, think of a deletion.
+## E
+| Look for | How |
+| Ear pits | A pinhole in front of the top of the ear. Move the hair |
+| Neck openings | Pinhole or damp spot on the lower third of the neck, along the front edge of the muscle. Often both sides |
+| Neck lump | Same line; smooth cyst |
+| Outer ear | Small, cupped, or with tags |
+| Ear canal | Narrow |
+| Face | Weak on one side; long, narrow |
+| Palate | High or cleft |
+| Hands, anus | Should be normal. If not: Townes-Brocks |
+### Clinical criteria
+| Major | Minor |
+| Neck arch anomaly | Outer ear anomaly |
+| Deafness | Middle ear anomaly |
+| Ear pits | Inner ear anomaly |
+| Kidney anomaly | Ear tags, facial or palate anomaly |
+Three major; or two major and two minor; or one major with an affected first-degree relative.
+## I
+- Hearing test: mixed loss in half, conductive in a quarter, nerve type in a quarter.
+- CT or MRI of the ear bones.
+- Kidney ultrasound in all, with creatinine, urine protein and blood pressure.
+- Eye check if signs suggest another syndrome.
+### Genetics
+- R67 (monogenic hearing loss) holds EYA1 and SIX1, with SALL1, CHD7 and PAX2. One-sided deafness is accepted when other features suggest this syndrome.
+- R27 also holds both. R257 holds EYA1 but not SIX1.
+- If normal but typical: ask the lab about rearrangements, such as a jumping element inside EYA1. Then array.
+## V
+### How often is a gene found?
+| Study | Result |
+| Japan, 2018: 36 families | 26 with a cause: EYA1 22, SALL1 2, SIX1 1, extra 22q 1 |
+| Japan, 2022: 38 people | EYA1 in 86% with full criteria, 25% without |
+| Japan, 2026: 78 tested | EYA1 67%, SIX1 18% |
+So use the criteria to judge the chance. The two SALL1 families show why you must look at hands and anus.
+### Gene and signs
+| Sign | EYA1 | SIX1 |
+| Kidneys | Over 60% affected | None in the 2026 study |
+| Middle ear | Often | Less |
+| Cochlea on scan | Turns out of line in all (2022) | Short, thorny tip; in line in most |
+The scan study had only 19 people. The kidney finding needs repeating before you drop kidney scans in SIX1 families.
+### Does ear surgery help?
+Middle ear surgery often gives poor results, as several parts are wrong at once. In a Chinese series all failed, while cochlear implants helped. Hearing aids come first.
+## X
+### Sum 1: child of an affected parent
+1 in 2. Of those with the gene: over 90% deaf to some degree, about 60% with a kidney finding, about 6% kidney failure. So a child’s risk of kidney failure is about 3%.
+### Sum 2: does a deaf child with ear pits have it?
+Ear pits: 1 in 100 people. Among 100 deaf children, 2 have this syndrome and 80% of these have pits = 1.6. Of the other 98, 1% have pits by chance = 1. So a deaf child with pits has about a 60% chance of it. (Real studies find less, as mild deafness is commoner.) Always scan the kidneys and look at the neck.
+### Sum 3: ear pits alone, normal hearing, no family history
+The chance of the syndrome is well under 1 in 100. Do a hearing test. A kidney scan is not needed.
+### Sum 4: healthy adult, deaf brother has an EYA1 variant
+1 in 2 before you look. Normal ears, neck, hearing and kidneys: carriers with no sign at all are rare, say 2%. New chance = 0.02/(0.02 + 1) = 2%. Test the gene to be sure.
+## D
+| Condition | Difference |
+| <a href="#ref-townes-brocks-syndrome">Townes-Brocks syndrome</a> | Thumbs, anus; SALL1 |
+| <a href="#ref-charge-syndrome">CHARGE syndrome</a> | Eyes, blocked nose, no balance organs |
+| Branchio-oculo-facial (TFAP2A) | Red, thin skin on the neck; eyes; lip |
+| <a href="#ref-renal-coloboma-syndrome">Renal coloboma syndrome</a> | Optic nerve |
+| <a href="#ref-treacher-collins-syndrome">Treacher Collins syndrome</a> | Cheekbones, lower lids |
+| <a href="#ref-22q11-2-deletion-syndrome">22q11.2 deletion</a> | Heart, palate |
+| Goldenhar spectrum | One side; eye cyst; spine |
+| Pendred syndrome | Wide aqueduct; goitre; recessive |
+| <a href="#ref-alport-syndrome">Alport syndrome</a> | Blood in urine; deafness later |
+| Cat eye syndrome (extra 22q) | Ear pits, anus, iris gap |
+## N
+Hearing may be stable or get worse in steps, sometimes after a cold or a knock in those with a wide aqueduct. Neck sinuses get infected. Kidney function is good in most. When kidneys are poor, failure may come in childhood or adult life. Learning and life span are normal without severe kidney disease.
+## M
+### Hearing
+Aids early, radio aids, school support, yearly test. Cochlear implant for severe loss. Surgeons need the scan first: the facial nerve may run in an odd place.
+### Neck and ears
+Remove sinuses that leak or get infected, by an experienced surgeon, all in one go. Leave quiet ear pits alone.
+### Kidneys
+Scan at diagnosis. If abnormal: kidney team, blood pressure, urine. If normal: no repeat scans needed, though a blood pressure check is wise.
+### Drugs
+Avoid gentamicin where another drug will do.
+## G
+- Dominant, 1 in 2. About 10% are new.
+- Check parents’ ears, necks, hearing and kidneys before you say “new”.
+- Offer cascade testing. It ends years of kidney checks for those without the variant.
+- You cannot foretell severity, even within a family.
+## P
+- Scan at 16 and 20 weeks in every at-risk pregnancy: kidneys and fluid.
+- Some couples who have lost a baby choose CVS or PGT-M. Others do not. Deaf couples may see deafness as part of life: ask, do not assume.
+- Newborn: hearing screen and a full hearing test, kidney scan.
+## Q
+? A father has ear pits and mild deafness. His baby has no kidneys. What is the link?
+= Branchio-oto-renal syndrome. Same gene, very different severity. Test him with R67.
+? A deaf child has ear pits, an extra thumb and an anus that was moved by surgery. Which gene?
+= SALL1. This is Townes-Brocks syndrome, which can copy this one.
+? The CT shows cochlear turns out of line. Which gene is likely?
+= EYA1. An in-line cochlea with a thorny tip suggests SIX1.
+? R67 is normal in a woman with deafness, neck sinuses and small kidneys whose son is the same. What now?
+= The criteria are met. Ask for deeper EYA1 analysis and array. Manage as affected.
+## W
+- Do not skip the neck. Look in good light.
+- Do not reassure a parent with a mild form about pregnancy.
+- Do not rush into middle ear surgery.
+## S
+National Deaf Children’s Society. Kidney Care UK. Contact.
+## R
+- [Unzaki 2018: 36 families](https://doi.org/10.1038/s10038-018-0429-8)
+- [Masuda 2022: typical and atypical](https://doi.org/10.1038/s41598-022-04885-w)
+- [Goto 2026: hearing in 169 people](https://doi.org/10.1080/00016489.2026.2635665)
+- [Pao 2022: the cochlea and the gene](https://doi.org/10.3174/ajnr.A7396)
+@hnf1b-disease
+## K
+- One gene, many organs: kidney, pancreas, liver, uterus and salts.
+- The commonest single-gene cause of kidneys that form badly.
+- About half have the 17q12 deletion. It takes 14 more genes.
+- Deletion: more learning, autism and mental health problems, but better kidneys.
+- Diabetes (MODY5) in about half, usually by middle life. Most need insulin.
+- Low magnesium often starts only in later childhood. A normal level in a toddler means little.
+- About half are new in the person. Parents may be silently affected.
+- Test: R193, R141 or R202 with copy number, or a microarray.
+## B
+True numbers are not known, as signs differ so much that many are missed. In fetuses with bright kidneys and in children with small or cystic kidneys it is the top gene found. It is a rare cause of MODY: a few per cent.
+## T
+### A master switch
+HNF1B sits on DNA and turns on genes that build tubes: in the kidney, pancreas, bile ducts and womb. It also turns on genes that hold on to magnesium and genes for cilia, such as PKHD1 and UMOD. That is why it can look like so many other diseases.
+| Change | Points |
+| 17q12 deletion, about 1.4 million bases | Half of all; caused by swapping between repeats |
+| Missense, splice, truncating | The other half; mostly in the DNA-binding parts |
+| 17q12 duplication | A different condition: delay and seizures; kidneys mostly normal |
+One working copy is not enough.
+## H
+- Scans before birth: bright kidneys, fluid level.
+- Thirst, weight loss, blood sugar. Diabetes in slim relatives.
+- Cramps, tingling, palpitations: low magnesium or potassium.
+- Gout before 40.
+- Periods: pain, no periods, miscarriages.
+- Loose, pale stools: weak pancreas.
+- Learning, friendships, mood, psychosis.
+- Family: “small kidneys”, “kidney cysts”, liver tests that puzzled doctors.
+## E
+| Look for | How, and meaning |
+| Face | Deletion: high forehead, deep-set eyes, full cheeks. Subtle |
+| Build | Slim, in spite of diabetes |
+| Blood pressure | Often normal until late |
+| Joints | Gout in toes, elbows |
+| Muscles | Twitch when you tap the cheek: low calcium or magnesium |
+| Genitals | Testes, hypospadias; ask women about pelvic scans |
+| Child | Eye contact, speech, coordination |
+## I
+| Test | Expect |
+| Kidney ultrasound | Bright, small, few cysts; or one kidney |
+| Magnesium | Low (under 0.7 mmol/L), more so with age |
+| Potassium | May be low |
+| Urate | High |
+| Liver enzymes | ALT and GGT up for no reason |
+| HbA1c, glucose | High; C-peptide still present |
+| Stool elastase | Low in some |
+| Scans of pancreas and uterus | Small tail of pancreas; double or absent uterus |
+### Genetics
+- R193 (cystic kidneys), R141 (diabetes, also when cysts are present), R202 (tubule disease). All read small changes and copy number.
+- R28 or R27 if there is learning difficulty; R21 or R22 in a fetus. R199 is a microarray, so it finds the deletion but misses half of cases.
+- R143 for diabetes under 9 months.
+- If a missense variant is of unclear meaning: test parents, look at their kidneys, magnesium and sugar.
+## V
+### Deletion or point variant? World study (2024)
+521 people in 14 countries, followed for about 11 years.
+| Feature | Deletion compared with other variants |
+| Reaching poor kidney function (under 60) | Much later: risk 0.29 |
+| Low magnesium | More often |
+| High urate | Less often |
+| Diabetes | No difference |
+Among point variants, those in the first DNA-binding part (POU-specific) had the worst kidneys.
+### Mind and learning: UK study (2016)
+| Group | Diagnosed neurodevelopmental disorder |
+| Deletion (20 people) | 8 (40%) |
+| Point variant (18 people) | 0 |
+So loss of HNF1B does not cause the learning problems. One or more of the other 14 genes must. Two geneticists could pick the deletion from photos fairly well (83% found).
+### Magnesium in children: UK study (2019)
+199 children tested, 52 positive. Median levels were lower at all ages, but clearly low magnesium did not show until the second half of childhood. Do not use a normal value to refuse the test in a small child.
+### New biology (2026)
+Work in mice and human tissue suggests that falling HNF1B activity drives scarring in many kidney diseases, not only this one. It is not yet a treatment.
+## X
+### Sum 1: parents’ tests normal
+New in the child: sibling risk under 1 in 100 with the deletion.
+### Sum 2: parents not tested; fetus has the deletion
+Half are inherited. Chance that a parent has it = 1/2. Risk to the next baby = 1/2 × 1/2 = 1 in 4 until you test them.
+### Sum 3: talking about autism
+Affected parent with a deletion. Each child: 1/2 to inherit × 40% with a diagnosis = 20%. Studies pick people from clinics, so the true figure may be lower.
+### Sum 4: slim man of 28 with diabetes and one kidney cyst
+Say 3% of MODY is HNF1B, but kidney cysts are seen in 80% of them and in 3% of other young people. New chance = 0.03 × 0.8/(0.03 × 0.8 + 0.97 × 0.03) = 45%. One simple finding raises 3% to nearly half.
+## D
+| Condition | Difference |
+| <a href="#ref-polycystic-kidney-disease-dominant">Dominant polycystic disease</a> | Large kidneys; many cysts; high blood pressure |
+| <a href="#ref-polycystic-kidney-disease-recessive">Recessive polycystic disease</a> | Large at birth; liver |
+| <a href="#ref-nephronophthisis">Nephronophthisis</a> | Thirst; recessive; eyes |
+| <a href="#ref-autosomal-dominant-tubulointerstitial-kidney-disease">Dominant tubule disease (UMOD)</a> | Gout; no diabetes link |
+| <a href="#ref-gitelman-syndrome">Gitelman syndrome</a> | Low potassium and magnesium; normal scan; recessive |
+| <a href="#ref-monogenic-diabetes-mody">HNF1A or HNF4A diabetes</a> | Tablets work; normal kidneys |
+| Mitochondrial diabetes | Deaf; from the mother |
+| MRKH | No uterus; some have the 17q12 deletion |
+## N
+From kidney failure before birth to an adult who never knew. Kidney function falls slowly: about 2 mL/min a year on average. Diabetes is found at about 24 (from birth to old age). Chromophobe kidney cancer has been reported a few times. There is no agreed screening.
+## M
+### Yearly
+Blood pressure, creatinine, urine, magnesium, potassium, urate, liver tests, HbA1c. Ask about mood, learning and bowels.
+### Diabetes
+Sulfonylurea tablets work poorly, unlike in HNF1A. Start insulin when needed. Metformin only if kidneys allow.
+### Salts and gout
+Magnesium tablets if there are symptoms or low levels; diarrhoea limits the dose. Allopurinol for gout.
+### Transplant
+Works well. Steroids and tacrolimus may bring on diabetes: plan drugs early. Some people need a kidney and pancreas together. Test relatives before they donate.
+### Mind
+Early referral to child development and mental health teams with the deletion.
+## G
+- Dominant, 1 in 2, almost everyone with the gene has some sign if you look.
+- Severity cannot be foretold, even in one family.
+- Test both parents. A well parent may have cysts, raised sugar or a double uterus.
+- Predictive testing of children is reasonable, as kidneys, sugar and learning can be checked.
+## P
+- Fetus with bright kidneys: offer array and R21. With normal fluid the outlook is mostly good. With low fluid it is poor.
+- Affected mother: check sugar early; risk of pre-eclampsia; check the shape of the uterus.
+- CVS, amnio or PGT-M are options. Couples find this hard, as the range is so wide: give time and refer to a kidney doctor.
+## Q
+? A fetus has bright kidneys and normal fluid. The mother is well, slim and has “borderline” diabetes. What do you test?
+= Array for the 17q12 deletion in the fetus, and in her if it is found. Check her HbA1c, magnesium and kidneys.
+? A boy of 3 has small bright kidneys and normal magnesium. The team says this rules out HNF1B. Do you agree?
+= No. Magnesium often falls only later in childhood.
+? A teenager with the deletion asks if her kidneys will fail. What does the 2024 study say?
+= People with the deletion keep good function much longer than those with point variants. Yearly checks still matter.
+? A man with kidney cysts and diabetes fails on gliclazide. What do you think of?
+= HNF1B. Use R141 or R193. He is likely to need insulin.
+## W
+- Do not use a sequence-only test: half would be missed.
+- Do not tell a family with a point variant that autism is part of it.
+- Do not forget the uterus in girls.
+## S
+Unique (17q12 leaflets). Kidney Care UK. Diabetes Genes (Exeter).
+## R
+- [Buffin-Meyer 2024: 521 people](https://doi.org/10.1016/j.ekir.2024.05.007)
+- [Clissold 2016: deletion and mental health](https://doi.org/10.1016/j.kint.2016.03.027)
+- [Adalat 2019: magnesium and age](https://doi.org/10.1016/j.ekir.2019.05.019)
+@polycystic-kidney-disease-recessive
+## K
+- Large bright kidneys and a scarred liver, from birth or childhood.
+- Gene: PKHD1. Recessive. DZIP1L is a rare second gene.
+- The first danger is small lungs, not kidney failure.
+- If a baby survives the first month, the outlook is much better.
+- Two loss-of-function variants: usually severe, often fatal at birth.
+- Always scan both parents: dominant disease can start in the womb.
+- The liver is always involved. It matters more with age.
+- Fetal scans can be normal until 20 weeks or later.
+- Test: R193, or R21 in a fetus.
+## B
+About 1 in 20,000 births. Carriers are about 1 in 70. More common in the Afrikaner and Finnish groups, and where cousins marry.
+## T
+### Two tubes, one protein
+PKHD1 makes fibrocystin. It sits on cilia of kidney tubes and bile ducts and helps cells line up as a tube grows. Without it, the kidney’s collecting ducts widen into thousands of tiny cysts, and bile ducts form badly with scar around them.
+| Variant | Meaning |
+| p.Thr36Met (c.107C>T) | Commonest in Europe: about 1 in 6 faulty copies |
+| Two loss-of-function | Severe; most die at birth |
+| At least one missense | Usually survive the first month |
+| Deep intron, large deletions | A few per cent; ask if only one variant is found |
+The gene is long (67 exons) and full of rare variants, so many results are unclear.
+## H
+- Pregnancy: low fluid, big belly on the scan. From which week?
+- Birth: breathing help, how long, air leak from the lungs.
+- Feeding: vomiting and fullness from big kidneys.
+- Blood pressure drugs: how many?
+- Vomiting blood, black stools.
+- Fevers with chills: infected bile ducts.
+- Baby who died: post-mortem? DNA stored?
+- Parents: age, own scans, related?
+- Grandparents with cysts, dialysis or brain bleeds: points to dominant disease.
+## E
+| Look for | How, and meaning |
+| Newborn face | Flat nose, low ears, folds under the eyes: low fluid |
+| Feet, hips | Bent by lack of space |
+| Flanks | Large, firm masses on both sides |
+| Breathing | Fast; belly pushes up |
+| Blood pressure | High from the first weeks; use the right cuff |
+| Liver | Firm edge; left side large |
+| Spleen | Large: high pressure in the liver veins |
+| Height | Often short |
+| Skin | White patches: think of tuberous sclerosis |
+## I
+- Ultrasound: both kidneys large and bright, no clear border between parts, cysts under 1 cm. Later the kidneys may look like dominant disease.
+- Liver: coarse, wide bile ducts (Caroli disease), good blood tests. Liver enzymes are often normal.
+- Creatinine, sodium (often low in newborns), blood gases.
+- Platelets: falling count means a large spleen.
+- Parents’ kidney scans. Under 30, a normal scan does not fully rule out dominant disease.
+### Genetics
+- R193 (whole genome, trio if possible): PKHD1, DZIP1L, PKD1, PKD2, HNF1B, NPHP and TSC genes.
+- R21 in pregnancy; R14 for a very ill baby.
+- R173 (polycystic liver) also holds PKHD1.
+- A third gene in reports, CYS1, was on no panel when checked.
+- Two variants must be on opposite copies: test the parents.
+## V
+### Where the variant lies matters (304 children, 2021)
+| Place in the protein | Finding |
+| Two loss-of-function | Severe |
+| Missense at 709 to 1837 | Kidney failure less often |
+| Missense at 1838 to 2624 | Better liver |
+| Any at 2625 to 4074 | Worse liver |
+This helps, but it is not yet enough to counsel a couple about one baby.
+### Are siblings alike? (2022)
+35 pairs. Among those who survived the newborn period, 17 of 20 families had siblings with much the same kidney function. This is more alike than older reports, which counted babies who died. So a mild first child is some comfort, but not a promise.
+### How fast do kidneys fail? (USA, 2016)
+22 children lost about 6% of function each year, more after the age of 10. This is no faster than in children with small kidneys from other causes. A third needed three or more blood pressure drugs.
+### Carriers are not all clear (2011)
+| Finding in 110 parents | Share |
+| Bright kidneys | 5.5% |
+| Small liver cysts | 9% |
+All were well. One faulty PKHD1 copy has since been found more often than expected in adults with polycystic liver disease. So a liver cyst in a parent does not prove dominant disease.
+## X
+### Sum 1: next baby
+1 in 4.
+### Sum 2: healthy sister, partner not related
+2/3 × 1/70 × 1/4 = 1 in 420. If her partner’s test is negative and finds 85% of variants: his risk falls to 1/70 × 0.15 = about 1 in 460. Then 2/3 × 1/460 × 1/4 = 1 in 2,800.
+### Sum 3: is it recessive, or new dominant disease?
+A baby has large bright kidneys. Both parents, aged 38 and 40, have normal scans. Dominant disease is 20 times more common, but shows this way in about 1 in 100 babies, and about 1 in 10 of these are new. 1/1,000 × 1/100 × 1/10 = 1 in a million. Recessive: 1 in 20,000. So recessive is 50 times more likely.
+### Sum 4: affected adult has children
+1/70 × 1/2 = 1 in 140.
+## D
+| Condition | Difference |
+| <a href="#ref-polycystic-kidney-disease-dominant">Dominant polycystic disease</a> | Parent with cysts; or two mild PKD1 variants |
+| <a href="#ref-hnf1b-disease">HNF1B disease</a> | Normal or small kidneys; low magnesium |
+| <a href="#ref-bardet-biedl-syndrome">Bardet-Biedl syndrome</a> | Extra toes; sight |
+| <a href="#ref-meckel-gruber-syndrome">Meckel syndrome</a> | Gap in the skull; extra fingers |
+| <a href="#ref-nephronophthisis">Infantile nephronophthisis</a> | NPHP3, INVS; heart, liver |
+| <a href="#ref-tuberous-sclerosis">Tuberous sclerosis with PKD1 loss</a> | Skin, heart lumps; seizures |
+| <a href="#ref-joubert-syndrome">Joubert syndrome (TMEM67)</a> | Breathing pattern; liver scarring |
+| Beckwith-Wiedemann syndrome | Large baby and tongue |
+| PMM2 with cysts and low sugar | Special promoter variant |
+## N
+| Age | What happens |
+| First month | 20 to 30% die, from small lungs |
+| 1 to 5 years | 85 to 90% of the rest live |
+| By 10 | About 40% need dialysis or transplant |
+| By 20 | About half |
+| Teens and adults | Bleeding from the gullet, infected bile ducts |
+A few people are first found as adults, with liver disease and mild kidneys. Bile duct cancer is a late risk in Caroli disease.
+## M
+### Newborn
+Breathing support, fluid and salt balance. Feeding by tube. Removing one or both kidneys early to make room is debated: sudden low blood pressure after losing both has caused brain damage. Talk about comfort care when lungs do not work.
+### Child
+Tight blood pressure control, ACE inhibitor first. Growth hormone if short. Vaccines, with pneumococcus.
+### Liver
+Yearly spleen size and platelets. Camera test for swollen veins when these change. Fever with chills: treat as bile duct infection the same day, even with normal liver tests.
+### Transplant
+Kidney first in most. Kidney and liver together if bile ducts keep getting infected.
+### Drugs for cysts
+Tolvaptan is licensed for adults with the dominant form only. Trials in children with this disease have started. Nothing is proven.
+## G
+- Recessive, 1 in 4. Carriers are well.
+- No kidney checks needed for healthy carrier siblings.
+- Offer partner testing if related or from a founder group.
+## P
+- Early DNA test is the only sure way. A normal scan at 20 weeks is not a clear result.
+- CVS or PGT-M when both variants are known.
+- If only one variant was found: linkage in the family may help. Discuss with the lab early.
+- Large kidneys with very low fluid before 24 weeks: lungs are at high risk.
+- Birth in a centre with newborn intensive care.
+## Q
+? A couple lost a baby with large bright kidneys. The father, 27, has two kidney cysts. What do you do before you say “1 in 4”?
+= Think of dominant disease in him. Two cysts at 27 need PKD1 and PKD2 testing. The risk could be 1 in 2.
+? The 20-week scan is normal after an affected child. Can you reassure?
+= No. Signs may come later. Only DNA answers it.
+? A girl of 12 has a large spleen, low platelets and near normal kidneys. Liver blood tests are normal. What is it?
+= Scarring of the liver from PKHD1 disease. Refer for a camera test.
+? PKHD1 shows one clear variant and one of unknown meaning in a typical baby. Next step?
+= Check they are on opposite copies; segregation; ask for RNA or deletion testing. Do not offer prenatal testing on it yet.
+## W
+- Do not forget to scan parents.
+- Do not give ibuprofen.
+- Do not ignore fever in a child with a scarred liver.
+## S
+PKD Charity. Kidney Care UK. British Liver Trust.
+## R
+- [Burgmaier 2021: gene and outcome](https://doi.org/10.1016/j.kint.2021.04.019)
+- [Ajiri 2022: siblings](https://doi.org/10.1016/j.ekir.2022.04.095)
+- [Dell 2016: rate of kidney decline](https://doi.org/10.1016/j.jpeds.2015.12.079)
+- [Gunay-Aygun 2011: carriers](https://doi.org/10.1016/j.ymgme.2011.09.001)
+@nephronophthisis
+## K
+- Thirst, bed-wetting, tiredness and poor growth. Then kidney failure.
+- Quiet disease: little protein or blood in the urine and normal blood pressure at first.
+- Kidneys are normal or small and bright. Cysts are few and come late.
+- Recessive. Over 25 genes, all linked to cilia. NPHP1 is found in half of those solved.
+- The commonest fault is loss of the whole NPHP1 gene from both copies.
+- About 1 in 3 have trouble elsewhere: eyes first, then brain, liver and bones.
+- Adults get it too. Most are labelled “cause unknown”.
+- It does not come back in a transplant. Test sibling donors.
+- Test: R193 or R202; both read copy number.
+## B
+About 1 in 50,000 to 100,000 births. It causes up to 10% of kidney failure in children. The name means “wasting of the nephrons”.
+## T
+### Three zones of the cilium
+| Zone | Genes | Usual picture |
+| Gate (transition zone) | NPHP1, NPHP4, TMEM67, CEP290 | Teens or later |
+| Inversin zone, above the gate | INVS, NPHP3, ANKS6, NEK8 | Infant; heart, liver, organs swapped |
+| Cargo trains (IFT-A) | TTC21B, WDR19, IFT140 | Bones, liver |
+Cilia sense flow and guide cell division. When they fail, the tube wall breaks down and scars. The kidney cannot hold on to water and salt.
+### NPHP1 loss
+A stretch of 290,000 bases on 2q13 lies between repeats. It is lost by unequal swapping. On sequence data alone, a gene missing from both copies can look like “no data”: ask the lab to say so.
+### Same gene, other names
+Joubert, Meckel, Senior-Løken and Bardet-Biedl syndromes share these genes. Two loss variants give the severe end.
+## H
+- Thirst at night. A child who gets up to drink is a red flag.
+- Bed-wetting that comes back after being dry.
+- Salt craving.
+- Tired, pale: anaemia out of step with kidney function.
+- Growth has slowed.
+- Night vision, side vision, light sensitivity.
+- Clumsy, late walking, odd eye movements.
+- Itch or jaundice.
+- Related parents. A brother or cousin with kidney failure.
+## E
+| Look for | How, and meaning |
+| Height | Plot; slow growth in the NPHP1 study went with earlier failure |
+| Blood pressure | Normal or low until late |
+| Pallor | Eyelids, palms |
+| Eyes | Jerky moves; trouble starting a look to the side (watch for a head thrust) |
+| Walk | Heel to toe |
+| Liver, spleen | Firm edge |
+| Hands, chest | Cone-shaped finger ends on X-ray, short ribs |
+| Heart side | Heart on the right: INVS |
+## I
+- First morning urine: dilute, even when thirsty.
+- Creatinine, blood count, liver tests, bone tests.
+- Urine protein: low. If high, look for another cause, though late disease can leak some.
+- Ultrasound: normal size or small, bright, blurred border, a few cysts where cortex meets medulla. Infantile form: large.
+- Biopsy: thick, split basement membranes and scar. Not needed if the gene is found first.
+- Eye clinic with OCT scan and electrical test. MRI of the brain if signs.
+### Genetics
+- R193 (whole genome): over 90 genes, NPHP1 to the rare ones.
+- R202 (small panel): NPHP1, 3, 4, INVS, TTC21B, with the dominant genes. Needs an affected first-degree relative or a very typical picture.
+- R257 for kidney failure under 36 with no cause.
+- R32 if sight is the main problem.
+## V
+### The gene sets the clock (383 people, 2022)
+| Gene | Middle age at kidney failure |
+| NPHP3 | 4.0 (middle half: 0.3 to 12) |
+| NPHP1 | 13.5 (10.5 to 16.5) |
+| NPHP4 | 16 (11 to 25) |
+| TMEM67 | 19 (8.7 to 28) |
+Two loss variants mean earlier failure for NPHP1, NPHP3 and NPHP4.
+People with NPHP1 on ACE inhibitors failed sooner. The likely reason is that sicker children were given them. It does not prove harm. But there is no proof of benefit either, as there is little protein leak to treat.
+### The French series (2023)
+A cause in 600 people from 496 families: 71% of those tested. NPHP1 in 53%. Age at failure:
+| Form | Share |
+| Under 5 | 18% |
+| 5 to 15 | 48% |
+| Over 15 | 34% |
+Signs outside the kidney: over 85% in the infant form, about half in the others.
+### Hidden in adult clinics (2018)
+Among 5,606 people with a transplant whose kidneys failed as adults, 26 (1 in 200) had lost NPHP1 from both copies. Half were 30 or older, the oldest 61. Only 3 had the right diagnosis.
+### Eyes in “kidney only” disease (2021)
+15 of 16 people with NPHP1 loss had a mild retinal problem on special scans. Most looked normal on simple eye exam. So ask for an OCT, not just a look.
+## X
+### Sum 1: sibling aged 20 with normal creatinine
+At birth 1 in 4. Say 90% of people with NPHP1 loss have clear kidney disease by 20 (example). New chance = 0.25 × 0.1/(0.25 × 0.1 + 0.75) = 3%. Still too high for a kidney donor without a gene test.
+### Sum 2: healthy sibling’s child
+2/3 × carrier rate. If disease from NPHP1 is 1 in 100,000: q = 1/316; carriers 1 in 158. 2/3 × 1/158 × 1/4 = 1 in 950.
+### Sum 3: cousin parents
+First cousins, no family history, disease frequency q = 1/316. Risk = q/16 + small = about 1 in 5,000, against 1 in 100,000. That is 20 times higher, but still rare.
+### Sum 4: how likely is the common deletion?
+A solved case has an NPHP1 cause in 53%. Most of these are whole-gene losses, which only a copy number test shows. That is why sequence without copy number is a poor first test.
+## D
+| Condition | Difference |
+| <a href="#ref-autosomal-dominant-tubulointerstitial-kidney-disease">Dominant tubule disease</a> | Affected parent; gout; adult |
+| <a href="#ref-hnf1b-disease">HNF1B disease</a> | Diabetes; low magnesium |
+| <a href="#ref-polycystic-kidney-disease-recessive">Recessive polycystic disease</a> | Large kidneys; high blood pressure |
+| <a href="#ref-alport-syndrome">Alport syndrome</a> | Blood in urine |
+| <a href="#ref-cystinosis">Cystinosis</a> | Rickets; eye crystals |
+| Diabetes insipidus | Thirst but normal creatinine |
+| Reflux, blocked bladder | Infections; scan |
+| <a href="#ref-bardet-biedl-syndrome">Bardet-Biedl</a>, <a href="#ref-joubert-syndrome">Joubert syndrome</a> | Weight, toes; molar tooth sign |
+| Sarcoid, drugs, lead | Adult; history |
+## N
+All forms lead to kidney failure, but at ages from birth to 60. Once creatinine is up, failure mostly comes within a few years. After transplant, kidney life is as good as or better than in other diseases. Sight and liver disease set the later course.
+## M
+### Before failure
+Free access to water and salt. A stomach bug can be dangerous: go to hospital early for a drip. Treat anaemia, bones, acid and growth. No ibuprofen.
+### Transplant
+Plan before dialysis. Parents may donate, though they are carriers. Siblings only after a gene test.
+### Yearly
+Eyes with OCT, liver tests and spleen, balance and speech. Vaccines.
+### School
+Toilet and water passes. Tell teachers that wetting is not bad behaviour.
+### Drugs
+Several ideas work in cells or fish. None is proven in people.
+## G
+- Recessive, 1 in 4.
+- Brothers and sisters: creatinine, urine and scan now; gene test when the variants are known. Test of a well child is reasonable, since checks change care.
+- A sibling may be hit at another age, and may have a different mix of signs.
+- Oligogenic (“three-gene”) claims are weak. Counsel as simple recessive.
+## P
+- CVS or PGT-M with known variants.
+- Infantile forms: large bright kidneys, low fluid. Offer R21.
+- Women with a transplant can have babies: wait a year, change drugs that harm the fetus (mycophenolate).
+## Q
+? A girl of 9 drinks at night and has started to wet the bed. Dipstick is clear. What one blood test must you do?
+= Creatinine. A clear dipstick does not rule out kidney failure.
+? A man of 34 has kidney failure of unknown cause. His parents are cousins. Biopsy shows scarring only. What do you test?
+= Nephronophthisis genes, with NPHP1 copy number: R257 or R202.
+? His sister, 30, wants to donate. Her creatinine is normal. Is that enough?
+= No. She could be affected and not yet ill. Test the variants.
+? An NPHP1 deletion is found in a child with normal eye exam. Do you still refer to the eye clinic?
+= Yes. Nearly all have subtle retinal change on OCT.
+## W
+- Do not restrict fluids or salt.
+- Do not trust a clear dipstick.
+- Do not accept “panel normal” without copy number.
+## S
+Ciliopathy Alliance. Kidney Care UK. Retina UK.
+## R
+- [König 2022: age at failure by gene](https://doi.org/10.1016/j.ekir.2022.05.035)
+- [Petzold 2023: French series](https://doi.org/10.1016/j.kint.2023.05.007)
+- [Snoek 2018: adults](https://doi.org/10.1681/ASN.2017111200)
+- [Birtel 2021: eyes](https://doi.org/10.1016/j.kint.2021.06.012)
+@autosomal-dominant-tubulointerstitial-kidney-disease
+## K
+- Kidney failure in every generation, with clean urine and a normal scan.
+- Genes: UMOD (most), MUC1, then REN and HNF1B. SEC61A1, DNAJB11 and APOA4 are rare.
+- UMOD: gout in the teens and twenties, in women too.
+- MUC1: no clue except the family tree. Usual tests miss it.
+- REN: anaemia in childhood, low blood pressure, high potassium.
+- Kidney failure at 20 to 80, about 45 on average.
+- Biopsy shows only scar. It does not give the name.
+- Test: R202. Ask in writing if MUC1 was covered.
+- Test relatives before any of them gives a kidney.
+## B
+The third commonest single-gene cause of kidney failure, after polycystic disease and Alport syndrome (review, 2025). Before 2000 fewer than 50 families were known. Old names: medullary cystic kidney disease, familial juvenile gout. Drop them: cysts are not a feature.
+## T
+### A protein that will not fold
+| Gene | What goes wrong |
+| UMOD | Uromodulin, the commonest protein in urine, misfolds and jams the cell. Most variants change a cysteine |
+| MUC1 | One extra C in a repeat makes a new, sticky protein (MUC1-fs) that piles up |
+| REN | Faulty signal piece poisons the cells that make renin |
+| HNF1B | Too little of a switch gene |
+| SEC61A1 | Faulty gate into the cell’s folding room; low neutrophils or antibodies |
+| DNAJB11 | Few cysts; mixes with polycystic disease |
+All but HNF1B work by a toxic product, not by loss. So loss-of-function variants in UMOD or MUC1 do not cause this disease. Do not report them as the answer.
+### Why tests miss MUC1
+The fault lies inside a run of 20 to 125 near-equal repeats, each of 60 bases. One of them has 8 C instead of 7. Short reads cannot place it. A special probe test, long reads or a protein stain is needed.
+### A middle-sized risk
+UMOD p.Thr62Pro is carried by about 1 in 1,000 Europeans. It raises the risk of kidney failure about four times. Most carriers stay well. It is a risk factor, not this disease.
+## H
+- Draw three generations. Ask: “Who had dialysis, a transplant, or died of kidneys, and at what age?”
+- Gout: age, in women before menopause.
+- Anaemia, bed-wetting or faints as a child (REN).
+- Labels given: “high blood pressure”, “small kidneys”, “too much ibuprofen”.
+- Infections (SEC61A1). Diabetes (HNF1B).
+- Who has offered to donate?
+## E
+| Look for | How, and meaning |
+| Joints | Big toe, ankle; hard white lumps (tophi) on ears, elbows |
+| Blood pressure | Normal until late; low in REN |
+| Pallor | REN: early |
+| Hearing, eyes | Normal. If not: Alport or nephronophthisis |
+| Ankles | No swelling |
+The normal examination is itself a clue.
+## I
+- Urine: no blood, little protein.
+- Creatinine: up slowly.
+- Urate high with low output in urine (under 5% cleared). This can be seen in childhood in UMOD.
+- Ultrasound: normal, later small.
+- Magnesium, glucose, liver tests for HNF1B. Potassium for REN.
+- Biopsy: scar between tubes, thick membranes. Clumps of uromodulin with a special stain.
+### Genetics
+- R202 (small panel, with copy number): UMOD, MUC1, REN, HNF1B, SEC61A1, DNAJB11 and the nephronophthisis genes. It asks for a first-degree relative with the same or with unexplained kidney failure.
+- MUC1 is named on the panel, but ordinary sequencing cannot read the common change. Ask the lab which method it used.
+- R257 if failure is under 36 with no family history.
+- R198 if REN is likely because of high potassium.
+- APOA4 (amyloid in the kidney medulla) was on no panel when checked.
+## V
+### Two registers, 726 people (2020)
+| Feature | UMOD | MUC1 |
+| Found in | 38% of families | 35% of families without UMOD |
+| Middle age at kidney failure | 54 | 46 |
+| Half have gout by | 30 | 67 |
+| Uromodulin in urine | Low | Normal |
+A simple score with a urine uromodulin level picked out UMOD well (94% found), but the urine test is not a routine NHS test.
+### Spain (2018): 131 people
+MUC1 was the main cause there: 16 of 25 solved families. High urate in 87% with UMOD and 54% with MUC1. So high urate leans towards UMOD but does not settle it.
+### Is there a treatment?
+- A compound called BRD4780 clears the faulty MUC1 protein in cells and mice. It has not been shown to work in people.
+- A small Cyprus study is testing one high dose of vitamin D and its effect on MUC1 protein. It cannot show if kidneys are saved.
+- We found no licensed drug for any type when checked in December 2026.
+## X
+### Sum 1: child of an affected parent
+1 in 2.
+### Sum 2: healthy son aged 40, mother has MUC1 disease
+Say 35% of carriers have failed by 40, and 80% have a raised creatinine (example). His creatinine is normal. Chance he carries it = 0.5 × 0.2/(0.5 × 0.2 + 0.5) = 17%. A normal blood test helps, but does not clear him to donate.
+### Sum 3: his daughter, aged 12
+17% × 1/2 = 8%. If he tests negative it is nil.
+### Sum 4: gout at 22, father on dialysis at 50
+Gout at 22 is rare: 1 in 1,000 in the public. In UMOD carriers about 1 in 5 by then. Start with a 1 in 2 family risk: 0.5 × 0.2 against 0.5 × 0.001 = 200 to 1. The gout has nearly made the diagnosis.
+## D
+| Condition | Difference |
+| <a href="#ref-nephronophthisis">Nephronophthisis</a> | Recessive; under 30; eyes |
+| <a href="#ref-polycystic-kidney-disease-dominant">Dominant polycystic disease</a> | Large kidneys, many cysts |
+| <a href="#ref-alport-syndrome">Alport syndrome, or one COL4A3 or COL4A4 variant</a> | Blood in urine |
+| <a href="#ref-hnf1b-disease">HNF1B disease</a> | Diabetes, small or odd kidneys |
+| High blood pressure damage | Pressure came years first; usually over 60 |
+| Painkillers, lithium, lead, herbs | History |
+| FAN1 disease (large nuclei) | Recessive; R257 |
+| APOL1 | West African roots; protein in urine |
+| Lesch-Nyhan spectrum (HPRT1) | Boys; stones; high urate output |
+## N
+Slow, steady loss of about 3 to 4 mL/min a year in adults. Age at failure can differ by 30 years within a family. REN: often failure at 40 to 60, childhood anaemia that gets better in the teens. Life span is close to normal with a transplant. The disease does not come back in it.
+## M
+### Gout
+Allopurinol early, low dose first. It stops gout. It has not been shown to save kidneys. No ibuprofen.
+### Water and salt
+Drink freely. Avoid drying out. No strict low-salt diet in REN disease. No water tablets for gout-prone people if another drug will do.
+### REN
+Fludrocortisone can raise blood pressure and lower potassium. Erythropoietin for childhood anaemia. Avoid ACE inhibitors.
+### Transplant
+The best treatment. Plan early. Only relatives with a negative gene test may give.
+### Family clinic
+Map the tree. Offer talks in groups. Many have never had a name for what killed their parents.
+## G
+- Dominant, 1 in 2. New variants are rare.
+- Nearly all carriers get kidney disease, but at very different ages.
+- Predictive tests: adults, with time to think, as for other late diseases. Insurers and jobs: discuss first.
+- Children: test only if it changes care, such as REN with anaemia, or gout.
+- “Panel negative” in a strong dominant family means MUC1 until shown otherwise.
+## P
+- Good kidneys: normal pregnancy in most. Poor kidneys: risk of early birth and pre-eclampsia.
+- Stop allopurinol and ACE inhibitors where advised. Aspirin from 12 weeks.
+- REN: low blood pressure and salt loss may get worse.
+- PGT-M is possible once the variant is known. For MUC1 the lab needs a linked set of markers: refer early.
+## Q
+? A grandmother, father and aunt had kidney failure at 40 to 60. Urine clear, scans normal. R202 reports “no variant found”. What do you ask?
+= “Was the MUC1 repeat tested, and by what method?”
+? A woman of 19 has gout. Her father has “high blood pressure” kidneys. Which gene?
+= UMOD.
+? A brother, 35, creatinine normal, wants to donate. The family variant is not known. What do you advise?
+= Do not use him yet. He has up to a 1 in 2 risk. Find the variant first, or seek another donor.
+? A boy of 6 has anaemia, low blood pressure, potassium of 5.6 and slightly raised creatinine. His mother is the same. Which gene?
+= REN. Fludrocortisone and salt. No ACE inhibitor.
+## W
+- Do not accept “hypertension” as the cause in three generations.
+- Do not blame a stop variant in UMOD.
+- Do not biopsy one relative after another.
+## S
+Kidney Care UK. RaDaR register (UK Kidney Association). UK Gout Society.
+## R
+- [Olinger 2020: UMOD and MUC1](https://doi.org/10.1016/j.kint.2020.04.038)
+- [Bleyer 2025: review](https://doi.org/10.1053/j.ajkd.2025.05.015)
+- [Ayasreh 2018: Spanish families](https://doi.org/10.1053/j.ajkd.2018.03.019)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
