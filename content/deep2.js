@@ -5094,7 +5094,7 @@ Bumps (Best use of medicines in pregnancy), Epilepsy Society, OACS Charity, Nati
 - A result may affect health, identity and relatives.
 - Most couples have no single genetic cause.
 ## B
-About 1 in 7 couples have trouble conceiving. A male factor plays a part in about half. Azoospermia (azoospermia) is found in 1 in 100 men. Premature ovarian insufficiency affects at least 1 in 100 women under 40, and up to 3 in 100 in recent pooled data.
+About 1 in 7 couples have trouble conceiving. A male factor plays a part in about half. Azoospermia is found in 1 in 100 men. Premature ovarian insufficiency affects at least 1 in 100 women under 40, and up to 3 in 100 in recent pooled data.
 ## T
 ### Men
 | Level | Causes |
@@ -17584,7 +17584,7 @@ One look at the hands moves 5% to about 50%.
 ? Which cheap parental blood test should you do when bowed bones are seen?
 = Alkaline phosphatase.
 ? Which hand sign suggests Stüve-Wiedemann syndrome?
-= Fixed camptodactyly (camptodactyly).
+= Fixed camptodactyly.
 ? Why can a baby with a normal chest still die in Stüve-Wiedemann syndrome?
 = Failure of automatic control: temperature, swallowing and breathing.
 ? A tibia bent forwards and outwards suggests what?
@@ -28476,7 +28476,7 @@ ITGA2B makes αIIb. ITGB3 makes β3. If one is missing, neither reaches the surf
 | One “always on” variant, such as p.Arg995Trp in ITGA2B | Mild low count, macrothrombocytes; dominant |
 | Common ITGB3 variant p.Leu59Pro (HPA-1) | None in the person; mother and baby may be mismatched, causing thrombocytopenia in the newborn |
 ## H
-- Petechiae (petechiae) at birth or with crying.
+- Petechiae at birth or with crying.
 - Bruises as soon as the baby crawls. Has the family been through a safeguarding inquiry?
 - Epistaxis: length, hospital visits.
 - Gums when teeth come or fall out.
@@ -39938,25 +39938,26 @@ Changing Faces. SOFT UK (trisomy 13). Reach. DEBRA for skin fragility.
 
 @approach-short-fingers
 ## K
-- Name the short bone: palm bone (metacarpal), or first, middle or end finger bone (phalanx).
+- Name the short bone: metacarpal, or proximal, middle or distal phalanx.
 - Make a fist: a dimple instead of a knuckle means a short metacarpal.
 - Then ask: is the child also short? Any delay, hypocalcaemia or odd hair?
-- Short middle bone of the little finger, and a short broad thumb tip, are common normal variants.
+- A short middle phalanx of the little finger (type A3) and a short, broad distal phalanx of the thumb (type D) are common normal variants.
 - Short 4th and 5th metacarpals: check parathyroid hormone and calcium, and check chromosomes in a girl.
 - Type E with short stature and normal calcium: PTHLH.
 - Pear-shaped nose with sparse hair: TRPS1.
 - Hypertension from childhood with type E: PDE3A.
 ## B
-Brachydactyly means brachydactyly. Isolated types are mostly dominant with variable severity. Types A3 (little finger) and D (thumb) are common; the others are rare. The task in clinic is to separate a benign family hand from a skeletal, hormone or chromosome disorder.
+Brachydactyly means disproportionately short digits, from short phalanges, metacarpals or both. Isolated types are mostly dominant with variable severity. Types A3 (little finger) and D (thumb) are common; the others are rare. The task in clinic is to separate a benign family hand from a skeletal, hormone or chromosome disorder.
 ## T
 ### The Bell types
 | Type | What is short | Gene |
-| A1 | All middle bones | IHH |
-| A2 | Middle bone, index | BMPR1B, BMP2, GDF5 |
-| A3 | Middle bone, little finger | Common variant |
-| B | End bones and nails | ROR2, NOG |
-| C | Middle bones 2, 3, 5; ring finger spared | GDF5 |
-| D | End bone of thumb | HOXD13; common variant |
+| A1 | Middle phalanges of all fingers, and proximal phalanx of the thumb | IHH |
+| A2 | Middle phalanx of the index finger, triangular (delta phalanx); second toe | BMPR1B, BMP2, GDF5 |
+| A3 | Middle phalanx of the little finger | Common variant |
+| A4 | Middle phalanges of the index and little fingers | HOXD13 in one report |
+| B | Distal phalanges and nails of the fingers; thumb present but may be flat or split | ROR2, NOG |
+| C | Middle phalanges of 2, 3 and 5, with extra phalanges in 2 and 3; ring finger longest | GDF5 |
+| D | Distal phalanx of the thumb | HOXD13 in some; common variant |
 | E | Metacarpals | HOXD13, PTHLH |
 ### Why the genes make sense
 IHH and PTHLH set the pace at which cartilage turns into bone. BMP, GDF5 and NOG shape the joints. Too much braking or too little gives a short bone.
@@ -42588,7 +42589,7 @@ NBIA Disorders Association. BPAN families through Contact. Dystonia UK. Together
 - First sign: wandering eyes in the first weeks of a boy’s life, with hypotonia.
 - Too much PLP1 (duplication) and misfolded PLP1 (missense) are both worse than none at all (deletion).
 - MRI after 12 months shows myelin that never arrived, not myelin that was lost.
-- Stridor (stridor) at the start, or no head control at 12 months, predicts severe disease.
+- Stridor at the start, or no head control at 12 months, predicts severe disease.
 - Copy number testing must be part of the test.
 - Understanding is usually much better than speech or movement suggests.
 ## B

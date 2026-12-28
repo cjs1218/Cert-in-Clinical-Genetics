@@ -35,7 +35,7 @@ addContent('neuro', {
     ['What is her chance of carrying the expansion?', 1, ['1 in 2']],
     ['Give two reasons why her result matters now.', 2, ['Risk of a baby with the congenital form', 'Her own risks: anaesthetic, cardiac rhythm and delivery complications']],
     ['She has 300 repeats. Why is maternal transmission important?', 2, ['The congenital form is nearly always inherited from the mother', 'The repeat often expands further']],
-    ['Name two scan findings that suggest an affected fetus.', 2, ['Polyhydramnios (polyhydramnios)', 'Talipes or reduced movement']],
+    ['Name two scan findings that suggest an affected fetus.', 2, ['Polyhydramnios', 'Talipes or reduced movement']],
     ['Name two prenatal or reproductive options.', 2, ['CVS or amniocentesis with repeat testing', 'Preimplantation genetic testing in future']],
     ['What long-term monitoring does she need?', 2, ['Yearly ECG', 'Checks for cataract, diabetes, breathing or sleep disturbance (any one)']]], r: ['dm1'] }],
   cases: [{ id: 'case-hd', t: 'hd', title: 'A request before a wedding', steps: [
