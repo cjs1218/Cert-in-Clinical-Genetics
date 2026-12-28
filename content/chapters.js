@@ -5694,6 +5694,60 @@ D Trisomy 18, triploidy, mosaic trisomy 16, CMV, Silver-Russell, Temple, Corneli
 I Dopplers and CMV test. • Offer R401 and R22 if early, severe or with an anomaly. • R452 if the head is large for the body. • Placenta to pathology.
 G Array adds about 3 to 4% if isolated and 10% with malformations.
 W Fewer movements need same-day review. R21 is only for babies with every measurement under the 3rd centile and no sign or history of placental disease, or with other major anomalies.
+
+@approach-large-fetal-ventricles
+B Ventricles of 10 to 15 mm are mild and over 15 mm severe. A sign of blocked flow, poor brain growth or lost brain.
+H Boys lost on the mother’s side, relatedness, bleeding, low platelets in an earlier baby, infection, stroke in relatives.
+E Cavum, spine, skull shape, cerebellum, thumbs, eyes, folds, bowel and growth.
+D Spina bifida, aqueduct stenosis, L1CAM, corpus callosum anomaly, CMV, bleed, trisomy 21, dystroglycan disease.
+I CMV and toxoplasma tests. • R401 and R22. • MRI and R21 if severe or with other brain signs. • Platelet antibodies if bled.
+G Mild and isolated: about 8% have delay. Severe on both sides: about 4 in 10 survivors have severe disability.
+W Do not call it isolated before spine, cavum and infection have been checked. A fetal bleed is urgent.
+
+@approach-fetal-posterior-fossa
+B Large cisterna magna, Blake’s pouch cyst, small vermis and Dandy-Walker malformation can look alike.
+H Weeks at scan, relatedness, fast breathing or early death in siblings, kidney or eye disease, infection.
+E Vermis size and angle, ventricles, brainstem, digits, kidneys, heart and hands.
+D Trisomies 13 and 18, 6p25 loss, Joubert, dystroglycan disease, pontocerebellar hypoplasia, CASK, PHACE.
+I Repeat after 20 weeks, with MRI. • R22, and R21 for a major anomaly. • R84 after birth.
+G Isolated large cisterna magna or Blake’s pouch: over 95% develop normally. Dandy-Walker: nearly half have delay.
+W Do not counsel on an uncertain name. A large cisterna magna alone is a normal variant.
+
+@approach-fetal-heart-defects
+B About 8 in 1,000 babies. About 1 in 5 found before birth has a chromosome change.
+H Family heart defects, cleft or learning difficulty, diabetes, PKU, lupus, medicines, IVF, shared placenta.
+E Thymus, arch, thumbs, stomach side, kidneys, brain, growth and heart rhythm. Look at both parents.
+D 22q11.2 deletion, trisomy 21, 45,X, Kabuki, RASopathy, CHARGE, Holt-Oram, heterotaxy, tuberous sclerosis.
+I Specialist heart scan. • R401 and R22. • R21 with other major anomalies. • R137 after birth for complex defects.
+G Exome adds about 9% if isolated and 36% if not. Sibling risk is usually 2 to 3%.
+W Low calcium with a heart defect suggests 22q11.2 deletion. Duct-dependent defects need prostaglandin.
+
+@approach-bright-fetal-bowel
+B Bowel as bright as bone, in about 1 in 100 scans. Most babies are well.
+H Bleeding, cystic fibrosis or male infertility in relatives, ancestry, infection, smoking, screening result.
+E Loop width, gallbladder, calcium, growth, artery flow, brain and heart.
+D Swallowed blood, cystic fibrosis, CMV, trisomy 21, placental failure, bowel blockage or tear.
+I CFTR tests in both parents (R185). • CMV serology. • Growth scans. • R401 and R22 if other signs or raised chance.
+G Pooled: chromosome change 3.3%, cystic fibrosis 2.2%, infection 2.2%. One carrier parent leaves a real chance.
+W Wide loops need a surgical plan. CMV before 14 weeks needs same-week referral.
+
+@approach-bright-fetal-kidneys
+B Kidneys brighter than the liver after 17 weeks. Fluid volume is the best guide to outlook.
+H Family cysts, dialysis, young diabetes, gout, womb differences, relatedness, medicines.
+E Fluid, kidney size, cysts, bladder, digits, brain, heart, growth. Scan both parents.
+D HNF1B or 17q12 deletion, PKHD1, PKD1, Bardet-Biedl, Meckel, Beckwith-Wiedemann, CMV, normal variant.
+I R401 and R22. • R21 if large and bright with a normal bladder. • R49 if overgrown. • R193 after birth by criteria.
+G Isolated with normal fluid: nearly all survive. With low fluid: few do.
+W A normal 20-week scan does not exclude recessive polycystic kidney disease.
+
+@approach-blocked-fetal-bladder
+B Bladder of 7 mm or more at 11 to 14 weeks, or large and not emptying later. Blocked outlet or weak muscle.
+H Weeks, sex, screening result, family bladder or bowel disease, relatedness, diabetes.
+E Bladder length, keyhole, wall, kidneys, fluid, anus, spine, heart and hands.
+D Posterior valves, urethral atresia, trisomy 18, cloaca, prune belly, ACTG2 disease, Ochoa syndrome.
+I Repeat scan. • R401 and R22 before any treatment. • R21 if several anomalies.
+G About a third have a wider condition. Mild early cases with normal chromosomes often clear.
+W Shunts may help lungs, but often not kidneys. A newborn boy with a poor stream needs urgent urology.
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [id, ...rows] = x.trim().split('\n').filter(Boolean), b = BOOK.find(e => e.id === id.slice(1));
   if (!b) throw Error('No reference entry ' + id);

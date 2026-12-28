@@ -51339,4 +51339,814 @@ Tommy’s. Child Growth Foundation. Bliss. Action on Pre-eclampsia.
 - [Sapantzoglou 2026: array yield](https://doi.org/10.1002/pd.70022)
 - [Pauta 2023: sequencing, isolated](https://doi.org/10.1002/pd.6339)
 - [Mone 2023: sequencing by group](https://doi.org/10.1016/j.ajog.2022.09.045)
+
+@approach-large-fetal-ventricles
+## K
+- Ventriculomegaly: the back part of the side ventricle measures 10 mm or more.
+- Mild is 10 to 15 mm. Severe is over 15 mm.
+- It is a sign. Ask: is it isolated, and does it change?
+- Isolated and mild: about 92 in 100 children develop normally.
+- Severe: the chance of disability is much higher, and a genetic cause is common.
+- Offer rapid test and array, infection tests and an expert brain scan. MRI helps when the picture is unclear.
+- R21: persistent width over 11 mm on two scans counts as an anomaly, but not as a major brain anomaly on its own.
+## B
+The NHS 20-week scan refers at 10.0 mm or more. It affects about 1 in 100 fetuses at the mild end, and far fewer when severe. Fluid spaces are large for three reasons: blocked flow, brain that has not grown, or brain that has been lost. Boys have slightly larger ventricles than girls. One-sided mild enlargement is often normal variation.
+## T
+### Causes
+| Group | Examples |
+| Blocked flow | Aqueduct stenosis, spina bifida, Dandy-Walker, cyst, tumour |
+| Bleed or stroke | Platelet antibodies, COL4A1, COL4A2, clotting disease, twin loss |
+| Infection | CMV, toxoplasma, Zika |
+| Chromosome | Trisomy 21, other trisomies, copy number change |
+| Brain formation | Absent corpus callosum, smooth brain, holoprosencephaly |
+| Single gene | L1CAM, dystroglycan genes, CCDC88C, MPDZ, tubulins, PIK3CA group |
+### Genes with a clue
+| Gene | Clue |
+| L1CAM | Boy, thumbs held in |
+| POMT1, POMGNT1, CRPPA | Eyes small, brainstem kinked, high CK later |
+| COL4A1 | Old bleed, cataract |
+| FKTN and others | Cobblestone brain surface |
+| MPDZ, CCDC88C | Isolated, siblings |
+| AP1S2 | Boy, calcium in brain |
+## H
+- Previous affected baby. Boys lost or disabled on the mother’s side.
+- Related parents.
+- Bleeding, injury, a sick baby with bruising or low platelets in the past.
+- Flu-like illness, young children at home, cats, raw meat, travel.
+- Stroke, small vessel disease, cataract or blood in urine in relatives (COL4A1).
+- Folic acid, diabetes, valproate (spina bifida).
+- Loss of a co-twin.
+## E
+### On the scan
+| Look for | Suggests |
+| Skull shape, back of brain, spine | Spina bifida |
+| Cavum present? | If absent: corpus callosum or forebrain problem |
+| Thumbs | L1CAM |
+| Eyes, brainstem | Dystroglycan disease |
+| Bright rim, clot, cyst | Bleed |
+| Bright spots, bowel, small baby | CMV, toxoplasma |
+| Folds for the week | Cortical malformation |
+| Head size | Large: pressure; small: loss |
+### Parents
+Head size, spine, learning, eyes.
+## I
+| Step | Test |
+| All | Expert brain scan; CMV and toxoplasma tests |
+| Offer | R401 and R22 |
+| Severe, or other brain signs | MRI; R21 |
+| Bleed | Platelet antibodies in both parents |
+| Boy with thumbs in | L1CAM through R21 or R86 |
+| Mild and isolated | Rescan in 2 to 4 weeks |
+| After birth | R86 for unexplained hydrocephalus; R87 for malformation |
+### R21 wording
+Major brain anomalies qualify, except neural tube defects. Any corpus callosum anomaly qualifies, alone or not. Mild ventricle enlargement only counts when over 11 mm on two or more scans, and then only together with other findings. Related parents or a repeat of the same anomaly can open the test too.
+## V
+| Picture | Think of |
+| Boy, 25 mm, thumbs across palms | L1CAM |
+| 12 mm one side, all else normal | Likely good outcome |
+| Lemon-shaped skull, small cerebellum | Spina bifida |
+| 16 mm, kinked brainstem, small eyes | Walker-Warburg type |
+| Large ventricles with clot, healthy sibling bruised at birth | Platelet antibodies |
+| 13 mm, bright bowel, small baby | CMV |
+| 14 mm, no cavum | Corpus callosum problem |
+| One large ventricle and half brain | Hemimegalencephaly |
+## X
+### Sum 1: mild and isolated
+In pooled studies of 699 children, 7.9% had delay. The authors note that this is close to the general rate. In 7.4%, something was found after birth that scans had missed.
+### Sum 2: severe and isolated, both sides
+Of 110 pregnancies that continued, about 88% survived. Among survivors: about 42% had no disability, 19% mild or moderate, and 40% severe. So for every 100, about 37 survive without known disability.
+### Sum 3: genetic yield
+| Test | Finding |
+| Chromosomes, isolated | 3% |
+| Chromosomes, not isolated | 13% |
+| Exome in severe, after normal array | 45% overall |
+| Exome in severe and isolated | 35% |
+### Sum 4: L1CAM without a test
+A boy with aqueduct stenosis and no family history: perhaps 5% have an L1CAM variant (example figure). Two affected brothers: much higher. If the mother is a carrier, each son has a 1 in 2 chance.
+## D
+- Normal variant, mostly one side, 10 to 12 mm.
+- Angle or level of measurement wrong.
+- Holoprosencephaly: single central space.
+- Hydranencephaly: brain replaced by fluid.
+- Choroid plexus cyst: inside the plexus, harmless when alone.
+- Large normal spaces outside the brain.
+## N
+Many mild cases return to normal before birth. Growth of the ventricles over weeks is a worse sign than size alone. Late bleeding can appear after a normal 20-week scan. Survivors of severe disease may need a shunt, with seizures, vision and movement problems. Infection has its own course, with hearing loss in CMV.
+## M
+- Joint clinic: fetal medicine, genetics and paediatric neurology or neurosurgery.
+- Rescan every 2 to 4 weeks. MRI at 28 to 32 weeks shows the folds best.
+- Platelet antibodies: urgent haematology. Treatment protects the next baby.
+- CMV: hearing plan, and discuss medicine with a specialist team.
+- Birth: vaginal unless the head is very large.
+- Surgery in the womb for hydrocephalus remains research. In a review of 131 shunts, a third failed.
+- After birth: head scan, head growth chart, eyes, hearing, development to at least age 2.
+## G
+- Give the number, the reason and the next date.
+- Mild and isolated: “Most children do well. We cannot promise.”
+- Severe: describe a wide range, and avoid false precision.
+- Tell parents that MRI may bring new questions.
+- Late findings bring hard choices. Allow repeated visits, and offer support whichever way they go.
+## P
+- Recurrence: isolated and unexplained, about 2 to 5%; higher for boys after an affected boy.
+- L1CAM: carrier tests, CVS or embryo testing.
+- Recessive genes: 25%.
+- Platelet antibodies: high recurrence without treatment, so refer before the next pregnancy.
+- Scan at 16, 20, 24 and 28 to 32 weeks.
+## Q
+? What width counts as mild?
+= 10 to 15 mm.
+? What does a missing cavum suggest?
+= A corpus callosum or forebrain malformation.
+? Which gene fits a boy with severe disease and adducted thumbs?
+= L1CAM.
+? When does mild enlargement count for R21?
+= Over 11 mm on two or more scans, along with other anomalies.
+? What blood test follows a fetal brain bleed?
+= Platelet antibody testing in both parents.
+## W
+- Fetal bleed: same-day haematology and fetal medicine.
+- Do not call it isolated until spine, cavum, eyes and infection tests have been checked.
+- Fast growth of the ventricles: early review.
+## S
+Antenatal Results and Choices. Shine. Harry’s HAT. CMV Action.
+## R
+- [Pagani 2014: mild and isolated](https://doi.org/10.1002/uog.13364)
+- [Carta 2018: severe and isolated](https://doi.org/10.1002/uog.19038)
+- [Mustafa 2023: exome in severe disease](https://doi.org/10.1016/j.ajogmf.2023.101048)
+- [NHS handbook: 20-week scan](https://www.gov.uk/government/publications/fetal-anomaly-screening-programme-handbook/20-week-screening-scan)
+
+
+@approach-fetal-posterior-fossa
+## K
+- The posterior fossa holds the cerebellum, vermis and brainstem.
+- Four diagnoses matter most: large cisterna magna, Blake’s pouch cyst, vermian hypoplasia and Dandy-Walker malformation.
+- Isolated large cisterna magna or Blake’s pouch cyst: usually good outcome.
+- Dandy-Walker and vermian hypoplasia: genetic causes and delay are far more common.
+- Do not judge the vermis before about 20 weeks. It grows from top to bottom and may look open.
+- MRI is worthwhile, because names given on ultrasound often change.
+- A small, normal-shaped cerebellum suggests a different list, including pontocerebellar hypoplasia.
+## B
+The vermis joins the two halves of the cerebellum. It covers the fourth ventricle by about 18 to 20 weeks. If it is small, or rotated upward by a cyst, the fourth ventricle opens into the space behind. Dandy-Walker occurs in about 1 in 10,000 to 30,000 births.
+## T
+### Four look-alikes
+| Name | Vermis | Clue |
+| Large cisterna magna | Normal | Space over 10 mm |
+| Blake’s pouch cyst | Normal, turned a little | Often resolves |
+| Vermian hypoplasia | Small | Fossa normal size |
+| Dandy-Walker | Small and turned up | Fossa large, roof raised |
+### Genes and chromosomes
+| Group | Examples |
+| Chromosome | Trisomies 13, 18, 9; 6p25 (FOXC1); 3q24 (ZIC1, ZIC4); 13q |
+| Joubert | Many cilia genes; molar tooth sign |
+| Dystroglycan | POMT1, CRPPA |
+| Syndromes | Rubinstein-Taybi, Kabuki, CHARGE, Ritscher-Schinzel |
+| X-linked | OPHN1, CASK (small cerebellum in girls) |
+| Pontocerebellar hypoplasia | TSEN54 and others |
+| Skin link | Large dark moles; face haemangioma (PHACE) |
+## H
+- Weeks at the scan. Earlier than 20? Repeat before counselling.
+- Related parents; babies who breathed fast or died early (Joubert).
+- Kidney or eye disease in relatives.
+- Warfarin, alcohol, isotretinoin.
+- CMV, bleeding, twin loss, early birth.
+- Diabetes.
+- Learning disability in male relatives (OPHN1).
+## E
+### On the scan
+| Look for | Suggests |
+| Angle between vermis and brainstem | Small: Blake’s pouch; wide: Dandy-Walker |
+| Fold and point of the vermis | Normal formation |
+| Molar tooth shape on MRI | Joubert |
+| Ventricles | Hydrocephalus |
+| Extra digits, bright kidneys | Cilia disease |
+| Heart, cleft, hands | Trisomy, syndrome |
+| Bent brainstem | Dystroglycan disease |
+| One side small | Bleed or lost blood supply |
+### Baby
+Breathing pattern, eye movements, tone, skin, digits.
+## I
+| Situation | Test |
+| All but a truly isolated large cisterna magna | Offer R401 and R22 |
+| Dandy-Walker or small vermis | Fetal MRI, heart scan, R22, R21 |
+| Other anomalies | R21 |
+| Small cerebellum | CMV test, bleed work-up, R21 |
+| After birth | MRI, then R84 |
+### R21
+Major brain anomalies are named in the criteria. Agree with the team that the finding is major. A large cisterna magna is a normal variant and does not count.
+### NHS scan rule
+The 20-week scan handbook lists a dilated cisterna magna as a normal variant which needs no referral on its own.
+## V
+| Picture | Think of |
+| 12 mm space, normal vermis | Normal variant |
+| Vermis turned slightly, gone by 28 weeks | Blake’s pouch |
+| Raised roof, wide angle, ventricles large | Dandy-Walker |
+| Molar tooth, extra finger, bright kidneys | Joubert or related |
+| Dandy-Walker, eye front chamber defect | 6p25, FOXC1 |
+| Small cerebellum, both sides, brother died | Pontocerebellar hypoplasia |
+| Girl, small cerebellum and pons, small head | CASK |
+| Newborn, face haemangioma, one-sided cerebellum | PHACE |
+## X
+### Sum 1: isolated findings, pooled
+| Finding | Abnormal development |
+| Large cisterna magna | 4.9% |
+| Blake’s pouch cyst | 2.0% |
+| Vermian hypoplasia | 23.6% |
+| Dandy-Walker | 45.5% |
+These come from 676 fetuses. The last two have wide uncertainty.
+### Sum 2: genetic findings when isolated
+| Finding | Array | Sequencing |
+| Large cisterna magna | None | None |
+| Blake’s pouch cyst | 2.9% | None |
+| Vermian hypoplasia | 15.4% | 17.2% |
+| Dandy-Walker | 15.4% | 16.5% |
+### Sum 3: Dandy-Walker with other anomalies
+Exome found a cause in 32 of 91 people (35%). Gene panels for brain malformation would have found only a quarter to a half of these.
+### Sum 4: how often is the label wrong?
+In an older review, 28% of Dandy-Walker diagnoses made before birth were not confirmed after it. So 100 labelled fetuses include about 28 with something else, often milder.
+## D
+- Arachnoid cyst: presses on a normal cerebellum.
+- Normal open vermis before 20 weeks.
+- Chiari 2 with spina bifida: space is lost, not large.
+- Tilted scan plane.
+- Vermian cyst: rare, with good outcome in 16 reported cases.
+## N
+Blake’s pouch cysts resolved before birth in about 43%. Dandy-Walker: many need a shunt in infancy. Learning ranges from normal to severe disability. It depends mainly on the vermis, other brain changes and the genetic cause. Joubert syndrome needs lifelong kidney, liver and eye checks.
+## M
+- MRI at 24 to 32 weeks, read by a specialist.
+- Rescan every 4 weeks for ventricles and growth.
+- Birth where a neonatal unit and imaging are available. Mode of birth depends on head size.
+- After birth: MRI, head growth, breathing watch, eye and hearing tests.
+- Joubert: kidney ultrasound, liver tests, retina, scoliosis.
+- Early physiotherapy and speech support.
+- Balance and eye movement problems can be mild, so tell the health visitor and later the school.
+## G
+- Use the exact name. “Dandy-Walker variant” is out of date and causes confusion.
+- Say how sure you are. A name on a scan can change.
+- Parents search online for “Dandy-Walker” and see the worst cases. Prepare them.
+- Isolated large cisterna magna: reassure clearly, once.
+- For Dandy-Walker, explain that three things shape the outlook: how much vermis is present, whether other brain areas are normal, and what the genetic tests show. Give each result as it arrives.
+- If the family chooses to end the pregnancy, offer a post-mortem with expert brain review and stored DNA. It often changes the name of the condition and the recurrence advice.
+## P
+- Isolated with normal array and exome: about 1 to 5%.
+- Joubert and other recessive disease: 25%.
+- Trisomy or new copy change: 1% or less.
+- Next pregnancy: detailed brain scan at 20 to 22 weeks, with MRI if needed. Known gene: CVS.
+## Q
+? Which two findings usually have a good outcome?
+= Isolated large cisterna magna and Blake’s pouch cyst.
+? Why repeat a scan done at 17 weeks?
+= The vermis may not have covered the fourth ventricle yet.
+? What is the molar tooth sign?
+= The brainstem shape seen in Joubert syndrome.
+? Which chromosome region fits Dandy-Walker with eye defects?
+= 6p25, which holds FOXC1.
+? Is a large cisterna magna a reason for referral at the 20-week scan?
+= No, not on its own.
+## W
+- Pauses or bursts of fast breathing in a newborn: think of Joubert.
+- Fast head growth: hydrocephalus.
+- Do not counsel on an uncertain name. Get MRI first.
+## S
+Antenatal Results and Choices. Ciliopathy Alliance. Unique.
+## R
+- [Parisi 2025: isolated findings](https://doi.org/10.1002/uog.29309)
+- [Araji 2026: exome in Dandy-Walker](https://doi.org/10.1111/cge.70155)
+- [Whitehead 2022: imaging definition](https://doi.org/10.3174/ajnr.A7659)
+- [D’Antonio 2016: accuracy](https://doi.org/10.1002/uog.14900)
+
+
+@approach-fetal-heart-defects
+## K
+- About 8 in 1,000 babies have a heart defect. It is the most common major malformation.
+- Chromosome changes explain about 1 in 5 found before birth.
+- Offer rapid test and array for all but the smallest isolated defects.
+- 22q11.2 deletion: think of it with outlet defects. An array finds it.
+- Exome adds about 9% when isolated and 36% when other anomalies are present. Kabuki syndrome is the most common answer.
+- R21 needs more than an isolated heart defect, as a rule.
+- After birth, R137 is for complex defects and named outlet defects, not simple holes.
+## B
+The heart forms between 3 and 8 weeks. Many genes shape it, and many also build brain, face and kidneys. So a heart defect can be the first sign of a syndrome, before others can be seen. The NHS 20-week scan looks at the position of the heart, four chambers, both outlets, and the three-vessel and trachea view.
+## T
+### Defect and clue
+| Defect | Think of |
+| Atrioventricular septal defect | Trisomy 21, CHARGE, cilia disease |
+| Tetralogy, truncus, interrupted arch | 22q11.2 deletion |
+| Coarctation, small left heart | 45,X, Kabuki, 11q loss |
+| Pulmonary stenosis, thick muscle | RASopathy |
+| Branch pulmonary stenosis | Alagille, Williams |
+| Supravalvar aortic stenosis | Williams, ELN |
+| Wrong-sided organs | ZIC3, DNAH5, NODAL group |
+| Holes with thumb defects | Holt-Oram (TBX5) |
+| Rhabdomyoma | Tuberous sclerosis |
+| Transposition alone | Rarely syndromic |
+### Not genetic
+Diabetes, high maternal phenylalanine, rubella, lithium, valproate, isotretinoin, alcohol.
+## H
+- Heart defects, sudden death, cleft, learning difficulty in relatives.
+- Parents’ own heart: a scar, a murmur, a “hole that closed”.
+- Mother: diabetes control early on, PKU, lupus, epilepsy medicine.
+- NIPT or combined test result, nuchal size.
+- Related parents. Previous losses.
+- IVF, twins with one placenta.
+## E
+### On the scan
+| Look for | Suggests |
+| Thymus small or absent | 22q11.2 deletion |
+| Right-sided arch | 22q11.2 deletion |
+| Nuchal fluid, chest fluid | 45,X, RASopathy |
+| Forearms, thumbs | Holt-Oram, VACTERL |
+| Stomach on the wrong side | Heterotaxy |
+| Kidneys, spine, gullet | VACTERL |
+| Brain, cleft, eyes | CHARGE, trisomy 13 |
+| Growth | Trisomy 18, copy number change |
+| Rhythm | Block: anti-Ro |
+### Parents
+Face, height, palate, hands, eyes for front ring (posterior embryotoxon), heart.
+## I
+| Step | Test |
+| All | Specialist fetal heart scan |
+| Offer | R401 and R22 |
+| Other major anomaly | R21 |
+| Isolated, related parents or repeat | Ask about R21 |
+| Heart tumours | Tuberous sclerosis genes, MRI brain |
+| Slow heart | Anti-Ro and anti-La |
+| After birth, complex | R137, agreed by genetics |
+| After birth, syndromic | R27 |
+Simple holes: in 568 isolated ventricular septal defects, the array found a problem in 1.4%. This was no higher than with a normal scan.
+### R137 in brief
+Complex defects in a baby having surgery, where a syndrome would change decisions. Also tetralogy, interrupted arch or truncus, or other complex disease with cleft palate or a calcium problem.
+## V
+| Picture | Think of |
+| Interrupted arch, no thymus | 22q11.2 deletion |
+| Balanced AV septal defect | Trisomy 21 |
+| Small left heart, girl, neck fluid | 45,X |
+| Small left heart, normal array, small kidneys | Kabuki |
+| Pulmonary stenosis, thick muscle, chest fluid | RASopathy |
+| Left isomerism, slow heart | Heterotaxy |
+| Several bright heart masses | Tuberous sclerosis |
+| ASD, short thumb, father’s odd thumb | Holt-Oram |
+## X
+### Sum 1: what tests add
+Take 100 fetuses. About 23 have a chromosome change, mostly aneuploidy. Of 77 left, exome finds a cause in about 17%: 13. So 64 have no answer. The figures come from two different reviews, so treat them as a guide.
+### Sum 2: isolated or not?
+| Group | Array beyond karyotype and 22q | Exome after array |
+| Isolated | 3.4% | 9.3% |
+| With other anomalies | 9.3% | 35.9% |
+### Sum 3: sibling risk
+Usual figure: 2 to 3% after one child, near 10% after two. Risk depends on type. In Danish data, close relatives of someone with heterotaxy had 79 times the population risk, but the starting rate is tiny (about 1 in 10,000), so the actual risk is about 1%.
+### Sum 4: parent affected
+Mother affected: about 3 to 7%, and higher for left outlet defects. Father: about 2 to 3%. If 22q11.2 deletion: 50%.
+## D
+- Normal variation: small muscular hole that closes before birth.
+- Bright spot in the heart: a normal variant.
+- Smaller left side in late pregnancy that may or may not become coarctation.
+- Heart pushed over by a hernia or lung cyst.
+- Cardiomyopathy or strong flow from anaemia or a tumour.
+## N
+Most children with heart defects now reach adulthood. Outlook depends on the defect, the number of working chambers and any syndrome. Single-chamber circulation needs three operations. Learning and attention problems are more common after complex surgery, even with normal genes. Adults need lifelong checks.
+## M
+- Meet the heart team, nurse specialist and surgeon before birth.
+- Birth near the heart centre for duct-dependent defects. Prostaglandin should be ready.
+- 22q11.2 deletion: check calcium and use irradiated, CMV-safe blood until immune tests are back.
+- Heart block: joint care, and discuss treatment for anti-Ro.
+- Neonatal genetics review even if tests are normal, as signs emerge later.
+- Dental care and advice on infection risk.
+## G
+- Separate two questions: “Can the heart be treated?” and “Is there a wider condition?”
+- A syndrome changes learning, immunity and surgical risk. That is why testing matters.
+- Relatives: parents and siblings of a child with a left outlet defect may benefit from a heart scan.
+- Uncertain variants are common in heart genes. Agree beforehand what will be told.
+- Many adults with repaired defects never had genetic tests. Offer review before they plan a family.
+- Draw the heart, or use the charity diagrams. Parents remember a picture better than a list of terms.
+## P
+- Next pregnancy: fetal heart scan at 18 to 22 weeks, and earlier in expert centres.
+- Folic acid, good glucose control, and low phenylalanine before conception.
+- Known variant: CVS or embryo testing.
+- Affected women: heart review before pregnancy.
+## Q
+? Which defects suggest 22q11.2 deletion?
+= Interrupted arch, truncus, tetralogy and absent thymus.
+? Which single-gene syndrome is found most often by fetal exome in heart defects?
+= Kabuki syndrome.
+? Does an isolated small hole need an array?
+= The yield is close to the background rate, so it is not a strong reason.
+? What do several heart rhabdomyomas suggest?
+= Tuberous sclerosis.
+? What is the usual sibling risk after one affected child?
+= About 2 to 3%.
+## W
+- Grey, breathless or poor pulses in the first weeks: duct-dependent disease. Give prostaglandin and call.
+- Low calcium fits in a newborn with a heart defect: 22q11.2 deletion.
+- No live vaccines in 22q11.2 deletion before immune tests.
+## S
+Children’s Heart Federation. Little Hearts Matter. Max Appeal. Antenatal Results and Choices.
+## R
+- [Reilly 2024: exome in fetal heart defects](https://doi.org/10.1002/pd.6581)
+- [Mone 2021: UK CODE study](https://doi.org/10.1002/uog.22072)
+- [Maya 2020: array for septal defects](https://doi.org/10.1111/aogs.13708)
+- [Øyen 2009: family risk](https://doi.org/10.1161/CIRCULATIONAHA.109.857987)
+
+@approach-bright-fetal-bowel
+## K
+- Echogenic bowel means bowel as bright as nearby bone.
+- It is found in about 1 in 100 scans. Most babies are well.
+- Four things to check: trisomy 21 chance, cystic fibrosis, CMV and growth.
+- Test both parents for cystic fibrosis variants. R185 covers this.
+- Swallowed blood after bleeding is a common, harmless cause.
+- Widened loops matter more. They suggest blockage and raise the cystic fibrosis chance.
+- Growth scans are needed, as small size and stillbirth are more common.
+## B
+The scan sign is partly in the eye of the viewer. High machine gain can make any bowel look bright, so compare it with bone on low gain. Thick meconium, poor blood flow, infection or swallowed blood can each cause it. The NHS 20-week scan reports it and refers for further assessment.
+## T
+### Causes
+| Cause | Why bright |
+| Normal variant | No reason found |
+| Swallowed blood | Blood in fluid |
+| Cystic fibrosis | Thick, sticky meconium |
+| CMV, toxoplasma | Inflamed bowel |
+| Trisomy 21 | Slow bowel movement |
+| Failing placenta | Low blood flow |
+| Blockage or tear | Stuck meconium, calcium |
+| Haemoglobin Barts | Anaemia |
+### CFTR in brief
+Recessive. About 1 in 25 people of northern European ancestry carries a variant. The most common is F508del. A standard panel finds about 85 to 90% of carriers in that group, and fewer in others.
+## H
+- Vaginal bleeding, even weeks ago. Recent amniocentesis?
+- Cystic fibrosis, bronchiectasis, male infertility or salt loss in relatives.
+- Ancestry of both parents, as test accuracy changes.
+- Related parents.
+- Illness, rash, work with toddlers.
+- Screening result for trisomy 21.
+- Smoking, blood pressure, previous small baby.
+## E
+### On the scan
+| Look for | Suggests |
+| Bowel loops 15 mm or wider | Blockage, cystic fibrosis |
+| Gallbladder not seen | Cystic fibrosis, or biliary problem |
+| Bright spots with shadow | Bowel tear (meconium peritonitis) |
+| Heart, nuchal fold, short bones | Trisomy 21 |
+| Large ventricles, bright brain spots, liver | CMV |
+| Small baby, poor flow | Placenta |
+| Fluid with specks | Old bleed |
+| Fast brain artery flow | Anaemia |
+### Parents
+Ask about chest and sinus disease, and about absent vas deferens.
+## I
+| Step | Test |
+| Both parents | CFTR variants, R185 |
+| Mother | CMV (and toxoplasma) antibodies; compare with stored booking blood |
+| Discuss | Trisomy 21: use the earlier screening result; R401 if chance is raised or other signs |
+| Other anomaly | R401, R22 |
+| Growth | Scans every 3 to 4 weeks with Doppler |
+| Both parents carriers | Offer CVS or amniocentesis for the known variants |
+| One parent carrier | Discuss the remaining chance; more CFTR testing |
+| After birth | Newborn blood spot; sweat test if doubt |
+Isolated bright bowel is a minor marker. It does not qualify for R21.
+### NHS rule on trisomy
+The chance from first-trimester screening should not be recalculated at the 20-week scan. Refer for assessment instead.
+## V
+| Picture | Think of |
+| Bleed at 14 weeks, bright bowel at 20 | Swallowed blood |
+| Bright, wide loops, no gallbladder | Cystic fibrosis |
+| Bright bowel, large ventricles, small baby | CMV |
+| Bright bowel, AV septal defect | Trisomy 21 |
+| Bright bowel, spots of calcium, belly fluid | Bowel tear |
+| Bright bowel, poor artery flow at 24 weeks | Placental failure |
+| Normal tests, sign gone at 28 weeks | Normal variant |
+## X
+### Sum 1: pooled outcomes
+In 12,971 fetuses with isolated bright bowel: chromosome change 3.3%, cystic fibrosis 2.2%, infection 2.2%, and loss before birth 3.2%. So roughly 9 in 10 have none of these.
+### Sum 2: both parents tested and negative
+Start with 2% for cystic fibrosis (1 in 50). The panel finds 90% of variants. An affected baby would have two missed variants: 0.1 × 0.1 = 0.01. Affected and both negative: 0.02 × 0.01 = 0.0002. Unaffected and both negative: about 0.98 × 0.93 = 0.91. New risk: about 1 in 4,500.
+### Sum 3: one parent carries a variant
+Prior 2%. If affected, the chance that exactly one parent is positive is 2 × 0.9 × 0.1 = 0.18. If unaffected, the chance that exactly one is a carrier found on the test is about 0.07. Joint: 0.02 × 0.18 = 0.0036 and 0.98 × 0.07 = 0.069. Risk: 0.0036 ÷ 0.0726 = 5%, or 1 in 20. So more testing is needed, not reassurance.
+### Sum 4: trisomy 21
+Isolated bright bowel does not greatly change the chance. If a woman’s chance was 1 in 2,000, a rise of about 1.5 to 2 times makes it about 1 in 1,000 to 1,300. It remains under 1 in 150.
+## D
+- Machine setting too high.
+- Normal bright bowel in the third trimester.
+- Bright mass from a tumour or bleed near the adrenal gland.
+- Stones in the gallbladder.
+- Calcium in the liver.
+## N
+In most, the brightness fades. Isolated cases with normal tests, growth and Doppler do well. Cystic fibrosis found early is treated early, and modern medicines have changed its outlook for eligible people. CMV outcome depends on timing: harm mostly follows infection in the first trimester.
+## M
+- One visit, one plan: tests today, results date, growth scans booked.
+- Aspirin only if other risk factors for placental disease are present.
+- CMV in early pregnancy: urgent specialist advice on valaciclovir. It lowered passage to the baby in one trial, from 30% to 11%.
+- Wide loops: meet the surgeon, and plan birth in a surgical centre.
+- Alert the newborn team: watch for passing meconium within 24 to 48 hours.
+- Cystic fibrosis confirmed: meet the specialist team before birth.
+## G
+- “This is a clue, not a diagnosis. Most babies with it are well.”
+- Explain why both parents are tested, and that results may matter for brothers and sisters.
+- Non-paternity can surface. See each parent alone at some point.
+- Avoid the word “marker” without explaining it.
+- A carrier result: healthy, but offer relatives testing.
+- If everything is normal, say so plainly and close the matter, apart from the growth scans.
+## P
+- Next pregnancy: no raised chance if unexplained.
+- Both parents carriers: 25%. Offer CVS, NIPD in selected centres, or embryo testing.
+- CMV: avoid saliva and urine of toddlers, and wash hands.
+## Q
+? Which NHS code covers cystic fibrosis tests for the parents?
+= R185.
+? What finding raises the chance of cystic fibrosis further?
+= Wide bowel loops, or a gallbladder that cannot be seen.
+? What does one carrier parent mean?
+= A real remaining chance, about 1 in 20 in the worked example. Test further.
+? What harmless cause should you ask about?
+= Vaginal bleeding with swallowed blood.
+? Why are growth scans offered?
+= Placental failure and loss are more common.
+## W
+- No meconium by 48 hours, green vomit or swollen belly: surgical emergency.
+- CMV found before 14 weeks: same-week referral.
+- Reduced movements: same-day review.
+## S
+Cystic Fibrosis Trust. CMV Action. Antenatal Results and Choices.
+## R
+- [D’Amico 2021: outcome](https://doi.org/10.1002/pd.5638)
+- [SMFM 2021: soft markers (US)](https://doi.org/10.1016/j.ajog.2021.06.079)
+- [Agathokleous 2013: markers and trisomy 21](https://doi.org/10.1002/uog.12364)
+- [Leruez-Ville 2020: CMV in pregnancy](https://doi.org/10.1016/j.ajog.2020.02.018)
+- [NHS handbook: 20-week scan](https://www.gov.uk/government/publications/fetal-anomaly-screening-programme-handbook/20-week-screening-scan)
+
+
+@approach-bright-fetal-kidneys
+## K
+- Kidneys brighter than the liver are abnormal after about 17 weeks.
+- Amniotic fluid is the best guide to outlook. Normal fluid: most do well. Little fluid: most do not survive.
+- HNF1B change, often as a 17q12 deletion, is the most common genetic cause. An array finds the deletion.
+- Large, bright and no fluid: think of recessive polycystic kidney disease.
+- Scan both parents’ kidneys on the same day.
+- Large echogenic kidneys with a normal bladder are named in the R21 criteria.
+- Extra fingers or a brain defect: Meckel or Bardet-Biedl.
+## B
+Bright kidneys result from many tiny cysts, poor formation, or salt and protein in the tubules. The sign varies from a passing normal finding to lethal disease. A UK series followed 316 fetuses. Nearly all had both sides affected, and 15% had an abnormal karyotype. Other anomalies decided the outcome more than brightness did.
+## T
+### Causes by size
+| Kidneys | Think of |
+| Very large | PKHD1, Meckel, Beckwith-Wiedemann, Perlman |
+| Large to normal | HNF1B, PKD1, PKD2, Bardet-Biedl |
+| Normal | HNF1B, normal variant, CMV |
+| Small | Dysplasia, late blockage, PAX2 |
+### Genes and clues
+| Gene | Clue |
+| HNF1B (17q12) | Family diabetes, gout, low magnesium, womb differences |
+| PKHD1 | No fluid later, parents’ kidneys normal |
+| PKD1, PKD2 | Parent with cysts; may be new or two hits |
+| TMEM67, CC2D2A | Brain sac, extra digits |
+| BBS genes | Extra digits, normal fluid |
+| GPC3, 11p15, DIS3L2 | Overgrowth |
+| ACE, AGT, REN | No fluid, wide skull gap |
+| CPT2, ETFA | Metabolic; baby very ill after birth |
+## H
+- Kidney cysts, dialysis, stroke under 60 or brain aneurysm in the family.
+- Diabetes diagnosed young without obesity, gout, one kidney (HNF1B).
+- Womb or vaginal differences.
+- Learning problems, autism or seizures with kidney disease (17q12 deletion).
+- Related parents. Baby deaths from breathing trouble.
+- ACE inhibitors or anti-inflammatory medicines.
+- Polyhydramnios and large babies.
+## E
+### On the scan
+| Look for | Meaning |
+| Fluid volume, now and trend | Best guide |
+| Kidney length | Large or small |
+| Cortex and medulla distinct? | If lost, more serious |
+| Cysts: size and site | HNF1B, PKD |
+| Bladder size and wall | Blockage |
+| Digits, brain, heart | Cilia disease, trisomy |
+| Tongue, belly, growth | Overgrowth |
+| Liver | Recessive disease |
+### Parents
+Kidney ultrasound, blood pressure, glucose, magnesium, uric acid.
+## I
+| Step | Test |
+| Both parents | Kidney ultrasound |
+| Offer | R401 and R22 (finds 17q12 deletion) |
+| Large and bright, normal bladder | R21 |
+| Overgrowth | R49 |
+| Infection signs | CMV |
+| After birth, cysts | R193 by criteria |
+| Family with diabetes and cysts | R141 or HNF1B testing by the diabetes team |
+| Family with malformed kidneys | R199 |
+### Order matters
+Do the array first or alongside. A 17q12 deletion will not always be reported by sequencing alone.
+### Yield
+| Study | Array | Sequencing after |
+| China, 92 | 27% | 7 variants in 26 |
+| China, 28 | 29% with karyotype | 10 of 20 |
+Many of these fetuses had other anomalies.
+## V
+| Picture | Think of |
+| Bright, normal size, normal fluid, mother diabetic at 25 | HNF1B |
+| Huge kidneys, fluid gone by 26 weeks, related parents | PKHD1 |
+| Large, bright, father has cysts | PKD1 |
+| Bright, extra fingers, sac at back of head | Meckel |
+| Bright, extra toes, normal fluid | Bardet-Biedl |
+| Bright, big tongue, excess fluid | Beckwith-Wiedemann |
+| Bright, large bladder, boy | Blocked urethra |
+| Bright alone, clears by 32 weeks, tests normal | Passing finding |
+## X
+### Sum 1: fluid decides
+A UK series had 65 fetuses with bright kidneys on both sides. With normal fluid and nothing else: 23 of 23 lived beyond the newborn period. With low fluid: 1 of 20 survived.
+### Sum 2: isolated cases
+In a review of 224 isolated cases, 57% had a cause that could be tested for. Deaths in newborns: 13% with such a cause and 2% without one.
+### Sum 3: kidney function in infancy
+Among 60 surviving isolated cases in the larger UK series, 13 (22%) had abnormal kidney outcome.
+### Sum 4: recurrence
+| Finding | Next child |
+| PKHD1 | 25% |
+| Parent with HNF1B or PKD1 | 50% |
+| New 17q12 deletion | About 1% |
+| Isolated, all tests normal, parents’ scans normal | Low; about 1 to 5% |
+## D
+- Normal bright kidneys before 17 weeks.
+- Multicystic kidney: separate cysts, usually one side.
+- Blocked urine flow: wide pelvis or bladder.
+- Kidney tumour or bleed.
+- Kidney vein clot, in a diabetic mother’s baby.
+## N
+HNF1B disease varies even within one family: normal function for decades, or kidney failure in childhood. Diabetes often begins in the teens or twenties. In the UK series, brightness cleared in 17 of 23 survivors. Children with persisting change or a genetic cause need long follow-up, as normal early tests can mislead.
+## M
+- Joint counselling with a children’s kidney specialist.
+- Fluid check every 2 to 4 weeks.
+- Low fluid early: discuss lung risk, choices and comfort care.
+- Birth plan: neonatal unit, with kidney team aware.
+- Newborn: ultrasound, creatinine after day 2 to 3, blood pressure, electrolytes, magnesium.
+- HNF1B: yearly glucose, magnesium, liver tests and kidney function. Avoid needless kidney-harming drugs.
+- PKHD1: liver and spleen checks.
+## G
+- Say what fluid means before you list syndromes.
+- A 17q12 deletion found now may explain a parent’s diabetes. Offer both parents testing.
+- Learning and autism risk with 17q12 deletion is raised, but many people do well.
+- Be careful with adult-onset diagnoses in parents. Ask before scanning.
+- Avoid the word “cystic” if no cysts are seen.
+- Tell parents that a child who seems well still needs follow-up into adult life if a gene change is found, as early kidney function can look better than it is.
+- Explain that the same HNF1B change can cause mild disease in a parent and severe disease in a baby, or the reverse.
+## P
+- Next pregnancy: scans at 12, 16, 20 and 28 weeks. PKHD1 may look normal at 20 weeks, so a scan alone cannot exclude it.
+- Known variant: CVS or embryo testing.
+- Diabetes control and medicine review before conception.
+## Q
+? What is the best single guide to outlook?
+= Amniotic fluid volume.
+? Which array finding explains many cases?
+= 17q12 deletion, which removes HNF1B.
+? Can a normal 20-week scan exclude recessive polycystic disease?
+= No. Changes can appear later.
+? Which test can be used for large bright kidneys with a normal bladder?
+= R21.
+? What should you ask about in HNF1B families?
+= Young-onset diabetes, gout, low magnesium and womb differences.
+## W
+- Fluid falling before 26 weeks: urgent review.
+- Newborn with bright kidneys who becomes very ill with low glucose: metabolic emergency.
+- Do not give anti-inflammatory medicines to affected babies without kidney advice.
+## S
+PKD Charity. Kidney Care UK. Unique. Antenatal Results and Choices.
+## R
+- [Yulia 2021: 316 fetuses](https://doi.org/10.1002/uog.22121)
+- [Vivek 2025: long-term outcome](https://doi.org/10.1016/j.earlhumdev.2025.106222)
+- [Digby 2021: causes and review](https://doi.org/10.1002/pd.5883)
+- [Huang 2023: array and exome](https://doi.org/10.1007/s00439-023-02545-1)
+
+
+@approach-blocked-fetal-bladder
+## K
+- Megacystis: bladder 7 mm or longer at 11 to 14 weeks. Later, a bladder that is large and does not empty in 40 minutes.
+- It has two groups: blocked outlet, and bladder that cannot squeeze.
+- Boys: posterior urethral valves are the main cause, at about 1 in 4,000 male births.
+- A third have a wider condition: trisomy 18, trisomy 13, anal malformation or a syndrome.
+- Offer rapid test and array. Mild early cases with normal chromosomes often resolve.
+- Fluid before 24 weeks predicts survival. Kidney brightness suggests damage.
+- Girl with a huge bladder and normal or excess fluid: think of ACTG2.
+## B
+Urine that cannot leave stretches the bladder, then the ureters and kidneys. Fluid falls, and the lungs stop growing. The sign occurs in about 1 in 330 to 1 in 1,670 early scans, with eight boys to each girl. In pooled reports, valves explained 57% and urethral atresia 7%.
+## T
+### Blocked or weak?
+| Feature | Blocked outlet | Weak bladder |
+| Sex | Boys mostly | Girls often |
+| Fluid | Low | Normal or high |
+| Wall | Thick | Thin |
+| Keyhole | Yes | No |
+| Bowel | Normal | Tiny colon |
+### Causes
+| Group | Examples |
+| Blocked outlet | Valves, urethral atresia, ureterocele |
+| Body plan | Cloaca, anal atresia, urogenital sinus, VACTERL |
+| Muscle | ACTG2, MYH11, MYLK, LMOD1 |
+| Nerve or receptor | CHRM3, HPSE2, LRIG2 (Ochoa) |
+| Belly wall | Prune belly |
+| Chromosome | Trisomy 18, 13, 21; 45,X; 22q11.2 |
+| Overgrowth | Beckwith-Wiedemann, Sotos |
+## H
+- Weeks at diagnosis, and has it changed?
+- Sex of the baby, if known.
+- Screening result, nuchal size.
+- Relatives with bladder operations, kidney failure, constipation, bowel pseudo-obstruction or odd smile (Ochoa).
+- Related parents.
+- Diabetes. Cocaine.
+- Leaking fluid.
+## E
+### On the scan
+| Look for | Meaning |
+| Bladder length in mm | At least twice the weeks: urethral or anal atresia likely |
+| Keyhole at the base | Valves |
+| Wall over 3 mm | Blocked |
+| Kidneys: bright, cysts | Damage |
+| Belly fluid | Bladder leak |
+| Anus, bowel, spine | Cloaca, VACTERL |
+| Heart, nuchal, hands | Trisomy |
+| Sex | Girl: rethink valves |
+### Newborn
+Belly wall, anus, genitals, urine stream, face when smiling, passage of meconium.
+## I
+| Step | Test |
+| Early | Repeat scan in 1 to 2 weeks |
+| Offer | R401 and R22 |
+| Several anomalies | R21 |
+| Girl, high fluid, tiny colon | Ask about ACTG2 and related genes |
+| Before any shunt | Karyotype or array, sex, fetal urine tests by the centre |
+| After birth | Bladder X-ray with dye, creatinine, ultrasound |
+| Familial, complex kidney anomalies | R199, not valves alone |
+Large bright kidneys count for R21 only when the bladder is normal. So a blocked bladder on its own does not qualify.
+### Genetics of valves
+Usually no single gene. The largest study, with 756 boys, found no common variant of proven effect.
+## V
+| Picture | Think of |
+| 12 weeks, 9 mm, normal chromosomes | Often resolves |
+| 12 weeks, 25 mm | Urethral atresia, trisomy |
+| 20 weeks, boy, keyhole, low fluid | Valves |
+| 22 weeks, girl, huge bladder, excess fluid | ACTG2 |
+| Loose belly wall, high testes, wide ureters | Prune belly |
+| Large bladder, clenched hands, heart defect | Trisomy 18 |
+| Large bladder, one opening, bent spine | Cloaca |
+| Child, crying face on smiling, wet pants | Ochoa (HPSE2) |
+## X
+### Sum 1: how often is it more than a blockage?
+In 541 Dutch pregnancies, 418 had a final diagnosis: 53% isolated blockage, 14% normal or minor, and 33% a wider condition. Trisomy 18 led the chromosome causes, with 24 cases.
+### Sum 2: bladder size at 12 weeks
+A length of 15 mm or less with normal chromosomes often clears, in many series in most cases. Over 15 mm, continued blockage is the rule.
+### Sum 3: the PLUTO trial
+31 women. Alive at 28 days: 8 of 16 with a shunt and 4 of 15 without. The difference could be chance. Only two babies had normal kidney function at age 2, both in the shunt group.
+### Sum 4: recurrence
+| Cause | Next baby |
+| Valves, isolated | About 1% or slightly more |
+| Trisomy | By age and history |
+| ACTG2, new variant | About 1% |
+| ACTG2, parent affected | 50% |
+| MYH11 or CHRM3, recessive | 25% |
+## D
+- Normal full bladder. Wait and look again.
+- Fluid-filled vagina in a girl (hydrocolpos).
+- Ovarian cyst, bowel cyst.
+- Severe reflux with a large bladder.
+- Urachal cyst.
+## N
+Without fluid before 20 weeks, most babies die from small lungs. Survivors with valves: about a third reach kidney failure by early adult life. Bladder control is often late, and night wetting is common. Fertility is usually preserved. ACTG2 disease needs bladder catheters and feeding support, though survival has improved.
+## M
+- Refer to a fetal therapy centre early.
+- Shunt or camera treatment only for selected fetuses, with clear talk about lungs against kidneys.
+- Birth in a unit with children’s surgery and kidney care.
+- Newborn: catheter, antibiotics, fluids, creatinine, then valve surgery.
+- Avoid constipation, treat infection fast, and follow bladder pressure.
+- Transition to adult kidney and bladder clinics.
+- Suspected ACTG2 disease: protect the bowel, avoid repeated surgery for “blockage”, and refer early to an intestinal failure centre.
+## G
+- “Treating the blockage may help the lungs. It may not save the kidneys.”
+- Do not predict kidney function from one scan.
+- Explain why chromosome tests come before treatment.
+- Give the family time with a kidney doctor as well as a surgeon.
+- Say that repeat scans matter, since a third of cases turn out to be part of something wider, and some clear completely.
+- Prepare parents of boys with valves for years of bladder care, including late dryness, so that the child is not blamed for accidents.
+- After a loss: post-mortem with photographs of the urethra and bowel, and DNA stored.
+## P
+- Next pregnancy: scan at 12 weeks, 16 and 20 weeks.
+- Known gene: CVS or embryo testing.
+- Affected man: small added risk to sons. Offer scans.
+## Q
+? What bladder length is too long at 12 weeks?
+= 7 mm or more.
+? What does the keyhole sign mean?
+= A wide urethra above valves.
+? A girl has a huge bladder with excess fluid. Which gene?
+= ACTG2, the smooth muscle actin gene.
+? Which trisomy is most common?
+= Trisomy 18.
+? Did the PLUTO trial prove that shunts work?
+= No. Survival looked better, but numbers were too small, and kidney outcome was poor.
+## W
+- Newborn boy with a poor stream or a hard lump low in the belly: catheter and urgent urology.
+- Fever in a child with valves: urine test and antibiotics now.
+- Do not offer a shunt before chromosomes and sex are known.
+## S
+Kidney Care UK. ERIC. Antenatal Results and Choices.
+## R
+- [Fontanella 2019: 541 pregnancies](https://doi.org/10.1002/uog.19182)
+- [Taghavi 2017: systematic review](https://doi.org/10.1016/j.jpurol.2016.09.003)
+- [Morris 2013: PLUTO trial](https://doi.org/10.1016/S0140-6736%2813%2960992-7)
+- [Mustafa 2024: expert consensus](https://doi.org/10.1002/uog.27684)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

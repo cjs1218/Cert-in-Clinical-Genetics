@@ -854,6 +854,16 @@ Kleihauer test = a blood test in the mother that looks for bleeding from the fet
 middle cerebral artery = an artery in the brain. Fast flow in the fetus suggests anaemia.
 posterior urethral valves = folds in the urethra of boys that block urine leaving the bladder.
 echogenic = brighter than normal on an ultrasound scan.
+vermian = to do with the vermis, the middle part of the cerebellum.
+cisterna magna = the fluid space behind the cerebellum.
+Blake's pouch = a normal pocket of the fourth ventricle that may persist as a small cyst behind the vermis.
+megacystis = a bladder that is much larger than expected for the stage of pregnancy.
+keyhole sign = a large bladder with a wide urethra below it on a scan, seen with urethral valves.
+vesicoamniotic shunt = a small tube that drains the fetal bladder into the amniotic fluid.
+meconium = the first stool of a newborn baby.
+meconium ileus = blockage of a newborn's bowel by thick meconium, most often from cystic fibrosis.
+duct-dependent = relying on the ductus arteriosus staying open after birth for blood flow.
+soft marker; soft markers = a minor scan finding that is usually harmless but slightly changes the chance of a condition.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
