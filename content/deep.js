@@ -78,10 +78,20 @@ Cumulative risk by 75, as used in UKCGG guidance (version 5) [@UKCGG gene-specif
 | Bladder | 6 / 5% | 13 / 9% | 9 / 3% | Not clearly raised |
 | Stomach | 9 / 4% | 8 / 4% | Not clearly raised | Not clearly raised |
 | Small bowel | 8 / 5% | 7 / 4% | About 3% in men | Not clearly raised |
-| Brain | – | 7 / 2% | – | – |
-| Pancreas | – | 3 / 4% | 2% in women | Not clearly raised |
-| Bile duct or gall bladder | – | 5 / 2% | – | Not clearly raised |
+| Brain | Similar to population | 7 / 2% | – | – |
+| Pancreas | 3 / 4% | 3 / 4% | 2% in women | Not clearly raised |
+| Bile duct or gall bladder | 4 / 2% | 5 / 2% | – | Not clearly raised |
 | Prostate | 16% | 24% | – | – |
+### MLH1 risk by age
+| Age | Colorectal, men | Colorectal, women | Endometrial | Ovarian |
+| 30 | 3% | Not reported | Not reported | Not reported |
+| 40 | 15% | 9% | 2% | 1% |
+| 50 | 33% | 18% | 15% | 4% |
+| 60 | 46% | 31% | 28% | 7% |
+| 70 | 53% | 42% | 36% | 8% |
+| 75 | 56% (95% CI 49 to 64) | 48% (41 to 56) | 37% (31 to 44) | 8% (5 to 12) [@UKCGG gene-specific] |
+By 40, few MLH1 carriers have had endometrial (2%) or ovarian cancer (1%). By 50 the figures are 15% and 4%, which is why surgery is discussed from 35 to 40 [@UKCGG gene-specific].
+### Using these figures
 Population risks by 75 are 3% for colorectal cancer in men and 2% in women, 2% for endometrial, 1% for ovarian and 9% for prostate cancer [@UKCGG questions]. The database figures come from carriers having regular colonoscopy. For PMS2, the same database gave 33% for men, but with a range of 13 to 69% [@UKCGG PMS2]. In UK Biobank, a population cohort, risk by 70 was much lower: 11.8% for colorectal cancer (1.7% in non-carriers) and 13.4% for endometrial cancer (1.0%) across all four genes [@Fummey 2024]. For PMS2, the largest family study gave 13% for men and 12% for women by 80, against 6.6% and 4.7% in the population [@Ten Broeke 2018]. Estimates differ between studies: an earlier Prospective Lynch Syndrome Database report (Møller 2018) gave 46%, 43% and 15% for colorectal cancer in MLH1, MSH2 and MSH6 [@Møller 2018]. State which source you are using.
 ## D
 - Sporadic MLH1 methylation, usually in older patients.
@@ -158,7 +168,7 @@ Lynch Syndrome UK, Colorectal cancer UK, The Eve Appeal.
 - [UKCGG MSH2 guideline, version 5](https://www.ukcgg.org/media/12840/msh2-guidelines-v5_final.pdf)
 - [UKCGG MSH6 guideline, version 5](https://www.ukcgg.org/media/12841/msh6-guidelines-v5_final.pdf)
 - [UKCGG PMS2 guideline, version 5](https://www.ukcgg.org/media/12842/pms2-guidelines-v5_final.pdf)
-- [UKCGG gene-specific Lynch guidelines, version 5](https://www.ukcgg.org/media/12839/mlh1-guidelines-v5_final.pdf)
+- [UKCGG gene-specific Lynch guidelines, version 5 (MLH1)](https://www.ukcgg.org/media/12839/mlh1-guidelines-v5_final.pdf)
 - [Ryan 2026: Lynch syndrome, Lancet review](https://doi.org/10.1016/S0140-6736(26)01600-4)
 - [GeneReviews: Lynch syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1211/)
 - [UKCGG questions and answers on Lynch guidelines, September 2025](https://www.ukcgg.org/media/12843/faq-for-management-guidelines-ls-gpv-carriers-v5_final.pdf)
@@ -11406,6 +11416,14 @@ SDH-lacking GIST occurs in the stomach of young people and does not respond to i
 | SDHC | About 25% by 60; clinic experience suggests less [@UKCGG SDHC] |
 | SDHA | About 2% in population estimates, 10 to 13% in relatives [@UKCGG SDHA][@Hanson 2023] |
 | Renal cancer with SDHB | About 5% by 60 [@UKCGG SDHB][@Andrews 2018] |
+### Is an SDHA variant actionable?
+| Tumour in the carrier | Next step |
+| Phaeochromocytoma or paraganglioma | Actionable: surveillance and cascade testing |
+| GIST with no other cause (no NF1, no KIT or PDGFRA driver) | Actionable: surveillance and cascade testing |
+| GIST with another cause, renal cancer, neuroblastoma, pituitary adenoma or any other tumour | SDH immunohistochemistry on the tumour |
+| Staining lost | Actionable: surveillance and cascade testing |
+| Staining kept, family history of phaeochromocytoma, paraganglioma or GIST | Consider clinical genetics review |
+| Staining kept, no such family history | Not actionable: no surveillance and no cascade testing [@UKCGG SDHA] |
 ### SDHA, 2026
 In a US clinic, 106 people with SDHA variants had up to 10 years of screening. No new SDHA tumour was found. Yet 47% of tumours in affected people behaved aggressively [@Ellis 2026]. So most need little screening, but tumours need respect.
 ### Worked sum
