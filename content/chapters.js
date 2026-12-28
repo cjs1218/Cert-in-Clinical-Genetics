@@ -2959,7 +2959,7 @@ H Scale from the first months, mother’s long labour, testes, attention, autism
 E Brown, stuck-on scale on neck, trunk and lower legs. Palms, soles and folds are spared. Testes, eyes (harmless corneal dots) and height.
 I R28 microarray, which shows size of deletion. • R165 if array is clear. • Raised cholesterol sulfate or low enzyme.
 D Ichthyosis vulgaris, recessive ichthyosis, Refsum disease, multiple sulfatase deficiency (neurological disease), and Xp22.3 contiguous deletion.
-N Lifelong, mild and worse in cold weather. Undescended testes affect up to about 5 to 20%. ADHD affects about 30 to 40% in clinic studies and autism more than average. Atrial arrhythmia is raised in adult males with the deletion.
+N Lifelong, mild and worse in cold weather. Undescended testes affect about 5 to 20%. ADHD affects about 30 to 40% in clinic studies and autism more than average. Atrial fibrillation or flutter was seen in 10.5% of men with the deletion in UK Biobank, against 2.7%.
 M Moisturisers and keratolytics. • Check testes in infancy. • ADHD and autism support. • Teach adults to report palpitations. • Larger deletions: check smell, puberty and stature.
 G X-linked recessive. Sons of a carrier: 1 in 2. All daughters of an affected man are carriers and are usually well. When found by chance, give a short, calm explanation; no invasive action is needed.
 P Low estriol on older screening tests. Labour may fail to start: tell the maternity team. Prenatal testing is not usually appropriate for the simple deletion.
@@ -2990,37 +2990,37 @@ P DNA testing with known variants; older methods used enzyme tests. PGT is possi
 S Ichthyosis Support Group, Contact.
 
 @epidermolysis-bullosa-simplex
-B Keratins 5 and 14 give basal skin cells strength. Faults make cells split within the lowest layer. It makes up about 70% of epidermolysis bullosa. UK prevalence is about 1 in 30,000 or commoner, with many mild cases undiagnosed.
+B Keratins 5 and 14 give basal skin cells strength. Faults make cells split within the lowest layer. It is about half of known epidermolysis bullosa in England and Wales: 17 per million people, and about 1 in 31,000 births. Many mild cases are undiagnosed.
 H Blisters with friction and heat, age at onset, feet, sport, mouth, nails. • Family blisters passed off as “sweaty feet”. • Muscle weakness later (PLEC).
 E Site of blisters, clusters like a ring (severe type), thick palms and soles, mottled pigment, nails, scarring (little or none) and strength.
 I R164 first. • Skin biopsy with antigen mapping if urgent or unclear. • CK if PLEC is possible. • Heart check for KLHL24.
 D Dystrophic and junctional types, friction blisters, bullous impetigo, incontinentia pigmenti, epidermolytic ichthyosis, Kindler syndrome and autoimmune blistering.
-N Localised type: starts when walking, normal life span. Severe type: widespread in infancy, improving with age, with thick soles. PLEC: muscular dystrophy or pyloric atresia. KLHL24: dilated cardiomyopathy in young adults.
-M Lance and drain blisters, leaving the roof. • Soft, cool shoes, silver-lined socks, cornflour, foot care. • Padding for babies. • Botulinum toxin for foot sweating in some. • KLHL24: yearly echocardiogram.
+N Localised type: starts when walking, normal life span. Severe type: widespread in infancy, improving with age, with thick soles. PLEC: muscular dystrophy or pyloric atresia. KLHL24: dilated cardiomyopathy and dangerous rhythms, mostly in young adults but also in children.
+M Lance and drain blisters, leaving the roof. • Soft, cool shoes, silver-lined socks, cornflour, foot care. • Padding for babies. • Botulinum toxin for foot sweating in some. • KLHL24: heart checks from childhood, with ECG, rhythm monitor and echocardiogram.
 G Mostly autosomal dominant, 1 in 2, full penetrance. New variants are common in severe cases. Recessive KRT14, PLEC and others: 1 in 4. The variant type helps predict severity.
 P Prenatal testing is possible, more often sought for severe types. Handle the newborn gently, with no adhesive tapes.
 S DEBRA UK.
 
 @junctional-epidermolysis-bullosa
-B Laminin-332, type XVII collagen or integrins fail to anchor skin layers. It makes up about 5% of epidermolysis bullosa. LAMB3 p.Arg635Ter is a common variant.
+B Laminin-332, type XVII collagen or integrins fail to anchor skin layers. It affects about 1 in 112,000 births in England and Wales, but only 1 per million living people. LAMB3 p.Arg635Ter is a common variant.
 H Erosions at birth, hoarse cry, noisy breathing, vomiting (pyloric atresia), urinary problems, poor growth. • Infant deaths. • Related parents.
 E Raw areas with red moist tissue round mouth and nails, missing nails, pitted enamel, thin scars and hair loss.
 I Skin biopsy of a fresh blister for quick antigen mapping, plus R164 the same day. • Airway review. • Abdominal X-ray for pyloric atresia.
 D Severe dystrophic and simplex types, newborn herpes, staphylococcal scalded skin, aplasia cutis, and Shabbir (LOC) syndrome (LAMA3).
-N Severe type (two null laminin variants): most die by 6 to 12 months, from failure to thrive, airway blockage or infection. Intermediate type: survival to adult life, with hair loss, tooth problems and squamous cancer risk later. COL17A1 patients may have patches of normal skin.
+N Severe type (two null laminin variants): most die in the first year or two (median about 13 months in recent UK data), from failure to thrive, airway blockage or infection. Intermediate type: survival to adult life, with hair loss, tooth problems and squamous cancer risk later. COL17A1 patients may have patches of normal skin.
 M National EB nursing team from birth. • Non-stick dressings, no tapes, pain control. • Severe type: agree comfort-focused care, as tracheostomy and gastrostomy do not usually change outcome. • Intermediate: dental, eye, nutrition and yearly skin cancer checks as adults.
 G Autosomal recessive, 1 in 4. Confirm both parents carry a variant; one-parent isodisomy is reported and carries low recurrence. Carriers may have enamel pits.
 P CVS or amniocentesis with known variants, and PGT. Pyloric atresia may give excess fluid and a large stomach.
 S DEBRA UK, Child Bereavement UK.
 
 @dystrophic-epidermolysis-bullosa
-B Type VII collagen forms anchoring fibrils under the skin. Loss causes deep, scarring blisters. It makes up about 25% of epidermolysis bullosa. Glycine substitutions in the triple helix usually act dominantly.
+B Type VII collagen forms anchoring fibrils under the skin. Loss causes deep, scarring blisters. It affects about 1 in 38,000 births in England and Wales, and 10.7 per million living people. Glycine substitutions in the triple helix usually act dominantly.
 H Skin loss at birth (often on legs), mouth pain, swallowing, constipation, itch, sight, hand use. • Parents’ nails and knees.
 E Scars with milia, nail loss, joined fingers, mouth opening, tongue tie, eyes, teeth, nutrition, and any non-healing or raised wound.
 I R164. • Biopsy mapping in newborns. • Blood count, iron, zinc, vitamin D, kidney function, bone density. • Echocardiogram in severe disease.
 D Other types of epidermolysis bullosa, Kindler syndrome (FERMT1: sun-sensitive), aplasia cutis, bullous lupus and acquired epidermolysis bullosa.
 N Dominant: mild blisters on knees, elbows and hands, normal life span. Severe recessive: fused hands, gullet narrowing, anaemia, cardiomyopathy and kidney disease. Squamous cancer affects over half to 70% by 35 to 45 and is the main cause of death.
-M EB centre with dressings, pain and itch care. • Gastrostomy and gullet dilatation. • Hand surgery and splints. • Full skin check every 3 to 6 months from about 10 in severe disease, with low threshold for biopsy. • Birch bark extract is an NHS option from 6 months. See Recent guidance for gene therapy.
+M EB centre with dressings, pain and itch care. • Gastrostomy and gullet dilatation. • Hand surgery and splints. • Full skin check every 3 to 6 months from about 10 in severe disease, with low threshold for biopsy. • Birch bark extract is an NHS option from 6 months. The gene therapy gel Vyjuvek was licensed by the MHRA in May 2026. Check NICE for NHS use.
 G Recessive: 1 in 4. Dominant: 1 in 2. A child with mild isolated disease could be either: test parents before giving a figure. A new dominant variant has low recurrence; a hidden recessive pair has 1 in 4.
 P CVS or amniocentesis, and PGT. Dominant disease rarely needs caesarean; protect the skin at birth.
 S DEBRA UK.

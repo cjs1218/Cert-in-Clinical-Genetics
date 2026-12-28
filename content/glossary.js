@@ -479,6 +479,19 @@ distichiasis = an extra row of eyelashes on the inner edge of the lid.
 naevus; naevi = a birthmark or mole made of one type of skin cell.
 epidermolytic = skin cells that burst because their keratin scaffold is weak. Seen under a microscope.
 D-dimer = a blood test that rises when clots form and break down.
+filaggrin = a protein that packs the outer skin cells and helps them to hold water.
+semi-dominant = one faulty copy gives mild signs or none, and two copies give clear disease.
+hyperlinear = having many deep criss-cross lines, as on the palms in ichthyosis vulgaris.
+estriol = a hormone made by the placenta and fetus together. It is measured in some pregnancy screening tests.
+ichthyosis = dry skin with visible scale, usually from a gene fault.
+ectropion = an eyelid that turns outwards, so the eye may not close.
+erythroderma = red skin over most of the body.
+milia = tiny white cysts in the skin, often seen where deep blisters have healed.
+antigen mapping = a skin biopsy test that shows at which level the skin splits and which protein is missing.
+laminin-332 = a thread-like protein that ties the top layer of skin to the layer below.
+revertant mosaicism = a patch of normal cells in which the faulty gene has corrected itself.
+retinoid; retinoids = drugs related to vitamin A. They thin scale and can cause birth defects.
+palmoplantar = on the palms of the hands and the soles of the feet.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

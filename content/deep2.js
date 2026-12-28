@@ -19797,4 +19797,1115 @@ Caring Matters Now, Changing Faces, Nevus Outreach (US).
 - [Kinsler 2017: melanoma](https://doi.org/10.1111/bjd.15301)
 - [Raljević 2026: early drug treatment in one child](https://doi.org/10.1186/s40348-026-00233-4)
 - [Zhang 2026: epidermal naevi](https://doi.org/10.1111/1346-8138.70535)
+
+@ichthyosis-vulgaris
+## K
+- The most common inherited scaly skin condition. Often mistaken for simple dry skin.
+- FLG makes filaggrin, which holds the outer skin together and keeps water in.
+- One faulty copy: mild or no signs, but more eczema. Two copies: clear disease. This is called semi-dominant.
+- Look at the palms: many fine lines are the best quick clue.
+- Usually no gene test. R165 is for clear or severe scaling that meets its criteria.
+- New scaling in an adult is not this. Look for lymphoma, drugs, thyroid disease and HIV.
+## B
+| Point | Figure |
+| Affected, English schoolchildren | 1 in 250 |
+| Europeans with one common FLG variant | About 9% |
+| Share of all ichthyosis | Over 95% |
+It is one of the most common single-gene conditions in the UK.
+## T
+### What the protein does
+FLG is on chromosome 1q21. It has many near-identical repeats. The gene makes a long protein (profilaggrin), stored as grains in the upper skin. It is cut into filaggrin, which packs the keratin tightly. It then breaks down into small molecules that hold water and keep the skin slightly acid.
+### The variants
+| Variant | Where common |
+| p.Arg501Ter (R501X) and c.2282del4 | Europe |
+| Others | Each region has its own. East Asian families have different ones |
+So a test that looks for only two variants can miss people from other backgrounds. The repeats also make the gene hard to read with short-read sequencing. A normal result does not rule it out.
+### A new name
+In 2025 experts renamed scaly skin conditions by gene, as “epidermal differentiation disorders”. The word “ichthyosis” means fish-like, and some families dislike it. You will see both names in letters. The NHS Test Directory still uses “ichthyosis”.
+## H
+- Skin smooth at birth? Scaling from a few months of age?
+- Better in summer and by the sea?
+- Eczema, asthma, hay fever, food allergy. Hand eczema at work.
+- Itch, sleep, cracks on heels, blocked ears.
+- Relatives with dry skin or eczema, on both sides.
+- Any weight loss, sweats, new medicines (adults).
+- Boys: was the mother’s labour slow to start? Think of <a href="#ref-x-linked-ichthyosis">X-linked ichthyosis</a>.
+- Night vision and smell (Refsum disease).
+## E
+| Look at | Find |
+| Palms and soles | Many deep lines (hyperlinear) |
+| Shins | Fine white or grey scale, edges lifting |
+| Elbow and knee folds | Clear of scale |
+| Upper arms, thighs | Small rough bumps (keratosis pilaris) |
+| Face | Mostly spared; dry cheeks in children |
+| Folds with redness | Eczema |
+How to check the palms: turn them up in good light and compare them with your own. In this condition the lines are many, criss-crossed and deep, even in a toddler.
+## I
+- Clinical diagnosis. Look at both parents’ palms and shins.
+- R165 needs two or more of: collodion membrane at birth; red skin all over; plate-like or fine white scale; turned-out lids or lips; thick skin.
+- Boys with larger brown scale: R28 microarray for STS.
+- Biopsy: rarely. It shows a thin or missing granular layer.
+- Adult onset: blood count, HIV test, thyroid function, chest X-ray, nodes.
+## V
+### The gene (Dundee, 2006)
+Two copies of the common variants explained moderate or severe disease in 15 families. People with one copy had very mild signs or none. The two variants together made up about 4% of FLG copies in Europeans.
+### Eczema and asthma (2006)
+The same variants strongly raise the chance of eczema. About 9% of people carry one. The link with asthma is seen in people who also have eczema. This changed thinking: a leaky skin barrier can come first, and allergy second.
+### What it does not tell you
+| Question | Answer |
+| Does one variant mean eczema? | No. Most carriers do not have bad eczema |
+| Does a normal test mean no eczema? | No. Many people with eczema have normal FLG |
+| Should you test babies to prevent eczema? | Not in the NHS |
+## X
+### Worked example: does the sum fit?
+Say 4% of FLG copies carry a common variant.
+- One copy: 2 × 0.04 × 0.96 = 7.7%, or 1 in 13.
+- Two copies: 0.04 × 0.04 = 0.16%, or 1 in 625.
+The school survey found 1 in 250. The rest may be people with one copy and visible signs, or with rarer variants.
+### Worked example: a parent with clear disease
+She has two faulty copies. Every child gets one. Her partner has a 9% chance of carrying a variant.
+- Chance that a child has two copies = 0.09 × 1/2 = 4.5%.
+- The other children have one copy: mild dry skin or none, and more chance of eczema.
+### Quick table
+| Parents | Child with two copies |
+| One copy and one copy | 1 in 4 |
+| Two copies and none | 0; all have one copy |
+| Two copies and one copy | 1 in 2 |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-x-linked-ichthyosis">X-linked ichthyosis</a> | Boys; large brown scale; palms normal |
+| <a href="#ref-autosomal-recessive-congenital-ichthyosis">Recessive congenital ichthyosis</a> | Membrane at birth; folds involved |
+| Epidermolytic ichthyosis (KRT1, KRT10) | Blisters as a baby; thick ridged scale |
+| Netherton syndrome (SPINK5) | Fragile “bamboo” hair; very high IgE |
+| Refsum disease | Adult; night blindness; loss of smell; nerve damage |
+| Eczema alone | Folds affected; palms may be normal |
+| Acquired ichthyosis | New in an adult; illness or drug |
+## N
+- Clear by age 5. Often easier in adult life.
+- Worse in cold, dry air and central heating.
+- Normal life span.
+- Eczema starts earlier and lasts longer in carriers.
+- Hand eczema is more likely with wet work. Nursing, hairdressing and catering are examples.
+- Reviews report low vitamin D and blocked ears in some.
+## M
+| Need | Plan |
+| Daily care | Greasy moisturiser, at least once a day, after washing |
+| Washing | Short, lukewarm; no soap; bath oil (warn of slips) |
+| Thick scale | Cream with 10% urea, or lactic acid, on unbroken skin |
+| Eczema | Treat redness early with steroid cream |
+| Work | Advice on wet work and gloves |
+| Ears | Wax and scale removal |
+- Greasy creams on clothes and bedding catch fire easily. Tell families to keep away from flames and cigarettes.
+- Avoid salicylic acid on large areas in children, as it is absorbed.
+## G
+- “Your skin lacks a protein that keeps water in. Cream does that job instead.”
+- Tell parents that it is not caused by poor washing, and is not catching.
+- Explain that one copy is common, and is not a disease.
+- No routine genetics follow-up. Give one clear letter.
+- FLG may be reported by chance on a panel. Do not cause alarm.
+## P
+- No risk to the baby. No prenatal testing.
+- Labour starts normally. This is a useful difference from X-linked ichthyosis.
+- Moisturisers are safe in pregnancy.
+## Q
+? What does semi-dominant mean here?
+= One copy gives mild or no signs. Two copies give clear disease.
+? What is the best quick sign?
+= Many deep lines on the palms.
+? How many Europeans carry a common FLG variant?
+= About 9%, or 1 in 11.
+? Which skin areas are spared?
+= The elbow and knee folds.
+? New scaling in an adult: what must you exclude?
+= Lymphoma, HIV, thyroid disease and drug causes.
+## W
+- Adult with new scaling: urgent blood tests and node check.
+- Painful blisters or punched-out sores on eczema: herpes infection. Same-day care.
+- Scaling with night blindness or unsteady walking: phytanic acid level for Refsum disease.
+- Red, hot baby with scaling all over: same-day hospital.
+## S
+Ichthyosis Support Group, National Eczema Society.
+## R
+- [Smith 2006: FLG found](https://doi.org/10.1038/ng1743)
+- [Palmer 2006: FLG and eczema](https://doi.org/10.1038/ng1767)
+- [Jaffar 2022: review](https://doi.org/10.1002/ski2.187)
+- [Akiyama 2025: new names](https://doi.org/10.1093/bjd/ljaf154)
+
+@x-linked-ichthyosis
+## K
+- Boys with brown, stuck-on scale. The folds, palms and soles are spared.
+- STS makes steroid sulfatase. About 85 to 90% have the whole gene deleted, at Xp22.31.
+- Often found by chance on a microarray (R28). For most, this is a mild skin condition.
+- Clue in the mother: labour that did not start, or a very low estriol in screening.
+- Check testes, attention, learning and mood.
+- Men with the deletion have more atrial fibrillation in later life.
+## B
+| Point | Figure |
+| Affected males | About 1 in 2,000 to 6,000 |
+| Men with the deletion in UK Biobank | 86 of 190,663, about 1 in 2,200 |
+Many have never been diagnosed.
+## T
+### The enzyme
+STS removes a sulfate group from cholesterol sulfate. Without it, cholesterol sulfate builds up. This blocks the enzymes that let old skin cells fall off, so scale sticks. In the placenta, STS helps to make estriol. Without it, estriol is very low and the neck of the womb may not soften.
+### Why deletions are so common
+Two repeat sequences lie on each side of STS. They can line up wrongly when eggs or sperm form. The piece between is lost. The usual loss is about 1.6 Mb.
+### Neighbour genes
+| Gene | If also lost |
+| PUDP (HDHD1), PNPLA4, VCX genes | Usual deletion; effect not clear |
+| NLGN4X | Autism or learning disability in some |
+| ANOS1 (KAL1) | <a href="#ref-kallmann-syndrome">Kallmann syndrome</a>: no smell, late puberty |
+| ARSL | <a href="#ref-chondrodysplasia-punctata-brachytelephalangic">Bone stippling</a>, small nose |
+| SHOX | Short stature |
+| GPR143 | Eye albinism |
+### The new name
+Expert papers from 2025 call this STS-sEDD. The “s” means syndromic, because it can affect more than skin.
+## H
+- Age at first scale. Usually in the first months.
+- Mother’s labour: late, induced, slow, or a caesarean for no progress?
+- Testes down at birth?
+- Attention, autism, fits, low mood, irritability.
+- Sense of smell. Can he smell coffee?
+- Palpitations (adults).
+- Mother’s father and brothers: the same skin?
+## E
+| Look at | Find |
+| Neck | Brown scale; the “dirty neck” look |
+| Trunk and shins | Large, dark, stuck-on plates |
+| Folds, palms, soles, face | Clear |
+| Testes | One or both not down |
+| Height | Short if SHOX is lost |
+| Eyes | Slit lamp: fine dots deep in the cornea, harmless |
+| Pulse | Irregular in older men |
+Ask first about teasing. Many boys have been told to wash more.
+## I
+- R28 microarray first. Check the size and the genes in it.
+- R165 if the array is normal, for a small variant in STS.
+- Enzyme test or cholesterol sulfate if gene tests are unclear. A 2026 report describes a deletion next to the gene that switches it off in skin.
+- Larger deletion: smell test, height, puberty hormones, bone X-ray if a baby.
+- Heart: pulse and ECG by symptoms.
+## V
+### Adults in the UK Biobank (2020)
+| Finding, men | With deletion | Without |
+| Atrial fibrillation or flutter | 10.5% | 2.7% |
+| Mental distress, irritability | More | Less |
+| School results | Same | Same |
+There were only 86 men with the deletion, and volunteers are healthier than average. So 10.5% is about 9 men.
+### Children’s hearts (Barcelona, 2026)
+Fourteen boys had ECG, heart scan and 5 days of monitoring. None had an important rhythm problem. Size of the deletion made no difference. The authors advise checks by symptoms and family history, and not for every boy.
+### Before birth
+| Study | Result |
+| China, 95,485 screened pregnancies (2026) | Estriol at or below 0.1 of the median: 35 of 71 (49%) had an affected boy |
+| China, 10 fetuses with a deletion (2026) | Seven of 8 tested were inherited. Six of 10 pregnancies were ended |
+The second result matters. Families need calm, accurate facts. In most cases the usual deletion means dry skin.
+## X
+### Worked example: the extra heart risk
+- Risk in men with the deletion 10.5%, others 2.7%.
+- Extra risk = 7.8 in 100. So about 1 man in 13 has atrial fibrillation because of it.
+- About 9 in 10 do not have it in middle age.
+### Worked example: found by chance in a baby girl
+She has one normal copy, so she is a carrier.
+- Her sons: 1 in 2 affected.
+- Any of her children: 1 in 4 is an affected boy.
+- Her father, if the change came from him, has the skin condition.
+### Recurrence
+| Parent | Child |
+| Carrier mother | Half of sons affected; half of daughters carriers |
+| Affected father | All daughters carriers; no sons affected |
+Most mothers of an affected boy are carriers. Offer her a test, as a new deletion is possible.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-ichthyosis-vulgaris">Ichthyosis vulgaris</a> | Fine white scale; deep palm lines; eczema |
+| <a href="#ref-autosomal-recessive-congenital-ichthyosis">Recessive ichthyosis</a> | Membrane at birth; palms and folds involved |
+| Multiple sulfatase deficiency (SUMF1) | Loss of skills, large organs, bone changes |
+| <a href="#ref-conradi-hunermann-syndrome">Conradi-Hünermann syndrome</a> | Girls; swirls; stippling |
+| Dirt or poor washing | A common wrong label |
+## N
+- Lifelong. Better in summer and may ease with age on the arms and face.
+- Undescended testes in about 5 to 20%.
+- ADHD in about 30 to 40% in clinic studies, with inattention most of all. Clinic groups over-count this.
+- Autism is more common than average.
+- Normal life span as far as is known.
+## M
+| Need | Plan |
+| Scale | Moisturiser; urea or lactic acid creams |
+| Testes | Examine at birth and 6 to 8 weeks; refer by 6 months if not down |
+| Behaviour | Ask at each visit; refer early |
+| Mood in adults | Ask; usual treatment |
+| Palpitations, stroke risk | ECG; usual care for atrial fibrillation |
+| Larger deletion | Hormone, smell and growth plan |
+## G
+- “A small piece of the X chromosome is missing. It mainly causes dry, scaly skin.”
+- Use one short letter for the GP. Include testes, attention and heart rhythm.
+- Carrier women are well. Tell them about labour.
+- When found in pregnancy, avoid the word “syndrome” if only the usual deletion is present. Offer a second talk.
+- Explain that array results are common, and not all need action.
+## P
+- Tell the midwife and birth team: labour may not start or may be slow. Plan the date and induction.
+- Very low estriol has other causes: wrong dates, loss of the pregnancy, Smith-Lemli-Opitz syndrome, low cortisol.
+- NHS screening for Down syndrome at 14 to 20 weeks (the quadruple test) includes estriol.
+- Prenatal testing is possible. It is rarely suitable for the usual deletion.
+## Q
+? What do most affected boys have?
+= A deletion of the whole STS gene.
+? Which skin areas are clear?
+= Folds, palms and soles.
+? What is the clue in pregnancy?
+= Very low estriol, and labour that does not start.
+? Which gene next door causes loss of smell?
+= ANOS1.
+? What is raised in adult men?
+= Atrial fibrillation or flutter.
+## W
+- Man with palpitations or stroke symptoms: urgent ECG; 999 for stroke.
+- Baby boy with low sugar or poor feeding and a large Xp deletion: check adrenal function (NR0B1 is further along).
+- No puberty by 14: hormone tests.
+- Labour overdue in a carrier: early plan with the obstetric team.
+## S
+Ichthyosis Support Group, Unique, ADHD Foundation.
+## R
+- [Brcic 2020: UK Biobank](https://doi.org/10.1136/jmedgenet-2019-106676)
+- [Henostroza Inga 2026: hearts of 14 boys](https://doi.org/10.1007/s00431-026-07488-z)
+- [Han 2026: estriol and NIPT](https://doi.org/10.1002/pd.70139)
+- [Luo 2026: Xp22.31 changes before birth](https://doi.org/10.1186/s12884-026-09837-0)
+- [Fryze 2026: review](https://doi.org/10.2147/CCID.S581543)
+- [Paller 2025: new names](https://doi.org/10.1093/bjd/ljaf123)
+
+@autosomal-recessive-congenital-ichthyosis
+## K
+- Scaly skin from birth, with no other body system involved. Often a shiny “collodion” membrane at birth.
+- At least 12 genes. TGM1 is the most common.
+- The harlequin type (ABCA12) is the most severe. More than half now survive.
+- The newborn needs intensive care for water loss, heat and infection.
+- Test R165 early, as syndromes can look the same at first.
+- Autosomal recessive: 1 in 4.
+## B
+About 1 in 100,000 to 200,000 births. The harlequin type is about 1 in 300,000. All are more common where parents are related.
+## T
+### Biology
+The outer skin is like a wall: dead cells are the bricks, and fats are the mortar. The genes either make the fats, move them or fix them to the cells.
+| Gene | Job | Usual picture |
+| TGM1 | Joins fats and proteins to the cell edge | Large brown plates; or cleared skin |
+| ABCA12 | Loads fats into packets | Harlequin with two null copies; milder with missense |
+| ALOX12B, ALOXE3 | Process skin fats | Red skin, fine scale; may clear |
+| NIPAL4, CYP4F22 | Fat handling | Mixed; thick palms |
+| CERS3, PNPLA1 | Make skin ceramides | Mixed |
+| SDR9C7 | Finishes the fats | Mild to moderate |
+All these are on the R165 panel.
+### Words
+- Lamellar ichthyosis: large dark plates, little redness.
+- Congenital ichthyosiform erythroderma: red skin with fine white scale.
+- Self-improving collodion baby: membrane that clears to near-normal skin.
+- Bathing-suit type: scale only on the warm trunk. The TGM1 enzyme fails in heat.
+In 2025 experts proposed gene-based names, such as TGM1-nEDD, and advised dropping “harlequin”.
+## H
+- Membrane at birth? Early birth? Time in intensive care?
+- Overheating and little sweat.
+- Itch, pain, cracks, infections.
+- Ears blocked, hearing; eyes dry or sore.
+- Growth and feeding.
+- Development, stiffness, fits, liver disease (these suggest a syndrome).
+- Hair: fragile, sparse?
+- Are the parents related?
+## E
+| Look at | Find |
+| Newborn | Tight shiny film like plastic wrap; lids and lips turned out |
+| Harlequin | Thick plates with deep red cracks; flat ears and nose |
+| Later | Colour and size of scale; redness |
+| Eyes | Lower lid pulled down; does the eye shut? |
+| Hands | Tight bands; thick palms |
+| Hair | Look at a cut hair under a microscope for “bamboo” joints |
+| Tone, liver, spleen | Should be normal |
+## I
+- Newborn: sodium, kidney function, sugar, infection screen.
+- R165 straight away. In an ill baby, ask about rapid sequencing (R14).
+- Blood film: fat drops in white cells (Chanarin-Dorfman syndrome).
+- IgE and hair microscopy (Netherton syndrome).
+- Liver tests, eye review, hearing test.
+- Vitamin D, and growth checks for life.
+## V
+### Harlequin type: 45 people (UK-led, 2011)
+| Finding | Result |
+| Alive | 56%, aged 10 months to 25 years |
+| Cause of death | Sepsis or breathing failure in 75%, mostly in the first 3 months |
+| Early oral retinoid | 83% of treated babies lived |
+| No retinoid | 76% died |
+| Development | Delay in 32% |
+| Genes | All deaths had the same variant on both copies. Half of survivors had two different ones |
+Do not over-read the retinoid result. Babies who died early had no chance to start it. This is survivor bias.
+### How good is the test? (Austria, 2020)
+In 198 people with any ichthyosis, gene testing gave an answer in 91% of the recessive type. In syndromes, doctors had suspected the right one in only 33% before the test. So test early.
+### Treatment
+| Study | Result |
+| Biologic drugs, 98 people (2025) | 46% responded, all with red skin types. Published case reports had claimed 86% |
+| Isotretinoin ointment (phase 2) | 33 people; some gained. We found no UK approval |
+| European guidelines (updated 2025) | Cover creams, retinoids, biologics, eyes, ears, itch and care of the newborn |
+## X
+### Worked example: will my child have it?
+A woman has TGM1 disease. Say 1 in 300,000 people have it.
+- Faulty copies: square root of 1/300,000 = 1 in 548.
+- Partner is a carrier: 2 × 1/548 = 1 in 274.
+- Child affected: 1/274 × 1/2 = about 1 in 550.
+If her partner is her first cousin, his carrier chance is 1 in 4. Then the child’s risk is 1/4 × 1/2 = 1 in 8.
+### Recurrence
+| Setting | Chance |
+| Same parents again | 1 in 4 |
+| Healthy brother or sister is a carrier | 2 in 3 |
+| Their child, unrelated partner | 2/3 × 1/274 × 1/4 = about 1 in 1,600 |
+## D
+| Condition | Tells it apart |
+| Netherton syndrome (SPINK5) | No membrane; bamboo hair; severe allergy |
+| <a href="#ref-sjogren-larsson-syndrome">Sjögren-Larsson syndrome</a> | Itch; stiff legs later |
+| <a href="#ref-trichothiodystrophy">Trichothiodystrophy</a> | Brittle hair; sun reaction |
+| <a href="#ref-gaucher-disease">Gaucher disease</a> type 2 | Large spleen; stiff neck; early death |
+| Epidermolytic ichthyosis (KRT1, KRT10) | Blisters; dominant |
+| <a href="#ref-x-linked-ichthyosis">X-linked ichthyosis</a> | Boys; folds spared |
+| KID syndrome (GJB2) | Deafness; sore eyes |
+| Neu-Laxova syndrome | Very small head; severe birth defects |
+## N
+- The membrane peels over 2 to 4 weeks.
+- About 1 in 10 collodion babies clear almost fully.
+- Others have lifelong scale. It does not usually get worse after childhood.
+- Poor growth, as skin uses energy.
+- Overheating can be dangerous in sport and hot weather.
+- Skin cancer has been reported in some adults.
+## M
+| Stage | Plan |
+| Newborn | Humid incubator; plain greasy ointment many times a day; careful fluids; watch sodium and infection |
+| Avoid | Salicylic acid, urea and steroid creams on large areas in babies |
+| Eyes | Drops and ointment day and night; early eye surgeon |
+| Pain | Treat before care |
+| Hands | Release tight bands early |
+| Severe disease | Oral retinoid by a specialist |
+| Child | Bathing, soaking and scale removal; cooling vest; ear cleaning; vitamin D |
+| Red, itchy types | Biologic drugs in specialist use |
+Oral retinoids cause birth defects. After acitretin, avoid pregnancy for 3 years. Follow the UK pregnancy prevention rules.
+## G
+- “The skin barrier did not form fully. We can help your baby while the film comes off.”
+- Do not give a firm outlook on day one. The type is often clear only after weeks.
+- Families may have seen upsetting images online. Offer contact with the support group.
+- Use the parents’ words, and not “harlequin”, if they prefer.
+- Skin care takes hours each day. Ask about money, sleep and school help.
+## P
+- Known variants: CVS, amniocentesis or PGT.
+- Scan signs of the harlequin type come late: open mouth, flat nose, short feet, fixed hands, debris in the fluid.
+- Collodion baby: plan birth where there is intensive care. Early birth is common.
+- Affected women: stop retinoids well before, and get obstetric and anaesthetic advice on skin and tape.
+## Q
+? Which gene is found most often?
+= TGM1.
+? Which gene causes the harlequin type?
+= ABCA12.
+? What are the first dangers for a collodion baby?
+= Water loss with high sodium, cold or heat, and infection.
+? How many collodion babies clear almost fully?
+= About 1 in 10.
+? How long must pregnancy be avoided after acitretin?
+= 3 years.
+## W
+- Collodion baby: intensive care at once.
+- Eye that cannot close: same-day eye review.
+- Tight band with a blue finger: urgent surgery.
+- Hot, drowsy child in warm weather: cool now; 999.
+- Scaling with a large spleen or stiff neck: enzyme test for Gaucher disease today.
+## S
+Ichthyosis Support Group, Changing Faces.
+## R
+- [Rajpopat 2011: 45 people with the harlequin type](https://doi.org/10.1001/archdermatol.2011.9)
+- [Seidl-Philipp 2020: 198 people in Austria](https://doi.org/10.1111/ddg.13968)
+- [Mazereeuw-Hautier 2025: guideline part 1](https://doi.org/10.1093/bjd/ljaf076)
+- [Mazereeuw-Hautier 2025: guideline part 2](https://doi.org/10.1093/bjd/ljaf077)
+- [Mazereeuw-Hautier 2025: biologic drugs](https://doi.org/10.1093/bjd/ljae420)
+- [Bunick 2023: isotretinoin ointment](https://doi.org/10.1093/ced/llad105)
+- [Akiyama 2025: new names](https://doi.org/10.1093/bjd/ljaf154)
+
+@sjogren-larsson-syndrome
+## K
+- Three signs: scaly itchy skin, stiff legs and learning disability.
+- ALDH3A2 gene. The body cannot clear fatty aldehydes and fatty alcohols.
+- Skin comes first, at birth. Stiffness follows by age 2 to 3. This gap delays diagnosis.
+- Born early in most cases.
+- Shiny dots at the centre of the retina are almost unique to it.
+- Not related to Sjögren’s syndrome (dry eyes and mouth).
+## B
+It is very rare, at well under 1 in 100,000 in most countries. It is more common in northern Sweden, where a founder variant came from one ancestor. It is found worldwide, mostly where parents are related.
+## T
+### Biology
+Fatty aldehyde dehydrogenase (FALDH) turns fatty aldehydes into fatty acids. Without it, aldehydes stick to proteins and fats. In skin, the fat packets are abnormal, so water leaks and scale forms. In brain, myelin is thin and late. Leukotriene B4 is not broken down, and this may drive the itch.
+### The gene
+ALDH3A2 is on 17p11.2. A 2019 database had 178 people with 90 different variants, of all kinds. The three main signs were seen in almost all.
+| Step blocked | Result |
+| Fatty aldehyde to acid | Damage to myelin and skin |
+| Leukotriene B4 breakdown | Itch |
+| Phytanic acid path | A small overlap with Refsum disease |
+## H
+- Weeks at birth. Skin on day one: red, thick or peeling?
+- Itch. Does it stop sleep?
+- When did he sit, walk and talk?
+- Tight heels, tiptoe walking, scissoring.
+- Dislike of bright light. Short sight.
+- Fits (about 4 in 10).
+- Mood: often cheerful and sociable.
+- Are the parents related, or from the same village?
+## E
+| Look at | Find |
+| Skin | Brownish or yellow thick lines on neck, tummy and folds; face clear |
+| Redness | Little after the first weeks |
+| Legs | Stiff, brisk reflexes, short heel cords |
+| Arms | Less affected |
+| Speech | Slow and slurred |
+| Eyes | Shiny white or yellow dots round the centre; short sight |
+| Hair, nails | Normal |
+How to spot it early: a scaly baby born before 37 weeks, whose skin is itchy. Itch is not a big feature in most other types at this age. Test before stiffness begins.
+## I
+- R165 when skin leads. The gene is also on R61 (hereditary spastic paraplegia, childhood onset) and R27.
+- MRI: white matter change around the ventricles.
+- MR spectroscopy: a tall fat peak at 1.3 ppm and a small one at 0.9 ppm.
+- Eye scan (OCT): dots, small holes and a thin centre.
+- FALDH enzyme test in skin cells, if variants are unclear.
+- EEG if fits. Hip X-rays for stiffness.
+## V
+### Early birth (Netherlands, 2018)
+Of 33 Dutch people with known dates, 24 (73%) were born early, at a middle value of 36 weeks. In published cases it was 59%. The fetus itself seems to start labour, through fats in the fluid. This is a rare example of a fetal gene causing early birth.
+### Zileuton for itch
+| Study | Result |
+| Five people, 3 months (2001) | Less itch, better well-being. No change on MRI |
+| Randomised crossover trial (2016) | Very small, and published as a letter. We could not read the result, as there is no abstract |
+Zileuton blocks leukotriene production. We found no UK licence for it when we checked. It needs a specialist and liver tests.
+### Anaesthetics (US, 2020)
+Fourteen people had 48 anaesthetics with no serious problem. Heart stickers and drips would not stay on the scaly skin. Plan for wraps and stitches.
+### Other treatment
+New ideas include drugs that mop up aldehydes, and gene therapy. None is proven in this syndrome.
+## X
+### Worked example: a healthy sister
+Her brother is affected. She is well. What is the risk to her child?
+- She is a carrier: 2/3.
+- Partner’s carrier chance, if 1 in a million have the disease: 1 in 500.
+- Child: 2/3 × 1/500 × 1/4 = 1 in 3,000.
+In an area with a founder variant, say 1 in 100 are carriers:
+- Child: 2/3 × 1/100 × 1/4 = 1 in 600.
+Offer her a carrier test, and test her partner if she is a carrier.
+### Recurrence
+| Setting | Chance |
+| Same parents | 1 in 4 |
+| Affected person’s children | All carriers |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-autosomal-recessive-congenital-ichthyosis">Recessive ichthyosis</a> | No stiffness; less itch |
+| ELOVL4 disease | Severe fits, stiffness, early death |
+| ELOVL1 disease | Stiffness, deafness, poor sight |
+| Multiple sulfatase deficiency | Loss of skills; coarse face |
+| <a href="#ref-trichothiodystrophy">Trichothiodystrophy</a> | Brittle hair |
+| <a href="#ref-gaucher-disease">Gaucher disease</a> type 2 | Large spleen; early death |
+| CEDNIK syndrome (SNAP29) | Small head; nerve damage |
+| Cerebral palsy with dry skin | No itch or retinal dots; normal genes |
+## N
+- Skills are gained, though late. Loss of skills is not typical after the first years.
+- Some walk with aids. Many use a wheelchair.
+- Learning disability is mostly mild to moderate.
+- Itch is lifelong and often the worst part.
+- Most live well into adult life.
+## M
+| Problem | Plan |
+| Scale | Daily baths, moisturiser, urea creams; oral retinoid in some |
+| Itch | Cooling, sedating antihistamine at night in the short term; specialist drugs |
+| Stiffness | Physiotherapy, splints, botulinum toxin, baclofen, tendon surgery |
+| Hips and spine | Regular X-rays, as in cerebral palsy |
+| Eyes | Glasses, tinted lenses, yearly checks |
+| Fits | Usual drugs |
+| Speech | Therapy and communication aids |
+| Heat | Cooling plan, as sweat is reduced |
+A diet with less long-chain fat and more MCT has been tried in a few. The benefit is not proven.
+## G
+- “The skin and the brain share the same problem with fats.”
+- Tell parents early that stiffness may come, if the gene test is made in a baby. Offer therapy from the start.
+- Say clearly that this is not Sjögren’s syndrome. Letters are often misread.
+- Test newborn brothers and sisters.
+- Carriers are well.
+- Ask which problem troubles the family most. It is often itch and broken sleep, and not the stiffness.
+- Share the plan with school: heat, sore skin, tired legs, light and extra time to speak.
+## P
+- Known variants: CVS, amniocentesis or PGT.
+- Pregnancy with an affected baby: watch for early labour, and plan steroids for the lungs.
+- Affected women: retinoids must be stopped well before pregnancy.
+## Q
+? Name the three main signs.
+= Ichthyosis, spastic legs and learning disability.
+? Which gene and enzyme?
+= ALDH3A2; fatty aldehyde dehydrogenase.
+? What is seen in the eye?
+= Shiny dots round the centre of the retina.
+? What is the clue at birth?
+= Early birth with scaly, itchy skin.
+? What does MR spectroscopy show?
+= A fat (lipid) peak at 1.3 ppm.
+## W
+- Scaly baby who is late to sit, or has tight heels: neurology and R165 now.
+- First fit: same-day assessment.
+- Sudden pain in a stiff hip: check for dislocation.
+- Loss of skills in an older child: think again. Another condition is likely.
+## S
+Ichthyosis Support Group, Contact, Metabolic Support UK.
+## R
+- [Weustenfeld 2019: 178 people](https://doi.org/10.1002/humu.23679)
+- [Bindu 2020: review](https://doi.org/10.2147/TACG.S193969)
+- [Staps 2018: early birth](https://doi.org/10.1515/jpm-2017-0187)
+- [Willemsen 2001: zileuton](https://doi.org/10.1007/s004310100838)
+- [Franzen 2020: anaesthetics](https://doi.org/10.1111/pan.14034)
+
+@epidermolysis-bullosa-simplex
+## K
+- Skin splits inside the lowest layer of the epidermis. Blisters heal with little or no scar.
+- KRT5 and KRT14, mostly dominant.
+- The common type gives sore blistered feet from walking age. The severe type starts at birth and eases with age.
+- Do not miss PLEC (weak muscles) or KLHL24 (heart failure and dangerous rhythms).
+- Test: R164. All UK patients can use the NHS epidermolysis bullosa (EB) service.
+- Lance blisters. Leave the roof on.
+## B
+| England and Wales, 2002 to 2021 | Rate |
+| Living with this type | 17 per million, about 1 in 59,000 |
+| Births | 32.5 per million, about 1 in 31,000 |
+| Living with any type of EB | 34.8 per million |
+Mild cases often never reach a clinic, so the true number is higher.
+## T
+| Type | Gene | Picture |
+| Localised | KRT5, KRT14 | Hands and feet; worse in heat |
+| Intermediate | KRT5, KRT14 | Wider, but mild |
+| Severe | KRT5, KRT14 | From birth; clusters in rings; thick palms and soles |
+| Mottled pigment | KRT5, often p.Pro25Leu | Freckled skin |
+| Recessive | KRT14, EXPH5, DST | Mild to severe |
+| With muscular dystrophy | PLEC (recessive) | Weakness from childhood to adult life |
+| With pyloric atresia | PLEC (recessive) | Stomach blocked at birth; often fatal |
+| With heart disease | KLHL24 (dominant, start of the gene) | Raw legs at birth; later scars like cobwebs |
+### Biology
+K5 and K14 pair up to make ropes inside the lowest skin cells. A small change at the end of the rod part does the most harm, as this is where pairs join. The bad protein spoils the good one, so dominant disease is worse than a missing copy. In the severe type, the ropes fall into clumps.
+KLHL24 normally tags keratin and desmin for removal. The known variants make a shorter protein that lasts too long. It then clears too much of both, and the heart needs desmin.
+## H
+- Age at first blister. At birth, crawling, walking, or army training?
+- Hot weather, new shoes, sport.
+- Mouth, nails, hoarse voice, eyes.
+- Bare skin on the legs at birth.
+- Weak muscles, falls, tiredness.
+- Fainting, breathlessness, palpitations.
+- Family with “soft feet”, heart failure or sudden death.
+## E
+| Look at | Find |
+| Where | Soles, palms, waistband, nappy line |
+| Shape | Rings or clusters (severe type) |
+| Healing | Dark marks, no scar. A scar means another type or KLHL24 |
+| Palms, soles | Thick skin |
+| Nails | Thick, or shed and regrow |
+| Muscles | Lids, face, hips and shoulders |
+| Heart | Pulse, murmur, failure |
+Do not rub the skin to test it. Ask to see phone pictures of blisters.
+## I
+- R164. The panel has KRT5, KRT14, PLEC, EXPH5, DST and KLHL24.
+- Skin biopsy with antigen mapping gives the level of the split in days. Use it in ill newborns.
+- CK in all with PLEC. ECG, echocardiogram and heart MRI with KLHL24.
+- Heart disease in a family with fragile skin: KLHL24 is also on R135 and R138.
+## V
+### How common? (England and Wales, 2022)
+The NHS database held 2,594 people. The team think that late diagnosis explains why fewer mild cases are now found at birth.
+### PLEC (Taiwan, 2025)
+In 9 people, one missense or in-frame variant went with milder or later weakness. Two null variants gave the worst disease.
+### KLHL24
+| Report | Finding |
+| Two children, Rome (2026) | Dangerous heartbeats and scarring already in childhood. One had an implanted defibrillator |
+| Review of the gene (2019) | Dilated cardiomyopathy is a strong link |
+The Rome team advise heart checks from an early age, and not only in adults. Two lost copies of the gene are different. They cause thick heart muscle without skin disease.
+### Cancer (US registry, 2009)
+In the severe type, 44% had a basal cell skin cancer by age 55. Yearly skin checks from adult life are sensible.
+### New treatments
+Drugs that calm skin inflammation, such as apremilast, are in trials. A 2026 laboratory study suggests that methylation at NLRP7 changes severity. None is ready for clinic. Birch bark extract was tested in dystrophic, junctional and Kindler types, and not in this one.
+## X
+### Worked example: a new case with well parents
+Example figures. A baby has a wide type. Say 90% are new dominant variants and 10% are recessive.
+- Recurrence = 0.9 × 1% + 0.1 × 25%.
+- = 0.9% + 2.5% = 3.4%.
+After the gene test, this becomes about 1% or 25%.
+### Recurrence
+| Setting | Chance |
+| Dominant, parent affected | 1 in 2. Severity is alike within a family |
+| New dominant variant | About 1%, for mosaicism |
+| PLEC, or two KRT14 variants | 1 in 4 |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-dystrophic-epidermolysis-bullosa">Dystrophic type</a> | Scars, milia, lost nails |
+| <a href="#ref-junctional-epidermolysis-bullosa">Junctional type</a> | Hoarse cry; pitted enamel |
+| Kindler syndrome (FERMT1) | Sun reaction; mottled thin skin |
+| Epidermolytic ichthyosis | Blisters, then thick scale |
+| <a href="#ref-incontinentia-pigmenti">Incontinentia pigmenti</a> | Girl; blisters in lines |
+| Newborn herpes, bullous impetigo | Swab; treat first |
+| Pachyonychia congenita | Painful soles; thick nails |
+| Friction blisters | Only with extreme effort |
+## N
+- Localised: normal life span. Pain limits walking and jobs.
+- Severe: some deaths in infancy from infection. Blisters lessen after childhood, but thick soles remain.
+- PLEC: slow muscle weakness; drooping lids; breathing problems in some.
+- KLHL24: heart failure from the teens to the thirties.
+## M
+| Need | Plan |
+| Blisters | Prick at the lowest point with a clean needle; press out; leave the roof |
+| Feet | Soft, cool shoes; seams outside; silver-lined socks; cornflour; podiatry |
+| Heat | Cool rooms; fans; plan sport for cool times |
+| Sweat | Botulinum toxin in some |
+| Baby | No tape, no name bands; lift with a pad; padded nappies |
+| Thick soles | Gentle filing; urea |
+| Pain | Before activity as well as after |
+| KLHL24 | Cardiology for life; early defibrillator talk |
+| Work and benefits | Letter about standing and walking |
+## G
+- “The ropes inside your skin cells are weaker, so rubbing makes the layers slip.”
+- Many adults were never told the cause. Relatives may wish to know.
+- Reassure localised families: this type does not turn into the severe scarring type.
+- With KLHL24, test all relatives with fragile skin or heart disease.
+- School plan: shoes, trips, hot days, no plasters.
+## P
+- Prenatal testing and PGT with a known variant. Families differ in their views on mild types.
+- Birth: vaginal birth is usually fine. Avoid scalp clips and suction cups.
+- KLHL24 or PLEC in the mother: heart and muscle checks before pregnancy.
+## Q
+? Where does the skin split?
+= Inside the lowest layer of epidermal cells.
+? Which two keratins?
+= K5 and K14.
+? Which gene needs heart checks from childhood?
+= KLHL24.
+? Which gene links blisters with weak muscles?
+= PLEC.
+? What should you do with a blister?
+= Lance and drain it, and leave the roof on.
+## W
+- Newborn with blisters: treat for herpes until excluded; call the EB nurses the same day.
+- Vomiting baby with blisters: think of pyloric atresia.
+- Faint or palpitations with fragile skin: urgent ECG.
+- Hot, spreading redness: same-day antibiotics.
+- New sore or lump that does not heal in an adult: biopsy.
+## S
+DEBRA UK, Muscular Dystrophy UK, Cardiomyopathy UK.
+## R
+- [Petrof 2022: England and Wales](https://doi.org/10.1111/bjd.20958)
+- [Has 2020: classification](https://doi.org/10.1111/bjd.18921)
+- [Yang 2025: PLEC](https://doi.org/10.1111/1346-8138.17785)
+- [Cantarutti 2026: KLHL24 in children](https://doi.org/10.1016/j.jaccas.2025.106127)
+- [Fine 2009: cancer risk](https://doi.org/10.1016/j.jaad.2008.09.035)
+- [Wally 2025: review of keratin types](https://doi.org/10.1186/s13023-025-03822-0)
+
+@junctional-epidermolysis-bullosa
+## K
+- Skin splits at the join between the top and lower layers.
+- Severe type: no laminin-332. Median survival in England and Wales is now about 13 months.
+- A hoarse cry, raw nail beds and poor growth are the key signs.
+- Intermediate type: adult life, with hair loss, pitted enamel and a skin cancer risk.
+- Vomiting at birth: pyloric atresia (ITGB4, ITGA6).
+- Autosomal recessive. Always test both parents.
+## B
+| England and Wales | Rate |
+| Births | 8.9 per million, about 1 in 112,000 |
+| Living | 1 per million |
+Births are much more common than living people, because most babies with the severe type die. Births of the severe type have fallen over 19 years. The authors think genetic advice explains part of this.
+## T
+| Gene | Protein | Picture |
+| LAMB3 (about 80%), LAMA3, LAMC2 | Laminin-332 | Two null copies: severe. Others: intermediate |
+| COL17A1 | Collagen XVII | Intermediate; enamel; hair loss |
+| ITGB4, ITGA6 | Integrin | With pyloric atresia |
+| ITGA3 | Integrin | Lung and kidney disease |
+| LAMA3 (one part) | Laminin alpha-3a | LOC syndrome: raw tissue in eyes and voice box |
+### Biology
+Laminin-332 is a thread that ties the cell to the layer below. It is made of three chains, so loss of any one chain removes the whole thread. Most severe cases have stop variants. LAMB3 p.Arg635Ter is common in Europeans. Some people grow patches of normal skin, as a cell has corrected itself (revertant mosaicism). This is seen most with COL17A1.
+## H
+- Blisters or raw skin at birth. Where?
+- Cry: weak or hoarse? Noisy breathing?
+- Vomiting, swollen tummy, extra fluid in pregnancy.
+- Weight gain and feeds.
+- Urine: pain, blood, retention.
+- Babies who died in the family. Related parents.
+- Older people: hair, teeth, wounds that do not heal.
+## E
+| Look at | Find |
+| Fingers | Red, swollen, nails lost |
+| Face | Raw red tissue round mouth and nose, sparing the lips |
+| Voice | Hoarse; noise on breathing in |
+| Skin | Large raw areas; thin scars; few milia |
+| Teeth | Pits in enamel of all teeth |
+| Scalp | Hair thin or lost |
+| Relatives | Parents may have pitted enamel |
+The skin at birth may look mild. This misleads teams. Do not reassure until the gene result is back.
+## I
+- Call the NHS EB team on day one. They will come or advise.
+- Biopsy of a new blister for antigen mapping: result in days.
+- R164 on the baby and both parents at the same time. Ask for urgent testing.
+- X-ray and ultrasound if vomiting or if fluid was high in pregnancy.
+- Airway look only by a team that knows EB.
+- ITGB4 and ITGA6: kidney and bladder scan.
+## V
+### Survival
+| Study | Result |
+| Netherlands, 22 babies (2011) | Mean life span 5.8 months; range 2 weeks to 33 months |
+| England and Wales, last 5 years to 2021 | Median 12.7 months |
+Longer life is not always a better life. Use these figures with care, and ask what matters to the family.
+### Which gene? (Netherlands)
+LAMB3 in 19 of 22, LAMA3 in 2 and LAMC2 in 1. Antigen mapping showed no laminin-332 in 91%, and very little in the rest.
+### Gentamicin (Germany, 2019)
+This antibiotic can make cells read through a stop variant. Five babies had injections for 3 weeks. Skin was better in four. Weight did not improve, and all still died. It may ease symptoms. It is not a cure, and it can harm hearing and kidneys.
+### Birch bark extract
+The EASE trial had 223 people, mostly with the dystrophic type. Wounds closed by day 45 in 41%, against 29% with plain gel. NICE recommends it for the junctional and dystrophic types from 6 months of age (HST28, 2023).
+### Whole-skin gene therapy
+In 2017 a boy in Germany with LAMB3 disease had about 80% of his skin replaced with corrected skin grown in a laboratory. It has held. It is still research, and small numbers have been treated.
+## X
+### Worked example: checking the carrier rate
+In the Netherlands, 4 in a million babies have the severe type.
+- Faulty copies: square root of 0.000004 = 0.002.
+- Carriers: 2 × 0.002 = 1 in 250.
+The study gave 1 in 249, so the sum fits.
+### Worked example: an uncle asks
+His brother’s baby died. His partner is unrelated.
+- He is a carrier: 1/2. She is: 1/249.
+- Child affected: 1/2 × 1/249 × 1/4 = about 1 in 2,000.
+A test for the family variant can settle this.
+### When only one parent is a carrier
+The baby may have two copies of one parent’s chromosome 1 (isodisomy), as LAMB3 is on 1q. Recurrence is then very low, and not 1 in 4. Check that the parent is the biological parent, and look for a deletion on the other copy.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-dystrophic-epidermolysis-bullosa">Dystrophic type</a> | Bare legs; milia; scars |
+| <a href="#ref-epidermolysis-bullosa-simplex">Severe simplex</a> | Clusters; improves |
+| Newborn herpes | Swab; treat first |
+| Staphylococcal scalded skin | Later; tender red skin; mouth clear |
+| Aplasia cutis | One area of missing skin |
+| Restrictive dermopathy | Tight skin; fixed joints |
+| <a href="#ref-amelogenesis-imperfecta">Enamel disease alone</a> | LAMB3 or COL17A1, one copy |
+## N
+- Severe: weight loss despite feeds, airway blockage or infection.
+- Intermediate: blisters lessen; scalp hair loss; teeth fail early.
+- Skin cancer in adults, often on the lower legs.
+- Pyloric atresia type: about half or more die as babies. Survivors can have mild skin and bladder disease.
+## M
+| Situation | Plan |
+| First days | EB nurse; non-stick dressings; no tape; cannula held with bandage |
+| Pain | Regular, before dressings; morphine if needed |
+| Severe type | Comfort care, shared with the hospice; talk about the airway early |
+| Tracheostomy, feeding tube | Seldom help in the severe type. Decide with the family and the EB centre |
+| Intermediate type | Dental care from the first tooth; birch bark gel; nutrition |
+| Adults | Skin check every 6 to 12 months; biopsy of odd wounds |
+| Pyloric atresia | Surgery with EB advice |
+## G
+- Speak early, with the palliative team, once the type is known.
+- “The thread that holds the skin layers together is missing.”
+- Offer memory making. Offer bereavement support.
+- Tell parents they did nothing wrong.
+- See them again after 2 to 3 months about future pregnancies.
+- Explain to carriers that pitted teeth can occur, and that there are no blisters.
+## P
+- CVS from 11 weeks, or PGT.
+- Scan clues: large stomach and extra fluid (pyloric atresia); “snowflakes” in the fluid.
+- Non-invasive testing for a single gene may be possible. Ask the laboratory.
+- Birth: gentle handling, EB nurse and dressings ready.
+## Q
+? Which protein is lost in the severe type?
+= Laminin-332.
+? Which gene is found most often?
+= LAMB3, in about 80%.
+? Name two bedside clues.
+= Hoarse cry and raw nail beds.
+? Blisters with vomiting at birth: which genes?
+= ITGB4 or ITGA6 (and PLEC).
+? Why test both parents?
+= One-parent isodisomy gives a very low recurrence, and not 1 in 4.
+## W
+- Noisy breathing or blue spells: call the airway and palliative teams now.
+- Vomiting in the first days: X-ray today.
+- No urine: ultrasound; blisters can block the outlet.
+- Adult wound that does not heal in 4 weeks: biopsy.
+- Fever in a baby with open skin: same-day hospital.
+## S
+DEBRA UK, Child Bereavement UK, Together for Short Lives.
+## R
+- [Petrof 2022: England and Wales](https://doi.org/10.1111/bjd.20958)
+- [Yuen 2011: 22 babies in the Netherlands](https://doi.org/10.1111/j.1365-2133.2011.10553.x)
+- [Hammersen 2019: gentamicin](https://doi.org/10.1159/000499906)
+- [Kern 2023: birch bark gel trial](https://doi.org/10.1093/bjd/ljac001)
+- [Hirsch 2017: whole-skin gene therapy](https://doi.org/10.1038/nature24487)
+- [Saad 2024: guideline for newborns](https://doi.org/10.1093/bjd/ljae006)
+- [NICE HST28: birch bark extract](https://www.nice.org.uk/guidance/hst28)
+
+@dystrophic-epidermolysis-bullosa
+## K
+- The split is below the skin’s base layer. It heals with scars and milia.
+- One gene: COL7A1. It can be dominant (mild) or recessive (mild to severe).
+- A mild child with well parents can be either. Test the parents before you give a risk.
+- Severe recessive type: fused hands, narrow gullet, anaemia, and skin cancer from the teens.
+- Skin cancer is the main cause of death in adults.
+- Birch bark gel is an NHS option. A gene therapy gel got a UK licence in May 2026.
+## B
+| England and Wales | Rate |
+| Births | 26.1 per million, about 1 in 38,000 |
+| Living | 10.7 per million, about 1 in 93,000 |
+Births of the severe recessive type have fallen since 2002.
+## T
+| Type | Variants | Picture |
+| Dominant | One copy; glycine swap | Knees, elbows, hands; nail loss |
+| Recessive, severe | Two null | All over; fused fingers |
+| Recessive, intermediate | One milder copy | Between the two |
+| Inversa | Certain arginine or glycine changes | Folds, mouth, gullet, ear canals |
+| Pruriginosa | Dominant or recessive | Intense itch; thick shins |
+| Self-improving | Mostly dominant | Blisters at birth that ease by age 1 to 2 |
+### Biology
+Type VII collagen forms loops (anchoring fibrils) that hold the base layer to the deeper skin. Three chains twist together, with glycine at every third place. A larger amino acid there jams the twist and spoils the normal chains, so one copy is enough. A null variant makes no protein, and one good copy is enough for normal skin. So most carriers are well.
+## H
+- Bare areas at birth, often on the lower legs.
+- Mouth pain, swallowing, food sticking, reflux, constipation.
+- Itch and pain (0 to 10). Sleep.
+- Hands: writing, dressing, past surgery.
+- Wounds: any that changed, smell, bleed or hurt more?
+- Tiredness, breathlessness.
+- Parents: any lost toenails, or scars on knees?
+## E
+| Look at | Find |
+| Skin | Scars, milia (tiny white cysts), wounds |
+| Hands and feet | Webbing, “mitten” shape |
+| Nails | Lost or thick |
+| Mouth | Small opening; tongue tied down |
+| Eyes | Scratches, scars |
+| Growth, puberty | Late |
+| Every wound | Raised, hard, deep or painful: biopsy |
+Look at both parents’ toenails with shoes off. A missing big toenail may be the only sign of the dominant type.
+## I
+- R164 with parents’ samples. The panel has COL7A1.
+- Newborn: biopsy with antigen mapping for a fast answer.
+- Blood count, ferritin, zinc, vitamin D, kidney function, albumin. Every 6 to 12 months in severe disease.
+- Echocardiogram yearly in the severe recessive type.
+- Bone density. Barium swallow if food sticks.
+- Biopsy several sites of any odd wound.
+## V
+### Cancer in the severe recessive type (US registry, 3,280 people, 2009)
+| Age | Had squamous cancer | Died of it |
+| 20 | 7.5% | Few |
+| 35 | 68% | 39% |
+| 45 | 80% | 70% |
+| 55 | 90% | 79% |
+These data come from 1986 to 2002, and care has improved. A 2024 review of 157 cases found a median age of 30 at diagnosis, and as young as 6. Survival after the first cancer was often 2 to 4 years. Newer immune drugs may add time, but groups were tiny.
+### Other causes of death
+| Organ | Risk in the severe recessive type |
+| Kidney failure | 12% died of it by 35 |
+| Heart muscle disease | 4.5% from age 20; 19% by 35 if kidney failure is counted |
+### New wound treatments
+| Treatment | Trial | UK status, December 2026 |
+| Birch bark gel | 223 people. Closed by day 45 in 41%, against 29% | NICE yes, from 6 months (HST28) |
+| Beremagene geperpavec (Vyjuvek), a gel carrying COL7A1 | 31 people. Healed at 6 months in 67%, against 22% | MHRA licence 15 May 2026, from birth. NICE draft was not in favour. We could not confirm a final decision |
+| Prademagene zamikeracel (Zevaskyn), own skin sheets with the gene added | 11 people, 43 wound pairs. Half healed or better in 81%, against 16% | US approval 2025. We found no UK approval |
+All three trials were paid for by the makers. They treat wounds, and not the gullet or cancer risk. The gene in the gel does not join the patient’s DNA, so it must be repeated.
+## X
+### Worked example: a mild child, well parents
+Example figures. Say half of such children have a new dominant variant and half have two recessive variants.
+- Recurrence = 0.5 × 1% + 0.5 × 25% = 13%.
+After testing:
+| Result | Recurrence |
+| One glycine variant, not in either parent | About 1% |
+| Two variants, one from each parent | 25% |
+| One glycine variant, in a parent with nail loss | 50% |
+### Worked example: the future child of an affected person
+Severe recessive disease affects, say, 1 in 300,000 births. Carriers are then 1 in 274.
+- Child affected = 1/274 × 1/2 = about 1 in 550.
+## D
+| Condition | Tells it apart |
+| <a href="#ref-junctional-epidermolysis-bullosa">Junctional type</a> | Hoarse; enamel; few milia |
+| <a href="#ref-epidermolysis-bullosa-simplex">Simplex</a> | No scars |
+| Kindler syndrome (FERMT1) | Sun reaction; gum disease |
+| Epidermolysis bullosa acquisita | Adult onset; antibodies |
+| <a href="#ref-blistering-porphyrias">Porphyria cutanea tarda</a> | Adult; backs of hands |
+| Lichen planus, eczema | Like pruriginosa; look for scars |
+## N
+- Dominant: normal life span. Blisters lessen.
+- Severe recessive: fingers fuse in childhood without splints. Feeding becomes hard by school age.
+- Anaemia, late puberty and thin bones are common.
+- Many now live into their thirties and beyond.
+## M
+| Need | Plan |
+| Team | EB centre: Great Ormond Street, Birmingham Children’s, Guy’s and St Thomas’, Solihull |
+| Skin | Non-stick dressings; lance blisters; bleach or salt baths by advice |
+| Pain and itch | Before dressings; gabapentin and others |
+| Food | Dietitian; gastrostomy; gullet stretching |
+| Hands | Splints, wraps, surgery |
+| Cancer | Full skin check every 3 to 6 months from about age 10 in severe disease; wide removal |
+| Teeth, eyes | Specialist checks |
+| Heart, kidneys, bone | Yearly tests |
+| Wound treatments | As above, through the centre |
+## G
+- “The anchors that hold the skin down are missing or weak.”
+- Explain dominant and recessive with a drawing. Families mix them up.
+- Talk about cancer in the early teens, with a clear plan for checks.
+- Be honest about headlines. The new gels help wounds heal. They do not cure.
+- Parents spend hours on dressings. Ask about sleep, work and money.
+## P
+- CVS, amniocentesis or PGT.
+- Dominant type in the mother: usually safe pregnancy. Vaginal birth is often fine.
+- Severe type: plan with anaesthetic, EB and obstetric teams. A small mouth makes a breathing tube hard.
+- Newborn: no tape, no clips; EB nurse on call.
+## Q
+? Which gene causes all dystrophic types?
+= COL7A1.
+? Why do glycine changes act dominantly?
+= They jam the triple twist, and so spoil the normal chains.
+? What is the main cause of death in adults with the severe type?
+= Squamous cell skin cancer.
+? From what age are regular cancer checks started?
+= About 10 in severe disease.
+? Mild child, well parents: what must you do first?
+= Test the parents.
+## W
+- Wound that is raised, hard, deep, painful or not healing in 4 weeks: biopsy within days.
+- Cannot swallow saliva: emergency.
+- Breathless or swollen legs: heart and kidney tests now.
+- Red, painful eye: same-day eye care.
+- Fever and spreading redness: same-day antibiotics.
+## S
+DEBRA UK, Changing Faces.
+## R
+- [Petrof 2022: England and Wales](https://doi.org/10.1111/bjd.20958)
+- [Fine 2009: cancer risk](https://doi.org/10.1016/j.jaad.2008.09.035)
+- [Fine 2008: heart disease](https://doi.org/10.1111/j.1365-2133.2008.08697.x)
+- [Hwang 2024: 157 cancers](https://doi.org/10.1186/s13023-024-03190-1)
+- [Kern 2023: birch bark gel](https://doi.org/10.1093/bjd/ljac001)
+- [Guide 2022: gene therapy gel](https://doi.org/10.1056/NEJMoa2206663)
+- [Tang 2025: gene-corrected skin sheets](https://doi.org/10.1016/S0140-6736%2825%2900778-0)
+- [MHRA 2026: Vyjuvek approval](https://www.gov.uk/government/news/mhra-approves-beremagene-geperpavec-vyjuvek-for-the-treatment-of-dystrophic-epidermolysis-bullosa)
+- [NICE: gene therapy gel, in progress](https://www.nice.org.uk/guidance/indevelopment/gid-ta10868)
+
+@hidrotic-ectodermal-dysplasia-clouston
+## K
+- Three signs: thick or lost nails, thin hair and thick palms and soles.
+- Sweat and teeth are normal. This separates it from the EDA type.
+- GJB6 (connexin 30). Autosomal dominant.
+- Four variants explain almost all cases.
+- Often called a fungal nail infection for years.
+- Test: R163.
+## B
+Rare, with no good UK figure. It is well known in French-Canadian families, from one ancestor, and is found worldwide.
+## T
+### Biology
+Connexin 30 forms tiny tunnels between skin cells. Small signals pass through them. The known variants change one amino acid. They make tunnels that leak or work wrongly, so cells grow too much and some die.
+| Variant | Notes |
+| p.Gly11Arg | Common, French-Canadian and others |
+| p.Ala88Val | Common in many groups |
+| p.Val37Glu, p.Asp50Asn | Less common |
+### One region, three kinds of problem
+| Change on 13q12 | Result |
+| These GJB6 variants | Clouston syndrome, hearing usually normal |
+| GJB6 deletion with a GJB2 variant | <a href="#ref-gjb2-connexin-26-deafness">Deafness</a>, as it switches off GJB2 next door |
+| Some dominant GJB2 variants | Deafness with thick skin; KID syndrome |
+So “a GJB6 result” is not enough. Read which variant it is.
+### Name
+“Hidrotic” means with sweat. “Hypohidrotic” means with too little sweat. The words are easy to mix up in letters.
+## H
+- Nails at birth and in infancy: milky, slow growing, thick?
+- Nail bed infections and pain.
+- Hair as a baby. Lost at puberty?
+- Sweating in heat: normal?
+- Teeth: number and shape normal?
+- Sore soles; standing at work.
+- Fungal treatment tried, and for how long?
+- Relatives with wigs, or with nail problems.
+## E
+| Look at | Find |
+| Nails | White in young children; later short, thick, and lifted from the bed |
+| Scalp | Fine, brittle, patchy or no hair |
+| Brows, lashes, body hair | Thin or absent |
+| Palms, soles | Thick skin, worse with age |
+| Knuckles, elbows | Dark, pebbly skin |
+| Finger ends | Wide or clubbed |
+| Teeth, sweat | Normal |
+How to check the nails: look at the free edge from the end of the finger. The nail is thick and does not touch the skin at the far end. In a fungal infection, some nails are usually spared.
+## I
+- R163. GJB6 is on the panel. The wording asks for signs in hair, teeth or sweating, so describe the hair loss on the form.
+- GJB6 is also on R165 and R67, but those are for other questions.
+- Nail clippings for fungus before any long treatment.
+- Hearing test if there is any concern.
+- Biopsy is not needed.
+## V
+### Gene test (GeneReviews, written by a London team, updated 2025)
+A test for the four common variants finds the cause in close to 100% of people with the typical picture. Signs vary a lot, even within one family.
+### It can look like pachyonychia (2003)
+Three families had been told that they had pachyonychia congenita. No keratin variant was found. All had GJB6 variants (p.Gly11Arg or p.Ala88Val). So if keratin genes are normal, look at GJB6.
+| Point | Clouston | Pachyonychia congenita |
+| Hair | Thin or lost | Mostly normal |
+| Soles | Thick; less pain | Severe pain |
+| Mouth | Normal | White patches |
+| Cysts | No | Yes, in some |
+| Genes | GJB6 | KRT6A, KRT6B, KRT6C, KRT16, KRT17 |
+### Infection (Poland, 2016)
+In 5 people from one family, white cells were less good at killing germs. This is one small study. It has not been confirmed.
+### Skin cancer
+Single cases of squamous cancer in the thick skin or nail bed are reported, the latest from India in 2026. The risk is not known, but is likely to be low.
+### Treatment
+We found no trial. Reports describe minoxidil and tretinoin on the scalp, with mixed results. A 2025 review covers stem cell ideas. These are not ready for use.
+## X
+### Worked example: a toddler with normal nails
+A mother is affected. Her son is 2, with normal hair and nails. Say 80% of affected children show signs by 2 (an example figure).
+- Has the variant, no signs yet: 1/2 × 0.2 = 0.10.
+- Does not have it: 1/2 = 0.50.
+- Chance that he has it = 0.10 ÷ 0.60 = 17%.
+A gene test is possible, but there is no early treatment. Waiting is reasonable.
+### Recurrence
+| Setting | Chance |
+| Affected parent | 1 in 2 |
+| New variant, parents clear | About 1% |
+## D
+| Condition | Tells it apart |
+| <a href="#ref-hypohidrotic-ectodermal-dysplasia">Hypohidrotic type (EDA)</a> | Little sweat; missing, cone teeth |
+| Pachyonychia congenita | See the table |
+| <a href="#ref-psoriasis">Psoriasis</a> | Pits in nails; plaques elsewhere |
+| Fungal infection | Starts later; some nails only; positive test |
+| Witkop syndrome (MSX1) | Missing teeth; nails better with age |
+| TP63 conditions | Cleft; hand and foot differences |
+| Alopecia areata | Patches; nails pitted; not from birth |
+| Coffin-Siris syndrome | Small fifth finger nail; delay |
+## N
+- Hair loss may be complete by puberty. Some keep thin hair.
+- Nails get thicker, then smaller. Some are lost after infections.
+- Palms and soles thicken with age.
+- Normal growth, learning and life span.
+- The main burden is looks, sore feet and nail infections.
+## M
+| Need | Plan |
+| Hair | Gentle care; NHS wig help; brow and lash advice |
+| Nails | Podiatry; filing; artificial nails for some |
+| Nail infection | Drain and treat early; nail removal if repeated |
+| Palms, soles | Moisturiser; urea or salicylic acid cream; soft insoles |
+| Sun | Hat and sunscreen on a bare scalp |
+| Mind | Ask about school and work; psychology |
+| Lump or sore that stays | Biopsy |
+There is no need for cooling plans, as sweat is normal.
+## G
+- “The tunnels between skin cells do not work well. This affects hair, nails and thick skin only.”
+- Stop repeated antifungal tablets if tests are negative.
+- Correct the family’s labels. “Ectodermal dysplasia” on the internet often shows the sweat type.
+- Tell them that hearing is usually normal, and that the deafness variants are different.
+- Say that a child may be milder or more affected than the parent.
+## P
+- No special pregnancy care.
+- Prenatal testing and PGT are possible with a known variant. Few families ask.
+- Avoid tretinoin and oral retinoids in pregnancy.
+## Q
+? Name the three main signs.
+= Nail changes, hair loss, and thick palms and soles.
+? What is normal in this type?
+= Sweating and teeth.
+? Which gene and protein?
+= GJB6; connexin 30.
+? Which condition with painful soles can look the same?
+= Pachyonychia congenita.
+? Which GJB6 change matters for deafness?
+= A deletion that also switches off GJB2.
+## W
+- Throbbing, swollen nail fold: same-day care; drain pus.
+- Lump, ulcer or bleeding in thick skin or under a nail: urgent biopsy.
+- Fevers in hot weather with dry skin: wrong diagnosis. Think of EDA.
+- Hearing loss: test GJB2 as well.
+## S
+Ectodermal Dysplasia Society, Alopecia UK.
+## R
+- [GeneReviews: hidrotic ectodermal dysplasia 2](https://www.ncbi.nlm.nih.gov/books/NBK1200/)
+- [Lamartine 2000: GJB6 found](https://doi.org/10.1038/79851)
+- [van Steensel 2003: looks like pachyonychia](https://doi.org/10.1046/j.1523-1747.2003.12527.x)
+- [Pietrzak 2016: white cells](https://doi.org/10.1111/ijd.13152)
+- [Sprecher 2025: new names for thick palms and soles](https://doi.org/10.1093/bjd/ljaf054)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
