@@ -13379,6 +13379,8 @@ Among 1.56 million births in four US states, IVF was linked with VACTERL (odds r
 Of 2,288 children with three or more defects, 8 had cancer before 18, against a lower rate in others (hazard ratio 3). Most were embryonal tumours. This may partly reflect hidden syndromes. No screening is advised.
 ### Genital and bladder problems (2024)
 In 211 patients with two or more features, 34% had a genital anomaly. Most needed surgery or affected function. Bladder problems were also common.
+### A blood methylation pattern (2024)
+A shared pattern was found in 40 of 53 people with VACTERL or oculoauriculovertebral features. It is early evidence from one group. See <a href="#ref-approach-methylation-signatures">Methylation signatures</a>.
 ### A lesson in second looks (2026)
 A family with VACTERL over three generations turned out to have a rare form of Diamond-Blackfan anaemia. So family history changes the question.
 ## X
@@ -13532,7 +13534,7 @@ An Australian clinic tested 157 children by microarray. A rare change was found 
 ### New Australian criteria (2026)
 These set a minimum level of alcohol exposure. The UK guide does not set one. This may change how studies compare.
 ### Blood and methylation markers
-Research is active. In 2026 no marker was ready for clinic use.
+A 2025 study found a blood methylation pattern in fetal alcohol syndrome. It was positive in only 8 of 24 people with the partial form and 6 of 16 with suspected disease. A positive result supports the diagnosis; a negative one does not exclude it. It is not a routine NHS test. See <a href="#ref-approach-methylation-signatures">Methylation signatures</a>.
 ### Choline
 Small trials suggest that early choline may help thinking in some children. It is not standard UK care.
 ## X
@@ -45079,4 +45081,150 @@ British Heart Foundation. HEART UK. Beat SCAD.
 - [Khera 2016: genes and lifestyle](https://doi.org/10.1056/NEJMoa1605086)
 - [Marenberg 1994: twins](https://doi.org/10.1056/NEJM199404143301503)
 - [Kronenberg 2022: lipoprotein(a)](https://doi.org/10.1093/eurheartj/ehac361)
+
+@approach-methylation-signatures
+## K
+- Some conditions leave a stable pattern of methyl marks across the genome in blood. This is an episignature.
+- One blood test can compare a person with many known patterns at once.
+- Best use today: to decide whether an uncertain variant (VUS) is harmful.
+- New since 2024: patterns for harm from valproate and alcohol in the womb, and for VACTERL.
+- For fetal alcohol syndrome, a positive result supports the diagnosis. A negative result does not exclude it.
+- NHS test R431 is for a plausible VUS in a listed gene. It is not an open test for exposure in the womb.
+- It cannot replace a careful history, growth, face and development.
+## B
+Methylation is a small chemical tag on DNA that helps to switch genes on and off. Genes that write, read or remove such tags cause disorders with widespread changes: Kabuki, Sotos, ATRX, Coffin-Siris and many others. In 2021, 57 patterns covered 65 syndromes. One commercial US list in 2026 covers more than 180 genes and disorders. Exposure in the womb can also leave a lasting mark, which is why the method is now being tried for teratogens.
+## T
+### How the test works
+| Step | What happens |
+| Sample | Blood DNA, best after 6 months of age |
+| Array | Reads up to about 850,000 sites |
+| Compare | Computer matches known patterns |
+| Score | 0 to 1; near 1 fits |
+| Report | Positive, negative or unclear |
+### What else the array can show
+- Imprinting faults: Beckwith-Wiedemann, Angelman, Prader-Willi, Temple.
+- Silenced genes: fragile X and other repeat disorders.
+- Some deletions and duplications.
+### How strong is the evidence?
+| Condition | Evidence | Clinic use |
+| Many single gene disorders | Strong | VUS: yes |
+| Fetal valproate | 67 people, one study | Some labs, on request |
+| Fetal alcohol syndrome | 93 people, one study | Supporting evidence only |
+| VACTERL, OAVS | 40 of 53 positive | Early; some labs |
+| Diabetes in the womb | Small study | Research |
+## H
+- What is the question: a variant, a syndrome, or an exposure?
+- Exact variant, gene and parent results.
+- Medicines in pregnancy: name, dose, weeks. Valproate for epilepsy, mood or migraine.
+- Alcohol: ask everybody, gently, without blame. Many birth mothers cannot be asked, as with adoption.
+- Diabetes in pregnancy.
+- Age now. Blood transfusion or bone marrow transplant, which can mislead a blood test.
+- Tests already done: microarray, genome, fragile X.
+- What would change if the result were positive, negative or unclear?
+## E
+| Look for | How | Suggests |
+| Eye openings | Measure with a ruler | Short: alcohol |
+| Groove above lip | Compare with the photo guide | Smooth: alcohol |
+| Upper lip | Side light, lips closed | Thin: alcohol, valproate |
+| Forehead | Look for a ridge | Valproate |
+| Brows, nose | Shape | Neat brows, short nose: valproate |
+| Spine | Look and feel | Spina bifida: valproate |
+| Thumbs, forearms | Compare sides | Radial defect: valproate, VACTERL |
+| Finger pads, long eye openings | Look | Kabuki |
+| Growth, head | Plot | Large: Sotos. Small: alcohol |
+## I
+### Before you request it
+1. Microarray (R28) and sequencing (R27) by their criteria. These find most causes.
+2. Test parents for any uncertain variant.
+3. Check that the gene or disorder has a proven pattern.
+### Genetic tests
+- R431: genome-wide methylation profiling to help interpret a variant. The person must have a plausibly significant VUS in a covered gene. Referral is through clinical genetics. Blood DNA, preferably taken after 6 months of age.
+- The covered list is held by the Manchester laboratory. Check it each time, as it changes.
+- Suspected fetal valproate or alcohol harm with no VUS does not meet the written R431 criteria. Talk to the laboratory or a research team.
+- Where valproate is offered abroad (Amsterdam, and one US laboratory), it must be asked for by name. It is not part of the general screen.
+- Imprinting disorders have their own tests, such as R47, R48 and R49.
+### A UK study
+Manchester has registered a study (NCT07839754) of methylation testing in suspected rare disease, planned to start in October 2026.
+## V
+| Result | What it means | Do next |
+| Positive, VUS in the same gene | Strong support | Reclassify with the laboratory |
+| Negative, VUS in a gene with a robust pattern | Evidence against | Keep looking |
+| Positive, no variant found | Hidden variant likely | Look in introns, structure, mosaicism |
+| Positive for another disorder | Unexpected diagnosis | Re-examine, confirm |
+| Unclear or weak | Mosaic, mild variant or poor sample | Repeat; do not over-read |
+| Positive for alcohol pattern | Supports, does not prove | Team assessment |
+| Negative for alcohol pattern | Does not exclude | Team assessment still needed |
+### Fetal alcohol syndrome (2025)
+| Group | Positive |
+| Clear syndrome, repeat samples | 16 of 16 |
+| Suspected syndrome | 6 of 16 |
+| Partial syndrome | 8 of 24 |
+| Exposed, no clear signs | 1 of 6 |
+| All groups after the first | 25 of 65 |
+The 16 were repeat runs of samples from the people used to build the test. They are not an independent check. A 2018 study with cheek cells was only moderately accurate.
+## X
+### Sum 1: a negative test in partial fetal alcohol syndrome
+Suppose the chance before the test is 50%. The test picks up 1 in 3 (8 of 24). Assume that it is wrongly positive in 1%.
+- Affected and negative: 0.5 x 0.67 = 0.335.
+- Not affected and negative: 0.5 x 0.99 = 0.495.
+- Chance after a negative result: 0.335 / 0.83 = 40%.
+So a negative test hardly changes your view.
+### Sum 2: a positive test in the same child
+- Affected and positive: 0.5 x 0.33 = 0.165.
+- Not affected and positive: 0.5 x 0.01 = 0.005.
+- Chance after a positive result: 0.165 / 0.17 = 97%.
+The 1% is an assumption. If the true figure is 5%, the answer falls to 87%.
+### Sum 3: yield in clinic
+In 2,399 people tested through one network, a full screen was positive in 312 of 1,667 (19%). A targeted test for a VUS or a clear clinical suspicion was positive in 237 of 732 (32%). In 582 children with unexplained severe epilepsy it was 2%.
+## D
+When a child has been exposed, think of these too:
+- 22q11.2 deletion, Williams syndrome, Cornelia de Lange syndrome.
+- Fragile X, Noonan syndrome.
+- Fanconi anaemia with thumb or forearm defects.
+- Maternal phenylketonuria.
+- Two causes together: exposure does not protect against a genetic condition.
+- Early neglect, prematurity, trauma.
+## N
+The field moves fast. Patterns are becoming finer, down to single regions of one gene. Long-read genome sequencing reads methylation at the same time as the sequence, so a separate test may not be needed in future. Most teratogen work needs to be repeated by independent groups, in other ancestries, and with exposed but healthy children as controls.
+## M
+- Give support by need, and do not wait for a biomarker. SIGN 156 allows a diagnosis of FASD from history, examination and brain function.
+- Valproate: diagnosis rests on confirmed exposure, typical features and exclusion of other causes. A signature may help when the exposure record is missing.
+- A positive result can help with school support, benefits and legal claims. It can also be used against a mother. Say who will see it.
+- Ask for an update when lists grow: store DNA and set a date to review.
+- Report a VUS change to all relatives who were given the old result.
+## G
+- “This test looks at tags on the DNA, not at the letters. Some conditions leave a fingerprint.”
+- Consent before testing for exposure. The result may show that a pregnancy was exposed to alcohol. Discuss this with the birth mother or the person with parental responsibility.
+- Avoid blame. Many women did not know that they were pregnant, or were never told about valproate.
+- For adopted children, a positive result may answer a long question. A negative one should not take support away.
+- Say plainly: “A normal result does not mean that nothing happened.”
+## P
+- Not a prenatal test. Patterns in amniotic fluid or placenta differ from blood.
+- A mother who has had one child harmed by valproate needs urgent specialist review before another pregnancy. She must not stop the drug suddenly.
+- Alcohol: offer help early, without judgement.
+- If a genetic cause is confirmed through a VUS, prenatal testing is by the variant and not the signature.
+## Q
+? What is the NHS criterion for R431?
+= A plausibly significant VUS in a gene that the test covers.
+? A child with partial fetal alcohol syndrome has a negative methylation test. What do you say?
+= It does not exclude the diagnosis. Only 8 of 24 such people were positive.
+? Why were 16 out of 16 positives not a fair test?
+= They were repeat samples from the people used to build the classifier.
+? Positive Kabuki signature with normal KMT2D and KDM6A sequencing: what next?
+= Look for deep intronic, structural or mosaic variants.
+? Name two things that can make a blood methylation test misleading.
+= Bone marrow transplant or transfusion, mosaicism, or a sample in early infancy.
+## W
+- Do not diagnose or exclude exposure from a signature alone.
+- Do not test for alcohol exposure without a clear conversation and consent.
+- Several authors hold shares in the test company. Look for independent studies.
+## S
+National FASD. FASD Network UK. INFACT (valproate). Unique. SWAN UK.
+## R
+- [van der Laan 2025: fetal alcohol syndrome](https://doi.org/10.1016/j.gim.2025.101586)
+- [Haghshenas 2024: valproate](https://doi.org/10.1016/j.gim.2024.101226)
+- [Haghshenas 2024: VACTERL and OAVS](https://doi.org/10.1016/j.ajhg.2024.07.005)
+- [Kerkhof 2024: yield and reporting](https://doi.org/10.1016/j.gim.2024.101075)
+- [Lussier 2018: cheek cells in FASD](https://doi.org/10.1186/s13148-018-0439-6)
+- [Levy 2021: 57 signatures](https://doi.org/10.1016/j.xhgg.2021.100075)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

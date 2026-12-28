@@ -5914,6 +5914,7 @@ Spine and lower back, palate, heart sounds, thumbs and forearms (radial ray), ha
 - Echocardiogram, kidney ultrasound, spine imaging if signs, hearing and eye tests.
 - Formal assessment of learning, language, attention and autism.
 - A normal genetic test supports the diagnosis but does not prove it.
+- A blood methylation pattern was described in 2024 in most of 67 exposed people with suspected harm. Some laboratories abroad test for it on request. It is not covered by the written NHS criteria for R431. See <a href="#ref-approach-methylation-signatures">Methylation signatures</a>.
 ## V
 ### Dose and outcome
 | Daily dose in pregnancy | Major malformation, about |
@@ -5988,6 +5989,7 @@ Specialist review and planned change of drug. Folic acid 5 mg daily is usual UK 
 ## S
 OACS Charity, INFACT, Epilepsy Action, Epilepsy Society, FACSA.
 ## R
+- [Haghshenas 2024: methylation pattern](https://doi.org/10.1016/j.gim.2024.101226)
 - [Christensen 2026: fathers and valproate, pooled analysis](https://doi.org/10.1136/jnnp-2026-338454)
 - [MHRA: valproate safety information](https://www.gov.uk/guidance/valproate-use-by-women-and-girls)
 - [UKTIS: medicines in pregnancy](https://uktis.org/)

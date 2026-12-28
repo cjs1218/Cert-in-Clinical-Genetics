@@ -5505,6 +5505,15 @@ D Hypohidrotic ectodermal dysplasia, TP63 disorders, pachyonychia congenita, nai
 I Dental X-ray, hair microscopy. • R163, R340, R166, R164 or R239.
 G EDA is X-linked, and carriers often have mild signs.
 W A hot, dry baby: cool first.
+
+@approach-methylation-signatures
+B Some disorders leave a stable pattern of methyl marks in blood. It can settle an uncertain variant, and is being tried for harm from valproate and alcohol.
+H Exact variant, gene and parent results. • Medicines, alcohol and diabetes in pregnancy. • Transfusion or transplant.
+E Eye openings, groove, lip, forehead, spine, thumbs, finger pads, growth.
+D Uncertain or hidden variants, fetal valproate, fetal alcohol, VACTERL, imprinting disorders.
+I R28 and R27 first. • R431 for a plausible VUS in a covered gene, on blood after 6 months of age.
+G A result can change a variant class for the whole family. Consent carefully before testing for exposure.
+W A negative result does not exclude fetal alcohol or valproate harm.
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [id, ...rows] = x.trim().split('\n').filter(Boolean), b = BOOK.find(e => e.id === id.slice(1));
   if (!b) throw Error('No reference entry ' + id);

@@ -782,6 +782,7 @@ cochlear implant = a device placed in the inner ear that sends sound signals str
 Dutch lipid score = a points score for familial hypercholesterolaemia from cholesterol, signs and family history.
 naloxone = a drug that quickly reverses an opioid overdose.
 mania = a period of very high or irritable mood with little sleep and risky behaviour.
+classifier = a computer model that sorts samples into groups, such as affected and not affected.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);
