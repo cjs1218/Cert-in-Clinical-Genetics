@@ -54562,4 +54562,531 @@ Immunodeficiency UK. CGD Society. Max Appeal.
 - [Thaventhiran 2020: UK genome study](https://doi.org/10.1038/s41586-020-2265-1)
 - [Cortesi 2024: red flags beyond infection](https://doi.org/10.3389/fimmu.2024.1497921)
 - [Haerynck 2026: European vaccine advice](https://doi.org/10.1016/j.jaci.2026.10.018)
+
+@approach-adoption
+## K
+- Treat a looked-after or adopted child like any other child. Test only if the test would be offered to a child living with birth parents.
+- Do not test a well child to help matching, or to decide who will adopt.
+- UK guidance knows of no case that justified a Huntington test in a looked-after child.
+- Find out who holds parental responsibility before you take blood.
+- Unknown family history is not the same as no family history.
+- An NHS service can pass news of a hereditary condition between birth relatives, through their doctors, with no contact between them.
+- Tests to work out a child’s ancestry for placement should not be done.
+## B
+Genetics clinics meet adoption in four ways: a child in care with delay or unusual features, a well child with a condition in the birth family, an adopted adult with no history, and a birth relative who wants to warn an adopted person. Children in care often have more health needs. Alcohol or drug exposure, early birth and neglect are common, and can sit beside a genetic cause.
+## T
+### What tests can and cannot say
+| Question | Answer |
+| Is there a chromosome or gene cause for delay? | An array or genome may tell |
+| Was there alcohol exposure in the womb? | No gene test can tell |
+| Will this child be “normal”? | No test can tell |
+| Is a new copy number change inherited? | Often unknown without birth parents |
+| What is the child’s ethnic background? | Do not test for this |
+### The missing parents problem
+Without both parents, a genome is harder to read. More variants stay uncertain. A change seen in many well people, such as 15q11.2 deletion, can worry adopters more than it should.
+## H
+### Child
+- Mother’s health, alcohol, medicines, drugs, scans, birth weight and gestation.
+- Health form from the birth parents: who filled it in, and when?
+- Growth and head size over time. Trauma, moves and schools.
+- Known relatedness of the birth parents.
+- What do the carers want to know, and why now?
+### Adult
+- What is known, and how? Papers, letters, a DNA website?
+- Any contact with birth relatives? Is it wanted?
+- Do children, partner and GP know about the adoption?
+## E
+| Look for | Why |
+| Height, weight, head size | Compare with earlier charts |
+| Short eye openings, smooth lip groove, thin upper lip | Alcohol exposure |
+| Unusual features | Do not assume “they look like the birth family” |
+| Skin, heart, hands | As in any child with delay |
+| Scars and bruises | Safeguarding |
+| Mood and trust | Trauma can look like autism or ADHD |
+Ask for early photographs, and for photographs of birth relatives if they exist.
+## I
+| Situation | Plan |
+| Child with delay or anomalies | R27 or R28 by the usual criteria; one or two samples if parents are not available |
+| Well child, adult-onset condition in the family | Do not test. Give adopters written facts, and a plan for later |
+| Well child, childhood-onset condition with useful care | R242, as for any child |
+| Carrier status only | Wait until the child can choose |
+| Adult with a cancer | Test by tumour type and age. Say on the form that family history is unknown |
+| Adult, well, no history | No gene test. Usual NHS screening |
+| Known variant in a birth relative | R242, once the report is obtained lawfully |
+A time of watching may be better than an early test if delay is mild and the child has just moved to a safe home.
+## V
+| Picture | Think of |
+| Small head, short eye openings, poor attention | Alcohol exposure, but exclude mimics by array |
+| Delay, cleft palate, heart defect | 22q11.2 deletion |
+| Birth parents both with learning disability | Fragile X, copy number change, social causes |
+| Birth parents who are siblings | Recessive disease |
+| Overeating after neglect, floppy as a baby | Prader-Willi, not only early hunger |
+| Adopted woman with breast cancer at 38 | Test by age, not by family |
+| Child adopted from overseas | Haemoglobin disorders, infections, missing newborn screen |
+## X
+### Sum 1: Huntington disease
+| Who is affected | Child’s risk |
+| Birth parent | 1 in 2 |
+| Birth grandparent, parent well and untested | About 1 in 4, less if the parent is older |
+### Sum 2: mental illness
+A child with one birth parent with schizophrenia has about a 1 in 10 chance, against about 1 in 100. So 9 in 10 will not have it.
+### Sum 3: a birth sibling with cystic fibrosis
+A well adopted man learns that his full birth sister has it. Carrier chance: 2/3. Partner: 1/25. Risk for a child: 2/3 × 1/25 × 1/4 = 1 in 150. Test him first.
+### Sum 4: half-siblings
+Many birth siblings share one parent only. For a dominant condition in the shared parent, the risk is still 1 in 2. For a recessive condition in a half-sibling, the carrier chance is 1 in 2, not 2 in 3.
+## D
+Delay in an adopted child:
+- genetic condition
+- alcohol or drug exposure
+- early birth
+- neglect, trauma, hearing or sight loss
+- lead or low iron
+- more than one of these.
+## N
+Many children gain skills in the first year or two of a secure home. A genetic diagnosis does not stop adoption. Families have adopted children with severe conditions. Uncertain results can delay a placement more than the delay in development itself.
+## M
+### Who can consent for a child
+| Legal position (England) | Who holds parental responsibility |
+| In care by agreement (section 20) | Birth parents only |
+| Care order | Birth parents and local authority |
+| Placement order | Birth parents, local authority and adopters, with limits |
+| Adoption order | Adopters only |
+Foster carers do not usually hold it. Check with the social worker in writing. Rules differ in Scotland, Wales and Northern Ireland. A young person who understands can consent for themselves.
+### Before a test
+Meet with the medical adviser, paediatrician and social worker. Offer adopters a genetics appointment. Most worries settle without a test.
+### Passing on news
+- The NHS Adoption Registration Service passes facts about an existing hereditary condition from one doctor to another.
+- It needs a signed letter from the doctor without names, and a separate sheet that identifies the relative.
+- An adoption agency or intermediary service may also help.
+## G
+- To adopters: “I will tell you what we know, what we do not, and when it would matter.”
+- To an adopted adult: “We will plan from your own health, not guess at your family.”
+- Say “birth mother”, not “real mother”.
+- Ask what the child knows. Encourage open talk that grows with age.
+- DNA websites can find relatives, with or without warning. Talk about this first. Health results need checking in an NHS laboratory.
+- Keep birth relatives’ names out of letters to adopters.
+## P
+- Pregnant adopted women: offer haemoglobin screening by the usual route, and explain that background may be unknown.
+- For couples who may adopt because of genetic risk: give this as one choice among several. Do not present it as easy.
+- Assessment for adoption includes health. A genetic condition does not rule a person out.
+## Q
+? A social worker asks for a Huntington test in a well child of 3 before adoption. What do you say?
+= No. It does not help the child now, and it takes away a later choice. Offer adopters counselling.
+? A child is under a care order. Who can consent?
+= Birth parents and the local authority share parental responsibility.
+? Can a test show alcohol exposure?
+= No. A test can only find other causes.
+? A woman with Lynch syndrome gave up a son for adoption 30 years ago. How can he be told?
+= Through the NHS Adoption Registration Service, doctor to doctor, or an intermediary agency.
+? Why is “no family history” wrong for an adopted adult?
+= It is unknown. Write “family history not known”.
+## W
+- Missing consent or doubt about who holds it: stop and check.
+- Do not send birth family details to adopters by mistake.
+- Medical need, such as MEN2B or retinoblastoma risk, does justify early testing.
+## S
+CoramBAAF. Adoption UK. PAC-UK. National FASD.
+## R
+- [Genetic testing in childhood 2022, section C14](https://www.rcpath.org/static/643b3860-5eee-4dfe-b44c862d7af66640/Genetic-testing-in-childhood.pdf)
+- [Newson 2010: should adoption make a difference?](https://doi.org/10.1007/s10689-009-9262-8)
+- [NHS: hereditary medical conditions service](https://digital.nhs.uk/services/adoption-registration-service/hereditary-medical-conditions)
+
+
+@approach-unexpected-paternity
+## K
+- About 1 in 100 people in Western Europe have a different biological father from the one they believe.
+- Talk about it before the test. A family test can show relationships that nobody expected.
+- First check the simple things: swapped sample, wrong label, transplant, donor sperm, a mosaic parent, uniparental disomy.
+- Ask one question: does it change the medical advice? If not, there is seldom a reason to raise it.
+- If it does change risk, it needs to be handled, not hidden.
+- Never let it slip out in a letter, a copy report or a shared appointment.
+- Speak to a senior and the laboratory before you speak to the family.
+## B
+The wider name is misattributed parentage. It can also show a donor egg, a baby swap, an unknown adoption or parents who are related. Older claims of 10 to 30% came from people who already had doubts. A Swedish study of nearly two million families gave 1.7%, falling to about 1%.
+## T
+### How it comes to light
+| Finding | Other causes to exclude |
+| Child has a variant that neither parent has | New variant; mosaic parent |
+| Child has two copies, only the mother carries | Uniparental disomy; deletion on the father’s copy |
+| Trio genome fails its family check | Sample swap; transplant |
+| HLA types do not fit | Laboratory error |
+| Blood groups do not fit | Rare blood types; error |
+| Father has a condition, linked markers do not match | Crossover |
+### Why laboratories check
+A new variant counts as strong evidence only if both parents are proven to be the parents. Without that proof, it counts for less. So trio tests check relationships as routine.
+## H
+- Before testing, ask in private: “Is there anything about who the biological parents are that would help us to read the result?”
+- Donor egg, sperm or embryo. Surrogacy. Adoption.
+- Bone marrow transplant or recent transfusion.
+- Is there any fear at home? Ask when alone.
+- Who is on the consent form, and who gets letters?
+- What did they agree about unexpected findings?
+## E
+No examination can show paternity. Never remark on likeness, or lack of it. If a parent is said to be affected, examine them again: the clinical diagnosis may be the thing that is wrong.
+## I
+### Step by step
+- Stop the report. Ask the laboratory not to send it to the family or portal.
+- Check labels, dates and samples. Repeat from a new sample if needed.
+- Exclude uniparental disomy (R263), deletion of one copy and mosaicism.
+- Use R264, identity testing, only where biological relationships guide the reading of the test or change advice.
+- Agree what the report will say. Example: “The father’s result was not used.”
+### What not to do
+- Do not run an identity test out of interest.
+- Do not test anyone’s sample without consent.
+- Do not alter or delete the record.
+## V
+| Case | Does it change advice? |
+| Child with a new dominant variant; partner not the father | Little. Low risk stays, with this or another partner |
+| Recessive disease; partner not a carrier | Yes. Risk with him is very low, not 1 in 4 |
+| Man with Huntington disease; daughter asks for a test | Yes. She may not be at risk |
+| Carrier test in a well adult; mismatch seen | Usually no |
+| Father offers to be a kidney donor | Perhaps. Match and risk may differ |
+| Fetus with a balanced translocation seen in neither parent | Yes. It may be new or inherited |
+## X
+### Sum 1: how often?
+| Setting | Rate |
+| Swedish population | 1.7% overall, now about 1% |
+| 6,752 clinical trios | 39 (0.6%) |
+| Prenatal trios, one study | 1 in 120, a non-mother |
+A unit that tests 200 trios a year would expect about one.
+### Sum 2: recessive disease
+Mary has two variants. Her mother carries one. Her mother’s partner carries neither.
+- Before: 1 in 4 for each child.
+- With this partner: his remaining chance of carrying, say 1/500 after a full test. Risk = 1 × 1/500 × 1/4 = 1 in 2,000.
+- With the biological father: 1 in 4.
+So offering prenatal tests on the old figure would cause harm for no gain.
+### Sum 3: uniparental disomy first
+Child has two copies of a rare variant, and only the mother carries it. Causes include deletion, UPD and a different father who also carries. For a carrier rate of 1 in 100, a different father who passes it on: 0.01 × 0.01 × 1/2 = 1 in 20,000. UPD of one given chromosome is also very rare, and a hidden deletion may be likelier. Test, do not guess.
+### Sum 4: dominant late-onset disease
+Father affected. Risk to his child is 1 in 2. If he is not the biological father, it falls to the population figure. The mother may know this and be watching her child worry for no reason.
+## D
+- Sample swap or wrong label.
+- Transplant: blood shows donor DNA.
+- Donor egg or sperm, not mentioned.
+- Mosaic parent, or new variant.
+- UPD, deletion, or a primer that fails on one copy.
+- Close relative of the father as the true father: the mismatch may be small.
+## N
+Some families know already. Others face loss of trust, separation or violence. Some adults who found out late say that they wanted to be told earlier, and that hiding it harmed them. So silence is not without risk either. Home DNA tests make later discovery more likely.
+## M
+### Decide
+- Discuss with a senior, the laboratory and, if hard, a clinical ethics group.
+- Write down the medical relevance, who may be harmed and what was agreed at consent.
+- UK guidance (2019) says that such facts may matter medically, as in recurrence risk, even when raising them is uncomfortable. Consent alone does not settle whether or how to tell.
+### If it changes advice
+- See the mother alone first, for an ordinary reason such as her own result. This is common practice, but not a rule, and some people who were not told have criticised it.
+- Tell her plainly. Give time. Ask about safety.
+- Plan together how her partner and child will learn what they need.
+- Do not lie if you are asked directly. You can say: “There is something in the results that I need to discuss with each of you alone.”
+### If it does not
+- Report the clinical result. Record the reason for not raising it in a part of the notes that will not be copied out.
+### Law, in brief
+A husband has parental responsibility by marriage, whatever the DNA shows, unless a court decides otherwise. Testing DNA without consent may be an offence under the Human Tissue Act 2004. Take advice from the trust’s legal team.
+## G
+- Words for consent: “These tests compare parents and child. Sometimes they show that family links are not as expected. We would raise this if it affects health advice.”
+- Say it to everyone, in the same way, so nobody feels accused.
+- Avoid “non-paternity” on open records.
+- Offer support to each person apart. Children have an interest too.
+## P
+- Prenatal trio tests: ask about donor eggs and sperm, alone.
+- Two possible fathers: test the fetus directly where the mother’s variant or a new variant is the question.
+- Never offer invasive tests on a risk that you know to be false.
+## Q
+? What comes first when a trio shows that the father does not match?
+= Check for a sample error, transplant or donor conception. Then tell a senior.
+? Mother carries one variant, partner carries none, child has two different ones. What are the main causes?
+= Another father, or a new variant on the second copy.
+? When does R264 apply?
+= When biological relationships must be known to read a result or change advice.
+? Does agreement at consent settle whether to tell?
+= No. It helps, but you must still judge relevance and harm.
+? What is the approximate rate in modern populations?
+= About 1 in 100.
+## W
+- Hint of violence: do not disclose without a safety plan.
+- Portal release and copy letters: check settings before the result is signed.
+- Both parents in the room is the wrong place to begin.
+## S
+Relate. Donor Conception Network. National Domestic Abuse Helpline.
+## R
+- [Consent and confidentiality in genomic medicine 2019, case 3](https://rcpath.org/asset/C4303F87%2D31EB%2D403B%2D89C91CBBC7FF97B4)
+- [Wright 2019: the debate about disclosure](https://doi.org/10.1038/s41436-018-0023-7)
+- [Dahlén 2022: how common in Sweden](https://doi.org/10.1111/joim.13351)
+- [Wenzel 2025: the view of people who found out](https://doi.org/10.1016/j.ajhg.2025.01.006)
+
+@approach-parents-who-are-close-relatives
+## K
+- This page is about first-degree parents: father and daughter, mother and son, or brother and sister. For cousins, see the related parents page.
+- About a quarter of the child’s genome is identical on both copies.
+- About 4 in 10 children had a severe problem in the best small study. Most of the rest were well.
+- An array may show it by chance. It is a sign, not proof, and it does not name the father.
+- Think about the mother first: was she a child, or unable to consent? Is anyone at risk now?
+- Do not telephone, write or copy the result until a senior and the safeguarding lead have a plan.
+- Do not blame the child or the mother.
+## B
+In UK Biobank, about 1 in 3,700 people of European ancestry had parents who were close enough relatives to leave over 10% of the genome identical. True rates are unknown, as many families were not studied. Genetics meets this in three ways: a chance finding on an array, a direct question about a baby’s risks, or a child in care whose history is known.
+## T
+### Relationship and expected sharing
+| Parents | Expected identical |
+| Parent and child; full siblings | 25% |
+| Half-siblings; uncle and niece; double first cousins | 12.5% |
+| First cousins | 6.25% |
+| Second cousins | 1.6% |
+Real values spread around these figures. In families with many related marriages, cousins can pass 10%. So one number cannot prove a relationship.
+### Reading the array
+| Pattern | Suggests |
+| Many long blocks on many chromosomes, over 10% in total | First- or second-degree parents |
+| Blocks on many chromosomes, 2 to 10% | Cousins or a small community |
+| One long block on one chromosome | Uniparental disomy |
+| Many short blocks | Old shared ancestry |
+US laboratory standards (2021) suggest that a report should say when the total, from blocks longer than 3 to 5 Mb, passes 10%.
+## H
+Plan first. See the mother alone, with a trained interpreter if needed and never a relative.
+- Ask open questions: “Can you tell me about the baby’s father?”
+- Accept silence. She may be hearing her own past spoken of for the first time.
+- Her age at conception. Learning disability. Who lives at home now?
+- Are there other children at risk? Is contact continuing?
+- Is she safe today?
+- Family conditions, stillbirths and baby deaths, as for any recessive risk.
+- Is a police or social care case open already?
+## E
+| Look for | Why |
+| Growth and head size | Common to be small |
+| Development, tone, seizures | Delay is the most common severe problem |
+| Hearing and sight | Recessive causes are common |
+| Liver, spleen, coarse face | Metabolic disease |
+| Skin and hair colour | Albinism and others |
+| Anomalies | Heart, cleft, limbs |
+| Signs of harm in mother or child | Safeguarding |
+Examine at birth, and again at 6 to 12 months. Many problems do not show at birth.
+## I
+### Well baby
+- Newborn blood spot, hearing and physical examination, all on time.
+- Haemoglobin and glucose-6-phosphate dehydrogenase if ancestry suggests risk.
+- No genome test only because the parents are related. Offer review, and test at the first concern.
+### Child with a problem
+- R27 or R14. Tell the laboratory that parents may be close relatives.
+- Ask for analysis within the identical blocks. Expect recessive causes, and possibly two.
+- Trio samples may not be possible or right. Do not ask an accused relative for blood.
+### Chance finding
+- Talk with the laboratory: size, number of blocks, and other explanations.
+- Check whether the family has told anyone that they are cousins.
+- Identity tests for court are a matter for the police and a forensic laboratory. They are not a clinic test.
+## V
+| Array or picture | Think of |
+| 24%, mother was 14 | Abuse until shown otherwise: same-day safeguarding |
+| 11%, parents double first cousins | Fits the known history |
+| 13%, no history given | Uncle and niece, half-siblings, or many cousin marriages |
+| Block of 60 Mb on chromosome 15 only | UPD 15 |
+| 25%, child adopted, history known | Focus on recessive disease |
+| 8%, small island or closed community | Shared ancestry |
+## X
+### Sum 1: why risk is high
+Suppose one of the baby’s grandparents carries one severe recessive variant. The chance that a child of siblings has two copies: 1/2 × 1/2 × 1/4 = 1/16. With two grandparents carrying about one or two each, risks add to about 1 in 8 to 1 in 4 from such variants alone.
+### Sum 2: what was seen
+| Study group | Result |
+| 21 children found through the history alone | 12 had a problem; severe in 9 (43%) |
+| 8 children found through illness | All had a problem |
+Use the first row. The second is biased, since these children were sent because they were ill. Numbers are small, and mothers were often very young.
+### Sum 3: a rare disease
+Frequency of variant q = 1/200. Unrelated parents: 1 in 40,000. Siblings: 1/4 × 1/200 + 3/4 × 1/40,000 = about 1 in 790. That is 50 times higher.
+### Sum 4: the next generation
+A well child of such parents has an unrelated partner. Risk returns to nearly the usual figure. “It stops with you” is a helpful message.
+## D
+- Many cousin marriages over generations.
+- Small or isolated population.
+- Uniparental disomy of the whole genome in some cells.
+- Large deletion misread as identical copies.
+- Loss of one copy in a blood cancer.
+- Laboratory or platform effect.
+## N
+Risk is highest for early death, learning disability and recessive disease. A child well at 1 year with normal development has a much lower remaining risk, though hearing, sight and learning still need checks. In UK Biobank, adults were a little shorter and had slightly lower test scores on average, but volunteers are healthier than most.
+## M
+### Same day
+- Senior geneticist, laboratory lead and named safeguarding professional.
+- If a child is at risk now, make a safeguarding referral at once. In an emergency, 999.
+- Decide who will tell the mother, where, and with whom beside her.
+### Then
+- Children’s social care, and police where a crime may have been committed. Sexual activity between close relatives is a criminal offence in the UK.
+- An adult who tells you about past abuse has a say in what happens next, unless others are at risk now. Have support ready before you raise it.
+- Specialist sexual assault centre and mental health support.
+- Paediatric follow-up for the child until school age.
+### Records
+Use plain, limited words. Restrict access. Think about the child’s later right to read the notes, and about who can see the online record.
+## G
+- “The test shows that the baby’s parents may be closely related. I am telling you so that we can look after you both.”
+- Do not say “incest” first. Follow her words.
+- “You are not in trouble with us, and you are not to blame.”
+- Give both sides: “Of 10 babies, about 4 may have a serious problem, and about 6 may not.”
+- For adopters: give facts, follow-up dates, and help in deciding how to tell the child later.
+- An adult who learns this about themselves needs time, a second visit and counselling.
+## P
+- Offer all choices without pressure, including continuing, adoption and ending the pregnancy.
+- Early and detailed scans. No single test can rule out recessive disease.
+- A prenatal array that shows this needs the same plan before the result is shared.
+- Pregnancy from abuse: an independent sexual violence adviser can help. Keep evidence if the police are involved, and take advice before any procedure.
+## Q
+? What share of the genome is expected to be identical in a child of siblings?
+= About 25%.
+? Does 12% prove abuse?
+= No. Double first cousins and many cousin marriages can give this figure.
+? What is the best estimate of severe problems in children of first-degree relatives?
+= About 4 in 10, from a small study.
+? An array shows 24%. The parents are due in clinic today. What do you do?
+= Do not share it yet. Speak to a senior, the laboratory and safeguarding, and plan to see the mother alone.
+? The adult child is well and wants children with an unrelated partner. Risk?
+= Close to that of any couple.
+## W
+- Mother under 16 now, or at conception: safeguarding the same day.
+- Learning disability: ask if she could consent.
+- Other children at home may be at risk.
+- Do not hand the result to the person who came with her.
+## S
+Rape Crisis. NSPCC. The Survivors Trust. National Association for People Abused in Childhood.
+## R
+- [Gonzales 2021: reporting identical regions](https://doi.org/10.1016/j.gim.2021.10.004)
+- [Yengo 2019: UK Biobank](https://doi.org/10.1038/s41467-019-11724-6)
+- [Baird 1982: outcome in 29 children](https://doi.org/10.1016/s0022-3476%2882%2980347-8)
+- [Genetic testing in childhood 2022, sections B5 and C10](https://www.rcpath.org/static/643b3860-5eee-4dfe-b44c862d7af66640/Genetic-testing-in-childhood.pdf)
+
+
+@approach-inheritance-patterns
+## K
+- Read a family tree in order: who is affected, which sex, which generations, and is there father-to-son transmission?
+- Father to son rules out X-linked and mitochondrial inheritance.
+- One affected child fits every pattern. Do not assume recessive.
+- Small families hide patterns. So do low penetrance, new variants and early deaths.
+- A new dominant variant still carries about a 1% risk for the next child.
+- The gene result beats the tree. The tree tells you if the result makes sense.
+## B
+Gregor Mendel’s rules explain most single-gene disorders. The exceptions, such as imprinting, mosaicism, mitochondrial DNA and repeats that grow, explain much of the rest. Exams test both the pattern and the sum.
+## T
+### Main patterns
+| Pattern | Clues | Risk |
+| Dominant | Each generation, both sexes, father to son | 1 in 2 |
+| Recessive | Siblings affected, parents well, related parents | 1 in 4 |
+| X-linked recessive | Men through well women | Sons of a carrier 1 in 2 |
+| X-linked dominant | Women more than men; all daughters of an affected man | 1 in 2 from a woman |
+| X-linked, lethal in males | Women only; lost boys | 1 in 3 of live births affected |
+| Y-linked | Men only, infertility | All sons |
+| Mitochondrial DNA | Mother to all children, varied | By variant level |
+| Imprinted | Depends on which parent passed it | 1 in 2, from one sex only |
+| Polygenic | Clusters, no clear pattern | Usually 2 to 10% |
+### Patterns that mislead
+| Looks like | May be |
+| Recessive (two affected, parents well) | Mosaic parent; low penetrance |
+| Dominant (parent and child) | Recessive with a carrier partner (pseudodominance) |
+| X-linked | Chance; dominant limited to men |
+| Skipped generation | Imprinting (SDHD, CDKN1C, SGCE), low penetrance |
+| Worse in each generation | Repeat expansion, or closer looking |
+| New in a child | Another father; mosaic parent; mild parent |
+### Words that are easily mixed
+- Penetrance: the share of carriers with any sign.
+- Expressivity: how it varies among those affected.
+- Pleiotropy: one gene, many organs.
+- Locus heterogeneity: one disease, many genes.
+- Digenic: two genes needed, as in some retinitis (PRPH2 with ROM1) or FSHD type 2.
+## H
+- Draw three generations. Mark sex, age, age at onset, and cause of death.
+- Ask about both sides, even if one seems clear.
+- Losses, stillbirths, babies who died, fertility problems.
+- Are the parents related? Same small town or community?
+- Father’s age at conception (new dominant variants).
+- Half-siblings, donors, adoption, unexpected paternity.
+- “Is anyone said to have something mild?”
+## E
+| Look for | Why |
+| Parents, for mild signs | Turns “new” into 1 in 2: NF1, TSC, 22q11.2 |
+| Patchy skin along Blaschko lines | Mosaicism, X-linked in women |
+| Myotonia in the mother’s grip | Congenital myotonic dystrophy |
+| Carrier signs in women | Fundus in choroideremia; patchy hair or teeth in EDA |
+| Uneven body size | Mosaic or imprinted |
+## I
+| Question | Test |
+| Is it new? | Trio, with parentage checked |
+| Is a parent mosaic? | Deep reading, other tissues, sperm in some cases |
+| Is it on one copy or both? | Test parents to set phase |
+| Child has two copies, one carrier parent | R263, and dosage |
+| Known variant in the family | R240 affected; R242 predictive; R244 carrier |
+| X-inactivation | R111, if it changes care or reading of a variant |
+| Mitochondrial | R300, and muscle or urine for level |
+## V
+| Tree | Answer |
+| Man, his son and his granddaughter | Dominant |
+| Two brothers and their mother’s brother | X-linked recessive |
+| Mother and all four children, varied | Mitochondrial |
+| Two sisters, parents first cousins | Recessive |
+| Affected man, both daughters affected, both sons well | X-linked dominant |
+| Neck tumours only when passed from the father | SDHD |
+| Two siblings with OI, parents well | Mosaic parent, or recessive |
+| Grandfather with tremor, mother with early menopause, boy with delay | FMR1 |
+## X
+### Sum 1: dominant with 80% penetrance
+A well man has an affected mother.
+| Step | Carrier | Not a carrier |
+| Start | 1/2 | 1/2 |
+| He is well | 0.2 | 1 |
+| Joint | 0.1 | 0.5 |
+His carrier risk: 0.1 ÷ 0.6 = 1 in 6. His child’s risk of disease: 1/6 × 1/2 × 0.8 = 1 in 15.
+### Sum 2: recessive in the population
+Disease in 1 in 2,500: q = 1/50. Carriers: 2 × 1/50 = about 1 in 25. A well sibling of an affected person, with an unrelated partner: 2/3 × 1/25 × 1/4 = 1 in 150.
+### Sum 3: affected parent, recessive disease
+Partner’s carrier chance is 1/25. Child affected: 1/25 × 1/2 = 1 in 50. All children carry.
+### Sum 4: X-linked, one affected boy
+Lethal in boys, no history. Mother’s chance of carrying: 2/3. Next son: 1/3. If she then has two well sons: carrier 2/3 × 1/4 = 1/6; not 1/3 × 1 = 1/3. Her chance is 1/6 ÷ (1/6 + 1/3) = 1 in 3.
+### Sum 5: new variants
+In a study of healthy families, about 4% of new variants in a child were mosaic in a parent, and 1.3% were shared with a sibling. In retinoblastoma, tests and follow-up gave 0.4 to 0.8%. So “about 1%” is an average: it may be near 0, or up to 50% if a parent’s blood shows the variant.
+### Sum 6: age-dependent risk
+Dominant disease, half of carriers affected by 50. Well at 50, parent affected: (1/2 × 1/2) ÷ (1/4 + 1/2) = 1 in 3.
+## D
+When the tree and the gene disagree:
+- wrong diagnosis in a relative
+- two conditions in one family
+- a chance case of a common disease
+- wrong parentage or sample
+- variant wrongly classed as harmful
+- penetrance lower than books say.
+## N
+Older penetrance figures come from families with many affected members, so they are often too high. Population studies give lower numbers. Tell people which kind of figure you are using.
+## M
+- Draw the tree before you order the test.
+- State the pattern, and your certainty, in the letter.
+- Give the figure for this person, not for the disease.
+- Offer relatives tests in order of risk and benefit.
+- Look again when a new relative is affected.
+## G
+- Use coins for dominant, and two cards from two hands for recessive.
+- “Each pregnancy is a fresh throw. The coin has no memory.”
+- “1 in 4” also means 3 in 4 are not affected.
+- “Dominant” does not mean severe. “Carrier” does not mean ill.
+- Explain that new does not mean anyone caused it.
+## P
+| Pattern | Options |
+| Any known variant | CVS, amniocentesis, PGT-M |
+| New dominant or father’s variant | NIPD possible from maternal blood |
+| X-linked | Fetal sex first, by cell-free DNA |
+| Mitochondrial | Level in the fetus is hard to interpret; donor egg |
+| New variant in one child | Offer a test for reassurance |
+## Q
+? What single feature excludes X-linked inheritance?
+= Father-to-son transmission.
+? Two siblings have a dominant disease and both parents test negative in blood. Why?
+= Mosaicism in the eggs or sperm of one parent.
+? An affected parent and child have a recessive disease. How?
+= Pseudodominance: the other parent is a carrier.
+? A woman with an X-linked dominant condition, lethal in males. What fraction of live births are affected?
+= One third: affected girls, well girls and well boys.
+? A disease shows only when passed from the father. Name a gene.
+= SDHD.
+## W
+- Do not call a condition “recessive” from one affected child.
+- Do not quote zero for a new variant.
+- Check the parents’ examination before you quote 1%.
+## S
+Genetic Alliance UK. Unique. NHS genomics education pages for families.
+## R
+- [Rahbari 2016: new variants and shared mosaicism](https://doi.org/10.1038/ng.3469)
+- [Campbell 2014: mosaic parents](https://doi.org/10.1016/j.ajhg.2014.07.003)
+- [Dehainault 2017: retinoblastoma recurrence](https://doi.org/10.1038/ejhg.2016.174)
+- [Kingdom 2022: penetrance and expressivity](https://doi.org/10.3389/fgene.2022.920390)
 `.trim().split(/\n(?=@)/).forEach(addDeep);

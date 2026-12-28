@@ -884,6 +884,11 @@ oligoclonal bands = bands of antibody in the spinal fluid that support a diagnos
 SCID = severe combined immunodeficiency: almost no working T cells, and life-threatening infections from early infancy.
 HLH = haemophagocytic lymphohistiocytosis, a dangerous overreaction of the immune system.
 neutrophil burst test = a blood test that shows if neutrophils can make the chemicals that kill germs.
+misattributed parentage = when a biological parent is not the person believed to be the parent.
+parental responsibility = the legal rights and duties of a parent, including consent for a child.
+digenic inheritance = when variants in two different genes are both needed to cause disease.
+locus heterogeneity = when the same disease can come from different genes.
+Y-linked = passed on the Y chromosome, from father to every son.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

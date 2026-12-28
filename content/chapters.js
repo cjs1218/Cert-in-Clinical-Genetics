@@ -5913,6 +5913,42 @@ D SCID, BTK, CVID, CYBB, WAS, 22q11.2 deletion, STAT3, complement, HLH; cystic f
 I Blood count by age, antibodies, vaccine response, HIV. • R15 through immunology. • R16, R20, R233 or R235 by blood findings.
 G Test siblings early, before live vaccines. X-linked: the mother has a 2 in 3 chance of carrying if the boy is the only case.
 W Few lymphocytes in a baby is SCID until proved otherwise. No live vaccines.
+
+@approach-adoption
+B Test a looked-after or adopted child only when any other child would be tested. Never test to help matching.
+H Pregnancy exposures, birth records, growth, what is known of birth relatives, who asks and why now.
+E Growth, head size, face, heart, skin and signs of harm. Trauma can look like autism or ADHD.
+D Genetic condition, alcohol exposure, early birth, neglect, hearing or sight loss, or a mixture.
+I R27 or R28 by the usual criteria. • R242 only if it changes care in childhood. • Adults: test by their own cancer or illness.
+G Unknown is not the same as none. An NHS service can pass on news of a hereditary condition, doctor to doctor.
+W Check who holds parental responsibility before taking blood. Keep birth relatives’ names out of letters.
+
+@approach-unexpected-paternity
+B About 1 in 100 people have a different biological father from the one they believe. Discuss this before family tests.
+H Ask in private about donors, adoption, transplant and biological parents. Ask about safety.
+E Not useful. Never remark on likeness.
+D Sample swap, transplant, donor conception, new variant, mosaic parent, uniparental disomy, deletion.
+I Hold the report and check the sample. • R263 if both copies may come from one parent. • R264 only if relationships affect reading or advice.
+G Raise it if it changes health advice. See the mother alone first, and plan together.
+W Watch portals and copy letters. Fear of violence needs a safety plan first.
+
+@approach-parents-who-are-close-relatives
+B Children of first-degree relatives have about 25% of the genome identical. About 4 in 10 had a severe problem in one small study.
+H See the mother alone. Her age at conception, ability to consent, safety now, and other children at home.
+E Growth, head size, development, hearing, sight, liver and spleen. Repeat at 6 to 12 months.
+D Many cousin marriages, small community, uniparental disomy, large deletion, laboratory effect.
+I Talk to the laboratory first. • R27 or R14 for a child with a problem. • No genome test for a well baby only for this reason.
+G The figure is a sign, not proof. Say “closely related” and follow her words. She is not to blame.
+W Do not share the result before a senior and safeguarding have a plan.
+
+@approach-inheritance-patterns
+B Work out the pattern from the tree, then check that it fits the gene. One affected child fits any pattern.
+H Three generations, both sides, ages, losses, related parents, father’s age and mild relatives.
+E Examine the parents for mild signs, skin lines, grip and carrier signs.
+D Dominant, recessive, X-linked, mitochondrial, imprinted, mosaic, repeat expansion or polygenic.
+I Trio for new variants. • R263 for two copies from one parent. • R240, R242 or R244 for a known variant.
+G Dominant 1 in 2. Recessive 1 in 4. New dominant about 1% for the next child. Say which figure is an average.
+W Father-to-son transmission excludes X-linked and mitochondrial inheritance.
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [id, ...rows] = x.trim().split('\n').filter(Boolean), b = BOOK.find(e => e.id === id.slice(1));
   if (!b) throw Error('No reference entry ' + id);
