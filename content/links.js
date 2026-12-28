@@ -207,6 +207,8 @@ cacna1a-disorders: episodic ataxia
 van-der-woude-syndrome: popliteal pterygium syndrome
 topic-mtsyn: mitochondrial disease; mitochondrial myopathy
 topic-lysosomal: lysosomal disease
+kidney-agenesis-and-urinary-tract-anomalies: renal agenesis
+familial-hypercholesterolaemia: polygenic hypercholesterolaemia
 `.trim().split('\n').map(l => { const i = l.indexOf(': '); return [l.slice(0, i), l.slice(i + 2).split('; ')]; });
 // Pages where a short name means something else.
 const LINK_SKIP = { 'dentinogenesis-imperfecta': ['porphyria'] };

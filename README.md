@@ -19,6 +19,7 @@ Open `index.html` in a browser. There is nothing to install or build.
 | `content/euro.js` | European syllabus (ECMGG): 24 groups, the extra reference entries, and questions on them. One line per entry, format at the top of the file |
 | `content/deep.js`, `content/deep2.js` | In-depth chapters that replace the shorter ones; the format is explained at the top of `deep.js`. Add new chapters to the last file |
 | `content/glossary.js` | Glossary. Terms get a dotted line in chapters, topics and papers |
+| `content/names.js` | Medical names for entries whose id comes from an older, plainer name |
 | `content/links.js` | Other names for conditions, used to turn names in the differential diagnosis into links |
 | `content/consensus.js` | UK consensus statements, shown on their own page and in linked chapters |
 | `content/papers.js` | Key papers, with links to the chapters and topics that show them |
@@ -36,6 +37,10 @@ Open `index.html` in a browser. There is nothing to install or build.
 | `js/risk.js` | Pedigree risk questions, with new numbers each time |
 | `js/app.js` | Pages, timers and progress |
 | `tests/risk.test.js` | Checks risk answers by simulation, and the format of the content |
+
+## House style
+
+The readers are doctors. Use the medical term in chapters, questions and answers (trachea, metastasis, hypotonia, intellectual disability), and explain harder terms in `content/glossary.js`. Plain words belong in the glossary, in what a patient says, and in examples of what to say to a patient.
 
 ## Add or correct a question
 

@@ -6,7 +6,7 @@ Object.assign(FIGS, {
 });
 addQuestions(`
 @p-growth-1 | growth | bwsIC2
-? A baby has a large tongue, an exomphalos and low blood glucose. The methylation chart is shown. What does it mean for tumour risk?
+? A baby has macroglossia, an exomphalos and hypoglycaemia. The methylation chart is shown. What does it mean for tumour risk?
 = Loss at IC2 carries a lower tumour risk :: Risk is highest with IC1 gain. Follow the plan for the molecular group.
 - It carries the highest risk of Wilms tumour :: This is IC1 gain of methylation.
 - It rules out Beckwith-Wiedemann syndrome :: IC2 loss is the commonest cause.
@@ -14,7 +14,7 @@ addQuestions(`
 - It shows a deletion of the whole of chromosome 11 :: This would not be survivable.
 
 @p-growth-2 | growth | srsIC1
-? A child of 2 is small, with a prominent forehead, a normal head size and one shorter leg. The methylation chart is shown. What is the diagnosis?
+? A child of 2 is small, with a prominent forehead, a normal head circumference and one shorter leg. The methylation chart is shown. What is the diagnosis?
 = Silver-Russell syndrome :: Loss of methylation at IC1 lowers IGF2. It is the mirror image of one Beckwith-Wiedemann change.
 - Beckwith-Wiedemann syndrome :: This would show IC1 gain or IC2 loss.
 - Prader-Willi syndrome :: This is tested at 15q11.
@@ -22,15 +22,15 @@ addQuestions(`
 - Sotos syndrome :: This causes large size and is due to NSD1.
 
 @p-syndromes-1 | syndromes | 
-? A boy of 4 is tall, with a large head, a long face, a pointed chin and learning difficulties. His parents are of average height. Which gene is most likely?
-= NSD1 :: Sotos syndrome. Most variants are new.
-- PTEN :: Head size is very large, but the face and height differ.
+? A boy of 4 is tall, with macrocephaly, a long face, a pointed chin and learning difficulties. His parents are of average height. Which gene is most likely?
+= NSD1 :: Sotos syndrome. Most variants are de novo.
+- PTEN :: Head circumference is very large, but the face and height differ.
 - FBN1 :: Learning is usually normal, and the head is not large.
-- GPC3 :: Coarse features and birth defects are typical.
+- GPC3 :: Coarse features and congenital anomalies are typical.
 - EZH2 :: Weaver syndrome is similar but rarer, with a different jaw and hands.
 
 @p-syndromes-2 | syndromes | 
-? A girl has joined eyebrows, long lashes, very small size, reflux and small hands. Blood testing of NIPBL is normal. What is a useful next step?
+? A girl has synophrys, long lashes, severe growth deficiency, reflux and small hands. Blood testing of NIPBL is normal. What is a useful next step?
 = Test a cheek swab :: Mosaic NIPBL variants are well known and can be missed in blood.
 - Exclude the diagnosis :: The clinical picture is typical.
 - Repeat blood testing each year :: This will not find a variant that blood lacks.
@@ -43,7 +43,7 @@ addQuestions(`
 - KMT2D :: Eyelids and finger pads are the clues in Kabuki syndrome.
 - CREBBP or EP300 :: Broad thumbs are the clue.
 - ARID1B :: Small fifth nails and sparse hair are the clues.
-- NSD1 :: Children are tall with a large head.
+- NSD1 :: Children are tall with macrocephaly.
 
 @p-syndromes-4 | syndromes | 
 ? A child of 5 wakes for hours each night, is sleepy by day, bites his wrists and is fascinated by adults. The array is normal. What is the next test?
@@ -62,35 +62,35 @@ addQuestions(`
 - Hepatoblastoma :: This is linked to Beckwith-Wiedemann syndrome and APC.
 
 @p-syndromes-6 | syndromes | 
-? A boy has soft tapering fingers, full lips, severe learning disability and sudden falls when startled. His sister has mild difficulties. Which gene is most likely?
+? A boy has soft tapering fingers, full lips, severe intellectual disability and sudden falls when startled. His sister has mild difficulties. Which gene is most likely?
 = RPS6KA3 :: Coffin-Lowry syndrome is X-linked, with sudden drop attacks on being startled.
-- UBE3A :: Laughing, ataxia and a small head are typical.
+- UBE3A :: Laughing, ataxia and microcephaly are typical.
 - MECP2, by a duplication :: Hand wringing in girls is typical.
 - FMR1 :: Large ears and avoidance of eye contact are typical.
 - ATRX :: Genital differences and HbH cells are typical.
 
 @p-syndromes-7 | syndromes | 
-? A newborn has severe feeding problems, loose skin on the hands, a coarse face and thick heart muscle. Which gene, and which cancer risk?
+? A newborn has severe feeding difficulties, lax skin on the hands, a coarse face and ventricular hypertrophy. Which gene, and which cancer risk?
 = HRAS, rhabdomyosarcoma :: Costello syndrome carries about a 15% tumour risk.
 - PTPN11, colon cancer :: Noonan syndrome does not carry this link.
 - BRAF, retinoblastoma in both eyes :: Cardiofaciocutaneous syndrome does not carry this link.
-- NF1, Wilms tumour :: Skin patches and other tumours are typical.
-- RAF1, breast cancer :: Thick heart muscle fits, but the cancer link does not.
+- NF1, Wilms tumour :: Pigmentary skin changes and other tumours are typical.
+- RAF1, breast cancer :: Ventricular hypertrophy fits, but the cancer link does not.
 
 @p-syndromes-8 | syndromes | 
-? A teenager with Kleefstra syndrome stops talking, sleeps little and loses skills over weeks. What should the team think of first?
-= A treatable severe psychiatric episode :: Regression with sleep loss is well known in this condition. Early treatment helps.
-- Normal teenage behaviour :: Loss of skills is never normal.
+? A teenager with Kleefstra syndrome stops talking, sleeps little and regresses over weeks. What should the team think of first?
+= A treatable severe psychiatric episode :: Regression with insomnia is well known in this condition. Early treatment helps.
+- Normal teenage behaviour :: Developmental regression is never normal.
 - A brain tumour as the only possibility :: Look for other causes, but know this pattern.
 - Coeliac disease :: This does not explain rapid regression.
 - The end stage of a storage disease :: This does not fit the known gene.
 
 @p-neurocut-1 | neurocut | 
-? A girl of 3 with NF1 has a bulging eye. Vision is hard to test. What is most likely?
-= Optic pathway glioma :: Most appear before 7. She needs an urgent eye review and MRI.
-- Retinoblastoma :: A white pupil is typical, without a link to NF1.
+? A girl of 3 with NF1 has proptosis. Vision is hard to test. What is most likely?
+= Optic pathway glioma :: Most appear before 7. She needs an urgent ophthalmology review and MRI.
+- Retinoblastoma :: Leukocoria is typical, without a link to NF1.
 - A stye :: This causes a red, sore lid.
-- Normal variation :: A bulging eye needs a cause.
+- Normal variation :: Proptosis needs a cause.
 - Cataract hidden behind the lens :: This is a sign of NF2, not NF1.
 
 @p-neurocut-2 | neurocut | 
@@ -105,12 +105,12 @@ addQuestions(`
 ? A baby with achondroplasia is 5 months old, snores and has pauses in breathing. What is the most dangerous cause?
 = Brainstem pressure :: A narrow foramen magnum can cause sudden death. Arrange a sleep study and MRI urgently.
 - Large tonsils only :: These may add to it, but are not the most dangerous cause at this age.
-- A heart defect missed at birth :: This is not part of achondroplasia.
-- Curved legs :: These cause no breathing problems.
+- A congenital heart defect missed at birth :: This is not part of achondroplasia.
+- Curved legs :: These cause no respiratory complications.
 - Reflux only :: Common, but does not explain the main risk.
 
 @p-skeletal-2 | skeletal | 
-? A boy of 3 has bent legs, low phosphate and normal vitamin D. His mother is short with bowed legs. Which gene is most likely?
+? A boy of 3 has bowed legs, hypophosphataemia and normal vitamin D. His mother is short with bowed legs. Which gene is most likely?
 = PHEX :: X-linked hypophosphataemia. An affected man passes it to all his daughters.
 - FGFR3 :: Phosphate is normal, and limbs are short from birth.
 - COL1A1 :: Fractures are the main sign, with normal phosphate.
@@ -118,7 +118,7 @@ addQuestions(`
 - VDR :: Calcium is low, and it is recessive.
 
 @p-skeletal-3 | skeletal | 
-? A child has short big toes that bend inwards from birth. A painful swelling appears on his back after a fall. What must not be done?
+? A child has short great toes that bend inwards from birth. A painful swelling appears on his back after a fall. What must not be done?
 = Biopsy of the swelling :: In fibrodysplasia ossificans progressiva (ACVR1), injury makes new bone form.
 - X-ray of the feet :: This is safe and helpful.
 - ACVR1 testing :: This gives the diagnosis.
@@ -126,8 +126,8 @@ addQuestions(`
 - Pain relief by mouth :: This is safe.
 
 @p-fragx-1 | fragx | fmr1
-? A woman of 29 has irregular periods. Her brother has learning disability. Her FMR1 result is shown. What is right?
-= She has a premutation :: 85 repeats raises the risk of early ovarian insufficiency, and can expand to a full mutation in her children.
+? A woman of 29 has oligomenorrhoea. Her brother has intellectual disability. Her FMR1 result is shown. What is right?
+= She has a premutation :: 85 repeats raises the risk of premature ovarian insufficiency, and can expand to a full mutation in her children.
 - Her result is normal :: The normal range is up to about 44 repeats.
 - She has fragile X syndrome :: This needs more than 200 repeats.
 - Only her sons can inherit it :: Daughters can inherit it too.
@@ -135,22 +135,22 @@ addQuestions(`
 
 @p-fragx-2 | fragx | 
 ? A boy has fragile X syndrome. His mother has a premutation from her father, who is 68. What should her father be told to look out for?
-= Tremor and unsteadiness :: Fragile X-associated tremor-ataxia syndrome affects many older men with a premutation.
-- Bowel cancer :: There is no link.
+= Tremor and ataxia :: Fragile X-associated tremor-ataxia syndrome affects many older men with a premutation.
+- Colorectal cancer :: There is no link.
 - Early dementia before any movement signs in all men :: Movement signs usually lead, and not all men are affected.
-- Kidney failure :: There is no link.
+- Renal failure :: There is no link.
 - Nothing, as men with a premutation are always well :: This is not so.
 
 @p-fragx-3 | fragx | 
-? A boy has low tone, severe delay, no speech and repeated chest infections. The array shows a duplication at Xq28 including MECP2. His mother is well. What explains her good health?
+? A boy has hypotonia, severe delay, no speech and repeated respiratory infections. The array shows a duplication at Xq28 including MECP2. His mother is well. What explains her good health?
 = Skewed X-inactivation :: Most of her cells switch off the X with the duplication. This protects many carrier women.
 - She does not carry it :: Most mothers of affected boys do carry it.
 - MECP2 has no effect in women :: Loss of MECP2 causes Rett syndrome in girls.
 - She has two duplications that cancel out :: This does not happen.
-- The duplication is harmless in both sexes :: It causes severe disease in boys.
+- The duplication is benign in both sexes :: It causes severe disease in boys.
 
 @p-malform-1 | malform | 
-? A child has a small lower jaw, small ears, notched lower eyelids and normal learning. Hearing is reduced. What kind of hearing loss is typical?
+? A child has micrognathia, small ears, notched lower eyelids and normal learning. Hearing is reduced. What kind of hearing loss is typical?
 = Conductive :: The outer and middle ear are malformed in Treacher Collins syndrome, so bone-conduction aids work well.
 - Sensorineural from hair cell loss :: The inner ear is usually normal.
 - Sudden loss after head injury :: This fits a wide vestibular aqueduct.
@@ -158,12 +158,12 @@ addQuestions(`
 - Loss from nerve tumours :: This fits NF2.
 
 @p-malform-2 | malform | 
-? A baby has pits near both ears, sinuses in the neck and hearing loss. His father has the same ear pits. Which scan should both have?
-= Kidney ultrasound :: Branchio-oto-renal syndrome (EYA1) can affect the kidneys silently.
+? A baby has pits near both ears, sinuses in the neck and hearing loss. His father has the same preauricular pits. Which scan should both have?
+= Renal ultrasound :: Branchio-oto-renal syndrome (EYA1) can affect the kidneys silently.
 - Bone scan :: Bones are not affected.
-- Liver scan :: The liver is not affected.
+- Liver ultrasound :: The liver is not affected.
 - Spleen scan :: The spleen is not affected.
-- No scan, as both feel well :: Kidney problems could be missed.
+- No scan, as both feel well :: Renal problems could be missed.
 
 @p-skin-1 | skin | 
 ? A boy of 1 has had two fevers over 41°C in warm weather. He has sparse hair and no teeth. What advice may save his life?
@@ -182,15 +182,15 @@ addQuestions(`
 - No tests, as she is healthy :: Slowing growth needs a cause.
 
 @p-stature-2 | stature | 
-? A child of 2 is very overweight, always hungry, and has red hair and pale skin. He had low glucose as a baby. Which gene is most likely?
+? A child of 2 is very overweight, always hungry, and has red hair and pale skin. He had hypoglycaemia as a baby. Which gene is most likely?
 = POMC :: Lack of POMC causes hunger, red hair and low cortisol, which is dangerous if missed.
 - LEP :: Hunger is severe, but hair colour and cortisol are normal.
 - MC4R :: This is the commonest single-gene cause, without low cortisol.
-- BBS1 :: Extra digits and retinal disease are clues.
+- BBS1 :: Polydactyly and retinal disease are clues.
 - SH2B1 :: This lies in 16p11.2, without red hair or low cortisol.
 
 @p-stature-3 | stature | 
-? A woman with low calcium has a high parathyroid hormone, short fourth fingers and a round face. Her variant in GNAS came from her mother. What is the risk of the same hormone problem in her children?
+? A woman with hypocalcaemia has a high parathyroid hormone, short fourth fingers and a round face. Her variant in GNAS came from her mother. What is the risk of the same hormone problem in her children?
 = 1 in 2 :: Hormone resistance appears when the variant is passed on by a mother.
 - None :: This is not so when the carrier is the mother.
 - 1 in 4 :: This is for recessive conditions.
@@ -198,8 +198,8 @@ addQuestions(`
 - Certain :: Half of her children inherit her normal copy.
 
 @p-dsd-1 | dsd | 
-? A baby has an opening on the underside of the penis near the scrotum and no testes that can be felt. What is the most important early step?
-= Karyotype and electrolytes :: A virilised 46,XX baby with adrenal hyperplasia can look like this and is at risk of salt loss.
+? A baby has a hypospadias near the scrotum and no testes that can be felt. What is the most important early step?
+= Karyotype and electrolytes :: A virilised 46,XX baby with adrenal hyperplasia can look like this and is at risk of salt wasting.
 - Circumcision :: The skin is needed for repair.
 - Discharge with review at 1 year :: A salt crisis could be fatal.
 - Tell the parents that the baby is certainly a boy :: Wait for results before giving a sex.
@@ -214,15 +214,15 @@ addQuestions(`
 - Travel by air :: There is no proven link.
 
 @p-scan-2 | scan | 
-? A fetus has large bright kidneys, an encephalocele and extra fingers. The parents are first cousins. What is most likely?
+? A fetus has enlarged echogenic kidneys, an encephalocele and polydactyly. The parents are first cousins. What is most likely?
 = Meckel-Gruber syndrome :: A lethal recessive ciliopathy. Trisomy 13 can look similar, so check chromosomes.
 - Dominant polycystic kidney disease :: This does not cause an encephalocele.
-- Potter sequence from absent kidneys :: The kidneys are large, not absent.
-- Turner syndrome :: Neck swelling and heart defects are typical.
+- Potter sequence from bilateral renal agenesis :: The kidneys are large, not absent.
+- Turner syndrome :: Neck swelling and congenital heart defects are typical.
 - Down syndrome :: These signs do not fit.
 
 @p-scan-3 | scan | 
-? A fetus has bright bowel at 20 weeks. Both parents are tested for common CFTR variants. The mother carries one, and the father’s test is clear. What is right?
+? A fetus has echogenic bowel at 20 weeks. Both parents are tested for common CFTR variants. The mother carries one, and the father’s test is negative. What is right?
 = Some risk remains :: The father may carry a rarer variant. Discuss extended testing or a test after birth.
 - Cystic fibrosis is excluded :: A panel does not find every variant.
 - The fetus certainly has cystic fibrosis :: Only one parent is known to carry.
@@ -230,23 +230,23 @@ addQuestions(`
 - No other cause needs checking :: CMV, bleeding and trisomy 21 also matter.
 
 @p-scan-4 | scan | 
-? A fetus at 26 weeks has skin swelling and fluid round the heart. The mother is RhD negative with rising antibodies. Which measurement shows how urgent this is?
-= Blood speed in the fetal brain artery :: High speed shows anaemia, which can be treated with a transfusion.
+? A fetus at 26 weeks has skin oedema and pericardial effusion. The mother is RhD negative with rising antibodies. Which measurement shows how urgent this is?
+= Blood speed in the fetal cerebral artery :: High speed shows anaemia, which can be treated with a transfusion.
 - Nuchal translucency :: This is measured at 11 to 14 weeks.
 - Length of the nose bone :: This is a marker for trisomy.
 - Depth of the cisterna magna on the scan :: This looks at brain structure.
 - Placental site :: This does not show anaemia.
 
 @p-scan-5 | scan | 
-? At 21 weeks all the long bones are below the 3rd centile, but straight. Head and belly sizes are average. Dopplers are normal. What is the best plan?
-= Expert scan, then review :: Isolated short long bones can qualify for R21 when growth restriction and placental disease are excluded.
+? At 21 weeks all the long bones are below the 3rd centile, but straight. Head and abdominal circumferences are average. Dopplers are normal. What is the best plan?
+= Expert scan, then review :: Isolated shortened long bones can qualify for R21 when growth restriction and placental disease are excluded.
 - Diagnose thanatophoric dysplasia now :: The chest and skull would be abnormal, with much shorter bones.
 - Reassure and stop follow-up :: A skeletal dysplasia may still emerge.
 - Offer NIPT for trisomy only :: This does not address bone conditions.
 - X-ray the mother’s abdomen :: This gives radiation for little gain.
 
 @p-scan-6 | scan | 
-? A fetus has a missing corpus callosum and no other finding on MRI. The array is normal. Does this qualify for R21 exome testing?
+? A fetus has agenesis of the corpus callosum and no other finding on MRI. The array is normal. Does this qualify for R21 exome testing?
 = Yes, even in isolation :: The Test Directory names abnormality of the corpus callosum, alone or with others.
 - No, as there must be two anomalies :: This finding is an exception.
 - No, as it is a minor marker :: It is a major brain anomaly.
@@ -254,7 +254,7 @@ addQuestions(`
 - Only if the parents are related :: This is not required.
 
 @p-scan-7 | scan | 
-? A fetus has a thick nuchal fold, a fluid-filled neck swelling and swollen feet at 14 weeks. Which karyotype is most likely?
+? A fetus has a thick nuchal fold, a fluid-filled neck swelling and pedal oedema at 14 weeks. Which karyotype is most likely?
 = 45,X :: Cystic hygroma with hydrops is typical. Many such pregnancies are lost.
 - 47,XXY :: There are usually no scan signs.
 - 47,XYY :: There are usually no scan signs.
@@ -262,9 +262,9 @@ addQuestions(`
 - 46,XX with a balanced translocation :: Scans are usually normal.
 
 @p-scan-8 | scan | 
-? A couple’s fetus has a large bladder, thin urine flow and no fluid at 17 weeks. It is male. What is the most common cause?
+? A couple’s fetus has megacystis, thin urine flow and no fluid at 17 weeks. It is male. What is the most common cause?
 = Posterior urethral valves :: Blockage damages kidneys and lungs. Check chromosomes before any treatment.
-- Prune belly from a muscle gene :: This is much rarer.
+- Prune abdomen from a muscle gene :: This is much rarer.
 - Maternal diabetes :: This does not block the bladder.
 - Recessive polycystic kidneys :: The bladder is small or empty.
 - Ruptured membranes :: The bladder would not be large.
@@ -326,7 +326,7 @@ addQuestions(`
 - NIPT for trisomy 21, which checks the variant too :: Standard NIPT does not look for it.
 
 @p-repro-2 | repro | 
-? A tall man with small, firm testes has no sperm. His karyotype is 47,XXY. What should he be told about having his own children?
+? A tall man with small, firm testes has azoospermia. His karyotype is 47,XXY. What should he be told about having his own children?
 = Sperm can sometimes be found by surgery :: Micro-TESE finds sperm in some men, and most children have normal chromosomes.
 - It is impossible in every case :: This is out of date.
 - All of his sons will also have 47,XXY :: The risk is low.
@@ -335,7 +335,7 @@ addQuestions(`
 
 @p-repro-3 | repro | 
 ? A woman takes isotretinoin and has a positive pregnancy test at 5 weeks. Which defects are most typical if the fetus is affected?
-= Ears, heart outflow and brain :: Retinoids disturb neural crest cells. She needs urgent specialist advice.
+= Ears, cardiac outflow tract and brain :: Retinoids disturb neural crest cells. She needs urgent specialist advice.
 - Short limbs only :: This is typical of thalidomide.
 - Small nails only :: This is typical of phenytoin.
 - Stippled bones only :: This is typical of warfarin.
@@ -343,19 +343,19 @@ addQuestions(`
 
 @p-repro-4 | repro | 
 ? A woman with a mechanical heart valve takes warfarin and is 5 weeks pregnant. What is best?
-= Same-day specialist advice :: Changing treatment can clot the valve, while warfarin can harm the fetus. The balance is for experts.
-- Stop all treatment today :: Valve clots can be fatal.
+= Same-day specialist advice :: Changing treatment can thrombosis the valve, while warfarin can harm the fetus. The balance is for experts.
+- Stop all treatment today :: Valve thromboses can be fatal.
 - Change nothing until 20 weeks :: The main risk to the fetus is at 6 to 12 weeks.
 - Replace it with aspirin :: This does not protect the valve.
 - Tell her that the fetus is certainly harmed :: Many babies are unaffected.
 
 @p-repro-5 | repro | 
-? A man has a complete AZFc deletion and a low sperm count. He and his partner have ICSI. What should they know?
-= All sons will inherit the deletion :: They are likely to have low sperm counts too. Daughters are not affected.
+? A man has a complete AZFc deletion and an oligozoospermia. He and his partner have ICSI. What should they know?
+= All sons will inherit the deletion :: They are likely to have oligozoospermia too. Daughters are not affected.
 - Half of his sons will inherit it from him :: His only Y goes to every son.
 - His daughters will be infertile :: They do not get his Y.
 - ICSI repairs the deletion :: It does not change DNA.
-- No sperm can ever be found :: Sperm are often present with AZFc deletions.
+- Azoospermia can ever be found :: Sperm are often present with AZFc deletions.
 
 @p-repro-6 | repro | 
 ? A woman with well-controlled epilepsy takes lamotrigine and is 8 weeks pregnant. What is the best plan?
@@ -363,11 +363,11 @@ addQuestions(`
 - Stop it today :: Seizures can harm her and the baby.
 - Change to valproate :: This is far more harmful.
 - Halve the dose :: This raises the risk of seizures.
-- Tell her that birth defects are likely :: Most babies are healthy.
+- Tell her that congenital anomalies are likely :: Most babies are healthy.
 
 @p-repro-7 | repro | 
-? A woman of 32 has had no periods for a year. FSH is high on two tests. Her nephew has fragile X syndrome through her sister. Which test is most useful?
-= FMR1 repeat size :: A premutation causes early ovarian insufficiency in about 1 in 5 women who carry it.
+? A woman of 32 has had amenorrhoea for a year. FSH is high on two tests. Her nephew has fragile X syndrome through her sister. Which test is most useful?
+= FMR1 repeat size :: A premutation causes premature ovarian insufficiency in about 1 in 5 women who carry it.
 - CFTR :: This does not affect ovaries.
 - BRCA1 :: This is not the cause.
 - HFE :: This is not the usual cause.
@@ -392,7 +392,7 @@ addQuestions(`
 @p-chrom-3 | chrom | 
 ? An amniocentesis shows 47,XXY as an unexpected finding. The parents are shocked. What is fair to tell them?
 = Most boys are healthy :: Give balanced facts on learning, puberty and fertility, and offer support.
-- He will have severe learning disability :: This is wrong.
+- He will have severe intellectual disability :: This is wrong.
 - He will be violent :: This is a harmful myth.
 - He will die young :: Life expectancy is only slightly reduced.
 - They must decide today :: They need time.
@@ -410,7 +410,7 @@ addQuestions(`
 = Blood level predicts little :: Levels differ between tissues. Follow her development and do the usual Down syndrome checks.
 - She will be exactly 30% affected :: This is not how mosaicism works.
 - She will be normal :: Many have some features.
-- She has no need of heart checks or follow-up :: Heart defects still occur.
+- She has no need of cardiac surveillance or follow-up :: Congenital heart defects still occur.
 - Her future children are not at risk :: Her eggs may include the trisomic line.
 
 @p-chrom-6 | chrom | 
@@ -423,9 +423,9 @@ addQuestions(`
 
 @p-chrom-7 | chrom | 
 ? A girl has a new balanced X;autosome translocation and signs of Duchenne muscular dystrophy. Why is she affected?
-= The normal X is switched off :: Cells that inactivate the normal X survive best, so no working dystrophin is made.
+= The normal X is silenced :: Cells that inactivate the normal X survive best, so no working dystrophin is made.
 - Girls are affected as often as boys :: They are rarely affected.
-- She has two faulty genes, one from each parent :: Her father would have the disease.
+- She has two pathogenic variants, one from each parent :: Her father would have the disease.
 - The autosome carries another dystrophin gene :: There is only one.
 - She must have a Y chromosome :: This is not needed to explain it.
 
@@ -454,7 +454,7 @@ addQuestions(`
 - A sign that the mother has a mosaic trisomy :: This does not follow.
 
 @p-loss-4 | loss | 
-? A newborn died at 2 days with low glucose and a fatty liver at post-mortem. Which stored sample can quickly test for a fatty acid oxidation disorder?
+? A newborn died at 2 days with hypoglycaemia and a hepatic steatosis at post-mortem. Which stored sample can quickly test for a fatty acid oxidation disorder?
 = The newborn blood spot card :: Acylcarnitines and DNA can be tested from it.
 - The mother’s hair :: This does not help.
 - The baby’s blanket :: This does not help.
@@ -466,8 +466,8 @@ addQuestions(`
 = Both are on the mother’s copy :: She has both and is well, so the child’s other copy looks normal. This does not explain the disease.
 - The variants are on opposite copies :: One would have come from each parent.
 - The father has a low-level mosaic :: He shows neither variant.
-- Both variants are new in the child :: The mother has both.
-- The diagnosis is confirmed :: A second faulty copy has not been found.
+- Both variants are de novo in the child :: The mother has both.
+- The diagnosis is confirmed :: A second pathogenic variant has not been found.
 
 @p-tests-2 | tests | 
 ? Which is the best test to look for a balanced translocation in a couple with a child who has an unbalanced change?
@@ -544,13 +544,13 @@ addQuestions(`
 @p-basics-2 | basics | 
 ? A recessive disease is common in one small island group. All patients have the same rare variant on the same background of nearby markers. What does this suggest?
 = A founder effect :: The variant came from one shared ancestor.
-- Many new variants :: The backgrounds would differ.
+- Many de novo variants :: The backgrounds would differ.
 - A dominant negative effect :: This describes mechanism, not history.
 - Anticipation :: This is about repeats growing over generations.
 - Genomic imprinting :: This is about parent of origin.
 
 @p-lysosomal-1 | lysosomal | 
-? A man of 34 has a large spleen, low platelets and bone pain. His family is Ashkenazi Jewish. Which test confirms the likely diagnosis?
+? A man of 34 has splenomegaly, thrombocytopenia and bone pain. His family is Ashkenazi Jewish. Which test confirms the likely diagnosis?
 = Glucocerebrosidase activity :: Gaucher disease type 1. Enzyme replacement works well.
 - Bone marrow biopsy as the only test :: This may show typical cells, but the enzyme test confirms it.
 - Alpha-galactosidase A :: This is for Fabry disease.
@@ -559,14 +559,14 @@ addQuestions(`
 
 @p-lysosomal-2 | lysosomal | 
 ? A baby of 6 months startles at every sound, has stopped sitting and has a cherry-red spot. The liver is of normal size. Which enzyme is low?
-= Hexosaminidase A :: Tay-Sachs disease. A large liver would suggest Sandhoff or GM1 disease.
+= Hexosaminidase A :: Tay-Sachs disease. Hepatomegaly would suggest Sandhoff or GM1 disease.
 - Sphingomyelinase :: The liver and spleen are large in Niemann-Pick type A.
-- Beta-galactosidase :: Coarse features and a large liver are typical in GM1.
+- Beta-galactosidase :: Coarse features and hepatomegaly are typical in GM1.
 - Iduronidase :: This is MPS I, with coarse features later.
-- Acid alpha-glucosidase :: This is Pompe disease, with weakness and a thick heart.
+- Acid alpha-glucosidase :: This is Pompe disease, with weakness and ventricular hypertrophy.
 
 @p-lysosomal-3 | lysosomal | 
-? A girl of 18 months has a large tongue, cloudy corneas, stiff joints and a curved lower spine. MPS I is confirmed. Why is speed vital?
+? A girl of 18 months has macroglossia, corneal clouding, joint stiffness and thoracolumbar kyphosis. MPS I is confirmed. Why is speed vital?
 = Transplant can protect the brain :: In severe MPS I the best results come before about 2 years.
 - Enzyme infusions cross into the brain :: They do not cross well.
 - The heart always stops by the age of 2 :: Heart disease is common, but this is not so.
@@ -578,7 +578,7 @@ addQuestions(`
 = Niemann-Pick disease type C :: Collapse on laughing and loss of fast vertical eye movement are key clues.
 - Narcolepsy alone :: Eye movement loss and decline do not fit.
 - Wilson disease :: This is a fair thought, but the eye sign and falls differ.
-- Friedreich ataxia :: Absent reflexes and foot deformity are expected.
+- Friedreich ataxia :: Areflexia and foot deformity are expected.
 - Tay-Sachs disease of infancy :: This starts in the first year.
 
 @p-lysosomal-5 | lysosomal | 
@@ -600,7 +600,7 @@ addQuestions(`
 @p-small-1 | small | 
 ? A newborn is drowsy on day 5, with cycling leg movements and a sweet smell. Ammonia and gas are nearly normal. Which test is diagnostic?
 = Plasma leucine :: Maple syrup urine disease. Treat before the full result returns.
-- Orotic acid :: This is for urea cycle disorders with high ammonia.
+- Orotic acid :: This is for urea cycle disorders with hyperammonaemia.
 - Very long chain fatty acids :: This is for peroxisomal disease.
 - Lactate only :: This would not confirm it.
 - Galactose-1-phosphate :: This is for galactosaemia.
@@ -609,7 +609,7 @@ addQuestions(`
 ? A baby with a known urea cycle disorder is vomiting. What should parents and staff do first?
 = Follow the emergency plan :: Protein is stopped, glucose is given and ammonia is checked urgently.
 - Give extra milk protein :: This raises ammonia.
-- Wait 24 hours to see if it settles :: Brain damage can follow within hours.
+- Wait 24 hours to see if it settles :: Brain injury can follow within hours.
 - Give paracetamol and review next week :: This is unsafe.
 - Give a high-fat, high-protein drink :: Protein is harmful in an episode.
 
@@ -622,40 +622,40 @@ addQuestions(`
 - Exercise is banned :: Normal activity is fine.
 
 @p-small-4 | small | 
-? A mother became very ill with HELLP syndrome in late pregnancy. Her baby collapses at 5 months with low glucose and a weak heart. Which disorder links the two?
-= LCHAD deficiency :: A fetus with two faulty copies can make a carrier mother ill.
+? A mother became very ill with HELLP syndrome in late pregnancy. Her baby collapses at 5 months with hypoglycaemia and left ventricular dysfunction. Which disorder links the two?
+= LCHAD deficiency :: A fetus with biallelic pathogenic variants can make a carrier mother ill.
 - Phenylketonuria :: This does not cause HELLP or early collapse.
 - Galactosaemia :: This presents in the first two weeks after milk.
 - Gaucher disease :: This does not cause this picture.
 - Homocystinuria :: This does not cause this picture.
 
 @p-small-5 | small | 
-? A baby has metabolic acidosis, ketones, ammonia of 400 and low white cells at 4 days. Which sample best names the disorder?
+? A baby has metabolic acidosis, ketones, ammonia of 400 and leucopenia at 4 days. Which sample best names the disorder?
 = Urine organic acids :: They separate methylmalonic, propionic and isovaleric acidaemia.
 - Urine copper :: This is for Wilson disease.
 - Stool elastase :: This is for pancreatic failure.
-- Blood film and a repeat blood count :: This shows low cells but not the cause.
+- Blood film and a repeat full blood count :: This shows low cells but not the cause.
 - Hair microscopy :: This is for hair shaft disorders.
 
 @p-small-6 | small | 
 ? A child of 3 with PKU has a phenylalanine that is too high for months. What is the main harm?
 = Loss of learning :: The developing brain is the main target. Control matters most in childhood.
-- Kidney stones and infection :: These are not caused by phenylalanine.
+- Renal calculi and infection :: These are not caused by phenylalanine.
 - Heart failure :: This is not typical.
 - Blindness :: This is not typical.
 - Diabetes :: This is not typical.
 
 @p-perox-1 | perox | 
-? A baby has very short upper arms and thighs, cataracts and stiff joints. X-rays show stippled growth plates. Which blood test helps most?
+? A baby has very short upper arms and thighs, cataracts and joint stiffness. X-rays show stippled growth plates. Which blood test helps most?
 = Red cell plasmalogens :: They are low in rhizomelic chondrodysplasia punctata.
-- Creatine kinase :: This is for muscle disease.
+- Creatine kinase :: This is for myopathy.
 - Lactate :: This is for mitochondrial disease.
 - Homocysteine and methionine :: This is for homocystinuria.
 - Ammonia :: This is for urea cycle disorders.
 
 @p-perox-2 | perox | 
-? A child with a small cerebellum, inverted nipples and delay has PMM2-CDG. Before surgery, what should be checked with special care?
-= Clotting :: Both bleeding and clots can occur.
+? A child with cerebellar hypoplasia, inverted nipples and delay has PMM2-CDG. Before surgery, what should be checked with special care?
+= Coagulation :: Both bleeding and thromboses can occur.
 - Blood lead :: This is not linked.
 - Peak flow :: This is not the main concern.
 - Bone age and height :: This does not affect safety.
@@ -663,15 +663,15 @@ addQuestions(`
 
 @p-perox-3 | perox | 
 ? Which disorder of glycosylation is most important to recognise early, as a sugar by mouth treats it?
-= MPI-CDG :: Mannose treats the liver and gut disease. Learning is usually normal.
+= MPI-CDG :: Mannose treats the liver and gastrointestinal disease. Learning is usually normal.
 - PMM2-CDG :: Mannose does not treat this commoner type.
 - ALG6-CDG :: There is no simple sugar treatment.
 - All types equally :: Only a few have a specific treatment.
 - None :: At least one type has a clear treatment.
 
 @p-metother-1 | metother | 
-? A baby of 5 months has a big belly, a doll-like face and glucose of 1.8 after 3 hours without food. Lactate and urate are high. Which type of glycogen storage disease is likely?
-= Type I :: Fasting tolerance is very short, with high lactate and urate.
+? A baby of 5 months has abdominal distension, a doll-like face and glucose of 1.8 after 3 hours without food. Lactate and urate are high. Which type of glycogen storage disease is likely?
+= Type I :: Fasting tolerance is very short, with raised lactate and urate.
 - Type II (Pompe) :: This affects heart and muscle, with normal glucose.
 - Type III :: Glucose is low, but lactate and urate are usually normal.
 - Type V (McArdle) :: This causes cramps in older people.
@@ -686,15 +686,15 @@ addQuestions(`
 - Cysteamine :: This is for cystinosis.
 
 @p-metother-3 | metother | 
-? A child of 10 months has rickets, poor growth, thirst and sugar in the urine with normal blood glucose. Crystals are seen in the cornea at 18 months. What confirms the diagnosis?
+? A child of 10 months has rickets, faltering growth, polydipsia and glycosuria with normal blood glucose. Crystals are seen in the cornea at 18 months. What confirms the diagnosis?
 = White cell cystine :: Cystinosis is the commonest inherited cause of Fanconi syndrome in children.
 - Urine amino acids alone :: These are raised in any Fanconi syndrome.
 - Sweat test :: This is for cystic fibrosis.
-- Kidney ultrasound :: This does not give the cause.
+- Renal ultrasound :: This does not give the cause.
 - Vitamin D level :: This does not give the cause.
 
 @p-metother-4 | metother | 
-? A woman of 25 has severe belly pain, weakness, confusion and low sodium after starting a new contraceptive pill. Which test should be sent during the attack?
+? A woman of 25 has severe abdominal pain, weakness, confusion and hyponatraemia after starting a new contraceptive pill. Which test should be sent during the attack?
 = Urine porphobilinogen :: A clearly raised level points to acute porphyria.
 - Urine copper :: This is for Wilson disease.
 - HLA-B27 :: This has no role.
@@ -710,7 +710,7 @@ addQuestions(`
 - Cholesterol :: This is not typical.
 
 @p-metother-6 | metother | 
-? A baby boy has seizures, sparse twisted hair, low temperature and loss of skills at 3 months. Copper and caeruloplasmin are low. What does the family need to know about a future affected baby?
+? A baby boy has seizures, sparse twisted hair, hypothermia and developmental regression at 3 months. Copper and caeruloplasmin are low. What does the family need to know about a future affected baby?
 = Copper injections must start early :: They help only if begun in the first weeks. Test male babies at birth in families with Menkes disease.
 - Copper tablets by mouth will cure it :: Copper given by mouth is not absorbed.
 - The next child cannot be affected :: Sons of a carrier have a 1 in 2 risk.
@@ -742,7 +742,7 @@ addQuestions(`
 - Egg donation :: The child would not share her nuclear DNA.
 
 @p-mtbasics-4 | mtbasics | 
-? An adult has droopy lids and weak eye movements. Blood testing finds no mitochondrial DNA deletion. What next?
+? An adult has ptosis and weak eye movements. Blood testing finds no mitochondrial DNA deletion. What next?
 = Test muscle :: Single deletions often disappear from blood by adult life.
 - Exclude mitochondrial disease :: Blood can be falsely clear.
 - Test his children’s blood :: They are not at risk from him.
@@ -760,7 +760,7 @@ addQuestions(`
 @p-mtsyn-1 | mtsyn | 
 ? A man of 25 with MELAS has a sudden loss of half his vision, vomiting and a seizure. MRI shows a lesion that crosses artery territories. What is this?
 = A stroke-like episode :: It comes from energy failure and seizures, not a blocked artery. Treat seizures and call the specialist team.
-- A clot from the heart :: The lesion would follow an artery.
+- A thrombosis from the heart :: The lesion would follow an artery.
 - A brain tumour :: The sudden start and known disease point elsewhere.
 - Migraine only :: The seizure and MRI show more than this.
 - Multiple sclerosis :: The pattern does not fit.
@@ -782,15 +782,15 @@ addQuestions(`
 - Eye drops for glaucoma :: These do not help.
 
 @p-mtsyn-4 | mtsyn | 
-? A child of 1 loses skills after a viral illness. MRI shows bright, matching lesions in the basal ganglia and brainstem. Lactate is high. What is this pattern?
+? A child of 1 regresses after a viral illness. MRI shows bright, matching lesions in the basal ganglia and brainstem. Lactate is high. What is this pattern?
 = Leigh syndrome :: Over 100 genes can cause it, in nuclear or mitochondrial DNA. Try thiamine and biotin early.
-- Cerebral palsy :: Lost skills do not fit.
+- Cerebral palsy :: Developmental regression do not fit.
 - Migraine :: This does not fit.
 - Multiple sclerosis :: Lesions and age do not fit.
 - Tay-Sachs disease :: A cherry-red spot and other MRI changes are expected.
 
 @p-mtsyn-5 | mtsyn | 
-? A woman of 35 has gut failure, is very thin, and has droopy lids and numb feet. MRI shows widespread white matter change. Which blood level is very high?
+? A woman of 35 has intestinal failure, is very thin, and has ptosis and numb feet. MRI shows widespread white matter change. Which blood level is very high?
 = Thymidine :: MNGIE is due to TYMP. It is recessive, and treatment aims to lower thymidine.
 - Copper :: This is for other disease.
 - Phenylalanine :: This is for PKU.
@@ -798,10 +798,10 @@ addQuestions(`
 - Calcium :: This is not typical.
 
 @p-mtsyn-6 | mtsyn | 
-? A baby has sideroblastic anaemia that needed transfusion, and pancreatic failure. His blood count recovers by 2 years. What must the family be warned about?
+? A baby has sideroblastic anaemia that needed transfusion, and pancreatic failure. His full blood count recovers by 2 years. What must the family be warned about?
 = Later Kearns-Sayre syndrome :: Pearson syndrome is due to a single mitochondrial DNA deletion, which moves to muscle and brain.
 - A high risk of leukaemia for life :: This is typical of other marrow failure syndromes.
-- A 1 in 4 risk for the next baby :: Single deletions are nearly always new.
+- A 1 in 4 risk for the next baby :: Single deletions are nearly always de novo.
 - Cystic fibrosis lung disease :: Pancreatic failure has another cause here.
 - Nothing, as he is cured :: New problems are likely.
 
@@ -814,7 +814,7 @@ addQuestions(`
 - Refuse to see her :: Her own risk still deserves care.
 
 @p-confid-2 | confid | 
-? A man lacks capacity to consent to a gene test that would guide his own heart care. He has no attorney or deputy. Who decides?
+? A man lacks capacity to consent to a gene test that would guide his own cardiac care. He has no attorney or deputy. Who decides?
 = The clinician, in his best interests :: Consult those close to him, and record the decision under the Mental Capacity Act 2005.
 - His wife, by signing the consent form for him :: She has no automatic right to consent for him.
 - His eldest child :: The same applies.

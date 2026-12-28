@@ -1,14 +1,14 @@
 // The second RCPath-style short answer paper, and the order of questions in both papers.
 // Parts are [question, marks, model points]; marks must equal the number of points.
 SAQ.push(
-  { id: 'saq-men', t: 'men', title: 'A lump in the neck', stem: 'A 34-year-old woman has medullary thyroid cancer. Her father died suddenly during a hernia operation at 41. She has two children, aged 1 and 6.', p: [
+  { id: 'saq-men', t: 'men', title: 'A mass in the neck', stem: 'A 34-year-old woman has medullary thyroid cancer. Her father died suddenly during a hernia operation at 41. She has two children, aged 1 and 6.', p: [
     ['Which gene should be tested, and which code applies?', 2, ['RET', 'R218, for medullary thyroid cancer at any age']],
     ['What may explain her father’s death?', 1, ['An unrecognised phaeochromocytoma']],
     ['What must she have before thyroid surgery?', 1, ['Plasma or urine metanephrines']],
     ['She has a variant at codon 634. Name the condition and two tumours or gland problems to watch for besides thyroid cancer.', 3, ['MEN2A', 'Phaeochromocytoma', 'Primary hyperparathyroidism']],
     ['Should her children be tested now? Explain.', 2, ['Yes, each has a 1 in 2 risk', 'Thyroidectomy is advised by about 5 for this codon']],
     ['How do the mechanisms of RET disease differ in MEN2 and Hirschsprung disease?', 2, ['MEN2: gain of function', 'Hirschsprung disease: loss of function']]], r: ['g_men2', 'ngtd'] },
-  { id: 'saq-nf2', t: 'gorlin', title: 'Hearing loss on both sides', stem: 'A 22-year-old man has bilateral vestibular schwannomas. Nobody else in the family is affected. NF2 testing on blood is normal.', p: [
+  { id: 'saq-nf2', t: 'gorlin', title: 'Hearing loss bilaterally', stem: 'A 22-year-old man has bilateral vestibular schwannomas. Nobody else in the family is affected. NF2 testing on blood is normal.', p: [
     ['What is the diagnosis?', 1, ['NF2-related schwannomatosis']],
     ['Give the best explanation for the normal blood test.', 1, ['Mosaicism for an NF2 variant']],
     ['How could this be confirmed?', 2, ['Test DNA from two separate tumours', 'Look for the same NF2 variant in both']],
@@ -23,12 +23,12 @@ SAQ.push(
     ['Can 44 repeats tell him when symptoms will start?', 1, ['No, repeat size gives only a rough guide for one person']],
     ['He decides not to go ahead. What do you offer?', 2, ['Support his choice, with an open invitation to return', 'Reproductive options, such as exclusion testing, without learning his status']]], r: ['hd'] },
   { id: 'saq-dmd', t: 'muscle', title: 'A sister’s risk', stem: 'A boy with Duchenne muscular dystrophy died with no DNA stored. He was the only affected person in the family. His sister, Kate, has two healthy sons and is planning another pregnancy. Ignore germline mosaicism.', p: [
-    ['What was the chance that their mother was a carrier, and why?', 2, ['2 in 3', 'About one third of cases are new variants']],
+    ['What was the chance that their mother was a carrier, and why?', 2, ['2 in 3', 'About one third of cases are de novo variants']],
     ['What was Kate’s risk before counting her sons?', 1, ['1 in 3']],
     ['Calculate her risk after two healthy sons. Show the joint probabilities.', 3, ['Carrier: 1/3 × 1/4 = 1/12', 'Not a carrier: 2/3 × 1 = 8/12', 'Posterior: 1 in 9']],
     ['What is the chance that her next baby is an affected boy?', 1, ['1 in 36 (1/9 × 1/4)']],
     ['Name two tests that could help Kate.', 2, ['Creatine kinase, though a normal result does not exclude carrier status', 'DMD copy number and sequencing (best if her mother is tested too)']],
-    ['If she is a carrier, what does she need for her own health?', 1, ['Heart checks: ECG and echocardiogram']]], r: ['dmd'] },
+    ['If she is a carrier, what does she need for her own health?', 1, ['Cardiac surveillance: ECG and echocardiogram']]], r: ['dmd'] },
   { id: 'saq-as', t: 'child', title: 'A happy child who does not speak', stem: 'A 3-year-old girl has severe delay, no words, jerky walking, seizures and frequent laughter. Methylation testing at 15q11-q13 is abnormal, showing loss of the maternal pattern.', p: [
     ['Name the condition and the gene involved.', 2, ['Angelman syndrome', 'UBE3A']],
     ['Why does loss of the maternal copy matter more than the paternal copy?', 1, ['UBE3A is imprinted: only the maternal copy is active in neurones']],
@@ -43,7 +43,7 @@ SAQ.push(
     ['Who can consent to use tissue after death if she left no wishes?', 2, ['A representative she nominated', 'Otherwise the closest qualifying relative']],
     ['Testing finds a BRCA1 variant. What is each daughter’s risk, and which code applies?', 2, ['1 in 2', 'R242 predictive testing']],
     ['One daughter does not want to know. What do you do?', 1, ['Respect her choice, and leave the offer open']]], r: ['conf', 'hta3', 'ngtd'] },
-  { id: 'saq-marfan', t: 'aorta', title: 'Tall, with poor sight', stem: 'A 19-year-old man is 196 cm tall. His lens is displaced upwards in both eyes. His mother is tall and had a retinal detachment. Learning is normal.', p: [
+  { id: 'saq-marfan', t: 'aorta', title: 'Tall, with visual impairment', stem: 'A 19-year-old man is 196 cm tall. His lens is displaced upwards in both eyes. His mother is tall and had a retinal detachment. Learning is normal.', p: [
     ['What is the most likely diagnosis, and the gene?', 2, ['Marfan syndrome', 'FBN1']],
     ['Which condition with a dislocated lens needs excluding by a blood test, and which test?', 2, ['Homocystinuria', 'Plasma homocysteine']],
     ['Name the most important investigation today.', 1, ['Echocardiogram to measure the aortic root']],
@@ -57,42 +57,42 @@ SAQ.push(
     ['What is the risk to a child now, if Sarah is not tested?', 1, ['About 1 in 1,450 (2/3 × 1/241 × 1/4)']],
     ['Why is it better to test Sarah for her brother’s variants first?', 2, ['The family variants are known, so her result is almost certain', 'If she is clear, the risk to a child is very low and Tom needs no test']],
     ['Both are found to be carriers. Name three options.', 3, ['Preimplantation genetic testing', 'Prenatal diagnosis by NIPD, CVS or amniocentesis', 'Testing after birth (donor gametes or adoption also accepted)']]], r: ['cf', 'ngtd'] },
-  { id: 'saq-pkd', t: 'multi', title: 'A possible kidney donor', stem: 'A 52-year-old man has kidney failure due to autosomal dominant polycystic kidney disease. His 27-year-old daughter wants to donate a kidney. Her ultrasound is normal.', p: [
+  { id: 'saq-pkd', t: 'multi', title: 'A possible kidney donor', stem: 'A 52-year-old man has renal failure due to autosomal dominant polycystic kidney disease. His 27-year-old daughter wants to donate a kidney. Her ultrasound is normal.', p: [
     ['Name the two main genes, and say which is usually more severe.', 2, ['PKD1 and PKD2', 'PKD1 is more severe']],
     ['What is her risk before the scan?', 1, ['1 in 2']],
     ['Why is a normal ultrasound at 27 not enough before donation?', 1, ['Small cysts may be missed, especially in PKD2 disease']],
     ['What is the best next step?', 2, ['Find the variant in her father (R193)', 'Then offer her a targeted test']],
-    ['Name three problems outside the kidney.', 3, ['Liver cysts', 'Brain aneurysm', 'Heart valve disease (pancreatic cysts or hernias also accepted)']],
+    ['Name three problems outside the kidney.', 3, ['Hepatic cysts', 'Brain aneurysm', 'Heart valve disease (pancreatic cysts or hernias also accepted)']],
     ['Which relatives should be considered for aneurysm screening?', 1, ['Affected people with a family history of aneurysm or brain haemorrhage']]], r: ['pkd', 'ngtd'] },
   { id: 'saq-deaf', t: 'sensory', title: 'A failed newborn hearing screen', stem: 'A 4-week-old girl has severe hearing loss in both ears. Pregnancy and birth were normal. Her parents hear normally and are not related.', p: [
     ['Name the commonest single gene cause and its inheritance.', 2, ['GJB2', 'Autosomal recessive']],
     ['Which infection needs a time-critical test, and why?', 2, ['Congenital cytomegalovirus', 'Samples within 21 days are diagnostic; after that, use the stored newborn blood spot']],
-    ['Name three examinations or tests that look for a syndrome.', 3, ['ECG for long QT', 'Eye examination', 'Ear pits, neck and pigment check (kidney scan also accepted)']],
+    ['Name three examinations or tests that look for a syndrome.', 3, ['ECG for long QT', 'Ophthalmic examination', 'Preauricular pits, neck and pigment check (renal ultrasound also accepted)']],
     ['Which code covers monogenic hearing loss?', 1, ['R67']],
     ['She has two pathogenic GJB2 variants, one from each parent. What is the risk to the next child?', 1, ['1 in 4']],
     ['As an adult, she has children with a man who has GJB2 deafness. What do you tell them?', 2, ['All their children are expected to be deaf', 'Use neutral language, as many couples do not see this as a problem']]], r: ['hear', 'ngtd'] },
-  { id: 'saq-fragx', t: 'fragx', title: 'Early menopause at 33', stem: 'A 33-year-old woman has premature ovarian insufficiency. Her nephew, her sister’s son, has learning disability. Her father, 70, has a tremor and is unsteady.', p: [
+  { id: 'saq-fragx', t: 'fragx', title: 'Early menopause at 33', stem: 'A 33-year-old woman has premature ovarian insufficiency. Her nephew, her sister’s son, has intellectual disability. Her father, 70, has a tremor and is ataxic.', p: [
     ['Which condition links all three people?', 1, ['FMR1-related disease']],
     ['Name the condition in her, her nephew and her father.', 3, ['Premutation ovarian insufficiency (FXPOI)', 'Fragile X syndrome (full mutation)', 'Tremor-ataxia syndrome (FXTAS)']],
     ['Give the repeat ranges for a premutation and a full mutation.', 2, ['55 to 200', 'Over 200']],
     ['Why did her father’s daughters not inherit a full mutation?', 1, ['Expansion to a full mutation occurs only through the mother']],
     ['What is the chance that her other sister carries a premutation?', 1, ['Certain: he passes his X to every daughter']],
     ['Name two reproductive points for a sister with 90 repeats.', 2, ['1 in 2 chance of passing it on, and it is very likely to expand to a full mutation', 'Prenatal or preimplantation testing is possible (early fertility advice also accepted)']]], r: ['fmr1'] },
-  { id: 'saq-bws', t: 'growth', title: 'A large tongue and low glucose', stem: 'A newborn boy weighs 4.7 kg. He has a large tongue, exomphalos, ear creases and low blood glucose.', p: [
+  { id: 'saq-bws', t: 'growth', title: 'Macroglossia and hypoglycaemia', stem: 'A newborn boy weighs 4.7 kg. He has macroglossia, exomphalos, ear creases and hypoglycaemia.', p: [
     ['What is the diagnosis, and which test is first?', 2, ['Beckwith-Wiedemann syndrome', 'Methylation testing at 11p15 (R49)']],
     ['Name two molecular causes.', 2, ['Loss of methylation at IC2', 'Gain of methylation at IC1 (paternal UPD11 or a CDKN1C variant also accepted)']],
     ['Blood testing is normal. What do you do, and why?', 2, ['Test another tissue, such as cheek or skin', 'The change is often mosaic']],
     ['Which molecular group has the highest Wilms tumour risk?', 1, ['Gain of methylation at IC1']],
     ['Describe tumour surveillance for a higher-risk child.', 2, ['Abdominal or renal ultrasound every 3 months', 'Until the 7th birthday']],
     ['When is the recurrence risk as high as 1 in 2?', 1, ['When the mother carries a CDKN1C variant']]], r: ['bws', 'hol'] },
-  { id: 'saq-skel', t: 'skeletal', title: 'Short limbs on a scan', stem: 'At 30 weeks, a fetus has short long bones and a large head. The 20-week scan was normal. Both parents are of average height. The father is 46.', p: [
+  { id: 'saq-skel', t: 'skeletal', title: 'Short limbs on a scan', stem: 'At 30 weeks, a fetus has shortened long bones and macrocephaly. The 20-week scan was normal. Both parents are of average height. The father is 46.', p: [
     ['What is the most likely diagnosis, and the gene?', 2, ['Achondroplasia', 'FGFR3']],
     ['Why was the 20-week scan normal?', 1, ['Limb shortening usually appears in the third trimester']],
     ['How could it be confirmed without a miscarriage risk?', 1, ['NIPD for FGFR3 variants on maternal blood (R309)']],
-    ['Explain the origin of the variant and the recurrence risk.', 2, ['New variant, more often from an older father', 'Under 1%, allowing for germline mosaicism']],
-    ['Name three health problems to plan for in infancy.', 3, ['Foramen magnum compression', 'Sleep apnoea', 'Ear infections and hearing loss (hydrocephalus or spinal curve also accepted)']],
+    ['Explain the origin of the variant and the recurrence risk.', 2, ['De novo variant, more often from an older father', 'Under 1%, allowing for germline mosaicism']],
+    ['Name three health problems to plan for in infancy.', 3, ['Foramen magnum compression', 'Sleep apnoea', 'Otitis media and hearing loss (hydrocephalus or scoliosis also accepted)']],
     ['Two adults with achondroplasia plan a family. Give the outcomes.', 3, ['1/4 lethal, with two copies', '1/2 achondroplasia', '1/4 average height']]], r: ['ach', 'ngtd'] },
-  { id: 'saq-fabry', t: 'lysosomal', title: 'Thick heart walls and tingling hands', stem: 'A 44-year-old man has thick heart walls, protein in his urine and a small stroke. He has had burning pain in his hands and feet since childhood.', p: [
+  { id: 'saq-fabry', t: 'lysosomal', title: 'Ventricular hypertrophy and tingling hands', stem: 'A 44-year-old man has ventricular hypertrophy, protein in his urine and a small stroke. He has had burning pain in his hands and feet since childhood.', p: [
     ['What is the diagnosis, and the gene?', 2, ['Fabry disease', 'GLA']],
     ['What is the first test in a man, and why does it differ in a woman?', 2, ['Alpha-galactosidase A activity', 'Women can have normal activity, so they need GLA gene testing']],
     ['Name two other signs to look for.', 2, ['Angiokeratomas', 'Corneal changes (cornea verticillata)']],
@@ -121,12 +121,12 @@ SAQ.push(
     ['What is the recurrence risk, compared with 1 in 4 for two carrier parents?', 1, ['Very low, as it is a chance event']],
     ['Name another reason why a child looks homozygous when only one parent is a carrier, and how to check.', 2, ['A deletion on the other copy', 'Copy number testing in the child and father']]], r: ['mosaic', 'srs'] },
   { id: 'saq-risk', t: 'riskcomm', title: 'Making sense of a number', stem: 'A couple have a son with a ventricular septal defect and no other problems. Testing is normal. They have read that the risk is “three times higher” for their next baby.', p: [
-    ['What is the usual background risk of a heart defect?', 1, ['Just under 1 in 100']],
+    ['What is the usual background risk of a congenital heart defect?', 1, ['Just under 1 in 100']],
     ['Give their approximate recurrence risk, using the same base.', 1, ['About 2 to 3 in 100']],
-    ['Rewrite the risk so that it gives both sides.', 2, ['About 3 in 100 babies would have a heart defect', 'About 97 in 100 would not']],
+    ['Rewrite the risk so that it gives both sides.', 2, ['About 3 in 100 babies would have a congenital heart defect', 'About 97 in 100 would not']],
     ['Why is “three times higher” unhelpful?', 1, ['It gives relative risk without the starting point']],
     ['Name two facts in the family history that would raise the risk.', 2, ['An affected parent, especially the mother', 'More than one affected child']],
-    ['Name three things to offer or do before they leave.', 3, ['Fetal heart scan in the next pregnancy', 'Check what they have understood', 'A clear letter with a contact (folic acid advice also accepted)']]], r: ['gec', 'chdq'] }
+    ['Name three things to offer or do before they leave.', 3, ['Fetal echocardiogram in the next pregnancy', 'Check what they have understood', 'A clear letter with a contact (folic acid advice also accepted)']]], r: ['gec', 'chdq'] }
 );
 const PAPERS = [
   ['saq-brca', 'saq-cnv', 'saq-nf1', 'saq-vus', 'saq-scd', 'saq-nt', 'saq-mcad', 'saq-lynch', 'saq-dsd', 'saq-dm', 'saq-ethics', 'saq-chrom', 'saq-rb', 'saq-mito', 'saq-micro', 'saq-therapy', 'saq-malform', 'saq-counsel'],

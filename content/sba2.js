@@ -50,7 +50,7 @@ addQuestions(`
 ? A rare enzyme disorder is recessive. The family tree shows an affected mother and son. The partners are not related. What is the best explanation?
 = Her partner is a carrier :: She passes a variant to every child, so a carrier partner gives a 1 in 2 risk. This is pseudodominance.
 - The condition is really dominant :: Her well parents and the known biology argue against this.
-- Her son has a new variant on his father’s copy :: Possible, but much rarer than a carrier partner.
+- Her son has a de novo variant on his father’s copy :: Possible, but much rarer than a carrier partner.
 - She has germline mosaicism :: She is affected, so both of her copies already carry variants.
 - The condition is mitochondrial :: The disorder is known to be recessive, and her daughter is well.
 
@@ -63,7 +63,7 @@ addQuestions(`
 - Certain :: He could have two working copies.
 
 @n-basics-4 | basics | ipfem
-? A woman has streaky skin pigment and missing teeth. Her family tree is shown. Which inheritance fits best?
+? A woman has streaky skin pigment and hypodontia. Her family tree is shown. Which inheritance fits best?
 = X-linked dominant, lethal in males :: Affected girls, well girls, well boys and lost pregnancies fit incontinentia pigmenti (IKBKG).
 - Autosomal dominant :: Possible in a small tree, but it does not explain the losses or the streaky skin.
 - X-linked recessive :: Boys would be affected and born alive.
@@ -95,7 +95,7 @@ addQuestions(`
 - The mother is the likely source :: Her reads do not show the variant.
 
 @n-mosaic-2 | mosaic | roh
-? A small, floppy newborn has a SNP array. The plot shows chromosome 15. No other chromosome is like this. What does it show?
+? A small, hypotonic neonate has a SNP array. The plot shows chromosome 15. No other chromosome is like this. What does it show?
 = Uniparental isodisomy :: The copy number is normal, but the two copies are identical along the whole chromosome.
 - Deletion of one chromosome 15 :: The copy number track would fall.
 - Trisomy 15 :: The copy number track would rise, and the middle band would split.
@@ -103,7 +103,7 @@ addQuestions(`
 - A balanced translocation :: An array cannot see balanced changes.
 
 @n-mosaic-3 | mosaic | mos
-? A boy has delay, deep creases on his soles and stiff joints. The plot shows chromosome 8 in blood. What does it show?
+? A boy has delay, deep creases on his soles and joint stiffness. The plot shows chromosome 8 in blood. What does it show?
 = Mosaic trisomy 8 :: A slight rise with two close middle bands means an extra copy in some cells only.
 - Full trisomy 8 :: The rise and the band split would both be much larger.
 - Uniparental disomy 8 :: The copy number track would stay at zero.
@@ -116,18 +116,18 @@ addQuestions(`
 - SDHB :: Risk is the same from either parent.
 - VHL :: Risk is the same from either parent, and other tumours are expected.
 - RET :: This gives medullary thyroid cancer and phaeochromocytoma, from either parent.
-- NF1 :: Skin signs are expected, from either parent.
+- NF1 :: Cutaneous signs are expected, from either parent.
 
 @n-mosaic-5 | mosaic | gonad
 ? Two of three children have severe osteogenesis imperfecta. The family tree is shown. Both have the same COL1A1 variant. Neither parent has it in blood. What is the best explanation?
 = Germline mosaicism in a parent :: This explains two affected children with a dominant variant and clear blood tests.
 - Autosomal recessive inheritance :: The variant is in one copy of a gene that acts in a dominant way.
-- Two separate new variants :: The same variant twice by chance is extremely unlikely.
+- Two separate de novo variants :: The same variant twice by chance is extremely unlikely.
 - Reduced penetrance in a parent :: Neither parent carries the variant in blood.
-- Uniparental disomy :: This does not create a new variant in one copy.
+- Uniparental disomy :: This does not create a de novo variant in one copy.
 
 @n-tests-1 | tests | del
-? A 4-year-old has delay and a heart defect. The plot shows part of the array. What does it show?
+? A 4-year-old has delay and a congenital heart defect. The plot shows part of the array. What does it show?
 = A deletion :: The copy number falls, and with one copy left there can be no middle band.
 - A duplication :: The copy number would rise, with four allele bands.
 - A long run of identical copies :: The copy number would stay at zero.
@@ -167,10 +167,10 @@ addQuestions(`
 - His sister’s blood :: She may not share the variant.
 
 @n-classify-1 | classify | 
-? A missense variant appears new in a child with a matching phenotype. Which step is needed before you use the strongest level of evidence for a new variant?
+? A missense variant appears new in a child with a matching phenotype. Which step is needed before you use the strongest level of evidence for a de novo variant?
 = Confirm that both parents are the true parents :: Without this, the evidence is used at a lower strength.
 - Show that the variant is absent from gnomAD and other databases :: This is a separate line of evidence.
-- Test the grandparents :: This adds nothing if the parents are clear.
+- Test the grandparents :: This adds nothing if the parents test negative.
 - Repeat the exome in the child :: This confirms the call, not that it is new.
 - Find a second family :: Useful, but it is separate evidence.
 
@@ -180,7 +180,7 @@ addQuestions(`
 - Test her, and screen if she has it :: This treats an unproven variant as harmful.
 - Test her, and discharge if she does not :: She may still have a raised risk from family history.
 - Offer her risk-reducing surgery :: Surgery must not rest on a VUS.
-- Tell her that the variant is harmless :: Its effect is unknown.
+- Tell her that the variant is benign :: Its effect is unknown.
 
 @n-classify-3 | classify | 
 ? A variant segregates with disease in four affected relatives across two generations. What does this support most directly?
@@ -193,7 +193,7 @@ addQuestions(`
 @n-classify-4 | classify | 
 ? A canonical splice site variant removes an exon. The exon has 90 bases, so the reading frame is kept. Why is this important?
 = The protein may keep some function :: An in-frame loss does not always act as a null variant, so the evidence may need to be lowered.
-- It proves that the variant is harmless :: The lost exon may be essential.
+- It proves that the variant is benign :: The lost exon may be essential.
 - It always causes nonsense-mediated decay :: This needs a frame shift with an early stop.
 - It cannot be tested in RNA :: RNA studies are the best way to check it.
 - It means the variant is recessive :: Frame does not decide inheritance.
@@ -215,15 +215,15 @@ addQuestions(`
 - PMS2 testing alone :: PMS2 is lost here because its partner MLH1 is missing.
 
 @n-lynch-2 | lynch | ihcMSH6
-? A woman of 58 has womb cancer. Her tumour stains are shown. Which gene is most likely to carry a germline variant?
-= MSH6 :: It is the only protein lost. MSH6 often presents later, with womb cancer.
+? A woman of 58 has endometrial cancer. Her tumour stains are shown. Which gene is most likely to carry a germline variant?
+= MSH6 :: It is the only protein lost. MSH6 often presents later, with endometrial cancer.
 - MSH2 :: Loss of MSH2 takes MSH6 with it, so both would be missing.
 - MLH1 :: This would remove MLH1 and PMS2.
 - PMS2 :: This would remove PMS2 alone.
 - EPCAM :: A deletion silences MSH2, so both MSH2 and MSH6 would be lost.
 
 @n-lynch-3 | lynch | ihcMSH2
-? A woman of 44 has bowel cancer with the stains shown. Sequencing of MSH2 and MSH6 is normal. What should be checked next?
+? A woman of 44 has colorectal cancer with the stains shown. Sequencing of MSH2 and MSH6 is normal. What should be checked next?
 = Large deletions, including EPCAM :: Deletions are common here, and EPCAM deletions silence MSH2.
 - BRAF testing :: This helps when MLH1 is lost.
 - MLH1 methylation :: MLH1 is present in this tumour.
@@ -235,23 +235,23 @@ addQuestions(`
 = Colonoscopy at 35 to 40, then by findings :: Polyps of several types are common, and later checks depend on what is found.
 - Yearly colonoscopy from 18 :: This is far more than advised.
 - Every 2 years from 25 :: This is for MLH1 and MSH2 in Lynch syndrome.
-- None at any age :: Bowel cancer risk is raised.
+- None at any age :: Colorectal cancer risk is raised.
 - Only if he has symptoms :: A planned check is advised.
 
 @n-pten-2 | pten | 
-? A child of 6 has a PTEN variant, found because of autism and a very large head. What should the family hear about cancer checks?
-= Thyroid checks start later, at 18 :: UK advice starts yearly thyroid ultrasound at 18. A new neck lump at any age needs review.
+? A child of 6 has a PTEN variant, found because of autism and severe macrocephaly. What should the family hear about cancer checks?
+= Thyroid checks start later, at 18 :: UK advice starts yearly thyroid ultrasound at 18. A new neck mass at any age needs review.
 - Breast MRI should start at 12 :: This starts at 30 in women.
 - Whole-body MRI is needed each year :: This is for TP53 variants.
 - No checks will ever be needed :: Adult cancer risks are high.
 - The thyroid should be removed before the teens :: This is not advised in children without disease.
 
 @n-loss-1 | loss | 
-? A baby is stillborn at 36 weeks. The baby looks normal, and the post-mortem finds no cause. The mother faints when startled by her alarm clock. What should be done first?
-= An ECG in both parents :: Fainting with sudden noise suggests long QT syndrome type 2, which can cause stillbirth.
-- Karyotype of both parents :: The history points to a rhythm problem.
+? A baby is stillborn at 36 weeks. The baby looks normal, and the post-mortem finds no cause. The mother has syncope when startled by her alarm clock. What should be done first?
+= An ECG in both parents :: Syncope with sudden noise suggests long QT syndrome type 2, which can cause stillbirth.
+- Karyotype of both parents :: The history points to an arrhythmia.
 - MTHFR testing :: Common variants do not explain stillbirth.
-- No tests, as the baby looked normal :: Heart rhythm disease leaves no visible sign.
+- No tests, as the baby looked normal :: Cardiac rhythm disease leaves no visible sign.
 - Exome testing of the parents only :: A simple ECG comes first.
 
 @n-loss-2 | loss | 
@@ -271,11 +271,11 @@ addQuestions(`
 - Ask them again at every visit :: Repeated pressure is not fair.
 
 @n-arthro-1 | arthro | 
-? A baby has overlapping clenched fingers, club feet and a small jaw opening. Her father has the same hands and feet. Learning in the family is normal. What is most likely?
+? A baby has overlapping clenched fingers, talipes and micrognathia opening. Her father has the same hands and feet. Learning in the family is normal. What is most likely?
 = Distal arthrogryposis :: Contractures of hands and feet with normal learning, passed from parent to child, fit this group.
 - Amyoplasia :: This is sporadic and affects large joints with thin muscles.
 - Trisomy 18 :: Her father would not be affected, and other anomalies are expected.
-- Spinal muscular atrophy :: Weakness and absent reflexes would be the main signs.
+- Spinal muscular atrophy :: Weakness and areflexia would be the main signs.
 - Maternal myasthenia :: Her father’s signs would not fit.
 
 @n-arthro-2 | arthro | 
@@ -284,14 +284,14 @@ addQuestions(`
 - SMN1 copy number :: This would not explain her cataracts or grip.
 - Acetylcholine receptor antibodies :: She has no tiring weakness.
 - Chromosome breakage test :: This is for Fanconi anaemia.
-- 15q11 methylation :: Prader-Willi syndrome causes low tone, but not these signs in the mother.
+- 15q11 methylation :: Prader-Willi syndrome causes hypotonia, but not these signs in the mother.
 
 @n-arthro-3 | arthro | 
 ? Which prenatal finding most suggests that contractures come from lack of movement and not from a bone problem?
-= Too much amniotic fluid :: A fetus who cannot move or swallow well has contractures and extra fluid.
-- Bowed thigh bones :: This suggests a skeletal dysplasia.
+= Polyhydramnios :: A fetus who cannot move or swallow well has contractures and excess fluid.
+- Bowed femora :: This suggests a skeletal dysplasia.
 - Fractures of several bones :: This suggests osteogenesis imperfecta.
-- Extra fingers :: This suggests a syndrome of limb patterning.
+- Polydactyly :: This suggests a syndrome of limb patterning.
 - A short nose bone :: This is a marker for trisomy 21.
 
 @n-therapy-1 | therapy | 
@@ -304,8 +304,8 @@ addQuestions(`
 
 @n-therapy-2 | therapy | 
 ? A baby with SMA is found by testing at birth because a sister is affected. She has no signs and two SMN2 copies. When should treatment be planned?
-= At once, before signs appear :: Lost motor nerve cells do not recover, so early treatment gives the best result.
-- When weakness starts :: Many nerve cells will already be lost.
+= At once, before signs appear :: Lost motor neurons do not recover, so early treatment gives the best result.
+- When weakness starts :: Many neurons will already be lost.
 - At 6 months, after a repeat test :: This delay could cost movement and breathing.
 - Never, as two copies means mild disease :: Two copies usually means severe disease.
 - After an exome test :: The diagnosis is already clear.
@@ -319,12 +319,12 @@ addQuestions(`
 - The gene is passed to children :: This is not the reason, and is not the aim.
 
 @n-arrhythmia-1 | arrhythmia | 
-? A 9-year-old boy faints while running for a bus. His resting ECG and echocardiogram are normal. His uncle drowned at 14. Which test is most useful next?
+? A 9-year-old boy has syncope while running for a bus. His resting ECG and echocardiogram are normal. His uncle drowned at 14. Which test is most useful next?
 = Exercise ECG :: Catecholaminergic polymorphic ventricular tachycardia shows itself on exercise, with a normal resting ECG.
 - Ajmaline challenge :: This is for Brugada syndrome.
-- Tilt test alone :: This could wrongly reassure in a boy who faints on exercise.
-- Heart MRI alone :: The heart is usually normal in this condition.
-- EEG alone :: Fainting on exercise is a heart problem until proved otherwise.
+- Tilt test alone :: This could wrongly reassure in a boy who has syncope on exercise.
+- Cardiac MRI alone :: The heart is usually normal in this condition.
+- EEG alone :: Syncope on exercise is a heart problem until proved otherwise.
 
 @n-arrhythmia-2 | arrhythmia | 
 ? A woman with type 2 long QT syndrome has just had a baby. What is most important?
@@ -343,7 +343,7 @@ addQuestions(`
 - Fit a defibrillator :: Nothing here supports this.
 
 @n-ataxia-1 | ataxia | 
-? A 13-year-old has worsening balance, slurred speech, absent ankle reflexes and an upgoing plantar. Exome testing is normal. What is the best next step?
+? A 13-year-old has worsening balance, dysarthria, absent ankle reflexes and an upgoing plantar. Exome testing is normal. What is the best next step?
 = Test for the FXN GAA repeat :: Friedreich ataxia fits, and a standard exome does not find this repeat.
 - Repeat the exome in a year :: It would miss the repeat again.
 - Reassure, as the exome is normal :: A normal exome does not exclude repeat disorders.
@@ -351,7 +351,7 @@ addQuestions(`
 - Give levodopa as the main test :: This is for dystonia that varies through the day.
 
 @n-ataxia-2 | ataxia | 
-? A girl of 4 became unsteady soon after she learned to walk. She has red vessels on the whites of her eyes and has had many chest infections. Alpha-fetoprotein is high. What must be avoided if possible?
+? A girl of 4 became ataxic soon after she learned to walk. She has red vessels on the whites of her eyes and has had many respiratory infections. Alpha-fetoprotein is high. What must be avoided if possible?
 = X-rays and radiotherapy :: Ataxia-telangiectasia makes cells very sensitive to radiation.
 - Physiotherapy :: This helps her.
 - Inactivated vaccines :: These are safe and useful.
@@ -372,7 +372,7 @@ addQuestions(`
 - Each of her children has a 1 in 2 risk :: It is recessive, so the risk to children is low.
 - It leads to leukaemia :: This is a concern in ataxia-telangiectasia.
 - It resolves without treatment :: It gets worse without vitamin E.
-- It rules out eye disease :: Retinal disease can occur, so eyes need checks.
+- It rules out ophthalmic disease :: Retinal disease can occur, so eyes need checks.
 
 @n-pnd-1 | pnd | 
 ? NIPT reports a high chance of 45,X. The scan is normal at 13 weeks. Which explanation, apart from a false alarm in the placenta, must you consider?
@@ -391,7 +391,7 @@ addQuestions(`
 - 100% :: NIPT is a screening test, so false results happen.
 
 @n-pnd-3 | pnd | 
-? Both parents carry the same recessive variant. Why is prenatal diagnosis from the mother’s blood harder than for a new dominant variant?
+? Both parents carry the same recessive variant. Why is prenatal diagnosis from the mother’s blood harder than for a de novo dominant variant?
 = Her own variant is in her blood too :: The test must measure a tiny imbalance, or follow the haplotypes, and not just look for the variant.
 - Fetal DNA is absent in recessive disease :: It is present in every pregnancy from early on.
 - The father’s DNA hides the result :: His DNA is not in her blood, apart from through the fetus.
@@ -407,7 +407,7 @@ addQuestions(`
 - Certain :: Half of her children will inherit her other copy.
 
 @n-growth-2 | growth | 
-? A boy with one-sided overgrowth has normal 11p15 methylation in blood. Clinical signs of Beckwith-Wiedemann syndrome are strong. What is the best next step?
+? A boy with unilateral overgrowth has normal 11p15 methylation in blood. Clinical signs of Beckwith-Wiedemann syndrome are strong. What is the best next step?
 = Test a cheek swab or skin :: The change is often mosaic and can be missed in blood.
 - Exclude the condition :: A normal blood test does not do this.
 - Stop tumour checks :: Checks follow clinical signs while tests continue.
@@ -415,15 +415,15 @@ addQuestions(`
 - Repeat the same blood test yearly :: The level in blood is unlikely to rise.
 
 @n-neurocut-1 | neurocut | 
-? A man has café-au-lait patches and freckles on one side of his chest only. NF1 testing in blood is normal. His partner is pregnant. What is right?
+? A man has café-au-lait macules and freckles on one side of his chest only. NF1 testing in blood is normal. His partner is pregnant. What is right?
 = He may be mosaic, so the baby has some risk :: Egg or sperm cells can be involved, and an affected child has the condition in full.
 - The risk is 1 in 2 :: This is for people with the variant in every cell.
 - There is no risk, as blood is normal :: Blood does not show what is in sperm.
-- He has Legius syndrome :: Patches would be on both sides.
+- He has Legius syndrome :: Patches would be bilateral.
 - His child could only have the same small patch of skin :: An affected child would have it throughout the body.
 
 @n-neurocut-2 | neurocut | 
-? A woman of 35 with tuberous sclerosis is becoming breathless. What is the main concern?
+? A woman of 35 with tuberous sclerosis is becoming dyspnoeic. What is the main concern?
 = Lymphangioleiomyomatosis :: Cysts in the lungs affect many adult women with tuberous sclerosis. She needs a chest CT.
 - Pulmonary stenosis :: This is typical of Noonan syndrome.
 - Lung cancer from TSC2 :: This is not the typical link.
@@ -451,7 +451,7 @@ addQuestions(`
 = They have a high tumour risk :: Gonadoblastoma can start early in complete 46,XY gonadal dysgenesis.
 - They make too much testosterone :: Streak gonads make almost no hormone.
 - They block growth of the uterus :: Oestrogen treatment is what the uterus needs.
-- They will cause early puberty :: She has had no puberty.
+- They will cause precocious puberty :: She has had no puberty.
 - It is needed to confirm the karyotype :: Blood has already shown this.
 
 @n-dsd-3 | dsd | 
@@ -479,7 +479,7 @@ addQuestions(`
 - Her level must equal her sister’s :: Levels vary widely between siblings.
 
 @n-muscle-1 | muscle | smn
-? A floppy baby has a severe form of SMA. The chart shows copy numbers for the family. What is the most likely explanation for the father’s result?
+? A hypotonic infant has a severe form of SMA. The chart shows copy numbers for the family. What is the most likely explanation for the father’s result?
 = Both of his SMN1 copies are on one chromosome :: This “2+0” carrier state looks normal on a copy count.
 - He is not a carrier, so the baby’s test must be wrong :: The baby has no SMN1, which proves disease.
 - His SMN2 copies caused the disease :: SMN2 reduces severity.
@@ -487,7 +487,7 @@ addQuestions(`
 - SMA is dominant in this family :: SMA due to SMN1 is recessive.
 
 @n-muscle-2 | muscle | pmp
-? A 20-year-old has high arches, foot drop and slow nerve conduction. The dosage chart is shown. What is the diagnosis?
+? A 20-year-old has pes cavus, foot drop and slow nerve conduction. The dosage chart is shown. What is the diagnosis?
 = Charcot-Marie-Tooth disease type 1A :: Three copies of PMP22 give 1.5 times the usual dosage.
 - Hereditary neuropathy with pressure palsies :: This is a PMP22 deletion, with half dosage.
 - Charcot-Marie-Tooth disease type 2A :: This is due to MFN2, with near-normal conduction speed.
@@ -496,10 +496,10 @@ addQuestions(`
 
 @n-muscle-3 | muscle | 
 ? A woman with Charcot-Marie-Tooth disease type 1A is about to start chemotherapy for lymphoma. Which drug needs special caution?
-= Vincristine :: It can cause severe, sudden nerve damage in this condition.
-- Rituximab :: It is not linked to nerve damage in this way.
+= Vincristine :: It can cause severe, sudden neuropathy in this condition.
+- Rituximab :: It is not linked to neuropathy in this way.
 - Prednisolone :: It is not a nerve toxin.
-- Cyclophosphamide :: Nerve damage is not the main concern.
+- Cyclophosphamide :: Neuropathy is not the main concern.
 - Allopurinol :: It is not a nerve toxin.
 
 @n-aorta-1 | aorta | veds
@@ -511,9 +511,9 @@ addQuestions(`
 - Surgery to replace her aorta :: There is no reason for this in a well person.
 
 @n-aorta-2 | aorta | 
-? A man with vascular Ehlers-Danlos syndrome comes to the emergency department with sudden belly pain. What is the safest first step?
+? A man with vascular Ehlers-Danlos syndrome comes to the emergency department with sudden abdominal pain. What is the safest first step?
 = Urgent CT scan :: Rupture of an artery or the bowel must be found quickly without invasive tests.
-- Catheter angiogram for diagnosis :: This can tear his arteries.
+- Catheter angiogram for diagnosis :: This can dissect his arteries.
 - Colonoscopy :: This can perforate his bowel.
 - Pain relief and discharge :: New severe pain is an emergency in this condition.
 - Wait for a gene test :: The diagnosis is known, and time is short.
@@ -537,7 +537,7 @@ addQuestions(`
 @n-delay-1 | delay | del
 ? A child with mild delay has the array change shown, at 16p11.2. His well mother has the same change. What should you tell the family?
 = It adds to risk, with variable effects :: 16p11.2 deletions have reduced penetrance and variable effects.
-- It is harmless, as his mother is well :: Well parents can carry changes that raise risk.
+- It is benign, as his mother is well :: Well parents can carry changes that raise risk.
 - It explains everything, so no further tests are ever needed :: Look again if his picture is more severe than expected.
 - His siblings have a 1 in 4 risk :: The risk of inheriting it from his mother is 1 in 2.
 - His mother must have learning difficulties :: She is well, and this is common.
@@ -551,7 +551,7 @@ addQuestions(`
 - Test his adoptive parents :: They are not biologically related.
 
 @n-mosaic-6 | mosaic | meth
-? A floppy newborn feeds poorly and has undescended testes. The chart shows methylation at SNRPN. What does it mean?
+? A hypotonic neonate feeds poorly and has undescended testes. The chart shows methylation at SNRPN. What does it mean?
 = Prader-Willi syndrome, cause not yet known :: Only the mother’s methylated pattern is present. A deletion, UPD and an imprinting defect all look like this.
 - Angelman syndrome :: Methylation would be close to 0%.
 - Prader-Willi syndrome due to a deletion :: The methylation result alone cannot show which cause it is.
@@ -559,12 +559,12 @@ addQuestions(`
 - Spinal muscular atrophy :: This is found by SMN1 copy number, not by methylation.
 
 @n-perox-1 | perox | 
-? A floppy newborn has a high forehead, a large fontanelle, seizures and a large liver. Which blood test is the best first choice for the likely diagnosis?
+? A hypotonic neonate has a high forehead, a large fontanelle, seizures and hepatomegaly. Which blood test is the best first choice for the likely diagnosis?
 = Very long chain fatty acids :: They are raised in Zellweger spectrum disorder, a failure to build peroxisomes.
 - Transferrin glycoforms :: This tests for disorders of glycosylation, which are another possibility.
 - White cell cystine :: This is for cystinosis.
 - Urine succinylacetone :: This is for tyrosinaemia type 1.
-- Creatine kinase alone :: This is for muscle disease and would not explain the liver.
+- Creatine kinase alone :: This is for myopathy and would not explain the liver.
 
 @n-minors-1 | minors | 
 ? A boy of 10 is well. His mother has a pathogenic FAP variant in APC. When should he be offered a predictive test?
@@ -572,7 +572,7 @@ addQuestions(`
 - At 18, when he can decide alone :: Polyps and even cancer can occur before this.
 - At birth, by cord blood :: This is earlier than needed unless there is another concern.
 - Only if he has bleeding :: Polyps are often silent.
-- Never, as he can have colonoscopy without a test :: A clear test would spare him many procedures.
+- Never, as he can have colonoscopy without a test :: A negative test would spare him many procedures.
 
 @n-minors-2 | minors | 
 ? Parents want carrier testing for cystic fibrosis in their healthy 6-year-old, whose brother is affected. What is the best response?
@@ -583,7 +583,7 @@ addQuestions(`
 - Test the school class as well :: This has no purpose.
 
 @n-riskcomm-1 | riskcomm | 
-? A leaflet says that a drug “doubles the risk” of a birth defect. The usual risk is 1 in 1,000. How should you put it?
+? A leaflet says that a drug “doubles the risk” of a congenital anomaly. The usual risk is 1 in 1,000. How should you put it?
 = From 1 in 1,000 to 2 in 1,000 :: Actual numbers with the same bottom number are easiest to compare.
 - A 100% increase :: This sounds alarming and hides the small actual risk.
 - From 1 in 1,000 to 1 in 500 :: Correct, but a changing bottom number is easy to misread.
@@ -617,7 +617,7 @@ addQuestions(`
 @n-clinic-1 | clinic | 
 ? A man is referred because of “muscular dystrophy in the family”. He has no records. His uncle walked until 60. What should you do before you arrange any test for him?
 = Confirm the diagnosis in the uncle :: The right test for him depends on the exact diagnosis, and family labels are often wrong.
-- Request a panel of all muscle genes for him now :: A clear panel in a well relative would mean little.
+- Request a panel of all muscle genes for him now :: A negative panel in a well relative would mean little.
 - Test him for a DMD deletion only :: Walking at 60 makes other causes more likely.
 - Tell him that he is not at risk :: This cannot be known yet.
 - Arrange a muscle biopsy for him :: He is well, and this would not answer the question.

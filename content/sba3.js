@@ -12,7 +12,7 @@ addQuestions(`
 = Offer testing to her aunt :: The risk comes through her well father. Testing an affected relative first gives the clearest answer.
 - Agree with the GP, as only the mother’s side counts :: A father passes on half of his genes, including BRCA1 and BRCA2.
 - Offer yearly ovarian screening to the woman :: UKCGG does not recommend ovarian screening.
-- Test the woman first and discharge her if clear :: A clear test means little until the family variant is known.
+- Test the woman first and discharge her if clear :: A negative test means little until the family variant is known.
 - Wait until the woman is 40 :: Screening or surgery may need planning before then.
 
 @m-brca-2 | brca | 
@@ -40,7 +40,7 @@ addQuestions(`
 - It is needed before any pregnancy scan :: Scans do not depend on this.
 
 @m-brca-5 | brca | 
-? A woman with a CHEK2 truncating variant has a sister who tests clear for it. Their mother and aunt had breast cancer. What should the sister be told?
+? A woman with a CHEK2 truncating variant has a sister who tests negative for it. Their mother and aunt had breast cancer. What should the sister be told?
 = Her risk may still be raised :: CHEK2 explains only part of the family risk, so use a full CanRisk assessment.
 - She returns to population risk :: This is true for high-risk genes, not for moderate-risk genes such as CHEK2.
 - She needs yearly MRI from 25 :: Her own assessed risk decides this.
@@ -56,8 +56,8 @@ addQuestions(`
 - It makes immunotherapy the first choice :: This is linked to mismatch repair deficiency.
 
 @m-lynch-1 | lynch | ihcPMS2
-? A man of 48 has bowel cancer. His tumour stains are shown. What is the most likely germline finding?
-= A PMS2 variant :: PMS2 is lost alone when PMS2 itself is faulty. A few MLH1 variants can also look like this.
+? A man of 48 has colorectal cancer. His tumour stains are shown. What is the most likely germline finding?
+= A PMS2 variant :: PMS2 is lost alone when PMS2 itself is defective. A few MLH1 variants can also look like this.
 - An MSH2 variant :: MSH2 and MSH6 are both present.
 - An MSH6 variant :: MSH6 is present.
 - MLH1 promoter methylation :: This would remove both MLH1 and PMS2.
@@ -65,25 +65,25 @@ addQuestions(`
 
 @m-lynch-2 | lynch | 
 ? A woman of 41 with an MSH2 variant has finished her family. Which operation should be discussed?
-= Removal of womb, tubes and ovaries :: MSH2 raises both womb and ovarian cancer risk, and there is no proven screening.
+= Hysterectomy with bilateral salpingo-oophorectomy :: MSH2 raises both endometrial and ovarian cancer risk, and there is no proven screening.
 - Removal of the whole colon :: Regular colonoscopy is the usual plan in a well carrier.
 - Removal of both breasts :: Lynch syndrome does not call for this.
-- Removal of the stomach :: This is for CDH1.
+- Gastrectomy :: This is for CDH1.
 - No operation, as yearly ultrasound is enough :: Ultrasound screening is not proven to work.
 
 @m-lynch-3 | lynch | 
-? A mismatch repair deficient bowel cancer has spread. Germline tests are awaited. Which treatment does the tumour result point to?
+? A mismatch repair deficient colorectal cancer has metastasised. Germline tests are awaited. Which treatment does the tumour result point to?
 = Immune checkpoint inhibitors :: Many mutations make the tumour visible to the immune system.
-- PARP inhibitors :: These suit tumours with faulty homologous recombination.
+- PARP inhibitors :: These suit tumours with defective homologous recombination.
 - Trastuzumab with chemotherapy :: This is for HER2-positive tumours.
 - Imatinib :: This is for tumours such as GIST with KIT variants.
 - Radio-iodine :: This is for some thyroid cancers.
 
 @m-polyposis-1 | polyposis | 
-? A woman of 24 with FAP had her colon removed 2 years ago. She now has a firm, growing lump in her abdominal wall. What is most likely?
-= A desmoid tumour :: These often follow surgery or pregnancy in FAP. They do not spread, but they can invade.
-- A lipoma :: Common, but a firm growing lump after surgery needs other thoughts first.
-- Spread from a bowel cancer :: This would be unusual at 24 after planned surgery.
+? A woman of 24 with FAP had her colon removed 2 years ago. She now has a firm, growing mass in her abdominal wall. What is most likely?
+= A desmoid tumour :: These often follow surgery or pregnancy in FAP. They do not metastasise, but they can invade.
+- A lipoma :: Common, but a firm growing mass after surgery needs other thoughts first.
+- Spread from a colorectal cancer :: This would be unusual at 24 after planned surgery.
 - An osteoma :: This arises from bone, often in the jaw or skull.
 - A hernia with no other meaning :: It would usually reduce or change with a cough.
 
@@ -96,15 +96,15 @@ addQuestions(`
 - He has Lynch syndrome :: This gives few polyps and a different tumour pattern.
 
 @m-polyposis-3 | polyposis | 
-? A girl of 7 with a hepatoblastoma in infancy has freckle-like spots in the retina at an eye check. Her father had his colon removed at 30. Which gene explains all of this?
+? A girl of 7 with a hepatoblastoma in infancy has freckle-like spots in the retina at an ophthalmic examination. Her father had his colon removed at 30. Which gene explains all of this?
 = APC :: Hepatoblastoma, retinal pigment spots (CHRPE) and early bowel surgery in a parent fit FAP.
 - STK11 :: Dark spots are on the lips, not in the retina.
 - MLH1 :: This does not cause retinal spots or hepatoblastoma.
 - SMAD4 :: This causes juvenile polyps and telangiectases.
-- PTEN :: This gives a large head and skin signs.
+- PTEN :: This gives macrocephaly and cutaneous signs.
 
 @m-polyposis-4 | polyposis | 
-? A 9-year-old with Peutz-Jeghers syndrome has sudden colicky belly pain and vomiting. What must be excluded first?
+? A 9-year-old with Peutz-Jeghers syndrome has sudden colicky abdominal pain and vomiting. What must be excluded first?
 = Intussusception :: A small bowel polyp can pull one part of the bowel into the next. This is an emergency.
 - Appendicitis only :: Possible, but her condition points to another urgent cause.
 - Pancreatic cancer :: This is a risk in adults.
@@ -112,8 +112,8 @@ addQuestions(`
 - Lactose intolerance :: This would not be sudden and severe.
 
 @m-polyposis-5 | polyposis | 
-? A woman has bowel cancer at 47, breast cancer at 52 and 15 adenomas. Her parents are well and related. APC and MUTYH are clear. Which gene should be checked on the panel result?
-= NTHL1 :: This recessive repair gene causes adenomas with bowel, breast and womb cancers.
+? A woman has colorectal cancer at 47, breast cancer at 52 and 15 adenomas. Her parents are well and related. APC and MUTYH are negative. Which gene should be checked on the panel result?
+= NTHL1 :: This recessive repair gene causes adenomas with bowel, breast and endometrial cancers.
 - CDH1 :: This causes diffuse stomach and lobular breast cancer, not adenomas.
 - BMPR1A :: This causes juvenile polyps.
 - TP53 :: Adenomas are not the main feature.
@@ -122,9 +122,9 @@ addQuestions(`
 @m-lfs-1 | lfs | 
 ? Which combination in one person should make you test TP53, whatever the family history?
 = A sarcoma at 20 and breast cancer at 33 :: Two core cancers at young ages fit the criteria without any affected relatives.
-- Bowel cancer at 70 and prostate cancer at 74 :: These are common cancers at usual ages.
+- Colorectal cancer at 70 and prostate cancer at 74 :: These are common cancers at usual ages.
 - Two basal cell cancers at 65 :: This is common with sun exposure.
-- Thyroid nodules and a large head :: This points to PTEN.
+- Thyroid nodules and macrocephaly :: This points to PTEN.
 - Melanoma at 60 and a father with melanoma :: CDKN2A is more relevant.
 
 @m-lfs-2 | lfs | 
@@ -155,12 +155,12 @@ addQuestions(`
 ? A woman with MEN1 has severe stomach ulcers and diarrhoea. Which tumour is most likely?
 = Gastrinoma :: It makes too much gastrin, so the stomach makes too much acid.
 - Medullary thyroid cancer :: This causes diarrhoea, but belongs to MEN2.
-- Phaeochromocytoma :: This gives headache, sweating and high blood pressure.
+- Phaeochromocytoma :: This gives headache, sweating and hypertension.
 - Prolactinoma :: This causes loss of periods and milk production.
-- Insulinoma :: This causes low blood glucose.
+- Insulinoma :: This causes hypoglycaemia.
 
 @m-men-3 | men | 
-? A man of 22 is 201 cm tall and has a growth hormone tumour. His uncle had acromegaly. MEN1 testing is clear. Which gene is next?
+? A man of 22 is 201 cm tall and has a growth hormone tumour. His uncle had acromegaly. MEN1 testing is negative. Which gene is next?
 = AIP :: It causes large growth hormone tumours in young people, with low penetrance in families.
 - RET :: This does not cause pituitary tumours.
 - FBN1 :: Marfan syndrome causes height without a pituitary tumour.
@@ -168,49 +168,49 @@ addQuestions(`
 - SDHB :: Paraganglioma is the main tumour.
 
 @m-men-4 | men | 
-? A woman of 35 has high calcium from a parathyroid cancer. Her mother had bony lumps in the jaw. Which gene fits?
-= CDC73 :: It causes parathyroid tumours, including cancers, with jaw and kidney lesions.
-- CASR :: This causes mild, harmless high calcium.
+? A woman of 35 has hypercalcaemia from a parathyroid cancer. Her mother had bony nodules in the jaw. Which gene fits?
+= CDC73 :: It causes parathyroid tumours, including cancers, with jaw and renal lesions.
+- CASR :: This causes mild, benign hypercalcaemia.
 - MEN1 :: Parathyroid cancer and jaw tumours are not typical.
 - PTCH1 :: Jaw cysts occur, but calcium is normal.
 - APC :: Osteomas occur, but calcium is normal.
 
 @m-renal-1 | renal | 
-? A woman of 32 has many painful skin lumps and had fibroids removed at 27. Her brother died at 38 from kidney cancer. Which gene is most likely?
-= FH :: Skin and womb leiomyomas with aggressive papillary kidney cancer point to this gene.
-- FLCN :: This gives painless facial papules, lung cysts and slower kidney tumours.
-- MET :: This gives type 1 papillary tumours without skin signs.
+? A woman of 32 has many painful cutaneous nodules and had fibroids removed at 27. Her brother died at 38 from renal cancer. Which gene is most likely?
+= FH :: Skin and uterus leiomyomas with aggressive papillary renal cancer point to this gene.
+- FLCN :: This gives painless facial papules, pulmonary cysts and slower renal tumours.
+- MET :: This gives type 1 papillary tumours without cutaneous signs.
 - VHL :: This gives clear cell cancer, with eye and brain tumours.
-- TSC1 :: This gives fatty kidney tumours and different skin signs.
+- TSC1 :: This gives fatty renal tumours and different cutaneous signs.
 
 @m-renal-2 | renal | 
 ? A boy of 5 has inherited his father’s VHL variant. Which check should already be in place?
-= A yearly eye examination :: Retinal haemangioblastomas can appear in childhood and threaten sight.
+= A yearly ophthalmic examination :: Retinal haemangioblastomas can appear in childhood and threaten sight.
 - Yearly brain MRI from birth :: Brain and spine MRI starts later, at about 16 in UK advice.
-- Yearly colonoscopy :: Bowel cancer is not part of VHL.
-- Kidney removal :: Tumours are watched, and treated by size.
+- Yearly colonoscopy :: Colorectal cancer is not part of VHL.
+- Nephrectomy :: Tumours are watched, and treated by size.
 - No checks until 18 :: Eye and adrenal tumours can come before this.
 
 @m-renal-3 | renal | 
-? A man with kidney tumours on both sides has type 1 papillary cancer. His mother had the same. There are no other signs. Which gene is most likely?
-= MET :: Activating variants cause many type 1 papillary kidney tumours and little else.
-- FH :: This causes aggressive papillary cancer, with skin and womb leiomyomas.
+? A man with renal tumours on both sides has type 1 papillary cancer. His mother had the same. There are no other signs. Which gene is most likely?
+= MET :: Activating variants cause many type 1 papillary renal tumours and little else.
+- FH :: This causes aggressive papillary cancer, with skin and uterus leiomyomas.
 - VHL :: This causes clear cell cancer.
 - SDHB :: This usually comes with paraganglioma.
 - PTEN :: This has skin and breast signs.
 
 @m-renal-4 | renal | 
-? A man of 26 has a collapsed lung. A CT scan shows several cysts low in both lungs. His father has kidney cancer and skin-coloured bumps on his nose. What advice helps him most, besides gene testing?
-= Do not smoke, and start kidney MRI :: Birt-Hogg-Dubé syndrome carries a kidney tumour risk, and smoking harms the lungs further.
+? A man of 26 has a pneumothorax. A CT scan shows several cysts low in both lungs. His father has renal cancer and skin-coloured papules on his nose. What advice helps him most, besides gene testing?
+= Do not smoke, and start renal MRI :: Birt-Hogg-Dubé syndrome carries a renal tumour risk, and smoking harms the lungs further.
 - Have yearly brain MRI :: Brain tumours are not part of this condition.
-- Have the lung cysts all removed :: Surgery is only for repeated collapse.
+- Have the pulmonary cysts all removed :: Surgery is only for repeated collapse.
 - Avoid all exercise :: Diving and flying need advice, but normal exercise is fine.
 - Have a colonoscopy each year from now :: This is not advised.
 
 @m-renal-5 | renal | skip
 ? The affected people in this family have phaeochromocytomas. The woman in the middle generation is 45 and well, with normal scans. What best explains the tree?
 = She is a carrier without signs :: Her father and son are both affected, so she must carry it. This is reduced penetrance.
-- Her son has a new variant, not hers :: The same rare disease in his grandfather makes this very unlikely.
+- Her son has a de novo variant, not hers :: The same rare disease in his grandfather makes this very unlikely.
 - The condition is recessive :: An affected grandfather and grandson through a well daughter fits dominant better.
 - The condition is mitochondrial :: Her father could not have passed it on.
 - She is not her father’s child :: Her son’s disease shows that the variant came through her.
@@ -224,17 +224,17 @@ addQuestions(`
 - It destroys the PTCH1 gene in every cell :: This is not how the risk arises.
 
 @m-gorlin-2 | gorlin | 
-? A child of 9 has three meningiomas of the clear cell type in the spine. NF2 testing is clear. Which gene is most likely?
+? A child of 9 has three meningiomas of the clear cell type in the spine. NF2 testing is negative. Which gene is most likely?
 = SMARCE1 :: It is linked to clear cell meningiomas in children and young adults.
 - PTCH1 or SUFU :: Medulloblastoma and skin cancers are the main tumours.
-- RB1 :: This causes eye tumours and sarcoma.
+- RB1 :: This causes ocular tumours and sarcoma.
 - MEN1 :: Meningioma can occur, but not as the main sign in childhood.
 - APC :: This is linked to medulloblastoma, not meningioma.
 
 @m-gorlin-3 | gorlin | 
 ? A man of 30 has several painful schwannomas on his limbs. Hearing and brain MRI are normal, with no vestibular tumours. Which genes should be considered?
 = LZTR1 and SMARCB1 :: These cause schwannomatosis without the typical NF2 picture.
-- NF1 and SPRED1 :: These cause café-au-lait patches, and the tumours are neurofibromas.
+- NF1 and SPRED1 :: These cause café-au-lait macules, and the tumours are neurofibromas.
 - TSC1 and TSC2 :: These do not cause schwannomas.
 - VHL and SDHB :: These do not cause painful limb schwannomas.
 - PTCH1, SUFU and PTCH2 :: These cause Gorlin syndrome.
@@ -248,10 +248,10 @@ addQuestions(`
 - Clonal blood cells in every case :: This is possible at low levels, but not the likeliest here.
 
 @m-testing-2 | testing | 
-? A woman with breast cancer has a clear R208 panel. Her mother and sister had breast cancer in their 40s. What does the clear result mean for her daughters?
+? A woman with breast cancer has a negative R208 panel. Her mother and sister had breast cancer in their 40s. What does the negative result mean for her daughters?
 = Their risk is still raised by family history :: No gene has been found, but shared risk remains. Use CanRisk to plan screening.
 - They are at population risk :: This applies only when a known family variant is absent.
-- They should each have the same panel now :: Testing well relatives after a clear panel adds little.
+- They should each have the same panel now :: Testing well relatives after a negative panel adds little.
 - They need risk-reducing surgery :: The figures do not support this without assessment.
 - The family’s cancers were caused by the environment :: This has not been shown.
 
@@ -259,17 +259,17 @@ addQuestions(`
 ? A baby’s father had retinoblastoma in both eyes. His RB1 variant is known. The mother is 20 weeks pregnant and declines invasive tests. What is the best plan?
 = Test cord blood at birth :: Tumours can be present at birth, so the result is needed quickly.
 - Wait until the child is 5 and then test :: Most tumours appear before this age.
-- Examine the eyes only if a white pupil is seen :: Sight may already be lost.
+- Examine the eyes only if leukocoria is seen :: Sight may already be lost.
 - Give radiotherapy to both eyes at birth :: This would cause harm, including other cancers.
 - Reassure, as the mother is well :: The child has a 1 in 2 risk from the father.
 
 @m-rare-2 | rare | 
-? A man of 28 has a CDH1 variant, found because three relatives had diffuse stomach cancer. His endoscopy is normal. Why is this not fully reassuring?
+? A man of 28 has a CDH1 variant, found because three relatives had diffuse gastric cancer. His endoscopy is normal. Why is this not fully reassuring?
 = Early cancers are hidden :: Small groups of signet ring cells are easily missed, so surgery is discussed in confirmed families.
 - The cancer starts in the lung :: It starts in the stomach lining.
 - Endoscopy cannot reach the stomach :: It reaches it well.
 - Men have no stomach risk with CDH1 :: Both sexes are at risk.
-- CDH1 causes only bowel cancer :: Stomach and lobular breast cancer are the main risks.
+- CDH1 causes only colorectal cancer :: Stomach and lobular breast cancer are the main risks.
 
 @m-rare-3 | rare | 
 ? A man of 35 with Fanconi anaemia had a successful bone marrow transplant at 12. What is now his main cancer concern?
@@ -280,7 +280,7 @@ addQuestions(`
 - Thyroid cancer from the donor :: This is not a known pattern.
 
 @m-delay-1 | delay | 
-? A man with a balanced 11;22 translocation has a child with delay, ear pits and a cleft palate. Which finding is most likely in the child?
+? A man with a balanced 11;22 translocation has a child with delay, preauricular pits and a cleft palate. Which finding is most likely in the child?
 = An extra small derivative chromosome 22 :: Emanuel syndrome follows 3 to 1 segregation of the common 11;22 translocation.
 - A deletion of 22q11.2 :: This is a different condition with a new deletion in most.
 - Trisomy 11 :: This is not compatible with life.
@@ -299,7 +299,7 @@ addQuestions(`
 ? A child is diagnosed with 22q11.2 deletion syndrome at 11 months. The MMR vaccine is due next month. What should be checked first?
 = T cell numbers and function :: Live vaccines are safe only if immunity is good enough.
 - Hearing :: This matters, but does not affect vaccine safety.
-- Kidney scan :: This is needed, but not for this decision.
+- Renal ultrasound :: This is needed, but not for this decision.
 - Blood group :: This is not relevant.
 - Nothing, as all vaccines are safe for every child :: Live vaccines can harm children with poor T cell immunity.
 
@@ -312,8 +312,8 @@ addQuestions(`
 - It rules out a dominant cause :: New dominant variants are still possible.
 
 @m-delay-5 | delay | 
-? A toddler has moderate delay, a small jaw and a high palate. A 1p36 deletion is found. Which problem should be looked for?
-= Seizures and heart muscle disease :: Both are common in 1p36 deletion, with hearing loss and low tone.
+? A toddler has moderate delay, micrognathia and a high-arched palate. A 1p36 deletion is found. Which problem should be looked for?
+= Seizures and cardiomyopathy :: Both are common in 1p36 deletion, with hearing loss and hypotonia.
 - Liver failure :: This is not typical.
 - Premature ageing of skin and arteries :: This is not typical.
 - Early leukaemia :: This is not typical.
@@ -338,7 +338,7 @@ addQuestions(`
 @m-recessive-2 | recessive | 
 ? A woman with sickle cell trait is 9 weeks pregnant. Which partner result gives a 1 in 4 risk of severe sickle disease in the baby?
 = Haemoglobin C trait :: A child with both S and C has sickle cell disease of the HbSC type.
-- A normal blood count with normal HbA2 :: This partner carries nothing relevant.
+- A normal full blood count with normal HbA2 :: This partner carries nothing relevant.
 - Hereditary spherocytosis :: This does not combine to cause sickle disease.
 - Iron deficiency :: This is not inherited in this way.
 - Alpha thalassaemia with one gene missing :: This does not cause sickle disease with HbS.
@@ -369,16 +369,16 @@ addQuestions(`
 
 @m-recessive-6 | recessive | 
 ? A man of 45 is homozygous for p.Cys282Tyr with ferritin of 1,400 µg/l. What should be assessed before you say that the outlook is good?
-= Liver scarring :: Ferritin over 1,000 raises the chance of cirrhosis, which carries a lasting cancer risk.
-- Kidney cysts and stones :: These are not linked.
-- Lung function :: This matters in alpha-1 antitrypsin deficiency.
+= Hepatic fibrosis :: Ferritin over 1,000 raises the chance of cirrhosis, which carries a lasting cancer risk.
+- Renal cysts and stones :: These are not linked.
+- Pulmonary function :: This matters in alpha-1 antitrypsin deficiency.
 - Bone marrow :: This is not needed.
 - Colour vision :: This is not affected.
 
 @m-recessive-7 | recessive | 
 ? Why do men with cystic fibrosis usually need help to have children?
 = They have no vas deferens :: Sperm are made but cannot leave. Retrieval with ICSI often works.
-- They make no sperm at all :: Sperm production is usually normal.
+- They make azoospermia at all :: Sperm production is usually normal.
 - Their sperm carry an extra chromosome :: This is not so.
 - They have low testosterone from birth :: Hormones are usually normal.
 - Their treatment destroys sperm :: This is not the main cause.
@@ -392,11 +392,11 @@ addQuestions(`
 - Start the baby on iron :: This is not the treatment.
 
 @m-multi-1 | multi | 
-? A boy of 8 has blood in his urine with every cold. His mother has microscopic blood in her urine, and her brother has kidney failure and hearing loss. Which treatment protects his kidneys?
-= An ACE inhibitor :: Started early in Alport syndrome, it delays kidney failure.
+? A boy of 8 has blood in his urine with every cold. His mother has microscopic blood in her urine, and her brother has renal failure and hearing loss. Which treatment protects his kidneys?
+= An ACE inhibitor :: Started early in Alport syndrome, it delays renal failure.
 - Steroids for life :: They do not help Alport syndrome.
 - Removal of the tonsils :: This does not treat the cause.
-- Plasma exchange :: This is for other kidney diseases.
+- Plasma exchange :: This is for other renal diseases.
 - A gluten-free diet :: This has no role.
 
 @m-multi-2 | multi | 
@@ -408,15 +408,15 @@ addQuestions(`
 - It proves that the mother had diabetes :: This is a separate question.
 
 @m-multi-3 | multi | 
-? A man with HHT has a stroke. He has no high blood pressure or irregular pulse. What is the likely route?
-= A clot passed through a lung vessel shunt :: Lung arteriovenous malformations let clots bypass the lung filter.
+? A man with HHT has a stroke. He has no hypertension or irregular pulse. What is the likely route?
+= A thrombosis passed through a pulmonary vessel shunt :: Lung arteriovenous malformations let thromboses bypass the lung filter.
 - A torn neck artery from fragile collagen :: This is typical of vascular Ehlers-Danlos syndrome.
-- Narrow arteries from high cholesterol :: Possible, but his condition offers a clearer cause.
+- Narrow arteries from hypercholesterolaemia :: Possible, but his condition offers a clearer cause.
 - Small vessel disease from NOTCH3 :: This is CADASIL.
-- A clot in the leg from factor V Leiden, with a normal heart and lungs :: It needs a route to the brain.
+- A thrombosis in the leg from factor V Leiden, with a normal heart and lungs :: It needs a route to the brain.
 
 @m-multi-4 | multi | 
-? A couple’s baby died with huge bright kidneys and small lungs. Both parents have normal kidney scans. What is the risk for the next baby?
+? A couple’s baby died with huge echogenic kidneys and pulmonary hypoplasia. Both parents have normal renal ultrasound. What is the risk for the next baby?
 = 1 in 4 :: This fits autosomal recessive polycystic kidney disease (PKHD1).
 - 1 in 2 :: This fits dominant disease, in which a parent usually has cysts.
 - Under 1% :: This is wrong for a recessive disease.
@@ -424,9 +424,9 @@ addQuestions(`
 - Certain :: Most pregnancies are not affected.
 
 @m-multi-5 | multi | 
-? A man of 25 has kidney failure. His urine has little protein, and his kidneys are normal in size. His father and aunt had gout in their teens. Which gene is most likely?
-= UMOD :: Dominant tubulointerstitial kidney disease causes bland urine, early gout and slow kidney failure.
-- COL4A5 :: Blood in the urine and hearing loss are expected.
+? A man of 25 has renal failure. His urine has little protein, and his kidneys are normal in size. His father and aunt had gout in their teens. Which gene is most likely?
+= UMOD :: Dominant tubulointerstitial kidney disease causes bland urine, early gout and slow renal failure.
+- COL4A5 :: Haematuria and hearing loss are expected.
 - PKD1 :: Large cystic kidneys are expected.
 - NPHS1 :: Heavy protein loss from birth is expected.
 - CTNS :: Fanconi syndrome in infancy is expected.
@@ -440,9 +440,9 @@ addQuestions(`
 - It will have type 1 diabetes :: There is no link.
 
 @m-multi-7 | multi | 
-? A child has tendon lumps and an LDL cholesterol of 15 mmol/l. Both parents have LDL of about 6. What is most likely?
-= Homozygous familial hypercholesterolaemia :: Two faulty copies give very high levels and heart disease in childhood.
-- Simple dietary excess :: Diet does not cause this level or tendon lumps.
+? A child has tendon xanthomas and an LDL cholesterol of 15 mmol/l. Both parents have LDL of about 6. What is most likely?
+= Homozygous familial hypercholesterolaemia :: Biallelic pathogenic variants give very high levels and heart disease in childhood.
+- Simple dietary excess :: Diet does not cause this level or tendon xanthomas.
 - Lipoprotein lipase deficiency :: This raises triglycerides, not LDL.
 - Heterozygous familial hypercholesterolaemia :: Levels would be similar to the parents’.
 - Abetalipoproteinaemia :: LDL is absent in this condition.
@@ -457,18 +457,18 @@ addQuestions(`
 
 @m-sensory-2 | sensory | 
 ? A couple are both deaf because of GJB2 variants on both copies. They ask about the hearing of their children. What do you say?
-= All are expected to be deaf :: Each parent can pass on only a faulty copy.
+= All are expected to be deaf :: Each parent can pass on only a pathogenic variant.
 - 1 in 4 will be deaf :: This is for two hearing carriers.
 - 1 in 2 will be deaf :: This is for one deaf parent and one carrier.
 - None will be deaf :: This is possible only if their causes were in different genes.
 - It cannot be predicted at all :: The genes are known, so it can.
 
 @m-sensory-3 | sensory | 
-? A toddler has a white pupil in a family photograph. What is the right speed of referral?
+? A toddler has leukocoria in a family photograph. What is the right speed of referral?
 = Urgent, within days :: Retinoblastoma must be excluded quickly to save sight and life.
 - Routine, within 18 weeks :: This delay could be dangerous.
 - After a gene test :: The eye must be seen first.
-- Only if the child complains :: Toddlers do not report sight loss in one eye.
+- Only if the child complains :: Toddlers do not report visual loss in one eye.
 - None, as flash photographs always do this :: The usual flash effect is red, not white.
 
 @m-sensory-4 | sensory | 
@@ -481,7 +481,7 @@ addQuestions(`
 
 @m-sensory-5 | sensory | 
 ? A baby has pale hair, pale irises, nystagmus and easy bruising. The family is from Puerto Rico. Which condition must be excluded?
-= Hermansky-Pudlak syndrome :: Albinism with faulty platelets. Lung scarring can follow in adult life.
+= Hermansky-Pudlak syndrome :: Albinism with defective platelets. Pulmonary fibrosis can follow in adult life.
 - Waardenburg syndrome type 2A :: This has patches of lost pigment and deafness, not bruising.
 - Phenylketonuria :: Hair may be pale, but bruising and nystagmus are not typical.
 - Vitiligo :: This is patchy and acquired.
@@ -498,7 +498,7 @@ addQuestions(`
 @m-behave-1 | behave | 
 ? A couple have one son with autism and normal genetic tests. What is the approximate chance for the next child?
 = About 10 to 20% :: Studies of younger siblings give this range. It is higher for boys.
-- Under 1% :: This is close to the figure for a new variant, not for autism without a known cause.
+- Under 1% :: This is close to the figure for a de novo variant, not for autism without a known cause.
 - 25%, as it is recessive :: Most autism does not follow this pattern.
 - 50% :: This is too high for one affected child.
 - It is no higher than for anyone else :: Family studies clearly show a raised risk.
@@ -512,28 +512,28 @@ addQuestions(`
 - Tell her that there is no family risk :: The risk is raised.
 
 @m-behave-3 | behave | 
-? A man of 24 with psychosis has a nasal voice, a repaired heart defect and mild learning disability. Which test is most useful?
+? A man of 24 with psychosis has a nasal voice, a repaired congenital heart defect and mild intellectual disability. Which test is most useful?
 = Microarray for 22q11.2 deletion :: About 1 in 4 adults with this deletion develop a psychotic illness.
 - HTT repeat test :: His age and other features do not fit Huntington disease.
-- FMR1 repeat test :: A heart defect and nasal voice do not fit.
+- FMR1 repeat test :: A congenital heart defect and nasal voice do not fit.
 - No test, as psychosis is never genetic :: Some people have a clear chromosome cause.
 - BRCA2 testing :: This has no link.
 
 @m-behave-4 | behave | 
 ? A girl of 7 has severe constipation, seizures, little speech and little response to pain. Ring chromosome 22 is found. Besides seizures, which long-term risk is special to the ring?
 = NF2-type tumours :: Loss of the ring from some cells removes a copy of NF2.
-- Bowel polyps :: These are not linked.
-- Kidney stones :: These are not the special risk.
+- Colorectal polyps :: These are not linked.
+- Renal calculi :: These are not the special risk.
 - Early menopause in women :: This is not the known risk.
 - Retinoblastoma :: This is linked to 13q14.
 
 @m-systems-1 | systems | 
-? A term baby is breathless within hours. Lungs look hazy, and extra surfactant helps only briefly. A sister died in the same way. Which genes are most likely?
+? A term baby is dyspnoeic within hours. Lungs look hazy, and extra surfactant helps only briefly. A sister died in the same way. Which genes are most likely?
 = SFTPB or ABCA3 :: These recessive surfactant disorders cause severe lung failure in term babies.
 - CFTR :: Lung disease begins later.
-- BMPR2 or EIF2AK4 :: This causes high lung pressure, mostly in adults.
+- BMPR2 or EIF2AK4 :: This causes pulmonary hypertension, mostly in adults.
 - SERPINA1 :: Lung disease begins in adult life.
-- DNAH5 :: Breathing problems are usually milder, with a collapsed lobe.
+- DNAH5 :: Respiratory complications are usually milder, with a lobar collapse.
 
 @m-systems-2 | systems | 
 ? A 30-year-old has daily wet cough since birth, chronic sinus disease and a heart on the right side. He and his wife cannot conceive. What is the likely cause of the infertility?
@@ -544,7 +544,7 @@ addQuestions(`
 - Low pituitary hormones :: This does not explain his chest or heart.
 
 @m-systems-3 | systems | 
-? A boy of 2 has eczema, repeated ear infections and a nosebleed that will not stop. Platelets are 30 and very small. Which gene is most likely?
+? A boy of 2 has eczema, repeated otitis media and epistaxis that will not stop. Platelets are 30 and very small. Which gene is most likely?
 = WAS :: Small platelets are the key clue to Wiskott-Aldrich syndrome.
 - BTK :: Platelets are normal.
 - GP1BA :: Platelets are giant.
@@ -552,9 +552,9 @@ addQuestions(`
 - RUNX1 :: Platelet size is normal, and eczema is less typical.
 
 @m-systems-4 | systems | 
-? A woman of 28 with one factor V Leiden variant has never had a clot. She asks about contraception. Which is the best advice?
+? A woman of 28 with one factor V Leiden variant has never had a thrombosis. She asks about contraception. Which is the best advice?
 = Avoid the combined pill :: Oestrogen adds to her risk. Progestogen-only methods and coils are suitable.
-- Take warfarin for life :: Her risk without a clot does not justify this.
+- Take warfarin for life :: Her risk without a thrombosis does not justify this.
 - Take the combined pill with aspirin :: Aspirin does not remove the risk.
 - Avoid all hormones :: Progestogen-only methods are generally suitable.
 - Have no children :: Most pregnancies go well, with an assessment of risk.
@@ -568,8 +568,8 @@ addQuestions(`
 - No test, as breast milk jaundice is common :: Pale stools are never normal.
 
 @m-systems-6 | systems | 
-? A 14-year-old of Turkish origin has had fevers lasting 2 days with severe belly pain since the age of 5. She is well between attacks. Which treatment prevents the most serious complication?
-= Colchicine :: It prevents attacks and amyloid kidney disease in familial Mediterranean fever.
+? A 14-year-old of Turkish origin has had fevers lasting 2 days with severe abdominal pain since the age of 5. She is well between attacks. Which treatment prevents the most serious complication?
+= Colchicine :: It prevents attacks and amyloid renal disease in familial Mediterranean fever.
 - Penicillin :: This is not an infection.
 - Removal of the appendix :: Pain may lead to this, but it does not treat the cause.
 - Antihistamines :: These do not help.
@@ -578,7 +578,7 @@ addQuestions(`
 @m-hd-1 | hd | 
 ? A 7-year-old has stiffness, seizures and falling school performance. His father has chorea at 32. What explains the early onset?
 = A large expansion passed on by his father :: CAG repeats tend to grow in sperm. Juvenile disease often has over 60 repeats.
-- A second new variant in the child :: This is not needed to explain it.
+- A second de novo variant in the child :: This is not needed to explain it.
 - Two copies from related parents :: One expanded copy is enough.
 - An infection at birth :: This does not fit the family.
 - A large expansion that always comes from mothers :: Large jumps are mostly from fathers.
@@ -593,8 +593,8 @@ addQuestions(`
 
 @m-hd-3 | hd | 
 ? A woman of 52 has had 2 years of rude behaviour, sweet cravings and loss of empathy. Memory is fair. Her father had the same at 58. What is most likely?
-= Frontotemporal dementia :: Behaviour change comes before memory loss. C9orf72, MAPT and GRN are key genes.
-- Alzheimer disease from PSEN1 :: Memory loss usually comes first.
+= Frontotemporal dementia :: Behaviour change comes before memory impairment. C9orf72, MAPT and GRN are key genes.
+- Alzheimer disease from PSEN1 :: Memory impairment usually comes first.
 - Huntington disease :: Movement signs are expected.
 - CADASIL :: Migraine and strokes are expected.
 - Prion disease :: This moves much faster.
@@ -633,7 +633,7 @@ addQuestions(`
 
 @m-muscle-2 | muscle | 
 ? A woman carries a DMD deletion and is well. Which check does she need over the years?
-= Heart scans :: Some carriers develop dilated cardiomyopathy.
+= Echocardiograms :: Some carriers develop dilated cardiomyopathy.
 - Muscle biopsies :: These would not change care.
 - Yearly sleep studies :: These are for people with weakness.
 - Colonoscopy :: This is not linked.
@@ -641,27 +641,27 @@ addQuestions(`
 
 @m-muscle-3 | muscle | 
 ? A man with myotonic dystrophy type 1 needs a gallbladder operation. Which risk must the team know about?
-= Breathing failure :: Opioids and sedatives can cause this in myotonic dystrophy. He should have an anaesthetic alert, with close monitoring afterwards.
-- Malignant bowel polyps :: This is not the key risk for this operation.
-- Severe bleeding from low platelets :: This is not a feature.
+= Respiratory failure :: Opioids and sedatives can cause this in myotonic dystrophy. He should have an anaesthetic alert, with close monitoring afterwards.
+- Malignant colorectal polyps :: This is not the key risk for this operation.
+- Severe bleeding from thrombocytopenia :: This is not a feature.
 - Allergy to all antibiotics :: This is not a feature.
 - Adrenal failure :: This is not a typical feature.
 
 @m-muscle-4 | muscle | 
-? A baby of 3 months has a bell-shaped chest, no reflexes, tongue flicker and an alert face. What should happen today?
-= Send an urgent SMN1 test :: This is likely SMA type 1. Each week without treatment costs motor nerve cells.
+? A baby of 3 months has a bell-shaped thorax, no reflexes, tongue flicker and an alert face. What should happen today?
+= Send an urgent SMN1 test :: This is likely SMA type 1. Each week without treatment costs motor neurons.
 - Wait for a muscle biopsy :: It is not needed and causes delay.
 - Repeat the examination in 3 months :: Permanent weakness would follow.
 - Send a full exome and wait :: The result is slower, and SMN1 copy number may be missed.
 - Give steroids :: These do not treat SMA.
 
 @m-muscle-5 | muscle | 
-? A man has weak shoulders and hips from 25, with very high CK. He cannot stand on tiptoe. Which gene is most likely?
-= DYSF :: Early calf weakness with very high CK is typical of dysferlin disease.
+? A man has weak shoulders and hips from 25, with very raised CK. He cannot stand on tiptoe. Which gene is most likely?
+= DYSF :: Early calf weakness with very raised CK is typical of dysferlin disease.
 - SMN1 :: CK is only mildly raised.
 - PMP22 :: This affects nerves, with a normal or mildly raised CK.
 - DMPK :: Hand and face weakness with grip myotonia are typical.
-- PABPN1 :: This starts late, with droopy lids and swallowing trouble.
+- PABPN1 :: This starts late, with ptosis and dysphagia.
 
 @m-muscle-6 | muscle | 
 ? In a family with neuropathy, affected men have several affected daughters and no affected sons. Men are worse than women. Which gene fits?
@@ -672,7 +672,7 @@ addQuestions(`
 - GDAP1 :: Father-to-son transmission is possible.
 
 @m-muscle-7 | muscle | 
-? A man of 58 has droopy lids and trouble swallowing. His mother and grandfather were the same after 50. Which test is best?
+? A man of 58 has ptosis and dysphagia. His mother and grandfather were the same after 50. Which test is best?
 = PABPN1 repeat size :: Oculopharyngeal muscular dystrophy starts late, with lids and swallowing.
 - DMPK repeat size :: Grip myotonia and early cataract would be expected.
 - Mitochondrial DNA from his father :: His father is not part of the affected line.
@@ -680,7 +680,7 @@ addQuestions(`
 - Dystrophin staining :: This is for Duchenne or Becker disease.
 
 @m-child-1 | child | 
-? A newborn is very floppy, with a weak cry and poor suck. Reflexes are present, CK is normal and methylation at 15q11 is abnormal. What should parents expect in later childhood?
+? A newborn is very hypotonic, with a weak cry and poor suck. Reflexes are present, CK is normal and methylation at 15q11 is abnormal. What should parents expect in later childhood?
 = Constant hunger :: Prader-Willi syndrome changes from poor feeding to overeating.
 - Loss of all muscle strength :: Tone improves with time.
 - Blindness by 5 :: This is not a feature.
@@ -688,7 +688,7 @@ addQuestions(`
 - Early death from heart failure :: Obesity-related problems are the main threat.
 
 @m-child-2 | child | 
-? A happy 3-year-old has no words, a wide-based walk, seizures and a small head. Methylation at 15q11 is normal. What is the next test?
+? A happy 3-year-old has no words, a broad-based gait, seizures and microcephaly. Methylation at 15q11 is normal. What is the next test?
 = UBE3A sequencing :: About 1 in 10 people with Angelman syndrome have normal methylation and a UBE3A variant.
 - Repeat the methylation test :: The first result is reliable.
 - HTT repeat test :: This does not fit.
@@ -696,7 +696,7 @@ addQuestions(`
 - No test, as Angelman syndrome is excluded :: Normal methylation does not exclude it.
 
 @m-child-3 | child | dupX
-? A boy of 1 has roving eye movements from birth, low tone and slow progress. MRI shows very little myelin. His dosage chart is shown. What is the usual inheritance?
+? A boy of 1 has roving eye movements from birth, hypotonia and slow progress. MRI shows very little myelin. His dosage chart is shown. What is the usual inheritance?
 = X-linked :: A PLP1 duplication is the commonest cause of Pelizaeus-Merzbacher disease.
 - Mitochondrial :: PLP1 lies on the X chromosome.
 - Autosomal recessive :: This fits some similar conditions, but not PLP1.
@@ -704,7 +704,7 @@ addQuestions(`
 - Not inherited :: Many mothers are carriers.
 
 @m-child-4 | child | 
-? A child of 2 has mirror movements, a small head and infantile spasms. MRI shows a smooth brain. The array shows a 17p13.3 deletion. Why test the parents’ chromosomes?
+? A child of 2 has mirror movements, microcephaly and infantile spasms. MRI shows lissencephaly. The array shows a 17p13.3 deletion. Why test the parents’ chromosomes?
 = One may carry a balanced translocation :: About 1 in 5 cases of Miller-Dieker syndrome come from a parental rearrangement, with a high recurrence risk.
 - They may have the same deletion :: They would be severely affected.
 - To confirm paternity :: This is not the purpose.
@@ -714,21 +714,21 @@ addQuestions(`
 @m-child-5 | child | 
 ? A girl of 4 stops talking over 3 months. She has rare seizures. A sleep EEG shows almost constant spikes. Which gene is linked to this picture?
 = GRIN2A :: Landau-Kleffner syndrome is part of this group. Treating sleep spikes may help speech.
-- SCN1A :: Early fever seizures would be expected.
+- SCN1A :: Early febrile seizures would be expected.
 - MECP2 :: Hand use is lost, with hand wringing.
-- CLN2 (TPP1) :: Loss of walking and vision follow quickly.
+- CLN2 (TPP1) :: Loss of ambulation and vision follow quickly.
 - FMR1 :: Regression with sleep spikes is not typical.
 
 @m-child-6 | child | 
 ? A baby has seizures from day 1 that do not respond to three drugs. The mother felt jerking in pregnancy. What should be tried at once?
-= Pyridoxine :: Vitamin B6-dependent epilepsy is treatable. Have breathing support ready.
+= Pyridoxine :: Vitamin B6-dependent epilepsy is treatable. Have respiratory support ready.
 - A ketogenic diet before any other step :: This is for GLUT1 deficiency and is not the first emergency step.
 - Valproate :: This can be dangerous in some newborn metabolic diseases.
 - Levodopa :: This treats dopamine disorders.
 - Watchful waiting :: Continuing seizures harm the brain.
 
 @m-ataxia-1 | ataxia | 
-? A man of 62 has slow walking problems, a burning feeling in his feet and a long-standing dry cough. Balance organs are weak on both sides. Which test is best?
+? A man of 62 has slow walking problems, a burning feeling in his feet and a long-standing dry cough. Balance organs are weak bilaterally. Which test is best?
 = RFC1 repeat test :: CANVAS combines ataxia, sensory nerve loss and vestibular failure. Cough is a common early clue.
 - FMR1 repeat test alone :: Tremor and a family history of delay would be clues.
 - ATM sequencing :: This starts in early childhood.
@@ -738,22 +738,22 @@ addQuestions(`
 @m-ataxia-2 | ataxia | 
 ? A woman of 40 with ataxia loses colour vision. Her father had ataxia, and her nephew died as an infant with a severe form. Which type is most likely?
 = SCA7 :: It affects the retina, and the CAG repeat can grow greatly, above all from fathers.
-- SCA6 :: This is late and mild, without sight loss.
-- SCA3 :: Eye movement signs and bulging eyes are typical, not retinal loss.
+- SCA6 :: This is late and mild, without visual loss.
+- SCA3 :: Eye movement signs and proptosis are typical, not retinal loss.
 - Friedreich ataxia :: This is recessive.
 - Ataxia-telangiectasia :: This is recessive and starts in early childhood.
 
 @m-ataxia-3 | ataxia | 
-? A boy of 11 with autism-like behaviour has stiff legs and falls. Morning cortisol is low and ACTH is high. What does his mother’s carrier status mean for her own health?
-= She may get stiff legs in later life :: Most women with an ABCD1 variant develop some spinal cord signs by 60.
+? A boy of 11 with autism-like behaviour has spastic legs and falls. Morning cortisol is low and ACTH is high. What does his mother’s carrier status mean for her own health?
+= She may get spastic legs in later life :: Most women with an ABCD1 variant develop some spinal cord signs by 60.
 - She will have adrenal failure in childhood :: This is rare in women.
 - She has no risk, as she has two X chromosomes :: This is out of date.
-- She will have childhood brain disease :: This is a risk for boys.
-- She needs a bone marrow transplant now :: This is for early brain disease in boys.
+- She will have childhood cerebral disease :: This is a risk for boys.
+- She needs a bone marrow transplant now :: This is for early cerebral disease in boys.
 
 @m-ataxia-4 | ataxia | 
 ? A child of 18 months stops walking and is irritable. MRI shows white matter disease. Arylsulfatase A is low, but urine sulfatides are normal. What is the best reading?
-= A harmless variant is possible :: Pseudodeficiency gives low enzyme without disease, so look for another cause.
+= A benign variant is possible :: Pseudodeficiency gives low enzyme without disease, so look for another cause.
 - Metachromatic leukodystrophy is proven :: Raised sulfatides or gene results are needed.
 - The laboratory has made an error :: This pattern is well known.
 - Transplant should be booked :: The diagnosis is not made.
@@ -768,39 +768,39 @@ addQuestions(`
 - Skin and nails :: These are not affected.
 
 @m-brain-1 | brain | 
-? A baby has a head size 5 SD below average at birth and normal brain structure on MRI. The parents are first cousins. Infection tests are clear. Which gene is most likely?
+? A baby has a head circumference 5 SD below average at birth and normal brain structure on MRI. The parents are first cousins. Infection tests are negative. Which gene is most likely?
 = ASPM :: It is the commonest cause of recessive primary microcephaly.
-- PTEN :: This causes a large head.
+- PTEN :: This causes macrocephaly.
 - SHH :: This causes holoprosencephaly.
 - DCX :: This causes abnormal layers in the cortex.
-- NSD1 :: This causes Sotos syndrome with a large head.
+- NSD1 :: This causes Sotos syndrome with macrocephaly.
 
 @m-brain-2 | brain | 
-? A baby boy has large ventricles, thumbs bent into the palms and a narrow aqueduct. His mother’s brother was the same. Which gene is most likely?
+? A baby boy has ventriculomegaly, thumbs bent into the palms and a narrow aqueduct. His mother’s brother was the same. Which gene is most likely?
 = L1CAM :: X-linked hydrocephalus with bent-in thumbs and spasticity.
-- FOXG1 :: This causes small head size and movement disorder.
-- FGFR2 :: Skull fusion and limb signs are expected.
-- GFAP :: This causes Alexander disease with a large head.
+- FOXG1 :: This causes microcephaly and movement disorder.
+- FGFR2 :: Craniosynostosis and limb signs are expected.
+- GFAP :: This causes Alexander disease with macrocephaly.
 - ARX :: Abnormal genitals and severe epilepsy are typical.
 
 @m-brain-3 | brain | 
 ? A 30-year-old man has focal seizures during sleep. His mother and sister have mild focal epilepsy, each from a different brain area. MRI is normal. Which gene is most likely?
 = DEPDC5 :: Familial focal epilepsy with variable foci. Penetrance is about 60%.
-- CSTB :: Jerks and slow decline are typical.
-- SCN1A :: Early fever seizures are typical.
+- CSTB :: Myoclonic jerks and slow decline are typical.
+- SCN1A :: Early febrile seizures are typical.
 - MT-TK :: Muscle, ear and balance signs are expected.
-- TSC2 :: Skin signs and tubers on MRI are expected.
+- TSC2 :: Cutaneous signs and tubers on MRI are expected.
 
 @m-brain-4 | brain | 
 ? A newborn has one optic nerve that is small, low glucose and jaundice. MRI shows no septum between the ventricles. What must be replaced before thyroxine?
 = Hydrocortisone :: Thyroxine can bring on an adrenal crisis if cortisol is low.
 - Growth hormone :: It is needed later, but not first for this reason.
-- Insulin :: This would worsen the low glucose.
+- Insulin :: This would worsen the hypoglycaemia.
 - Vitamin B6 :: This has no role here.
 - Testosterone :: This can wait.
 
 @m-brain-5 | brain | 
-? A girl has seizures, a missing corpus callosum and pale round gaps in the retina. What is the usual recurrence risk?
+? A girl has seizures, agenesis of the corpus callosum and pale round gaps in the retina. What is the usual recurrence risk?
 = Under 1% :: Aicardi syndrome is thought to be new in almost all girls.
 - 1 in 4 :: This would fit a recessive cause.
 - 1 in 2 :: This would fit a dominant cause in a parent.
@@ -808,7 +808,7 @@ addQuestions(`
 - About 10% :: This is too high.
 
 @m-brain-6 | brain | 
-? A man of 34 has three cavernomas on brain MRI. His father had a brain bleed. What is the best advice for his well sister?
+? A man of 34 has three cavernomas on brain MRI. His father had an intracranial haemorrhage. What is the best advice for his well sister?
 = Offer a gene test if his is found :: Cavernomas are dominant with reduced penetrance. Find the family variant first.
 - Offer her a brain MRI every year from birth :: This is not standard.
 - Reassure, as she has no symptoms :: Many carriers have no symptoms.
@@ -832,7 +832,7 @@ addQuestions(`
 - GBA1 :: This is a risk factor, not a recessive cause of this picture.
 
 @m-movement-3 | movement | 
-? A child has jerks of the arms and neck that improve when her father drinks alcohol, and he has them too. Her grandmother carries the variant and is well. Which gene fits?
+? A child has myoclonic jerks of the arms and neck that improve when her father drinks alcohol, and he has them too. Her grandmother carries the variant and is well. Which gene fits?
 = SGCE :: Myoclonus-dystonia shows mainly when the variant comes from the father.
 - TOR1A :: Alcohol does not help, and jerks are not the main sign.
 - GCH1 :: Signs vary through the day and respond to levodopa.
@@ -840,15 +840,15 @@ addQuestions(`
 - ATP7B :: Liver and copper signs are expected.
 
 @m-movement-4 | movement | 
-? A 6-year-old has slow growth in learning, then seizures, loss of walking and loss of sight. Which quick blood test may identify a type that has had enzyme treatment?
+? A 6-year-old has slow growth in learning, then seizures, loss of ambulation and visual loss. Which quick blood test may identify a type that has had enzyme treatment?
 = TPP1 enzyme :: CLN2 disease has been treated with cerliponase alfa given into the brain fluid.
-- Creatine kinase :: This is for muscle disease.
+- Creatine kinase :: This is for myopathy.
 - Alpha-fetoprotein :: This is for ataxia-telangiectasia.
 - Caeruloplasmin :: This is for Wilson disease.
 - Phenylalanine :: This is for phenylketonuria.
 
 @m-movement-5 | movement | 
-? A teenager has slurred speech, tremor and mood change. Caeruloplasmin is low. What is the most important advice for her well brother of 12?
+? A teenager has dysarthria, tremor and mood change. Caeruloplasmin is low. What is the most important advice for her well brother of 12?
 = Test him now :: Wilson disease is recessive, and treatment before signs prevents harm.
 - Test him at 18 :: Damage may be done by then.
 - Test only if he has tremor :: Liver disease can be silent.
@@ -860,11 +860,11 @@ addQuestions(`
 = He meets the criteria for Marfan syndrome :: Lens dislocation with a dilated root is enough, even without a family history.
 - He needs an FBN1 result first :: This is not required with both of these signs.
 - He needs a systemic score of 7 as well :: This is needed only without lens dislocation.
-- He needs an affected parent :: About 1 in 4 cases are new.
+- He needs an affected parent :: About 1 in 4 cases are de novo.
 - He cannot have it, as his arms look normal :: Long arms are not essential.
 
 @m-aorta-2 | aorta | 
-? A tall man of 20 has downward lens dislocation, learning difficulties and a leg vein clot. Which test comes before FBN1?
+? A tall man of 20 has downward lens dislocation, learning difficulties and a leg venous thrombosis. Which test comes before FBN1?
 = Plasma homocysteine :: Homocystinuria looks like Marfan syndrome but is treatable.
 - Karyotype :: Klinefelter syndrome does not dislocate lenses.
 - Creatine kinase :: This has no role.
@@ -874,25 +874,25 @@ addQuestions(`
 @m-aorta-3 | aorta | 
 ? A woman with Marfan syndrome has an aortic root of 47 mm and plans a pregnancy. What is the best advice?
 = Discuss root surgery before pregnancy :: Above about 45 mm the risk of dissection in pregnancy is high.
-- Go ahead, with one heart scan at 20 weeks :: She needs close checks and is above the usual threshold.
+- Go ahead, with one echocardiogram at 20 weeks :: She needs close checks and is above the usual threshold.
 - Stop her beta blocker and conceive :: A beta blocker is protective and usually continued.
 - Never have children by any route :: Other routes and planned surgery can be discussed.
 - Have an MRI only after birth :: The months around birth are the highest-risk time.
 
 @m-aorta-4 | aorta | 
-? A man of 34 has early osteoarthritis of the knees, an aneurysm in a leg artery and a wide aorta. His father died suddenly at 45. Which gene is most likely?
-= SMAD3 :: Aneurysms with early osteoarthritis is typical of this Loeys-Dietz type.
+? A man of 34 has premature osteoarthritis of the knees, an aneurysm in a leg artery and a dilated aorta. His father died suddenly at 45. Which gene is most likely?
+= SMAD3 :: Aneurysms with premature osteoarthritis is typical of this Loeys-Dietz type.
 - COL5A1 :: Skin is stretchy with wide scars, and aneurysms are rare.
-- COL2A1 :: Early arthritis occurs, with eye and palate signs, not aneurysms.
+- COL2A1 :: Premature osteoarthritis occurs, with eye and palate signs, not aneurysms.
 - ABCC6 :: This causes pseudoxanthoma elasticum.
 - TNXB :: Skin and joints are affected, not the aorta in this way.
 
 @m-aorta-5 | aorta | 
-? A woman of 30 has very stretchy, soft skin and wide thin scars over her knees. Her joints are loose. Which gene is most likely?
+? A woman of 30 has very stretchy, soft skin and wide atrophic scars over her knees. Her joints are loose. Which gene is most likely?
 = COL5A1 :: Classical Ehlers-Danlos syndrome.
 - COL3A1 :: Skin is thin with visible veins, but not very stretchy.
 - FBN1 :: Skin is not very stretchy.
-- PLOD1 :: This starts at birth with low tone and spine curves.
+- PLOD1 :: This starts at birth with hypotonia and spine curves.
 - No gene is known :: This is true for the hypermobile type only.
 
 @m-aorta-6 | aorta | 
@@ -900,11 +900,11 @@ addQuestions(`
 = Artery imaging :: Loeys-Dietz syndrome can affect any artery, not only the root.
 - None for 10 years :: Disease can progress quickly.
 - Only a chest X-ray each year :: This misses most aneurysms.
-- Leg ultrasound only :: This misses the brain, chest and belly.
+- Leg ultrasound only :: This misses the brain, chest and abdomen.
 - A bone scan :: This does not show arteries.
 
 @m-cardiomyopathy-1 | cardiomyopathy | 
-? A man of 30 with HCM has a pathogenic MYBPC3 variant. His sister of 28 tests clear for it. What follow-up does she need?
+? A man of 30 with HCM has a pathogenic MYBPC3 variant. His sister of 28 tests negative for it. What follow-up does she need?
 = None for this condition :: A true negative result means that she can be discharged.
 - Yearly echocardiograms for life :: This is for carriers and for families without a known variant.
 - A defibrillator :: There is no reason for one.
@@ -914,25 +914,25 @@ addQuestions(`
 @m-cardiomyopathy-2 | cardiomyopathy | 
 ? A woman of 36 has dilated cardiomyopathy diagnosed a month after birth. Her brother has dilated cardiomyopathy. Which gene is the most common cause?
 = TTN :: Truncating variants are found in dilated, peripartum and alcohol-related cardiomyopathy.
-- MYBPC3 :: This is mainly a cause of thick heart muscle.
+- MYBPC3 :: This is mainly a cause of ventricular hypertrophy.
 - KCNQ1 :: This causes long QT syndrome.
 - PKP2 :: This is mainly a right ventricle disease.
 - FBN1 :: This affects the aorta.
 
 @m-cardiomyopathy-3 | cardiomyopathy | 
-? A man with an LMNA variant has mild conduction disease and a nearly normal heart size. Why is specialist care urgent?
-= Dangerous rhythms :: In LMNA disease they can come before heart failure. A defibrillator may be advised even when the heart still pumps well.
-- His aorta may tear :: This is not a feature.
+? A man with an LMNA variant has mild conduction disease and a nearly normal cardiac size. Why is specialist care urgent?
+= Malignant arrhythmias :: In LMNA disease they can come before heart failure. A defibrillator may be advised even when the heart still pumps well.
+- His aorta may dissect :: This is not a feature.
 - He will need a liver transplant :: This is not a feature.
 - Heart failure treatment always reverses it :: It helps, but does not remove the rhythm risk.
 - LMNA affects only the legs :: Muscle can be affected, but so can the heart.
 
 @m-cardiomyopathy-4 | cardiomyopathy | 
-? A boy of 15 has very thick heart muscle, short PR interval, mild learning difficulties and high CK. His mother has cardiomyopathy at 40. Which gene is most likely?
+? A boy of 15 has severe ventricular hypertrophy, short PR interval, mild learning difficulties and raised CK. His mother has cardiomyopathy at 40. Which gene is most likely?
 = LAMP2 :: Danon disease is X-linked dominant. Boys are affected early and severely.
-- MYH7 :: Learning difficulty, high CK and a short PR do not fit.
+- MYH7 :: Learning difficulty, raised CK and a short PR do not fit.
 - TTR :: This begins in later life.
-- GAA, adult form :: Weakness is the main problem, not severe thick heart muscle.
+- GAA, adult form :: Weakness is the main problem, not severe ventricular hypertrophy.
 - FXN :: Ataxia would be expected.
 
 @m-cardiomyopathy-5 | cardiomyopathy | 
@@ -945,7 +945,7 @@ addQuestions(`
 
 @m-cardiomyopathy-6 | cardiomyopathy | 
 ? A man of 45 with HCM has a VUS in MYH7. His daughter of 14 asks about testing. What is right?
-= Offer her heart checks, not the VUS test :: Clinical screening protects her. A VUS cannot tell her if she is at risk.
+= Offer her cardiac surveillance, not the VUS test :: Clinical screening protects her. A VUS cannot tell her if she is at risk.
 - Test her for the VUS and discharge if clear :: She may still be at risk.
 - Test her for the VUS and treat if present :: The variant is not proven to be harmful.
 - Do nothing until she is 18 :: Disease can appear in the teens.
@@ -953,9 +953,9 @@ addQuestions(`
 
 @m-cardiomyopathy-7 | cardiomyopathy | skip
 ? This family has arrhythmogenic cardiomyopathy. The woman in the middle generation is 44, with a normal ECG and MRI. What advice does she need?
-= Regular heart checks :: Her father and son are affected, so she must carry it. Signs can appear later in life.
+= Regular cardiac surveillance :: Her father and son are affected, so she must carry it. Signs can appear later in life.
 - None, as her tests are normal :: Normal tests now do not exclude later disease.
-- Her son must have a new variant :: His grandfather has the same condition.
+- Her son must have a de novo variant :: His grandfather has the same condition.
 - She should take up marathon running :: Endurance sport speeds up the disease.
 - Her other children are not at risk :: Each has a 1 in 2 risk.
 
@@ -963,7 +963,7 @@ addQuestions(`
 ? A man of 70 has hereditary TTR amyloidosis. His daughter is 35 and well. When should predictive testing be discussed?
 = Now, in adult life, with counselling :: She can decide. Checks usually start some years before the age at which relatives fell ill.
 - Never, as there is no treatment :: There are effective drugs.
-- Only when she is breathless :: Early treatment works better.
+- Only when she is dyspnoeic :: Early treatment works better.
 - In her young children first :: This is an adult-onset disease.
 - After a heart transplant in her father :: This is not relevant.
 
@@ -973,19 +973,19 @@ addQuestions(`
 - KCNQ1 :: Exercise, above all swimming, is the usual trigger.
 - SCN5A :: Events are more often at rest or in sleep.
 - RYR2 :: The resting QT is normal.
-- PKP2 :: This affects heart muscle.
+- PKP2 :: This affects myocardium.
 
 @m-arrhythmia-2 | arrhythmia | 
-? A child has webbed fingers, a very long QT and autism. Which advice before hand surgery is vital?
-= A heart rhythm plan :: Timothy syndrome (CACNA1C) can cause fatal rhythms under anaesthetic.
+? A child has syndactyly, a very long QT and autism. Which advice before hand surgery is vital?
+= A cardiac rhythm plan :: Timothy syndrome (CACNA1C) can cause fatal arrhythmias under anaesthetic.
 - No plan beyond the usual fasting :: This could be fatal.
 - Antibiotics for heart valves :: This is not the main risk.
 - Steroid cover :: The adrenal glands are not affected.
-- Factor VIII :: Clotting is normal.
+- Factor VIII :: Coagulation is normal.
 
 @m-arrhythmia-3 | arrhythmia | 
 ? A man of 35 has Brugada syndrome with a normal gene test. Which relatives should be screened, and how?
-= First-degree relatives, by ECG :: Genes explain only a minority, so a clear gene test does not end family care.
+= First-degree relatives, by ECG :: Genes explain only a minority, so a negative gene test does not end family care.
 - None, as the gene test was normal :: This would miss affected relatives.
 - Only his sons, as it is X-linked :: It is not X-linked.
 - All relatives, by gene panel :: Without a known variant this adds little.
@@ -1011,7 +1011,7 @@ addQuestions(`
 ? Which finding in a sudden death makes a coroner’s referral to an expert heart pathologist most valuable?
 = A structurally subtle or normal heart :: Experts often change the diagnosis, and this decides what relatives need.
 - A clear road traffic injury in an older man :: The cause is known.
-- A known cancer with wide spread :: The cause is known.
+- A known cancer with widespread metastases :: The cause is known.
 - A stroke shown on a scan before death :: The cause is known.
 - A high body weight alone :: This does not decide it.
 
@@ -1024,8 +1024,8 @@ addQuestions(`
 - Plasma only :: This does not carry oxygen.
 
 @m-chd-2 | chd | 
-? A baby with Down syndrome looks well and has no murmur on day 2. What heart care is needed?
-= An early echocardiogram :: About half have a heart defect, and an AV septal defect can be silent early.
+? A baby with Down syndrome looks well and has no murmur on day 2. What cardiac care is needed?
+= An early echocardiogram :: About half have a congenital heart defect, and an AV septal defect can be silent early.
 - None, as there is no murmur :: This misses serious defects.
 - A chest X-ray at 1 year :: This is too late and not sensitive enough.
 - An ECG at school age :: This is too late.
@@ -1041,14 +1041,14 @@ addQuestions(`
 
 @m-chd-4 | chd | 
 ? A woman with repaired tetralogy of Fallot is 10 weeks pregnant. Her array is normal. What should she be offered?
-= A detailed fetal heart scan :: The risk to her baby is raised, at about 3 to 6%.
+= A detailed fetal echocardiogram :: The risk to her baby is raised, at about 3 to 6%.
 - No extra scan, as her genes are normal :: Risk is still raised.
 - Immediate amniocentesis :: This is not needed without another finding.
 - Ending the pregnancy :: The likely outcome is a healthy baby.
 - R27 testing of the fetus :: An isolated defect in a parent does not qualify.
 
 @m-chd-5 | chd | 
-? A child has the heart on the right, a midline liver, many small spleens and a heart defect. Two uncles on his mother’s side died as babies with heart defects. Which gene is most likely?
+? A child has the heart on the right, a midline liver, many small spleens and a congenital heart defect. Two uncles on his mother’s side died as babies with congenital heart defects. Which gene is most likely?
 = ZIC3 :: X-linked heterotaxy affects boys through carrier mothers.
 - NKX2-5 :: This causes ASD with heart block.
 - DNAH5 :: This is recessive and usually gives a full mirror image.

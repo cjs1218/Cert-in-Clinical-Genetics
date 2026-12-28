@@ -137,4 +137,56 @@ topic-minors: Gillick; predictive testing in children; insurance
 topic-confid: confidentiality; ABC v St George's; consent
 topic-mosaic: mosaicism; imprinting
 topic-therapy: gene therapy
+approach-related-parents: Related parents
+approach-unexpected-paternity: Unexpected paternity
+approach-sight-loss: Sight loss
+approach-optic-nerve-loss: Optic nerve loss
+approach-family-history-of-bowel-cancer: Family history of bowel cancer
+approach-heart-defect-in-a-child: Heart defect in a child
+approach-floppy-infant: Floppy infant
+approach-small-or-large-head: Small or large head
+approach-loss-of-skills: Loss of skills
+approach-newborn-encephalopathy-and-seizures: Newborn encephalopathy and seizures
+approach-hydrocephalus-and-large-ventricles: Hydrocephalus and large ventricles
+approach-calcium-in-the-brain: Calcium in the brain
+approach-absent-corpus-callosum-and-brain-cysts: Absent corpus callosum and brain cysts
+approach-cloudy-cornea: Cloudy cornea
+approach-wide-set-eyes: Wide-set eyes
+approach-ear-differences: Ear differences
+approach-nose-differences: Nose differences
+approach-large-or-late-closing-fontanelle: Large or late-closing fontanelle
+approach-flat-or-uneven-head-shape: Flat or uneven head shape
+approach-short-fingers: Short fingers
+approach-thumb-side-arm-defects: Thumb-side arm defects
+approach-joined-fingers-or-toes: Joined fingers or toes
+approach-one-sided-overgrowth: One-sided overgrowth
+approach-poor-weight-gain: Poor weight gain
+approach-puffy-hands-and-feet: Puffy hands and feet
+approach-low-blood-glucose: Low blood glucose
+approach-organs-on-the-wrong-side: Organs on the wrong side
+approach-repeated-infections: Repeated infections
+approach-anal-anomalies: Anal anomalies
+approach-pale-skin-patches: Pale skin patches
+approach-lumps-and-bumps: Lumps and bumps
+approach-hair-teeth-and-nails: Hair teeth and nails
+approach-too-much-amniotic-fluid: Too much amniotic fluid
+approach-too-little-amniotic-fluid: Too little amniotic fluid
+approach-large-fetal-ventricles: Large fetal ventricles
+approach-fetal-heart-defects: Fetal heart defects
+approach-bright-fetal-bowel: Bright fetal bowel
+approach-bright-fetal-kidneys: Bright fetal kidneys
+approach-blocked-fetal-bladder: Blocked fetal bladder
+approach-older-parents: Older parents
+approach-early-ovarian-insufficiency: Early ovarian insufficiency
+approach-chickenpox-in-pregnancy: Chickenpox in pregnancy
+approach-exposure-in-pregnancy: Exposure in pregnancy
+approach-unusual-facial-features: Unusual facial features
+approach-short-limbs-or-skeletal-dysplasia: Short limbs or skeletal dysplasia
+approach-cafe-au-lait-patches: Café-au-lait patches
+approach-collapsed-newborn: Collapsed newborn
+missing-teeth-and-oligodontia: Missing teeth and oligodontia
+extra-teeth: Extra teeth
+kidney-agenesis-and-urinary-tract-anomalies: Kidney agenesis and urinary tract anomalies
+nephrocalcinosis-and-kidney-stones: Nephrocalcinosis and kidney stones
+other-bent-bone-disorders: Other bent bone disorders
 `.trim().split('\n').map(l => { const i = l.indexOf(':'); return [l.slice(0, i), l.slice(i + 1).split(';').map(s => s.trim()).filter(Boolean)]; }).filter(x => x[1].length);

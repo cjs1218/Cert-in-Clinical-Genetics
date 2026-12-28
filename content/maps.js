@@ -7,9 +7,9 @@ const MAPS = `
 - [BRCA2|brca2]: 69% by 80, also prostate and pancreas
 - [PALB2|palb2]: high, rises with family history
 - [TP53|li-fraumeni-syndrome]: very young, avoid radiotherapy if safe
-- [PTEN|pten-hamartoma-tumour-syndrome]: large head, thyroid, womb
-- [CDH1|hereditary-diffuse-gastric-cancer]: lobular, with stomach cancer
-- [STK11|peutz-jeghers-syndrome]: lip spots and polyps
+- [PTEN|pten-hamartoma-tumour-syndrome]: macrocephaly, thyroid, uterus
+- [CDH1|hereditary-diffuse-gastric-cancer]: lobular, with gastric cancer
+- [STK11|peutz-jeghers-syndrome]: lentigines of the lips and polyps
 # Moderate risk | dot
 - [ATM and CHEK2|atm-and-chek2]: use CanRisk, not the gene alone
 - [RAD51C and RAD51D|rad51c-rad51d-and-brip1]: more ovarian than breast
@@ -25,25 +25,25 @@ const MAPS = `
 - R430: prostate cancer in an affected man
 - Test the affected relative first
 # Common mix-ups | warn
-- A clear test in a well woman does not clear the family
+- A negative test in a well woman does not clear the family
 - Ovarian screening is not recommended
 - Father’s side counts as much as mother’s
 ! Cover the ages for ovarian surgery and say them by gene. They are easy to mix up.
 
-@bowel | cancer | Bowel cancer and polyps | Count and type the polyps first
+@bowel | cancer | Colorectal cancer and polyps | Count and type the polyps first
 # Few or no polyps | gene
 - [Lynch syndrome|lynch-syndrome]: tumour MSI or IHC first
-- [Two copies: CMMRD|constitutional-mismatch-repair-deficiency]: child with brain, blood or bowel cancer
+- [Two copies: CMMRD|constitutional-mismatch-repair-deficiency]: child with brain, blood or colorectal cancer
 - No gene: familial risk by age and number
 # Many adenomas | eye
 - [FAP|familial-adenomatous-polyposis]: hundreds, dominant, CHRPE, desmoids
 - [MUTYH|mutyh-associated-polyposis]: 10 to a few hundred, recessive
-- [NTHL1|base-excision-repair-disorders-nthl1-mutyh]: adds breast and womb, recessive
-- [AXIN2|missing-teeth-and-oligodontia]: with missing teeth
+- [NTHL1|base-excision-repair-disorders-nthl1-mutyh]: adds breast and uterus, recessive
+- [AXIN2|missing-teeth-and-oligodontia]: with hypodontia
 # Hamartomas | dot
-- [Peutz-Jeghers|peutz-jeghers-syndrome]: lip spots, intussusception
+- [Peutz-Jeghers|peutz-jeghers-syndrome]: lentigines of the lips, intussusception
 - [Juvenile polyposis|juvenile-polyposis]: SMAD4 adds HHT
-- [PTEN|pten-hamartoma-tumour-syndrome]: large head, skin lumps
+- [PTEN|pten-hamartoma-tumour-syndrome]: macrocephaly, cutaneous nodules
 # When scopes start | care
 - MLH1, MSH2: 25, every 2 years
 - MSH6, PMS2: 35, every 2 years
@@ -60,27 +60,27 @@ const MAPS = `
 @endocrine-kidney | cancer | Endocrine and kidney tumours | One tumour, several possible genes
 # Phaeochromocytoma or paraganglioma | gene
 - [SDHx|hereditary-paraganglioma-sdhx]: SDHD only if from the father
-- [VHL|von-hippel-lindau-syndrome]: with brain, eye and kidney tumours
+- [VHL|von-hippel-lindau-syndrome]: with brain, eye and renal tumours
 - [MEN2|multiple-endocrine-neoplasia-type-2]: with medullary thyroid cancer
 - [NF1|neurofibromatosis-type-1]: skin tells you
-# Kidney cancer | eye
+# Renal cancer | eye
 - Clear cell: [VHL|von-hippel-lindau-syndrome]
 - Papillary type 1: [MET|hereditary-papillary-renal-cancer]
 - Aggressive papillary, fibroids: [FH|hlrcc-fh-tumour-syndrome]
-- Oncocytic, lung cysts: [FLCN|birt-hogg-dube-syndrome]
+- Oncocytic, pulmonary cysts: [FLCN|birt-hogg-dube-syndrome]
 - Fatty tumours: [TSC|tuberous-sclerosis]
 # Thyroid | dot
 - Medullary: [RET|multiple-endocrine-neoplasia-type-2]
-- Follicular, large head: [PTEN|pten-hamartoma-tumour-syndrome]
+- Follicular, macrocephaly: [PTEN|pten-hamartoma-tumour-syndrome]
 - Goitre in a child: [DICER1|dicer1-syndrome]
 - Cribriform papillary: [APC|familial-adenomatous-polyposis]
-# High calcium | test
+# Hypercalcaemia | test
 - Several glands, pituitary, pancreas: [MEN1|multiple-endocrine-neoplasia-type-1]
 - Jaw tumour: [CDC73|familial-primary-hyperparathyroidism]
 - Low urine calcium: [CASR|familial-hypocalciuric-hypercalcaemia], do not operate
 # Do not miss | warn
 - Exclude phaeochromocytoma before surgery or birth
-- FH kidney tumours: operate early
+- FH renal tumours: operate early
 - Blood pressure in every child at risk
 ! Start from the tumour and name three genes. Then find the one body sign that splits them.
 
@@ -107,7 +107,7 @@ const MAPS = `
 ! Family history misses more than half of these. Let the tumour type decide.
 
 @cardiac-map | cardiac | Heart and vessels | Start from muscle, rhythm or aorta
-# Heart muscle | care
+# Myocardium | care
 - [HCM|hypertrophic-cardiomyopathy]: MYBPC3, MYH7; exclude [Fabry|fabry-disease] and [amyloid|hereditary-transthyretin-amyloidosis]
 - [DCM|dilated-cardiomyopathy]: TTN; LMNA, FLNC, RBM20 need early defibrillator
 - [Arrhythmogenic|arrhythmogenic-cardiomyopathy]: PKP2, DSP; no endurance sport
@@ -141,12 +141,12 @@ const MAPS = `
 - [Friedreich|friedreich-ataxia] GAA: recessive, inside an intron
 - [Fragile X|fragile-x-syndrome] CGG: over 200
 - [SCAs|spinocerebellar-ataxias] CAG: dominant
-# Weak or floppy | dot
+# Weak or hypotonic | dot
 - [SMA|spinal-muscular-atrophy]: alert face, no reflexes, treat now
-- [Duchenne|duchenne-and-becker-muscular-dystrophy]: very high CK
+- [Duchenne|duchenne-and-becker-muscular-dystrophy]: very raised CK
 - [Myotonic dystrophy|myotonic-dystrophy-type-1]: check the mother’s grip
 - [Prader-Willi|prader-willi-syndrome]: poor suck, then hunger
-- [CMT|charcot-marie-tooth-disease]: high arches, foot drop
+- [CMT|charcot-marie-tooth-disease]: pes cavus, foot drop
 # Movement | eye
 - [Dopa-responsive dystonia|dopa-responsive-dystonia]: worse by evening
 - [Wilson|wilson-disease]: treatable, test copper
@@ -166,29 +166,29 @@ const MAPS = `
 
 @dysmorph-growth | dysmorph | Growth, large and small | Is the head large, small or spared?
 # Tall or large | eye
-- [Sotos|sotos-syndrome]: long face, pointed chin, large head
-- [Beckwith-Wiedemann|beckwith-wiedemann-syndrome]: large tongue, low glucose
-- [Simpson-Golabi-Behmel|simpson-golabi-behmel-syndrome]: X-linked, extra nipples
-- [PTEN|pten-hamartoma-tumour-syndrome]: very large head, autism
+- [Sotos|sotos-syndrome]: long face, pointed chin, macrocephaly
+- [Beckwith-Wiedemann|beckwith-wiedemann-syndrome]: macroglossia, hypoglycaemia
+- [Simpson-Golabi-Behmel|simpson-golabi-behmel-syndrome]: X-linked, supernumerary nipples
+- [PTEN|pten-hamartoma-tumour-syndrome]: severe macrocephaly, autism
 - [Marfan|marfan-syndrome]: long limbs, lens
 # Small from birth | dot
 - [Silver-Russell|silver-russell-syndrome]: head spared, uneven sides
-- [Cornelia de Lange|cornelia-de-lange-syndrome]: joined brows, limb defects
-- [Seckel|seckel-syndrome]: very small head
-- [Fetal alcohol|fetal-alcohol-spectrum-disorder]: short eye openings
+- [Cornelia de Lange|cornelia-de-lange-syndrome]: synophrys, limb defects
+- [Seckel|seckel-syndrome]: severe microcephaly
+- [Fetal alcohol|fetal-alcohol-spectrum-disorder]: short palpebral fissures
 # Short later | gene
 - [Turner|turner-syndrome]: every short girl needs chromosomes
 - [Noonan|noonan-syndrome]: pulmonary stenosis
 - [SHOX|shox-deficiency]: Madelung wrist
-- [Achondroplasia|achondroplasia]: short limbs, large head
+- [Achondroplasia|achondroplasia]: short limbs, macrocephaly
 # One side larger | test
 - 11p15 methylation: R49
 - [PIK3CA|pik3ca-overgrowth-spectrum]: test the affected tissue
-- [Proteus|proteus-syndrome]: grows after birth, clots
+- [Proteus|proteus-syndrome]: grows after birth, thromboses
 # Tumour checks | warn
 - Beckwith-Wiedemann: abdominal scans to 7, by group
-- One-sided overgrowth: think Wilms
-! Plot height, weight and head size first. Which one is out of step tells you the branch.
+- Unilateral overgrowth: think Wilms
+! Plot height, weight and head circumference first. Which one is out of step tells you the branch.
 
 @dysmorph-delay | dysmorph | Delay with a recognisable face | Match the hand, face and behaviour
 # Hands | dot
@@ -196,9 +196,9 @@ const MAPS = `
 - Finger pads: [Kabuki|kabuki-syndrome]
 - Small fifth nails: [Coffin-Siris|coffin-siris-syndrome-and-arid1b]
 - Hand wringing: [Rett|rett-syndrome]
-- Joined toes 2 and 3: [Smith-Lemli-Opitz|smith-lemli-opitz-syndrome]
+- Toe syndactyly 2 and 3: [Smith-Lemli-Opitz|smith-lemli-opitz-syndrome]
 # Face | eye
-- Joined brows: [Cornelia de Lange|cornelia-de-lange-syndrome]
+- Synophrys: [Cornelia de Lange|cornelia-de-lange-syndrome]
 - Uplifted earlobes: [Mowat-Wilson|mowat-wilson-syndrome]
 - Large upper front teeth: [KBG|kbg-syndrome]
 - Tented upper lip: [ATRX|atrx-syndrome]
@@ -214,50 +214,50 @@ const MAPS = `
 - Methylation for Prader-Willi and Angelman
 - Repeat test for fragile X
 # Do not miss | warn
-- Loss of skills is not simple delay
+- Developmental regression is not simple delay
 - Smith-Lemli-Opitz needs a sterol test
 ! Learn one hand sign, one face sign and one behaviour for each syndrome.
 
 @prenatal-map | prenatal | A scan finding in pregnancy | From finding to test
 # Thick nuchal area | eye
-- [Trisomies|down-syndrome], [45,X|turner-syndrome], [Noonan|noonan-syndrome], heart defects
+- [Trisomies|down-syndrome], [45,X|turner-syndrome], [Noonan|noonan-syndrome], congenital heart defects
 - [The clinic plan|approach-raised-nuchal-translucency]
 # Abdominal wall | dot
 - [Exomphalos|approach-exomphalos]: chromosomes and Beckwith-Wiedemann
 - [Gastroschisis|approach-gastroschisis]: usually isolated
 # Kidneys and fluid | care
-- [Bright kidneys|approach-bright-fetal-kidneys]: HNF1B, PKHD1, PKD1
-- [Too little fluid|approach-too-little-amniotic-fluid]: kidneys or leaking waters
-- [Too much fluid|approach-too-much-amniotic-fluid]: gut, muscle, diabetes
+- [Echogenic kidneys|approach-bright-fetal-kidneys]: HNF1B, PKHD1, PKD1
+- [Too little fluid|approach-too-little-amniotic-fluid]: kidneys or ruptured membranes
+- [Too much fluid|approach-too-much-amniotic-fluid]: bowel, muscle, diabetes
 # Brain and heart | idea
-- [Large ventricles|approach-large-fetal-ventricles]: L1CAM, CMV, spina bifida
+- [Ventriculomegaly|approach-large-fetal-ventricles]: L1CAM, CMV, spina bifida
 - [Posterior fossa|approach-fetal-posterior-fossa]: Dandy-Walker, Joubert
-- [Heart defects|approach-fetal-heart-defects]: 22q11.2
+- [Congenital heart defects|approach-fetal-heart-defects]: 22q11.2
 # Tests | test
 - R401: rapid test for common trisomies
 - R22: array
 - R21: exome, by strict criteria
 - CVS from 11 weeks, amniocentesis from 15
 # Treatable now | warn
-- Fetal anaemia, fast heart rhythm, congenital infection
+- Fetal anaemia, fast cardiac rhythm, congenital infection
 ! Say the order aloud: detailed scan, rapid test, array, then exome if criteria are met.
 
 @metabolic-map | metabolic | Metabolic disease | Four blood tests split most of it
-# Low sugar, few ketones | dot
+# Hypoglycaemia, few ketones | dot
 - [MCADD|mcadd], [LCHAD, VLCAD|lchad-and-vlcad-deficiency], [carnitine|carnitine-disorders]
 - [Hyperinsulinism|congenital-hyperinsulinism]: low fatty acids too
-# High ammonia | warn
+# Hyperammonaemia | warn
 - No acidosis: [urea cycle|urea-cycle-disorders]
 - Acidosis and ketones: [organic acid|organic-acidaemias]
 # Smell or colour | ask
 - Sweet: [maple syrup|maple-syrup-urine-disease]
-- Dark urine, belly pain: [porphyria|acute-intermittent-porphyria]
+- Dark urine, abdominal pain: [porphyria|acute-intermittent-porphyria]
 - Orange nappy crystals: [Lesch-Nyhan|lesch-nyhan-syndrome]
 # Storage | eye
-- Coarse face, stiff joints: [MPS|mucopolysaccharidoses]
-- Big spleen, bone pain: [Gaucher|gaucher-disease]
+- Coarse face, joint stiffness: [MPS|mucopolysaccharidoses]
+- Splenomegaly, bone pain: [Gaucher|gaucher-disease]
 - Burning feet: [Fabry|fabry-disease]
-- Floppy, thick heart: [Pompe|pompe-disease]
+- Hypotonic, ventricular hypertrophy: [Pompe|pompe-disease]
 - Cherry-red spot: [Tay-Sachs|tay-sachs-and-sandhoff-disease]
 # Treat first | care
 - Stop protein, give glucose, call the metabolic team
@@ -270,13 +270,13 @@ const MAPS = `
 @mito-map | mito | Mitochondrial disease | Any organ, any age, but clues repeat
 # From the mother | family
 - [MELAS|melas-and-m-3243a-g]: strokes, deafness, diabetes
-- [MERRF|merrf]: jerks, lipomas
-- [LHON|leber-hereditary-optic-neuropathy]: painless sight loss, mostly men
+- [MERRF|merrf]: myoclonic jerks, lipomas
+- [LHON|leber-hereditary-optic-neuropathy]: painless visual loss, mostly men
 - [NARP and Leigh|leigh-syndrome-and-narp]: level decides
-# Usually new | dot
+# Usually de novo | dot
 - [Single deletions|single-deletion-syndromes]: CPEO, Kearns-Sayre, Pearson
 # Nuclear genes | gene
-- [POLG|polg-disorders]: liver, epilepsy, eye muscles
+- [POLG|polg-disorders]: liver, epilepsy, extraocular muscles
 - [Depletion|mitochondrial-dna-depletion-syndromes]: TK2, DGUOK, TYMP
 - [PDH deficiency|pyruvate-dehydrogenase-deficiency]: ketogenic diet
 # Which sample | test
@@ -291,20 +291,20 @@ const MAPS = `
 
 @general-map | general | Children with several problems | Which organs go together?
 # Kidney and eye | eye
-- [Alport|alport-syndrome]: blood in urine, deaf
+- [Alport|alport-syndrome]: haematuria, deaf
 - [Senior-Loken|senior-loken-syndrome]: retina
-- [Bardet-Biedl|bardet-biedl-syndrome]: extra digits, weight
+- [Bardet-Biedl|bardet-biedl-syndrome]: polydactyly, weight
 - [Renal coloboma|renal-coloboma-syndrome]: PAX2
 - [Cystinosis|cystinosis]: crystals
 # Deafness plus | ask
 - Retina: [Usher|usher-syndrome]
 - Goitre: [Pendred|pendred-syndrome]
 - White forelock: [Waardenburg|waardenburg-syndrome]
-- Fainting: [Jervell and Lange-Nielsen|jervell-and-lange-nielsen-syndrome]
-- Ear pits, kidneys: [branchio-oto-renal|branchio-oto-renal-syndrome]
+- Syncope: [Jervell and Lange-Nielsen|jervell-and-lange-nielsen-syndrome]
+- Preauricular pits, kidneys: [branchio-oto-renal|branchio-oto-renal-syndrome]
 # Diabetes plus | dot
 - Optic atrophy: [Wolfram|wolfram-syndrome]
-- Kidney cysts: [HNF1B|hnf1b-disease]
+- Renal cysts: [HNF1B|hnf1b-disease]
 - Deafness, mother’s line: [m.3243A>G|melas-and-m-3243a-g]
 - Under 6 months: [neonatal diabetes|monogenic-diabetes-mody]
 # Copy number changes | gene
@@ -323,7 +323,7 @@ const MAPS = `
 # Exome or genome | gene
 - Finds: small variants, many copy changes
 - Misses: some repeats, methylation, low mosaics
-- Trio finds [new variants|approach-inheritance-patterns]
+- Trio finds [de novo variants|approach-inheritance-patterns]
 # Special tests | dot
 - Repeats: [Huntington|huntington-disease], [fragile X|fragile-x-syndrome], [myotonic dystrophy|myotonic-dystrophy-type-1]
 - Methylation: [Prader-Willi, Angelman|topic-mosaic], [signatures|approach-methylation-signatures]

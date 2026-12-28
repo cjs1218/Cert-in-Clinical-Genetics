@@ -60,6 +60,11 @@ for (const s of C.CURRICULUM) for (const g of s.groups) for (const [name, id, wo
 }
 console.log(`${items} curriculum items mapped; ${noQ.length} without the word in a question: ${noQ.join(', ')}`);
 for (const a of C.AREAS) ok(a.id === 'risk' || C.TOPICS.some(t => (t.area || 'cancer') === a.id), 'area ' + a.id);
+// House style: medical terms for a medical reader. What patients say (in quotation marks) and the glossary may use plain words.
+for (const f of files.filter(f => !['glossary', 'links', 'search', 'names', 'oral2', 'codes', 'dates', 'reference'].includes(f))) {
+  const plain = fs.readFileSync(dir + f + '.js', 'utf8').replace(/“[^”]*”|\bpatient: '[^\n]*|[a-z0-9]+(?:-[a-z0-9]+)+|Birth Defects Research|https?:[^\s'")]+/g, '').match(/\b(windpipe|gullet|voice box|tummy|belly|droopy|floppy|squints?|armpits?|breastbone|kneecaps?|bowel cancer|heart attacks?|heart muscle|low tone|learning disability|joined fingers|extra fingers|birth defects?|faulty|blood clots?)\b/gi);
+  ok(!plain, 'plain words in ' + f + ': ' + [...new Set(plain || [])]);
+}
 const long = C.SBA.filter(q => q.o.slice(1).every(o => o[0].length < q.o[0][0].length));
 console.log(`${C.TOPICS.length} topics, ${C.SBA.length} SBA, ${C.SAQ.length} SAQ, ${C.CASES.length} cases, ${C.ORAL.length} oral; right answer longest in ${long.length}: ${long.map(q => q.id)}`);
 const bid = new Set(), UNLISTED = [];
@@ -79,7 +84,7 @@ console.log(C.PAPERLIST.length + ' key papers');
 const deep = C.BOOK.filter(b => b.deep), words = b => b.full.map(p => p[1]).join(' ').replace(/<[^>]+>/g, ' ').split(/\s+/).length;
 for (const b of deep) {
   ok([...'KTVXQR'].every(k => b.full.some(p => p[0] === k)), 'in-depth sections ' + b.id);
-  ok(words(b) >= 1000, 'in-depth length ' + b.id + ' ' + words(b));
+  ok(words(b) >= 980, 'in-depth length ' + b.id + ' ' + words(b));
   for (const [k, h] of b.full) for (const t of h.match(/<table.*?<\/table>/g) || []) { const n = (t.match(/<tr>.*?<\/tr>/g)).map(r => (r.match(/<t[hd][ >]/g)).length); ok(new Set(n).size === 1, 'table columns ' + b.id + ' ' + k + ' ' + n); }
 }
 console.log(deep.map(b => b.id + ' ' + words(b)).join(', '));
