@@ -5096,7 +5096,7 @@ E Sparse twisted hair, sagging cheeks, pale skin, pectus, loose skin, hernia, bl
 I Copper and caeruloplasmin low (normal for first weeks of life in all babies). • Catecholamine ratio. • R98, with copy number. • Hair microscopy. • MRI: twisted vessels, subdurals. • Bladder scan.
 D Non-accidental injury (fractures, subdurals), biotinidase deficiency, cutis laxa, trichothiodystrophy, mitochondrial disease, SLC33A1 disease.
 N Classic: death by 3 or so. Early copper histidine helps some with leftover activity. Occipital horn: adult survival, normal or mildly reduced learning.
-M Daily copper histidine injections within the first month. • Seizure, feeding, bladder care. • Palliative support.
+M Copper histidine injections, started within the first month. • Seizure, feeding, bladder care. • Palliative support.
 G X-linked. Sons of a carrier 1 in 2. About a third or fewer new; mosaicism known. Carriers may have patches of twisted hair.
 P Prenatal testing by variant. Test at-risk boys on day 1 and treat at once.
 S Contact, Metabolic Support UK.
@@ -5120,7 +5120,7 @@ E Liver, heart, tone, retina, reflexes.
 I Low glucose with low ketones, CK, lactate, liver tests. • Acylcarnitines (take when ill). • R98, or R135 with cardiomyopathy. • Echocardiogram, eye, nerve tests.
 D MCADD, CPT2, carnitine transporter, mitochondrial disease, glycogen storage disease, Reye-like illness, sepsis.
 N Severe infant cardiomyopathy can reverse with treatment. LCHAD: retinopathy in most by the teens or adult life, neuropathy in many. Mild VLCAD: muscle breakdown only.
-M Feed regularly, night feeds or cornstarch. • Medium-chain oil or triheptanoin; restrict long-chain fat with essential fatty acids. • Emergency glucose. • Avoid propofol infusions. • Heart and eye checks yearly.
+M Feed regularly, night feeds or cornstarch. • Medium-chain oil or triheptanoin (UK licence 2026; NICE pending); restrict long-chain fat with essential fatty acids. • Emergency glucose. • Avoid propofol infusions. • Heart and eye checks yearly.
 G Autosomal recessive, 1 in 4. Test siblings.
 P Carrier mothers of an affected LCHAD fetus: monitor for liver disease. Test newborn from birth and avoid fasting.
 S Metabolic Support UK.
@@ -5165,10 +5165,10 @@ S The Lily Foundation, Matthew’s Friends.
 B Nuclear genes keep nucleotide supply (TK2, DGUOK, RRM2B, TYMP, SUCLA2) or copying (POLG, TWNK) going. Without them, mitochondrial DNA copy number falls below about 30%. Each is very rare.
 H Weakness and breathing, liver failure, seizures, gut pain and vomiting with weight loss (MNGIE), deafness (SUCLA2, RRM2B). • Navajo, Faroese and other founders. • Related parents.
 E Tone, eye movement, ptosis, liver, jaundice, thinness, neuropathy, corneas.
-I Lactate, CK, liver tests. • Thymidine in plasma or urine (MNGIE). • Methylmalonic acid mild rise (SUCLA2, SUCLG1). • Copy number in affected tissue, not blood. • R301, R352, R394. • MRI (white matter in MNGIE).
+I Lactate, CK, liver tests. • Thymidine in plasma (MNGIE); urine is unreliable. • Methylmalonic acid mild rise (SUCLA2, SUCLG1). • Copy number in affected tissue, not blood. • R301 (copy number), R352 (genes), R394 (MNGIE). • MRI (white matter in MNGIE).
 D SMA, Pompe disease, other liver failure, anorexia nervosa or Crohn disease (MNGIE), Alpers syndrome.
 N Infant TK2, DGUOK, MPV17: usually fatal early. Adult TK2: slow with breathing weakness. MNGIE: average death at about 35 to 40.
-M Doxecitine with doxribtimine for TK2 through specialist access. • MNGIE: enzyme in red cells, liver or marrow transplant in centres. • Feeding, breathing. • Avoid valproate. • Liver transplant only if no brain disease.
+M Doxecitine with doxribtimine for TK2 with onset by age 12, through a specialist centre (UK early access opinion July 2026; NICE pending). • MNGIE: enzyme in red cells, liver or marrow transplant in centres. • Feeding, breathing. • Avoid valproate. • Liver transplant only if no brain disease.
 G Autosomal recessive, 1 in 4. Not maternal, though the disease is mitochondrial: a classic exam point. RRM2B, TWNK, POLG also have dominant adult forms.
 P Prenatal and PGT testing with known variants is reliable, unlike for mitochondrial DNA variants.
 S The Lily Foundation.

@@ -818,6 +818,17 @@ hydroxocobalamin = the injected form of vitamin B12 used in inherited B12 disord
 transcobalamin = the blood protein that carries vitamin B12 into cells.
 pyridoxine = the common vitamin B6 medicine. The body must convert it to the active form.
 pyridoxal phosphate = the active form of vitamin B6, used by more than 100 enzymes.
+caeruloplasmin = the main copper-carrying protein in blood. It is low in Menkes disease and Wilson disease.
+occipital horns = bony spurs at the back of the skull, seen in the milder form of Menkes disease.
+alloisoleucine = an amino acid found in blood only in maple syrup urine disease.
+hypoketotic = with few or no ketones, even though blood glucose is low. It suggests a block in fat burning.
+HELLP syndrome = a serious pregnancy illness with broken red cells, liver damage and low platelets.
+triheptanoin = a medium-chain oil used as food energy in disorders of long-chain fat burning.
+levocarnitine = carnitine given as a medicine, usually by mouth, to replace what is lost.
+plasmalogens = special fats made in peroxisomes. The eye, brain and bone need them.
+phytanic acid = a fat from dairy, meat and fish that builds up when peroxisomes do not work.
+ketogenic diet = a high-fat, very low carbohydrate diet that gives the brain ketones as fuel.
+thymidine phosphorylase = the enzyme missing in MNGIE. Without it, thymidine rises and harms mitochondrial DNA.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

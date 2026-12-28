@@ -48243,4 +48243,897 @@ Metabolic Support UK. Young Epilepsy. Epilepsy Action.
 - [GeneReviews: PLPBP](https://www.ncbi.nlm.nih.gov/books/NBK589231/)
 - [Coughlin 2021: consensus guideline](https://doi.org/10.1002/jimd.12332)
 - [Johnstone 2019: PLPBP](https://doi.org/10.1093/brain/awy346)
+
+@menkes-disease
+## K
+- ATP7A moves copper from gut to blood and into brain. Without it, enzymes that need copper fail.
+- Classic story: a boy well for six to twelve weeks, then feeding trouble, seizures, floppiness and strange hair.
+- Hair is short, sparse, pale and twisted. It may look normal at birth.
+- Copper and caeruloplasmin are low in all healthy newborns. They cannot diagnose Menkes disease before about two months.
+- Treatment works best if started in the first 28 days. A known family needs a plan before birth.
+- Milder forms: occipital horn syndrome, and an adult motor neuropathy with normal copper.
+- Subdural bleeds and fractures can look like abuse.
+## B
+Copper is a helper for many enzymes. ATP7A sits in the cell and pumps copper out of gut cells, and across the blood-brain barrier. Copper gets trapped in the gut and kidney while the brain and liver starve. The disease affects about 1 in 100,000 to 300,000 births by older estimates, and is X-linked. ATP7B, its close relative, does the opposite job in the liver, and causes copper overload in Wilson disease.
+## T
+### Failed enzyme, failed function
+| Enzyme | Job | Sign |
+| Lysyl oxidase | Joins collagen, elastin | Loose skin, twisted vessels |
+| Cytochrome c oxidase | Energy | Floppy, seizures |
+| Tyrosinase | Pigment | Pale skin and hair |
+| Dopamine beta-hydroxylase | Makes noradrenaline | Low temperature, low glucose |
+### Three ATP7A diseases
+| Disease | Copper | Variant |
+| Menkes | Low | Mostly loss of function |
+| Occipital horn | Low or slightly low | Leaky splice or missense |
+| Motor neuropathy | Normal | Specific missense |
+Large deletions are common, so ask for copy number testing. Even a little working protein greatly improves the response to copper.
+## H
+- Birth: early, cold, low glucose, jaundice. Often forgotten.
+- Age when feeding failed, first seizure, skills lost.
+- Hair on brows and scalp: does it break or feel like wire wool?
+- Repeated urine infection, hernia, chest infection.
+- Boys who died young on the mother’s side.
+- Older boy: long-lasting diarrhoea, faints, loose joints, bladder trouble.
+- Adult man: slow weakness of feet and hands.
+## E
+| Look for | How | Suggests |
+| Hair | Look closely, feel; microscope | Twisted hair (pili torti) |
+| Face | Full, sagging cheeks | Menkes disease |
+| Skin | Gently lift at neck, wrist | Loose, slow to return |
+| Chest | Front view | Funnel chest |
+| Tone | Head lag, trunk | Floppy, later stiff |
+| Back of skull | Feel either side | Bony horns, older boys |
+| Mother’s skin, hair | Look for patches | Carrier mosaic pattern |
+## I
+- Under two months: plasma catecholamines. The ratios of dopamine to noradrenaline, and of their breakdown products, are high. In a study of 81 infants at risk, they separated affected from unaffected babies well.
+- Over two months: low copper and caeruloplasmin.
+- Known family variant: test cord blood or a day-one sample.
+- MRI: twisted vessels, shrinking brain, subdural collections. Skeletal X-ray: spurs on long bones, extra skull bones.
+- Bladder ultrasound: pouches (diverticula). EEG.
+### NHS tests
+- R98 includes ATP7A. R14 is the rapid route for a very ill infant.
+- ATP7A is also on R27, R21 (fetal), R101 (Ehlers-Danlos), R104 (skeletal) and R78 (neuropathy).
+- SLC33A1, a look-alike with low copper, cataract and deafness, is on R27 but not R98.
+- R244 for a mother or female relatives once the variant is known.
+## V
+| Picture | Think of |
+| Boy of 10 weeks, seizures, wiry pale hair | Menkes disease |
+| Boy of 12, loose skin, bladder pouches, skull horns | Occipital horn syndrome |
+| Man of 30, wasted feet, normal copper | ATP7A neuropathy |
+| Baby, subdurals, fractures, sparse hair | Menkes, before blaming abuse |
+| Child, brittle hair, light-sensitive, short | Trichothiodystrophy |
+| Baby, rash, hair loss, seizures, acidosis | Biotinidase deficiency |
+| Baby, low copper, cataracts, deaf | SLC33A1 disease |
+## X
+### Sum 1: is the mother a carrier?
+For a severe X-linked disease with one affected boy, her starting chance is 2/3. This assumes sperm and egg change at the same rate. She also has two healthy sons. Carrier and two healthy sons: 2/3 × 1/4 = 1/6. Not a carrier: 1/3. New chance: 1/6 ÷ (1/6 + 1/3) = 1 in 3.
+### Sum 2: next pregnancy
+If she is a carrier: 1 in 4 before the sex is known; 1 in 2 for a boy.
+### Sum 3: her sister
+About 1/3 that the grandmother is a carrier, then 1/2: 1 in 6. Test the mother, then relatives, rather than relying on sums.
+### Sum 4: early copper
+Twelve newborns treated within 22 days: 92% alive at a median of 4.6 years. Fifteen treated late: 13% alive at 1.8 years. Only 2 of the 12 developed normally.
+## D
+- Non-accidental injury.
+- Biotinidase deficiency, trichothiodystrophy, argininosuccinic aciduria (brittle hair).
+- Mitochondrial disease, especially complex IV.
+- Cutis laxa, Ehlers-Danlos types with bladder pouches.
+- Severe feeding problems with acquired copper lack.
+## N
+Untreated classic disease: decline from two to three months, death often by three years, from infection, vessel problems or seizures. With early copper some boys walk and talk; many still have disability. Loose tissue and bladder problems persist, because copper corrects lysyl oxidase poorly. Occipital horn syndrome: normal or slightly reduced learning, with low standing blood pressure and vessel swellings.
+## M
+- Copper histidinate by injection under the skin, as early as possible, through a specialist metabolic centre. Oral copper does not work.
+- The US regulator licensed it in January 2026. I found no UK licence, so ask the centre and pharmacy about supply on the day.
+- Check copper, caeruloplasmin, blood count, kidney and liver tests on treatment.
+- After symptoms begin, copper may ease irritability but seldom changes the outcome. Discuss aims honestly.
+- Seizures, reflux, feeding tube, chest care, vaccines.
+- Bladder: scan, prevent infection, surgery for large pouches.
+- Occipital horn: joint support, blood pressure care, avoid contact sport if vessels are weak.
+- Gene therapy has worked in mice only.
+- Palliative care alongside treatment.
+## G
+- X-linked. About one third of boys have no family history.
+- Egg-cell mosaicism occurs. Offer testing in later pregnancies even if the mother’s blood is clear.
+- Carriers are usually well. Some have patches of twisted hair or streaks of pale skin.
+- If abuse was suspected, write a clear letter to all agencies. The harm to trust is real.
+- Test women relatives before pregnancy: a prepared birth can save a life.
+## P
+- Prenatal testing by variant; preimplantation testing.
+- Affected boy expected: agree drug supply, named doctor and first-dose date before birth. Avoid early delivery without cause.
+- Correct the 28-day target for prematurity.
+## Q
+? Why are copper levels unhelpful at two weeks?
+= They are low in all newborns.
+? Which blood test helps early?
+= Plasma catecholamine ratios, which show low dopamine beta-hydroxylase.
+? What is the best window for treatment?
+= The first 28 days of life.
+? Name two milder ATP7A diseases.
+= Occipital horn syndrome and distal motor neuropathy.
+? Which finding is mistaken for abuse?
+= Subdural bleeding with bone spurs or fractures.
+## W
+- Newborn boy in a known family: start the plan today.
+- Sudden drowsiness or large head: subdural bleeding.
+- Fever or no urine: infection or a blocked bladder.
+## S
+Metabolic Support UK. Contact. Together for Short Lives.
+## R
+- [GeneReviews: ATP7A disorders](https://www.ncbi.nlm.nih.gov/books/NBK1413/)
+- [Kaler 2008: newborn diagnosis and treatment](https://doi.org/10.1056/NEJMoa070613)
+- [Kaler 2011: review](https://doi.org/10.1038/nrneurol.2010.180)
+
+
+@maple-syrup-urine-disease
+## K
+- The body cannot break down three amino acids: leucine, isoleucine and valine. Leucine poisons the brain.
+- Classic baby: well at birth, drowsy by day three, burnt sugar smell, cycling limbs, brain swelling.
+- It is on the UK newborn screen, but babies can be ill before the result.
+- Alloisoleucine in plasma is the specific marker.
+- Ammonia, glucose and blood acid may be nearly normal. Do not be reassured.
+- Treatment: stop leucine and switch the body to building protein. Dialysis alone is not enough.
+- Any fever, operation or birth can trigger a crisis for life.
+## B
+Branched-chain ketoacid dehydrogenase is a large enzyme in mitochondria. When it fails, the three amino acids and their ketoacids rise. Leucine competes with other amino acids for entry to the brain, and its ketoacid harms energy supply, so the brain swells. UK incidence is about 1 in 116,000 to 185,000. It is more common where parents are related and in founder groups such as Old Order Mennonites.
+## T
+### The enzyme parts
+| Gene | Part | Note |
+| BCKDHA | E1 alpha | Mennonite founder p.Tyr438Asn |
+| BCKDHB | E1 beta | Ashkenazi founder p.Arg183Pro |
+| DBT | E2 | Some thiamine response |
+| DLD | E3 | Also lactate; three enzymes fail |
+### Forms
+| Form | Enzyme left | Story |
+| Classic | Under 3% | Days old |
+| Intermediate | 3 to 30% | Delay, slow growth |
+| Intermittent | 5 to 20% | Well, then crises |
+| Thiamine-responsive | Variable | Improves on B1 |
+BCKDK loss does the reverse: amino acids are too low, with autism and epilepsy that may improve with supplements.
+## H
+- Feeding, sleepiness and high-pitched cry from day two.
+- Smell of syrup or curry, best noticed in ear wax or on a dry nappy.
+- Protein intake, long fasts, vaccines, tummy bugs.
+- Older child: wobbly, odd behaviour, hallucinations or vomiting with illness, normal in between.
+- Attention, mood and anxiety at every age.
+- Related parents, newborn deaths.
+- Fenugreek in the mother’s diet can cause the same smell in a healthy baby.
+## E
+| Look for | How | Suggests |
+| Alertness | Wake, feed, eye contact | Early brain effect |
+| Tone | Limp, then arching | Alternates in a crisis |
+| Movements | Watch limbs | Cycling or fencing |
+| Fontanelle | Feel sitting up | Swelling |
+| Breathing | Count, look for pauses | Brainstem pressure |
+| Smell | Ear wax | Specific clue |
+| Older: gait | Heel to toe | Ataxia in mild crisis |
+## I
+- Urgent plasma amino acids. Phone the laboratory. Leucine is often over 1,000 micromol/L in a sick newborn.
+- Urine ketones: strongly positive in a newborn is always abnormal.
+- Blood gas, glucose, ammonia, sodium. Low sodium worsens brain swelling.
+- Urine organic acids: branched-chain ketoacids.
+- MRI in crisis: swelling in the brainstem, cerebellum and white matter.
+- Trial of thiamine for some weeks, with leucine tolerance measured.
+### NHS tests
+- R98 includes BCKDHA, BCKDHB, DBT, DLD and BCKDK. Use the rapid route when amino acids point to it.
+- DLD is also on R316.
+- Newborn screening uses leucine and isoleucine together. A baby on intravenous nutrition can give a false positive.
+- Mild forms can be missed by screening, because levels are normal when well.
+## V
+| Picture | Think of |
+| Baby of 5 days, coma, sweet smell, ammonia normal | Classic MSUD |
+| Baby of 3 days, coma, ammonia 900 | Urea cycle disorder |
+| Baby, acidosis, sweaty feet smell | Isovaleric acidaemia |
+| Child of 4, ataxia with each fever | Intermittent MSUD |
+| Baby, high leucine and high lactate | DLD deficiency |
+| Child, autism, epilepsy, low leucine | BCKDK deficiency |
+| Well baby, syrup smell, normal tests | Fenugreek |
+## X
+### Sum 1: general population
+Frequency 1 in 150,000. Square root: 1 in 387. Carriers: about 1 in 190. A well brother’s child: 2/3 × 1/190 × 1/4 = about 1 in 1,140.
+### Sum 2: founder group
+If 1 in 10 are carriers, a couple has a risk of 1/10 × 1/10 × 1/4 = 1 in 400 with no family history.
+### Sum 3: what does screening change?
+A review of 1,141 people found deaths in 3% after newborn screening, against 14.6% after symptoms. Average IQ was 95 against 82.
+### Sum 4: the unwell affected parent
+A woman with MSUD and an unrelated partner: 1 × 1/190 × 1/2 = 1 in 380 for each child.
+## D
+- Sepsis, meningitis, bleeding, low oxygen at birth.
+- Urea cycle disorders, organic acidaemias, ketolysis defects.
+- Non-ketotic hyperglycinaemia, molybdenum cofactor deficiency.
+- Older: encephalitis, drugs or poison, migraine, diabetic ketoacidosis.
+## N
+Untreated classic disease leads to coma and death within two weeks. With early diagnosis many children go to mainstream school. Attention, planning, anxiety and depression are common in adults, and shape independence as much as IQ. In crises, brain swelling is the main cause of death. Transplanted patients stop having crises, but existing damage stays.
+## M
+### Crisis
+- Stop natural protein, but for no longer than needed.
+- High calories: glucose with insulin and fat, by drip or tube.
+- Leucine-free amino acids, plus isoleucine and valine. Without these two, leucine cannot fall.
+- Avoid excess water. Keep sodium normal. Watch for brain swelling in intensive care.
+- Dialysis or filtration when leucine is very high or the brain is affected.
+### Long term
+- Measured natural protein with leucine-free formula, for life.
+- Blood spots weekly, more often in infancy and illness.
+- Sick-day regimen and emergency letter. The BIMDG website has UK guidelines.
+- Specialist planning for every operation.
+- Liver transplant: in 37 patients all were alive after about 4.5 years, on a normal diet. It prevents further damage but does not reverse it.
+- Yearly check of mood and attention. Usual medicines can be used.
+## G
+- Autosomal recessive, 1 in 4.
+- Next baby: agree who takes the 24-hour sample, who phones, and what the baby is fed meanwhile.
+- Milder type in one child usually means a similar type in siblings.
+- Transplant swaps one lifelong condition for another. Present both fairly.
+- Donor livers from people with MSUD can be used in others (domino transplant).
+## P
+- Prenatal and preimplantation testing with known variants.
+- Women with MSUD: tight control before conception, because high leucine may harm the fetus. Protein needs rise in later pregnancy.
+- The days after birth carry the highest risk, as the womb shrinks and releases protein. Plan calories and daily leucine for one to two weeks.
+## Q
+? What is the specific plasma marker?
+= Alloisoleucine.
+? Which amino acids must be added in a crisis?
+= Isoleucine and valine.
+? Why can a normal ammonia mislead?
+= Leucine, not ammonia, causes the coma.
+? When is an affected mother most at risk?
+= In the first two weeks after birth.
+? What does liver transplant not do?
+= It does not reverse earlier brain damage.
+## W
+- Drowsy newborn after normal first days: amino acids and ammonia now.
+- Vomiting or wobbliness in a known patient: hospital with the emergency letter.
+- Headache or falling alertness in a crisis: brain swelling.
+## S
+Metabolic Support UK. BIMDG emergency guidelines. British Liver Trust.
+## R
+- [GeneReviews: maple syrup urine disease](https://www.ncbi.nlm.nih.gov/books/NBK1319/)
+- [Scharre 2025: early diagnosis and outcome](https://doi.org/10.1016/j.gim.2024.101303)
+- [Mazariegos 2012: liver transplant](https://doi.org/10.1016/j.jpeds.2011.06.033)
+- [Gold 2025: adult outcomes](https://doi.org/10.1002/jimd.12827)
+- [BIMDG guidelines](https://bimdg.org.uk/)
+
+
+@lchad-and-vlcad-deficiency
+## K
+- The body cannot burn long-chain fat. Trouble comes with fasting, fever and long exercise.
+- Three patterns: heart failure in a baby, low glucose in a child, muscle breakdown in an adult.
+- Key clue: low glucose with few or no ketones.
+- LCHAD deficiency adds two problems that diet does not fully prevent: retinal disease and neuropathy.
+- A mother carrying an affected LCHAD fetus can develop HELLP syndrome or acute fatty liver.
+- Neither is on the UK newborn screen. MCADD is.
+- Acylcarnitines can be normal when well, especially in mild VLCAD deficiency.
+## B
+After a few hours without food, heart, muscle and liver switch to long-chain fat. VLCAD (ACADVL) does the first cut. The trifunctional protein (HADHA and HADHB) does the next three, and LCHAD is one of those steps. Blocks starve the cell of energy and let toxic fats build up. VLCAD deficiency is found in about 1 in 30,000 to 100,000 babies where screened. LCHAD deficiency is rarer, and commonest around the Baltic Sea.
+## T
+### Two enzymes compared
+| Feature | VLCAD | LCHAD / TFP |
+| Gene | ACADVL | HADHA, HADHB |
+| Marker | C14:1 | C16-OH, C18:1-OH |
+| Eye | Spared | Retina (LCHAD) |
+| Nerve | Spared | Neuropathy |
+| Mother | Rarely ill | HELLP, fatty liver |
+### Variants
+- HADHA p.Glu510Gln (older name E474Q): most LCHAD deficiency; often two copies.
+- Loss of all three steps is trifunctional protein (TFP) deficiency, with early heart failure or late neuropathy.
+- ACADVL p.Val283Ala: common in mild VLCAD deficiency found by screening. Two null variants suggest severe disease.
+## H
+- Longest time without food; what happens with vomiting.
+- Sleepy, sweaty, floppy, seizures in the morning.
+- Breathlessness, poor feeding, collapse in infancy.
+- Dark urine, muscle pain and weakness hours after sport, cold or illness.
+- Night vision, glare; tingling or weak feet.
+- Mother: high blood pressure, HELLP or liver failure in that pregnancy.
+- Sudden infant death. Related parents.
+## E
+| Look for | How | Suggests |
+| Liver | Feel during illness | Fat storage |
+| Heart | Rate, gallop, scan | Cardiomyopathy |
+| Muscles | Tender, weak after exercise | Rhabdomyolysis |
+| Reflexes | Ankle jerks | Neuropathy (LCHAD, TFP) |
+| Retina | Eye clinic, electrical test | Dark clumps, then thinning |
+| Dark vision | Ask about dim rooms | Early retinal loss |
+| Toes, arches | Shape of foot | Long-standing neuropathy |
+## I
+- In illness, before glucose if safe: glucose, ketones, free fatty acids, insulin, lactate, ammonia, CK, liver tests, acylcarnitines, urine organic acids.
+- Repeat acylcarnitines fasting overnight only in hospital, or not at all. Genes and cell enzyme tests are safer.
+- Normal urine organic acids do not exclude LCHAD deficiency. Reported babies were missed that way.
+- ECG and echocardiogram at diagnosis.
+- Urine dipstick “blood” without red cells means myoglobin.
+### NHS tests
+- R98 covers ACADVL, HADHA and HADHB.
+- R135 for a child with cardiomyopathy. R419 for rhabdomyolysis, usually with CK over 20,000 IU/L.
+- R21 (fetal) includes all three. R82 includes ACADVL. R78 includes HADHA and HADHB for neuropathy.
+- One ACADVL variant and a suggestive profile: ask for fibroblast or lymphocyte enzyme testing.
+## V
+| Picture | Think of |
+| Baby of 3 months, heart failure, pericardial fluid, low glucose | Severe VLCAD |
+| Girl of 1, low glucose, no ketones, high C16-OH | LCHAD |
+| Teenager, poor night vision, tingling feet, muscle pain | LCHAD |
+| Man of 22, dark urine after a long march | Mild VLCAD or CPT2 |
+| Boy of 2, low glucose, no ketones, C8 high | MCADD |
+| Teenager, cramps within minutes, second wind | McArdle disease |
+| Woman at 35 weeks, HELLP, baby later floppy | Fetal LCHAD |
+## X
+### Sum 1: next pregnancy after LCHAD
+The fetus is affected with chance 1/4. Her own liver risk is raised mainly in those pregnancies, so both risks are discussed together.
+### Sum 2: well brother, LCHAD
+Say 1 in 200 are carriers. His child: 2/3 × 1/200 × 1/4 = 1 in 1,200.
+### Sum 3: VLCAD
+Frequency 1 in 50,000. Square root: 1 in 224. Carriers: about 1 in 110. An affected adult: 1 × 1/110 × 1/2 = 1 in 220 for each child.
+### Sum 4: screening one mother with HELLP
+HELLP affects several women in every 1,000, and LCHAD deficiency about 1 baby in 100,000 or fewer. So most HELLP has another cause. Check the baby’s acylcarnitines, not only the mother’s genes.
+## D
+- MCADD, CPT2, carnitine transporter and CACT deficiency.
+- Multiple acyl-CoA dehydrogenase deficiency (may respond to riboflavin).
+- High insulin: also low ketones, but low free fatty acids.
+- Mitochondrial disease, glycogen storage disease.
+- Sepsis, Reye syndrome, non-accidental injury.
+- Other cardiomyopathy and rhabdomyolysis genes, such as LPIN1 and RYR1.
+## N
+Severe infant disease can be fatal, but the heart often recovers with the right diet. Low glucose becomes less of a problem after early childhood, and muscle breakdown takes over. In LCHAD deficiency most develop retinal change over time, and many have neuropathy. A 2019 review of 204 people suggested fewer heart and liver problems after early treatment, but the evidence was weak. Many people with mild VLCAD deficiency found by screening stay well.
+## M
+- Avoid fasting. Set safe times by age with a metabolic dietitian.
+- Limit long-chain fat. Replace with medium-chain oil, plus essential fatty acids and vitamins.
+- Extra medium-chain oil or carbohydrate before exercise.
+- Triheptanoin: in a trial of 32 people over four months, heart function improved compared with standard medium-chain oil, with no difference in muscle breakdown. It has a UK conditional licence (2026). NICE expects to start its appraisal in October 2027.
+- Emergency: carbohydrate drinks every two hours at home, then 10% glucose by drip if not tolerated. No fat infusion.
+- Rhabdomyolysis: early fluids, watch potassium and kidneys.
+- Anaesthetic plan: glucose drip while fasting; avoid propofol infusions and other fat-based agents.
+- Carnitine is debated, especially during a VLCAD crisis. Follow the centre.
+- Avoid ketogenic and other very low carbohydrate diets.
+- Yearly heart, nerve and eye review in LCHAD deficiency.
+## G
+- Autosomal recessive, 1 in 4. Test all siblings, including well adults.
+- Explain that acylcarnitine results can look normal between illnesses.
+- Mild VLCAD deficiency: give safety advice without making a well child a patient.
+- Retinal and nerve disease in LCHAD deficiency should be named early and kindly.
+- Mothers may feel guilty about HELLP. The cause was the fetus’s genes meeting the demands of pregnancy.
+## P
+- Carrier couples: prenatal or preimplantation testing. Tell the obstetric team in every pregnancy.
+- Carrier mothers of a fetus with LCHAD deficiency: regular blood pressure, liver tests and platelets in the third trimester.
+- Affected women: glucose drip in labour, avoid long fasts, watch CK after birth.
+- At-risk newborn: early feeds, no fasting, acylcarnitines at 24 to 48 hours, rapid variant test.
+## Q
+? What does low glucose with low ketones suggest?
+= A fat oxidation defect, or high insulin.
+? Which acylcarnitine points to VLCAD deficiency?
+= C14:1.
+? Which complications are special to LCHAD deficiency?
+= Retinal disease and neuropathy.
+? Why ask about HELLP syndrome?
+= The fetus may have had LCHAD deficiency.
+? Which anaesthetic infusion is avoided?
+= Propofol, because it is carried in long-chain fat.
+## W
+- Vomiting or refusal to eat: start the emergency regimen and go to hospital.
+- Dark urine or severe muscle pain: CK, potassium, kidney function now.
+- Breathlessness or pallor in an infant: urgent heart scan.
+- Upper belly pain in a carrier mother: same-day liver tests.
+## S
+Metabolic Support UK. Cardiomyopathy UK. RNIB.
+## R
+- [GeneReviews: LCHAD and TFP deficiency](https://www.ncbi.nlm.nih.gov/books/NBK583531/)
+- [GeneReviews: VLCAD deficiency](https://www.ncbi.nlm.nih.gov/books/NBK6816/)
+- [Gillingham 2017: triheptanoin trial](https://doi.org/10.1007/s10545-017-0085-8)
+- [Fraser 2019: early diet review](https://doi.org/10.1186/s13023-019-1226-y)
+- [Van Calcar 2020: VLCAD diet guideline](https://doi.org/10.1016/j.ymgme.2020.10.001)
+- [NICE: triheptanoin project](https://www.nice.org.uk/guidance/awaiting-development/gid-ta11473)
+
+@carnitine-disorders
+## K
+- Carnitine is the ferry that takes long-chain fat into mitochondria. Four steps can fail.
+- SLC22A5: carnitine is lost in urine. Blood level is very low. Treatment is simple and saves lives.
+- Untreated SLC22A5 deficiency can cause sudden death in a well young adult, especially a woman.
+- CPT2, muscle form: the commonest inherited cause of repeated muscle breakdown in adults.
+- CPT1A: high free carnitine and no heart disease.
+- CACT (SLC25A20) and newborn CPT2: often fatal in the first days.
+- A baby with low carnitine may be showing the mother’s disease, not its own.
+## B
+The transporter OCTN2, made by SLC22A5, brings carnitine into cells and saves it in the kidney. CPT1 then attaches long-chain fat to carnitine, CACT ferries it across the inner membrane, and CPT2 releases it inside. SLC22A5 deficiency affects about 1 in 20,000 babies in China and 1 in 297 people in the Faroe Islands. CPT2 deficiency is rare in all forms, but the muscle form is under-recognised, as people are well between attacks.
+## T
+### Four steps, four profiles
+| Gene | Free carnitine | Acylcarnitines |
+| SLC22A5 | Very low | All low |
+| CPT1A | High | Long chains low |
+| SLC25A20 | Low | C16, C18 high |
+| CPT2 | Low or normal | C16, C18 high |
+### CPT2 by severity
+| Form | Variants | Course |
+| Newborn | Two null | Cysts, death in days |
+| Infant | One milder | Liver, heart |
+| Muscle | p.Ser113Leu | Normal life span |
+The p.Ser113Leu enzyme works at normal temperature but fails when warm. This explains attacks with fever and long exercise.
+### Founders
+SLC22A5 p.Asn32Ser: Faroe Islands. CPT1A p.Pro479Leu: common in Inuit and other Arctic peoples.
+## H
+- Fainting, palpitations, breathlessness, sudden deaths under 45.
+- Low glucose with illness in infancy.
+- Muscle pain and dark urine: after how long? Hours suggests fat; minutes suggests glycogen.
+- Triggers: fasting, cold, fever, stress, anaesthetic, lack of sleep.
+- Drugs: valproate, and antibiotics with pivalate (such as pivmecillinam), which waste carnitine.
+- Diet: vegan, intravenous nutrition; dialysis.
+- Newborn screening results abroad, in this child or a sibling.
+- Tiredness in the mother, worse in pregnancy.
+## E
+| Look for | How | Suggests |
+| Heart | Pulse, apex, scan | Large or thick heart (SLC22A5) |
+| ECG | T waves, QT interval | Tall T, short QT (SLC22A5) |
+| Liver | Feel when ill | Fat oxidation defect |
+| Muscle power | Between attacks | Normal in CPT2 |
+| Muscles in attack | Tender, tight | Rhabdomyolysis |
+| Newborn face, kidneys | Look, scan | Cysts and unusual face (CPT2) |
+| Strength in SLC22A5 | Rise from floor | Slow weakness |
+## I
+- Free and total carnitine in plasma, with urine carnitine at the same time.
+- Acylcarnitine profile, best during illness.
+- CK in and between attacks; kidney function; urine for myoglobin.
+- Glucose, ketones, ammonia, liver tests in a sick child.
+- ECG, 24-hour tape and echocardiogram in SLC22A5 deficiency.
+- Test the mother if a screened baby has low free carnitine.
+### NHS tests
+- R98 covers SLC22A5, CPT1A, CPT2 and SLC25A20.
+- R419 for rhabdomyolysis with CK over 20,000 IU/L: includes CPT2 and SLC22A5. A single episode after unusual hard exercise does not qualify.
+- R135 for childhood cardiomyopathy: includes SLC22A5, SLC25A20 and CPT2, not CPT1A.
+- R21 (fetal) includes CPT2 and SLC25A20.
+### Pitfall
+In one series, SLC22A5 sequencing missed about 16% of variants. If carnitine is very low and genes are unclear, ask for transport testing in skin cells.
+## V
+| Picture | Think of |
+| Boy of 3, dilated heart, carnitine almost zero | SLC22A5 |
+| Woman of 24, collapse in sleep, baby had low carnitine | SLC22A5 |
+| Man of 28, dark urine after a marathon | CPT2 muscle form |
+| Newborn, cystic kidneys, seizures, arrhythmia | CPT2 newborn form |
+| Baby, low glucose, big liver, carnitine high | CPT1A |
+| Newborn day 2, high ammonia, heart block, C16 high | CACT |
+| Teenager, cramps after one flight of stairs | McArdle disease |
+## X
+### Sum 1: Faroe Islands
+Prevalence 1 in 297. Square root: 1 in 17. Carriers: about 1 in 9. An affected woman with a Faroese partner: 1 × 1/9 × 1/2 = 1 in 18 for each child.
+### Sum 2: sudden death
+Of 53 people under 45 who died suddenly there, 6 had untreated SLC22A5 deficiency: 11%, against about 0.2% of the population. Five of the 11 women who died had it.
+### Sum 3: child of a man with CPT2 deficiency
+Suppose 1 in 300 people carry a CPT2 variant. Risk: 1 × 1/300 × 1/2 = 1 in 600.
+### Sum 4: a baby with low carnitine
+If the mother is affected, the baby is always a carrier. With an unrelated partner, the baby itself is rarely affected. Repeat the test after some weeks, and test the mother now.
+## D
+- Low carnitine from diet, prematurity, kidney disease, dialysis or drugs.
+- Organic acidaemias: low free carnitine with raised acylcarnitines.
+- VLCAD, LCHAD and multiple acyl-CoA dehydrogenase deficiency.
+- McArdle disease and other glycogen disorders.
+- LPIN1 (severe attacks in under-sixes), RYR1, statin or viral muscle injury.
+- Other causes of dilated cardiomyopathy, long or short QT.
+## N
+SLC22A5 deficiency: excellent on lifelong treatment, and the heart can recover. Stopping treatment risks sudden death. Some adults never have symptoms. CPT2 newborn form: death within days to months. Infant form: attacks of liver failure and arrhythmia. Muscle form: attacks vary from one to many, usually with full strength between them. The main danger is kidney failure in an attack.
+## M
+- SLC22A5: levocarnitine by mouth, commonly 100 to 200 mg/kg a day in divided doses in children, adjusted to blood levels. Side effects: loose stools and a fishy smell. Never stop suddenly.
+- Heart review yearly in childhood, then less often.
+- CPT2: high carbohydrate, lower fat; carbohydrate before and during exercise; rest in fever; keep warm.
+- Medium-chain oil can help. Triheptanoin has a UK licence for long-chain fat disorders (2026), with no NICE decision yet.
+- Avoid valproate. Avoid long fasts and very low carbohydrate diets.
+- Anaesthetic: glucose drip, tell the team, avoid known muscle triggers.
+- Attack: hospital, fluids, CK, potassium, kidney function.
+- CPT1A: avoid fasting, use medium-chain fat; carnitine is not needed.
+- Newborn CACT or CPT2: glucose, ammonia control, arrhythmia care, early palliative advice.
+## G
+- Autosomal recessive, 1 in 4 for siblings.
+- Test siblings of any age by blood carnitine and genes. In SLC22A5 deficiency, include well adults.
+- CPT2 carriers rarely have symptoms, but a few reports exist.
+- A well mother found through her baby may be shocked. Explain that treatment is simple, and arrange a heart check soon.
+- Families from the Faroe Islands should be told about local screening.
+## P
+- SLC22A5: carnitine falls in pregnancy. Check levels each month or as advised, and raise the dose.
+- CPT2: glucose drip in labour, and a CK plan.
+- CPT1A or CACT in the fetus has been linked with fatty liver in the mother.
+- CVS testing for known variants. Kidney cysts on scan can be a sign of newborn CPT2 deficiency.
+## Q
+? Which condition has high free carnitine?
+= CPT1A deficiency.
+? Why test the mother of a baby with low carnitine?
+= She may have untreated SLC22A5 deficiency.
+? What is the common CPT2 muscle variant?
+= p.Ser113Leu.
+? How does timing separate CPT2 from McArdle disease?
+= CPT2 pain follows long exercise; McArdle pain starts within minutes.
+? Which antibiotic group wastes carnitine?
+= Those containing pivalate, such as pivmecillinam.
+## W
+- Fainting or palpitations with low carnitine: same-day heart assessment and treatment.
+- Dark urine: emergency blood tests.
+- Vomiting and missed carnitine doses: hospital.
+## S
+Metabolic Support UK. Muscular Dystrophy UK. Cardiac Risk in the Young.
+## R
+- [GeneReviews: primary carnitine deficiency](https://www.ncbi.nlm.nih.gov/books/NBK84551/)
+- [GeneReviews: CPT2 deficiency](https://www.ncbi.nlm.nih.gov/books/NBK1253/)
+- [Rasmussen 2020: sudden death](https://doi.org/10.1002/jimd.12158)
+- [Rasmussen 2014: Faroe Islands screening](https://doi.org/10.1007/s10545-013-9606-2)
+- [Lehmann 2017: muscle CPT2 deficiency](https://doi.org/10.3390/ijms18010082)
+
+
+@rhizomelic-chondrodysplasia-punctata
+## K
+- Short upper arms and thighs, bony spots on X-ray, cataracts, stiff joints and severe learning disability.
+- “Rhizomelic” means the part of the limb nearest the body is short. “Punctata” means dotted.
+- The cause is loss of plasmalogens, fats made in peroxisomes and needed for eyes, brain and bone.
+- PEX7 causes over 90%. Very long chain fatty acids are normal, unlike in Zellweger spectrum.
+- Best first test: red cell plasmalogens.
+- The bony spots fade by age one to three. A normal X-ray later does not exclude it.
+- Mild PEX7 disease exists: cataract and learning problems, or adult Refsum disease.
+## B
+Peroxisomes are small bags of enzymes. PEX7 is the courier that recognises one type of address label (PTS2) and brings three enzymes in. Two matter here: AGPS, which makes plasmalogens, and PHYH, which breaks down phytanic acid from food. GNPAT and AGPS are plasmalogen enzymes in their own right. The condition affects about 1 in 100,000 births.
+## T
+### Five genes
+| Gene | Type | Phytanic acid |
+| PEX7 | 1 | Rises with diet |
+| GNPAT | 2 | Normal |
+| AGPS | 3 | Normal |
+| FAR1 | 4 | Normal |
+| PEX5 (long form) | 5 | May rise |
+### Variants
+PEX7 p.Leu292Ter is a European founder, found in about half of variants. Two copies mean classic disease. Milder variants leave some plasmalogens, with better growth and learning. FAR1 also has dominant new variants that cause spastic legs and cataract through too much plasmalogen.
+## H
+- Scan findings: short long bones, contractures, spots.
+- Mother: warfarin, lupus or other autoimmune disease, severe vomiting or poor absorption, alcohol.
+- Eyes: white pupils, poor fixing.
+- Feeding, choking, chest infections, sleep.
+- Seizures, usually after infancy.
+- Pain on handling: contractures hurt.
+- Related parents.
+- Older or milder child: cataract surgery, clumsiness, autism traits, night vision.
+## E
+| Look for | How | Suggests |
+| Limb parts | Compare upper arm with forearm | Rhizomelia |
+| Symmetry | Both sides, length | Uneven suggests EBP type |
+| Joints | Gentle stretch at elbow, knee | Fixed contractures |
+| Eyes | Red reflex | Cataract |
+| Face | Flat middle, small nose | Shared with other CDP types |
+| Fingers | Short end bones | ARSL type instead |
+| Skin | Dry, scaly | Common; whorls suggest EBP |
+| Heart | Listen, scan | Defects in some |
+## I
+- X-rays early: dots at knee, hip, elbow and shoulder; coronal clefts (a split front to back) in the vertebrae. Ask for a side view of the spine.
+- Red cell plasmalogens: low. The lower the level, the more severe the disease.
+- Phytanic acid: can be normal in a newborn, as it comes from food. Repeat later.
+- Very long chain fatty acids: normal.
+- MRI: slow myelination, cerebellar shrinkage. Check the neck and spinal canal.
+- Eye, hearing, heart and kidney assessment. EEG if events.
+### NHS tests
+- R104 (skeletal dysplasia) includes PEX7, GNPAT, AGPS and PEX5. FAR1 is not on it.
+- R98 includes the same four. R27 and R21 (fetal) include all five.
+- R31 includes all five genes for cataract. R32 and R62 include PEX7.
+- Ask for plasmalogens alongside genetic testing, as results may come sooner.
+## V
+| Picture | Think of |
+| Newborn, very short upper arms, cataracts, stiff, dots | PEX7, classic |
+| The same, phytanic acid normal at age 2 | GNPAT or AGPS |
+| Girl, uneven limbs, patchy scaly skin | EBP (Conradi) |
+| Boy, flat nose, short fingertips, dots | ARSL |
+| Baby, dots, mother took warfarin | Warfarin embryopathy |
+| Floppy baby, dots at knee, liver disease, high VLCFA | Zellweger spectrum |
+| Adult, night blindness, neuropathy, no smell | Refsum disease (PHYH or PEX7) |
+## X
+### Sum 1: carriers
+Frequency 1 in 100,000. Square root: 1 in 316. Carriers: about 1 in 160.
+### Sum 2: aunt of an affected child
+Her sibling is a carrier, so her chance is 1/2. With an unrelated partner: 1/2 × 1/160 × 1/4 = 1 in 1,280.
+### Sum 3: related parents
+First cousins, no family history: extra risk of any recessive disease is about 3%. For one named rare disease, once a child is affected, the risk is 1 in 4, whatever the relationship.
+### Sum 4: survival
+In a study of 97 children, 90% lived to one year and 50% to six years. Use these as guides, not promises: care has changed since 2003.
+## D
+- X-linked types: ARSL and EBP. Also MEND syndrome in boys with EBP variants.
+- Maternal lupus, vitamin K lack, warfarin.
+- Zellweger spectrum; Smith-Lemli-Opitz syndrome; trisomy 21 and 18.
+- Achondroplasia and other short-limb dysplasias, which lack cataract and dots.
+- Congenital infection or galactosaemia for cataract alone.
+## N
+Classic: weight and length stop near the size of a baby of a few months. Children smile, recognise voices and enjoy company, but seldom sit. Seizures are common. Chest problems are the usual cause of death. Many die before ten years, though some reach their teens or beyond. Mild: walking, speech and school are possible, with attention and learning problems. Phytanic acid may cause retinal and nerve disease later.
+## M
+- Mostly supportive, shaped by the family’s goals.
+- Early cataract surgery where it improves comfort and contact; eye checks every three months until then.
+- Feeding review, gastrostomy if needed. Use charts made for the condition, as normal charts cause overfeeding.
+- Chest physiotherapy, vaccines, RSV protection, reflux care.
+- Gentle physiotherapy, pain relief, careful lifting.
+- Seizure medicine. Hearing aids if needed.
+- Neck and spine imaging before anaesthetics; watch for cord pressure.
+- Kidney ultrasound: stones and kidney anomalies occur.
+- Phytanic acid restriction (dairy, beef, lamb, some fish) in mild PEX7 disease, with a dietitian and yearly levels. Avoid rapid weight loss.
+- Plasmalogen replacement is a research treatment.
+- Palliative care team early.
+## G
+- Autosomal recessive, 1 in 4, for all five usual types.
+- Say what the child can do as well as what is limited.
+- Mild PEX7 disease has a different future. Use the plasmalogen level and variants before predicting.
+- If warfarin or lupus was suspected first, correct the record. The mother may have blamed herself.
+- Siblings of a mildly affected child may also be mildly affected: test on symptoms or by choice.
+## P
+- Scan from about 18 weeks: short humerus and femur, dots, contractures, sometimes cataract.
+- Ask about warfarin, lupus antibodies (anti-Ro) and vomiting before assuming a gene.
+- R21 covers all five genes; CVS testing if variants are known.
+- Birth plan: airway, gentle handling, eye check, memory-making and hospice contact.
+## Q
+? Which blood test is best for diagnosis?
+= Red cell plasmalogens.
+? Why is phytanic acid normal at birth?
+= It comes only from food.
+? How does it differ from Zellweger spectrum?
+= Very long chain fatty acids are normal, and limb shortening is much greater.
+? Name two X-linked forms of chondrodysplasia punctata.
+= ARSL and EBP.
+? What adult disease can PEX7 cause?
+= Refsum disease.
+## W
+- Fast breathing, colour change or fever: chest infection.
+- New weakness, change in bladder or bowel: spinal cord pressure.
+- Seizure over five minutes.
+- White pupil in any infant: urgent eye review.
+## S
+RhizoKids International. Contact. Together for Short Lives. RNIB.
+## R
+- [GeneReviews: PEX7 disease](https://www.ncbi.nlm.nih.gov/books/NBK1270/)
+- [White 2003: natural history](https://doi.org/10.1002/ajmg.a.20009)
+- [Fallatah 2022: Pex7 mouse series](https://doi.org/10.3389/fcell.2022.886316)
+- [Malheiro 2015: plasmalogens](https://doi.org/10.1007/s10545-014-9795-3)
+
+
+@pyruvate-dehydrogenase-deficiency
+## K
+- Pyruvate dehydrogenase (PDH) turns sugar’s end product into fuel. The brain depends on it.
+- Lactate and pyruvate rise together, so the lactate to pyruvate ratio stays normal or low.
+- PDHA1 on the X chromosome causes about 80%. Most variants are new.
+- Girls: brain malformation, often seen before birth. Boys: Leigh syndrome, or lactic acidosis in the first days.
+- Spinal fluid lactate can be high when blood lactate is normal.
+- Treatment: ketogenic diet and a trial of thiamine. Early diagnosis matters.
+- Glucose drips can make lactate worse.
+## B
+Sugar is split to pyruvate. PDH then feeds it into the mitochondria as acetyl-CoA. When PDH is weak, pyruvate becomes lactate and the brain starves, starting in fetal life. Ketones enter by another door, which is why the ketogenic diet can help. A national study in Sweden found 54 people, or 2.4 per 100,000 births (about 1 in 41,000), more than was thought.
+## T
+### The genes
+| Gene | Part | Inheritance |
+| PDHA1 | E1 alpha | X-linked, both sexes |
+| PDHB | E1 beta | Recessive |
+| PDHX | E3 binding | Recessive; slower |
+| DLAT | E2 | Recessive |
+| DLD | E3 | Recessive; also liver, MSUD |
+| PDP1 | Switches it on | Recessive |
+### Girls and boys differ
+| Feature | Girls | Boys |
+| Usual variant | Frameshift, null | Missense |
+| Why | Mixed cells survive | Null is lethal |
+| Picture | Malformed brain | Leigh, ataxia |
+| Survival | 97% in Sweden | Under 60% |
+### Helpers of PDH
+TPK1, SLC19A3 and SLC25A19 supply its thiamine. LIAS and LIPT1 supply lipoic acid. Some are treatable.
+## H
+- Pregnancy: slow growth, large ventricles, small head.
+- Newborn: fast breathing, floppiness, poor feeding, apnoea.
+- Steps lost or wobbliness with fever or after a sugary meal.
+- Seizures, spasms, stroke-like attacks.
+- Numb or weak legs: neuropathy.
+- Alcohol in pregnancy, asked kindly. The faces can look alike.
+- Mother: miscarriages, learning problems, affected brother.
+- Any response to thiamine or low-carbohydrate food.
+## E
+| Look for | How | Suggests |
+| Head | Size and shape | Small, narrow forehead |
+| Face | Long smooth lip, wide nostrils | PDHA1, mostly girls |
+| Breathing | Rate at rest | Acidosis, Leigh |
+| Eyes | Follow, look for ptosis | Leigh, optic atrophy |
+| Tone, reflexes | Trunk, ankles | Floppy, later stiff |
+| Gait | Heel to toe, after exercise | Episodic ataxia |
+| Feet | Ankle jerks, arches | Neuropathy |
+## I
+- Blood lactate and pyruvate, correctly sampled, no tourniquet or crying. Pyruvate needs a special tube.
+- Ratio of lactate to pyruvate: PDH deficiency under about 20; respiratory chain disease over about 25.
+- Plasma amino acids: alanine and proline high. One study suggests ratios to leucine and lysine help.
+- Spinal fluid lactate: raised in all 23 tested in Sweden.
+- MRI: absent or thin corpus callosum, cysts, large ventricles, small brain, or Leigh pattern.
+- Enzyme in skin cells or muscle. In girls it can be normal, because the sample has mostly healthy cells.
+- Urine organic acids; thiamine trial after samples.
+### NHS tests
+- R316: clinical and laboratory features strongly suggest PDH deficiency. It covers PDHA1, PDHB, PDHX, DLAT, DLD, PDP1 and the helper genes.
+- R98 and R63 include the same genes.
+- R14 if acutely ill. R21 (fetal) includes PDHA1, PDHB and PDHX. R57 covers several for dystonia.
+- Mosaic boys exist. Ask about low-level variants if the picture fits.
+## V
+| Picture | Think of |
+| Girl, small head, no corpus callosum, seizures, ratio 14 | PDHA1 |
+| Boy of 2, wobbly with fever, basal ganglia change | PDHA1 or PDHX |
+| Newborn boy, severe lactic acidosis, ratio 12 | PDHA1 |
+| Newborn, lactic acidosis, ratio 45 | Respiratory chain disease |
+| Newborn, high lactate, ammonia and ketones | Pyruvate carboxylase deficiency |
+| Child, sudden coma, basal ganglia swelling, better on biotin | SLC19A3 |
+| Baby, high leucine and lactate, liver failure | DLD |
+## X
+### Sum 1: next child after an affected girl
+PDHA1 variant new, mother’s blood clear. Mosaicism in eggs or sperm remains: quote about 1 to 5%. A US series found under 5%.
+### Sum 2: mother carries it
+Half of children inherit it, whatever the sex. Girls are also affected, so the risk of a child with the condition is close to 1 in 2, not 1 in 4.
+### Sum 3: PDHX
+Recessive: 1 in 4. The gene result therefore changes the answer from under 5% to 25% or 50%.
+### Sum 4: ratio
+Lactate 5.6 mmol/L and pyruvate 0.40 mmol/L: 5.6 ÷ 0.40 = 14. This favours PDH deficiency.
+## D
+- Respiratory chain disease, pyruvate carboxylase deficiency.
+- Biotinidase deficiency and thiamine transport disease.
+- Organic acidaemias, fat oxidation defects.
+- GLUT1 deficiency: also improves on a ketogenic diet, but lactate is low.
+- Fetal alcohol spectrum disorder.
+- Low oxygen, sepsis, heart disease as a cause of high lactate.
+## N
+Newborn lactic acidosis is often fatal. In a US series of 59 patients, 39% had died, most before age four; 56% of males died against 25% of females. Among survivors tested, about 1 in 5 had an IQ of 70 or more. Women who survive often have severe disability. A few people have only episodic ataxia or neuropathy, and work and live independently.
+## M
+- Ketogenic diet, started by a specialist team. In 19 Swedish children it helped seizures, ataxia, sleep, speech and hospital stays. One stopped because of pancreatitis. It does not undo malformation.
+- Thiamine in high dose, as a trial with clear measures.
+- Biotin with thiamine at once if SLC19A3 disease is possible.
+- Acute illness: treat infection, avoid excess glucose, check lactate often, and keep ketosis if on the diet.
+- Dichloroacetate: a phase III crossover trial of 34 children missed its main goal at four months, though longer use looked helpful. It can cause neuropathy. Specialist or trial use only.
+- Seizure care. Avoid valproate with a ketogenic diet unless the specialist agrees.
+- Feeding, posture, vision, breathing in sleep, school support.
+- Palliative care for severe newborn disease.
+## G
+- Find the gene before giving a recurrence risk.
+- “X-linked” may lead families to think that only boys are ill. Explain why girls are affected.
+- A mildly affected mother may only be recognised after her child. Offer her a metabolic review.
+- If alcohol was blamed, say clearly that a gene caused it.
+- Early diet helps most, so test siblings with symptoms quickly.
+## P
+- Large ventricles, absent corpus callosum, small head or cysts in a female fetus: include PDHA1 through R21.
+- Test DNA, not enzyme, on CVS. Enzyme results in female fetuses are unreliable.
+- A variant in a female fetus cannot predict severity well. Combine with MRI.
+- Preimplantation testing is possible for carriers.
+## Q
+? What happens to the lactate to pyruvate ratio?
+= It is normal or low, because both rise.
+? Why are girls with PDHA1 variants affected?
+= Brain cells using the faulty X fail, even if other cells are healthy.
+? What does the ketogenic diet do?
+= It gives the brain fuel that bypasses PDH.
+? Which treatable look-alike must not be missed?
+= SLC19A3 disease, treated with biotin and thiamine.
+? What is the recurrence risk for a new PDHA1 variant?
+= Low, about 1 to 5%, for mosaicism.
+## W
+- Fast breathing or drowsiness: gas and lactate now.
+- Vomiting on a ketogenic diet: low glucose, acidosis or pancreatitis.
+- Sudden loss of skills or eye movement: possible Leigh or thiamine transport disease. Treat first.
+- Apnoea in an infant.
+## S
+The Lily Foundation. Matthew’s Friends (ketogenic diet). Metabolic Support UK.
+## R
+- [Savvidou 2026: Sweden](https://doi.org/10.1212/WNL.0000000000214924)
+- [DeBrosse 2012: 59 patients](https://doi.org/10.1016/j.ymgme.2012.09.001)
+- [Sofou 2017: ketogenic diet](https://doi.org/10.1007/s10545-016-0011-5)
+- [Stacpoole 2026: dichloroacetate trial](https://doi.org/10.1172/jci.insight.200149)
+- [Pavlu-Pereira 2020: Portugal](https://doi.org/10.1186/s13023-020-01586-3)
+
+
+@mitochondrial-dna-depletion-syndromes
+## K
+- Too few copies of mitochondrial DNA (mtDNA), caused by faults in nuclear genes.
+- So inheritance is usually recessive: 1 in 4. It is not passed down the mother’s line.
+- Four patterns: muscle (TK2), liver and brain (DGUOK, MPV17, POLG), brain and muscle (SUCLA2, SUCLG1, RRM2B), and gut and brain (TYMP).
+- Measure copy number in the affected tissue. Blood can be normal.
+- TK2 deficiency now has a treatment that improves survival, so do not miss it.
+- MNGIE (TYMP) is mistaken for anorexia nervosa or Crohn disease. Plasma thymidine gives the answer.
+- Never give valproate if POLG disease is possible.
+## B
+Each cell holds thousands of small mtDNA circles, copied all the time. Copying needs a supply of building blocks and a copying machine. Nuclear genes provide both. When supply or machine fails, the copy number falls, or damaged circles with deletions build up. Babies tend to have depletion, and adults tend to have multiple deletions. The same gene can do either. Each disorder is very rare.
+## T
+### Supply genes
+| Gene | Organ | Clue |
+| TK2 | Muscle | Weak, high CK |
+| DGUOK | Liver, brain | Jaundice, nystagmus |
+| MPV17 | Liver, nerve | Navajo founder |
+| TYMP | Gut, brain | Thin, white matter |
+| RRM2B | Muscle, kidney | Early, severe |
+| SUCLA2, SUCLG1 | Brain, muscle | Mild MMA, deaf |
+### Copying genes
+| Gene | Child | Adult |
+| POLG | Alpers syndrome | Eye muscles, ataxia |
+| TWNK | Liver, ataxia | Eye muscles |
+| TFAM | Newborn liver failure | Not known |
+RRM2B, TWNK and POLG also cause dominant adult disease.
+## H
+- Age when weakness, jaundice or seizures began.
+- Low glucose, bleeding, bruising.
+- Head control, walking, stairs; skills lost.
+- Choking, morning headache, need for breathing support.
+- Weight loss with normal appetite, vomiting, cramps, loud gut noises.
+- Droopy eyelids, double vision, hearing, numb feet.
+- Medicines, especially valproate before liver failure.
+- Related parents; Navajo, Faroese or Spanish origin.
+## E
+| Look for | How | Suggests |
+| Neck flexors | Lift head from pillow | TK2 |
+| Lids and eyes | Look up for a minute, then all ways | TK2 adult, TYMP, POLG |
+| Build | Weight, fat, muscle | MNGIE: very thin |
+| Liver | Jaundice, bruises, fluid | DGUOK, MPV17 |
+| Eyes, flicker | Watch fixation | DGUOK nystagmus |
+| Breathing | Lying flat, count to 30 | Weak diaphragm |
+| Movements | Dystonia, hearing loss | SUCLA2 |
+## I
+- Lactate, CK, glucose, liver and clotting tests, ferritin, amino acids.
+- GDF-15 is often raised in TK2 deficiency.
+- Methylmalonic acid: mildly raised in SUCLA2 and SUCLG1 disease.
+- Plasma thymidine and deoxyuridine: high in MNGIE. The 2019 consensus says urine is unreliable.
+- MRI brain: white matter change in almost all people with MNGIE, even with few brain signs.
+- Nerve studies: slowed in MNGIE.
+- Muscle or liver biopsy: copy number, deletions, stains. Under about 30% of normal for age suggests depletion.
+- Lung function sitting and lying.
+### NHS tests
+- R352: mtDNA maintenance disorder gene panel, for suggestive features or proven depletion or multiple deletions.
+- R301: the depletion test itself, on tissue.
+- R394 for MNGIE: needs raised thymidine and deoxyuridine.
+- R317 for infant liver failure. R315 for POLG. R63 if no single picture fits. R14 if acutely ill.
+- R381 (muscle disease) and R419 (rhabdomyolysis) also include TK2.
+- R300 (mtDNA sequencing) is not the right test for depletion.
+## V
+| Picture | Think of |
+| Boy of 2, was walking, now cannot sit, CK 1,500 | TK2 |
+| Baby of 6 weeks, jaundice, low glucose, nystagmus | DGUOK |
+| Baby, liver failure, later neuropathy | MPV17 |
+| Woman of 19, very thin, vomiting, droopy lids | MNGIE |
+| Toddler, seizures, liver failure after valproate | POLG |
+| Baby, deaf, dystonia, MMA slightly high | SUCLA2 |
+| Man of 50, weak breathing, eye weakness | TK2, adult |
+## X
+### Sum 1: nuclear against mitochondrial
+A child has TK2 deficiency: the next child has a 1 in 4 risk. A child has an mtDNA variant such as m.8993T>G: all children of the mother may inherit it, in varying amounts. The gene decides.
+### Sum 2: an affected adult
+TK2 deficiency affects about 1.6 per million. Square root: 1 in 780. Carriers: about 1 in 390. Child: 1 × 1/390 × 1/2 = 1 in 780.
+### Sum 3: what does treatment add?
+In pooled data for onset by age 12, average survival over 30 years after onset was 29.2 years with treatment and 14.4 without. This compared matched groups, not a randomised trial.
+### Sum 4: dominant adult disease
+A father with a dominant TWNK variant: 1 in 2, for sons and daughters alike.
+## D
+- Spinal muscular atrophy, Pompe disease, muscular dystrophy, congenital myasthenia.
+- Tyrosinaemia type 1, galactosaemia, haemophagocytic disease and infection in infant liver failure.
+- Eating disorder, Crohn or coeliac disease, inflammatory neuropathy for MNGIE.
+- Primary mtDNA disease, such as Pearson or Kearns-Sayre syndrome.
+## N
+TK2: median survival from onset was 2.6 years with onset by 12, and 24 years with later onset, in untreated people. DGUOK with liver and brain disease: about 11% alive at one year. MPV17: most die in infancy, though some live to adulthood. SUCLA2 disease: severe disability, with survival often into the teens or later. MNGIE: average onset at 18 and death at 35 to 37, mostly from gut and liver complications.
+## M
+- TK2: doxecitine with doxribtimine, taken by mouth. It is licensed in the US (November 2025) and EU (March 2026) for onset by age 12. The UK regulator issued an Early Access to Medicines Scheme opinion in July 2026, which can allow use before a full licence. NICE work is in progress with no date, so refer urgently to a specialist centre about access. Diarrhoea is the commonest side effect. Check liver tests.
+- DGUOK: feeding and glucose support. In one review, 12 of 23 children died within two years of liver transplant. It is considered only when the brain is spared. Scan for liver cancer.
+- MNGIE: refer at once. Liver or bone marrow transplant can restore the enzyme. Results are best before severe weight loss, and marrow transplant mortality was 63% in very ill adults. Enzyme in red cells or peritoneal dialysis can bridge.
+- MNGIE: avoid unneeded abdominal surgery. Treat bacterial overgrowth and pain. Get dietetic help early.
+- Avoid valproate, and take care with linezolid and long fasts.
+- Breathing support, cough help, vaccines, hearing aids, seizure plan.
+- Palliative care for severe infant disease.
+## G
+- Autosomal recessive in children, 1 in 4. Say clearly that the mother’s mitochondria are not the cause.
+- Mitochondrial donation is not the right option, because the fault is in the nucleus.
+- Dominant adult forms: 1 in 2, with varied severity.
+- Siblings: offer early testing for TK2 and TYMP, as early treatment may matter.
+- MNGIE: many were told they had an eating disorder. Acknowledge the harm.
+## P
+- CVS testing is reliable when both variants are known, unlike for most mtDNA variants.
+- Preimplantation testing is possible.
+- Newborn at risk: avoid valproate and long fasts; check glucose, lactate and liver tests; get a gene result fast.
+## Q
+? Why is a child with mtDNA depletion not maternally inherited?
+= The faulty gene is in the nucleus.
+? Where should copy number be measured?
+= In affected tissue, such as muscle or liver.
+? What confirms MNGIE biochemically?
+= High plasma thymidine and deoxyuridine, or very low thymidine phosphorylase.
+? Which form has a licensed drug?
+= TK2 deficiency with onset by 12 years (US and EU).
+? Which drug is avoided in possible POLG disease?
+= Valproate.
+## W
+- Weak cough, morning headache or drowsiness: failing breathing.
+- Severe belly pain in MNGIE: possible bowel perforation.
+- Infant with jaundice, low glucose or bleeding: liver team today.
+- Seizures that will not stop: avoid valproate, think of POLG.
+## S
+The Lily Foundation. Muscular Dystrophy UK. Children’s Liver Disease Foundation.
+## R
+- [GeneReviews: mtDNA maintenance defects](https://www.ncbi.nlm.nih.gov/books/NBK487393/)
+- [Hirano 2026: TK2 treatment](https://doi.org/10.1093/braincomms/fcag201)
+- [Domínguez-González 2026: untreated TK2](https://doi.org/10.1093/braincomms/fcag200)
+- [Hirano 2021: MNGIE consensus](https://doi.org/10.1002/jimd.12300)
+- [Keshavan 2024: DGUOK](https://doi.org/10.1016/j.ymgme.2024.108554)
+- [NICE: TK2 project](https://www.nice.org.uk/guidance/indevelopment/gid-hst10063)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
