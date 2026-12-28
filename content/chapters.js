@@ -5859,6 +5859,60 @@ D TP53, RB1, NF1, WT1, DICER1, SMARCB1, RET, CMMRD, Beckwith-Wiedemann, RASopath
 I Paired tumour and blood genome. • R456, R457, R216, R219, R364 or R210 by picture. • R260 before chemotherapy if Fanconi anaemia is possible.
 G Test parents and siblings when it helps now. New dominant variants recur in under 1%.
 W Use skin, not blood, as the normal sample in leukaemia. Test sibling donors for the family variant.
+
+@approach-stroke
+B Most strokes are not single-gene. About 4% of people under 50 with stroke had a proven gene cause in one study.
+H Age, stroke type, migraine with aura, clots, nosebleeds, burning feet, hearing, diabetes, neck injury; dementia and stroke in the family.
+E Dark red skin spots, red spots on lips, lens, uvula, scars, skin pattern, heart.
+D NOTCH3, HTRA1, COL4A1, GLA, MELAS, RNF213, ACTA2, COL3A1, ADA2, sickle cell disease, homocystinuria.
+I R337 for CADASIL by criteria. • R62, R336, R335, R64, R186 or R97 by picture. • Homocysteine, haemoglobin tests, long heart recording.
+G NOTCH3 variants occur in about 1 in 300 people and many stay well. Predictive testing follows the Huntington model.
+W Look for treatable causes. Do not blame factor V Leiden for an artery stroke.
+
+@approach-optic-nerve-loss
+B A pale optic disc is a sign, not a diagnosis. A gene is found in about 1 in 4 people tested.
+H Speed, pain, one eye or both, colour, diabetes, hearing, balance, alcohol, smoking, medicines; men on the mother’s side.
+E Sharpness, colour, fields, disc, pupils, lids, hearing, gait, and the discs of relatives.
+D OPA1, LHON, WFS1, ACO2, AFG3L2, NR2F1, SLC52A2, tumour, optic neuritis, low B12, glaucoma, medicines.
+I MRI first. • R42 for sudden loss in both eyes. • R41 for unexplained loss.
+G LHON passes only from mothers. OPA1 risk is 1 in 2, with wide variation.
+W Exclude pressure on the nerve. With weakness and deafness, give riboflavin at once.
+
+@approach-heart-defect-in-a-child
+B About 8 in 1,000 babies. First ask: heart alone, or something else as well?
+H Diabetes, infections and medicines in pregnancy; feeding, fits, infections, speech; family heart defects and pacemakers.
+E Growth, face, palate, thumbs, eyes, ears, neck, spine; listen to the parents’ hearts.
+D 22q11.2 deletion, trisomy 21, Turner, Noonan, Williams, Alagille, Holt-Oram, CHARGE, Kabuki, heterotaxy.
+I R28 if a chromosome cause is likely. • R137 for complex defects by criteria. • R27 with other anomalies. • None for isolated VSD or ASD.
+G One affected child: 2 to 3% for the next, and more for left-sided defects. Check the parents first.
+W Check calcium. Plan blood products and vaccines in 22q11.2 deletion.
+
+@approach-epilepsy-in-adults
+B Most adult epilepsy is not single-gene. Yield is high with early onset or learning disability, and low otherwise.
+H Age at first fit, fever fits, triggers, development, medicines that made it worse, liver, hearing, movement, pregnancy plans.
+E Skin, head size, eye movement, gait, jerks, retina and face.
+D SCN1A, SLC2A1, POLG, TSC1, TSC2, DEPDC5, LGI1, PCDH19, CSTB, copy number change, mitochondrial disease.
+I MRI, EEG and ECG. • R27 for a suspected single-gene cause. • R28 for a chromosome cause. • R315 for POLG.
+G First-degree relatives have about 4.7% risk by 40. Single-gene risk follows the family pattern.
+W Never give valproate if POLG disease is possible. Do not stop medicine suddenly in pregnancy.
+
+@approach-multiple-sclerosis-in-the-family
+B MS is polygenic, with a key part played by Epstein-Barr virus. There is no clinical gene test.
+H How MS was proved, attacks or slow course, family pattern, sight loss in men, migraine and stroke, stiff legs.
+E Not needed in well relatives. In the affected person, look for signs that do not fit.
+D CADASIL, adrenoleukodystrophy, spastic paraplegia, LHON, leukodystrophy, Fabry, neuromyelitis optica.
+I None for well relatives. • R62, R60, R337, R41 or R42 if the picture is odd.
+G Child of a parent with MS: about 1 in 67. Sibling: about 1 in 37. Identical twin: about 1 in 5.
+W A steady course and symmetrical scan, or a strong family pattern, should make you doubt MS.
+
+@approach-repeated-infections
+B Think SPUR: Severe, Persistent, Unusual, Recurrent. About 1 in 4 people show no infection at first.
+H Each infection and germ, growth, vaccines, cord, eczema, autoimmunity, baby deaths, relatedness, medicines.
+E Growth, tonsils, glands, mouth, skin, eyes, gait, face, heart, chest, teeth and hair.
+D SCID, BTK, CVID, CYBB, WAS, 22q11.2 deletion, STAT3, complement, HLH; cystic fibrosis and HIV.
+I Blood count by age, antibodies, vaccine response, HIV. • R15 through immunology. • R16, R20, R233 or R235 by blood findings.
+G Test siblings early, before live vaccines. X-linked: the mother has a 2 in 3 chance of carrying if the boy is the only case.
+W Few lymphocytes in a baby is SCID until proved otherwise. No live vaccines.
 `.trim().split(/\n(?=@)/).forEach(x => {
   const [id, ...rows] = x.trim().split('\n').filter(Boolean), b = BOOK.find(e => e.id === id.slice(1));
   if (!b) throw Error('No reference entry ' + id);

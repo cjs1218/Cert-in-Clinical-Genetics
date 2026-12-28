@@ -878,6 +878,12 @@ chordoma = a rare tumour of the skull base or spine from leftover early spinal t
 medulloblastoma = a cancer of the cerebellum, mostly in children.
 paired sequencing = reading the DNA of tumour and blood together, to tell inherited from acquired changes.
 PSA = prostate specific antigen, a blood protein that rises with prostate cancer and with harmless enlargement.
+CADASIL = an inherited small vessel disease of the brain caused by NOTCH3 variants.
+retinal ganglion cells = the nerve cells whose long fibres form the optic nerve.
+oligoclonal bands = bands of antibody in the spinal fluid that support a diagnosis of MS.
+SCID = severe combined immunodeficiency: almost no working T cells, and life-threatening infections from early infancy.
+HLH = haemophagocytic lymphohistiocytosis, a dangerous overreaction of the immune system.
+neutrophil burst test = a blood test that shows if neutrophils can make the chemicals that kill germs.
 `.trim().split('\n').map(l => {
   const i = l.indexOf(' = '), forms = l.slice(0, i).split(';').map(s => s.trim()).filter(Boolean);
   if (i < 1) throw Error('Glossary line: ' + l);

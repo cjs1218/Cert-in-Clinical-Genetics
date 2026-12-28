@@ -53714,4 +53714,852 @@ Children’s Cancer and Leukaemia Group. Young Lives vs Cancer. Solving Kids’ 
 - [Byrjalsen 2020: Danish whole genome study](https://doi.org/10.1371/journal.pgen.1009231)
 - [Goudie 2021: the MIPOGG tool](https://doi.org/10.1001/jamaoncol.2021.4536)
 - [Diller 2026: newborn blood spots](https://doi.org/10.1038/s41467-026-76296-8)
+
+@approach-stroke
+## K
+- Most strokes are not single-gene. In people under 50 with stroke, about 4% had a proven gene cause in one study.
+- Clues: young age, no usual risk factors, odd scan pattern, or signs outside the brain.
+- A lack of family history does not exclude a gene: two thirds of those found had none.
+- CADASIL (NOTCH3) is the commonest inherited small vessel disease.
+- Treatable causes come first: Fabry disease, sickle cell disease, homocystinuria, heart rhythm and muscle disease, ADA2 deficiency.
+- NOTCH3 variants of the typical type are found in about 1 in 300 people. Many never have a stroke.
+- Ask what kind of stroke it was. The type chooses the test.
+## B
+About 100,000 people a year in the UK have a stroke, and about 1 in 5 to 1 in 4 are under 65. Most come from high blood pressure, atrial fibrillation, smoking, diabetes and age. Common variants add a little to each. Single-gene causes act by damaging small vessels, weakening large ones, forming clots, or starving cells of energy.
+## T
+### Type of stroke to gene
+| Type | Think of |
+| Small vessel, deep white matter | NOTCH3, HTRA1, COL4A1, COL4A2, GLA, CTSA |
+| Large artery narrowing | RNF213 (moyamoya), ACTA2, NF1, sickle cell disease |
+| Artery tear | COL3A1, FBN1, TGFBR1, TGFBR2, SMAD3 |
+| Clot from heart | Cardiomyopathy and rhythm genes, SMAD4 or ENG (lung vessel shunt) |
+| Clot in vein | Factor V Leiden, prothrombin, antithrombin, protein C, protein S |
+| Bleed, lobar | APP, CCM genes (KRIT1, CCM2, PDCD10) |
+| Bleed, deep, in a baby or adult | COL4A1, COL4A2 |
+| Stroke-like, not in one artery | MELAS (MT-TL1), POLG |
+| Fever, skin rash, small strokes in a child | ADA2 |
+### How NOTCH3 harms
+Typical variants add or remove one cysteine, leaving an odd number. The protein clumps around small vessels. Site matters: changes in the first six repeats (EGFr 1 to 6) act earlier than those further along.
+## H
+- Age, speed of onset, seizure at the start, headache.
+- Migraine with aura from the 20s or 30s: CADASIL.
+- Mood change, slow thinking, unsteady walk.
+- Burning hands and feet, little sweating: Fabry.
+- Nosebleeds: HHT. Clots in the past.
+- Hearing loss, diabetes, short stature: MELAS.
+- Contraceptive pill, drugs, neck injury, recent birth.
+- Family: stroke or dementia under 65, migraine, sudden death, kidney failure.
+## E
+| Look for | Suggests |
+| Small dark red spots, belly and thighs | Fabry |
+| Red spots on lips and fingers | HHT |
+| Tall, lens slipped down | Homocystinuria |
+| Bifid uvula, scars, thin skin | Loeys-Dietz, vascular Ehlers-Danlos |
+| Net-like skin pattern | ADA2, Sneddon syndrome |
+| Early baldness, back pain | HTRA1 (recessive form) |
+| Eye vessel changes, cataract | COL4A1 |
+| Café-au-lait patches | NF1 |
+| Heart rhythm and murmur | Cardiac source |
+## I
+### Scan clues
+- White matter change in the front of the temporal lobes and the outer capsule: CADASIL.
+- Pontine strokes: COL4A1 upstream change (PADMAL).
+- Porencephaly: COL4A1.
+- Puff-of-smoke vessels at the skull base: moyamoya.
+- Several cavernomas: CCM genes.
+### Tests
+| Question | Route |
+| CADASIL picture | R337: stroke under 50, or over 50 with family history of dementia or migraine, and thinking problems or lacunes |
+| Adult white matter disease | R62 (holds NOTCH3, HTRA1 and others) |
+| Several cavernomas, moyamoya | R336 |
+| Fabry | Enzyme in men, then R335; gene test in women |
+| MELAS | R64, or R300 |
+| HHT | R186 |
+| Vein clots, strong family history | R97, by a haematologist |
+| Aorta or artery tears | R125 by criteria |
+| No fit, more than one disorder suspected | R89, after discussion |
+Also check homocysteine, haemoglobin electrophoresis, clotting and long heart rhythm recording.
+## V
+| Picture | Think of |
+| Woman of 42, migraine with aura, small strokes, father with dementia at 60 | CADASIL |
+| Man of 38, stroke, kidney protein, thick heart | Fabry |
+| Girl of 8, strokes, moyamoya | Sickle cell, NF1, trisomy 21, RNF213, ACTA2 |
+| Newborn, porencephaly, mother with small bleeds | COL4A1 |
+| Teenager, stroke-like attack with seizures and vomiting | MELAS |
+| Woman of 30, two artery tears | COL3A1 |
+| Man of 35, several cavernomas | KRIT1 |
+| Toddler, fevers, skin pattern, stroke | ADA2 |
+## X
+### Sum 1: yield
+| Group | Gene found |
+| 305 people under 50 with stroke, France | 3.9% |
+| The 59 of them who were tested | 20% |
+| 50 selected people aged 55 or under | 30% had a matching variant; 12% a strong match |
+### Sum 2: penetrance of NOTCH3
+If 1 in 300 has a typical variant but classic CADASIL affects about 2 to 4 in 100,000, then only about 1 in 100 carriers shows the classic disease. Most have mild or no signs. So a chance finding needs different words from a family diagnosis.
+### Sum 3: family risk
+| Condition | Child’s risk |
+| CADASIL, COL4A1, CCM | 1 in 2 for the variant |
+| Fabry father | All daughters, no sons |
+| MELAS mother | All children, varied level |
+| Common stroke in a parent under 65 | About 2 to 3 times the usual risk |
+### Sum 4: factor V Leiden
+Carried by about 1 in 20 people of European descent. It raises vein clots 3 to 5 times, but adds little to artery stroke. It should not be offered as the cause of an ordinary stroke.
+## D
+- Ordinary small vessel disease from blood pressure.
+- Multiple sclerosis: lesions sit around the ventricles, and spinal cord is often involved.
+- Brain vessel inflammation.
+- Antiphospholipid syndrome.
+- Hole in the heart (PFO) by chance.
+- Migraine, seizure, functional signs.
+## N
+CADASIL: migraine from about 30, strokes from 40 to 60, then slower thinking and walking. A staging system from symptom-free to end stage predicts survival. High blood pressure and smoking speed it up. Moyamoya may progress fast in children.
+## M
+- Acute stroke: call the usual team. A gene diagnosis does not by itself rule out clot treatment. Take expert advice.
+- CADASIL: control blood pressure, stop smoking, and treat mood. Bleeds occur, above all with many microbleeds, so choose blood thinners with care.
+- COL4A1: avoid blood thinners and head injury where possible. Plan birth.
+- Fabry: enzyme or chaperone treatment, and heart and kidney care.
+- Sickle cell: transfusion plan and yearly artery flow scans in children.
+- ADA2: anti-TNF treatment prevents strokes.
+- Moyamoya: surgical bypass in a specialist centre.
+- MELAS: avoid valproate. Arginine is used in some centres.
+## G
+- CADASIL predictive testing follows the Huntington model: two or more visits, a support person, and no testing of children.
+- Explain wide variation: a parent’s course does not predict a child’s.
+- Chance NOTCH3 finding: “This is common. Many people never have problems. Look after your blood pressure.”
+- Driving and work: DVLA rules after stroke.
+- Women with aura: avoid the combined pill.
+## P
+- CADASIL: migraine aura is more common around birth. Most pregnancies go well.
+- COL4A1: fetal bleeds can occur. Offer fetal medicine care and discuss caesarean birth.
+- PGT-M is available for many of these conditions.
+## Q
+? Which scan sign points to CADASIL?
+= White matter change in the front of the temporal lobes and outer capsule.
+? What are the R337 age rules?
+= Stroke under 50, or over 50 with a family history of dementia or migraine, plus another listed sign.
+? Which inherited stroke causes have a treatment?
+= Fabry disease, sickle cell disease, homocystinuria, ADA2 deficiency and HHT, among others.
+? A well man of 60 has a typical NOTCH3 variant found by chance. What do you say?
+= It is found in about 1 in 300 people. Many stay well. Control blood pressure and stop smoking.
+? Why ask about hearing and diabetes?
+= They suggest MELAS.
+## W
+- Sudden weakness, speech loss or face droop: 999.
+- Child with sickle cell disease and new weakness: emergency transfusion.
+- Do not blame factor V Leiden for an artery stroke without more proof.
+## S
+Stroke Association. CADASIL Support UK. MPS Society (Fabry). Cavernoma Alliance UK.
+## R
+- [Mancuso 2020: European consensus on small vessel disease](https://doi.org/10.1111/ene.14183)
+- [Gravesteijn 2025: NOTCH3 staging](https://doi.org/10.1001/jamaneurol.2024.4487)
+- [Mania-Pâris 2026: exome in young stroke](https://doi.org/10.1161/STROKEAHA.125.051020)
+- [Ilinca 2024: genome sequencing in young stroke](https://doi.org/10.1161/STROKEAHA.124.048044)
+
+
+@approach-optic-nerve-loss
+## K
+- A pale optic disc means that nerve fibres have been lost. It is a sign, not a diagnosis.
+- Exclude pressure on the nerve by MRI before blaming a gene.
+- Slow, painless, both eyes, from childhood: think dominant optic atrophy (OPA1).
+- Fast, painless, one eye then the other within weeks, in a young man: Leber disease (LHON).
+- Optic atrophy with diabetes: Wolfram syndrome.
+- R41 covers unexplained optic neuropathy. R42 tests the common LHON variants.
+- A gene is found in about 1 in 4 people tested in large series.
+## B
+Dominant optic atrophy affects about 1 in 25,000 to 35,000 people, and LHON about 1 in 30,000 to 50,000. They are the two commonest inherited optic nerve diseases. Both harm the retinal ganglion cells that carry central vision, which need a great deal of energy.
+## T
+### One theme: mitochondria
+| Gene | Condition | Inheritance |
+| OPA1 | Dominant optic atrophy; one in five with deafness, muscle or nerve signs | Dominant |
+| OPA1, two copies | Behr syndrome: early, with ataxia | Recessive |
+| MT-ND4, MT-ND1, MT-ND6 | LHON | Mother’s line |
+| DNAJC30 | LHON picture | Recessive |
+| WFS1 | Wolfram syndrome; or dominant with deafness | Recessive or dominant |
+| ACO2, AFG3L2, SPG7, MFN2 | Optic atrophy with or without ataxia, spasticity or neuropathy | Varied |
+| TMEM126A, OPA3 | Early optic atrophy | Recessive or dominant |
+| NR2F1 | Optic nerve loss with delay | Dominant, often new |
+| SLC52A2 | With deafness and weakness; treatable with riboflavin | Recessive |
+OPA1 fuses mitochondria and holds their inner folds together. Most variants leave half the protein. Missense changes in the GTPase part can block the good copy too, and bring wider disease.
+## H
+- Speed: days, weeks or years?
+- Pain on eye movement: optic neuritis, not a gene.
+- One eye or both? Colour trouble at school?
+- Family: men on the mother’s side, or several generations.
+- Diabetes, thirst, deafness.
+- Balance, stiffness, weakness, numb feet.
+- Alcohol, smoking, diet, weight-loss surgery.
+- Ethambutol, amiodarone, linezolid, methanol.
+- Prematurity, shunt, head injury.
+## E
+| Look for | How | Suggests |
+| Sharpness | Chart, each eye | Often 6/18 to 6/60 in OPA1 |
+| Colour | Ishihara plates | Blue-yellow loss in OPA1 |
+| Field | Red pin or machine | Central loss; outer-half loss means pressure |
+| Disc | Pale wedge on the ear side | OPA1 |
+| Disc, early | Swollen look, twisted vessels | LHON |
+| Pupils | Reactions often kept | LHON and OPA1 |
+| Eye movement, lids | Droop | Mitochondrial disease |
+| Hearing, gait, reflexes | Test | Syndromic form |
+| Relatives | Look at discs | Mild cases |
+## I
+### First
+- MRI of brain and orbits with contrast.
+- OCT scan of nerve fibres.
+- B12, folate, copper, syphilis, ACE, antibodies to AQP4 and MOG if sudden.
+- Glucose and HbA1c.
+### Then
+| Picture | Test |
+| Sudden, both eyes within months | R42 |
+| Slow, or unexplained | R41: panel of 44 genes and three LHON variants |
+| With diabetes under 16 or so | WFS1, on R41 and diabetes panels |
+| With ataxia or spasticity | R54 or R60, with R41 genes checked |
+| With delay | R27 |
+A normal three-variant test does not exclude rarer mitochondrial variants. Ask for the whole mitochondrial genome if the picture fits. DNAJC30 is on the R41 panel.
+## V
+| Picture | Think of |
+| Boy of 7 fails school eye test, father wears magnifiers | OPA1 |
+| Man of 22, one eye then the other in 6 weeks | LHON |
+| Girl of 9 with diabetes, pale discs | Wolfram |
+| Adult with optic atrophy, deafness, droopy lids | OPA1 “plus” |
+| Child with delay, squint, small pale discs | NR2F1 |
+| Child, deafness, weak arms, breathing trouble | Riboflavin transporter disease |
+| Man on TB treatment | Ethambutol |
+| One pale disc, slow loss, 50 | Tumour until proved otherwise |
+## X
+### Sum 1: yield
+In 780 people tested in one German laboratory over 18 years, a gene was found in 27%. OPA1 was the commonest.
+### Sum 2: OPA1 in the family
+Child: 1 in 2 to inherit. About 80 to 90% of carriers have signs, but many are mild. Risk of any signs: 0.5 × 0.85 = about 43%. Risk of poor sight is lower.
+### Sum 3: LHON
+All children of a carrier mother inherit the variant. No child of an affected father does. Sight loss: up to about 1 in 5 to 1 in 2 of men in studied families, and about 1 in 10 of women. Population studies show much lower risk.
+### Sum 4: Wolfram
+Parents of an affected child: 1 in 4 for the next. A healthy sibling has a 2 in 3 chance of carrying one variant.
+### Sum 5: is it OPA1 or LHON?
+| Point | OPA1 | LHON |
+| Onset | Before 10, slow | 15 to 35, over weeks |
+| Sex | Equal | Mostly men |
+| Recovery | No | Sometimes, by variant |
+| Father to son | Yes | Never |
+## D
+- Pressure: meningioma, pituitary tumour, glioma, raised brain pressure.
+- Optic neuritis in multiple sclerosis or MOG disease.
+- Poor blood supply to the nerve.
+- Glaucoma with normal pressure: can look like OPA1.
+- Lack of B12, or tobacco and alcohol damage.
+- Retinal disease with a pale disc: check the retina and an electrical test.
+- NF1 optic glioma.
+## N
+OPA1: slow loss, with about half stable for many years. Few become fully blind. LHON: quick loss to counting fingers, with some recovery in a minority, most of all with m.14484T>C. Wolfram syndrome: diabetes at about 6, sight loss at about 11, then deafness and brainstem problems.
+## M
+- Low vision clinic, school support, and registration as sight impaired.
+- Stop smoking and heavy drinking. Avoid ethambutol, and use other drugs with care.
+- LHON: idebenone is approved by NICE for visual impairment from age 12. Start soon. See the <a href="#ref-leber-hereditary-optic-neuropathy">LHON chapter</a> for gene therapy.
+- OPA1: no proven treatment. A first trial of an injection that raises OPA1 protein (STK-002) began in 2026, with UK sites.
+- Riboflavin transporter disease: high-dose riboflavin at once, before the gene result.
+- OPA1 “plus”: hearing test, nerve and muscle review.
+- Wolfram syndrome: refer to the national service.
+## G
+- “Your optic nerve is like a cable with fewer working wires.”
+- OPA1: test children when it helps school support. Eye checks may come first.
+- LHON: test the mother’s line. Tell carriers about smoking and alcohol. Avoid testing well children without thought.
+- Never tell an affected man that his children are at risk of LHON.
+- Driving: DVLA must be told if the standard is not met.
+## P
+- OPA1: PGT-M is possible, though many choose not to.
+- LHON: egg donation, or mitochondrial donation with HFEA approval in selected cases.
+- Wolfram: prenatal tests when both variants are known.
+## Q
+? Which colour loss is typical of OPA1?
+= Blue-yellow.
+? What must come before a gene test for optic atrophy?
+= MRI, to exclude pressure on the nerve.
+? Which recessive gene can mimic LHON?
+= DNAJC30.
+? Optic atrophy and diabetes in a child suggests what?
+= Wolfram syndrome.
+? Which form responds to a vitamin?
+= Riboflavin transporter disease (SLC52A2 or SLC52A3).
+## W
+- Loss of sight over hours or days: same-day eye assessment.
+- One-sided pale disc: scan soon.
+- Child with new weakness, deafness and optic atrophy: give riboflavin and seek urgent advice.
+## S
+LHON Society. RNIB. Wolfram Syndrome UK. Royal Society for Blind Children.
+## R
+- [Kiel 2024: 18 years of eye gene testing](https://doi.org/10.1038/s41598-024-77014-4)
+- [Cohn 2007: how often OPA1 shows](https://doi.org/10.1016/j.ajo.2006.12.038)
+- [Lenaers 2021: dominant optic atrophy](https://doi.org/10.1016/j.preteyeres.2020.100935)
+- [Yu-Wai-Man 2024: idebenone in LHON](https://doi.org/10.1016/j.xcrm.2024.101437)
+- [NICE TA1093: idebenone](https://www.nice.org.uk/guidance/ta1093)
+
+
+@approach-heart-defect-in-a-child
+## K
+- About 8 in 1,000 babies have a heart defect. Most are isolated and not caused by one gene.
+- First question: is the heart alone, or is there anything else? Look at growth, face, limbs, palate, kidneys and learning.
+- 22q11.2 deletion causes many defects of the outflow tract. Check calcium.
+- Certain defects point to certain conditions. Learn the pairs.
+- R137 is an array for complex defects in babies facing surgery, or for tetralogy-type defects with cleft palate or low calcium.
+- Isolated defects do not qualify for R27, even if a relative has one.
+- Genes were found in 1 in 10 of 11,555 people in the largest study, and clinicians had often missed the syndrome.
+## B
+The heart forms between weeks 3 and 8. Cells from three sources must meet, twist and divide it into four chambers. So one late or misplaced step can cause many shapes of defect. Known causes: chromosome change (about 1 in 10 babies), copy number change, single genes, diabetes, rubella, alcohol, and medicines such as lithium or valproate.
+## T
+### Defect to condition
+| Defect | Think of |
+| AV septal defect | Trisomy 21 (half of cases); CHARGE, Noonan |
+| Interrupted arch type B, truncus, tetralogy | 22q11.2 deletion |
+| Narrowing above the aortic valve | Williams (ELN) |
+| Pulmonary valve stenosis | Noonan, Alagille |
+| Thick heart in a baby | RASopathy, Pompe, diabetes in mother |
+| Coarctation, two-leaflet aortic valve | 45,X; Kabuki |
+| ASD with heart block | NKX2-5 |
+| ASD with thumb defect | TBX5 (Holt-Oram) |
+| Branch pulmonary narrowing | JAG1, Williams, rubella |
+| Heterotaxy | ZIC3, ciliopathy genes |
+| Duct that stays open, curved fingers | TFAP2B (Char syndrome) |
+| Ebstein anomaly | MYH7, 1p36 deletion |
+### Three gene groups
+- Switches: GATA4, NKX2-5, TBX5, TBX1.
+- Signals: NOTCH1, JAG1, the RAS pathway.
+- DNA packing: CHD7, KMT2D, CHD4. These also affect the brain, which explains learning difficulty.
+## H
+- Mother: diabetes, PKU, lupus, fever, rubella, alcohol, medicines. IVF or twins?
+- Scan and NIPT results.
+- Feeding, growth, breathlessness, blue spells.
+- Fits or tremor in the newborn: low calcium.
+- Infections, late speech, nasal voice.
+- Family: heart defects, sudden death, pacemakers, learning difficulty, clefts, miscarriages.
+- Related parents.
+## E
+| Look for | Suggests |
+| Small mouth, long fingers, nasal speech | 22q11.2 deletion |
+| Wide-set eyes, low ears, short stature | Noonan |
+| Thumbs and forearm | Holt-Oram, Fanconi, VACTERL |
+| Friendly, full lips, small teeth | Williams |
+| Broad forehead, pointed chin, jaundice | Alagille |
+| Coloboma, ear shape, small genitals | CHARGE |
+| Long eye openings, fetal finger pads | Kabuki |
+| Puffy feet, webbed neck | Turner |
+| Organs on the wrong side | Heterotaxy, ciliary disease |
+| Parents | Same signs, murmur, pacemaker |
+Listen to both parents’ hearts, and ask for an echocardiogram if there is left-sided disease in the child.
+## I
+| Situation | Test |
+| Trisomy likely | Rapid aneuploidy test and karyotype |
+| 22q11.2 or Williams likely | R28 |
+| Complex defect, baby before surgery, signs may not show yet | R137, with genetics approval |
+| Tetralogy, interrupted arch, truncus or complex, with cleft palate or low calcium | R137 |
+| Defect with other anomalies or delay | R27 |
+| Very sick baby, single-gene cause likely | R14 |
+| Noonan-like | RASopathy genes, through R27 |
+| Isolated VSD or ASD | None |
+Also: calcium, lymphocyte count, kidney scan, spine X-ray, eye and hearing tests.
+## V
+| Picture | Think of |
+| Newborn, interrupted arch, fits | 22q11.2 deletion |
+| Boy, pulmonary stenosis, undescended testes | Noonan |
+| Girl, coarctation, small | Turner |
+| ASD, mother with a pacemaker | NKX2-5 or TBX5 |
+| Pulmonary narrowing, butterfly spine | JAG1 |
+| Father with two-leaflet valve, baby with small left heart | NOTCH1 or shared polygenic risk |
+| Tetralogy, no other signs, delay at 3 | Test again: array, then R27 |
+| Baby with thick heart and floppy | Pompe |
+## X
+### Sum 1: chance of another affected child
+| Affected | Risk |
+| One child | 2 to 3% |
+| Left-sided defect in one child | Up to about 8% |
+| Two children | About 10% |
+| Mother | About 5 to 6% |
+| Father | About 2 to 3% |
+| Single-gene cause | 50% or 25% |
+Average chance for anyone: 0.8%. Check parents first, as a hidden defect changes the figure.
+### Sum 2: 22q11.2
+A child has it. In about 9 of 10, it is new. If a parent carries it, the next child has a 1 in 2 chance. Test both parents, even if well.
+### Sum 3: prior and test
+Tetralogy, no other signs. Chance of 22q11.2 deletion is about 10 to 15%. A normal array brings the chance of that deletion close to zero. It does not exclude a single-gene cause.
+### Sum 4: big data
+In 11,555 people, 60 genes explained 10.1%. New and inherited variants shared this equally. Inherited variants often came from a well parent.
+## D
+- Chance: most defects.
+- Effects of diabetes or medicines.
+- Normal findings in newborns: small duct, open foramen.
+- Disease of heart muscle, not shape.
+- Damage from virus infection.
+## N
+Over 9 in 10 children with a heart defect now reach adult life. Learning and attention problems are common after complex defects, even with normal genes. A gene with effects on the brain raises that risk. Late problems include rhythm disturbance, valve wear and heart failure.
+## M
+- 22q11.2: calcium before surgery, irradiated or suitable blood until T cells are checked, and avoid live vaccines until cleared.
+- Noonan: clotting test before surgery.
+- Williams: high risk under anaesthetic. Plan with experts.
+- Alagille: liver check. Turner: aorta follow-up for life.
+- TBX5 and NKX2-5: yearly ECG for heart block.
+- Developmental follow-up for all complex defects.
+- Dental care, and antibiotic cover by NICE advice for those at risk.
+## G
+- “Nothing that you did in a normal day caused this.”
+- Give a figure from family, defect type and parental scans, and not only “2 to 3%”.
+- Explain why no test is offered for an isolated hole. Offer to look again if learning or growth raises concern.
+- Adults born with heart defects are often never seen by genetics. Offer review before they have children.
+## P
+- Folic acid. Good diabetes control before pregnancy.
+- Fetal heart scan at 18 to 22 weeks if a parent or earlier child is affected.
+- Women with complex defects: joint heart and obstetric clinic before pregnancy.
+- Known variant or deletion: CVS, amniocentesis or PGT.
+## Q
+? Which arch defect most strongly suggests 22q11.2 deletion?
+= Interrupted aortic arch type B.
+? Does an isolated VSD qualify for R27 if the father had one?
+= No. Isolated defects are excluded, even in families.
+? ASD with a short thumb: which gene?
+= TBX5, Holt-Oram syndrome.
+? Which test is planned before surgery in 22q11.2 deletion?
+= Calcium, and T cells or suitable blood products.
+? Why scan the parents?
+= A mild left-sided defect may be silent, and changes the risk for the next child.
+## W
+- Blue or grey baby, or poor pulses in the legs: emergency. Prostaglandin may be needed.
+- Fits after heart surgery: check calcium.
+- Faint on exercise in a child with a repaired heart: urgent review.
+## S
+Children’s Heart Federation. Little Hearts Matter. Max Appeal (22q11.2). Somerville Foundation.
+## R
+- [Sierant 2025: 11,555 people, 60 genes](https://doi.org/10.1073/pnas.2420343122)
+- [Pierpont 2018: US heart association statement](https://doi.org/10.1161/CIR.0000000000000606)
+- [Øyen 2009: heart defects in families](https://doi.org/10.1161/CIRCULATIONAHA.109.857987)
+
+@approach-epilepsy-in-adults
+## K
+- Most adult epilepsy is not single-gene. Test the right people.
+- Best clues: onset before 2 or 3, learning disability, autism, unusual features, or several organs affected.
+- The separate NHS epilepsy code has been retired. Use R27, for adults as well.
+- NICE: consider genome sequencing for onset before 2, a typical syndrome, or extra features.
+- Yield is about 1 in 4 to 1 in 3 in selected adults, but under 1 in 20 in those before surgery with normal learning.
+- Some results change treatment: SCN1A, SLC2A1, POLG, TSC1, TSC2.
+- Adults with lifelong epilepsy and learning disability were often never tested. Look again.
+## B
+About 1 in 100 people in the UK have epilepsy. Causes include stroke, injury, tumour, infection, brain malformation, common variants and single genes. Common generalised epilepsy starting in the teens is mostly polygenic. Rare severe epilepsy starting in infancy is mostly single-gene. Many children with these are now adults.
+## T
+### Genes that still matter in adults
+| Gene | Clue | Treatment effect |
+| SCN1A | Dravet; fever fits as a baby | Avoid carbamazepine, lamotrigine, phenytoin |
+| SLC2A1 | Fits before food, movement attacks | Ketogenic diet |
+| POLG | Status, liver, eye muscles | Never valproate |
+| MT-TK, MT-TL1 | Muscle jerks, deafness, strokes | Avoid valproate; heart checks |
+| TSC1, TSC2 | Skin, kidneys | Everolimus, vigabatrin |
+| DEPDC5, NPRL2, NPRL3 | Focal fits in families, varied site | Surgery still possible |
+| LGI1 | Fits with sounds, set off by voices | Often easy to treat |
+| CHRNA4, KCNT1 | Clusters in sleep | Severe if KCNT1 |
+| PCDH19 | Girls, clusters with fever | Steroids tried |
+| CSTB | Teen onset, jerks, slow decline | Avoid phenytoin |
+| 15q13.3, 16p13.11, 15q11.2 | Risk copy changes | Not full causes |
+### Copy number change
+Deletions and duplications explain about 5 to 10% of epilepsy with learning disability. Some only raise risk, and are found in well relatives.
+## H
+- Age at first fit, including fever fits. Ask the parents.
+- Types: jerks, blank spells, stiffening, sleep attacks. A phone video helps.
+- Triggers: fasting, exercise, light, sounds, alcohol, missed sleep.
+- Development, school, regression, autism.
+- What medicines made it worse?
+- Movement disorder, unsteadiness, migraine.
+- Liver, heart, kidney, hearing, sight.
+- Family: fits, learning disability, sudden death.
+- Pregnancy plans. Valproate or topiramate now?
+## E
+| Look for | Suggests |
+| Pale patches, facial bumps, nail lumps | Tuberous sclerosis |
+| Head size | Microcephaly or megalencephaly genes |
+| Droopy lids, weak eye movement | Mitochondrial |
+| Unsteady, happy, few words | Angelman |
+| Crouching walk | Dravet in adults |
+| Jerks on touch | Progressive myoclonus epilepsy |
+| Retina | Batten disease |
+| Unusual face, scars, scoliosis | Chromosome or single gene |
+| Birthmark on the forehead | Sturge-Weber (mosaic GNAQ) |
+## I
+### Before genes
+- MRI by an epilepsy protocol, and EEG.
+- ECG: faints from long QT can look like fits.
+- Autoantibodies if onset is quick, with memory or mood change.
+### Who to test
+| NICE NG217 | Test |
+| Unknown cause and onset before 2 | Consider genome sequencing |
+| Typical genetic syndrome, such as Dravet | Consider genome sequencing |
+| Learning disability, autism, brain malformation, or unexplained decline | Consider genome sequencing |
+| Onset at 2 to 3 | Consider, after specialist team review |
+### NHS route
+- R27: unexplained epilepsy with suspected single-gene cause, including onset under 2, or features of a specific genetic epilepsy.
+- R28 if a chromosome condition is likely.
+- R315 for POLG disease, before valproate if the picture fits.
+- R300 or R350 for mitochondrial disease.
+- Adult-onset epilepsy with normal learning and no other signs: no gene test.
+## V
+| Picture | Think of |
+| Man of 30, severe learning disability, fever fits at 6 months | SCN1A |
+| Woman of 25, fits and jerks before breakfast | SLC2A1 |
+| Teenager, jerks, falling grades | CSTB, EPM2A, NHLRC1 |
+| Brothers with sleep fits, father too | DEPDC5, CHRNA4 |
+| Woman of 22, status, abnormal liver tests | POLG |
+| Fits with buzzing sounds, aunt the same | LGI1 |
+| Epilepsy and kidney cysts | TSC2, or TSC2 with PKD1 |
+| Learning disability, psychosis, fits | 22q11.2, 15q13.3 |
+## X
+### Sum 1: how often is a cause found?
+| Group | Yield |
+| 200 adults, most with learning disability | 23% |
+| 106 adults, genetic cause suspected | 30% |
+| 508 adults, US centre | About a third |
+| 164 adults, general clinic | 4% |
+| 115 adults before surgery | 3.5% |
+Most of the gap comes from who was tested, not from the method. In the surgery group, three of the four people with a result had no clue that would have led to a test.
+### Sum 2: does it change care?
+In the Danish study, 11 of 46 people with a result had a gene-led change of treatment, and 10 improved.
+### Sum 3: risk to relatives
+| Relative of a person with epilepsy | Chance by 40 |
+| Average person | About 1 to 2% |
+| Any first-degree relative | 4.7% (about 3 times) |
+| Of someone with generalised epilepsy | About 6 times the average |
+| Single-gene dominant | Up to 50%, by penetrance |
+### Sum 4: DEPDC5
+Child: 1 in 2 to inherit. Penetrance is about 60%. Chance of epilepsy: 0.5 × 0.6 = 30%.
+## D
+- Faints and heart rhythm disease.
+- Non-epileptic attacks: common, and can occur along with epilepsy.
+- Migraine, sleep disorders, panic.
+- Autoimmune encephalitis.
+- Alcohol withdrawal, low sugar, low calcium or sodium.
+- Scar on the temporal lobe after long fever fits.
+## N
+Two thirds become free of fits on medicine. Sudden death in epilepsy (SUDEP) affects about 1 in 1,000 adults a year, and more in those with night-time major fits. Risk is raised in Dravet syndrome and with some genes. In adults with Dravet, fits ease but walking and thinking may worsen.
+## M
+- Review old medicines once the gene is known. Change slowly, with the epilepsy team.
+- SCN1A loss of function: stop sodium channel blockers if they are still in use.
+- Valproate: under UK rules, two specialists must agree to start it in anyone under 55. Check the current MHRA advice.
+- Topiramate: a pregnancy prevention programme applies.
+- Discuss SUDEP openly, night monitoring and rescue medicine.
+- Surgery is not ruled out by a gene result.
+- Learning disability team, bone health, dental care and carers’ support.
+- Driving: DVLA rules.
+## G
+- Adults who lack capacity: hold a best interests discussion with family and carers.
+- Explain why test now: treatment, end of a long search, and answers for brothers and sisters.
+- A risk copy number change is not the whole answer. Say so in the letter.
+- New variant: sibling risk is low. Dominant with mild parent: 1 in 2.
+- For most people with epilepsy: “9 out of 10 or more of your children will not have it.”
+## P
+- Folic acid 5 mg before conception.
+- Lamotrigine and levetiracetam are the safest medicines in pregnancy by UK review. Valproate harms about 4 in 10 children’s learning, and causes defects in about 1 in 10.
+- Do not stop medicine suddenly.
+- PGT-M or prenatal testing for severe single-gene epilepsy.
+## Q
+? Which NHS code now covers genetic epilepsy?
+= R27. The older separate epilepsy code has been retired.
+? Which three medicines may worsen Dravet syndrome?
+= Carbamazepine, lamotrigine and phenytoin.
+? Why check for POLG before valproate?
+= Valproate can cause fatal liver failure.
+? Adult onset at 40, normal learning and MRI. Gene test?
+= No, unless other features appear.
+? What does a gene result change in GLUT1 deficiency?
+= It leads to a ketogenic diet.
+## W
+- A fit over 5 minutes, or repeated without recovery: 999.
+- New fits with fever, confusion or memory loss: urgent, think encephalitis.
+- Woman on valproate who may be pregnant: urgent specialist call. Do not stop alone.
+## S
+Epilepsy Action. Epilepsy Society. SUDEP Action. Dravet Syndrome UK.
+## R
+- [NICE NG217: diagnosis and genetic testing](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy)
+- [Krenn 2025: exome in 106 adults](https://doi.org/10.1212/NXG.0000000000200260)
+- [Johannesen 2020: results that change treatment](https://doi.org/10.1111/epi.16533)
+- [Jünemann 2026: testing before surgery](https://doi.org/10.1002/epi.70291)
+- [Peljto 2014: risk to relatives](https://doi.org/10.1093/brain/awt368)
+
+
+@approach-multiple-sclerosis-in-the-family
+## K
+- MS is not passed on as a single gene. There is no clinical genetic test for it.
+- A child of someone with MS has about a 1 in 67 chance. The usual UK chance is about 1 in 300.
+- An identical twin has about a 1 in 5 chance. So most of the risk is not in the genes alone.
+- HLA-DRB1*15:01 is the strongest known gene effect, at about 3 times the risk.
+- Epstein-Barr virus infection is almost always needed: risk rose 32-fold after it.
+- Genetics clinic’s job: explain risk, and spot the rare look-alikes that are single-gene.
+- Consider a white matter gene disorder if the course is steady from the start, scans are symmetrical, or the family pattern is strong.
+## B
+About 1 in 400 people in the UK live with MS. It is more common in women (3 to 1), in white Europeans, and further from the equator. The immune system attacks myelin in the brain, optic nerve and cord. Over 200 common variants each add a tiny risk. Most lie near immune genes.
+## T
+### What makes up the risk
+| Factor | Effect |
+| HLA-DRB1*15:01 | About 3 times |
+| HLA-A*02 | Lowers risk |
+| Over 200 other variants | 1.05 to 1.3 times each |
+| Epstein-Barr virus, glandular fever | Large; near essential |
+| Low vitamin D or sunlight | Modest |
+| Smoking | About 1.5 times |
+| Teenage obesity | About 2 times |
+### Heritability
+About 64% in a Swedish study of twins and siblings, with a wide range (36 to 76%). This is the share of variation in a population. It is not a person’s chance.
+### Genes for severity
+Different variants seem to affect speed of decline. They act more in brain cells than in immune cells. This is research only.
+## H
+- Who has MS, and how was it proved? MRI, spinal fluid, neurologist?
+- Course: attacks and recovery, or slow from the start?
+- More than two affected, or in a clear dominant or mother’s line pattern?
+- Related parents.
+- Sight loss, and in whom? Men with fast loss in both eyes: LHON.
+- Early dementia, migraine, stroke: CADASIL.
+- Stiff legs in several generations: spastic paraplegia.
+- Adrenal disease, boys with regression: adrenoleukodystrophy.
+- Smoking, weight, vitamin D.
+- What is the question? Often it is about children, not tests.
+## E
+Usually none is needed for a well relative. In the affected person, look for signs that do not fit.
+| Look for | Suggests |
+| Pure stiff legs, no attacks | Spastic paraplegia |
+| Dark skin creases, thin hair | Adrenoleukodystrophy |
+| Tendon lumps, early cataract | CTX |
+| Muscle wasting, high arches | Neuropathy |
+| Palate jerks, unsteady, jerky eyes | Alexander disease |
+| Pale discs, no attacks | LHON, OPA1 |
+| Small red spots, burning feet | Fabry |
+## I
+### Well relative
+- No gene test, no MRI, and no blood test is advised.
+- Private polygenic scores: do not change care.
+### Affected person with an odd picture
+| Clue | Test |
+| Symmetrical white matter disease, adult | R62 |
+| Slow spastic legs, normal spinal fluid | R60; very long chain fatty acids |
+| Migraine, strokes, temporal pole change | R337 |
+| Optic loss only | R41 or R42 |
+| Unsteady, slow | R54 |
+| Burning pain, kidney disease | Fabry enzyme, R335 |
+### Scan clues for MS
+Oval lesions around the ventricles, near the cortex, in the brainstem and in the cord. Lesions of different ages. A small vein in the centre. Bands in the spinal fluid only.
+## V
+| Picture | Think of |
+| Woman of 30, blurred eye, later numb legs, both recover | MS |
+| Man of 45, stiff legs for 10 years, mother with mild signs | Adrenoleukodystrophy |
+| Woman of 45, migraine, memory loss, father with stroke | CADASIL |
+| Man of 24, both eyes lost in 2 months | LHON |
+| Woman with LHON variant and MS-like lesions | Harding disease |
+| Adult of 40, personality change, bright frontal white matter | CSF1R |
+| Three generations with stiff legs | SPAST |
+## X
+### Sum 1: lifetime risk in the UK
+| Relation to the person with MS | Chance |
+| None | About 1 in 330 |
+| Child of a parent with MS | About 1 in 67 (1.5%) |
+| Brother or sister | About 1 in 37 (2.7%) |
+| Non-identical twin | About 1 in 22 (4.6%) |
+| Identical twin | About 1 in 5 (18%) |
+| Both parents | Higher; small studies give 1 in 10 to 1 in 3 |
+### Sum 2: saying it the other way
+98 or 99 in 100 children of a parent with MS will not get it.
+### Sum 3: relative and actual risk
+An older pooled study gave 17 times the risk for a sibling. “Seven times the risk” sounds large. A Swedish registry of 28,396 people gave this figure (6.4 to 7.9). Starting at about 0.3%, seven times is about 2%.
+### Sum 4: why HLA testing does not help
+Suppose DRB1*15:01 is carried by 25% of people, and by 50% of those with MS. If 0.3% get MS, the chance in a carrier is (0.003 × 0.5) ÷ 0.25 = 0.6%. So 994 of 1,000 carriers never have MS.
+### Sum 5: virus
+Almost all adults (over 9 in 10) have had Epstein-Barr virus, and most never have MS. The virus seems to be needed, but is not enough.
+## D
+- Other immune disease: neuromyelitis optica, MOG disease, lupus, sarcoid.
+- Small vessel disease and migraine spots.
+- B12 or copper lack.
+- Leukodystrophy, mitochondrial disease, CADASIL.
+- Hereditary spastic paraplegia.
+- Functional symptoms.
+## N
+Most have attacks at first, with onset at 20 to 40. Newer drugs reduce attacks and slow disability. Life expectancy is a few years shorter than average, and the gap is closing. Family history does not predict how severe it will be.
+## M
+### For the relative
+- Do not smoke. Keep a healthy weight, most of all as a teenager.
+- Vitamin D 10 micrograms a day in winter, as for all in the UK. Higher doses have not been shown to prevent MS.
+- Know the warning signs: loss of sight with pain, numbness or weakness for over 24 hours.
+### For the person with MS
+- Early referral for treatment.
+- If the diagnosis is in doubt after years, ask for a scan review.
+### Research
+Vaccines against Epstein-Barr virus are in trials. No prevention is available yet.
+## G
+- Ask what they have been told. Many think the chance is 1 in 2 or 1 in 10.
+- Draw 100 people, and colour one or two.
+- “It runs in families a little. It is not passed down like eye colour.”
+- Guilt is common in parents. Say that nothing they did caused it.
+- No special checks for children. A normal childhood is the aim.
+- If the family has a true single-gene disorder, start again with new risk figures.
+## P
+- MS does not lower fertility much. Attacks fall in pregnancy, and rise for some months after birth.
+- Some medicines must stop before conception, and others may continue. Plan ahead with the MS team.
+- No prenatal test or embryo test exists for MS.
+- Breastfeeding is encouraged. Some medicines allow it.
+## Q
+? What is the chance that a child of a parent with MS gets it?
+= About 1 in 67, or 1.5%.
+? What does an identical twin risk of 18% show?
+= Genes matter, but most of the outcome depends on other things.
+? Which virus is strongly linked to MS?
+= Epstein-Barr virus.
+? Should you offer HLA typing to a well relative?
+= No. It would not give a useful answer.
+? Which family pattern makes you doubt MS?
+= A dominant line of stiff legs, or men affected through the mother’s line.
+## W
+- Painful loss of sight, or new weakness: urgent neurology or eye review.
+- Man with “MS” and dark skin or low blood pressure: check adrenal function now.
+- Stopping some MS drugs suddenly can cause severe attacks.
+## S
+MS Society. MS Trust. Shift.ms.
+## R
+- [O’Gorman 2013: pooled risks to relatives](https://doi.org/10.1159/000341902)
+- [Westerlind 2014: Swedish registry](https://doi.org/10.1093/brain/awt356)
+- [Bjornevik 2022: Epstein-Barr virus](https://doi.org/10.1126/science.abj8222)
+- [MS genetics consortium 2019: genomic map](https://doi.org/10.1126/science.aav7188)
+- [MS Society: genes and MS](https://www.mssociety.org.uk/about-ms/what-ms/genes-and-ms)
+
+
+@approach-repeated-infections
+## K
+- Young children have 6 to 10 colds a year. This is normal if they grow well and recover fully.
+- Worry about infections that are Severe, Persistent, Unusual or Recurrent (SPUR), or run in the Family.
+- Not only infection: autoimmunity, big glands, gut disease, eczema or cancer may be the first sign. About 1 in 4 people have no infection at the start.
+- A baby with few lymphocytes has SCID until proved otherwise.
+- The type of germ points to the broken part of the immune system.
+- R15 is requested on an immunologist’s diagnosis. It is a whole genome test.
+- Over 550 disorders are known. Many now have aimed treatment.
+## B
+Together, immune disorders affect about 1 in 1,000 to 1 in 5,000 people, more where parents are related. Most serious forms show in childhood, but antibody lack often begins at 20 to 40. Average delay to diagnosis is years. Commoner reasons for many infections are nursery, smoke, allergy, adenoids, reflux, cystic fibrosis and medicines that lower immunity.
+## T
+### Germ to defect
+| Germs or sites | Broken part | Examples |
+| Pneumococcus, ears, chest, sinuses | Antibodies | BTK, CVID |
+| Thrush, PCP, viruses, live vaccine illness | T cells | SCID, 22q11.2, CD40LG |
+| Abscess, liver, bone; Aspergillus, Serratia | Neutrophil killing | Chronic granulomatous disease (CYBB) |
+| Late cord loss, no pus | Neutrophil movement | ITGB2 |
+| Meningococcus again and again | Complement | C5 to C9, CFP |
+| BCG or Salmonella spread | Interferon gamma path | IL12RB1, IFNGR1 |
+| Herpes brain infection | Interferon path | TLR3 |
+| Long-lasting thrush of skin | IL-17 path | STAT1, AIRE |
+| Skin boils, pneumonia cysts, eczema | STAT3 | Hyper-IgE syndrome |
+### Too much, not too little
+Loss of control gives autoimmunity and swelling: FOXP3, CTLA4, LRBA, PIK3CD, FAS.
+## H
+- List each infection: age, site, germ, days in hospital, drip antibiotics.
+- Growth and diarrhoea.
+- Reaction to vaccines: BCG, rotavirus, MMR.
+- Cord fell off after 4 weeks?
+- Eczema, low platelets, bleeding (boys: WAS).
+- Autoimmune disease, large glands or spleen, lymphoma.
+- Thrush after the age of 1.
+- Family: baby deaths, boys on the mother’s side, related parents, lymphoma.
+- Medicines: steroids, rituximab, epilepsy drugs. HIV risk.
+## E
+| Look for | How | Suggests |
+| Weight and height | Chart | Failure to thrive: serious |
+| Tonsils and glands | Look and feel | Absent: BTK. Large: FAS, CVID |
+| Mouth | Thrush, ulcers | T cell or neutrophil defect |
+| Skin | Eczema, boils, bruises, warts | STAT3, WAS, DOCK8, GATA2 |
+| Red vessels on eyes, unsteady gait | Watch walking | Ataxia-telangiectasia |
+| Face, palate, heart murmur | Look, listen | 22q11.2 |
+| Pale hair, pale skin | Look at hair shaft | Chédiak-Higashi, Griscelli |
+| Chest | Clubbing, crackles | Bronchiectasis |
+| Teeth | Kept baby teeth, cone shape | STAT3; NEMO |
+| Limbs | Short, fine hair | RMRP (cartilage-hair) |
+## I
+### First line, any clinic
+- Full blood count. Read the lymphocyte number by age: under 2.5 × 10⁹/l in a baby is a red flag.
+- IgG, IgA, IgM and IgE.
+- Vaccine antibodies.
+- HIV test in all.
+- Complement function if meningococcal.
+### Specialist
+Lymphocyte types, neutrophil burst test, and repeat vaccine response.
+### Genetic
+| Finding | Test |
+| Consultant immunologist suspects a primary disorder | R15 |
+| Boy with no B cells | R233 (BTK) |
+| Boy, SCID with B cells | R235 (IL2RG) |
+| SCID, no T, B or NK cells | R16 (ADA) |
+| Small platelets, eczema, boy | R20 (WAS) |
+| HLH | R17, R18 or R232 by protein test |
+| Unsteady, high AFP | R294, then R295 |
+| Recurrent fevers without germs | R413 |
+| Heart defect, low calcium | R28 or R137 for 22q11.2 |
+| Bowel disease under 2, or severe under 6 | R15 |
+A rapid R15 exists for very sick people when the answer changes care at once.
+## V
+| Picture | Think of |
+| Baby of 4 months, cough, thrush, poor growth | SCID |
+| Boy of 9 months, pneumonias, no tonsils | BTK |
+| Boy, liver abscess, brother died | CYBB |
+| Girl of 3, eczema, viral warts, allergies | DOCK8 |
+| Boy, eczema, bruises, ear infections | WAS |
+| Man of 30, chest infections, low platelets | CVID; NFKB1, CTLA4 |
+| Teenager, second meningitis | Complement |
+| Baby with fever, big liver, low counts | HLH |
+| Woman, warts, low monocytes, leukaemia | GATA2 |
+## X
+### Sum 1: how often is a gene found?
+| Group | Yield |
+| 886 UK people, mostly adults, no family history | 10% |
+| 173 Spanish adults | 25% |
+| Children with severe early disease | Often 30 to 60% |
+### Sum 2: X-linked disease in a new family
+One affected boy, no family history. By the usual rule, 1 in 3 is a new variant and the mother has a 2 in 3 chance of carrying. Risk for the next boy: 2/3 × 1/2 = 1/3. Test her now, as this can be settled.
+### Sum 3: SCID, time matters
+In UK data, babies treated because an older sibling was known did far better than first cases (about 9 in 10 against 4 in 10 survived). The gain comes from no infection before transplant.
+### Sum 4: related parents
+Recessive disease: each later child 1 in 4. First cousins planning a family with one affected niece need carrier tests if the variants are known.
+## D
+- Normal childhood infections.
+- Cystic fibrosis and primary ciliary dyskinesia.
+- Asthma, allergy, smoke, reflux.
+- Swallowing problems and learning disability.
+- Shunts, tubes, catheters; no spleen.
+- HIV, blood cancer, diabetes, malnutrition.
+- Medicines.
+- Protein loss from gut or kidney, giving low IgG.
+## N
+SCID is fatal in infancy without treatment. Antibody lack, treated well, allows near-normal life, though lungs may scar. Autoimmunity and lymphoma are later risks in many types. Two people with one gene can differ widely.
+## M
+- SCID: isolate, no live vaccines, irradiated and CMV-negative blood, preventive antibiotics, and urgent transplant centre call. Gene therapy exists for ADA deficiency.
+- Antibody lack: immunoglobulin by vein or under the skin, for life.
+- Chronic granulomatous disease: itraconazole and co-trimoxazole; transplant for many.
+- Aimed drugs: leniolisib for PIK3CD disease; abatacept for CTLA4 and LRBA; ruxolitinib for STAT1 gain of function.
+- Vaccines: killed vaccines are safe in all, by the 2026 European consensus. Live vaccines are avoided in many types. Household members should be vaccinated.
+- Low threshold for antibiotics, and an emergency letter.
+## G
+- Test brothers and sisters early, and babies at birth, before BCG and rotavirus vaccine.
+- A sibling may be the donor: check they are not affected.
+- X-linked carriers are mostly well. In CYBB disease they may have mouth ulcers, lupus-like skin or infections.
+- Explain variable penetrance in CTLA4 and NFKB1.
+- Newborn screening for SCID covers about two thirds of England as an evaluation. The national committee has proposed that it continue. It is not yet a full UK programme.
+## P
+- Prenatal testing or PGT-M for known variants.
+- If a baby may have SCID: plan cord blood counts, no BCG, and a transplant team call before birth.
+- IgG crosses the placenta late, so treat maternal antibody lack well in pregnancy.
+## Q
+? What does SPUR stand for?
+= Severe, Persistent, Unusual, Recurrent.
+? A boy has a liver abscess with Serratia. Which test?
+= Neutrophil burst test, for chronic granulomatous disease.
+? Baby of 3 months, lymphocytes 1.2. What do you do?
+= Treat as SCID: isolate, no live vaccines, irradiated blood, same-day immunology call.
+? Which defect follows repeated meningococcal disease?
+= Late complement or properdin.
+? Is R15 open to any clinic?
+= It needs a consultant immunologist’s diagnosis, or a gut specialist for early bowel disease.
+## W
+- Few lymphocytes in a baby: same-day action.
+- Fever with big liver, low counts and high ferritin: think HLH.
+- Never give live vaccine to a newborn with a sibling who had SCID until tested.
+## S
+Immunodeficiency UK. CGD Society. Max Appeal.
+## R
+- [Bousfiha 2025: international classification by signs](https://doi.org/10.70962/jhi.20250002)
+- [Thaventhiran 2020: UK genome study](https://doi.org/10.1038/s41586-020-2265-1)
+- [Cortesi 2024: red flags beyond infection](https://doi.org/10.3389/fimmu.2024.1497921)
+- [Haerynck 2026: European vaccine advice](https://doi.org/10.1016/j.jaci.2026.10.018)
 `.trim().split(/\n(?=@)/).forEach(addDeep);
