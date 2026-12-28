@@ -5298,7 +5298,7 @@ Joubert Syndrome UK, Ciliopathy Alliance.
 - NHS England funds national clinics in London and Birmingham.
 - Setmelanotide acts on the hunger pathway, within NICE criteria.
 ## B
-Prevalence is about 1 in 100,000 to 160,000 in Europe and North America. It reaches about 1 in 18,000 in Newfoundland and 1 in 13,500 in some Bedouin groups [@Forsythe 2018]. Diagnosis is often delayed to about 9, when sight fails, although polydactyly and weight gain were present long before.
+Prevalence is about 1 in 100,000 in Europe and North America. It reaches about 1 in 18,000 in Newfoundland and 1 in 13,500 in some Bedouin groups [@Forsythe 2018]. Diagnosis is often delayed to about 9 [@Beales 1999], when sight fails, although polydactyly and weight gain were present long before.
 ## T
 ### Cilia and the BBSome
 Eight BBS proteins form the BBSome, a carrier that moves receptors in and out of cilia. A second group, the chaperonin-like proteins (BBS6, BBS10, BBS12), helps to build it.
@@ -5307,10 +5307,10 @@ Eight BBS proteins form the BBSome, a carrier that moves receptors in and out of
 - Kidney: abnormal development and concentrating ability.
 ### Genes
 | Gene | Share in Europe | Note |
-| BBS1 | About 25% | p.Met390Arg is common; milder |
-| BBS10 | About 20% | c.271dup common; more renal disease and obesity |
+| BBS1 | About half of genotypes in northern Europe [@Forsythe 2018]; about 25% in other series | p.Met390Arg is common; milder |
+| BBS10 | About 20% [@Forsythe 2018] | c.271dup common; more renal disease and obesity |
 | BBS2, BBS9, BBS12, MKKS, others | A few each | |
-| Not found | 10 to 20% | |
+| Not found | About 20% [@Forsythe 2018] | |
 Reports of three variants across two genes exist, but standard recessive counselling still applies.
 ## H
 - Birth: polydactyly, large kidneys, genital anomaly, birthweight (often normal).
@@ -5358,11 +5358,12 @@ Four primary signs, or three primary with two secondary, make the diagnosis. A c
 | Feature | Frequency |
 | Rod-cone dystrophy | Over 90% [@Priya 2016] |
 | Obesity | 70 to 90% |
-| Polydactyly | 60 to 80% [@Dollfus 2024] |
+| Polydactyly | 60 to 80% [@Dollfus 2024]; 69% at birth in 109 people [@Beales 1999] |
 | Learning difficulty | 50 to 60% |
 | Low male sex hormones | Most men |
-| Structural or functional renal disease | About half |
-| Renal failure | 5 to 10% |
+| Structural renal anomaly on ultrasound | 51% [@Forsythe 2017] |
+| Chronic kidney disease | 31% of children and 42% of adults in UK clinics; stage 4 or 5 in 6% and 8% [@Forsythe 2017] |
+| Hypertension in adults | 35% [@Forsythe 2017] |
 | Type 2 diabetes | 15 to 45% of adults |
 | Anosmia | Up to 60% |
 ### Recurrence sums
@@ -5418,6 +5419,8 @@ Testosterone or oestrogen when needed, dental care, transplant planning, and avo
 ## S
 BBS UK.
 ## R
+- [Forsythe 2017: renal disease in 350 UK patients](https://doi.org/10.1681/ASN.2015091029)
+- [Beales 1999: diagnostic criteria, 109 people](https://pubmed.ncbi.nlm.nih.gov/10874630/)
 - [Forsythe 2018: review](https://doi.org/10.3389/fped.2018.00023)
 - [Priya 2016: review](https://doi.org/10.4103/0301-4738.194328)
 - [Dollfus 2024: guideline](https://doi.org/10.1038/s41431-024-01634-7)
@@ -12950,7 +12953,9 @@ Child Growth Foundation, Restricted Growth Association.
 - A few causes are treatable: find Refsum disease, vitamin E deficiency and RPE65.
 - RPGR gene therapy reached its trial goal for the first time in 2026, but is not yet licensed.
 ## B
-About 1 in 3,000 to 4,000 people are affected. Inherited ophthalmic disease is a leading cause of sight registration in working-age adults in the UK. Around 60 to 70% now get a genetic answer.
+About 1 in 3,700 people were affected in a US study [@Boughman 1980]. Inherited ophthalmic disease is a leading cause of sight registration in working-age adults in the UK. Around 60 to 70% now get a genetic answer: 62% of 106 people with no family history did in a Spanish study [@Bravo-Gil 2017].
+### Genes in a UK clinic
+Among 3,953 UK families with any solved inherited retinal disease, the five commonest genes explained 42.7%: ABCA4 21.7%, USH2A 8.5%, RPGR 4.8%, PRPH2 4.1% and BEST1 3.5% [@Lin 2024].
 ## T
 ### Where genes act
 | Group | Examples |
@@ -13003,7 +13008,7 @@ RPGR ORF15 is a long, repetitive stretch. Many standard tests read it badly.
 | Situation | Risk |
 | Sibling of an affected woman | About 1 in 5 to 1 in 4 if recessive |
 | Child of an affected person | About 1 to 2%, plus a small chance of dominant disease |
-| Isolated man | 10 to 15% are X-linked: test RPGR first |
+| Isolated person whose gene was found (66 people) | 62% recessive, 24% dominant, 14% X-linked [@Bravo-Gil 2017]. In a man, test RPGR first |
 ### X-linked family
 Affected man: all daughters carry it, no sons. Carrier woman: 1 in 2 for each child. About 1 in 4 to 1 in 3 carriers develop real visual problems.
 ### Worked sum
@@ -13062,6 +13067,9 @@ Results given by companies need peer review.
 ## S
 Retina UK, RNIB, Usher Kids UK.
 ## R
+- [Lin 2024: genes in a large UK cohort](https://doi.org/10.1016/j.oret.2024.01.012)
+- [Bravo-Gil 2017: RP with no family history](https://doi.org/10.1038/srep41937)
+- [Boughman 1980: population genetics of RP](https://pubmed.ncbi.nlm.nih.gov/7386458/)
 - [Han 2026: optogenetic trial](https://doi.org/10.1016/j.ajo.2026.03.042)
 - [GeneReviews: retinitis pigmentosa overview](https://www.ncbi.nlm.nih.gov/books/NBK1417/)
 

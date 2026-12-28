@@ -1139,7 +1139,7 @@ CLOVES Syndrome Community, Birthmark Support Group, M-CM Network.
 - Men do not pass it on. Women pass it to all their children.
 - Smoking is the main risk factor that can be changed.
 ## B
-Visual loss affects about 1 in 30,000 to 50,000 people in northern Europe. Far more carry a variant: about 1 in 300 for all three together in population studies. Carrying one is common, and disease is rare.
+Visual loss affects about 1 in 27,000 to 31,000 people in north-east England, 1 in 39,000 in the Netherlands and 1 in 50,000 in Finland. Far more carry one of the three main variants: about 1 in 800 to 900 in large genome databases, and 1 in 350 newborns in north-east England [@Watson 2023]. Carrying one is common, and disease is rare.
 ## T
 ### Why the optic nerve?
 The variants weaken complex I, the first step of the energy chain. Retinal ganglion cells send signals to the brain along thin fibres with no insulation inside the eye. They need much energy. The small fibres for central and colour vision fail first.
@@ -1184,10 +1184,11 @@ The disc looks normal in about 1 in 5 at first. A normal ophthalmic examination 
 ## X
 ### Lifetime risk of visual loss for a carrier
 | Source | Men | Women |
-| Older families with many affected | About 50% | About 10% |
-| Australian families, 2021 | About 17.5% | About 5.4% |
+| Older families with many affected [@Cheng 2022] | About 50% | About 10% |
+| Australian families, 2021 [@Lopez Sanchez 2021] | About 17.5% | About 5.4% |
 | Found by chance | Lower still | Lower still |
 Older figures came from families chosen because many were affected. This is ascertainment bias. Quote a range and say which group it came from.
+In population databases, m.14484T>C is commoner (1 in 1,526) than m.11778G>A (1 in 2,351) or m.3460G>A (1 in 56,426). This is the reverse of how often they cause disease, so penetrance differs between them [@Watson 2023].
 ### Worked example: risk that is left
 A man of 50 carries m.11778G>A. Take a lifetime risk of 20%, with 95% of cases starting before 50.
 | Step | Will lose sight | Will not |
@@ -1217,7 +1218,7 @@ The second eye follows within weeks to months in most, and 97% by a year. Vision
 - NICE technology appraisal TA1093 (2025): an option for visual impairment in LHON from age 12.
 - Dose in the licence: 300 mg three times a day with food.
 - Benefit is modest and slow. The main trial had 85 people and missed its first goal, but later data supported benefit.
-- In Wales, 12 people had 30 months of treatment on average. By 27 months, 86% of those measured had useful recovery. The group is small.
+- In Wales, 12 people had 30 months of treatment on average. By 27 months, 86% of those measured had useful recovery [@Sanders 2025]. The group is small.
 - It is not licensed to prevent visual loss in well carriers.
 ### Gene therapy
 Lenadogene nolparvovec is injected into the eye for m.11778G>A. In a 98-person trial, five-year gains from the lowest point were about 14 to 20 letters. Useful recovery in at least one eye was 75% after two-eye and 60% after one-eye treatment [@Newman 2026]. Placebo eyes also improved, so the true effect is debated. It was not in routine use when this was checked.
@@ -1250,6 +1251,8 @@ Lenadogene nolparvovec is injected into the eye for m.11778G>A. In a 98-person t
 ## S
 LHON Society, RNIB, The Lily Foundation.
 ## R
+- [Cheng 2022: penetrance and modifier genes](https://doi.org/10.3390/ijms231911891)
+- [Watson 2023: variants in the general population](https://doi.org/10.1016/j.ajhg.2022.11.013)
 - [Lopez Sanchez 2021: penetrance in Australian families](https://doi.org/10.1016/j.ajhg.2021.09.015)
 - [NICE TA1093: idebenone](https://www.nice.org.uk/guidance/ta1093)
 - [Newman 2026: five-year gene therapy results](https://doi.org/10.1093/brain/awag429)
@@ -8393,7 +8396,7 @@ Glaucoma UK, RNIB, Little Hearts Matter.
 - Glaucoma affects half or more.
 - “Peters” is a finding, not a cause. Name the gene where you can.
 ## B
-About 1 to 2 per 100,000 births. Up to 80% are in both eyes. Around half or more have another eye or body defect. It is one of the main reasons for a corneal graft in infants.
+About 1.5 per 100,000 births [@Khasnavis 2023]. Both eyes are affected in 67% [@Bhandari 2011] to 80% [@Khasnavis 2023]. Systemic malformations occur in 72% with both eyes affected and 37% with one [@Bhandari 2011]. It is one of the main reasons for a corneal graft in infants.
 ## T
 The lens, cornea and iris must come apart in weeks 4 to 7.
 | Type | What is stuck | Outlook |
@@ -8430,7 +8433,7 @@ Eyes: size of cornea, white patch, iris strands, eye size, movement. Feel for a 
 - Exam under anaesthetic with high-frequency ultrasound: shows if the lens is stuck.
 - Pressure and disc.
 - R36 and R28.
-- B3GLCT if short, cleft or both eyes plus delay. Check it is on the panel. The common variant is a splice change, c.660+1G>A.
+- B3GLCT if short, cleft or both eyes plus delay. Check it is on the panel. The common variant is a splice change, c.660+1G>A, which makes up 69% of reported pathogenic alleles. B3GLCT testing was negative in all 55 people without classic Peters-plus in one study [@Weh 2014].
 - R27 if other features do not fit.
 - Echocardiogram, renal ultrasound, hearing.
 - Brain MRI with signs, or if COL4A1 is possible.
@@ -8450,8 +8453,8 @@ B3GLCT: all patients have the eye and growth signs in some form. Delay ranges fr
 | Kidney or genital | 10 to 20% |
 ### Eye
 | Outcome | Figure, about |
-| Glaucoma | 50 to 70% |
-| Graft clear at 10 years | 35 to 45%; lower in type 2 |
+| Glaucoma | 20 to 50% by series [@Khasnavis 2023] |
+| Clear corneal graft | 39 to 90% by series [@Khasnavis 2023]; 88% in type 1 and 14% in type 2 among 15 reported eyes [@Bhandari 2011] |
 | Useful sight after graft for both eyes | About a third |
 ### Recurrence
 | Cause | Sibling risk |
@@ -8515,6 +8518,9 @@ If one eye sees well, many families choose no graft. That is a fair choice.
 ## S
 RNIB, MACS, Contact, CLAPA.
 ## R
+- [Weh 2014: B3GLCT in Peters-plus](https://doi.org/10.1111/cge.12241)
+- [Bhandari 2011: review of 58 cases](https://doi.org/10.1097/ICO.0b013e31820156a9)
+- [Khasnavis 2023: overview](https://doi.org/10.4103/tjo.TJO-D-23-00065)
 - [Delas 2025: de novo variants](https://doi.org/10.3390/ijms26136454)
 - [GeneReviews: Peters plus syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1464/)
 
@@ -8527,7 +8533,7 @@ RNIB, MACS, Contact, CLAPA.
 - Later threats: glaucoma, cataract and a scarred cornea.
 - European guidelines for care were published in 2025 to 2026.
 ## B
-About 1 in 40,000 to 100,000. Two thirds have an affected parent. One third are de novo. Of new cases, a deletion that includes WT1 is found in up to a third, though recent series give lower figures.
+About 1 in 48,000 to 96,000. Two thirds have an affected parent, and one third are de novo [@Romano 2026]. Of new cases, a deletion that includes WT1 is found in up to a third, though recent series give lower figures.
 ## T
 PAX6 is the master switch for the eye. It also works in the brain, nose and pancreas.
 | PAX6 change | Effect |
@@ -8580,11 +8586,14 @@ Stop variants give full disease. Missense variants give better sight on average.
 ## X
 | Outcome | Figure, about |
 | Sight 6/60 or so | Most |
-| Nystagmus | 90% |
+| Nystagmus | 96% of 73 people with aniridia and strabismus [@Alafaleq 2023] |
+| Foveal hypoplasia | 79 to 92% [@Romano 2026] |
 | Cataract | Up to 90% [@Romano 2026] |
-| Glaucoma | About half, often from late childhood |
+| Glaucoma | Over 50%; about 15% before 10, mean age at diagnosis about 15 [@Romano 2026] |
 | Cornea disease | Up to 80% with age |
 | Wilms tumour if WT1 is lost | 45 to 60% [@Kalish 2024] |
+| Wilms tumour in all sporadic aniridia | 67 times the usual risk in Denmark (95% CI 8 to 241), only with WT1 deletion [@Grønskov 2001] |
+| Variant found by detailed PAX6 testing | 68% of sporadic and 89% of familial cases [@Grønskov 2001] |
 | Renal failure in WAGR | Up to half by adult life in older data |
 ### Worked example: how safe is one clear scan?
 A sporadic baby has not yet had a DNA result. Say the chance of WT1 loss is 25%, and Wilms risk with loss is 50%. Risk of Wilms: 0.25 × 0.5 = about 12%. One clear scan does not remove this, because the tumour can grow in weeks. DNA dosage is what frees the child from scans.
@@ -8641,6 +8650,8 @@ A London trial placed donor cells on a collagen sheet in nine adults with severe
 ## S
 Aniridia Network, International WAGR Syndrome Association, RNIB.
 ## R
+- [Grønskov 2001: Wilms tumour risk in Denmark](https://doi.org/10.1007/s004390100529)
+- [Alafaleq 2023: ocular motility in aniridia](https://doi.org/10.1016/j.ajo.2022.11.003)
 - [Kalish 2024: Wilms tumour surveillance](https://doi.org/10.1158/1078-0432.CCR-24-2100)
 - [Romano 2026: European guidelines](https://doi.org/10.1111/aos.17587)
 - [Kaye 2026: corneal cell transplant trial](https://doi.org/10.1001/jamaophthalmol.2026.2701)
@@ -9512,7 +9523,7 @@ Retina UK, Macular Society, RNIB.
 - Gyrate atrophy looks similar but is recessive and partly treatable. Test plasma ornithine.
 - Gene therapy trials have not proved a clear overall benefit so far.
 ## B
-Choroideremia affects about 1 in 50,000 males. It causes about 4% of blindness from retinal disease, and is often mislabelled as retinitis pigmentosa. Gyrate atrophy is far rarer, with a few hundred people reported, and is commonest in Finland.
+Choroideremia affects about 1 in 50,000 to 100,000 people [@Zhou 2025]. It causes about 4% of blindness from retinal disease, and is often mislabelled as retinitis pigmentosa. Gyrate atrophy is far rarer, with a few hundred people reported, and is commonest in Finland.
 ## T
 ### Choroideremia
 CHM makes REP1. This escort protein helps to attach a fatty tag to Rab proteins, which direct traffic inside cells. Other tissues can use a similar protein, CHML. The retina needs REP1, so only the eye is affected. The pigment layer, the light cells and the choroid (blood vessel layer) all waste away.
@@ -9628,6 +9639,7 @@ Life span is normal. Many men read and work into their 50s with a small central 
 ## S
 Retina UK, Choroideremia Research Foundation, RNIB, Metabolic Support UK.
 ## R
+- [Zhou 2025: choroideremia](https://doi.org/10.1007/978-3-031-72230-1_9)
 - [Redruello-Guerrero 2026: pooled gene therapy trials](https://doi.org/10.1007/s00417-026-07326-w)
 - [GeneReviews: choroideremia](https://www.ncbi.nlm.nih.gov/books/NBK1337/)
 
@@ -9641,7 +9653,7 @@ Retina UK, Choroideremia Research Foundation, RNIB, Metabolic Support UK.
 - Sun protection for life prevents most skin cancer.
 - Say “person with albinism”.
 ## B
-About 1 in 17,000 worldwide. In parts of Africa it is about 1 in 1,000 to 5,000. About 1 in 70 people carry a variant. Ocular albinism affects about 1 in 50,000 males.
+About 1 in 17,000 worldwide, so about 1 in 70 people carry a variant [@Grønskov 2007]. A 2023 review found a mean of 1 in 12,000 in three European countries and 1 in 4,264 in four African countries (range 1 in 1,755 to 1 in 7,900) [@Kromberg 2023]. Ocular albinism affects about 1 in 50,000 males.
 ## T
 Melanin is made in small bags called melanosomes. In the developing eye, it also guides nerve fibres and the shape of the fovea. If it is low, too many fibres cross to the other side of the brain.
 | Type | Gene | Notes |
@@ -9760,6 +9772,8 @@ Urgent immunology. Transplant can prevent the blood crisis.
 ## S
 Albinism Fellowship, RNIB, Nystagmus Network, Hermansky-Pudlak Syndrome Network.
 ## R
+- [Kromberg 2023: worldwide prevalence](https://doi.org/10.1167/iovs.64.10.14)
+- [Grønskov 2007: review](https://doi.org/10.1186/1750-1172-2-43)
 - [Neijzen 2026: early sight in albinism](https://doi.org/10.1111/ceo.70175)
 - [Tranquillini 2026: skin cancer in albinism](https://doi.org/10.1016/j.abd.2026.501374)
 - [GeneReviews: albinism overview](https://www.ncbi.nlm.nih.gov/books/NBK590568/)

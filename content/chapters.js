@@ -1294,7 +1294,7 @@ H Painless blurring in one eye, the other following within weeks to months. • 
 E Acuity, colour vision (red-green lost early), central scotoma, swollen nerve fibre layer with twisted vessels early, and pale discs later. Pupils are relatively spared.
 I R42. • OCT, visual fields, MRI to exclude other causes. • ECG for pre-excitation.
 D Optic neuritis, dominant optic atrophy (OPA1), toxic or nutritional optic neuropathy, compression, giant cell arteritis and neuromyelitis optica.
-N Onset peaks at 15 to 35 but occurs at any age. About half of male and 10% of female carriers lose vision. Most settle at 6/60 or worse. Partial recovery is best with m.14484T>C (up to 60%) and poorest with m.11778G>A (about 4 to 25%).
+N Onset peaks at 15 to 35 but occurs at any age. About 17.5% of male and 5.4% of female carriers lose vision in recent Australian family data; older figures of 50% and 10% came from families with many affected people. Risk is lower still when found by chance. Most settle at 6/60 or worse. Partial recovery is best with m.14484T>C (up to 60%) and poorest with m.11778G>A (about 4 to 25%).
 M Stop smoking and limit alcohol. • Idebenone from age 12 (NICE TA1093, 2025), started early. • Register sight impairment; low vision and work support. • Gene therapy remains in trials.
 G Maternal. All children of a carrier woman inherit the variant, if homoplasmic. Affected men have no risk to children. Predictive testing can confirm carrier status but cannot predict visual loss.
 P Prenatal testing is not usually useful, as outcome cannot be predicted. Discuss egg donation or mitochondrial donation if requested.
@@ -1927,7 +1927,7 @@ H Corneal clouding at birth, growth, feeding, development, hearing. • Alcohol 
 E Central corneal opacity, eye size, iris strands and pressure. Short limbs, broad hands, cleft lip or palate, exaggerated Cupid’s bow, and heart murmur.
 I High-frequency eye ultrasound and pressure under anaesthetic. • R36, plus microarray. • B3GLCT if the child is short or has a cleft. • Echocardiogram, renal ultrasound and brain imaging with other signs.
 D Birth injury, congenital glaucoma, mucopolysaccharidosis, sclerocornea, infection, dermoid, and corneal dystrophies.
-N Glaucoma occurs in about half to two thirds. Corneal grafts in infants often fail. Peters-plus: short limbs in nearly all, intellectual disability in about 80%, varying from mild to severe.
+N Glaucoma occurs in 20 to 50%. Corneal grafts in infants often fail, especially in type 2. Peters-plus: short limbs in nearly all, intellectual disability in about 80%, varying from mild to severe.
 M Urgent children’s eye service in the first weeks. • Graft or iris opening in selected babies. • Treat glaucoma and amblyopia. • Peters-plus: growth, heart, cleft and learning support.
 G Isolated unilateral disease: low recurrence. Peters-plus and CYP1B1: 1 in 4. PAX6 and FOXC1: 1 in 2 from an affected parent. Examine parents’ eyes.
 P Peters-plus may show short limbs, cleft and polyhydramnios. Prenatal testing needs known variants.
